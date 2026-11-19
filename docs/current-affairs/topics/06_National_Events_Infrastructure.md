@@ -732,6 +732,63 @@ Prime Minister **Narendra Modi** dedicated and laid foundation stones for multip
 | **Lakshadweep (UT)** | **Kalpeni & Kadmat Port Expansion** | 5 June 2026 | Foundation laid for ₹885 crore port development at **Kalpeni and Kadmat islands** enabling year-round all-weather berthing for 300m passenger cruise vessels. |
 | **Gandhinagar (Gujarat)** | **CBDC-Based PDS & Shivaji Statue** | Feb 2026 | Dedicated India's first **Central Bank Digital Currency (CBDC / e-Rupee) based Public Distribution System**; also 21-foot equestrian statue of Chhatrapati Shivaji Maharaj. |
 | **Kootathupatti / Alwar (Rajasthan)** | **1st Namo Biodiversity Park** | 5 October 2025 | Dedicated as Rajasthan's first Namo Biodiversity Park in Pratap Bandh, Alwar. |
+| **Gohpur–Numaligarh (Assam)** | **1st Submerged Road-cum-Rail Tunnel** | Feb 2026 | CCEA approved ₹18,662 crore corridor including a **15.79 km submerged road-cum-rail tunnel under Brahmaputra River** (India's 1st and world's 2nd). |
+| **Choryasi (Surat–Bharuch NH-48, Gujarat)** | **1st Multi-Lane Free-Flow Barrier-less Tolling** | 1 May 2026 | Dedicated India's first open-road barrier-less electronic tolling system eliminating physical toll gates. |
+| **Ladakh (UT)** | **5 New Districts Created** | 27 April 2026 | MHA notified 5 new districts: **Sham, Nubra, Changthang, Zanskar, and Drass** (total districts in Ladakh rose from 2 to **7**). |
+| **Amaravati (Andhra Pradesh)** | **Sole Capital Statutory Status** | 6 April 2026 | Andhra Pradesh Reorganisation (Amendment) Act 2026 granted statutory recognition to Amaravati as the sole capital of Andhra Pradesh. |
+| **Pakyong (Sikkim)** | **Airport Renamed** | 26 Feb 2026 | Pakyong Airport renamed in honour of freedom fighter **Trilochan Pokhrel**. |
+| **Adampur (Punjab)** | **Airport Renamed** | 1 Feb 2026 | Renamed **Sri Guru Ravidas Maharaj Ji Airport, Adampur**. |
+| **Vemgal (Karnataka)** | **Airbus H-125 Final Assembly Line** | 17 Feb 2026 | PM Modi and Emmanuel Macron inaugurated India's 1st private sector helicopter assembly line set up by **Tata Advanced Systems Limited (TASL)** and **Airbus**. |
+| **Kaniyambetta (Kerala)** | **1st Disaster Living Lab** | August 2025 | Established India's first panchayat-level disaster-focused living laboratory for decentralized risk mitigation. |
+| **Korba (Chhattisgarh)** | **1st All-Women Coal Central Workshop** | 5 Oct 2025 | SECL (Coal India subsidiary) commissioned India's first heavy equipment central workshop managed and operated entirely by women. |
+
+---
+
+## National Governance, Committees & Statutory Enactments (Ghatna Chakra Eye Drishti 2026)
+
+### High-Level Committees in News
+- **Digital Locker Regulatory Alignment Committee**:
+  - Constituted by Ministry of Electronics and IT (**MeitY**) in February 2026.
+  - Chaired by former MeitY Secretary **Ajay Sawhney** to draft a unified regulatory framework for interoperable digital vaults.
+- **PFRDA High-Level Committee on Assured NPS Payouts**:
+  - Constituted in January 2026 by Pension Fund Regulatory and Development Authority (**PFRDA**).
+  - Chaired by former IBBI Chairperson **Dr. M.S. Sahoo** to formulate operational guidelines and prudential regulations for guaranteed minimum returns under the National Pension System (NPS).
+- **IndiGo Flight Disruption Inquiry Committee**:
+  - Constituted in December 2025 by Directorate General of Civil Aviation (**DGCA**).
+  - Headed by Joint DGCA **Sanjay K. Brahmane** to investigate widespread operational bottlenecks, flight cancellations, and passenger grievances.
+
+### Landmark Judicial Verdicts & Statutory Reforms
+- **Supreme Court on Special Summary Revision (SSR) of Electoral Rolls (May 2026)**:
+  - SC dismissed petitions challenging the Election Commission of India's (ECI) special summary revision directives in Bihar.
+  - Affirmed that ECI possesses plenary constitutional powers under **Article 324** of the Constitution and Section 21(3) of the Representation of the People Act, 1950.
+- **Supreme Court on Scheduled Caste Status & Religious Faith (March 2026)**:
+  - Reaffirmed that under paragraph 3 of the **Constitution (Scheduled Castes) Order, 1950**, only individuals professing **Hindu, Sikh, or Buddhist** religions are legally entitled to Scheduled Caste (SC) reservation benefits.
+- **Supreme Court on Paid Maternity Leave for Adoptive Mothers (March 2026)**:
+  - Struck down the restrictive 3-month child age ceiling under the Social Security Code, 2020.
+  - Held that adoptive mothers are legally entitled to **12 weeks (84 days) of paid maternity leave** irrespective of the age of the adopted child.
+- **Central Armed Police Forces (General Administration) Act 2026**:
+  - Passed by Parliament in April 2026 (Lok Sabha: 2 April; Rajya Sabha: 1 April; Assent: 9 April 2026).
+  - Statutorily empowers the Central Government to frame unified rules regarding recruitment, promotion, deputation, and service conditions across all Central Armed Police Forces (CAPFs).
+- **Institution & Secretariat Renaming (Late 2025)**:
+  - Prime Minister's Office (**PMO**) renamed **'Seva Tirth'** (सेवा तीर्थ).
+  - Central Secretariat complex renamed **'Kartavya Bhavan'** (कर्तव्य भवन).
+  - State Raj Bhavans nationwide designated as **'Lok Bhavan'** (लोक भवन).
+- **Constitution of India in Santhali Language (December 2025)**:
+  - On 25 December 2025, President Droupadi Murmu released the translated edition of the Constitution of India in **Santhali language** printed in **Ol Chiki script** (celebrating the centenary of the Ol Chiki script developed by Pt. Raghunath Murmu).
+- **Global University Campuses Approved in India (June 2026)**:
+  - UGC and Department of Higher Education granted Letters of Approval to:
+    1. **University of Bristol** (UK) — Campus in **Mumbai**.
+    2. **University of York** (UK) — Campus in **Mumbai**.
+    3. **University of New South Wales (UNSW)** (Australia) — Campus in **Bengaluru**.
+    4. **University of Liverpool** (UK) — Campus in **Bengaluru**.
+- **National Land Port Digital Platform — 'VINIMAY'**:
+  - Launched on **9 June 2026** by Union Home Minister Amit Shah for the **Land Ports Authority of India (LPAI)**.
+  - Centralized digital platform managing trade clearance, passenger flow monitoring, and security across all integrated check posts (ICPs) and land border ports.
+- **Literacy & Governance Milestones**:
+  - **Himachal Pradesh**: Declared India's 4th fully functionally literate state (achieved **99.3% literacy**, surpassing national benchmark of 95%; joining Mizoram, Tripura, and Goa).
+  - **Kerala**: Notified as India's **first 100% digitally literate state** under the statewide *'Digi Kerala'* campaign.
+  - **Maharashtra**: Launched the country's first dedicated network of **Menopause Clinics** across public district hospitals and urban primary health centres.
+  - **NHAI 4 Guinness World Records (NH-544G)**: Set on the **Bengaluru–Kadapa–Vijayawada Economic Corridor** (NH-544G) in January 2026 for continuous bituminous concrete paving (28.89 lane km in 24 hours; 10,655 MT laid in 24 hours; and 57,500 MT continuous paving over 156 lane km).
 
 ---
 

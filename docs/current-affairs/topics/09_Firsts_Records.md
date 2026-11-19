@@ -146,6 +146,9 @@ On **27 January 2026**, India and the EU announced that FTA negotiations were co
 - **Third NIFTEM in India**: Sanctioned at **Hajipur (Vaishali, Bihar)** across 100 acres (after Kundli, Haryana and Thanjavur, Tamil Nadu).
 - **India's First Gold in World Para Athletics High Jump T63**: Won by **Shailesh Kumar** with an Asian & Championship record clearance of **1.91 metres**.
 - **First Leader from the BJP to become Bihar Chief Minister**: **Samrat Choudhary** (sworn in as 24th CM on 15 April 2026).
+- **India's First National AI & Digital Water Summit 2026**: Held in **Bengaluru** on **27 May 2026**, advancing sensor-driven AI monitoring in municipal and irrigation water distribution.
+- **National Toll-Free Helpline for Census 2027**: Ministry of Home Affairs / Registrar General of India notified **'1855'** as the official national toll-free citizen helpline for the Digital Census 2027.
+- **India's First Commercial Alkaline Battery Manufacturing Plant**: Established in **Jammu** in April 2026, boosting self-reliance in consumer-grade alkaline cell manufacturing.
 
 ---
 

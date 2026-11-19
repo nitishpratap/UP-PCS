@@ -1030,6 +1030,19 @@ Government official estimates confirmed that gross FDI inflows into India rose t
 - **First Digital Grievance Redressal for Gig Workers**: **Karnataka** became India's first state to roll out a dedicated digital grievance redressal mechanism under the Karnataka Platform Based Gig Workers Welfare Board.
 - **SARTHAK-PDS Scheme Approved**: CCEA approved the technology-driven modernization scheme on **27 May 2026** with a central outlay of **₹25,530 crore**, aligned with the 16th Finance Commission cycle (up to 31 March 2031).
 - **Startup India Fund of Funds 2.0 (FoF 2.0)**: Notified on **13 April 2026** with a fresh corpus of **₹10,000 crore** to catalyze domestic venture capital for deep-tech and growth-stage startups.
+- **Sabka Bima Sabki Raksha (Insurance Laws Amendment) Act 2025**:
+  - Received Presidential assent on **20 December 2025**; amends the Insurance Act 1938, LIC Act 1956, and IRDAI Act 1999.
+  - Hikes Foreign Direct Investment (**FDI**) limit in Indian insurance companies from **74% to 100%**.
+  - Reduces the Net Owned Funds (**NOF**) requirement for foreign reinsurance branches from **₹5,000 crore to ₹1,000 crore**.
+- **Fino Payments Bank SFB Conversion Approval**: Received RBI in-principle approval on **5 December 2025** to convert into a **Small Finance Bank (SFB)**, becoming the **first payments bank in India** to receive approval to transition into an SFB.
+- **Fintech Unicorn Juspay**: In January 2026, payment gateway firm **Juspay** achieved a $1B+ valuation, becoming **India's 1st unicorn startup of 2026**.
+- **Numaligarh Refinery Limited (NRL) Becomes 27th Navratna CPSE**: On **1 December 2025**, Petroleum Minister Hardeep Singh Puri announced the upgrade of Assam-based **Numaligarh Refinery Limited** to **Navratna** status, making it the **27th Navratna CPSE** in India.
+- **Yantra India Limited Conferred 'Miniratna Category-I'**: In February 2026, Defence Minister Rajnath Singh approved the grant of **Miniratna Category-I** status to defence manufacturer **Yantra India Limited (YIL)**.
+- **NSIC Upgraded to Schedule 'A' CPSE**: On 26 February 2026, Ministry of MSME notified the upgrade of **National Small Industries Corporation Limited (NSIC)** from Schedule 'B' to **Schedule 'A' CPSE**.
+- **First State to Adopt Rolling Budget (Madhya Pradesh)**: On 22 December 2025, MP announced the implementation of a **Rolling Budget system starting FY 2026–27**, making Madhya Pradesh the first state in India to formulate multi-year rolling budget projections.
+- **Maharashtra's First Green Municipal Bond (Nashik)**: On 9 March 2026, **Nashik Municipal Corporation** listed its green municipal bond on the NSE, becoming the first urban local body in Maharashtra to do so (Ghaziabad, UP was India's 1st in 2021).
+- **Walmart Inc. Reaches $1 Trillion Market Cap**: On 3 February 2026, **Walmart Inc.** became the **first retail corporation in the world** to hit the **$1 Trillion market capitalisation** threshold.
+- **BPCL in Top 100 Corporate Startup Stars (CSS)**: In December 2025, **Bharat Petroleum Corporation Limited (BPCL)** was named among the global Top 100 Corporate Startup Stars by ICC and Mind the Bridge — the **only Indian company** to make the list.
 - **CBDC (Digital Rupee) in Public Distribution System**: RBI's Central Bank Digital Currency (CBDC) integrated into food subsidy distribution under PMGKAY via pilots launched in **Gujarat (15 February 2026)** and **Puducherry (26 February 2026)**.
 
 ### RBI PRAVAAH portal

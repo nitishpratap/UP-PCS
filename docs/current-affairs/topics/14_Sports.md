@@ -481,6 +481,206 @@ The Indian shooting contingent dominated the **ISSF Junior World Championship** 
 
 ---
 
+## Comprehensive Sports Current Affairs (Ghatna Chakra Eye Drishti 2026)
+
+### Grand Slam Lawn Tennis Tournaments (2025–2026)
+
+| Grand Slam | Men's Singles Champion | Men's Singles Runner-Up | Women's Singles Champion | Women's Singles Runner-Up |
+| :--- | :--- | :--- | :--- | :--- |
+| **Australian Open 2026** | **Carlos Alcaraz** (Spain) | Novak Djokovic (Serbia) | **Elena Rybakina** (Kazakhstan) | Aryna Sabalenka (Belarus) |
+| **French Open 2026** | **Alexander Zverev** (Germany) | Flavio Cobolli (Italy) | **Mirra Andreeva** (Russia) | Maja Chwalinska (Poland) |
+| **Wimbledon 2025** | **Jannik Sinner** (Italy) | Carlos Alcaraz (Spain) | **Iga Swiatek** (Poland) | Amanda Anisimova (USA) |
+| **US Open 2025** | **Carlos Alcaraz** (Spain) | Jannik Sinner (Italy) | **Aryna Sabalenka** (Belarus) | Amanda Anisimova (USA) |
+
+- **The Rare "Sunshine Double" (2026)**: In March 2026, both **Jannik Sinner** (Men's) and **Aryna Sabalenka** (Women's) achieved the historic "Sunshine Double" by winning the **Indian Wells Open** and the **Miami Open** back-to-back in the same calendar year.
+- **Davis Cup Finals 2025**: Hosted in Italy (Nov 2025); **Italy** defeated Spain to claim their **4th Davis Cup title** (and **3rd consecutive title**).
+- **Billie Jean King Cup Finals 2025**: Held in Shenzhen, China; **Italy** defeated USA to lift the premier women's international team trophy.
+
+---
+
+### Major Cricket Tournaments & Global Honors (2025–2026)
+
+#### Indian Premier League (IPL) 2026 — 19th Edition
+- **Timeline & Final**: 28 March – 31 May 2026; Final held at **Narendra Modi Stadium, Ahmedabad**.
+- **Champions**: **Royal Challengers Bengaluru (RCB)** (2nd IPL title); defeated **Gujarat Titans** in the final.
+- **Player of the Match (Final)**: **Virat Kohli** (RCB).
+- **Most Valuable Player (MVP) & Orange Cap**: **Vaibhav Suryavanshi** (Rajasthan Royals) — 15-year-old batting sensation from Samastipur, Bihar; scored **776 runs** (youngest player ever to win the Orange Cap at 15 years 65 days); smashed **72 sixes** in a single season (surpassing Chris Gayle's long-standing record of 59 sixes).
+- **Purple Cap (Most Wickets)**: **Kagiso Rabada** (Gujarat Titans) — **29 wickets**.
+- **Fair Play Award**: **Punjab Kings**.
+- **Highest Individual Score**: **KL Rahul** (Delhi Capitals) — **152* runs** vs Punjab Kings (highest by any Indian batsman in IPL history).
+- **Fastest Fifty**: **Urvil Patel** (Chennai Super Kings) — 13 balls (equalling Yashasvi Jaiswal's record).
+
+#### ICC Men's T20 World Cup 2026 — 10th Edition
+- **Host Nations**: Co-hosted by **India and Sri Lanka** (7 Feb – 8 March 2026); 20 participating nations, 55 matches.
+- **Debut Nation**: **Italy** participated for the first time in Men's T20 World Cup history.
+- **Final**: Held at **Narendra Modi Stadium, Ahmedabad** on 8 March 2026.
+- **Champions**: **India** (record **3rd Men's T20 World Cup title**); defeated **New Zealand** in the final.
+- **Player of the Tournament**: **Sanju Samson** (India) — 24 sixes.
+- **Player of the Match (Final)**: **Jasprit Bumrah** (India).
+- **Most Wickets**: **Jasprit Bumrah** and **Varun Chakaravarthy** (India) — **14 wickets each**.
+- **Most Runs**: **Sahibzada Farhan** (Pakistan) — **383 runs**.
+- **Fastest Century**: **Finn Allen** (New Zealand) — 33 balls vs South Africa.
+
+#### ICC Men's Under-19 World Cup 2026 — 16th Edition
+- **Host Nations**: Co-hosted by **Zimbabwe and Namibia** (15 Jan – 6 Feb 2026).
+- **Champions**: **India** (record **6th U-19 World Cup title**); defeated **England** in the final.
+- **Captain of India**: **Ayush Mhatre**.
+- **Player of the Final & Tournament**: **Vaibhav Suryavanshi** (India) — blasted **175 runs off 80 balls** in the final (highest individual score in U-19 World Cup final history); smashed a world record **30 sixes** in the tournament.
+
+#### TATA Women's Premier League (WPL) 2026
+- **Champions**: **Royal Challengers Bengaluru (RCB)** (2nd consecutive title); defeated **Delhi Capitals** in the final.
+- **MVP & Purple Cap**: **Sophie Devine** (Gujarat Giants).
+- **Orange Cap (Most Runs)**: **Smriti Mandhana** (RCB).
+- **Hat-trick**: **Nandani Sharma** (Delhi Capitals).
+
+#### ICC Women's Cricket World Cup 2025 — 13th Edition
+- **Host Nations**: Co-hosted by **India and Sri Lanka**.
+- **Final**: Held at **DY Patil Stadium, Navi Mumbai** on 2 November 2025.
+- **Champions**: **India** defeated South Africa by **52 runs** to clinch their historic **maiden ICC Women's ODI World Cup title**!
+- **Player of the Tournament**: **Deepti Sharma** (India) — took **22 wickets** in 9 matches.
+- **Player of the Match (Final)**: **Shafali Verma** (India).
+- **Most Runs**: **Laura Wolvaardt** (South Africa) — 571 runs (Smriti Mandhana: 434 runs).
+
+#### 17th Men's Cricket Asia Cup 2025 (UAE)
+- **Format & Venue**: T20 format held across **Abu Dhabi and Dubai** (9–28 Sept 2025).
+- **Champions**: **India** (record **9th Asia Cup title**: 7 ODI + 2 T20); defeated **Pakistan** in the final.
+- **Player of the Tournament**: **Abhishek Sharma** (India) — 314 runs.
+- **Player of the Match (Final)**: **Tilak Varma** (India).
+- **Most Wickets**: **Kuldeep Yadav** (India) — 17 wickets.
+
+#### The Ashes 2025–26
+- **Venue**: Hosted by Australia (21 Nov 2025 – 8 Jan 2026); **Australia won 4–1**.
+- **Compton-Miller Medal (Player of the Series)**: **Mitchell Starc** (Australia) — 31 wickets.
+
+#### Domestic Cricket Honors 2025–26
+- **Irani Cup 2025–26**: **Vidarbha**.
+- **Duleep Trophy 2025–26**: **Central Zone**.
+- **Vijay Hazare Trophy 2025–26**: **Vidarbha** (maiden title).
+- **Syed Mushtaq Ali Trophy (T20) 2025–26**: **Jharkhand** (maiden title).
+- **Col C.K. Nayudu Trophy 2025–26**: **Tamil Nadu**.
+
+#### Wisden Cricket Awards 2026
+- **Leading Cricketer in the World (Men)**: **Mitchell Starc** (Australia).
+- **Leading Cricketer in the World (Women)**: **Deepti Sharma** (India).
+- **Leading T20 Cricketer in the World**: **Abhishek Sharma** (India).
+
+---
+
+### Major Hockey, Football & Badminton Milestones (2025–2026)
+
+#### Field Hockey
+- **Men's Hero Hockey India League (HIL) 2025–26**: **Vedanta Kalinga Lancers** (2nd title); runner-up: Ranchi Royals. Player of Tournament: Amandeep Lakra.
+- **Women's Hero Hockey India League (HIL) 2025–26**: **SG Pipers**; runner-up: Shrachi Rarh Bengal Tigers. Player of Tournament: Navneet Kaur.
+- **FIH Men's Junior Hockey World Cup 2025**: Hosted in **Tamil Nadu (Chennai and Madurai)**; Mascot: *'Kangeyam'* bull. **Germany** won its record 8th title (runner-up: Spain; **India finished 3rd**).
+- **31st Sultan Azlan Shah Cup 2025**: Ipoh, Malaysia. **Belgium** won its maiden title; **India** finished runners-up (captained by Sanjay).
+
+#### Football
+- **Best FIFA Football Awards 2025 & Ballon d'Or 2025**:
+  - Best Men's Player / Ballon d'Or: **Ousmane Dembélé** (PSG / France).
+  - Best Women's Player / Ballon d'Or: **Aitana Bonmatí** (Barcelona / Spain).
+- **FIFA Under-20 World Cup 2025**: Hosted in Chile; **Morocco** won its **first-ever title**, defeating Argentina. Golden Ball: **Othmane Maamma** (Morocco).
+- **Durand Cup 2025**: **NorthEast United FC** defended its title (2nd consecutive title), defeating Diamond Harbour FC in the final.
+- **Santosh Trophy 2025–26**: **Services (SSCB)** defeated Kerala in the final.
+- **AFC Women's Asian Cup 2026**: Hosted in Australia; **Japan** won its 3rd title, defeating Australia.
+- **SAFF Under-20 Championship 2026**: Hosted in Male, Maldives; **Bangladesh** defeated India in the final.
+- **SAFF Under-19 Women's Championship 2026**: Pokhara, Nepal; **India** defeated Bangladesh in the final.
+- **FIFA World Cup 2026 Official Mascots**: **Maple the Moose** (Canada), **Zayu the Jaguar** (Mexico), and **Clutch the Bald Eagle** (USA).
+
+#### Badminton
+- **Thomas & Uber Cup 2026 (Denmark)**:
+  - **Thomas Cup (Men)**: **China** defeated France.
+  - **Uber Cup (Women)**: **South Korea** defeated China.
+- **All England Open Badminton Championships 2026**: Men's Singles runner-up: **Lakshya Sen** (India) (lost final to Lin Chun-yi of Chinese Taipei).
+- **Para Badminton World Championships 2026 (Manama, Bahrain)**: India won 15 medals (2 Gold, 5 Silver, 8 Bronze); **Pramod Bhagat** won Gold in Men's Singles SL3 and Men's Doubles SL3–SL4 (with Sukant Kadam).
+- **BWF Thailand Masters 2026**: Women's Singles title won by **Devika Sihag** (India).
+- **Syed Modi India International 2025 (Lucknow, UP)**: Women's Doubles title won by **Treesa Jolly & Gayatri Gopichand Pullela** (India).
+
+---
+
+### Chess, Multi-Sport Games & National Landmarks
+
+#### Chess Landmarks
+- **FIDE Candidates Tournament 2026 (Pegeia, Cyprus)**:
+  - Open Winner: **Javokhir Sindarov** (Uzbekistan) — earned the right to challenge World Champion D. Gukesh.
+  - Women's Candidates Winner: **Vaishali Rameshbabu** (India) — earned the right to challenge Women's World Champion Ju Wenjun.
+- **FIDE Women's Chess World Cup 2025 (Batumi, Georgia)**: **Divya Deshmukh** (India) defeated Koneru Humpy in an all-Indian final to become champion; became **India's 4th female Grandmaster** and **88th Grandmaster overall** (joining Koneru Humpy, R. Vaishali, and Harika Dronavalli).
+- **FIDE World Cup Trophy Renamed**: FIDE officially renamed the World Cup Trophy as the ***"Viswanathan Anand Trophy"*** in honour of the Indian chess legend.
+- **India's New Grandmasters**:
+  - **Mayank Chakraborty**: Became India's **94th Grandmaster** in March 2026 — the **first-ever Grandmaster from Assam and the entire Northeast region**.
+  - **Aryan Varshney**: India's **92nd Grandmaster** (Jan 2026).
+  - **Rahul V.S.**: India's **91st Grandmaster**.
+  - **Ilamparthi A.R.**: India's **90th Grandmaster** (at age 16; Tamil Nadu's 35th GM).
+- **Youngest FIDE-Rated Player in History**: 3-year-old **Sarvajna Singh Kushwaha** from Madhya Pradesh achieved an official FIDE rating at **3 years, 7 months, and 20 days** (December 2025).
+
+#### Multi-Sport & Combat Sports Landmarks
+- **Khelo India Tribal Games 2026 (Chhattisgarh)**:
+  - First national multi-sport games for tribal athletes (held across Raipur, Jagdalpur, Surguja); Mascot: *'Morveer'*.
+  - **Medal Tally**: **1. Karnataka** (23 Gold, 38 total); **2. Odisha** (21 Gold, 57 total); **3. Jharkhand** (16 Gold, 35 total); **19. Bihar** (1 Gold, 1 Silver).
+- **38th National Games 2025 (Uttarakhand)**:
+  - **1. Services (SSCB)**: 68 Gold, 121 total (won Raja Bhalindra Singh Trophy).
+  - **2. Maharashtra**: 55 Gold, 201 total (highest overall medal count).
+  - **3. Haryana**: 48 Gold, 153 total.
+  - **13. Uttar Pradesh**: **13 Gold, 20 Silver, 23 Bronze = 56 medals**.
+- **Khelo India Youth Games 2025 (Bihar)**:
+  - **1. Maharashtra** (58 Gold, 158 total); **2. Haryana** (39 Gold, 117 total); **3. Rajasthan** (24 Gold, 60 total); **7. Uttar Pradesh** (14 Gold, 52 total); **15. Bihar** (7 Gold, 36 total).
+- **25th Summer Deaflympics 2025 (Tokyo, Japan)**: First time hosted in Japan; Mascot: *'Yuriito'*. India finished **6th overall** with **20 medals (9 Gold, 7 Silver, 4 Bronze)**; **Diksha Dagar** won Gold in Women's Individual Golf.
+- **World Para Athletics Grand Prix 2026 (JLN Stadium, New Delhi)**: **India ranked #1** with **208 medals (75 Gold, 69 Silver, 64 Bronze)**.
+- **World Boxing Cup Finals 2025 (Greater Noida, Uttar Pradesh)**: Held at Shaheed Vijay Singh Pathik Sports Complex; **India topped medal tally with 9 Gold medals** (Nikhat Zareen, Meenakshi Hooda, Preeti Pawar, Jasmine Lamboria, Arundhati Choudhary, Parveen Hooda, Nupur Sheoran, Sachin Siwach, Hitesh Gulia).
+- **Pro Wrestling League 2026 (Noida, Uttar Pradesh)**: 5th edition held in Noida; **Haryana Thunders** emerged champions, defeating Delhi Dangal Warriors.
+- **Squash World Cup 2025 (Chennai, Tamil Nadu)**: **India won its maiden Squash World Cup title**, defeating Hong Kong in the final (team comprising Joshna Chinappa, Abhay Singh, Anahat Singh, Velavan Senthilkumar).
+- **Asian Wrestling Championships 2026 (Bishkek, Kyrgyzstan)**: India won 17 medals (2 Gold: **Sujeet Kalkal** in Men's 65 kg and **Abhimanyu Mandwal** in Men's 70 kg).
+- **Major Dhyan Chand Khel Ratna 2024 (Conferred Jan 2025)**: Conferred upon **D. Gukesh** (Chess), **Harmanpreet Singh** (Hockey), **Praveen Kumar** (Para Athletics), and **Manu Bhaker** (Shooting).
+
+---
+
+### Master Board: Upcoming Major Global Sports Venues
+
+| Sports Mega-Event | Edition / Year | Host Nation(s) / Host City |
+| :--- | :--- | :--- |
+| **ICC Men's T20 World Cup** | **10th (2026)** | **India & Sri Lanka** |
+| **ICC Women's T20 World Cup** | **10th (2026)** | **England & Wales** |
+| **ICC Men's Cricket World Cup (ODI)** | **14th (2027)** | **South Africa, Zimbabwe & Namibia** |
+| **ICC Men's Cricket World Cup (ODI)** | **15th (2031)** | **India & Bangladesh** |
+| **ICC Men's T20 World Cup** | **11th (2028)** | **Australia & New Zealand** |
+| **ICC Men's T20 World Cup** | **12th (2030)** | **England, Wales, Ireland & Scotland** |
+| **ICC Champions Trophy** | **2029** | **India** |
+| **FIFA World Cup (Men's)** | **23rd (2026)** | **USA, Canada & Mexico** |
+| **FIFA World Cup (Men's)** | **24th (2030)** | **Morocco, Portugal & Spain** (Centenary matches in Uruguay, Argentina, Paraguay) |
+| **FIFA World Cup (Men's)** | **25th (2034)** | **Saudi Arabia** |
+| **FIFA Women's World Cup** | **10th (2027)** | **Brazil** |
+| **Summer Olympic Games** | **34th (2028)** | **Los Angeles (USA)** |
+| **Summer Olympic Games** | **35th (2032)** | **Brisbane (Australia)** |
+| **Summer Paralympic Games** | **18th (2028)** | **Los Angeles (USA)** |
+| **Summer Paralympic Games** | **19th (2032)** | **Brisbane (Australia)** |
+| **Asian Games** | **20th (2026)** | **Aichi & Nagoya (Japan)** |
+| **Asian Games** | **21st (2030)** | **Doha (Qatar)** |
+| **Asian Games** | **22nd (2034)** | **Riyadh (Saudi Arabia)** |
+| **Asian Winter Games** | **2029** | **Almaty (Kazakhstan)** |
+| **Commonwealth Games** | **23rd (2026)** | **Glasgow (Scotland, UK)** |
+| **Commonwealth Games** | **24th (2030)** | **Ahmedabad, Gujarat (India bid/pipeline)** |
+| **FIH Hockey World Cup (Men & Women)** | **2026** | **Wavre (Belgium) & Amstelveen (Netherlands)** |
+| **BWF World Badminton Championships** | **2026** | **New Delhi (India)** |
+| **FIDE Chess Olympiad** | **46th (2026)** | **Tashkent (Uzbekistan)** |
+| **FIDE Chess Olympiad** | **47th (2028)** | **Abu Dhabi (UAE)** |
+| **National Games of India** | **39th (2027)** | **Meghalaya** |
+
+---
+
+### Prominent International & National Marathons (2025–2026)
+
+| Marathon / Road Race | Date / Edition | Men's Winner | Women's Winner | Key Record / Landmark |
+| :--- | :--- | :--- | :--- | :--- |
+| **London Marathon 2026** | April 2026 | **Sebastian Sawe** (Kenya) | **Tigst Assefa** (Ethiopia) | Sebastian Sawe clocked **1:59:30** (historic sub-2 official world record). |
+| **Lisbon Half Marathon 2026** | 2026 | **Jacob Kiplimo** (Uganda) | **Tsigie Gebreselama** (Ethiopia) | Jacob Kiplimo set a new World Record of **57:20**. |
+| **Boston Marathon 2026** | April 2026 | **John Korir** (Kenya) | **Sharon Lokedi** (Kenya) | Kenyan sweep of prestigious World Marathon Major. |
+| **Tokyo Marathon 2026** | March 2026 | **Tadese Takele** (Ethiopia) | **Brigid Kosgei** (Kenya) | Fast flat major course in East Asia. |
+| **Barcelona Marathon 2026** | March 2026 | Tadu Abate (Ethiopia) | **Fotyen Tesfay** (Ethiopia) | Fotyen Tesfay ran **2:10:53** (2nd fastest women's marathon in history). |
+| **Mumbai Marathon 2026** | Jan 2026 | **Tadu Abate** (Ethiopia) | **Yeshi Chekole** (Ethiopia) | Elite Gold Label road race in India. |
+| **New Delhi Marathon 2026** | Feb 2026 | **Kartik Karera** (India) | **Nirmaben Thakor** (India) | National marathon championship. |
+| **40th Indira Marathon (Prayagraj, UP)** | 19 Nov 2025 | **Pradeep Singh Chouhan** (Army) | **Renu Kumari** (CISF) | Annual historic prize-money marathon run in Prayagraj, Uttar Pradesh. |
+
+---
+
 ## Practice Zone — UPPCS Format
 
 > **20 questions** for this sheet only — drill after you revise the months above.

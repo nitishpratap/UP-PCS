@@ -767,6 +767,41 @@ The **16th meeting of the Conference of the Parties to the Convention on Biologi
 
 ---
 
+## Prominent Environmental Milestones, Sanctuaries & Important Days (Ghatna Chakra Eye Drishti 2026)
+
+### Protected Areas & Conservation Hubs
+- **Omkareshwar Sanctuary (Madhya Pradesh)**: On 1 November 2025 (MP's 70th foundation day), Chief Minister Dr. Mohan Yadav announced the creation of Omkareshwar Wildlife Sanctuary across **Khandwa and Dewas districts** as Madhya Pradesh's **27th wildlife sanctuary**.
+- **Nauradehi Sanctuary as 3rd Cheetah Habitat**: On 30 October 2025, MP Government notified **Nauradehi Wildlife Sanctuary** as the **3rd cheetah reintroduction habitat** in the state (following Kuno National Park and Gandhi Sagar Wildlife Sanctuary).
+- **Goa Releases State Bird Atlas**: On 6 February 2026 at the 9th Bird Festival, Goa officially unveiled its comprehensive **State Bird Atlas**, becoming the **second state in India** after Kerala to document baseline avian diversity systematically.
+- **Vantara Wildlife University (Jamnagar, Gujarat)**: In April 2026, Anant Ambani announced the establishment of **Vantara Wildlife University** in Jamnagar — the **world's first integrated university** dedicated to wildlife conservation, veterinary research, and animal welfare.
+- **Cold Desert Biosphere Reserve (Himachal Pradesh)**: Formally inducted into UNESCO's **World Network of Biosphere Reserves (WNBR)** on 27 September 2025.
+- **UNEA-7 (7th UN Environment Assembly)**: Convened at UNEP Headquarters in **Nairobi, Kenya** (8–12 December 2025) themed *"Advancing Sustainable Solutions for a resilient planet"*.
+
+### High-Yield Exam Days & Official Themes (2025–2026)
+
+| Date | Observance | Official Theme / Slogan | Core Significance |
+| :--- | :--- | :--- | :--- |
+| **21 June 2026** | **International Yoga Day** | *"Yoga for HealthAgeing"* | Promotes active ageing and holistic physical-mental well-being. |
+| **14 June 2026** | **World Blood Donor Day** | *"One Drop of Humanity. Give blood. Save Lives."* | WHO awareness for voluntary non-remunerated blood donation. |
+| **31 May 2026** | **World No Tobacco Day** | *"Unmask the appeal"* | Exposes deceptive marketing tactics targeting youth. |
+| **9 May 2026** | **World Migratory Bird Day** | *"Every Bird Counts — Your Observations Matter!"* | Emphasizes citizen science and flyway conservation. |
+| **8 May 2026** | **World Red Cross & Red Crescent Day** | *"मानवता में एकता (United in Humanity)"* | Henry Dunant birth anniversary; humanitarian neutral service. |
+| **3 May 2026** | **World Press Freedom Day** | *"Shaping a Future at Peace: Promoting Press Freedom for Human Rights, Development and Security"* | Marks the 1991 Windhoek Declaration. |
+| **26 April 2026** | **World Intellectual Property Day** | *"IP and Sports: Ready, Set, Innovate"* | WIPO focus on technological innovation and sports equipment/media. |
+| **23 April 2026** | **World Book & Copyright Day** | World Book Capital 2026: **Rabat (Morocco)** | UNESCO designated Rabat as the 2026 World Book Capital. |
+| **21 April 2026** | **National Civil Services Day** | *"Viksit Bharat: Antim Chhor tak Nagrik-Kendrit Shasan aur Vikas"* | Commemorates Sardar Patel's address to civil servants ("Steel Frame of India"). |
+| **7 April 2026** | **World Health Day** | *"Together for health. Stand with Science"* | Commemorates the founding of the World Health Organization (1948). |
+| **24 March 2026** | **World TB Day** | *"Yes! We can end TB: Led by countries, powered by people"* | Commemorates Dr. Robert Koch's discovery of *Mycobacterium tuberculosis* (1882). |
+| **23 March 2026** | **World Meteorological Day** | *"Observing today, protecting tomorrow"* | Marks the convention establishing the World Meteorological Organization (WMO, 1950). |
+| **22 March 2026** | **World Water Day** | *"Water and Gender"* | Focuses on disproportionate water-fetching burden borne by women. |
+| **21 March 2026** | **International Day of Forests** | *"Forests and economies"* | FAO campaign on sustainable forestry and green livelihoods. |
+| **3 March 2026** | **World Wildlife Day** | *"Medicinal and Aromatic Plants: Conservation of Health, Heritage and Livelihoods"* | Marks the adoption of CITES in 1973. |
+| **28 February 2026** | **National Science Day** | *"Women in Science: Catalyzing Viksit Bharat"* | Commemorates Sir C.V. Raman's discovery of the Raman Effect (28 Feb 1928). |
+| **21 February 2026** | **International Mother Language Day** | *"Youth voices on multilingual education"* | Promotes linguistic and cultural diversity and mother-tongue instruction. |
+| **2 February 2026** | **World Wetlands Day** | *"Wetlands and traditional knowledge: Celebrating cultural heritage"* | Marks the signing of the Ramsar Convention in Ramsar, Iran (1971). |
+
+---
+
 ## Practice Zone — UPPCS Format
 
 > **20 questions** for this sheet only — drill after you revise the months above.

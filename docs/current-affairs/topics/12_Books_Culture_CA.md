@@ -198,6 +198,62 @@ On **3 October 2026**, the Union Cabinet approved the granting of **Classical La
 
 ---
 
+## Prominent Books & Authors (Ghatna Chakra Eye Drishti 2026)
+
+> **UPPCS Exam Pattern:** Direct match-the-following and single-liner questions on recently published memoirs, political treatises, biographies, and bestselling non-fiction are standard prelims features.
+
+| Book Title | Author(s) | Subject / Core Theme |
+| :--- | :--- | :--- |
+| ***Apnapan: Narendra Modi Sang Mere Anubhav*** | **Shivraj Singh Chouhan** | Reflections and administrative experiences working alongside PM Narendra Modi. |
+| ***The Sage Who Reimagined Hinduism: The Life, Lessons and Legacy of Sree Narayana Guru*** | **Dr. Shashi Tharoor** | Biography and socio-philosophical reform legacy of Kerala's iconic reformer Sree Narayana Guru. |
+| ***Operation Sindoor: The Untold Story of India's Deep Strikes inside Pakistan*** | **Lt. Gen. KJS 'Tiny' Dhillon** | Strategic military memoir detailing counter-terror cross-border operations and Balakot aftermath. |
+| ***Ready, Relevant and Resurgent II: Shaping a Future-Ready Force*** | **General Anil Chauhan** (Chief of Defence Staff) | Strategic doctrine on jointness, theatre commands, and technological military transformation. |
+| ***Why the Constitution Matters: Selected Speeches*** | **Justice D.Y. Chandrachud** (former CJI) | Compendium of constitutional landmark addresses, transformative constitutionalism, and civil liberties. |
+| ***Beyond the Courtroom: Reflections on Law, Constitution and Nationhood*** | **Fali S. Nariman** | Final legal memoirs and jurisprudence essays of the late constitutional jurist. |
+| ***The Chola Tigers: Avengers of Somnath*** | **Amish** | Historical fiction chronicling Chola naval expeditions and imperial geopolitics. |
+| ***M.S. Swaminathan: The Man Who Fed India*** | **Priyambada Jayakumar** | Biography of Bharat Ratna Prof. M.S. Swaminathan and the Green Revolution. |
+| ***The Undying Light: A Personal History of Independent India*** | **Gopalkrishna Gandhi** | Historical reflections by former diplomat and Mahatma Gandhi's grandson. |
+| ***The Rise of the Hitman: The Rohit Sharma Story*** | **R. Kaushik** | Biography of Indian cricket captain Rohit Sharma and India's ICC T20 World Cup triumph. |
+| ***Tested: Big Decisions, Small Decisions, the Remarkable Power of Resilience*** | **Pat Cummins** | Leadership and sporting memoir of the Australian cricket captain. |
+| ***Mother Mary Comes to Me*** | **Arundhati Roy** | Memoir and essays exploring social justice and contemporary democratic currents. |
+| ***Janata ki Kahani — Meri Aatmakatha*** | **Bandaru Dattatreya** | Political autobiography of the veteran statesman and Haryana Governor. |
+| ***Source Code: My Beginnings*** | **Bill Gates** | Early childhood and foundational memoir of Microsoft founder Bill Gates. |
+| ***The Burning Earth: An Environmental History of the Last 500 Years*** | **Sunil Amrith** | Global environmental history tracing colonialism, resource extraction, and climate change. |
+| ***Doing the Right Thing: Learnings from Ratan Tata*** | **Harish Bhat** | Corporate ethics, leadership principles, and personal anecdotes of Ratan Tata. |
+| ***Tides of Time: Bharat's History through Murals in Parliament*** | **Sudha Murty** | Art historical narrative explaining cultural and civilizational murals in the New Parliament. |
+| ***Atal Bihari Vajpayee: The Eternal Statesman*** | **Vijay Goel** | Biographical tributes and political trajectory of former PM Atal Bihari Vajpayee. |
+| ***Karuna: The Power of Compassion*** | **Kailash Satyarthi** | Philosophical treatise by the Nobel Peace Laureate on moral courage and child rights. |
+| ***Crimson Spring*** | **Navtej Sarna** | Historical novel exploring the aftermath of the 1919 Jallianwala Bagh massacre. |
+| ***Jeete Ji Allahabad*** | **Mamta Kalia** | Literary and cultural reminiscences of Allahabad's intellectual Hindi ethos. |
+| ***The Library Man of India: The Story of P.N. Panicker*** | **P.P. Satyan** | Biography of P.N. Panicker, father of the Library and Literacy Movement in Kerala. |
+| ***Kanshiram: Ek Sarthak Jeevan*** | **Suhel Waheed** | Political biography analyzing Kanshi Ram's grassroots Dalit empowerment movement. |
+| ***Dastan-e-Sonia*** | **Rasheed Kidwai** | Political profile of Congress Parliamentary Party Chairperson Sonia Gandhi. |
+| ***Mastering the Data Paradox: Key to Winning in the AI Age*** | **Nitin Seth** | Tech management guide on leveraging big data and generative AI enterprise frameworks. |
+| ***Smarter than the Storm: Championing the AI-Climate Nexus for a Truly Sustainable Future*** | **Amitabh Kant & Siddharth Sinha** | G20 Sherpa's policy framework on deploying AI for global climate adaptation. |
+| ***Civil-Military Fusion as a Metric of National Power and Comprehensive Security*** | **Lt. Gen. Raj Shukla** | Doctrine examining dual-use technological depth and military-industrial synergy. |
+| ***Living the Vivekananda Way: Practical Spirituality for Modern India*** | **Ananya Awasthi & Nikhil Yadav** | Contemporary practical interpretation of Swami Vivekananda's nationalist ideals. |
+| ***Io Sono Giorgia: Le mie radici, le mie idee (I am Giorgia)*** | **Giorgia Meloni** | Political memoir and ideological roots of the Prime Minister of Italy. |
+| ***2024: The Election that Surprised India*** | **Rajdeep Sardesai** | Journalistic analysis of the 18th Lok Sabha election dynamics and coalition return. |
+| ***Mango Millionaire: Smart Money Management for a Sweeter Life*** | **Radhika Gupta & Niranjan Awasthi** | Personal finance and wealth compounding principles by Edelweiss AMC CEO. |
+| ***The Book of Killings: The Mahabharata Trilogy*** | **Amit Majmudar** | Modern literary reimagination of the climactic kurukshetra battlefield events. |
+| ***Indira Gandhi and the Years That Transformed India*** | **Srinath Raghavan** | Geopolitical and diplomatic history of Indira Gandhi's tenure and the 1971 war. |
+| ***Ramanujan: Journey of a Great Mathematician*** | **Arun Singhal & Devendra Kumar Sharma** | Life, mathematical mock theta functions, and legacy of Srinivasa Ramanujan. |
+| ***Naukar ki Kameez*** | **Vinod Kumar Shukla** | Celebrated Hindi literary classic by Jnanpith and PEN/Nabokov Award laureate. |
+| ***Multi-Talented Hanuman*** | **Pt. Shri Dhirendra Krishna Shastri** | Spiritual discourse on devotion and service by Bageshwar Dham Peethadhish. |
+
+---
+
+## Landmark Cultural Festivals & Heritage Milestones (2025–2026)
+
+- **Sarhul Mahotsav (March 2026, Jharkhand)**: Indigenous tribal festival worshipping Mother Earth and Sal trees (*Shorea robusta*), heralding the new agricultural cycle.
+- **53rd New Delhi World Book Fair (10–18 Jan 2026, Bharat Mandapam)**: Organized by National Book Trust (NBT); Theme: *"Indian Military History: Valour & Wisdom @ 75"*; Guest of Honour: **Qatar**; Focus Country: **Spain**.
+- **10th International Gita Mahotsav (15 Nov – 5 Dec 2025, Kurukshetra, Haryana)**: Partner State: **Madhya Pradesh**; global celebrations promoting universal ethics of the Bhagavad Gita.
+- **Samrat Samprati Museum (31 March 2026, Gandhinagar, Gujarat)**: PM Modi inaugurated the grand museum dedicated to Jain ruler Emperor Samprati (grandson of Ashoka) at Koba Tirth on Bhagwan Mahavir Jayanti.
+- **Raja Ravi Varma Painting Auction Record (1 April 2026)**: Iconic masterpiece *"Yashoda and Krishna"* sold at Saffronart Live Auction for **₹1.67 billion ($17.9 million / £13.6 million)**, shattering all previous auction records for the pioneer of modern Indian art.
+- **India's 1st Yoga and Ayurveda Cluster Centre**: Patanjali University formally designated under the Ministry of Culture's **Gyan Bharat Mission** (December 2025).
+
+---
+
 ## Practice Zone — UPPCS Format
 
 > **20 questions** for this sheet only — drill after you revise the months above.

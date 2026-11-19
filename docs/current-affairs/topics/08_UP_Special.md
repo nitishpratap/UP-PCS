@@ -36,6 +36,10 @@
 | **Regional Meteorological Centre (RMC)** | **Lucknow** | Inaugurated on **8 June 2026** by Union MoS Dr. Jitendra Singh & CM Yogi Adityanath to upgrade radar, agromet, and extreme weather forecasting. |
 | **UP State Transformation Commission (UP-STC)** | **Statewide / Lucknow** | Former Chief Secretary **Manoj Kumar Singh** appointed as the Chief Executive Officer (**CEO**) on **17 November 2025**. |
 | **Political Leader Obituary** | **Kanpur** | **Shriprakash Jaiswal** passed away on **28 November 2025**; former Union Minister for Coal (MoS Home) and 3-term Lok Sabha MP from Kanpur. |
+| **National Council for Public Works (NCPW)** | **Ghaziabad** | Inaugural meeting held on **26 May 2026**; national headquarters established at the **National CPWD Academy, Ghaziabad**. |
+| **39th Surajkund International Crafts Mela 2026** | **Faridabad (UP as Theme State)** | Held **31 Jan – 15 Feb 2026**; **Uttar Pradesh** and **Meghalaya** served as joint **Theme States**; Partner Country: **Egypt**; Theme: *"Local to Global – Self-reliant India's Identity"*. |
+| **UP's 1st Privately Managed Railway Station** | **Gomti Nagar (Lucknow)** | **Gomti Nagar railway station** became Uttar Pradesh's **first privately managed railway station** with modernized world-class airport-standard concourses. |
+| **44th India International Trade Fair (IITF) 2025** | **New Delhi / UP Pavilion** | **Uttar Pradesh** won the **Bronze Medal** in the **Partner State** category (Gold: Rajasthan, Silver: Bihar). |
 | **Sambhav Campaign 6.0 (संभव अभियान 6.0)** | **All 75 Districts of UP** | Flagship nutrition drive (July–Sept 2026); Core theme: *"गर्भावस्था से बाल्यावस्था तक पोषण सुरक्षा"* (Nutritional Security from Pregnancy to Childhood). |
 
 ### Sambhav Campaign 6.0 (संभव अभियान 6.0) | July–September 2026 | All 75 Districts

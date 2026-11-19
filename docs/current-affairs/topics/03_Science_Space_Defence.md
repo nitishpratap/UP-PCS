@@ -967,6 +967,35 @@ The Indian Navy hosted the **Exercise Malabar 2026**, bringing together all four
 
 ---
 
+### High-Yield Defence, Space & Technology Milestones (Ghatna Chakra Eye Drishti 2026)
+
+#### Major Capital Defence Procurements & Contracts
+- **CQB Carbines & Submarine Torpedoes Procurement**: On 30 December 2025, the Ministry of Defence signed two major capital acquisition contracts totalling **₹4,666 crore**:
+  1. Over **4.25 lakh Close Quarter Battle (CQB) Carbines** (₹2,770 crore) awarded to **Bharat Forge Limited** and **PLR Systems Private Limited**.
+  2. Integration of **48 Heavyweight Torpedoes** (₹1,896 crore) for Indian submarines awarded to Italy's **WASS Submarine Systems S.r.l.**
+- **Mobile Electronic Warfare Systems**: On 5 May 2026, MoD concluded a **₹1,476 crore** contract with **Bharat Electronics Limited (BEL), Hyderabad** for five ground-based mobile Electronic Warfare (EW) systems for the Indian Army.
+- **Mountain Radars for IAF**: On 31 March 2026, MoD signed a **₹1,950 crore** contract with **BEL** for Mountain Radars and dedicated operational infrastructure for the Indian Air Force.
+- **MICA Missiles Localized MRO**: The Indian Air Force signed an agreement with European missile manufacturer **MBDA** (6 May 2026) establishing indigenous capability for the maintenance, repair, overhaul (MRO), and mid-life extension of MICA air-to-air missiles.
+
+#### Indigenous Naval Vessels & Maritime Infrastructure
+- **Yard 3039 ('Sanghamitra') Launched**: On **20 May 2026**, Garden Reach Shipbuilders & Engineers (**GRSE, Kolkata**) launched the Next-Generation Offshore Patrol Vessel (NGOPV) Yard 3039, named *'Sanghamitra'* after Emperor Ashoka's daughter.
+- **India's First Private Marine Gas Turbine Facility**: Bharat Forge Limited signed an MoU with the Government of Andhra Pradesh (19 May 2026) to establish India's first private sector marine gas turbine repair, overhaul, and indigenous testing facility at **Visakhapatnam**.
+- **Specialized Naval Auxiliaries**: Indian Navy contracted M/s Shoft Shipyard Pvt Ltd (MSME shipyard, Thane) for $4 \times 500\text{ T}$ Self-Propelled Fuel Barges and $3 \times 200\text{ T}$ Bottom-Opening Non-Propelled Barges.
+- **Fast Patrol Vessel 'ICGS Atal'**: Fast Patrol Vessel (FPV) Yard 1275 *'ICGS Atal'* launched by Goa Shipyard Limited (**GSL**) at Vasco da Gama on 29 July 2025.
+
+#### Space, Aviation & Frontier Science
+- **India's First Space-Tech Unicorn — Skyroot Aerospace**: On **7 May 2026**, Hyderabad-based **Skyroot Aerospace** crossed the $1 billion valuation mark, becoming India's first space-technology unicorn.
+- **India's 1st SkyCast Aviation System**: Dedicated on **29 May 2026** by Union Minister Dr. Jitendra Singh at IGI Airport, New Delhi under **Mission Mausam** — providing real-time, unified aviation meteorological observations to pilots and air traffic controllers.
+- **Gujarat's First Sounding Rocket**: Successfully launched on **14 March 2026** by Ahmedabad startup **Omspace Rocket and Exploration Pvt Ltd** from near Bavaliari, Dholera (reached 3 km altitude).
+- **Sovereign AI Compute Architecture**: In April 2026, **BharatGen Technology Foundation**, **L&T Semiconductor Technologies**, and **L&T-Vyoma** signed a landmark pact to design and deploy India's first sovereign, self-reliant AI compute platform.
+- **FC-BARC B1401 Certified Reference Material**: Department of Atomic Energy (**DAE**) released India's first indigenous Certified Reference Material (CRM) for the exploration, extraction, and process control of rare earth elements (4th CRM of its kind globally).
+- **DMRC's 1st Hydrogen Shuttle Bus**: Flagged off by Delhi Metro Rail Corporation on **15 May 2026** in the Central Vista corridor, New Delhi.
+- **Chandigarh University 'IndiaAI Data Lab'**: Chandigarh University became India's first private university to establish a dedicated IndiaAI Data Lab in collaboration with **Intel India** (2 June 2026).
+- **Da Vinci Surgical Robotic Suite**: Commissioned at AIIMS New Delhi (first central government hospital in India to establish this advanced robotic training and surgical telemedicine facility).
+- **Regional Passport Office Bhopal**: Became India's first passport office to introduce dedicated Braille script application procedures and sign-language helpdesks (7 April 2026).
+
+---
+
 ## Practice Zone — UPPCS Format
 
 > **20 questions** for this sheet only — drill after you revise the months above.

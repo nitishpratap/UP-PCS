@@ -889,6 +889,23 @@ Do not park the 18th Summit in **Rio** or **Kazan**. Those are older venues. Sep
 - **Fiji & Senegal Eliminate Trachoma:** The WHO validated **Fiji** (October 2025) and **Senegal** (July 2025) as having eliminated **Trachoma** (infectious blindness caused by *Chlamydia trachomatis*) as a public health problem.
 - **Seattle Unveils Swami Vivekananda Bronze Statue:** On **11 April 2026**, Seattle became the **first city municipal corporation in the United States** to install an official life-size bronze statue of **Swami Vivekananda** in Westlake Square Park (sculpted by Naresh Kumar Kumawat).
 - **Flying Wedge Defence Sets Up Portugal Plant ('Operation 777'):** On **14 May 2026**, Bengaluru-based Flying Wedge Defence and Aerospace inaugurated its first overseas production unit in Portugal under **'Operation 777'** to manufacture India's premier AI-powered autonomous combat aircraft **'Kaal Bhairav'**.
+- **India–US Critical Minerals & Rare Earths Framework (26 May 2026):** External Affairs Minister Dr. S. Jaishankar and US Secretary of State **Marco Rubio** signed a comprehensive framework agreement in New Delhi securing bilateral supply chains, mining, and joint processing for critical minerals and rare earths.
+- **India–Ethiopia WTO Accession Protocol (22 May 2026):** India and Ethiopia finalized a bilateral market access agreement in Geneva facilitating Ethiopia's formal accession to the World Trade Organization (WTO).
+- **India–Vietnam Defence Technology & AI MoU (19 May 2026):** Signed during Defence Minister Rajnath Singh's visit to Hanoi between Military College of Telecommunications Engineering (India) and Telecommunications University (Vietnam); India established an AI Laboratory at Nha Trang.
+- **India–GCC FTA Terms of Reference (5 February 2026):** India and the 6 member states of the Gulf Cooperation Council (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE) signed formal Terms of Reference (ToR) to resume Free Trade Agreement negotiations.
+- **India–Nepal Transit Treaty Protocol Amendment (13 Nov 2025):** Commerce Minister Piyush Goyal and Nepal's Minister Anil Kumar Sinha exchanged Letters of Exchange (LoE) amending the transit treaty protocol to streamline multimodal cargo transit.
+- **India Re-Elected to IMO Council (Category 'B') (28 Nov 2025):** At the 34th Assembly of the International Maritime Organization in London, India was re-elected to the IMO Council under Category 'B' (10 nations with largest interest in international seaborne trade) for the 2026–27 biennium.
+- **UNESCO COP-10 Anti-Doping Bureau Election (Oct 2025):** India was re-elected as Vice-Chairperson of the Bureau of the 10th Conference of Parties (COP-10) to the International Convention against Doping in Sport representing Asia-Pacific (Group IV) for 2025–27 (Azerbaijan elected Chair).
+- **25th World Sustainable Development Summit (WSDS 2026):** Organized by The Energy and Resources Institute (TERI) in New Delhi (25–27 Feb 2026) themed *"Transformations: Vision, Voices and Values for Sustainable Development"*.
+- **39th African Union (AU) Summit (14–15 Feb 2026):** Held in Addis Ababa, Ethiopia, focusing on *"Ensuring Safe Water and Sustainable Sanitation Systems to Achieve Agenda 2063 Goals"*.
+- **World Border Security Congress 2026 (14–16 April 2026):** Convened in Vienna, Austria, focusing on maritime and frontier surveillance technologies.
+- **SCO Defence Ministers Meeting (28 April 2026):** Held in Bishkek, Kyrgyzstan; Indian delegation led by Defence Minister Rajnath Singh.
+- **Mobile World Congress (MWC 2026):** Held in Barcelona, Spain (2–5 March 2026) themed *"The IQ Era"*.
+- **64th Session of UN Commission for Social Development (CSocD64):** Held at UN HQ, New York (2–10 Feb 2026) themed *"Advancing Social Development and Social Justice through Coordinated, Equitable, and Inclusive Policies"*.
+- **27th ICOM General Conference (11–17 Nov 2025):** International Council of Museums held its 27th conference in Dubai, UAE (first time in West Asia), themed *"The Future of Museums in Rapidly Changing Communities"*.
+- **3rd International Ayurveda Congress (14–15 Nov 2025):** Organized by ICCR in São Paulo, Brazil, themed *"Diversity and Inclusion in Ayurveda: Care for every individual and all beings"*.
+- **World's 1st Commercial Upper 6GHz (U6GHz) Network:** Officially launched by UAE Telecommunications and Digital Government Regulatory Authority (TDRA) in April 2026.
+- **Frankfurt Airport & BLR Airport Strategic Cargo MoU (25 Feb 2026):** Strategic cargo corridor linking Kempegowda International Airport (Bengaluru) with Frankfurt Airport (first dedicated air freight bridge with an Indian cargo hub).
 
 ---
 
