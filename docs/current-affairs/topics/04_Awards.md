@@ -21,19 +21,14 @@
 
 ### 1. Nobel Prizes 2024 (Complete Board)
 
-| Category | Winner(s) | Country / Institution | Field / Official Citation | Key Exam Hook |
-| :--- | :--- | :--- | :--- | :--- |
-| **Physiology or Medicine** | **Victor Ambros** & **Gary Ruvkun** | USA (Univ of Massachusetts & Harvard Medical School) | *"For the discovery of microRNA and its role in post-transcriptional gene regulation"* | Discovered in the roundworm *C. elegans*; microRNAs are tiny non-coding RNA molecules vital for gene expression and multicellular development. |
-| **Physics** | **John J. Hopfield** & **Geoffrey E. Hinton** | USA (Princeton) / UK-Canada (Univ of Toronto) | *"For foundational discoveries and inventions that enable machine learning with artificial neural networks"* | Hopfield created an associative neural network (Hopfield network) that can save and reconstruct patterns; Hinton developed the Boltzmann machine using statistical physics tools, laying the foundation for modern AI and deep learning. |
-| **Chemistry** | **David Baker** (1/2) <br><br> **Demis Hassabis** & **John M. Jumper** (1/2) | USA (Univ of Washington) <br><br> UK (Google DeepMind) | **David Baker:** *"For computational protein design"* <br>**Hassabis & Jumper:** *"For protein structure prediction"* | Baker succeeded in creating entirely new kinds of proteins using Rosetta; Hassabis and Jumper developed the revolutionary AI model **AlphaFold2**, predicting the 3D structure of virtually all 200 million known proteins. |
-| **Literature** | **Han Kang** | South Korea | *"For her intense poetic prose that confronts historical traumas and exposes the fragility of human life"* | **First South Korean writer** and first Asian female author to win the Nobel Prize in Literature. Acclaimed works: *The Vegetarian* (International Booker Prize 2016), *Human Acts*, *We Do Not Part*. |
-| **Peace** | **Nihon Hidankyo** | Japan | *"For its efforts to achieve a world free of nuclear weapons and for demonstrating through witness testimony that nuclear weapons must never be used again"* | Grassroots movement of atomic bomb survivors (Hibakusha) from **Hiroshima and Nagasaki** founded in 1956; recognized for maintaining the nuclear taboo through powerful survivor testimonies. |
-| **Economic Sciences** *(Sveriges Riksbank)* | **Daron Acemoglu**, **Simon Johnson**, **James A. Robinson** | USA (MIT & University of Chicago) | *"For studies of how institutions are formed and affect prosperity"* | Demonstrated that societies with poor rule of law and extractive institutions fail to generate sustainable growth; popularized the concept of **inclusive vs. extractive institutions** (authors of *Why Nations Fail*). |
-
-!!! trap "UPPCS Nobel Traps"
-1. **Nobel Physics is NOT quantum computing:** The prize was awarded for **artificial neural networks / machine learning**, not quantum mechanics or cosmology.
-2. **Han Kang is from South Korea, not Japan or China:** She is the first South Korean writer to win the Literature prize.
-3. **Demis Hassabis and John Jumper shared Chemistry:** Demis Hassabis is CEO of Google DeepMind. Their achievement is **AlphaFold2 protein structure prediction**.
+| Category | Winner(s) | Country / Institution | Field / Key Contribution |
+|----------|-----------|-----------------------|--------------------------|
+| **Physiology or Medicine** | **Victor Ambros** & **Gary Ruvkun** | USA (Univ of Massachusetts & Harvard) | Discovery of **microRNA** and its role in post-transcriptional gene regulation. |
+| **Physics** | **John J. Hopfield** & **Geoffrey E. Hinton** | USA / UK-Canada (Princeton & Univ of Toronto) | Foundational discoveries and inventions that enable **machine learning with artificial neural networks** (Hopfield network & Boltzmann machine). |
+| **Chemistry** | **David Baker** (1/2) <br> **Demis Hassabis** & **John M. Jumper** (1/2) | USA (Univ of Washington) <br> UK (Google DeepMind) | Computational protein design (Baker) and **protein structure prediction via AlphaFold2** (Hassabis & Jumper). |
+| **Literature** | **Han Kang** | South Korea | For her intense poetic prose that confronts historical traumas and exposes the fragility of human life (Works: *The Vegetarian*, *Human Acts*). First South Korean author to win. |
+| **Peace** | **Nihon Hidankyo** | Japan | Grassroots movement of atomic bomb survivors from Hiroshima and Nagasaki (Hibakusha), for efforts to achieve a world free of nuclear weapons. |
+| **Economic Sciences** (Sveriges Riksbank) | **Daron Acemoglu**, **Simon Johnson**, **James A. Robinson** | USA (MIT & Univ of Chicago) | Studies of **how institutions are formed and affect prosperity** (Explaining why nations fail / inclusive vs extractive institutions). |
 
 ---
 
