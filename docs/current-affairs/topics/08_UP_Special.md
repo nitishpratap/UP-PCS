@@ -16,106 +16,6 @@
 
 ---
 
-## High-Yield UP Foundation Matrix (Late 2025)
-
-> **UPPCS Pattern Alert:** Late-year announcements frequently appear in the prelims paper. Memorise these district connections and milestones:
-
-| Event / Project | District / Location | Key Prelims Fact |
-| :--- | :--- | :--- |
-| **UNESCO Creative City of Gastronomy** | **Lucknow** | Conferred in **October 2025**; joins UNESCO Creative Cities Network (UCCN). |
-| **India's 1st Swastik-shaped 'Lotus Garden'** | **CSIR-NBRI, Lucknow** | Inaugurated **15 Sept 2025** by Dr. Jitendra Singh & CM Yogi Adityanath; Area: **930 sq. metres**. |
-| **Swachh Vayu Sarvekshan 2025** | **Agra, Jhansi, Moradabad** | **Agra:** Joint 3rd (>10L category, 196/200); **Jhansi & Moradabad:** Joint 2nd (3–10L category, 198.5/200). |
-| **Ayodhya Deepotsav 2025** | **Ayodhya (Saryu River)** | **9th edition** (19 Oct 2025); Guinness World Record of **26,17,215** oil lamps (diyas). |
-| **Indigenous Hydrogen Vessel** | **Varanasi** | Commercial operations of India's first fully indigenous hydrogen fuel cell passenger vessel began **11 Dec 2025**. |
-| **4th Kashi Tamil Sangamam** | **Varanasi** | Cultural integration initiative celebrated in Varanasi (late 2025). |
-| **Basmati & Organic Training Centre** | **Pilibhit** | India's first integrated Basmati & Organic Training Centre-cum-Demonstration Farm. |
-| **Air Quality Alert (CREA Report)** | **Ghaziabad** | Ranked as the **most polluted city in India** in November 2025. |
-| **Cultural Legend Obituary** | **Varanasi** | **Pt. Chhannulal Mishra** passed away (2 Oct 2025 at 89); Kirana & Benaras gharana; Padma Vibhushan (2020), Yash Bharti; PM Modi's Varanasi proposer in 2014. |
-| **Axiom Mission 4 (Ax-4) Pilot** | **Lucknow** | Group Captain **Shubhanshu Shukla** (born in **Lucknow**) served as Pilot of SpaceX Crew Dragon 'Grace' to the ISS; **1st Indian astronaut on the ISS**, 2nd Indian in orbit after Rakesh Sharma (1984). |
-| **Supercomputer 'Arunika' (Global Rank #251)** | **NCMRWF, Noida (Gautam Buddha Nagar)** | NCMRWF's high-performance weather forecasting supercomputer ranked **#251 globally** in the TOP 500 Supercomputers list (Nov 2025, 5.94 PFlop/s Rmax); 3rd fastest supercomputer in India. |
-| **Regional Meteorological Centre (RMC)** | **Lucknow** | Inaugurated on **8 June 2026** by Union MoS Dr. Jitendra Singh & CM Yogi Adityanath to upgrade radar, agromet, and extreme weather forecasting. |
-| **UP State Transformation Commission (UP-STC)** | **Statewide / Lucknow** | Former Chief Secretary **Manoj Kumar Singh** appointed as the Chief Executive Officer (**CEO**) on **17 November 2025**. |
-| **Political Leader Obituary** | **Kanpur** | **Shriprakash Jaiswal** passed away on **28 November 2025**; former Union Minister for Coal (MoS Home) and 3-term Lok Sabha MP from Kanpur. |
-| **National Council for Public Works (NCPW)** | **Ghaziabad** | Inaugural meeting held on **26 May 2026**; national headquarters established at the **National CPWD Academy, Ghaziabad**. |
-| **39th Surajkund International Crafts Mela 2026** | **Faridabad (UP as Theme State)** | Held **31 Jan – 15 Feb 2026**; **Uttar Pradesh** and **Meghalaya** served as joint **Theme States**; Partner Country: **Egypt**; Theme: *"Local to Global – Self-reliant India's Identity"*. |
-| **UP's 1st Privately Managed Railway Station** | **Gomti Nagar (Lucknow)** | **Gomti Nagar railway station** became Uttar Pradesh's **first privately managed railway station** with modernized world-class airport-standard concourses. |
-| **44th India International Trade Fair (IITF) 2025** | **New Delhi / UP Pavilion** | **Uttar Pradesh** won the **Bronze Medal** in the **Partner State** category (Gold: Rajasthan, Silver: Bihar). |
-| **Sambhav Campaign 6.0 (संभव अभियान 6.0)** | **All 75 Districts of UP** | Flagship nutrition drive (July–Sept 2026); Core theme: *"गर्भावस्था से बाल्यावस्था तक पोषण सुरक्षा"* (Nutritional Security from Pregnancy to Childhood). |
-
-### Sambhav Campaign 6.0 (संभव अभियान 6.0) | July–September 2026 | All 75 Districts
-
-**What happened**
-The Government of Uttar Pradesh launched the 6th edition of its flagship statewide nutrition campaign, **Sambhav Abhiyan 6.0**, across all 75 districts under the Department of Women & Child Development (ICDS) in convergence with the Health and Panchayati Raj departments and UNICEF.
-
-**Core facts & Prelims Traps**
-- **Core Theme:** *"गर्भावस्था से बाल्यावस्था तक पोषण सुरक्षा"* (**Nutritional Security from Pregnancy to Early Childhood**).
-- **Core Focus Area:** Adopts a 'Life-Cycle Approach' concentrating on the critical **First 1,000 Days** of child life (from conception up to 2 years of age).
-- **Key Interventions:**
-  - Identification and digital tracking of **SAM (Severely Acute Malnourished)** and **MAM (Moderately Acute Malnourished)** children on the state's **e-Kavach** digital portal.
-  - Dedicated home visits by Anganwadi workers and ANMs for counselling on complementary feeding, Take Home Ration (THR) recipes, and immunization.
-  - Convergence monitoring at district level via District Nutrition Committees headed by District Magistrates.
-
-### Jal Pakhwada in UP schools | 16–30 April 2026
-
-**What happened**
-Uttar Pradesh ran a **Jal Pakhwada** (water fortnight) in **all schools and educational institutions** under the **Jal Shakti Abhiyan: Catch the Rain** push.
-
-**Core facts**
-
-- Dates: **16 April to 30 April 2026**.
-- Aim: make water conservation a student-led mass movement (daily water pledge, clean drinking-water sources, competitions, rallies).
-- Schools report activities online; coordination with Jal Nigam, Panchayati Raj, Basic Education, and Health.
-
-!!! trap
-Do not pick Mission Amrit Sarovar, Atal Bhujal, or Namami Gange when the stem is the **April 2026 school water fortnight**. The name is **Jal Pakhwada**.
-
-### Nand Baba Milk Mission — scheme family
-
-**What it is**
-UP’s dairy push (about **₹1,000 crore** framing) to expand milk cooperatives and indigenous cattle units.
-
-**Schemes under the Mission (remember these three)**
-
-1. **Mukhyamantri Swadeshi Gau-Samvardhan Yojana**
-2. **Mukhyamantri Pragatisheel Pashupalak Protsahan Yojana**
-3. **Nandini Krishak Samriddhi Yojana** (plus Mini Nandini)
-
-!!! trap
-**Kamdhenu Dairy Yojana** is **not** listed as a current Nand Baba Mission component in the official scheme set. Older Kamdhenu beneficiaries are often **ineligible** for the new Nandini units.
-
-### Chuka Beach | Pilibhit Tiger Reserve
-
-**What happened / what it is**
-**Chuka Beach** is an eco-tourism riverside beach on the **Sharda / Sharda Sagar** side inside **Pilibhit Tiger Reserve** (not Dudhwa).
-
-**Core facts**
-
-- District: **Pilibhit**, Terai UP.
-- Stay options: Tharu / bamboo / tree huts; visit usually via reserve safari booking.
-- Trap: stems often park Chuka under **Dudhwa**. Correct reserve = **Pilibhit**.
-
-### MV Ganga Vilas | flagged off 13 January 2023 | Varanasi
-
-**What happened**
-PM Modi flagged off **MV Ganga Vilas**, billed as the world’s longest river cruise, from **Varanasi**.
-
-**Core facts**
-
-- Route memory: **Varanasi → Dibrugarh (Assam)** via Bangladesh; about **3,200 km** / **~51 days**; ~**27** river systems.
-- Vessel: three decks, **18** suites, capacity about **36** tourists; Make-in-India cruise.
-
-### Karikot village | Bahraich | ICRT Award 2025
-
-**What happened**
-**Karikot** (Bahraich, UP) received the **International Subcontinent Responsible Tourism (ICRT) Award 2025**.
-
-**Core facts**
-
-- Category to remember: **Climate Adaptation and Resilience** (not waste / local sourcing / peace-inclusion distractors).
-- District: **Bahraich**.
-
----
-
 ## January 2026
 
 ### Patna Bird Sanctuary, Etah — Ramsar site
@@ -505,51 +405,6 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
   - Property cards prepared in **68,377 villages**.
   - Total *Gharauni* property cards generated in UP: **1,04,86,961 (over 1.04 crore cards!)** — highest in India.
 
-#### Dharma Dhwaja Hoisting at Shri Ram Janmabhoomi Mandir (Ayodhya)
-- **Date**: **25 November 2025** (Dhwajarohan Utsav attended by PM Narendra Modi during the auspicious *Abhijit Muhurta*).
-- **Flag Specifications**: Saffron triangular flag, **10 feet high by 20 feet long**.
-- **Three Sacred Emblems**:
-  1. **Radiant Sun**: Symbol of Lord Ram's Suryavanshi lineage.
-  2. **Om**: Spiritual connection between humanity and divinity.
-  3. **Kovidara Tree**: Emblem of Ayodhya's ancient dynasty and flag tradition.
-
-#### Kashi Tamil Sangamam 4.0 (Varanasi — Dec 2025)
-- **Dates & Venue**: **2 to 15 December 2025** in **Varanasi** (valedictory on 30 Dec 2025 attended by VP C.P. Radhakrishnan).
-- **Central Theme**: **"Let Us Learn Tamil - Tamil Karkalam"** (focus on youth exchange and everyday spoken Tamil).
-- **Knowledge Anchors**: Ministry of Education with **IIT Madras** and **Banaras Hindu University (BHU)**.
-
-#### Swachh Vayu Sarvekshan 2025 — Full UP City Performance
-- **Category-1 (>10 Lakh Population)**:
-  - **Agra**: **Rank 3** in India (Score: 196) (joint 3rd with Surat).
-  - **Kanpur**: **Rank 5** (Score: 192.2).
-  - **Prayagraj**: Rank 7 (Score: 188).
-  - **Varanasi**: Rank 11 (Score: 184).
-  - **Ghaziabad**: Rank 12 (Score: 183).
-  - **Lucknow**: Rank 15 (Score: 179).
-- **Category-2 (3–10 Lakh Population)**:
-  - **Moradabad & Jhansi**: **Joint Rank 2** in India (Score: 198.5).
-  - **Gorakhpur & Firozabad**: Joint Rank 5 (Score: 195).
-  - **Bareilly**: Rank 7 (Score: 189.5).
-  - **Noida**: Rank 9 (Score: 184.2).
-- **Category-3 (<3 Lakh Population)**:
-  - **Anpara (Sonbhadra)**: Rank 5 (Score: 187.5).
-  - **Rae Bareli**: Rank 7 (Score: 186.5).
-
-#### Swachh Survekshan 2024–25 — UP Cities Complete Performance
-- **Cleanest Ganga City**: **Prayagraj** declared India's **Cleanest Ganga City**.
-- **Special Ministerial Recognition**: **Swachh Mahakumbh 2025** received a special ministerial recognition from MoHUA.
-- **Safaimitra Surakshit Shehar (Sanitation Worker Safe City)**:
-  - **Gorakhpur**: **Rank 3** in India.
-  - **Prayagraj**: **Rank 5** in India.
-- **Presidential Awardee (>10 Lakh Category)**:
-  - **Lucknow (Nagar Nigam)**: **Rank 3** in India (behind Ahmedabad and Bhopal).
-- **Super Swachh League (3–10 Lakh Category)**:
-  - **Noida**: **Rank 5** in India (ahead of Chandigarh, Mysuru, Ujjain, Gandhinagar).
-- **Top 20 Cities (>10 Lakh Population)**:
-  - **Lucknow**: 3rd | **Agra**: 10th | **Ghaziabad**: 11th | **Prayagraj**: 12th | **Kanpur**: 13th | **Varanasi**: 17th.
-- **Top 20 Cities (3–10 Lakh Population)**:
-  - **Gorakhpur**: 4th | **Moradabad**: 10th | **Mathura-Vrindavan**: 11th | **Firozabad**: 12th | **Saharanpur**: 16th | **Jhansi**: 17th | **Bareilly**: 20th.
-
 #### Lucknow Metro Rail Project Phase-1B (East-West Corridor)
 - **Cabinet Approval**: Approved by Union Cabinet on **12 August 2025**.
 - **Sanctioned Cost**: **₹5,801 crore**.
@@ -579,13 +434,6 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 - **Aspirational Agriculture Districts**: Out of 100 districts identified nationwide on **3 October 2025** across 29 States/UTs, **Uttar Pradesh has 12 districts — HIGHEST IN INDIA** (surpassing Maharashtra: 9, Madhya Pradesh: 8, Rajasthan: 8, and Bihar: 7).
 - **Core Focus**: Targeted saturation of irrigation, high-yield certified seeds, digital agriculture, post-harvest warehouses, and agro-processing in UP's agri-backward regions.
 
-#### Civil Registration System (CRS) 2023 — UP Vital Statistics (ORGI, Oct 2025)
-- **Birth Registration Level in UP**: **89.1%** (National average: 98.4%).
-- **Death Registration Level in UP**: **80.0%** (National average: 97.2%).
-- **Total Registered Births in UP**: Approximately **49.70 lakh births** (comprising 26,14,000 male and 23,56,000 female births).
-- **Total Registered Deaths in UP**: Approximately **12.30 lakh deaths**.
-- **Sex Ratio at Birth (SRB) in UP**: **902 females per 1,000 males** (among major states, one of the lowest alongside Jharkhand 899, Bihar 900, Telangana 906; National highest: Arunachal Pradesh 1,085).
-
 #### Sample Registration System (SRS) Bulletin 2024 — UP Specifics (ORGI, May 2026)
 - **Crude Birth Rate (CBR)**: **24.7 per 1,000 population** in UP (ranked **2nd highest in India** among major states, behind Bihar's 26.8; National average: 18.3).
 - **Infant Mortality Rate (IMR)**: **34 infant deaths per 1,000 live births** in UP (ranked **3rd highest in India** behind Chhattisgarh's 36 and Madhya Pradesh's 35; National average: 24).
@@ -596,13 +444,6 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 - **Wheat Production**: **Uttar Pradesh ranked #1 in India** with **358.77 lakh tonnes** (far ahead of Madhya Pradesh: 264.43L tonnes and Punjab: 170.79L tonnes).
 - **Sugarcane Production**: **Uttar Pradesh ranked #1 in India** with **2,296.99 lakh tonnes** (commanding a dominant lead over Maharashtra: 1,316.49L tonnes and Karnataka: 572.88L tonnes).
 
-#### Basic Animal Husbandry Statistics (BAHS) 2025 — UP Milk & Meat Leadership
-- **Source**: Department of Animal Husbandry and Dairying, MoFAHD (Released 26 November 2025 on National Milk Day).
-- **Milk Production**:
-  - **Uttar Pradesh ranked #1 in India** contributing **15.66%** of total national milk production (followed by Rajasthan: 14.82%, Madhya Pradesh: 9.12%, Gujarat: 7.78%, Maharashtra: 6.71%).
-- **Meat Production**:
-  - **Uttar Pradesh ranked #2 in India** contributing **12.20%** of total national meat output (closely following West Bengal at #1 with 12.46%; ahead of Maharashtra: 11.57% and Andhra Pradesh: 10.84%).
-
 #### States' Startup Ranking Framework 5.0 (SRF 5.0) — UP as 'Top Performer'
 - **Announced by**: DPIIT, Ministry of Commerce and Industry (evaluating 34 States/UTs).
 - **UP Category**: Category A (States with population > 1 crore).
@@ -611,12 +452,6 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 #### NITI Aayog Fiscal Health Index (FHI) 2026 — UP as 'Front-Runner' State
 - **Released on**: 11 March 2026 by NITI Aayog (assessing 5 pillars: Quality of Expenditure, Revenue Mobilisation, Fiscal Prudence, Debt Index, Debt Sustainability).
 - **UP Standing**: **Uttar Pradesh classified in the 'Front-Runners' category** among major states, sharing honors with Gujarat, Maharashtra, Chhattisgarh, Telangana, and Karnataka (Achievers: Odisha, Goa, Jharkhand).
-
-#### NITI Aayog Export Preparedness Index (EPI) 2024 — UP #1 Landlocked State
-- **Released on**: 14 January 2026 by NITI Aayog (4th edition, evaluated across 4 pillars: Policy, Infrastructure, Business Ecosystem, Export Performance).
-- **Overall Large States Rank**: **Rank #4 in India** (behind coastal heavyweights Maharashtra, Tamil Nadu, and Gujarat; ahead of Andhra Pradesh).
-- **Landlocked Champion**: **Uttar Pradesh ranked #1 among ALL LANDLOCKED STATES in India**!
-- **Core Drivers Praised**: **One District One Product (ODOP)** initiative, comprehensive logistics policy reforms, expressway and inland multimodal logistics hubs/dry ports, and dedicated exporter handholding cells.
 
 #### Union Budget 2026–27 — High-Speed Rail & Waterway Infrastructure for UP
 - **High-Speed Rail Corridors**: Among the 7 high-speed rail corridors announced nationally, two major corridors anchor in Uttar Pradesh:
@@ -873,10 +708,6 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 - **International Honor**: Designated by UNESCO on **31 October 2025** (World Cities Day) as a member of the UNESCO Creative Cities Network (UCCN) in the **Gastronomy** category for its Awadhi culinary heritage.
 - **National Context**: Lucknow is the **second city in India** to receive this gastronomic honor, following **Hyderabad (designated in 2019)**.
 
-#### India's First MWh-Scale Vanadium Redox Flow Battery (VRFB)
-- **Location & Commissioning**: Inaugurated on **11 November 2025** in **Greater Noida** by the Union Minister for Power and Housing & Urban Affairs.
-- **Capacity & Developer**: **3 MWh** commercial energy storage facility engineered by **NTPC NETRA** (National Energy Technology Research Alliance) for large-scale grid storage.
-
 #### India's First 'Solar on Track' System (Duhai, Ghaziabad)
 - **Installation**: Deployed by NCRTC in November 2025 at the Namo Bharat RRTS Depot in **Duhai, Ghaziabad** — first application of railway track-mounted solar panels on any metro or high-speed rail corridor in India.
 
@@ -939,9 +770,6 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 
 #### 700-kg Vikramaditya Vedic Clock Installed in Kashi Vishwanath
 - **Cultural Landmark**: A massive 700-kg Vedic clock calculating traditional *Panchang* and celestial time was installed at **Kashi Vishwanath Temple in Varanasi** in April 2026, gifted by Madhya Pradesh CM Mohan Yadav.
-
-#### India's First Indigenous Hydrogen-Powered Water Taxi (Varanasi)
-- **Green Maritime Transport**: Flagged off by Union Minister Sarbananda Sonowal on **11 December 2025 in Varanasi** on the Ganga River; powered by hydrogen fuel cell modules with zero tailpipe carbon emissions.
 
 #### 16th Hockey India Sub-Junior Men National Championship (Gold for UP)
 - **Sports Glory**: Held at **Rajgir Sports Complex (Bihar)** in 2026; **Uttar Pradesh won the Gold Medal** by defeating Madhya Pradesh **5–2** in the final (Silver: MP; Bronze: Punjab).

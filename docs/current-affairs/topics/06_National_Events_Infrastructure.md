@@ -14,35 +14,6 @@
 
 ---
 
-## High-Yield infrastructure / urban digital cards
-
-### Bharatmala constructed length leader | as on 31 October 2024
-
-**What happened**
-MoRTH reported Phase-I Bharatmala progress to Parliament / PIB: **26,425 km** awarded and **18,714 km** constructed.
-
-**Core facts**
-
-- Highest **constructed** length among states: **Rajasthan** (**2,241 km**).
-- Common distractors in stems: Uttar Pradesh and Maharashtra (also large, but not the top on that date).
-- Bharatmala = **highways**. Sagarmala = **port-led**. Do not swap.
-
-!!! trap
-“Largest NH length forever” ≠ this stem. The October **2024** Bharatmala **constructed** leader is **Rajasthan**.
-
-### National Urban Innovation Stack (NUIS) Digital Blueprint
-
-**What happened**
-**MoHUA** and the **National Institute of Urban Affairs (NIUA)** jointly developed the **NUIS Digital Blueprint** as a shared digital public good for urban governance.
-
-**Core facts**
-
-- Goal: interoperable, reusable digital building blocks for cities (APIs, registries, urban solutions).
-- NIUA’s **Centre for Digital Governance** anchors implementation.
-- Wrong options often say MeitY alone or NITI Aayog alone.
-
----
-
 ## January 2026
 
 ### 77th Republic Day | 26 January 2026 | Kartavya Path
@@ -435,14 +406,6 @@ A Bench of the High Court of Jammu and Kashmir and Ladakh was established for **
   - *National Highways Act, 1956*: Obstructing/damaging highways invites civil penalties of ₹10 lakh to ₹1 crore instead of imprisonment.
   - *Legal Metrology Act, 2009*: Establishes improvement notices for first-time non-compliance.
 
-### Indian Ports Act, 2025
-- **Enactment**: Replaces the colonial **Indian Ports Act, 1908**.
-- **Maritime State Development Council (MSDC)**: Conferred full statutory consultative status under the chairmanship of the Union Minister of Ports, Shipping and Waterways.
-- **State Maritime Boards (SMBs)**: Granted statutory recognition.
-- **Dispute Redressal**: Mandatory Dispute Resolution Committee (DRC) in each maritime state (appeals lie directly to the High Court; civil court jurisdiction barred).
-- **Environmental Safeguards**: Enforces Port Waste Reception and Handling Plans under MARPOL and Ballast Water Management Conventions.
-- **Mega Ports**: Empowers Central Government to notify designated high-capacity deep-water ports as "Mega Ports".
-
 ### Supreme Court Advisory Opinion on 16th Presidential Reference (Article 143)
 - **Constitutional Reference**: Special Reference 1 of 2025 referred 14 constitutional questions regarding Governors' power over State Bills under Articles 200, 201, 142, and 361.
 - **Bench**: 5-Judge Constitution Bench (mandatory under **Article 145(3)**).
@@ -450,11 +413,6 @@ A Bench of the High Court of Jammu and Kashmir and Ladakh was established for **
   - **Rejection of "Deemed Assent"**: Firmly rejected the April 2025 two-judge bench ruling (*State of Tamil Nadu v. Governor of Tamil Nadu*) that purported to invent "deemed assent" under Article 142. The SC held that judicially assuming or granting assent violates the separation of powers.
   - **No Rigid Timelines**: The Constitution intentionally avoids rigid deadlines for the Governor (Article 200) or President (Article 201); courts cannot fix artificial deadlines.
   - **No Pocket Veto**: Governors cannot indefinitely delay or sit on Bills without reason; prolonged and unexplained inaction is unconstitutional and subject to limited judicial review.
-
-### The Constitution (One Hundred and Thirtieth Amendment) Bill, 2025
-- **Introduction**: Introduced in Lok Sabha on 20 August 2025; referred to a Joint Parliamentary Committee (JPC).
-- **Substantive Rule**: Mandates the **automatic removal from office** of the Prime Minister, Chief Minister, or any Union/State Minister if they are **arrested and detained in custody for 30 consecutive days** in connection with offences punishable with imprisonment of 5 years or more.
-- **Constitutional Articles Amended**: **Article 75, Article 164, and Article 239AA**.
 
 ### Pennaiyar River Water Dispute (Article 262)
 - **Judicial Order**: On 2 February 2026, the Supreme Court directed the Union Government to notify and constitute an Inter-State Water Disputes Tribunal within one month.
@@ -469,14 +427,6 @@ A Bench of the High Court of Jammu and Kashmir and Ladakh was established for **
 ### Bihar Political Shift (April 2026)
 - **Resignation**: Nitish Kumar (who had taken oath for a record 10th term in November 2025) resigned as Chief Minister on 14 April 2026.
 - **Historic Oath**: On 15 April 2026, **Samrat Chaudhary** took oath as the **first Chief Minister of Bihar from the Bharatiya Janata Party (BJP)**.
-
-### National Sports Governance Act, 2025
-- **Enactment**: Passed August 2025 (assented 18 August 2025).
-- **Core Reforms**:
-  - Defines national sports bodies across 4 levels: National Olympic Committee, National Paralympic Committee, National Sports Federations, and Regional Sports Federations.
-  - **Gender Inclusion**: Mandates that the Executive Committee (maximum 15 members) must include **at least 4 women members**, 2 sportspersons of outstanding merit, and 2 elected athlete representatives.
-  - **Tenure & Age Restrictions**: Caps the age limit of office bearers at **70 years** (conditional exemption up to 75); maximum 3 terms with mandatory cooling-off periods.
-  - **National Sports Tribunal**: Establishes a specialized tribunal headed by a sitting/former Supreme Court judge or High Court Chief Justice for athlete dispute redressal.
 
 ### Election Commission of India: Special Intensive Revision (SIR) in Bihar
 - **Constitutional & Statutory Powers**: Ordered under **Article 324** and **Section 21(3) of the Representation of the People Act, 1950**.
@@ -519,81 +469,7 @@ A Bench of the High Court of Jammu and Kashmir and Ladakh was established for **
 - **Inauguration**: 25 October 2025 by CM Omar Abdullah at **Nehru Memorial Botanical Garden, Srinagar**.
 - **Scale & Purpose**: Spread over **100 kanals (12.5 hectares)** (cost: ₹1.86 crore); conceived to extend Kashmir's tourist season into autumn beyond the spring tulip bloom.
 
-### 9th India Mobile Congress (IMC) 2025
-- **Dates & Venue**: **8 to 11 October 2025** at **Yashobhoomi (IICC)**, Dwarka, New Delhi.
-- **Organisers**: Department of Telecommunications (DoT) and Cellular Operators Association of India (COAI).
-- **Theme**: ***"Innovate to Transform"***.
-
-### Green Mobility Initiative & Suzuki e-VITARA Launch
-- **Date & Place**: **26 August 2025** at **Hansalpur, Gujarat**, inaugurated by PM Narendra Modi.
-- **Milestone**: Flagged off Suzuki's first India-manufactured global strategic battery electric vehicle (BEV) named **'e-VITARA'** for export and domestic markets.
-
-### 150th Birth Anniversary of Bhagwan Birsa Munda
-- **Observance**: Celebrated on **15 November 2025** as **Janjatiya Gaurav Divas**.
-- **Janjatiya Gaurav Varsh (JJGV)**: Observed by the Ministry of Tribal Affairs from 15 November 2024 to 15 November 2025, culminating in a nationwide fortnight (*Janjatiya Gaurav Varsh Pakhwada*, 1–15 Nov 2025).
-
-### Central Opium Cultivation License Policy 2025–26
-- **Notification**: Notified for the crop year **1 October 2025 to 30 September 2026** regulating licensed poppy cultivation across notified tracts in Madhya Pradesh, Rajasthan, and Uttar Pradesh.
-
----
-
 ## Comprehensive National Affairs & Governance Landmarks (Ghatna Chakra Eye Drishti 2026 — Pages 17–54)
-
-### NIRF 2025 (National Institutional Ranking Framework — 10th Edition)
-- **Released By**: Ministry of Education (MoE), Government of India.
-- **Evaluation Parameters (5 Dimensions)**: 
-  1. Teaching, Learning & Resources (TLR)
-  2. Research and Professional Practice (RPC)
-  3. Graduation Outcomes (GO)
-  4. Outreach and Inclusivity (OI)
-  5. Perception (PR).
-- **Key Category Winners**:
-  - **Overall Category**: **IIT Madras** secured **Rank 1** for the 7th consecutive year; **IISc Bengaluru** ranked 2nd; **IIT Bombay** ranked 3rd.
-  - **University Category**: **IISc Bengaluru** secured **Rank 1**; JNU New Delhi ranked 2nd; Jamia Millia Islamia ranked 3rd.
-  - **Colleges Category**: **Hindu College, Delhi** secured **Rank 1**; Miranda House, Delhi ranked 2nd; St. Stephen's College, Delhi ranked 3rd.
-  - **Engineering Category**: **IIT Madras** ranked **Rank 1** for the 9th consecutive year; IIT Delhi ranked 2nd.
-  - **Management Category**: **IIM Ahmedabad** ranked **Rank 1**; IIM Bangalore ranked 2nd; IIM Kozhikode ranked 3rd.
-  - **Medical Category**: **AIIMS New Delhi** ranked **Rank 1** for the 7th consecutive year; PGIMER Chandigarh ranked 2nd; CMC Vellore ranked 3rd.
-  - **Law Category**: **National Law School of India University (NLSIU), Bengaluru** ranked **Rank 1**.
-  - **Pharmacy Category**: **Jamia Hamdard, New Delhi** ranked **Rank 1**.
-  - **Dental Category**: **Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai** ranked **Rank 1**.
-  - **Agriculture & Allied Sectors**: **Indian Agricultural Research Institute (IARI), New Delhi** ranked **Rank 1**.
-  - **Architecture & Planning**: **IIT Roorkee** ranked **Rank 1**.
-  - **Research Category**: **IISc Bengaluru** ranked **Rank 1**.
-  - **New Domain Categories Introduced**:
-    - **State Public Universities**: **Anna University, Chennai** (Rank 1); Jadavpur University, Kolkata (Rank 2).
-    - **Open Universities**: **Indira Gandhi National Open University (IGNOU), New Delhi** (Rank 1).
-    - **Skill Universities**: **Symbiosis Skills and Professional University, Pune** (Rank 1).
-
-### Swachh Vayu Survekshan 2025 (Clean Air City Rankings under NCAP)
-- **Nodal Agency**: Central Pollution Control Board (CPCB) under Ministry of Environment, Forest and Climate Change (MoEFCC).
-- **Framework**: Measures actions undertaken under the **National Clean Air Programme (NCAP)** across 131 targeted non-attainment cities to reduce PM10 and PM2.5 levels by 40% by 2026.
-- **Rankings by Population Category**:
-  - **Category 1 (Population > 10 Lakh)**:
-    - **1st Rank**: **Surat** (Gujarat)
-    - **2nd Rank**: **Jabalpur** (Madhya Pradesh)
-    - **3rd Rank**: **Agra (Uttar Pradesh)** — UP's highest-ranking million-plus city
-  - **Category 2 (Population 3 to 10 Lakh)**:
-    - **1st Rank**: **Firozabad (Uttar Pradesh)** — Clinched national first prize
-    - **2nd Rank**: **Amravati** (Maharashtra)
-    - **3rd Rank**: **Jhansi (Uttar Pradesh)** — Secured national third prize
-  - **Category 3 (Population < 3 Lakh)**:
-    - **1st Rank**: **Raebareli (Uttar Pradesh)** — Clinched national first prize
-    - **2nd Rank**: **Nalgonda** (Telangana)
-    - **3rd Rank**: **Baddi** (Himachal Pradesh)
-- **UP Special Impact**: Uttar Pradesh swept top honours with **Agra** (#3 in million-plus), **Firozabad** (#1 in 3–10 lakh), **Jhansi** (#3 in 3–10 lakh), and **Raebareli** (#1 in under-3 lakh).
-
-### Asian Elephant Population Status & Terai Elephant Reserve (2024–25)
-- **Joint Assessment**: Conducted by MoEFCC and the Wildlife Institute of India (WII) utilizing DNA profiling, camera trapping, and synchronous visual estimation.
-- **All-India Population Total**: Estimated at **~29,964 elephants**.
-- **State Rankings by Elephant Abundance**:
-  1. **Karnataka**: **6,395** elephants (Highest elephant population in India)
-  2. **Assam**: **5,719** elephants (Second highest)
-  3. **Kerala**: **3,054** elephants (Third highest)
-  4. **Tamil Nadu**: **2,961** elephants
-- **Uttar Pradesh Regional Context**:
-  - Uttar Pradesh notified the **Terai Elephant Reserve (TER)** in October 2022 as the **33rd Elephant Reserve in India** and the **2nd in Uttar Pradesh** (after Shivalik Elephant Reserve).
-  - TER encompasses **3,049 sq km** spanning Dudhwa Tiger Reserve and Pilibhit Tiger Reserve across Lakhimpur Kheri and Pilibhit districts.
 
 ### National Counter Terrorism Policy (NCTP 2025–26)
 - **Formulated By**: Ministry of Home Affairs (MHA), Government of India.
@@ -628,17 +504,6 @@ A Bench of the High Court of Jammu and Kashmir and Ladakh was established for **
   - Permitted to repatriate excess operational revenue across borders under Foreign Exchange Management Act (FEMA), 1999 guidelines.
   - Diplomas and degrees awarded on Indian campuses carry 100% mutual equivalence with the parent foreign university campus.
   - Landmark early entrants: **Deakin University** and **University of Wollongong** established campuses at **GIFT City, Gandhinagar (Gujarat)**.
-
-### CPCB National River Pollution & Groundwater Status Report (2023–24)
-- **Monitoring Scale**: Central Pollution Control Board monitored 2,110 aquatic monitoring stations across rivers, lakes, ponds, and groundwater reserves.
-- **Polluted River Stretches Identified**: **311 polluted stretches** identified across 279 rivers based on Biochemical Oxygen Demand (BOD exceeding 3 mg/L).
-- **BOD Priority Classification Matrix**:
-  - **Priority I (Extremely Polluted)**: BOD > 30 mg/L (46 river stretches nationally).
-  - **Priority II**: BOD 20–30 mg/L (16 river stretches).
-  - **Priority III**: BOD 10–20 mg/L (39 river stretches).
-  - **Priority IV**: BOD 6–10 mg/L (82 river stretches).
-  - **Priority V**: BOD 3–6 mg/L (128 river stretches).
-- **State Rankings**: Maharashtra recorded the highest number of polluted stretches (55), followed by Madhya Pradesh (19) and Bihar (18). In Uttar Pradesh, major Priority-I stretches persist on the **Hindon, Kali (East), and Yamuna** river segments.
 
 ### BSNL Pan-India Voice-over-Wi-Fi (VoWiFi) & Indigenous 4G/5G Stack
 - **Technology Launch**: Bharat Sanchar Nigam Limited (BSNL) activated **Voice over Wi-Fi (VoWiFi)** nationwide, enabling crystal-clear voice and video calling via broadband Wi-Fi in cellular dark spots.

@@ -52,18 +52,6 @@
   - **Equal Inheritance:** Grants equal property inheritance rights to sons and daughters, eliminating discrimination in ancestral estates.
   - **Mandatory Live-In Registration:** Couples residing in live-in relationships must register on the state portal within **1 month** of cohabitation; failure attracts up to 3 months imprisonment; children born from live-in relationships enjoy full legal legitimacy.
 
-### 1.2 Uttarakhand Public Services (Horizontal Reservation for Women) Act, 2022
-- **Enactment:** Passed by Vidhan Sabha and signed by Governor Lt. Gen. Gurmit Singh on **10 January 2023**.
-- **Core Provision:** Guarantees **30% horizontal reservation** in direct recruitment to public services and posts under the State Government exclusively for **women domicile residents of Uttarakhand**.
-- **Legal Background:** Restored domicile reservation after the Uttarakhand High Court had stayed the previous 2006 government order.
-
-### 1.3 Uttarakhand Anti-Cheating & Paper Leak Act, 2023
-- Enacted as *Uttarakhand Competitive Examination (Measures for Prevention and Redressal of Unfair Means in Recruitment) Act, 2023*.
-- **Punishment for Syndicates:** Imprisonment from 10 years to **Life Imprisonment** and a fine of **₹2 Crore to ₹10 Crore**, plus attachment and confiscation of properties acquired through copying syndicates.
-- **Punishment for Examinees:** Banned from state recruitment examinations for **10 years** on the first offense, with 3 to 10 years imprisonment.
-
----
-
 ## 2. Infrastructure, Transport & Strategic Projects
 
 | Project / Infrastructure | Strategic Location & Scale | High-Yield Prelims Data Points |
@@ -118,12 +106,6 @@ In December 2023, Uttarakhand scripted history by becoming the **first state in 
 ---
 
 ## 4. International Summits & Defense Exercises in Uttarakhand
-
-### 4.1 G20 Meetings Hosted in Uttarakhand (2023)
-Uttarakhand successfully hosted **three official G20 meetings**:
-1. **1st Meeting — Chief Science Advisers' Roundtable (CSAR):** Held at **Ramnagar (Corbett, Nainital)** on 28–30 March 2023. Discussed global disease surveillance and open access to scientific knowledge.
-2. **2nd Meeting — Anti-Corruption Working Group (ACWG):** Held at **Narendra Nagar / Rishikesh (Tehri Garhwal)** on 25–27 May 2023.
-3. **3rd Meeting — Infrastructure Working Group (IWG):** Held at **Narendra Nagar / Rishikesh** on 26–28 June 2023. Discussed financing future cities and resilient infrastructure.
 
 ### 4.2 Joint Military Exercises Hosted in Uttarakhand
 - **Exercise Surya Kiran (India–Nepal):** Annually alternated; conducted regularly at the military training grounds in **Pithoragarh**.

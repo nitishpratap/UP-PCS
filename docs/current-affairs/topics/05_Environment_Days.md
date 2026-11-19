@@ -15,26 +15,6 @@
 
 ---
 
-## High-Yield 2025 carry cards (glacier / climate)
-
-### Yala Glacier tribute | 12 May 2025 | Langtang, Nepal
-
-**What happened**
-Locals, Buddhist monks, and Himalayan glaciologists held a high-altitude tribute for **Yala Glacier** in **Langtang Valley, Nepal**. News desks often call it a glacier declared **‘dead’** or joining the world’s “dead glacier” list because of rapid melt.
-
-**Core facts**
-
-- Location: **Langtang**, northern Nepal (about **5,170–5,750 m**).
-- Monitored by **ICIMOD** as one of the best-studied glaciers in the Hindu Kush Himalaya.
-- Since the **1970s**, Yala has **shrunk by about 66%** and **retreated about 784 m**.
-- Scientists warn it may disappear around the **2040s** if warming continues; the May **2025** event marked its critically endangered / “dead glacier” status in public messaging.
-- Linked to the UN **International Year of Glaciers’ Preservation 2025**.
-
-!!! trap
-Do not pick Khumbu or Imja when the stem says the Nepal glacier marked ‘dead’ / tribute in **May 2025**. The name is **Yala**.
-
----
-
 ## January 2026
 
 ### New Ramsar sites in the news | late January 2026
@@ -415,16 +395,6 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
 - **Chairperson**: **Kanchan Devi**, Director General of the Indian Council of Forestry Research and Education (ICFRE).
 - **Mandate**: Deliver a definitive, scientifically grounded definition of the "Aravalli Hills" and "Aravalli Range" across Delhi, Haryana, Rajasthan, and Gujarat to protect the fragile green wall from illegal mining.
 
-### Swachh Survekshan 2024–25 (9th Edition)
-- **Ministry**: Ministry of Housing and Urban Affairs (MoHUA).
-- **Scale**: Assessed 4,589 urban local bodies, 58 cantonment boards, and 88 Ganga towns.
-- **Central Theme**: **"Reduce, Reuse, and Recycle"**.
-- **Key Innovations**: Introduced the **'Super Swachh League'** to evaluate consistent top performers and deployed Cleanliness Target Units (CTU) under *Swabhav Swachhata, Sanskar Swachhata*.
-
-### Tuvalu Joins IUCN as 90th State Member (October 2025)
-- **International Accession**: The vulnerable Pacific island nation of **Tuvalu** formally acceded as the **90th State Member of the International Union for Conservation of Nature (IUCN)**.
-- **Geography & Biodiversity**: Encompasses 9 low-lying coral atolls / reef islands with merely 26 sq km of land, but stewards a massive **900,000 sq km Exclusive Economic Zone (EEZ)** rich in pelagic marine biodiversity.
-
 ### BIOFACH 2026 & Global Organic Agriculture Matrix
 - **Honorary Title**: India was named **"Country of the Year"** at **BIOFACH 2026 (Nuremberg, Germany | 10–13 Feb 2026)**, the world's premier organic trade exhibition.
 - **Nodal Agency & GI Rices**: Organized by **APEDA** (Ministry of Commerce & Industry), spotlighting five GI-tagged organic rice varieties: **Indrayani, Navara, Gobindbhog, Red rice, and Chak Hao (Black rice)**.
@@ -433,11 +403,6 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
   - **#2 in Organic Land Area**: **India** holds the second-largest certified organic acreage globally.
   - **#1 in Organic Producers**: **India ranks 1st globally in the sheer number of organic producers**.
   - **Top Indian State**: **Madhya Pradesh** leads all Indian states in certified organic cultivation area.
-
-### India–FAO Blue Ports Initiative (September 2025)
-- **Collaboration**: Joint initiative by the Ministry of Fisheries, Animal Husbandry & Dairying and the UN Food and Agriculture Organization (FAO).
-- **Investment**: ₹369.80 crore mobilized under PMMSY and FIDF to modernize coastal fishing harbors into climate-resilient, energy-efficient "Blue Ports".
-- **Pilot Locations**: **Vanakbara (Diu)** and **Jakhau (Gujarat)**, alongside **Karaikal (Puducherry)**.
 
 ### India's 100th & 99th Ramsar Sites (World Environment Day 2026 Milestone)
 - **Historic Benchmark**: On **5 June 2026 (World Environment Day)**, India achieved the historic milestone of designating its **100th Ramsar site**.
@@ -592,38 +557,6 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
   - **Wetland Extent**: Latest high-resolution NWIA/SARITA mapping estimates **3.58 million wetlands** covering **16.89 million hectares (5.12% of India's geographical area)** (up from 15.98M ha in Wetland Atlas 2017).
   - **Agroforestry**: Covers **8.65% of total geographical area (28.42 million hectares)**.
 
-### MoEFCC Year-End Review 2025 — Wildlife & Environmental Milestones
-- **Ek Ped Maa Ke Naam**: **262.4 crore saplings planted** as of 24 December 2025; digitally monitored on the **Meri LiFE portal**.
-- **Project Tiger Milestone**:
-  - India expanded its network to **58 Tiger Reserves** covering ~85,000 sq km (up from 46 reserves in 2014).
-  - 6th cycle of All India Tiger Estimation initiated.
-  - **Chronological Master Board of India's Recent Tiger Reserves (53rd to 58th)**:
-    1. **53rd**: **Ranipur Tiger Reserve** (Chitrakoot, Uttar Pradesh — notified Oct 2022; 4th in UP; crucial dispersal corridor for Panna TR).
-    2. **54th**: **Veerangana Durgavati Tiger Reserve** (Sagar, Damoh & Narsinghpur, Madhya Pradesh).
-    3. **55th**: **Dholpur-Karauli Tiger Reserve** (Rajasthan).
-    4. **56th**: **Guru Ghasidas-Tamor Pingla Tiger Reserve** (Chhattisgarh — notified 18 Nov 2024; area 2,829 sq km; **3rd largest tiger reserve in India** after Nagarjunasagar-Srisailam and Manas).
-    5. **57th**: **Ratapani Tiger Reserve** (Raisen & Sehore, Madhya Pradesh — notified 2 Dec 2024; encloses the **UNESCO World Heritage Bhimbetka Rock Shelters**).
-    6. **58th**: **Madhav National Park Tiger Reserve** (Shivpuri, Madhya Pradesh — notified March 2025; 9th in MP; encloses **Sakhya Sagar Ramsar site**).
-- **Project Elephant**:
-  - Elephant Reserves expanded to **33** (covering ~8,610 sq km additional protected habitat).
-  - **150 elephant corridors** formally ground-truthed across 15 states.
-  - Fatal conflict ex-gratia compensation enhanced: **Doubled from ₹5 lakh to ₹10 lakh**.
-  - Captive elephant DNA profiling instituted via the **Gaj Soochna App**.
-- **International Big Cat Alliance (IBCA)**:
-  - Framework Agreement entered into legal force on **23 January 2025**; membership expanded to 18 nations for conserving 7 big cats (Tiger, Lion, Leopard, Snow Leopard, Cheetah, Jaguar, Puma).
-- **National Board for Wildlife (NBWL)**: 7th meeting chaired by PM Modi at **Sasan, Gir (Gujarat)** on 3 March 2025.
-- **National Clean Air Programme (NCAP)**:
-  - 130 non-attainment cities covered; ₹13,415 crore performance-linked funds disbursed.
-  - 103 cities achieved PM10 reductions compared to 2017–18; 64 cities reduced PM10 by >20%; 22 cities achieved NAAQS compliance.
-- **Nagar Van & MISHTI Schemes**:
-  - **Nagar Van Yojana**: 620 urban forest projects sanctioned (₹654 crore outlay).
-  - **MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes)**: 22,560 hectares of degraded mangrove ecosystems restored (4,536 ha restored in 2025 alone).
-- **Blue Flag Beaches**: **18 beaches across 7 coastal States and 4 UTs** hold international Blue Flag certification.
-- **India's Paris NDC Achievements**:
-  - Reduced GDP emission intensity by **36% from 2005 levels by 2020** (ahead of 45% by 2030 target).
-  - Non-fossil installed electric capacity surpassed **50% in June 2025** (ahead of 50% by 2030 target).
-  - Cumulative additional carbon sink reached **2.29 billion tonnes CO2e** (target: 2.5–3.0 billion tonnes by 2030).
-
 ### 30th Conference of the Parties to the UNFCCC (COP30 | Belém, Brazil)
 - **Dates & Venue**: Held from **10 to 21 November 2025** in **Belém (Amazon region), Brazil**.
 - **Core Theme & Architecture**: "Implementation-First" agenda centered on the **COP30 Global Climate Action Agenda (GCAA)** with 30 activation groups across 482 initiatives.
@@ -643,13 +576,6 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
 - **Global Methane Pledge (GMP)**: Includes 159 signatory countries + European Commission, covering ~57% of global anthropogenic methane emissions.
 - **Source Breakdown**: Anthropogenic methane originates from **Agriculture (42%)**, **Energy/Fossil Fuels (38%)**, and **Waste (20%)**.
 - **Mitigation Potential**: G20+ countries generate 65% of global methane emissions and hold 72% of cost-effective abatement potential.
-
-### UNEP Emissions Gap Report 2025 (16th Edition: "Off Target")
-- **Released on**: 4 November 2025 by the United Nations Environment Programme (UNEP).
-- **Emissions Peak**: Global anthropogenic greenhouse gas emissions reached a record **57.7 GtCO2e in 2024** (+2.3% surge over 2023).
-- **Driver of Surge**: Net Land Use, Land-Use Change and Forestry (LULUCF) emissions spiked by ~21% in 2024 (accounting for 53% of the total emissions growth).
-- **Temperature Projections**: Current policies lead to catastrophic global warming of **~2.8°C**; full implementation of unconditional NDCs leads to **~2.5°C**, and conditional NDCs to **~2.3°C** (far above the Paris Agreement's 1.5°C threshold).
-- **Emissions Gap for 2030**: 12 GtCO2e gap remains for a 2°C pathway; 20 GtCO2e gap remains for 1.5°C.
 
 ### FAO Global Forest Resources Assessment (GFRA) 2025
 - **Publisher**: **Food and Agriculture Organization (FAO)** of the United Nations (published quinquennially / every 5 years; covers 1990–2025).
