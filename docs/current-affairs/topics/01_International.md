@@ -18,6 +18,96 @@ Before you finish reading any international news, answer these in simple words:
 
 ---
 
+## High-Yield International Summits Foundation (2024–2025 Spine)
+
+> **UPPCS Priority Alert:** International summits, host venues, themes, membership expansions, and declaration names form ~22% of CA questions. Memorise these core institutional anchors.
+
+### 1. 16th BRICS Summit (October 2024 | Kazan, Russia)
+- **Host City & President:** Kazan, Tatarstan (Russia); chaired by Russian President Vladimir Putin.
+- **Theme:** *"Strengthening Multilateralism for Just Global Development and Security"*.
+- **Historic Expansion:** First summit held after the formal induction of new full members: **Egypt, Ethiopia, Iran, and UAE** (Saudi Arabia participated as invited nation; Argentina opted out under Javier Milei).
+- **Outcome Document:** **Kazan Declaration** — reiterated call for reforming the UN Security Council, promoting local currency settlements (BRICS Pay / Cross-Border Payment Initiative), and condemning unilateral coercive measures.
+- **Partner Country Category:** Introduced 13 new "Partner Countries" (e.g., Turkey, Indonesia, Malaysia, Thailand, Vietnam, Belarus, Cuba, Nigeria, Uganda, Uzbekistan, Kazakhstan, Bolivia, Algeria).
+- **India–China Bilateral Breakthrough:** PM Narendra Modi and President Xi Jinping held their first formal bilateral summit in 5 years on the sidelines, endorsing the border patrolling pact along the LAC in eastern Ladakh (Depsang and Demchok).
+
+---
+
+### 2. 19th G20 Leaders' Summit (November 2024 | Rio de Janeiro, Brazil)
+- **Host City & Chair:** Rio de Janeiro, Brazil; chaired by Brazilian President Luiz Inácio Lula da Silva.
+- **Theme:** *"Building a Just World and a Sustainable Planet"*.
+- **Key Initiative:** Formal launch of the **Global Alliance Against Hunger and Poverty** (founded with over 80 countries, international organisations, and development banks).
+- **G20 Troika Transition:** **India (2023) → Brazil (2024) → South Africa (2025)** — the first historic Troika composed consecutively of developing economies (Global South). Handover of G20 gavel to South African President Cyril Ramaphosa for the 2025 summit.
+- **Rio Declaration:** Emphasized taxing ultra-high-net-worth individuals, climate finance, and accelerating reform of the international financial architecture.
+
+---
+
+### 3. UNFCCC COP29 Climate Summit (November 2024 | Baku, Azerbaijan)
+- **Host City & Chair:** Baku, Azerbaijan; chaired by Mukhtar Babayev.
+- **Known as:** The **"Finance COP"**.
+- **NCQG (New Collective Quantified Goal):** Replaced the outdated $100 billion annual climate finance goal. Adopted a new target: developed countries to lead in mobilizing at least **$300 billion annually by 2035** for developing nations (developing nations termed the amount grossly inadequate compared to their estimated $1.3 trillion annual need).
+- **Article 6 Carbon Markets:** Finalized long-delayed operational rules for **Article 6.4 of the Paris Agreement**, paving the way for a centralized, UN-supervised international carbon credit trading market.
+- **Next COP Host:** **COP30** to be hosted in **Belém, Brazil (November 2025)** in the Amazon biome.
+
+---
+
+### 3A. India–Middle East–Europe Economic Corridor (IMEC) | MoU at G20 New Delhi, September 2023
+
+**What happened**
+Partners signed an MoU to build **IMEC**, a multimodal corridor linking **India, the Arabian Gulf, and Europe**.
+
+**Core facts**
+
+- **East corridor:** India ↔ Arabian Gulf (mainly **maritime**).
+- **Northern corridor:** Gulf ↔ Europe (mainly **rail**, then Mediterranean sea legs).
+- Founding participants include **India, USA, UAE, Saudi Arabia, EU, France, Germany, Italy**. **China is not a founding participant.**
+- Also envisaged: power cables, digital links, and clean hydrogen pipes along the route.
+
+!!! trap
+Do not put China in the founding MoU list. IMEC is often contrasted with China’s Belt and Road Initiative, but China is not a founder.
+
+### 3B. India elected to ECOSOC | June 2025 | term 2026–28
+
+**What happened**
+The UN General Assembly elected **India** to the **Economic and Social Council (ECOSOC)** for **2026–28**.
+
+**Core facts**
+
+- Election is by **regional groups**. India won under the **Asia-Pacific** group (**181 / 187** valid votes).
+- Term begins **1 January 2026**.
+- ECOSOC has **54** members elected for **three-year** terms.
+- ECOSOC is a **principal organ** of the UN. It is **not** a subsidiary body of the Security Council.
+
+### Preeti Saran re-elected to CESCR | April 2026 news window
+
+**What happened**
+Former Indian diplomat **Preeti Saran** was **re-elected** to the UN **Committee on Economic, Social and Cultural Rights (CESCR)**.
+
+**Core facts**
+
+- CESCR monitors the **International Covenant on Economic, Social and Cultural Rights**.
+- Members serve in a **personal capacity** (expert body), not as country delegates in the usual diplomatic sense.
+- She has also served as **Chair** of CESCR (first Indian in that chair in recent coverage).
+- Term cited in 2026 election coverage: **2027–2030**.
+
+!!! trap
+CESCR ≠ ECOSOC membership itself. Name trap: **Preeti Saran**, not Ruchira Kamboj.
+
+---
+
+### 4. 50th G7 Summit (June 2024 | Apulia / Fasano, Italy)
+- **Host:** Borgo Egnazia, Fasano, Apulia (Italy); chaired by Italian PM Giorgia Meloni.
+- **India's Participation:** PM Narendra Modi attended as an **Invited Outreach Nation** (his first foreign visit after taking oath for his third term).
+- **Key Outcome:** Agreement to provide a **$50 billion loan to Ukraine** backed by the interest/windfall profits from frozen Russian sovereign assets. Launched the Energy Growth in Africa initiative.
+
+---
+
+### 5. UNESCO Intangible Cultural Heritage Session (December 2025 | New Delhi)
+- **Venue & Chair:** 20th session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage held at **Red Fort, New Delhi** (8–13 December 2025); chaired by **Vishal V. Sharma** (India's Permanent Delegate to UNESCO).
+- **Landmark Inscription:** **Deepavali** was inscribed on the **UNESCO Representative List of the Intangible Cultural Heritage of Humanity**.
+- **India's Total Count:** Increased to **16** intangible cultural heritage elements inscribed on UNESCO's list.
+
+---
+
 ## January 2026
 
 ### India–EU leaders’ meeting | 27 January 2026 | New Delhi
@@ -354,6 +444,13 @@ India launched the first **Guide to Grasslands and Other Open Natural Ecosystems
   - **Defence**: Shipbuilding and naval infrastructure (highlighted by the proven **K-9 Vajra** self-propelled howitzer partnership).
   - **Cultural**: **2028–29** officially declared the **"Year of India–ROK Friendship"**.
 
+### 4. India–Jordan Bilateral Milestone (15–16 December 2025)
+- **Significance**: PM Narendra Modi paid an official visit to Amman; **first full-fledged bilateral visit by an Indian Prime Minister to Jordan in 37 years**.
+- **Milestone**: Marked **75 years of diplomatic relations** with King Abdullah II ibn Al Hussein.
+- **8-Point Vision**: Encompasses trade, fertilizers, IT, healthcare, infrastructure, critical minerals, civil nuclear cooperation, and people-to-people ties.
+- **Food Security Strategic Anchor**: Jordan supplies vital **phosphates and potash fertilisers** essential for India's agricultural security.
+- **Agreements Signed**: 5 MoUs covering renewable energy, water management, cultural exchange, heritage twinning, and Digital Public Infrastructure (including proposed UPI integration).
+
 ### 5. India–UAE Comprehensive Strategic Outcomes (Jan & May 2026)
 - **Summit Meetings**: UAE President **Sheikh Mohamed bin Zayed Al Nahyan (MBZ)** visited India on 19 January 2026; PM Modi visited UAE in May 2026 (kick-starting a 5-nation tour).
 - **Strategic Petroleum Reserves (SPR)**:
@@ -370,6 +467,52 @@ India launched the first **Guide to Grasslands and Other Open Natural Ecosystems
   - Setting up of **DP World** and **First Abu Dhabi Bank (FAB)** in **GIFT City**.
   - Establishment of **"House of India"** in Abu Dhabi (museum of Indian art and heritage); UAE providing artefacts for the **National Maritime Heritage Complex (NMHC) at Lothal**.
 
+### 6. India–Afghanistan Engagement & Mission Upgrade (October 2025)
+- **High-Level Visit**: Afghan Acting Foreign Minister **Amir Khan Muttaqi** visited India (9–16 October 2025) — highest-level engagement since the Taliban takeover in August 2021.
+- **Diplomatic Status**: India upgraded its technical mission in Kabul to a **full-fledged operational embassy** and allowed Taliban-appointed diplomats to staff the Afghan Embassy in New Delhi.
+- **Air Corridor**: Agreed to relaunch the **India–Afghanistan Air Freight Corridor**.
+- **Development Portfolio**: India remains one of Afghanistan's largest development partners with over **$3 billion** in developmental assistance across 34 provinces.
+
+### 7. India–Mongolia 70-Year Milestone (14 October 2025)
+- **Summit**: PM Modi and Mongolian President **Khurelsukh Ukhnaa** held bilateral talks in New Delhi, marking **70 years of diplomatic relations** (established 1955).
+- **Strategic Partnership**: Upgraded in 2015 under a $1 billion credit line.
+- **Oil Refinery Project**: Reaffirmed the **$1.7 billion oil refinery project** (Mongolia's first refinery, 1.5 MMTPA capacity by 2028, built with Indian support).
+- **Cultural & Regional Link**:
+  - Regional partnership: **Ladakh Autonomous Hill Development Council $\leftrightarrow$ Arkhangai Province**.
+  - India to digitise **1 million Mongolian manuscripts** and deploy a Sanskrit teacher to **Gandan Monastery**.
+  - Free e-visas announced for Mongolian citizens; 2026 visit of Arahant Buddhist relics to Mongolia.
+  - **Conservation**: Mongolia officially joined India's **International Big Cat Alliance (IBCA)**.
+
+### 8. Sri Lankan PM Dr. Harini Nireka Amarasuriya Maiden Visit (16–18 October 2025)
+- **Significance**: Dr. Harini Nireka Amarasuriya's first official overseas visit after assuming office as Prime Minister.
+- **Education & Heritage Connect**: Visited her alma mater **Hindu College (Delhi University)**, where she previously studied Sociology under an Indian MEA scholarship.
+- **Key Agendas**: Advanced negotiations on the **Economic and Technology Cooperation Agreement (ETCA)** and studied India's **PM Gati Shakti** and **NEP 2020** models at NITI Aayog.
+- **Bharat–Sri Lanka Sanskrit Mahotsav**: Inaugurated on **10 November 2025** at the University of Colombo, organized by Swami Vivekananda Cultural Centre, Central Sanskrit University (India), and SL Ministry of Education.
+
+### 9. India–Vietnam Academic & Tech Cooperation (18 September 2025)
+- **MoU**: **IIT Kanpur** and **Vietnam National University (VNU)** signed a major research MoU in Kanpur.
+- **Focus Areas**: AI, smart city engineering, autonomous drone technology, and digital healthcare.
+
+### 10. India–Russia Bilateral Meeting (1 September 2025 | SCO Tianjin)
+- **Context**: PM Narendra Modi and President Vladimir Putin met on the sidelines of the Shanghai Cooperation Organisation (SCO) Summit in Tianjin, China.
+- **Pact & Trade**: Reaffirmed the **"Special and Privileged Strategic Partnership"**. Bilateral trade reached **US$ 68.72 billion in FY 2024–25** (dominated by energy imports). PM Modi invited Putin for the 23rd Annual India–Russia Summit in India.
+
+### 11. India–Maldives 60th Independence Day (25–26 July 2025)
+- **Historic First**: PM Modi was the **Guest of Honour at Maldives' 60th Independence Day** — the **first-ever Indian PM** to be invited as Chief Guest. Marked **60 years of diplomatic ties** (1965–2025).
+- **Trade Deal**: Formally launched negotiations for the **India–Maldives Free Trade Agreement (IMFTA)**.
+- **Financial Package**: Extended a **Line of Credit (LoC) of INR 4,850 crore (~USD 550 million)** along with eased debt rollover.
+- **Handover**: 3,300 social housing units in Hulhumalé; new Ministry of Defence building; Colombo Security Conclave equipment handed to MNDF.
+- **Joint Stamps**: Depicting traditional seafaring heritage: Indian **'Uru'** and Maldivian **'Vadhu Dhoni'**.
+
+### 12. India–Philippines Strategic Partnership (4–8 August 2025)
+- **Dignitary**: Philippine President **Ferdinand R. Marcos Jr.** paid his first State Visit to India, marking **75 years of diplomatic ties** (established 1949).
+- **Elevation of Ties**: Upgraded to a **Strategic Partnership** via the *Strategic Partnership Plan of Action (2025–2029)*.
+- **Treaties Signed**:
+  1. **MLAT**: Mutual Legal Assistance in Criminal Matters.
+  2. **TTSP**: Transfer of Sentenced Persons.
+- **Trade & Space**: Adopted Terms of Reference (ToR) for a **Preferential Trade Agreement (PTA)** (trade stood at ~$3.3 billion in 2024–25); ISRO and Philippine Space Agency signed a Statement of Intent.
+- **Joint Stamps**: Featuring the national flowers: Indian **Lotus** and Philippine **Sampaguita** (a fragrant Arabian jasmine variety).
+
 ### 13. India–Canada Strategic Energy & Uranium Pact (27 Feb – 2 March 2026)
 - **Visiting Dignitary**: Canadian Prime Minister **Mark Carney** paid an official visit to India; marked **79 years of diplomatic relations**.
 - **Cameco–DAE Deal**: Landmark **CAD 2.6 billion agreement** between Canadian uranium giant **Cameco** and India's **Department of Atomic Energy (DAE)** for long-term supply of uranium to fuel India's civilian reactors.
@@ -385,6 +528,17 @@ India launched the first **Guide to Grasslands and Other Open Natural Ecosystems
 - **Global South Anchors**: Reaffirmed joint leadership across **BRICS, G20, IBSA, G-4, WTO, and United Nations** reform.
 - **Trade & Resources**: Shared target to raise bilateral trade to over **USD 30 billion by 2030** (Brazil is India's largest trading partner in Latin America). MoU between India's Ministry of Steel and Brazil's Ministry of Mines and Energy for steel sector minerals.
 - **Modi's 2025 Visit**: On 8 July 2025, PM Modi was conferred Brazil's highest national honour: ***"The Grand Collar of the National Order of the Southern Cross"***.
+
+### 15. India–Argentina (4–5 July 2025)
+- **Historic Milestone**: First bilateral visit by an Indian Prime Minister to Argentina in **57 years** (Modi previously visited in 2018 for the multilateral G20 Summit).
+- **Leadership**: Summit talks with President **Javier Milei** in Buenos Aires; Strategic Partnership (since 2019).
+- **Tribute**: Paid homage at the memorial of **General José de San Martín** (*Father of the Nation of Argentina*).
+- **Trade Linchpin**: Argentina is India's primary global supplier of **edible oils, especially soybean oil**.
+
+### 16. India–Trinidad & Tobago (3–4 July 2025)
+- **Summit & Honours**: PM Modi met President **Christine Carla Kangaloo** and was conferred the nation's highest honour: ***"The Order of the Republic"*** (first foreign leader to receive it).
+- **First in Caribbean**: Trinidad & Tobago became the **first Caribbean country to adopt UPI** (agreement signed September 2024).
+- **Diaspora Milestone**: Modi addressed the Joint Parliament and announced that **OCI card eligibility is extended to the 6th generation diaspora** (earlier capped at the 4th generation).
 
 ### 17. India–Norway & 3rd India–Nordic Summit (18–19 May 2026 | Oslo)
 - **Elevation of Ties**: Bilateral relationship elevated to a ***"Green Strategic Partnership"*** during PM Modi's visit to Oslo, hosted by Norwegian PM **Jonas Gahr Støre** (audience with King Harald V).
@@ -408,6 +562,31 @@ India launched the first **Guide to Grasslands and Other Open Natural Ecosystems
 - **Summit**: German Chancellor **Friedrich Merz** held bilateral talks with PM Modi in Gandhinagar / Ahmedabad.
 - **Mobility Milestone**: Germany announced **visa-free transit** for Indian passport holders transiting through German airports.
 - **Trade & Defence**: Bilateral trade crossed **USD 50 billion**. Germany showed active interest in naval and air exercises: **MILAN 2026, IONS Conclave of Chiefs, and Exercise Tarang Shakti**.
+
+### 21. India–United Kingdom (8–9 October 2025)
+- **UK PM Visit**: Prime Minister **Sir Keir Starmer** made his first official visit to India under the *Vision 2035* roadmap.
+- **Defence Procurement**: Signed a **£350 million ($468 million)** contract for supply of lightweight missiles to India.
+- **Tech & Innovation**: Launched the **India–U.K. Connectivity & Innovation Centre** (£24 million over 4 years across AI telecom, non-terrestrial networks, and cybersecurity); Critical Minerals Industry Guild launched with a satellite campus at **IIT-ISM Dhanbad**.
+- **Foreign University Campuses**: Letter of Intent granted to **Lancaster University** to open a campus in **Bengaluru**; in-principle approval to **University of Surrey** for a campus in **GIFT City**.
+
+### 22. India–Australia Organic Mutual Recognition (24 September 2025)
+- **MRA on Organic Products**: Signed at Vanijya Bhavan, New Delhi under the India–Australia ECTA.
+- **Implementing Agencies**: **APEDA (India)** and **DAFF (Australia)**.
+- **Coverage**: Enables mutual acceptance of organic standards for unprocessed plant products, processed plant foods, and wine, eliminating duplicate testing and securing 30–40% price premiums for organic farmers.
+
+### 23. India–Ethiopia (16–17 December 2025 | Addis Ababa)
+- **Historic Visit**: PM Modi paid the **first-ever bilateral visit by an Indian PM to Ethiopia**, holding talks with PM **Abiy Ahmed Ali** and addressing the Joint Session of the Ethiopian Parliament.
+- **Highest Honour**: PM Modi was conferred Ethiopia's supreme honour: ***"Great Honour Nishan of Ethiopia"***.
+- **Elevation**: Bilateral relations elevated to a **Strategic Partnership**.
+
+### 24. India–Namibia (9 July 2025 | Windhoek)
+- **Historic Visit**: First visit to Namibia by an Indian Prime Minister in **27 years**, hosted by President **Dr. Netumbo Nandi-Ndaitwah**.
+- **Highest Honour**: Modi was conferred Namibia's highest civilian honour: ***"Order of the Most Ancient Welwitschia Mirabilis"*** (first Indian leader to receive it).
+- **UPI Pioneer**: Namibia was the **first country globally to sign a licensing agreement to adopt UPI technology** (April 2024: NIPL and Bank of Namibia).
+- **Global Initiatives**: Namibia joined the **Coalition for Disaster Resilient Infrastructure (CDRI)** and the **Global Biofuels Alliance (GBA)**.
+- **Wildlife Diplomacy**: Acknowledged Namibia's foundational gift of **8 cheetahs in 2022** for the Cheetah Reintroduction Project at **Kuno National Park (Madhya Pradesh)**.
+
+---
 
 ## Global Geopolitics, West Asia Accord & Evacuation Operations
 
@@ -553,20 +732,121 @@ Do not park the 18th Summit in **Rio** or **Kazan**. Those are older venues. Sep
   - Disaster management cooperation pact between India's **NDMA** and EU's **DG-ECHO**.
   - Dialogues on bridging carbon compliance regarding the EU's **Carbon Border Adjustment Mechanism (CBAM)**.
 
+### 10. 20th G20 Leaders' Summit (22–23 November 2025 | Johannesburg, South Africa)
+- **Historic Milestone**: The **first-ever G20 Leaders' Summit hosted on African soil**, held in Johannesburg under South Africa's G20 Presidency.
+- **Summit Theme**: *"Solidarity, Equality, Sustainability"*.
+- **Ubuntu Philosophy**: The *Johannesburg Leaders' Declaration* anchored itself in the traditional African humanist philosophy of **Ubuntu** (*"I am because we are" — shared humanity and mutual interdependence*).
+- **Mission 300**: Pledged concerted multilateral support to provide electricity access to **300 million people across Africa by 2030**.
+- **India's Six Global Proposals**: Prime Minister Narendra Modi (attending his 12th G20 Summit) proposed six major initiatives on behalf of the Global South:
+  1. *Traditional Knowledge Repository* (digitising indigenous medicinal and environmental knowledge).
+  2. *Africa Skills Multiplier Initiative* (pan-African vocational training through a train-the-trainer framework).
+  3. *Global Healthcare Response Team* (rapid emergency medical deployments).
+  4. *Open Satellite Data Partnership* (sharing Earth observation data for climate and agriculture).
+  5. *Critical Minerals Circularity Initiative* (recycling and sustainable processing).
+  6. *Drug–Terror Nexus Initiative* (combatting illicit narcotics trafficking financing terrorism).
+- **Trilateral ACITI Launch**: On the summit sidelines (22 Nov 2025), India, Australia, and Canada officially launched the **Australia–Canada–India Technology and Innovation (ACITI) Partnership** focused on green energy, critical minerals supply chains, and responsible AI.
+- **G20 Future Roster**:
+  - **21st G20 Summit (2026)**: Miami, Florida, United States.
+  - **22nd G20 Summit (2027)**: United Kingdom.
+  - **23rd G20 Summit (2028)**: Republic of Korea (South Korea).
+
+### 11. 2nd WHO Global Summit on Traditional Medicine (17–19 December 2025 | New Delhi)
+- **Host & Venue**: Co-hosted by WHO and Ministry of Ayush at Bharat Mandapam, New Delhi (following 1st summit in Gandhinagar, Aug 2023; linked to GTMC at Jamnagar).
+- *(Full summit outcomes, launches including MAISP and Ayush Mark, and official theme:* [Health & Vaccines — 2nd WHO Traditional Medicine Summit](13_Health_Vaccines.md#2nd-who-global-traditional-medicine-summit--bharat-mandapam-new-delhi--1719-december-2025)*).*
+
 ### 12. G7 French Presidency: One Health Summit 2026 (5–7 April 2026 | Lyon, France)
 - **Host & Dates**: Convened in **Lyon, France**, coinciding with **World Health Day (7 April 2026)** under the French G7 Presidency.
 - **Core Concept**: Focuses on the indivisible interconnections between human health, domestic and wild animal health, plant biosecurity, and ecosystem integrity (WHO notes that over **60% of all emerging human infectious pathogens originate in animals**).
 - **Institutional Quadripartite**: Driven collectively by the four lead multilateral bodies: **WHO, FAO, UNEP, and WOAH** (World Organisation for Animal Health).
 
-## International Elections & Head of State Transitions (2026)
+### 13. 22nd ASEAN–India Summit & 20th East Asia Summit (October 2025 | Kuala Lumpur)
+- **Host & Presidency**: Held in **Kuala Lumpur, Malaysia**, chaired by Malaysian Prime Minister **Anwar Ibrahim** under Malaysia's 2025 ASEAN Chairship theme: *"Inclusivity and Sustainability"*.
+- **India's Participation**: Prime Minister Narendra Modi participated virtually, reviewing the ASEAN–India Comprehensive Strategic Partnership (established in 2022; relations began as sectoral dialogue partnership in 1992).
+- **Major Strategic Initiatives**:
+  - Adopted the **ASEAN–India Plan of Action 2026–2030**.
+  - **India declared 2026 as the ASEAN–India Year of Maritime Cooperation**.
+  - Proposed the 2nd ASEAN–India Defence Ministers' Meeting and 2nd ASEAN–India Maritime Exercise.
+  - Announced specialized green energy training for 400 ASEAN professionals supporting the **ASEAN Power Grid**.
+  - Proposed establishing a **Centre for Southeast Asian Studies at Nalanda University** (Bihar).
+  - Announced the **East Asia Summit Maritime Heritage Festival at Lothal, Gujarat**.
+  - Endorsed the *ASEAN–India Joint Leaders' Statement on Sustainable Tourism*.
+- **ASEAN Expansion**:
+  - **Timor-Leste** was officially admitted as the **11th member of ASEAN on 26 October 2025** during the summit in Kuala Lumpur (first new member admitted to ASEAN since the 1990s).
+- **Subsequent Summits**:
+  - **20th East Asia Summit (EAS)**: Held on 27 October 2025 in Kuala Lumpur, marking 20 years since EAS inception via the 2005 Kuala Lumpur Declaration.
+  - **48th ASEAN Summit (8 May 2026)**: Held in **Cebu, Philippines**, under the Philippines' 2026 Chairship theme: *"Navigating Our Future, Together"*.
+
+### 14. 25th Shanghai Cooperation Organisation (SCO) Summit 2025 (31 Aug–1 Sept 2025 | Tianjin)
+- **Host City & Chair**: Held in **Tianjin, China**, attended in person by Prime Minister Narendra Modi.
+- **Tianjin Declaration**: Strongly condemned international terrorism and, in a significant diplomatic breakthrough for New Delhi, explicitly named the **April 2025 Pahalgan terror attack in India**. Also condemned the Jaffer Express hijacking and Khuzdar school bus bombing.
+- **SCO Structural Overhaul**: Merged dialogue partners and observers into a streamlined structure of **10 member states + 17 partners**, with **Laos** admitted as the newest partner.
+- **New Institutional Organs**: Approved the establishment of four new specialized SCO centres (security, organized crime, cyber threats, drug trafficking) and initiated the formal creation of an **SCO Development Bank**.
+- **Strategic Blueprints**: Adopted the *SCO Development Strategy 2026–2035*, *Cooperation Programme 2026–2030*, and the *Roadmap for Energy Cooperation till 2030*.
+- **India–China Bilateral Side-Track**: Preceded by Chinese FM Wang Yi's visit to New Delhi (18–19 August 2025) for 24th Special Representatives (SR) talks with NSA Ajit Doval and EAM Dr. S. Jaishankar; agreed on expanding the **Kailash-Mansarovar Yatra (2026)** and resuming border trade through **Nathu La, Shipki La, and Lipulekh**.
+
+### 15. World Food India (WFI) 2025 (25–28 September 2025 | New Delhi)
+- **Venue & Host**: 4th edition held at **Bharat Mandapam, New Delhi**, organised by the Ministry of Food Processing Industries (MoFPI) and inaugurated by PM Modi.
+- **Partner Countries**: **New Zealand** and **Saudi Arabia**.
+- **Focus Countries**: **Japan, UAE, Vietnam, and Russia**.
+- **Scale**: Over 90 participating nations and 2,000+ exhibitors aimed at positioning India as a global food processing and value-addition hub.
+
+### 16. India Elected to INTERPOL Asian Committee & Silver Notice Launch
+- **Election (19 September 2025)**: India was elected as a member of the **INTERPOL Asian Committee** for a four-year term (**2025–2029**) during the 25th Asian Regional Conference in **Singapore**.
+- **Nodal Agency**: India is represented by the **Central Bureau of Investigation (CBI)**, which operates as the National Central Bureau (NCB) for INTERPOL in India.
+- **INTERPOL's 8 Color-Coded Notices Master Matrix**:
+  - **Red Notice**: Locates and arrests persons wanted for prosecution or to serve a sentence.
+  - **Yellow Notice**: Helps locate missing persons or identify persons unable to identify themselves.
+  - **Blue Notice**: Collects additional information on a suspect's identity, location, or activities.
+  - **Green Notice**: Warns of a person's criminal activities considered a potential threat.
+  - **Orange Notice**: Warns of an imminent event, person, or weapon threatening public safety.
+  - **Purple Notice**: Shares information on modi operandi, procedures, or concealing devices used by criminals.
+  - **Black Notice**: Seeks information on unidentified bodies.
+  - **Silver Notice (NEW — Launched January 2025)**: Specially designed to **identify, track, freeze, and confiscate criminal assets and illicit financial proceeds** across international jurisdictions! *(Critical UPPCS New Pattern Trap)*.
+
+### 17. India–ILO Landmark MoU on IRCO (16 September 2025 | Geneva)
+- **Pact**: India signed a historic MoU with the International Labour Organization (ILO) in Geneva to develop the **International Reference Classification of Occupations (IRCO)** to ensure global equivalence and mobility of Indian skilled workers.
+- **Historical Anchor**: **N.M. Joshi** served as India's first representative of organized labour at the ILO's founding Washington Summit in **1919**.
+
+---
+
+## International Elections & Head of State Transitions (2025–2026)
 
 | Country | Leader & Designation | Month / Year | Significance / Prelims Facts |
 | :--- | :--- | :--- | :--- |
 | **Nepal** | **Balendra Shah ("Balen")** (Prime Minister) | March 2026 | Structural engineer, rapper, and former Mayor of Kathmandu; led the **Rastriya Swatantra Party (RSP)** to victory following the **September 2025 "Gen Z Movement"** (triggered by a ban on 26 social media platforms and protests against nepotism / "Nepo Kids"). Became Nepal's **youngest Prime Minister** after the fall of K.P. Sharma Oli. |
+| **Nepal** | **Sushila Karki** (Interim Prime Minister) | Late 2025 | Former Chief Justice of Nepal; appointed as **interim Prime Minister** during the constitutional transition, becoming the **first female Prime Minister in Nepal's history**. |
+| **Japan** | **Sanae Takaichi** (Prime Minister) | October 2025 | Elected President of the Liberal Democratic Party (LDP) and designated by the Diet as the **104th Prime Minister of Japan** — becoming **Japan's first-ever female Prime Minister**. |
+| **Albania** | **Diella** (Virtual Minister) | September 2025 | **World's first AI-powered Minister** (*Diella* means "sun" in Albanian), integrated into the *e-Albania* digital governance portal to supervise public procurement and eliminate government tender corruption. |
+| **France** | **Sebastien Lecornu** (Prime Minister) | September 2025 | Appointed by President Emmanuel Macron following the resignation of François Bayrou after a National Assembly vote of no confidence. |
+| **Australia** | **Anthony Albanese** (Prime Minister) | May 2025 | Sworn in for a **second term** as Prime Minister of Australia on 13 May 2025. |
+| **Poland** | **Karol Nawrocki** (President) | June 2025 | Elected President of Poland (assumed office August 2025), succeeding Andrzej Duda after defeating Warsaw Mayor Rafal Trzaskowski. |
+| **Guyana** | **Irfaan Ali** (President) | September 2025 | Re-elected for a second presidential term; made history in 2020 as Guyana's first Muslim head of state. |
+| **Cameroon** | **Paul Biya** (President) | October 2025 | Re-elected for his **8th consecutive term** at the age of **92**, maintaining his status as the **world's oldest serving head of state**. |
 
 ---
 
-## Global Disasters & Humanitarian Relief Operations (2026)
+## Global Disasters & Humanitarian Relief Operations (2025–2026)
+
+### 1. Cyclone Ditwah & 🇮🇳 Operation Sagar Bandhu (November 2025)
+- **Disaster**: Cyclone Ditwah triggered catastrophic flooding, storm surges, and landslides across **Sri Lanka** in late November 2025.
+- **India's Response**: India immediately launched **Operation Sagar Bandhu** (*"Ocean Friend"*), reinforcing its role as First Responder in the Indian Ocean.
+- **Assets Deployed**: Indian Navy deployed **INS Vikrant, INS Udaygiri, and INS Sukanya**, accompanied by Indian Air Force **C-130J Super Hercules** transport aircraft carrying field hospitals and relief stores.
+
+### 2. Ethiopia's Hayli Gubbi Volcano Explosive Eruption (23 November 2025)
+- **Location**: Located in the **Afar Depression / Erta Ale volcanic range** of the East African Rift System in Ethiopia.
+- **Geological Milestone**: Erupted explosively on 23 November 2025, marking its **first documented explosive eruption in approximately 12,000 years**.
+- **Impact**: Injected volcanic ash and sulphur dioxide plumes up to 15 km altitude, disrupting flight corridors across the Red Sea, Arabian Peninsula, and western India.
+
+### 3. Hurricane Melissa (October 2025 | Jamaica)
+- **Severity**: Landed on **Jamaica** as a catastrophic **Category 5 hurricane** with sustained winds of 295 km/h.
+- **Record**: Officially became the **strongest hurricane ever recorded to strike Jamaica** in modern meteorological history.
+
+### 4. Super Typhoon Ragasa / Nando (September 2025)
+- **Track & Scope**: Intensified rapidly into a Category 5-equivalent Super Typhoon over the western North Pacific with sustained winds of 230–265 km/h; swept across the Luzon Strait, Taiwan, Hong Kong, Macau, Guangdong, and northern Vietnam. Known domestically in the Philippines as **Typhoon Nando**.
+
+### 5. Kamchatka Megathrust Earthquake (30 July 2025 | Russia)
+- **Magnitude**: Massive **8.8 Mw earthquake** off the eastern coast of the Kamchatka Peninsula (focal depth 35 km; Intensity IX Violent near Petropavlovsk-Kamchatsky).
+- **Historical Benchmark**: The most energetic global earthquake since the 2011 Tohoku event (Japan), tied as the **6th most powerful earthquake in recorded human history** (alongside the 1906 Ecuador-Colombia and 2010 Chile earthquakes).
 
 ### 6. Cyclone Gezani (Madagascar)
 - **Impact**: Category 3-equivalent Intense Tropical Cyclone with sustained gusts over 195 km/h made landfall directly at **Toamasina** (Madagascar's chief eastern port city), destroying ~75% of local port and power infrastructure.
@@ -588,27 +868,40 @@ Do not park the 18th Summit in **Rio** or **Kazan**. Those are older venues. Sep
 - **Russian Naval Base in Sudan:** Sudan officially ratified an agreement granting Russia rights to build its **first naval logistics base on African soil** near **Port Sudan on the Red Sea**, functioning as a strategic hedge against Mediterranean access constraints at Tartus, Syria.
 - **Discovery of 2,000-Year-Old Kushan Coins (Taxila):** Archaeologists discovered bronze coins issued during the reign of Kushan Emperor **Vasudeva I** alongside 6th-century BCE lapis lazuli beads at **Bhir Mound (near Taxila, Rawalpindi, Pakistan)**. Features king making offerings on obverse and a female deity on reverse.
 - **Finke River (Australia) — World's Oldest River:** Hydrogeological studies confirmed the **Finke River** (*Larapinta* in Arrernte language; 640 km through MacDonnell Ranges in Central Australia) as the **world's oldest surviving river system**, dating back **300 to 400 million years** as an antecedent stream.
+- **India–Netherlands Lothal NMHC Pact:** India and the Netherlands signed an MoU in December 2025 to partner in curating and conserving the **National Maritime Heritage Complex (NMHC)** at **Lothal, Gujarat**, in institutional collaboration with the National Maritime Museum, Amsterdam.
 - **28th Commonwealth Speakers Conference (CSPOC 2026):** India hosted the **28th Conference of Speakers and Presiding Officers of the Commonwealth** at **Samvidhan Sadan, New Delhi** (14–16 January 2026), chaired by Lok Sabha Speaker **Om Birla** and inaugurated by PM Modi (India previously hosted in 1970–71, 1986, and 2010; 29th CSPOC scheduled for London in 2028).
 - **CEC Gyanesh Kumar to Chair International IDEA Council 2026:** India assumed the Chairmanship of the Council of Member States of the **International Institute for Democracy and Electoral Assistance (International IDEA)** for 2026 in Stockholm, Sweden, with Chief Election Commissioner **Gyanesh Kumar** (**26th CEC of India**) serving as Chair.
+- **3rd India–Singapore Ministerial Roundtable (ISMR):** Convened in New Delhi on 13 August 2025; India represented by four ministers (Nirmala Sitharaman, Dr. S. Jaishankar, Piyush Goyal, and Ashwini Vaishnaw) alongside Singapore DPM Gan Kim Yong, deepening bilateral digital finance and semiconductor supply chains.
+- **California Declares Diwali a State Holiday (2025):** California Governor Gavin Newsom signed into law legislation making Diwali an official paid state holiday, making California the **third U.S. state** to do so after **Pennsylvania** and **Connecticut**.
 - **China's CR450 Bullet Train:** China unveiled the **CR450**, achieving test speeds of **453 km/h** to become the world's fastest conventional high-speed train; China operates 45,000 km of high-speed rail.
 - **Bulgaria Adopts Euro as 21st Eurozone Member:** On **1 January 2026**, **Bulgaria** formally joined the eurozone, replacing the Bulgarian lev with the euro and becoming the **21st member state of the euro currency bloc** *(Croatia was the 20th member in 2023)*.
+- **India–FAO Blue Ports Initiative (September 2025):** MoFPI and Ministry of Fisheries partnered with FAO under PMMSY and FIDF (₹369.80 crore) to convert fishing harbours into climate-smart Blue Ports, selecting **Vanakbara (Diu), Jakhau (Gujarat), and Karaikal (Puducherry)** as initial pilot sites.
+- **India Re-Elected to UN Human Rights Council (UNHRC):** In October 2025, India was **elected unopposed to the UNHRC for the 2026–2028 triennium**, securing its **7th term** on the Geneva-based 47-member council.
 - **UN Cybercrime Convention Signed in Hanoi:** Under UNODC auspices, member states convened in Hanoi, Vietnam, to sign the **first-ever United Nations Convention Against Cybercrime**, establishing unified global extradition and digital evidence standards.
+- **Tuvalu Joins IUCN as 90th Member:** The low-lying Pacific island nation of **Tuvalu** formally acceded as the **90th State Member of the International Union for Conservation of Nature (IUCN)** in October 2025.
 - **India–Weimar Triangle (3+1) Meeting (Paris, 7 Jan 2026):** For the first time in its 35-year history, the **Weimar Triangle** (France, Germany, and Poland, established in 1991) invited a non-European partner, holding a historic **Weimar + India (3+1)** dialogue in Paris to collaborate on strategic resilience and the Indo-Pacific.
 - **Spain Joins Indo-Pacific Oceans Initiative (IPOI):** In January 2026, **Spain** formally acceded to the **Indo-Pacific Oceans Initiative (IPOI)** launched by PM Modi in 2019, becoming the **fourth major European nation** to join (after the UK, France, and Italy).
+- **Israel Recognises Republic of Somaliland:** On **26 December 2025**, **Israel** became the **first UN member state in the world** to grant official bilateral diplomatic recognition to the **Republic of Somaliland** as a sovereign independent state.
 - **Indian Navy Assumes Command of CTF-154 (Manama, Bahrain):** On **11 February 2026**, the Indian Navy officially took over command of **Combined Task Force 154 (CTF-154)** from the Italian Navy at Manama, Bahrain, led by Commodore **Milind M. Mokashi** (India's maiden command of a Combined Maritime Forces operational task force).
 - **Chile Validated by WHO for Leprosy Elimination:** On **4 March 2026**, the World Health Organization formally recognized **Chile** as having eliminated **Leprosy (Hansen's Disease)** as a public health problem; Chile became the **first country in the Americas** and the **second globally** (after **Jordan**) to achieve this milestone.
+- **Fiji & Senegal Eliminate Trachoma:** The WHO validated **Fiji** (October 2025) and **Senegal** (July 2025) as having eliminated **Trachoma** (infectious blindness caused by *Chlamydia trachomatis*) as a public health problem.
 - **Seattle Unveils Swami Vivekananda Bronze Statue:** On **11 April 2026**, Seattle became the **first city municipal corporation in the United States** to install an official life-size bronze statue of **Swami Vivekananda** in Westlake Square Park (sculpted by Naresh Kumar Kumawat).
 - **Flying Wedge Defence Sets Up Portugal Plant ('Operation 777'):** On **14 May 2026**, Bengaluru-based Flying Wedge Defence and Aerospace inaugurated its first overseas production unit in Portugal under **'Operation 777'** to manufacture India's premier AI-powered autonomous combat aircraft **'Kaal Bhairav'**.
 - **India–US Critical Minerals & Rare Earths Framework (26 May 2026):** External Affairs Minister Dr. S. Jaishankar and US Secretary of State **Marco Rubio** signed a comprehensive framework agreement in New Delhi securing bilateral supply chains, mining, and joint processing for critical minerals and rare earths.
 - **India–Ethiopia WTO Accession Protocol (22 May 2026):** India and Ethiopia finalized a bilateral market access agreement in Geneva facilitating Ethiopia's formal accession to the World Trade Organization (WTO).
 - **India–Vietnam Defence Technology & AI MoU (19 May 2026):** Signed during Defence Minister Rajnath Singh's visit to Hanoi between Military College of Telecommunications Engineering (India) and Telecommunications University (Vietnam); India established an AI Laboratory at Nha Trang.
 - **India–GCC FTA Terms of Reference (5 February 2026):** India and the 6 member states of the Gulf Cooperation Council (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE) signed formal Terms of Reference (ToR) to resume Free Trade Agreement negotiations.
+- **India–Nepal Transit Treaty Protocol Amendment (13 Nov 2025):** Commerce Minister Piyush Goyal and Nepal's Minister Anil Kumar Sinha exchanged Letters of Exchange (LoE) amending the transit treaty protocol to streamline multimodal cargo transit.
+- **India Re-Elected to IMO Council (Category 'B') (28 Nov 2025):** At the 34th Assembly of the International Maritime Organization in London, India was re-elected to the IMO Council under Category 'B' (10 nations with largest interest in international seaborne trade) for the 2026–27 biennium.
+- **UNESCO COP-10 Anti-Doping Bureau Election (Oct 2025):** India was re-elected as Vice-Chairperson of the Bureau of the 10th Conference of Parties (COP-10) to the International Convention against Doping in Sport representing Asia-Pacific (Group IV) for 2025–27 (Azerbaijan elected Chair).
 - **25th World Sustainable Development Summit (WSDS 2026):** Organized by The Energy and Resources Institute (TERI) in New Delhi (25–27 Feb 2026) themed *"Transformations: Vision, Voices and Values for Sustainable Development"*.
 - **39th African Union (AU) Summit (14–15 Feb 2026):** Held in Addis Ababa, Ethiopia, focusing on *"Ensuring Safe Water and Sustainable Sanitation Systems to Achieve Agenda 2063 Goals"*.
 - **World Border Security Congress 2026 (14–16 April 2026):** Convened in Vienna, Austria, focusing on maritime and frontier surveillance technologies.
 - **SCO Defence Ministers Meeting (28 April 2026):** Held in Bishkek, Kyrgyzstan; Indian delegation led by Defence Minister Rajnath Singh.
 - **Mobile World Congress (MWC 2026):** Held in Barcelona, Spain (2–5 March 2026) themed *"The IQ Era"*.
 - **64th Session of UN Commission for Social Development (CSocD64):** Held at UN HQ, New York (2–10 Feb 2026) themed *"Advancing Social Development and Social Justice through Coordinated, Equitable, and Inclusive Policies"*.
+- **27th ICOM General Conference (11–17 Nov 2025):** International Council of Museums held its 27th conference in Dubai, UAE (first time in West Asia), themed *"The Future of Museums in Rapidly Changing Communities"*.
+- **3rd International Ayurveda Congress (14–15 Nov 2025):** Organized by ICCR in São Paulo, Brazil, themed *"Diversity and Inclusion in Ayurveda: Care for every individual and all beings"*.
 - **World's 1st Commercial Upper 6GHz (U6GHz) Network:** Officially launched by UAE Telecommunications and Digital Government Regulatory Authority (TDRA) in April 2026.
 - **Frankfurt Airport & BLR Airport Strategic Cargo MoU (25 Feb 2026):** Strategic cargo corridor linking Kempegowda International Airport (Bengaluru) with Frankfurt Airport (first dedicated air freight bridge with an Indian cargo hub).
 - **1st Proposed IIT Offshore Campus in West Africa (Nigeria):** The Government of India announced plans to establish the **first Indian Institute of Technology (IIT) offshore campus in West Africa in Nigeria** (following IIT Madras in Zanzibar, Tanzania, and IIT Delhi in Abu Dhabi, UAE).

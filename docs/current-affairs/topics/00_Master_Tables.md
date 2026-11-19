@@ -177,7 +177,10 @@ Use this page for **fast revision**. Detail stays in the topic sheets. Numbers u
 | UP Culture (Oct) | **Ayodhya Deepotsav** (26.17+ lakh diyas record across 56 ghats) |
 | UP Trade (Oct) | **UPITS 2026** at Greater Noida (Partner Country: Vietnam) |
 | Women Safety | **Nirbhaya Nisha** (Kerala Police night safety 9 PM–5 AM; 112 + Pol-App SOS; March 2026) |
+| Global Summit | **2nd WHO Traditional Medicine Global Summit** (Bharat Mandapam, New Delhi; 17–19 Dec 2025) |
 | Climate & Economy | **"Scenarios Towards Viksit Bharat and Net Zero"** (NITI Aayog, Feb 2026; $30T by 2047, Net Zero 2070) |
+| Health Tourism | **AYUSH Visa** (Ministry of Home Affairs, July 2023; for treatment under Indian systems of medicine) |
+| Disease Missions | **PM TB Mukt Bharat Abhiyaan** (Sept 2022; target 2025; Ni-kshay Mitra community adoption) |
 
 ---
 
@@ -208,8 +211,36 @@ Use this page for **fast revision**. Detail stays in the topic sheets. Numbers u
 
 ## 8. High-Yield Rankings, Air & Wildlife Matrices (Ghatna Chakra Eye Drishti 2026 Core)
 
+### A. Swachh Vayu Survekshan 2025 (Clean Air NCAP Cities)
 
+| Population Slab | Rank 1 | Rank 2 | Rank 3 | UP Performance / Trap |
+|---|---|---|---|---|
+| **Category 1 (> 10 Lakh)** | **Surat** (Gujarat) | **Jabalpur** (MP) | **Agra (Uttar Pradesh)** | Agra is UP's top million-plus clean air city |
+| **Category 2 (3 to 10 Lakh)**| **Firozabad (UP)** | **Amravati** (Maharashtra) | **Jhansi (Uttar Pradesh)** | UP took 2 out of top 3 podium spots |
+| **Category 3 (< 3 Lakh)** | **Raebareli (UP)** | **Nalgonda** (Telangana) | **Baddi** (HP) | Raebareli ranked #1 in India |
 
+### B. NIRF 2025 (10th Edition) — National Category Champions
+
+| Domain / Category | Rank 1 Institution | Rank 2 Institution | Exam Trap / Milestone |
+|---|---|---|---|
+| **Overall** | **IIT Madras** | **IISc Bengaluru** | 7th consecutive year at Rank 1 for IIT Madras |
+| **Universities** | **IISc Bengaluru** | **JNU New Delhi** | Jamia Millia Islamia is Rank 3 |
+| **Colleges** | **Hindu College (Delhi)** | **Miranda House (Delhi)** | St. Stephen's is Rank 3; Hindu College dethroned Miranda |
+| **Engineering** | **IIT Madras** | **IIT Delhi** | 9th consecutive year for IIT Madras |
+| **Management** | **IIM Ahmedabad** | **IIM Bangalore** | IIM Kozhikode is Rank 3 |
+| **Medical** | **AIIMS New Delhi** | **PGIMER Chandigarh** | 7th consecutive year for AIIMS |
+| **State Public Universities**| **Anna University (Chennai)**| **Jadavpur University** | Newly introduced ranking domain in 2024–25 |
+| **Open Universities** | **IGNOU (New Delhi)** | **Netaji Subhas Open Univ**| Newly introduced category |
+
+### C. Asian Elephant Population Matrix (All-India Census 2024–25)
+
+| Rank | State | Estimated Elephants | Key Reserve / UP Context |
+|---|---|---|---|
+| **1** | **Karnataka** | **6,395** | Highest elephant population in India |
+| **2** | **Assam** | **5,719** | Second highest; Kaziranga–Karbi Anglong landscape |
+| **3** | **Kerala** | **3,054** | Third highest; Periyar & Wayanad complexes |
+| **4** | **Tamil Nadu** | **2,961** | Nilgiri biosphere reserve belt |
+| **UP** | **Uttar Pradesh** | **~250+** | **Terai Elephant Reserve (TER)**: 33rd ER in India (3,049 sq km, Dudhwa–Pilibhit) |
 
 ### D. New Chief Ministers Sworn In (2026 Assembly Elections)
 

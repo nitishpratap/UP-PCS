@@ -14,6 +14,70 @@
 
 ---
 
+## High-Yield Health & Vaccine Foundation Anchors (Late 2025)
+
+### WHO Global Tuberculosis (TB) Report 2025 | Released 12 Nov 2025
+
+**What happened**
+The World Health Organization (WHO) released the **Global Tuberculosis Report 2025**, assessing TB surveillance across 184 countries (representing >99% of global population).
+
+**Core facts & Global Burden**
+- Global incident cases: **10.7 million people** in 2024 (rate: **131 new cases per 100,000 population**).
+- TB-HIV co-infection: **5.8%** of new TB patients globally were living with HIV.
+- Age/sex profile: Adult men ($\ge 15$ yrs) accounted for **54%** (5.8 million), adult women **35%** (3.7 million), and children ($0–14$ yrs) **11%** (1.2 million).
+- Regional share: **South-East Asia (34%)** > Western Pacific (27%) > African Region (25%) > Eastern Mediterranean (8.6%) > Americas (3.3%) > Europe (1.9%).
+- **Top 8 Countries (~two-thirds of global TB burden):**
+  1. **India (25%)** — single largest contributor
+  2. Indonesia (10%)
+  3. Philippines (6.8%)
+  4. China (6.5%)
+  5. Pakistan (6.3%)
+  6. Nigeria (4.8%)
+  7. DR Congo (3.9%)
+  8. Bangladesh (3.6%)
+
+**India's National Performance**
+- **Incidence Decline:** India's TB incidence dropped **21%** — from **237 per lakh population in 2015 to 187 per lakh in 2024** (nearly double the global rate of decline of 12%).
+- **Mortality Reduction:** TB deaths among HIV-negative individuals fell from 28 per lakh (2015) to **21 per lakh (2024)**.
+- **Treatment Coverage:** Reached **>92% in 2024** (up from 53% in 2015).
+- **Notification & Missing Cases:** 26.18 lakh TB patients diagnosed in 2024 out of ~27 lakh estimated incident cases; "missing cases" slashed from **15 lakh in 2015 to under 1 lakh in 2024**.
+
+### Nafithromycin (Miqnaf) — India's First Indigenous Antibiotic | 18 Oct 2025
+
+**What happened**
+Union Minister **Dr. Jitendra Singh** announced India's first indigenously discovered, developed, and approved novel macrolide antibiotic, **Nafithromycin**, to combat Antimicrobial Resistance (AMR).
+
+**Core facts**
+- **Developer:** Discovered and developed with the support of **BIRAC** (Biotechnology Industry Research Assistance Council).
+- **Commercialization:** Marketed by **Wockhardt** under the brand name **Miqnaf**.
+- **Therapeutic Role:** Highly effective against drug-resistant respiratory tract infections; vital clinical intervention for cancer patients and patients with uncontrolled diabetes.
+
+### Country's First Animal Stem Cell Biobank | NIAB Hyderabad | 9 August 2025
+
+- Union Minister **Dr. Jitendra Singh** inaugurated India's first state-of-the-art **Animal Stem Cell Biobank and Laboratory** at the **National Institute of Animal Biotechnology (NIAB)** under BRIC in **Hyderabad**.
+- Objective: Advancing regenerative veterinary medicine, stem cell therapy, and cellular diagnostics for livestock breeds.
+
+### Kenya Eliminates Sleeping Sickness (HAT) | WHO Validation | 8 August 2025
+
+- **WHO** formally validated **Kenya** for the elimination of **Human African Trypanosomiasis (HAT)**, commonly known as **Sleeping Sickness**, as a public health problem.
+- **Disease Agent & Vector:** Parasitic protozoan ***Trypanosoma brucei rhodesiense*** transmitted by the bite of the **tsetse fly**.
+- **Milestone:** Kenya became the **tenth country in the world** to achieve WHO validation for HAT elimination.
+
+---
+
+## January 2026
+
+### India's First State-Funded BSL-4 Laboratory | Gandhinagar | 13 January 2026
+
+**What happened**
+Union Home Minister **Amit Shah** laid the foundation stone for India's first state-funded **Bio-Safety Level-4 (BSL-4)** Bio-Containment Laboratory at the **Gujarat Biotechnology Research Centre (GBRC)** in **Gandhinagar**.
+
+**Core facts**
+- **Biosafety Level 4:** Represents the highest level of biological containment, engineered for handling high-consequence, lethal, airborne, and often incurable pathogens (e.g., Ebola, Nipah, Marburg, Crimean-Congo hemorrhagic fever).
+- **Current Footprint:** India currently operates only **one civilian BSL-4 laboratory**, located at the **National Institute of Virology (NIV)** in **Pune, Maharashtra**. The GBRC Gandhinagar facility significantly expands western India's biosecurity and viral pandemic preparedness.
+
+---
+
 ## February 2026
 
 ### Health ideas from Union Budget 2026–27
@@ -86,6 +150,45 @@ At the India AI Impact Summit 2026, the Union Health Ministry and MeitY unveiled
 **Core facts**
 - **SAHI (Strategy for Artificial Intelligence in Healthcare for India):** National guidance framework establishing institutional protocols for clinical validation, ethical AI deployment, algorithmic transparency, and patient data governance.
 - **BODH (Benchmarking Open Data Platform for Health AI):** Developed by **IIT Kanpur** in collaboration with the **National Health Authority (NHA)**. It acts as a privacy-preserving benchmarking engine allowing clinical researchers to evaluate AI models against anonymized real-world health datasets without exposing raw patient data.
+
+### 2nd WHO Global Traditional Medicine Summit | Bharat Mandapam, New Delhi | 17–19 December 2025
+
+**What happened**
+The World Health Organization (WHO) and the Ministry of Ayush, Government of India, jointly organized the **2nd WHO Global Traditional Medicine Summit** at **Bharat Mandapam, New Delhi** from **17 to 19 December 2025**.
+
+**Core facts**
+- **Theme:** *"Restoring balance: The science and practice of health and well-being"*.
+- **Strategic Direction:** Advanced the implementation of the *WHO Global Traditional Medicine Strategy 2025–2034*.
+- **Key Launches by PM Narendra Modi:**
+  - **Traditional Medicine Global Library:** Digital repository indexing 1.6+ million global resources.
+  - **Health & Heritage Innovations (H2I):** Innovation pipeline bridging traditional systems with frontier technologies like AI and biotechnology.
+  - **My Ayush Integrated Services Portal (MAISP):** Unified digital portal for Ayush services and practitioner registration.
+  - **Ayush Mark:** Global quality certification benchmarking standard for herbal and Ayush formulations.
+
+### AYUSH Visa Category (AY) | Ministry of Home Affairs | Notified July 2023
+
+**What happened**
+The Ministry of Home Affairs (MHA) incorporated Chapter 11A into the *Visa Manual, 2019*, creating a dedicated **AYUSH Visa** category on **27 July 2023** to boost Medical Value Travel (MVT) under the *"Heal in India"* initiative.
+
+**Core facts**
+- **Beneficiaries:** Foreign nationals seeking therapeutic care, wellness treatments, and medical management under Indian systems of medicine (Ayurveda, Yoga, Unani, Siddha, and Homoeopathy).
+- **Sub-categories:**
+  - **AY-1:** Primary Ayush patient visa.
+  - **AY-2:** Ayush patient attendant visa.
+  - **e-Ayush Visa & e-Ayush Attendant Visa:** Digital 60-day single/double entry facility.
+- **Validity:** Initial grant up to 1 year (triple entry), extendable by FRRO up to 5 years based on certified medical necessity.
+
+### Pradhan Mantri TB Mukt Bharat Abhiyaan | Launched 9 September 2022
+
+**What happened**
+President **Droupadi Murmu** launched the **Pradhan Mantri TB Mukt Bharat Abhiyaan** to accelerate India's progress toward ending Tuberculosis by **2025** (5 years ahead of the global SDG 3.3 target of 2030).
+
+**Core facts**
+- **Ni-kshay Mitra Initiative:** Community support mechanism where individuals, cooperative societies, elected representatives, NGOs, and corporate entities "adopt" TB patients to provide:
+  1. Nutritional support (food baskets of cereals, millets, pulses, and oil).
+  2. Additional diagnostic support.
+  3. Vocational training for rehabilitated patients.
+- **Direct Benefit Transfer:** Complemented by the **Ni-kshay Poshan Yojana** (DBT assistance for nutritional intake throughout the treatment course).
 
 ### First Ayushman Arogya Mandir (Health & Wellness Centre) | 14 April 2018
 

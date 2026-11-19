@@ -14,6 +14,131 @@
 
 ---
 
+## Landmark National Appointments Foundation (Late 2025)
+
+| Office / Commission | Appointee | High-Yield Prelims Detail |
+| :--- | :--- | :--- |
+| **8th Central Pay Commission** | **Justice Ranjana Prakash Desai** | Appointed **Chairperson** (October 2025); former Supreme Court Judge and Delimitation Commission head. |
+| **53rd Chief Justice of India** | **Justice Surya Kant** | Assumed office on **24 November 2025** as India's 53rd CJI. |
+| **Chief of Defence Staff (CDS)** | **General N. S. Raja Subramani** | Appointed 3rd CDS on **31 May 2026**, succeeding General Anil Chauhan. |
+| **Chief of the Naval Staff (CNS)** | **Vice Admiral Krishna Swaminathan** | Appointed 27th Chief of the Naval Staff (**31 May 2026**). |
+| **Vice Chief of the Naval Staff** | **Vice Admiral Ajay Kochhar** | Appointed 48th Vice Chief of Naval Staff (**29 May 2026**). |
+| **C-in-C Andaman & Nicobar Command (ANC)** | **Vice Admiral Vineet McCarty** | Assumed charge as 20th C-in-C of ANC (**1 June 2026**). |
+| **National Dental Commission (NDC)** | **Dr. Sanjay Tiwari** | Appointed **first Chairperson** of the newly notified NDC (**March 2026**). |
+| **Central Board of Indirect Taxes & Customs (CBIC)** | **Vivek Chaturvedi** | Appointed **Chairman** of CBIC (**1 December 2025**). |
+| **Central Board of Film Certification (CBFC)** | **Shashi Shekhar Vempati** | Appointed **Chairperson** of CBFC (**6 May 2026**). |
+| **Border Security Force (BSF)** | **Praveen Kumar** | Appointed **Director General (DG)** on **14 January 2026**. |
+| **Indo-Tibetan Border Police (ITBP)** | **Shatrujeet Singh Kapoor** | Appointed **Director General (DG)** on **14 January 2026**. |
+| **National Investigation Agency (NIA)** | **Rakesh Agrawal** | Appointed **Director General (DG)** on **14 January 2026**. |
+| **Central Industrial Security Force (CISF)** | **Praveer Ranjan** | Appointed **Director General (DG)**. |
+| **26th Chief Election Commissioner of India** | **Gyanesh Kumar** | Elected **Chair of the Council of Member States of International IDEA** for 2026 in Stockholm, Sweden. |
+| **Attorney General of India** | **R. Venkataramani** | Re-appointed as Attorney General for an extended term of **2 years** (**26 September 2025**). |
+| **Reserve Bank of India (RBI)** | **Rohit Jain** & **Shirish Chandra Murmu** | Appointed **Deputy Governors** of RBI (**May 2026** & **September 2025** respectively). |
+| **Railway Protection Force (RPF)** | **Sonali Mishra** | Appointed **first woman Director General** of RPF (**1 August 2025**). |
+| **Research and Analysis Wing (R&AW)** | **Parag Jain** | Appointed **Chief / Secretary** of R&AW (**July 2025**). |
+| **Vikram Sarabhai Space Centre (VSSC)** | **Dr. A. Rajarajan** | Appointed **Director** of VSSC, Thiruvananthapuram (**1 August 2025**). |
+| **New Development Bank (NDB)** | **Dr. Rajiv Ranjan** | Appointed **Vice President** of NDB (**23 August 2025**). |
+| **India's BRICS Sherpa** | **Sudhakar Dalela** | Led the 1st BRICS Sherpas and Sous-Sherpas meeting under India's 2026 Chairship. |
+
+### Major State Governors & Lt. Governors Reshuffle (March 2026)
+
+| State / UT | Appointee | High-Yield Prelims Detail |
+| :--- | :--- | :--- |
+| **Bihar** | **Lt Gen (Retd) Syed Ata Hasnain** | Appointed Governor of Bihar (**14 March 2026**). |
+| **Nagaland** | **Nand Kishore Yadav** | Appointed Governor of Nagaland (**13 March 2026**). |
+| **Ladakh (UT)** | **Vinay Kumar Saxena** | Appointed 4th Lieutenant Governor of Ladakh (**13 March 2026**). |
+| **West Bengal** | **R. N. Ravi** | Appointed Governor of West Bengal (**12 March 2026**). |
+| **Tamil Nadu** | **Rajendra Vishwanath Arlekar** | Given additional charge as Acting Governor of Tamil Nadu (**12 March 2026**). |
+| **Delhi (NCT)** | **Taranjit Singh Sandhu** | Former Indian Ambassador to the US appointed Lieutenant Governor of Delhi (**11 March 2026**). |
+| **Maharashtra** | **Jishnu Dev Varma** | Appointed Governor of Maharashtra (**10 March 2026**). |
+| **Himachal Pradesh** | **Kavinder Gupta** | Appointed Governor of Himachal Pradesh (**March 2026**). |
+| **Goa** | **P. Ashok Gajapathi Raju** | Former Union Civil Aviation Minister sworn in as Governor of Goa (**July 2025**). |
+
+### Preeti Saran — CESCR re-election | 2026
+
+**What happened**
+Former Indian diplomat **Preeti Saran** was **re-elected** to the UN **Committee on Economic, Social and Cultural Rights (CESCR)**.
+
+**Core facts**
+
+- Body: **CESCR** (ICESCR monitoring committee), not ECOSOC membership itself.
+- She has also served as **Chair** of CESCR.
+- Name traps in options: **Ruchira Kamboj**, **Eenam Gambhir**, **Sneha Dubey**.
+
+!!! trap
+CESCR ≠ ECOSOC. For the 2026 CESCR re-election stem, the name is **Preeti Saran**.
+
+### NYC proclaims Dr B. R. Ambedkar Day | 14 April 2025
+
+**What happened**
+New York City Mayor **Eric Adams** proclaimed **14 April 2025** as **Dr B. R. Ambedkar Day** in New York City. The proclamation was announced at a UN Headquarters commemorative event.
+
+**Core facts**
+
+- Date linked to Ambedkar’s birth anniversary (**14 April**).
+- Mayor name in stems: **Eric Adams** (not Bill de Blasio; not London’s Sadiq Khan).
+- Announced by NYC Mayor’s Office for International Affairs (Deputy Commissioner Dilip Chauhan) in the presence of MoS **Ramdas Athawale**.
+
+!!! trap
+Swap mayor names. The 2025 NYC proclamation belongs to **Eric Adams**.
+
+---
+
+## Global Leadership Transitions & Key International Appointments (2025–2026)
+
+| Office / Country | Leader | Month / Year | High-Yield Prelims Detail |
+| :--- | :--- | :--- | :--- |
+| **Japan (Prime Minister)** | **Sanae Takaichi** | October 2025 | Designated **104th Prime Minister of Japan**; **first woman to ever serve as Prime Minister of Japan** (and President of LDP). |
+| **Nepal (Prime Minister)** | **Balendra Shah ("Balen")** | March 2026 | Structural engineer, rapper, and former Mayor of Kathmandu; led Rastriya Swatantra Party (RSP) to victory following the 2025 youth "Gen Z Movement"; became **Nepal's youngest Prime Minister**. |
+| **Nepal (Interim Prime Minister)** | **Sushila Karki** | Late 2025 | Former Chief Justice of Nepal; served as interim Prime Minister, becoming the **first female Prime Minister in Nepal's history**. |
+| **UN General Assembly (81st Session)** | **Khalilur Rahman** | September 2026 | Foreign Minister of **Bangladesh**; elected **President of the 81st UNGA Session** (theme: *"Restoring Trust, Managing Transformation"*). |
+| **New York City (Mayor)** | **Zohran Mamdani** | January 2026 | Sworn in as Mayor of New York City; **first Muslim and first South Asian American Mayor** of NYC. |
+| **UNESCO (Director-General)** | **Khaled El-Enany** | November 2025 | Former Egyptian Minister of Tourism and Antiquities elected Director-General of UNESCO for a 4-year term, succeeding Audrey Azoulay. |
+| **Church of England** | **Dame Sarah Elisabeth Mullally** | January 2026 | Appointed Archbishop of Canterbury; **first female spiritual leader in the Church of England's 1,400-year history**. |
+| **Suriname (President)** | **Jennifer Geerlings-Simons** | July 2025 | Sworn in as Suriname's **first woman President**, succeeding Chandrikapersad Santokhi. |
+| **UK Astronomer Royal** | **Prof. Michele Dougherty** | July 2025 | Appointed UK Astronomer Royal; **first woman in the 350-year history** of the prestigious post. |
+| **American Medical Association (AMA)** | **Dr. Bobby Mukkamala** | June 2025 | First physician of Indian origin elected President of the American Medical Association. |
+| **Albania (Public Procurement)** | **Diella** | September 2025 | **World's first AI-powered Minister** (*Diella* = "sun" in Albanian); integrated into the *e-Albania* digital portal to supervise tenders and curb corruption. |
+| **France (Prime Minister)** | **Sebastien Lecornu** | September 2025 | Appointed Prime Minister of France by President Emmanuel Macron following the resignation of François Bayrou. |
+| **Poland (President)** | **Karol Nawrocki** | August 2025 | Assumed office as President of Poland, succeeding Andrzej Duda after defeating Rafal Trzaskowski. |
+| **Australia (Prime Minister)** | **Anthony Albanese** | May 2025 | Sworn in for a **second term** as Prime Minister of Australia on 13 May 2025. |
+| **Guyana (President)** | **Irfaan Ali** | September 2025 | Re-elected for a second term as President of Guyana (first Muslim head of state in 2020). |
+| **Cameroon (President)** | **Paul Biya** | October 2025 | Re-elected for his **8th consecutive term** at age **92**; remains the **world's oldest serving head of state**. |
+| **Costa Rica (President)** | **Laura Fernandez** | May 2026 | Elected President of Costa Rica. |
+| **Slovenia (Prime Minister)** | **Janez Jansa** | May 2026 | Sworn in as Prime Minister of Slovenia. |
+| **Uganda (President)** | **Yoweri Museveni** | May 2026 | Sworn in for a **7th consecutive term** as President of Uganda. |
+| **Australia (Army Chief)** | **Lt Gen Susan Coyle** | April 2026 | Appointed **first woman Chief of the Australian Army**. |
+| **Hungary (Prime Minister)** | **Peter Magyar** | May 2026 | Leader of Tisza Party elected Prime Minister of Hungary. |
+| **Israel (Mossad Director)** | **Maj Gen Roman Gofman** | April 2026 | Appointed Director of the Institute for Intelligence and Special Operations (Mossad). |
+| **Vietnam (President)** | **To Lam** | April 2026 | Elected President of Vietnam. |
+| **Myanmar (President)** | **Min Aung Hlaing** | April 2026 | Sworn in as President of Myanmar. |
+| **Djibouti (President)** | **Ismail Omar Guelleh** | April 2026 | Re-elected for a **6th term** as President of Djibouti. |
+| **Iraq (President)** | **Nizar Amedi** | April 2026 | Elected President of Iraq. |
+| **Bulgaria (Prime Minister)** | **Rumen Radev** | April 2026 | Elected Prime Minister of Bulgaria. |
+| **Benin (President)** | **Romuald Wadagni** | April 2026 | Elected President of Benin. |
+| **Mongolia (Prime Minister)** | **Nyam-Osoryn Uchral** | March 2026 | Appointed Prime Minister of Mongolia. |
+| **Bangladesh (13th Parliament Speaker)** | **Major (Retd) Hafiz Uddin Ahmed** | March 2026 | BNP leader elected Speaker of the 13th Jatiya Sangsad. |
+| **Chile (President)** | **Jose Antonio Kast** | March 2026 | Elected President of Chile. |
+| **Iran (Supreme Leader)** | **Mojtaba Khamenei** | March 2026 | Chosen as the new Supreme Leader of Iran. |
+| **Netherlands (Prime Minister)** | **Rob Jetten** | February 2026 | Sworn in as Prime Minister of the Netherlands. |
+| **Microsoft Gaming (CEO)** | **Asha Sharma** | February 2026 | Indian-American executive appointed Executive VP and CEO of Microsoft Gaming. |
+| **Bangladesh (Prime Minister)** | **Tarique Rahman** | February 2026 | Bangladesh Nationalist Party (BNP) Chairman sworn in as Prime Minister. |
+| **Venezuela (Acting President)** | **Delcy Rodriguez** | January 2026 | Assumed office as Acting President of Venezuela. |
+| **UNHCR (High Commissioner)** | **Barham Salih** | December 2025 | Former President of Iraq appointed UN High Commissioner for Refugees by UN General Assembly consensus. |
+| **Guinea (President)** | **Mamady Doumbouya** | December 2025 | Elected President of Guinea. |
+| **Czech Republic (Prime Minister)** | **Andrej Babis** | December 2025 | Sworn in as Prime Minister of the Czech Republic. |
+| **NASA (15th Administrator)** | **Jared Isaacman** | December 2025 | Sworn in as the 15th Administrator of NASA. |
+| **INTERPOL (President)** | **Lucas Philippe** | November 2025 | Elected President of the International Criminal Police Organization (INTERPOL) in Lyon, France. |
+| **Ireland (President)** | **Catherine Connolly** | November 2025 | Sworn in as President of Ireland. |
+| **Bolivia (President)** | **Rodrigo Paz Pereira** | November 2025 | Assumed office as President of Bolivia. |
+| **Seychelles (President)** | **Patrick Herminie** | October 2025 | Sworn in as President of Seychelles. |
+| **UK Secret Intelligence Service (MI6)** | **Blaise Metreweli** | October 2025 | Appointed **first woman Chief ('C') in MI6's history**. |
+| **Thailand (Prime Minister)** | **Anutin Charnvirakul** | September 2025 | Sworn in as Prime Minister of Thailand. |
+| **Ukraine (Prime Minister)** | **Yulia Svyrydenko** | July 2025 | Sworn in as Prime Minister of Ukraine. |
+| **Air New Zealand (CEO)** | **Nikhil Ravishankar** | July 2025 | Indian-origin executive appointed CEO of Air New Zealand. |
+
+---
+
 ## January 2026
 
 ### Leaders in the India–EU meeting

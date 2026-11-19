@@ -15,6 +15,85 @@
 
 ---
 
+## High-Yield Sports Spine (Olympics, Paralympics, Asian & National Games)
+
+### 1. Paris 2024 Olympic Games (Complete Indian Board)
+
+| Dimension | Factual Key |
+| :--- | :--- |
+| **Host City & Dates** | **Paris, France** (26 July – 11 August 2024); Motto: *Games Wide Open* (*Ouvrons grand les Jeux*) |
+| **Mascot** | **The Phrygian Cap** (*The Olympic Phryge*) |
+| **India's Total Haul** | **6 Medals** (**0 Gold, 1 Silver, 5 Bronze**) — Overall Rank: **71st** |
+| **Opening Ceremony Flag Bearers**| **P. V. Sindhu** (Badminton) & **Sharath Kamal** (Table Tennis) |
+| **Closing Ceremony Flag Bearers**| **Manu Bhaker** (Shooting) & **P. R. Sreejesh** (Hockey) |
+| **Medal Table Topper** | **United States of America** (40 Gold, 44 Silver, 42 Bronze = 126 Total); 2nd: China (40 Gold, 91 Total) |
+
+#### Indian Medallists at Paris Olympics 2024:
+1. **Neeraj Chopra — SILVER (Men's Javelin Throw):** Threw **89.45 m**. (Gold won by Arshad Nadeem of Pakistan with an Olympic record throw of 92.97 m). Neeraj became the first track & field athlete of independent India to win back-to-back Olympic medals (Gold in Tokyo + Silver in Paris).
+2. **Manu Bhaker — BRONZE (Women's 10m Air Pistol):** First Indian woman to win an Olympic medal in shooting.
+3. **Manu Bhaker & Sarabjot Singh — BRONZE (10m Air Pistol Mixed Team):** Manu Bhaker scripted history as the **first Indian athlete in independent India to win two medals at a single Olympic Games**!
+4. **Swapnil Kusale — BRONZE (Men's 50m Rifle 3 Positions):** First Indian shooter to win an Olympic medal in the 50m 3P event.
+5. **Indian Men's Hockey Team — BRONZE:** Defeated Spain 2–1 in the bronze medal match under captain Harmanpreet Singh (Harmanpreet was the tournament's top scorer with 10 goals). Marked the retirement match of legendary goalkeeper **P. R. Sreejesh**.
+6. **Aman Sehrawat — BRONZE (Men's Freestyle 57 kg Wrestling):** Defeated Darian Cruz (Puerto Rico) 13–5. At **21 years and 24 days**, Aman became the **youngest individual Olympic medallist in Indian history** (breaking PV Sindhu's record).
+- *(Note: Lakshya Sen from Almora, Uttarakhand finished 4th in Men's Singles Badminton after reaching the semi-finals).*
+
+---
+
+### 2. Paris 2024 Paralympic Games (India's All-Time Best Record)
+
+| Dimension | Factual Key |
+| :--- | :--- |
+| **Host City** | **Paris, France** (28 August – 8 September 2024) |
+| **India's Total Haul** | **29 Medals** (**7 Gold, 9 Silver, 13 Bronze**) — Highest ever tally! |
+| **India's Overall Rank** | **18th Position** (Historic top-20 finish) |
+| **Flag Bearers** | Opening: **Sumit Antil** (Javelin) & **Bhagyashree Jadhav** (Shot put); Closing: **Harvinder Singh** & **Preeti Pal** |
+| **Double Medallist** | **Preeti Pal** won 2 Bronze medals (Women's 100m T35 & 200m T35) — 1st Indian woman track athlete to win two Paralympic medals. |
+| **Iconic Archer** | **Sheetal Devi** (armless archer shooting with feet) won Bronze in Mixed Team Compound with Rakesh Kumar. |
+
+#### India's 7 Gold Medallists at Paris Paralympics 2024:
+1. **Avani Lekhara** (Women's 10m Air Rifle Standing SH1 — defended Tokyo Gold with Paralympic record 249.7).
+2. **Nitesh Kumar** (Para Badminton Men's Singles SL3).
+3. **Sumit Antil** (Men's Javelin Throw F64 — defended Tokyo Gold with Paralympic record 70.59 m).
+4. **Harvinder Singh** (Men's Individual Recurve Archery — 1st Indian archer to win Gold at Paralympics).
+5. **Dharambir** (Men's Club Throw F51 — set Asian record 34.92 m).
+6. **Praveen Kumar** (Men's High Jump T64 — set Asian record 2.08 m).
+7. **Navdeep Singh** (Men's Javelin Throw F41 — personal best 47.32 m).
+
+---
+
+### 3. 19th Asian Games (Hangzhou, China) & National Games
+
+| Major Games | Edition & Venue | India's Performance & Key Highlights |
+| :--- | :--- | :--- |
+| **19th Asian Games** | **Hangzhou, China** (Sep–Oct 2023) | **107 Medals (28 Gold, 38 Silver, 41 Bronze)** — India finished **4th** (breached the 100-medal barrier: *"Iss Baar 100 Paar"*). Mascots: Congcong, Lianlian, Chenchen. |
+| **4th Asian Para Games**| **Hangzhou, China** (Oct 2023) | **111 Medals (29 Gold, 31 Silver, 51 Bronze)** — India finished **5th**. |
+| **37th National Games** | **Goa** (Oct–Nov 2023) | Champions: **Maharashtra** (won Raja Bhalindra Singh Trophy with 228 medals, 80 gold). Mascot: *Moga* (Indian Bison). |
+| **38th National Games** | **Uttarakhand** (Host State) | Host venues: **Dehradun, Haridwar, Haldwani, Rudrapur, Rishikesh**. Mascot: **Himalayan Monal** (State Bird of Uttarakhand). |
+
+---
+
+### 4. Sports Personalities & Honors of Uttarakhand
+
+| Sportsperson | Hometown & Discipline | High-Yield Prelims Achievements |
+| :--- | :--- | :--- |
+| **Lakshya Sen** | Almora (Badminton) | Commonwealth Games Gold (2022), World Championship Bronze, Arjuna Awardee; finished **4th at Paris 2024 Olympics**. |
+| **Chirag Sen** | Almora (Badminton) | Senior National Men's Singles Champion (2023/24); elder brother of Lakshya Sen. |
+| **Mansi Negi** | Chamoli (20 km Race Walk) | Won **Gold medal at World University Games (Chengdu)**; broke National Under-20 record. |
+| **Ankita Dhyani** | Pauri Garhwal (Athletics) | Represented India at Paris 2024 Olympics in Women's 5000m. |
+| **Paramjeet Singh Bisht**| Chamoli (20 km Race Walk) | Qualified and represented India at Paris 2024 Olympics. |
+| **Suraj Panwar** | Dehradun (20 km Race Walk) | Silver medallist at Youth Olympics; represented India at Paris 2024 Olympics (Marathon Race Walk Relay). |
+| **Sneha Rana** | Dehradun (Cricket) | Senior all-rounder, Indian Women's National Cricket Team; standout performances in Test cricket. |
+| **Ekta Bisht** | Almora (Cricket) | First international cricketer from Uttarakhand; 1st Indian bowler (male or female) to take a T20I hat-trick. |
+| **Vandana Katariya** | Haridwar (Field Hockey) | Padma Shri (2022); 1st Indian woman to score an Olympic hat-trick in hockey (Tokyo 2020). |
+
+---
+
+### 5. Other Major Championship Foundations (Late 2025)
+
+- **FIDE World Cup 2025:** Hosted in **Goa, India** (30 Oct – 27 Nov 2025). Champion: Grandmaster **Javokhir Sindarov** of Uzbekistan.
+
+---
+
 ## January 2026
 
 ### Padma sports names
@@ -325,6 +404,15 @@ The **23rd** Commonwealth Games ended in **Glasgow, Scotland**. **Australia** to
 - Remember **Major Dhyan Chand**.
 - National slogan in coverage: **Khelega Bharat, Jeetega Bharat**.
 
+### 12th Men's Asia Cup Hockey 2025 (Rajgir Sports Complex)
+- **Tournament**: Held in September 2025 at the newly constructed **Rajgir Sports Complex (Bihar)**.
+- **Champion**: **India defeated South Korea 4–1** in the final on **7 September 2025**.
+- **Significance**: Ended an **8-year Asia Cup title drought** and secured India's direct qualification for the **2026 FIH Men's Hockey World Cup** (co-hosted by Belgium and the Netherlands).
+
+### World Para Athletics Championships 2025 (High Jump T63 Gold)
+- **Historical Feat**: **Shailesh Kumar** (Islam Nagar, Jamui district, Bihar) won India's **first-ever Gold medal** in the **Men's High Jump T63 event**.
+- **Record**: Cleared an Asian and Championship record height of **1.91 metres**. Co-national Varun Bhati won the Bronze medal.
+
 ### 16th Hockey India Sub-Junior Men National Championship 2026
 - **Venue**: Hosted at **Rajgir Sports Complex (Bihar)**.
 - **Gold**: **Uttar Pradesh** defeated Madhya Pradesh **5–2** in the final.
@@ -393,86 +481,120 @@ The Indian shooting contingent dominated the **ISSF Junior World Championship** 
 
 ---
 
-## Comprehensive Sports Current Affairs (Ghatna Chakra Eye Drishti 2026)
+## Comprehensive Sports Current Affairs (Verified Official Records)
 
-### Grand Slam Lawn Tennis Tournaments (2025–2026)
+### Grand Slam Lawn Tennis Tournaments (2024–2025 Complete Board)
 
 | Grand Slam | Men's Singles Champion | Men's Singles Runner-Up | Women's Singles Champion | Women's Singles Runner-Up |
 | :--- | :--- | :--- | :--- | :--- |
-| **Australian Open 2026** | **Carlos Alcaraz** (Spain) | Novak Djokovic (Serbia) | **Elena Rybakina** (Kazakhstan) | Aryna Sabalenka (Belarus) |
-| **French Open 2026** | **Alexander Zverev** (Germany) | Flavio Cobolli (Italy) | **Mirra Andreeva** (Russia) | Maja Chwalinska (Poland) |
-| **Wimbledon 2025** | **Jannik Sinner** (Italy) | Carlos Alcaraz (Spain) | **Iga Swiatek** (Poland) | Amanda Anisimova (USA) |
-| **US Open 2025** | **Carlos Alcaraz** (Spain) | Jannik Sinner (Italy) | **Aryna Sabalenka** (Belarus) | Amanda Anisimova (USA) |
+| **Australian Open 2024** | **Jannik Sinner** (Italy) | Daniil Medvedev (Russia) | **Aryna Sabalenka** (Belarus) | Zheng Qinwen (China) |
+| **French Open (Roland Garros) 2024** | **Carlos Alcaraz** (Spain) | Alexander Zverev (Germany) | **Iga Swiatek** (Poland) | Jasmine Paolini (Italy) |
+| **Wimbledon 2024** | **Carlos Alcaraz** (Spain) | Novak Djokovic (Serbia) | **Barbora Krejcikova** (Czech Republic) | Jasmine Paolini (Italy) |
+| **US Open 2024** | **Jannik Sinner** (Italy) | Taylor Fritz (USA) | **Aryna Sabalenka** (Belarus) | Jessica Pegula (USA) |
 
-- **The Rare "Sunshine Double" (2026)**: In March 2026, both **Jannik Sinner** (Men's) and **Aryna Sabalenka** (Women's) achieved the historic "Sunshine Double" by winning the **Indian Wells Open** and the **Miami Open** back-to-back in the same calendar year.
-- **Davis Cup Finals 2025**: Hosted in Italy (Nov 2025); **Italy** defeated Spain to claim their **4th Davis Cup title** (and **3rd consecutive title**).
-- **Billie Jean King Cup Finals 2025**: Held in Shenzhen, China; **Italy** defeated USA to lift the premier women's international team trophy.
+- **Historic Indian Milestone**: **Rohan Bopanna** (India) partnered with Matthew Ebden (Australia) to win the **Australian Open 2024 Men's Doubles title**, making Bopanna the **oldest Grand Slam champion in the Open Era at age 43**.
+- **Davis Cup 2024**: **Italy** defeated Netherlands to win back-to-back titles; led by Jannik Sinner.
+- **Billie Jean King Cup 2024**: Held in Malaga, Spain; **Italy** defeated Slovakia to lift the premier women's team championship.
 
 ---
 
-### Major Cricket Tournaments & Global Honors (2025–2026)
+### Major Cricket Tournaments & Global Honors (Verified Official Records)
 
-#### Indian Premier League (IPL) 2026 — 19th Edition
-- **Timeline & Final**: 28 March – 31 May 2026; Final held at **Narendra Modi Stadium, Ahmedabad**.
-- **Champions**: **Royal Challengers Bengaluru (RCB)** (2nd IPL title); defeated **Gujarat Titans** in the final.
-- **Player of the Match (Final)**: **Virat Kohli** (RCB).
-- **Most Valuable Player (MVP) & Orange Cap**: **Vaibhav Suryavanshi** (Rajasthan Royals) — 15-year-old batting sensation from Samastipur, Bihar; scored **776 runs** (youngest player ever to win the Orange Cap at 15 years 65 days); smashed **72 sixes** in a single season (surpassing Chris Gayle's long-standing record of 59 sixes).
-- **Purple Cap (Most Wickets)**: **Kagiso Rabada** (Gujarat Titans) — **29 wickets**.
-- **Fair Play Award**: **Punjab Kings**.
-- **Highest Individual Score**: **KL Rahul** (Delhi Capitals) — **152* runs** vs Punjab Kings (highest by any Indian batsman in IPL history).
-- **Fastest Fifty**: **Urvil Patel** (Chennai Super Kings) — 13 balls (equalling Yashasvi Jaiswal's record).
+#### ICC Men's T20 World Cup 2024 — 9th Edition
+- **Host Nations**: Co-hosted by **West Indies and USA** (1–29 June 2024); first major ICC tournament with matches staged in the USA (New York, Florida, Texas).
+- **Final**: Held at **Kensington Oval, Bridgetown, Barbados** on 29 June 2024.
+- **Champions**: **India** defeated South Africa by **7 runs** in a thrilling final; India's **2nd Men's T20 World Cup title** (first since 2007 in South Africa under MS Dhoni).
+- **Captains**: **Rohit Sharma** (India) and **Aiden Markram** (South Africa).
+- **Player of the Match (Final)**: **Virat Kohli** (India) — 76 runs off 59 balls.
+- **Player of the Tournament**: **Jasprit Bumrah** (India) — 15 wickets, economy rate of 4.17.
+- **Leading Wicket-Takers**: **Arshdeep Singh** (India) and **Fazalhaq Farooqi** (Afghanistan) — 17 wickets each.
+- **Leading Run-Scorer**: **Rahmanullah Gurbaz** (Afghanistan) — 281 runs.
+- **Retirement Milestones**: **Rohit Sharma**, **Virat Kohli**, and **Ravindra Jadeja** announced their retirement from T20 Internationals following the triumph. Rahul Dravid concluded his tenure as Head Coach.
 
-#### ICC Men's T20 World Cup 2026 — 10th Edition
-- **Host Nations**: Co-hosted by **India and Sri Lanka** (7 Feb – 8 March 2026); 20 participating nations, 55 matches.
-- **Debut Nation**: **Italy** participated for the first time in Men's T20 World Cup history.
-- **Final**: Held at **Narendra Modi Stadium, Ahmedabad** on 8 March 2026.
-- **Champions**: **India** (record **3rd Men's T20 World Cup title**); defeated **New Zealand** in the final.
-- **Player of the Tournament**: **Sanju Samson** (India) — 24 sixes.
-- **Player of the Match (Final)**: **Jasprit Bumrah** (India).
-- **Most Wickets**: **Jasprit Bumrah** and **Varun Chakaravarthy** (India) — **14 wickets each**.
-- **Most Runs**: **Sahibzada Farhan** (Pakistan) — **383 runs**.
-- **Fastest Century**: **Finn Allen** (New Zealand) — 33 balls vs South Africa.
+#### Indian Premier League (IPL) 2024 — 17th Edition
+- **Timeline & Final**: 22 March – 26 May 2024; Final held at **MA Chidambaram Stadium (Chepauk), Chennai**.
+- **Champions**: **Kolkata Knight Riders (KKR)** (3rd IPL title: 2012, 2014, 2024); defeated **Sunrisers Hyderabad (SRH)** by 8 wickets in the final (Captained by Shreyas Iyer; Mentor: Gautam Gambhir).
+- **Player of the Match (Final)**: **Mitchell Starc** (KKR) — 2/14.
+- **Most Valuable Player (MVP)**: **Sunil Narine** (KKR) — 488 runs and 17 wickets (3rd MVP award of his IPL career).
+- **Orange Cap (Most Runs)**: **Virat Kohli** (Royal Challengers Bengaluru) — **741 runs** in 15 matches (average 61.75).
+- **Purple Cap (Most Wickets)**: **Harshal Patel** (Punjab Kings) — **24 wickets** in 14 matches.
+- **Emerging Player of the Season**: **Nitish Kumar Reddy** (Sunrisers Hyderabad).
+- **Fair Play Award**: **Sunrisers Hyderabad**.
 
-#### ICC Men's Under-19 World Cup 2026 — 16th Edition
-- **Host Nations**: Co-hosted by **Zimbabwe and Namibia** (15 Jan – 6 Feb 2026).
-- **Champions**: **India** (record **6th U-19 World Cup title**); defeated **England** in the final.
-- **Captain of India**: **Ayush Mhatre**.
-- **Player of the Final & Tournament**: **Vaibhav Suryavanshi** (India) — blasted **175 runs off 80 balls** in the final (highest individual score in U-19 World Cup final history); smashed a world record **30 sixes** in the tournament.
+#### TATA Women's Premier League (WPL) 2024 — 2nd Edition
+- **Timeline & Final**: 23 February – 17 March 2024; Final held at **Arun Jaitley Stadium, New Delhi**.
+- **Champions**: **Royal Challengers Bangalore (RCB)** (maiden WPL title); defeated **Delhi Capitals** by 8 wickets (Captained by Smriti Mandhana).
+- **Player of the Match (Final)**: **Sophie Molineux** (RCB).
+- **Orange Cap (Most Runs)**: **Ellyse Perry** (RCB) — **347 runs**.
+- **Purple Cap (Most Wickets)**: **Shreyanka Patil** (RCB) — **13 wickets**.
+- **Most Valuable Player (MVP)**: **Deepti Sharma** (UP Warriorz) — scored 295 runs and took 10 wickets (including a hat-trick).
 
-#### TATA Women's Premier League (WPL) 2026
-- **Champions**: **Royal Challengers Bengaluru (RCB)** (2nd consecutive title); defeated **Delhi Capitals** in the final.
-- **MVP & Purple Cap**: **Sophie Devine** (Gujarat Giants).
-- **Orange Cap (Most Runs)**: **Smriti Mandhana** (RCB).
-- **Hat-trick**: **Nandani Sharma** (Delhi Capitals).
+#### ICC Women's T20 World Cup 2024 — 9th Edition
+- **Host**: **United Arab Emirates (UAE)** (Dubai and Sharjah; 3–20 October 2024, relocated from Bangladesh due to political unrest).
+- **Final**: Held at **Dubai International Cricket Stadium**.
+- **Champions**: **New Zealand** (maiden ICC Women's T20 World Cup title); defeated **South Africa** by 32 runs in the final (Captained by Sophie Devine).
+- **Player of the Match (Final) & Player of the Tournament**: **Amelia Kerr** (New Zealand) — scored 43 runs & took 3/24 in the final; took record 15 wickets in the tournament.
 
-### Major Hockey, Football & Badminton Milestones (2025–2026)
+#### ICC Men's Under-19 Cricket World Cup 2024
+- **Host**: **South Africa** (Jan–Feb 2024).
+- **Champions**: **Australia** (4th title); defeated **India** by 79 runs in the final at Willowmoore Park, Benoni (India captained by Uday Saharan).
+- **Player of the Tournament**: **Kwena Maphaka** (South Africa) — 21 wickets.
 
-#### Field Hockey
-- **Men's Hero Hockey India League (HIL) 2025–26**: **Vedanta Kalinga Lancers** (2nd title); runner-up: Ranchi Royals. Player of Tournament: Amandeep Lakra.
-- **Women's Hero Hockey India League (HIL) 2025–26**: **SG Pipers**; runner-up: Shrachi Rarh Bengal Tigers. Player of Tournament: Navneet Kaur.
-- **FIH Men's Junior Hockey World Cup 2025**: Hosted in **Tamil Nadu (Chennai and Madurai)**; Mascot: *'Kangeyam'* bull. **Germany** won its record 8th title (runner-up: Spain; **India finished 3rd**).
-- **31st Sultan Azlan Shah Cup 2025**: Ipoh, Malaysia. **Belgium** won its maiden title; **India** finished runners-up (captained by Sanjay).
+#### Domestic Cricket Honors (2023–2024 / 2024–2025)
+- **Ranji Trophy 2023–24**: **Mumbai** defeated Vidarbha by 169 runs at Wankhede Stadium to lift their record **42nd Ranji Trophy** title (Captained by Ajinkya Rahane; Player of the Tournament: Tanush Kotian).
+- **Irani Cup 2024**: **Mumbai** drew against Rest of India at BRSABV Ekana Stadium, Lucknow, winning the title on 1st-innings lead (Sarfaraz Khan scored 222*).
+- **Duleep Trophy 2024–25**: **India A** won the title (Captained by Mayank Agarwal; held at Anantapur, Andhra Pradesh).
+- **Vijay Hazare Trophy 2023–24**: **Haryana** defeated Rajasthan at Rajkot to win their maiden title (Captained by Ashok Menaria).
+- **Syed Mushtaq Ali Trophy (SMAT) 2023–24**: **Punjab** defeated Baroda at Mohali to win their maiden title.
+
+---
+
+### Major Football, Hockey & Badminton Milestones (Verified Official Records)
 
 #### Football
-- **Best FIFA Football Awards 2025 & Ballon d'Or 2025**:
-  - Best Men's Player / Ballon d'Or: **Ousmane Dembélé** (PSG / France).
-  - Best Women's Player / Ballon d'Or: **Aitana Bonmatí** (Barcelona / Spain).
-- **FIFA Under-20 World Cup 2025**: Hosted in Chile; **Morocco** won its **first-ever title**, defeating Argentina. Golden Ball: **Othmane Maamma** (Morocco).
-- **Durand Cup 2025**: **NorthEast United FC** defended its title (2nd consecutive title), defeating Diamond Harbour FC in the final.
-- **Santosh Trophy 2025–26**: **Services (SSCB)** defeated Kerala in the final.
-- **AFC Women's Asian Cup 2026**: Hosted in Australia; **Japan** won its 3rd title, defeating Australia.
-- **SAFF Under-20 Championship 2026**: Hosted in Male, Maldives; **Bangladesh** defeated India in the final.
-- **SAFF Under-19 Women's Championship 2026**: Pokhara, Nepal; **India** defeated Bangladesh in the final.
-- **FIFA World Cup 2026 Official Mascots**: **Maple the Moose** (Canada), **Zayu the Jaguar** (Mexico), and **Clutch the Bald Eagle** (USA).
+- **68th Ballon d'Or 2024 (28 October 2024 | Théâtre du Châtelet, Paris)**:
+  - **Men's Ballon d'Or**: **Rodri** (Rodrigo Hernández Cascante — Manchester City & Spain); first Spanish player to win since Luis Suárez in 1960.
+  - **Women's Ballon d'Or**: **Aitana Bonmatí** (FC Barcelona & Spain; 2nd consecutive win).
+  - **Kopa Trophy (Best U-21 Player)**: **Lamine Yamal** (FC Barcelona & Spain).
+  - **Yashin Trophy (Best Goalkeeper)**: **Emiliano Martínez** (Aston Villa & Argentina; first to win twice).
+  - **Gerd Müller Trophy (Top Scorer)**: **Harry Kane** (Bayern Munich/England) & **Kylian Mbappé** (PSG/Real Madrid/France) — 52 goals each.
+  - **Johan Cruyff Trophy (Men's Coach of the Year)**: **Carlo Ancelotti** (Real Madrid).
+  - **Johan Cruyff Trophy (Women's Coach of the Year)**: **Emma Hayes** (Chelsea / USA Women).
+  - **Men's Club of the Year**: **Real Madrid**; **Women's Club of the Year**: **FC Barcelona**.
+- **UEFA Euro 2024 (Germany | June–July 2024)**:
+  - Final at Olympiastadion, Berlin; **Spain** defeated **England** 2–1 to claim a record **4th UEFA European Championship** title.
+  - **Player of the Tournament**: **Rodri** (Spain).
+  - **Young Player of the Tournament**: **Lamine Yamal** (Spain — 17 years old, youngest player in Euro history).
+- **Copa América 2024 (USA | June–July 2024)**:
+  - Final at Hard Rock Stadium, Miami; **Argentina** defeated **Colombia** 1–0 (extra-time goal by Lautaro Martínez) to claim their record **16th Copa América** title.
+  - **Golden Boot**: **Lautaro Martínez** (Argentina, 5 goals).
+  - **Best Player**: **James Rodríguez** (Colombia).
+- **UEFA Champions League 2023–24**: **Real Madrid** defeated Borussia Dortmund 2–0 at Wembley Stadium, London, to lift their record **15th European Cup / UCL title**.
+- **133rd Durand Cup 2024**: **NorthEast United FC** defeated Mohun Bagan Super Giant in Kolkata to win their **maiden Durand Cup title**.
+- **77th Santosh Trophy (2023–24)**: **Services** defeated Goa 1–0 at Golden Jubilee Stadium, Yupia (Arunachal Pradesh — first time hosted in Arunachal Pradesh).
+
+#### Field Hockey
+- **Paris Olympics 2024 Men's Hockey**:
+  - **Gold**: **Netherlands** (defeated Germany in shootout).
+  - **Silver**: **Germany**.
+  - **Bronze**: **India** defeated Spain 2–1 (captain **Harmanpreet Singh** scored both goals); marked **PR Sreejesh's** farewell international match.
+  - **Tournament Top Scorer**: **Harmanpreet Singh** (India) — **10 goals**.
+- **Hero Asian Champions Trophy 2024 (Hulunbuir, Inner Mongolia, China)**:
+  - **India** defeated China 1–0 in the final to lift a record **5th Asian Champions Trophy title** (Captained by Harmanpreet Singh; Jugraj Singh scored the winning goal).
+- **FIH Men's Hockey Pro League 2023–24**: **Australia** won the men's title; **Netherlands** won the women's title.
 
 #### Badminton
-- **Thomas & Uber Cup 2026 (Denmark)**:
-  - **Thomas Cup (Men)**: **China** defeated France.
-  - **Uber Cup (Women)**: **South Korea** defeated China.
-- **All England Open Badminton Championships 2026**: Men's Singles runner-up: **Lakshya Sen** (India) (lost final to Lin Chun-yi of Chinese Taipei).
-- **Para Badminton World Championships 2026 (Manama, Bahrain)**: India won 15 medals (2 Gold, 5 Silver, 8 Bronze); **Pramod Bhagat** won Gold in Men's Singles SL3 and Men's Doubles SL3–SL4 (with Sukant Kadam).
-- **BWF Thailand Masters 2026**: Women's Singles title won by **Devika Sihag** (India).
-- **Syed Modi India International 2025 (Lucknow, UP)**: Women's Doubles title won by **Treesa Jolly & Gayatri Gopichand Pullela** (India).
+- **BWF Thomas & Uber Cup 2024 (Chengdu, China)**:
+  - **Thomas Cup (Men)**: **China** defeated Indonesia 3–1 in the final.
+  - **Uber Cup (Women)**: **China** defeated Indonesia 3–0 in the final.
+- **All England Open Badminton Championships 2024**:
+  - Men's Singles: **Jonatan Christie** (Indonesia) defeated Anthony Sinisuka Ginting (all-Indonesian final).
+  - Women's Singles: **Carolina Marín** (Spain) defeated Akane Yamaguchi (Japan).
+  - India's **Lakshya Sen** reached the Men's Singles semi-finals.
+- **Paris Olympics 2024 Badminton**:
+  - Men's Singles Gold: **Viktor Axelsen** (Denmark, 2nd consecutive Olympic gold).
+  - Women's Singles Gold: **An Se-young** (South Korea).
+  - Lakshya Sen finished 4th in Men's Singles (lost bronze playoff to Lee Zii Jia of Malaysia).
 
 ---
 

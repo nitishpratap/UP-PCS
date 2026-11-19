@@ -15,6 +15,29 @@
 
 ---
 
+## High-Yield Scheme Foundation Anchors (Late 2025)
+
+| Scheme / Mission | Approval Date & Ministry | Financial Outlay | Core Objective |
+| :--- | :--- | :--- | :--- |
+| **Mission for Aatmanirbharta in Pulses** | **1 October 2025** <br> (Union Cabinet) | **₹11,440 crore** <br> (2025–26 to 2030–31) | Self-sufficiency in pulses production, expanding acreage, seed hubs, and assured procurement. |
+| **MY Bharat Mobile App** | **1 October 2025** <br> (Ministry of Youth Affairs) | — | Digital empowerment platform for youth leadership and community participation. |
+| **PM-SETU Initiative** | **4 October 2025** <br> (Ministry of Skill Development) | **₹60,000 crore** (Centrally Sponsored) | Upgrades **1,000 Government ITIs** on a **hub-and-spoke model** (200 hub ITIs and 800 spoke ITIs). |
+| **Angikaar – 2025 Campaign** | **4 September 2025** <br> (MoHUA — PMAY-U 2.0) | — | Nationwide urban saturation drive across **>5,000 ULBs** for PMAY-U 2.0 and Credit Risk Guarantee Trust (CRGFTLIH). |
+| **MERITE Scheme** | **8 August 2025** <br> (Union Cabinet / MoE) | Multi-year central support | Multidisciplinary Education and Research Improvement in Technical Education; covers **275 technical institutions** (175 engineering colleges + 100 polytechnics) from **2025–26 to 2029–30** under NEP 2020. |
+| **e-SafeHER Programme** | **13 April 2026** <br> (MeitY + C-DAC + Reliance Fdn) | — (ISEA Programme) | Cybersecurity awareness and safe digital participation training for **10 lakh (1 million) rural women** over 3 years. |
+| **DHRUVA Policy** | **October 2025** <br> (Dept of Posts, MoC) | — | Digital Hub for Reference and Unique Virtual Address; standardises digital addressing infrastructure across India. |
+| **Mission Digital Shram Setu** | **October 2025** <br> (NITI Aayog) | — | National AI roadmap under *"AI for Inclusive Societal Development"* for India's **490 million informal workers**. |
+| **'We RISE' Initiative** | **17 October 2025** <br> (NITI Aayog WEP + DP World) | — | Women Entrepreneurs Reimagining Inclusive and Sustainable Enterprises; accelerating MSME market access. |
+| **Model Youth Gram Sabha (MYGS)** | **October 2025** <br> (MoPR / NEP 2020) | — | Hands-on democratic governance and procedural training for students based on constitutional Gram Sabhas under **Article 243**. |
+| **Kisan Rin Portal (KRP)** | **September 2023** <br> (MoA&FW / MISS–KCC) | Digitised IS + PRI claims | Before KRP, banks submitted **Interest Subvention (IS)** and **Prompt Repayment Incentive (PRI)** claims **manually to RBI and NABARD**. KRP digitises claims for Kisan Credit Card interest support. |
+| **National Urban Innovation Stack (NUIS)** | MoHUA + **NIUA** Digital Blueprint | Shared urban digital public good | Stack approach for interoperable urban e-governance. Digital Blueprint jointly developed by **Ministry of Housing and Urban Affairs** and **National Institute of Urban Affairs (NIUA)**. Trap: not MeitY-only / not NITI Aayog alone. |
+| **Nyaya Setu AI Chatbot** | **Department of Justice** under **DISHA** | Voice-first legal assistant | Multimodal, multilingual AI legal help for citizens (voice/text; many Indian languages). Mascot **Dishika**. Multilingual stack linked with **BHASHINI** (ASR / Shrutlekh-type tools). Trap: “Anuvaadini” as the only translation name is weak — official coverage stresses **BHASHINI**. |
+| **PRAVAAH (RBI)** | Launched **28 May 2024**; mandatory path stressed from **1 May 2025** | Regulatory approvals portal | Full form: **Platform for Regulatory Application, Validation And AutHorisation**. Used for RBI authorisations / licences / approvals, including **NBFC** CoR and related requests; also surrender/processing of certificates in that workflow. Trap: not e-Kuber, DAKSH, or UDGAM. |
+| **Samagra Shiksha** | MoE; SSA + RMSA + Teacher Education | School education umbrella | Merged **Sarva Shiksha Abhiyan**, **Rashtriya Madhyamik Shiksha Abhiyan**, and **Teacher Education**. **Mid-Day Meal / PM POSHAN** is **not** a Samagra component — it stays a separate nutrition scheme. |
+| **'Nirbhaya Nisha' Initiative** | **March 2026** <br> (Kerala Government / Kerala Police) | State Police modernization | Night-time women safety network (**9:00 PM to 5:00 AM**) integrating **112 helpline**, **Pol-App SOS**, Pink Patrol, and AI safety poles. |
+
+---
+
 ### 'Nirbhaya Nisha' Initiative | Kerala Police | March 2026
 
 **What happened**

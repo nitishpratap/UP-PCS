@@ -15,6 +15,92 @@
 
 ---
 
+## High-Yield Space & Defence Foundational Spine (2024–2025 Matrix)
+
+> **Exam Focus:** UPPCS & UKPCS Prelims regularly test ISRO landmark missions, launch vehicles, payloads, and bilateral military exercises (especially exercises conducted at high-altitude training areas in Uttarakhand like Auli and Pithoragarh).
+
+### 1. ISRO Landmark Missions & Space Milestones
+
+| Mission | Launch Vehicle / Date | Orbit / Destination | Scientific Objective / Key Highlights |
+| :--- | :--- | :--- | :--- |
+| **Chandrayaan-3** | **LVM3-M4** <br> (14 July 2023) | Lunar South Pole <br> (Landed **23 Aug 2023**) | • Lander: **Vikram**; Rover: **Pragyan**.<br>• Landing site named **Shiv Shakti Point**; Chandrayaan-2 crash site named **Tiranga Point**.<br>• India became the **1st country to soft-land near lunar South Pole**, 4th country overall to land on Moon.<br>• **23 August** declared **National Space Day**.<br>• Payloads: ChaSTE (thermal), ILSA (seismicity), RAMBHA-LP (plasma), APXS & LIBS (chemical composition).<br>• *Hop Experiment:* Vikram hopped 50 cm; revealed 2-layer stratigraphy in top 6.5 cm of regolith. |
+| **Aditya-L1** | **PSLV-C57** <br> (2 Sep 2023) | Halo orbit around **Sun-Earth Lagrange Point 1 (L1)** (~1.5 million km) | • India's **first dedicated solar observatory** in space.<br>• Inserted into L1 halo orbit on **6 January 2024**.<br>• Key payloads: **VELC** (Visible Emission Line Coronagraph - primary payload built by IIA Bengaluru), **SUIT** (Solar Ultraviolet Imaging Telescope), ASPEX, PAPA. |
+| **XPoSat** (X-ray Polarimeter Satellite) | **PSLV-C58** <br> (1 Jan 2024) | Low Earth Orbit (~650 km) | • India's first dedicated polarimetry mission to study celestial X-ray sources (black holes, neutron stars).<br>• World's **2nd such mission** after NASA's IXPE.<br>• Payloads: **POLIX** (RRI Bengaluru) & **XSPECT** (URSC). |
+| **Lunar Trailblazer** (NASA / Caltech) | **SpaceX Falcon 9** <br> (26 Feb 2025) | Planned lunar polar orbit (contact lost after launch) | • Smallsat mission to **detect and map water** (H₂O / OH / ice) on the Moon’s surface and in permanently shadowed regions.<br>• Instruments: **HVM3** spectrometer (JPL) and **Lunar Thermal Mapper (LTM)** (University of Oxford / UKSA).<br>• Rideshare with Intuitive Machines **IM-2**. Mission ended **31 July 2025** after two-way contact could not be restored.<br>• Primary objective in stems = **map lunar water**, not build a full 3D Moon model or test rovers. |
+| **Gaganyaan Programme** | **Human-Rated LVM3 (HLVM3)** | Low Earth Orbit (400 km) | • 3-member crew for 3 days.<br>• Astronaut designates announced Feb 2024: Gp Capt **Prashanth Nair**, Gp Capt **Ajit Krishnan**, Gp Capt **Angad Pratap**, Wg Cdr **Shubhanshu Shukla**.<br>• Female humanoid robot: **Vyommitra**. |
+| **NISAR Satellite** | **GSLV-F16** <br> (30 July 2025) | Sun-Synchronous Polar Orbit (747 km circular, 98.4°) | • Landmark NASA–ISRO Earth Observation collaboration.<br>• World's **first dual-band radar imaging satellite** using **L-band (NASA)** and **S-band (ISRO)** SAR.<br>• Features 12-m unfurlable mesh reflector antenna on 9-m boom; **SweepSAR** technology; 12-day Earth repeat cycle; mass **2,393 kg**.<br>• 18th GSLV flight, 12th with indigenous cryogenic upper stage. |
+| **LVM3-M6 / BlueBird Block-2** | **LVM3-M6** <br> (24 Dec 2025) | Low Earth Orbit (LEO) | • 104th launch from Sriharikota; 9th flight of LVM3 (100% success rate); 3rd dedicated commercial mission.<br>• Launched **AST SpaceMobile (USA)** BlueBird Block-2 direct-to-cell satellite.<br>• **Heaviest payload launched by LVM3 from Indian soil: 6,100 kg**!<br>• Largest commercial communication satellite deployed in LEO (223 m² phased array antenna). |
+| **Chandrayaan-4** | Under development <br> (Target **2028**) | Lunar South Pole | • Approved by Union Cabinet on **18 Sept 2024** (Outlay: **₹2,104 crore**).<br>• **Lunar Sample Return Mission**: Land, collect lunar rock/soil samples, and safely return them to Earth.<br>• Involves 5 modules (Propulsion, Lander, Ascender, Transfer, Re-entry); crucial precursor to 2040 crewed Moon landing. |
+| **Venus Orbiter Mission (VOM)** | Under development <br> (Target **March 2028**) | Venus Orbit | • Approved by Union Cabinet on **18 Sept 2024** (Outlay: **₹1,236 crore**).<br>• India's **2nd interplanetary mission** (after Mangalyaan/MOM); studies Venusian atmosphere, surface, and solar wind interactions. |
+| **Bharatiya Antariksh Station (BAS-1)** | Under development <br> (First module by **2028**) | Low Earth Orbit (~400 km) | • Expanded Gaganyaan mandate approved Sept 2024 to build **BAS-1** (Base module).<br>• Target: 52-tonne modular space station operational by **2035**; manned Indian landing on the Moon by **2040**. |
+| **Next Generation Launch Vehicle (NGLV / 'Surya')** | Development phase | Low Earth Orbit & Moon trajectories | • Approved Sept 2024 to succeed LVM3; 3-stage heavy-lift vehicle with reusable liquid-oxygen/methane 1st stage.<br>• Payload: **30 tonnes to LEO** (3x LVM3 capacity); vital backbone for BAS modules and lunar expeditions. |
+
+### Indigenous ATP and LCH names (high-yield)
+
+- **Kavach** is India’s indigenous **Automatic Train Protection (ATP)** system for railway collision avoidance. It is **not** Rakshak / Tri-Netra / Traintel.
+- **Prachand** is the IAF name of HAL’s indigenous **Light Combat Helicopter (LCH)**, inducted at **Jodhpur (October 2022)**. Dhruv / Rudra / Tejas / Cheetah are **different** platforms. If a stem asks for the LCH inducted into the IAF and **Prachand is not in the options**, the key is often **None of the above**.
+- **Zorawar** is India’s indigenous **Light Tank (25 tonnes)** developed by **DRDO** and **Larsen & Toubro (L&T)** for high-altitude mountain warfare in Eastern Ladakh; features a 105 mm gun, amphibious capability, and C-UAS anti-drone suite. Named after Dogra military general Zorawar Singh Kahluria.
+
+| **Axiom Mission 4 (Ax-4)** | **SpaceX Falcon-9** <br> (25 June – 15 July 2025) | International Space Station (ISS) | • Spacecraft: SpaceX Crew Dragon **'Grace' (C213)**.<br>• Gp Capt **Shubhanshu Shukla** (born in **Lucknow, UP**) served as **Pilot**.<br>• **1st Indian astronaut to visit ISS**; 2nd Indian citizen in orbit after Rakesh Sharma (1984) after 41 years.<br>• Commander: Peggy Whitson (USA); Crew: Tibor Kapu (Hungary), Slawosz Uznanski (Poland). Docked at Harmony Module for 18 days; splashed down in Pacific Ocean. |
+| **Kalam 1200 / Vikram-1** | Static Test <br> (8 August 2025) | SDSC-SHAR Sriharikota | • **Skyroot Aerospace** (Hyderabad) tested 1st stage motor of **Vikram-1** rocket.<br>• 11m long, 1.7m diameter monolithic composite motor, 30 tonnes solid propellant (longest monolithic motor built at Solid Propellant Plant, Sriharikota).<br>• Vikram-1 payload: 350 kg to 500 km LEO, 260 kg to SSPO. |
+
+---
+
+### 2. High-Yield Bilateral & Multilateral Military Exercises (With Uttarakhand & UP Venues)
+
+| Exercise Name | Participating Nations | Arm / Service | Frequent Host Locations / High-Yield Notes |
+| :--- | :--- | :--- | :--- |
+| **Surya Kiran** | **India – Nepal** | Army | Alternates between **Pithoragarh (Uttarakhand)** & Saljhandi (Nepal). Counter-insurgency & mountain warfare. *(High-yield UKPCS hook)* |
+| **Yudh Abhyas** | **India – USA** | Army | Conducted at **Auli (Chamoli, Uttarakhand)** — High-altitude cold-weather warfare. *(Crucial UKPCS hook)* |
+| **Dustlik** | **India – Uzbekistan** | Army | Conducted at **Pithoragarh (Uttarakhand)** and Termez (Uzbekistan). |
+| **Mitra Shakti** | **India – Sri Lanka** | Army | Alternates (e.g. Pune / Aundh). |
+| **Vajra Prahar** | **India – USA** | Special Forces | Bakloh (HP) / Umroi (Meghalaya) / Idaho (USA). |
+| **Dharma Guardian** | **India – Japan** | Army | Camp Imazu (Japan) / Mahajan (Rajasthan). |
+| **Garuda Shakti** | **India – Indonesia** | Special Forces | Alternates between India and Indonesia. |
+| **Varuna, Garuda, Shakti**| **India – France** | Navy (Varuna), Air Force (Garuda), Army (Shakti) | Bilateral multi-service exercises. |
+| **Nomadic Elephant** | **India – Mongolia** | Army | Ulaanbaatar (Mongolia) / Umroi (Meghalaya). |
+| **Malabar** | **QUAD (India, USA, Japan, Australia)** | Navy | Multilateral naval exercise in Indo-Pacific. |
+
+---
+
+### High-Yield Biotech, Computing & Space Foundation (Late 2025)
+
+- **TOP 500 Supercomputers (66th Edition — Nov 2025, SC25 St. Louis):**
+  - **Global Exascale Leaders:**
+    1. **El Capitan** (USA — Lawrence Livermore National Laboratory): **1.809 exaFLOP/s** (1,809 PFlop/s Rmax, 11.34 million cores; World #1).
+    2. **Frontier** (USA — Oak Ridge National Lab): 1,353 PFlop/s Rmax.
+    3. **Aurora** (USA — Argonne National Lab): 1,012 PFlop/s Rmax.
+    4. **JUPITER Booster** (Germany — Forschungszentrum Jülich): 1,000 PFlop/s Rmax (*Europe's first exascale supercomputer*).
+    5. **Eagle** (USA — Microsoft Azure): 561.2 PFlop/s Rmax.
+  - **India's 5 Supercomputers in Global TOP 500:**
+    1. **Rank 188 — AIRAWAT-PSAI:** Located at **C-DAC, Pune** (Rmax 8.50 PFlop/s, Rpeak 13.17 PFlop/s; India's fastest supercomputer).
+    2. **Rank 196 — Arka:** Located at **IITM, Pune** (Rmax 8.28 PFlop/s, Rpeak 10.61 PFlop/s).
+    3. **Rank 251 — Arunika:** Located at **NCMRWF, Noida (Uttar Pradesh)** (Rmax 5.94 PFlop/s, Rpeak 7.40 PFlop/s; crucial weather forecasting system).
+    4. **Rank 338 — Pratyush:** Located at **IITM, Pune** (Rmax 3.76 PFlop/s, Rpeak 4.01 PFlop/s).
+    5. **Rank 469 — Arka AI/ML:** Located at **IITM, Pune** (Rmax 2.70 PFlop/s, Rpeak 3.75 PFlop/s).
+- **First Indigenous CRISPR-Based Gene Therapy (19 Nov 2025):** India launched its first indigenous CRISPR Cas-based gene therapy for the clinical management of **Sickle Cell Disease**.
+- **First Indigenous Antibiotic — Nafithromycin:** India's first indigenously developed and approved novel macrolide antibiotic, targeted against drug-resistant respiratory infections.
+- **First Indigenous 64-Bit Microprocessor — DHRUV64 (15 Dec 2025):** India's first indigenous 64-bit dual-core microprocessor developed by **C-DAC** (Centre for Development of Advanced Computing).
+- **Spiral Galaxy 'Alaknanda' (Dec 2025):** Giant spiral galaxy discovered by Indian astrophysicists at **NCRA-TIFR**, Pune.
+- **Green Hydrogen Plant for Railways:** India's first green hydrogen production plant for powering trains commissioned at **Jind, Haryana**.
+- **First Indigenous Pilot Trainer Aircraft 'HANSA-3 NG' (29 Nov 2025):** Production version launched by **CSIR-National Aerospace Laboratories (CSIR-NAL)**, Bengaluru; features an all-composite airframe designed for civil (PPL/CPL) and military pilot training.
+- **Agni-Prime Rail-Based Test (24 Sept 2025):** India successfully launched the new-generation surface-to-surface ballistic missile **Agni-Prime** (strike range: **1,000 to 2,000 km**; payload: 1,500–3,000 kg) from a specially designed **rail-based mobile launcher**, placing India among select nations with canisterised rail launch capability.
+- **TASL Defence Facility in Morocco (23 Sept 2025):** Defence Minister Rajnath Singh and Moroccan counterpart inaugurated **Tata Advanced Systems Limited's (TASL)** defence manufacturing facility in **Berrechid, Morocco** — **India's first overseas private defence manufacturing plant**, producing the **Wheeled Armoured Platform (WhAP) 8x8** for the Royal Moroccan Army.
+- **ICGS 'Adamya' Commissioned (19 Sept 2025):** First vessel of the **Adamya-class** (series of 8 Fast Patrol Vessels built by Goa Shipyard Limited) commissioned at **Paradip Port, Odisha**.
+- **INS Arnala Commissioned (18 June 2025):** First of eight indigenously designed and built Anti-Submarine Warfare Shallow Water Crafts (ASW-SWC) commissioned at Visakhapatnam; built by **GRSE** in PPP with **L&T Shipyard**; named after historic Arnala Island off Vasai, Maharashtra (Chhatrapati Shivaji Maharaj legacy).
+- **INS Nistar Commissioned (18 July 2025):** India's **first indigenously designed and built Diving Support Vessel (DSV)** commissioned at Visakhapatnam; built entirely by **Hindustan Shipyard Limited (HSL)** for deep-sea submarine rescue operations.
+- **INS Tamal Commissioned (1 July 2025):** Commissioned at **Yantar Shipyard in Kaliningrad, Russia**; 8th stealth frigate under **Project 1135.6 (Tushil-class)**; officially marked as the **last foreign-built warship of the Indian Navy**.
+- **Astra BVRAAM Test (11 July 2025):** DRDO and IAF flight-tested the Astra Beyond Visual Range Air-to-Air Missile equipped with an **indigenous active RF seeker** from a Su-30MKI fighter off Odisha, confirming strike capability over **100 km**.
+- **Akash Prime High-Altitude Test (16 July 2025):** Tested by Army Air Defence and DRDO in high-altitude **Ladakh**; features an active RF seeker; seamlessly integrated with **'Akashteer'** (indigenous automated air defence control system).
+- **Pralay Quasi-Ballistic Missile User Trials (28–29 July 2025):** Successful consecutive launches of surface-to-surface solid-fuel missile (range: **150–500 km**; payload: 350–700 kg) from Dr. APJ Abdul Kalam Island.
+- **Agni-5 Launch (20 August 2025):** Strategic Forces Command (SFC) tested canister-based ICBM/IRBM Agni-5 (declared range **up to 5,000 km**) from Chandipur.
+- **Rudrastra Hybrid Drone Test (11 June 2025):** Indian Army tested **Rudrastra**, a hybrid VTOL UAV developed by **Solar Defence & Aerospace Limited (SDAL)** at Pokhran (range: **170 km**, flight endurance: **90 minutes**).
+- **Dhvani Hypersonic Missile:** DRDO advanced development of **Dhvani**, a next-generation **Hypersonic Glide Vehicle (HGV)** capable of speeds exceeding **Mach 5 (>7,400 km/h)** and an operational range of **6,000 to 10,000 km**.
+- **Indian Space Industry E-Catalogue:** Launched as India's first digital repository mapping domestic space-sector capabilities and industrial supply chains during the **5th Indian Space Congress 2026** in New Delhi.
+- **India's First Private EO Satellite Constellation (EO-PPP):** On 21 January 2026, **IN-SPACe** signed an agreement with the Pixxel-led consortium **"Allied Orbits"** (Pixxel Space India, Piersight Space, SatSure Analytics, Dhruva Space) to invest over **₹1,200 crore** across 5 years to launch **12 indigenous Earth Observation satellites** (panchromatic, multispectral, hyperspectral, and microwave SAR).
+
+---
+
 ## January 2026
 
 ### LR-AShM hypersonic anti-ship missile | shown on Republic Day 2026
@@ -689,6 +775,27 @@ Raksha Mantri Rajnath Singh released the apex long-term defence blueprint titled
   2. **Era of Consolidation (2030–2040)**: Operationalizing layered anti-missile and integrated air defence grids, offensive cyber capabilities, and sovereign military space architecture.
   3. **Era of Excellence (2040–2047)**: Achieving an entirely self-reliant, all-domain expeditionary military force by the centenary of Independence.
 
+### SHANTI Act, 2025 & Long-Term Nuclear Power Roadmap
+
+**What happened**
+The **SHANTI Act, 2025** (received Presidential assent in December 2025) overhauls India's civilian nuclear legislative framework to dramatically ramp up clean base-load energy.
+
+**Core facts**
+- **National Nuclear Target**: Expanding nuclear power capacity to **100 GW by 2047** (current installed capacity stands at **8.78 GW** or ~3.1% of national power generation; slated to reach 22.38 GW by 2031–32).
+- **Private Sector Entry**: Legally permits private companies to participate in nuclear plant construction, routine operations, equipment manufacturing, and small modular reactor (SMR) development.
+- **Strategic Sovereign Monopoly**: The Central Government strictly retains exclusive control over sensitive fuel-cycle operations, uranium enrichment beyond notified thresholds, heavy water production, and spent-fuel reprocessing/nuclear waste management.
+- **Dispute Redressal Bodies**: Establishes the **Nuclear Damage Claims Commission** and the **Atomic Energy Redressal Advisory Council**.
+
+### Defence Procurement Manual 2025 (DPM 2025)
+- **Approval & Date**: Approved on **23 October 2025** by Defence Minister Rajnath Singh; came into effect on **1 November 2025**.
+- **Predecessor**: Completely supersedes the outdated **DPM 2009**.
+- **Crucial Prelims Distinction**: DPM 2025 strictly governs **Revenue Procurement** (routine maintenance, spare parts, rations, clothing, fuel, and minor equipment totaling ~**₹1 lakh crore annually**). It does **NOT** govern capital acquisitions (which are governed by the Defence Acquisition Procedure - DAP 2020).
+- **Core Principles**: Enhances operational jointness among the Army, Navy, and Air Force, slashes procurement timelines, and mandates preferential sourcing for domestic MSMEs and startups under Atmanirbhar Bharat.
+
+### Indian Maritime Doctrine 2025
+- **Release**: Released on **2 December 2025** by the Chief of the Naval Staff ahead of Navy Day (celebrated on **4 December 2025**).
+- **Central Theme**: ***"Combat Ready, Cohesive, Credible, and Aatmanirbhar Force"***, articulating the Navy's operational readiness to secure vital Sea Lines of Communication (SLOCs) and protect India's maritime sovereignty in the Indo-Pacific.
+
 ### India–UAE 8-Exaflop Supercomputing Cluster
 - **Agreement**: Term sheet finalized between India's **Centre for Development of Advanced Computing (C-DAC)** and UAE's AI major **G42** during the May 2026 bilateral summit.
 - **Scale**: Establishes a massive **8-exaflop supercomputing cluster** dedicated to training large language models (LLMs), climate modeling, and sovereign AI development across the Global South.
@@ -778,6 +885,16 @@ Raksha Mantri Rajnath Singh released the apex long-term defence blueprint titled
 - **Debut Date & Venue**: Announced on **18 June 2025** in Hyderabad.
 - **Innovation**: Bharat Sanchar Nigam Limited (BSNL) soft-launched **Quantum 5G Fixed Wireless Access (FWA)**.
 - **Technology Profile**: Indigenous, **SIM-less** fixed-wireless broadband solution delivering gigabit fibre-like speeds wirelessly over 5G radio frequencies to homes and remote enterprises.
+
+### India International Science Festival (IISF) 2025 (11th Edition)
+- **Dates & Venue**: Held from **6 to 9 December 2025** in **Panchkula, Haryana**.
+- **Theme**: *"Vigyan Se Samriddhi: for Atmanirbhar Bharat"* (Science for Prosperity: for a Self-Reliant India).
+- **Core Mission**: Bridging traditional knowledge systems with state-of-the-art scientific research and laboratory-to-society technology transfer.
+
+### WAVES Animation Bazaar & 8th India Joy 2025 (Hyderabad)
+- **Dates & Venue**: Held on **1 November 2025** in **Hyderabad**.
+- **Organizers**: Jointly organized by Government of Telangana, TVAGA (Telangana VFX, Animation and Gaming Association), and the Union Ministry of Information & Broadcasting.
+- **Strategic Announcement**: Announced the establishment of the **Indian Institute of Creative Technologies (IICT)** in Hyderabad to serve as the premier national institute for AVGC-XR (Animation, Visual Effects, Gaming, Comics, and Extended Reality).
 
 ### Project Samudrayaan & Deep Ocean Mission (MATSYA-6000)
 - **Deep Ocean Dives**: Two Indian aquanauts — **Commander (Retd) Jatinder Pal Singh** and **R. Ramesh** — successfully conducted preparatory deep-ocean training dives into the Atlantic Ocean aboard France's research submersible ***Nautile***.
@@ -1363,6 +1480,7 @@ D. Only 1
 **Ans: D.** Mahendragiri is sixth 17A.
 
 </details>
+
 
 ---
 

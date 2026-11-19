@@ -473,6 +473,28 @@ On **5 June 2026**, the Ministry of Statistics & Programme Implementation (MoSPI
 
 ---
 
+### National Health Accounts (NHA) Estimates 2022–23
+
+**What happened**
+The Ministry of Health and Family Welfare published the *National Health Accounts Estimates for India (2022–23)*, structured under the global *System of Health Accounts 2011 (SHA 2011)* framework.
+
+**High-Yield UPPCS Prelims Health Metrics**
+- **Total Health Expenditure (THE)**: **₹8,81,359 crore**, constituting **3.37% of GDP**.
+- **Per Capita Total Health Expenditure**: **₹6,373**.
+- **Current Health Expenditure (CHE)**: ₹7,66,814 crore (**87.00%** of THE); **Capital Expenditure**: ₹1,14,545 crore (**13.00%** of THE).
+- **Government Health Expenditure (GHE)**: **₹3,85,332 crore** (**43.72% of THE**, accounting for **1.48% of GDP**). Per capita GHE: **₹2,786**.
+- **Out-of-Pocket Expenditure (OOPE)**: **₹3,82,629 crore** (**43.41% of THE**). Per capita OOPE: **₹2,767**.
+- **Historical Paradigm Shift (Crucial Trap)**: **Government Health Expenditure (43.72%) now officially surpasses Household Out-of-Pocket Expenditure (43.41%)**, reversing decades of private out-of-pocket dominance!
+- **Private Health Insurance**: ₹81,012 crore (**9.19%** of THE).
+- **Pharmaceutical Spending**: Accounts for **29.6%** of Current Health Expenditure.
+- **AYUSH / Alternative Medicine**: Accounts for **3.5%** of CHE.
+- **Expenditure by Level of Care**:
+  - Primary Care: ~**46%** of CHE
+  - Secondary Care: ~**34%** of CHE
+  - Tertiary Care: ~**15%** of CHE
+  - *Within Government Health Spending alone, **Primary Healthcare commands 51%** of public funds.*
+
+---
 
 ### Insolvency and Bankruptcy Code (IBC) Completes 10 Years (2016–2026)
 
@@ -491,6 +513,25 @@ The **Insolvency and Bankruptcy Code, 2016** marked its **10th anniversary miles
 
 ---
 
+### Implementation of Four New Labour Codes | 21 November 2025
+
+**What happened**
+The Union Government officially notified the nationwide enforcement of the **Four New Labour Codes** with effect from **21 November 2025**, culminating the consolidation and rationalisation of **29 legacy central labour enactments**.
+
+**The Four Consolidated Codes**
+1. **The Code on Wages, 2019** (subsumes Payment of Wages Act 1936, Minimum Wages Act 1948, Payment of Bonus Act 1965, Equal Remuneration Act 1976).
+2. **The Industrial Relations Code, 2020** (subsumes Trade Unions Act 1926, Industrial Employment Standing Orders Act 1946, Industrial Disputes Act 1947).
+3. **The Code on Social Security, 2020** (subsumes Employees' Provident Funds Act 1952, ESI Act 1948, Maternity Benefit Act 1961, Payment of Gratuity Act 1972, etc.).
+4. **The Occupational Safety, Health and Working Conditions (OSH) Code, 2020** (subsumes Factories Act 1948, Mines Act 1952, Contract Labour Act 1970, Inter-State Migrant Workmen Act 1979, etc.).
+
+**Key High-Yield Prelims Provisions**
+- **Universal Minimum Wage & National Floor Wage**: Mandatory statutory right across all organized and unorganized employment sectors.
+- **Mandatory Appointment Letters**: Obligatory for all employees across every establishment, formalizing contractual employment.
+- **Social Security for Gig & Platform Workers**: First-ever statutory recognition and establishment of a dedicated Social Security Fund financed by aggregators (1–2% of turnover, capped at 5% of payout to workers).
+- **Preventive Healthcare**: Free annual health check-ups mandated for employees above 40/45 years of age in hazardous establishments.
+- **Ease of Compliance**: Single electronic registration, single unified license, and single integrated annual return replacing dozens of fragmented returns.
+
+---
 
 ### 10 Years of Unified Payments Interface (UPI) | 2016–2026
 
@@ -608,6 +649,21 @@ On **27 February 2026**, the Ministry of Statistics & Programme Implementation (
 
 ---
 
+### Banking Laws (Amendment) Act, 2025 | Effective 1 August 2025
+
+**What happened**
+The **Banking Laws (Amendment) Act, 2025** came into force on **1 August 2025**, amending five major banking statutes: Reserve Bank of India Act 1934, Banking Regulation Act 1949, State Bank of India Act 1955, Banking Companies (Acquisition and Transfer of Undertakings) Acts 1970 and 1980.
+
+**Key High-Yield Amendments**
+- **Substantial Interest Limit Enhanced**: The monetary threshold defining "substantial interest" in a company/firm for bank directors was **raised from ₹5 lakh to ₹2 crore** (the first revision since 1968, correcting for 57 years of economic expansion).
+- **Tenure of Directors in Cooperative Banks**: Maximum tenure of directors (other than Chairman/Whole-time Director) in Primary Cooperative Banks capped at **10 consecutive years** (up from 8 years).
+- **Nomination Facility Multiplied (Max 4 Nominees)**:
+  - **Bank Deposit Accounts**: Depositors can now nominate up to **4 nominees**, either *successively* (in order of priority) or *simultaneously* (with specified percentage shares of deposits).
+  - **Safe Deposit Lockers / Safe Custody Articles**: Up to **4 nominees** allowed *successively*.
+- **Standardized Reporting Fortnights**: Statutory reporting day for banks changed from alternate Fridays to fixed calendar fortnights: **1st to 15th** of the month and **16th to the end of the month**.
+- **Investor Protection**: Unclaimed dividends, matured deposits, and interest on shares transferred to the **Investor Education and Protection Fund (IEPF)**.
+
+---
 
 ### M. S. Sahoo Committee on Assured Payouts in NPS | PFRDA, 13 January 2026
 
@@ -620,6 +676,17 @@ The Pension Fund Regulatory and Development Authority (PFRDA) constituted a **15
 
 ---
 
+### Updated Poverty Estimates 2025 (Rangarajan Methodology)
+
+**What happened**
+The Department of Economic and Policy Research (DEPR), Reserve Bank of India, published a research paper in 2025 applying the **Dr. C. Rangarajan Committee poverty methodology (2014)** to the official *Household Consumption Expenditure Survey (HCES) 2022–23*.
+
+**Key Dramatic Poverty Reductions (2011–12 to 2022–23)**
+- **Rural Odisha**: Rural poverty plunged from **47.8% in 2011–12 down to 8.6% in 2022–23** (a massive 39.2 percentage point decline).
+- **Urban Bihar**: Urban poverty dropped sharply from **50.8% in 2011–12 down to 9.1% in 2022–23** (a 41.7 percentage point decline).
+- **Lowest Decline**: States with already low baseline poverty like **Kerala and Himachal Pradesh** recorded the smallest percentage point declines.
+
+---
 
 ### MoSPI Mascot & Regional Rural Banks (RRB) Corporate Identity
 
@@ -628,7 +695,56 @@ The Pension Fund Regulatory and Development Authority (PFRDA) constituted a **15
 
 ---
 
+### Nutritional Intake in India | NSO Report (HCES 2022–24)
 
+**What happened**
+The National Statistical Office (**NSO**), MoSPI, released the report on *Nutritional Intake in India* based on two consecutive rounds of Household Consumption Expenditure Surveys (**HCES 2022–23 and 2023–24**) covering August 2022 to July 2024.
+
+**Key Calorie, Protein & Fat Metrics**
+- **Average Daily Calorie Intake**:
+  - 2022–23: **2,233 kcal** (Rural) and **2,250 kcal** (Urban).
+  - 2023–24: **2,212 kcal** (Rural) and **2,240 kcal** (Urban).
+  - Indicates stable average energy intake in the **2,200–2,250 kcal/day** band.
+- **Fractile Class Convergence**:
+  - Calorie intake in bottom 5 fractile classes in rural and bottom 6 in urban increased in 2023–24 compared to 2022–23.
+  - In 2023–24: Top 5% fractile consumed **2,941 kcal** (Rural) and **3,092 kcal** (Urban); Bottom 5% consumed **1,688 kcal** (Rural) and **1,696 kcal** (Urban) — reflecting a narrowing consumption gap.
+- **Dietary Shift in Protein & Fat Sources**:
+  - Daily protein intake rose to **61.8 g** (Rural) and **63.4 g** (Urban) in 2023–24 (up from 59.3 g and 58.8 g in 2009–10).
+  - **Decline in Cereal Dominance**: Cereals' contribution to protein dropped from 60.2% to **45.9% in rural areas**, and from 51.3% to **38.7% in urban areas** since 2009–10.
+  - **Surge in Animal & Diversified Protein**: Egg, fish, and meat contribution rose from 5.9% to **12.4% in rural**, and 7.6% to **14.1% in urban** diets.
+- **Adjusted Daily Intake (Accounting for Outside Meals/Guests)**:
+  - Adjusted Calories: **2,191 kcal** (Rural) | **2,225 kcal** (Urban).
+  - Adjusted Protein: **61.2 g** (Rural) | **62.9 g** (Urban).
+  - Adjusted Fat: **59.7 g** (Rural) | **69.3 g** (Urban).
+
+---
+
+### Status of Tourist Inflow into India | Ministry of Tourism (11 August 2025)
+
+**What happened**
+The Ministry of Tourism released comprehensive official statistics on foreign tourist inflow, foreign exchange earnings, and tourism's contribution to the national economy. With overseas tourism offices rationalized, international tourism marketing is actively spearheaded through **Indian Diplomatic Missions abroad**.
+
+**Core Tourism Inflow & Economic Metrics**
+- **Foreign Tourist Arrivals (FTA)**:
+  - 2022: **64.37 lakh**
+  - 2023: **95.21 lakh**
+  - 2024: **99.52 lakh** (~9.95 million / near 1 crore mark).
+- **Foreign Exchange Earnings (FEE) from Tourism**:
+  - 2022: ₹1,69,917 crore
+  - 2023: ₹2,66,045 crore
+  - 2024 (Revised Estimate): **₹2,93,033 crore**.
+- **Tourism Sector's Share in India's GDP**:
+  - 2021–22: 1.75%
+  - 2022–23: 5.09%
+  - 2023–24 (Provisional Estimate): **5.22% of National GDP**.
+- **Top 5 Source Countries for FTA in 2024**:
+  1. **United States (USA)**: **18,04,586** (18.05 lakh — Rank 1!)
+  2. **Bangladesh**: **17,50,165** (17.50 lakh — Rank 2!)
+  3. **United Kingdom (UK)**: **10,22,587** (10.23 lakh — Rank 3!)
+  4. **Australia**: **5,18,205** (Rank 4)
+  5. **Canada**: **4,76,273** (Rank 5)
+
+---
 
 ### Third Advance Estimates of Agricultural Crops 2025–26 | Released 27 May 2026
 
@@ -700,6 +816,37 @@ The Cabinet Committee on Economic Affairs (**CCEA**) chaired by PM Narendra Modi
 
 ---
 
+### Basic Animal Husbandry Statistics (BAHS) 2025 | Released 26 November 2025
+
+**What happened**
+On **National Milk Day (26 November 2025)**, the Ministry of Fisheries, Animal Husbandry & Dairying released the *Basic Animal Husbandry Statistics 2025* based on the Integrated Sample Survey (ISS 2024–25).
+
+**Macroeconomic Weight of Livestock**
+- Livestock sector contributed **31% of total Agricultural GVA** and **5.5% of National GVA** in 2023–24.
+- Total livestock exports reached **₹66,249 crore** in 2024–25 (dominated by bovine meat).
+- **Milk Production (India #1 Globally)**:
+  - National Production: **247.87 million tonnes** (+3.58% growth).
+  - **Per Capita Availability**: **485 grams per day** (up from 319 g/day in 2014–15).
+  - **Top 5 Milk Producing States**:
+    1. **Uttar Pradesh**: **15.66%**
+    2. **Rajasthan**: **14.82%**
+    3. **Madhya Pradesh**: **9.12%**
+    4. **Gujarat**: **7.78%**
+    5. **Maharashtra**: **6.71%**
+    *(Top 5 states produce 54.09% of India's milk).*
+- **Egg Production (India #2 Globally)**:
+  - National Production: **149.11 billion eggs** (+4.44% growth).
+  - **Per Capita Availability**: **106 eggs per annum** (up from 62 in 2014–15).
+  - Commercial poultry accounts for **84.49%** of total egg production.
+  - **Top Egg Producing States**: 1. **Andhra Pradesh (18.37%)**, 2. Tamil Nadu (15.63%), 3. Telangana (12.98%), 4. West Bengal (10.72%), 5. Karnataka (6.67%).
+- **Meat Production (India #4 Globally)**:
+  - National Production: **10.50 million tonnes** (+2.46% growth). Poultry constitutes ~**50%** of total meat.
+  - **Top Meat Producing States**: 1. **West Bengal (12.46%)**, 2. **Uttar Pradesh (12.20%)**, 3. Maharashtra (11.57%), 4. Andhra Pradesh (10.84%), 5. Telangana (10.49%).
+- **Wool Production**:
+  - National Production: **34.57 million kg** (+2.63% growth).
+  - **Top Wool Producing States**: 1. **Rajasthan (47.85%)**, 2. Jammu & Kashmir (22.88%), 3. Gujarat (6.22%).
+
+---
 
 ### Startup India Completes 10 Years & States' Startup Ranking 5.0
 
@@ -771,6 +918,13 @@ The Ministry of Commerce & Industry notified Puducherry's first two Special Econ
 
 ---
 
+### Global Unicorn Index 2025 | Hurun Research Institute (26 June 2025)
+
+- Highlights **1,523 unicorns worldwide** across **52 countries and 307 cities**, commanding a combined valuation of **$5.6 trillion**.
+- Over **55% of global unicorns** were founded in the last 10 years.
+- 203 new unicorns emerged during the year, adding $565 billion in new value.
+
+---
 
 ### Forbes World's Billionaires List 2026 & Indians in Global Top 100
 
@@ -804,8 +958,52 @@ The Ministry of Commerce & Industry notified Puducherry's first two Special Econ
 
 ---
 
+### India–EFTA Trade and Economic Partnership Agreement (TEPA) | In Force 1 October 2025
 
+**What happened**
+The landmark **Trade and Economic Partnership Agreement (TEPA)** between India and the four developed nations of the **European Free Trade Association (EFTA — Switzerland, Norway, Iceland, and Liechtenstein)**, signed on 10 March 2024, officially **entered into force on 1 October 2025**.
 
+**Core Provisions & Economic Commitments**
+- **First FTA with Developed European Nations**: First trade agreement of its kind signed by India with a developed European bloc.
+- **14 Comprehensive Chapters**: Covering goods, services, rules of origin, IPR, investment promotion, and sanitary measures.
+- **Tariff Concessions**:
+  - EFTA offers duty concessions on **92.2% of its tariff lines, covering 99.6% of India's exports** (zero duty on non-agricultural and processed food products).
+  - India offers market access on **82.7% of its tariff lines, covering 95.3% of EFTA exports** (sensitivities in dairy, soya, coal, and domestic pharma strictly protected).
+- **$100 Billion Investment Pledge**: EFTA countries legally committed to facilitate **USD 100 billion in foreign direct investment into India over 15 years**, generating an estimated 1 million direct jobs.
+- **Gold Import Dynamics**: Over **80% of India's imports from EFTA consist of gold**, which remains insulated from tariff reductions.
+
+---
+
+### India's Foreign Direct Investment (FDI) Inflows in FY 2024–25
+
+**What happened**
+Government official estimates confirmed that gross FDI inflows into India rose to **USD 81.04 billion (provisional)** in FY 2024–25, registering a **14% increase** over USD 71.28 billion in FY 2023–24.
+
+**Long-Term Trend & Inflow Architecture**
+- Over the 11-year span (2014–2025), India accumulated **USD 748.78 billion in FDI**, marking a **143% surge** over the previous 11 years (2003–14: $308.38B).
+- **Top Sectoral Recipients of FDI Equity (FY 2024–25)**:
+  1. **Services Sector**: **19%** of total equity inflows (USD 9.35 billion, up 40.77%).
+  2. **Computer Software & Hardware**: **16%**.
+  3. **Trading**: **8%**.
+  - *Manufacturing FDI expanded by 18% to USD 19.04 billion.*
+- **Top Destination States for FDI Equity**:
+  1. **Maharashtra**: **39%** of total FDI equity inflows (Dominant #1 recipient).
+  2. **Karnataka**: **13%**.
+  3. **Delhi**: **12%**.
+- **Top Source Countries for FDI Equity**:
+  1. **Singapore**: **30%** share (Leading investing nation).
+  2. **Mauritius**: **17%** share.
+  3. **United States (USA)**: **11%** share.
+
+---
+
+### APEDA BHARATI Initiative | Agri-Export Acceleration (2 September 2025)
+
+- Launched by the **Agricultural and Processed Food Products Export Development Authority (APEDA)**.
+- **BHARATI** stands for: **Bharat's Hub for Agritech, Resilience, Advancement and Incubation for Export Enablement**.
+- Nurtures **100 agri-food and agri-tech startups** in its initial batch to propel India's agri-exports toward the national target of **$50 billion by 2030**.
+
+---
 
 ### NABARD 8th Rural Economic Conditions and Sentiments Survey (RECSS)
 
@@ -817,6 +1015,13 @@ The Ministry of Commerce & Industry notified Puducherry's first two Special Econ
 
 ---
 
+### Income Mobility in India (2014–2025) | CMIE Household Panel Study
+
+- Analyzed balanced panel data from CMIE Consumer Pyramids Household Survey across Top 10%, Middle 40%, and Bottom 50%.
+- Households experiencing downward mobility rose from 14% (2015) to **26.8% in 2025**; upward mobility rose from 14.1% to **23.5%**.
+- Highest vulnerability observed in rural households, with **29% of rural households worse off than in 2014**.
+
+---
 
 ### High-Yield Short Economic & Financial News
 
