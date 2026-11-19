@@ -751,10 +751,8 @@ Do not park the 18th Summit in **Rio** or **Kazan**. Those are older venues. Sep
   - **23rd G20 Summit (2028)**: Republic of Korea (South Korea).
 
 ### 11. 2nd WHO Global Summit on Traditional Medicine (17–19 December 2025 | New Delhi)
-- **Host & Venue**: Co-hosted by the **World Health Organization (WHO)** and India's **Ministry of Ayush** at **Bharat Mandapam, New Delhi**.
-- **Theme**: *"Restoring balance: The science and practice of health and well-being"*.
-- **Institutional Background**: Followed the inaugural 1st WHO Global Summit on Traditional Medicine held in **Gandhinagar, Gujarat (August 2023)**.
-- **Global Hub**: Anchored to the world's first and only global outpost dedicated to indigenous healing systems — the **WHO Global Traditional Medicine Centre (GTMC)** located at **Jamnagar, Gujarat**.
+- **Host & Venue**: Co-hosted by WHO and Ministry of Ayush at Bharat Mandapam, New Delhi (following 1st summit in Gandhinagar, Aug 2023; linked to GTMC at Jamnagar).
+- *(Full summit outcomes, launches including MAISP and Ayush Mark, and official theme:* [Health & Vaccines — 2nd WHO Traditional Medicine Summit](13_Health_Vaccines.md#2nd-who-global-traditional-medicine-summit--bharat-mandapam-new-delhi--1719-december-2025)*).*
 
 ### 12. G7 French Presidency: One Health Summit 2026 (5–7 April 2026 | Lyon, France)
 - **Host & Dates**: Convened in **Lyon, France**, coinciding with **World Health Day (7 April 2026)** under the French G7 Presidency.
@@ -906,6 +904,8 @@ Do not park the 18th Summit in **Rio** or **Kazan**. Those are older venues. Sep
 - **3rd International Ayurveda Congress (14–15 Nov 2025):** Organized by ICCR in São Paulo, Brazil, themed *"Diversity and Inclusion in Ayurveda: Care for every individual and all beings"*.
 - **World's 1st Commercial Upper 6GHz (U6GHz) Network:** Officially launched by UAE Telecommunications and Digital Government Regulatory Authority (TDRA) in April 2026.
 - **Frankfurt Airport & BLR Airport Strategic Cargo MoU (25 Feb 2026):** Strategic cargo corridor linking Kempegowda International Airport (Bengaluru) with Frankfurt Airport (first dedicated air freight bridge with an Indian cargo hub).
+- **1st Proposed IIT Offshore Campus in West Africa (Nigeria):** The Government of India announced plans to establish the **first Indian Institute of Technology (IIT) offshore campus in West Africa in Nigeria** (following IIT Madras in Zanzibar, Tanzania, and IIT Delhi in Abu Dhabi, UAE).
+- **India–US Drug Policy Executive Working Group:** Held its inaugural bilateral meeting in **Washington, D.C. (January 2026)**; the Indian delegation was led by **Monika Ashish Batra** (Joint Secretary, Ministry of Home Affairs / NCB); focused on joint disruption of illicit synthetic opioids (fentanyl precursors), darknet narcotics syndicates, and financial money laundering.
 
 ---
 

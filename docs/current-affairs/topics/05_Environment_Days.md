@@ -190,10 +190,9 @@ The Ministry of Environment, Forest and Climate Change (MoEFCC) notified compreh
 
 ### Other April day themes
 
-- **World Autism Awareness Day (2 April):** Autism and Humanity — Every Life Has Value.
 - **World Heritage Day (18 April):** keep the year’s ICOMOS theme only after locking an official note.
-- **World Malaria Day (25 April):** Driven to End Malaria: Now We Can. Now We Must.
 - **National Panchayati Raj Day:** **24 April** every year (Constitution Day link for Panchayats is 24 April 1993).
+- *(Note: Major health days like World Autism Day and World Malaria Day are catalogued in [Health & Vaccines — April Health Days](13_Health_Vaccines.md#other-april-health-days)).*
 
 ### India’s first water-neutral railway depot
 
@@ -252,7 +251,7 @@ On World Environment Day, India designated **Jai Prakash Narayan Bird Sanctuary 
 
 **Core facts**
 
-- Official name: **Jai Prakash Narayan Bird Sanctuary**.
+- Official sanctuary title: **Jai Prakash Narayan Bird Sanctuary** (commonly known as Surha Tal).
 - Common name: **Surha Tal**.
 - District: **Ballia**, Uttar Pradesh.
 - India total: **100**.
@@ -454,21 +453,7 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
   - **First Wetlands in India (1981)**: **Chilika Lake** (Odisha) and **Keoladeo National Park** (Rajasthan).
   - **Continental & Global Rank**: India ranks **1st in South Asia / Asia** and **3rd globally** in total Ramsar sites (behind UK: 175 and Mexico: 144).
 
-| # | UP Ramsar Site | District | Designated / Notified |
-|---|----------------|----------|-----------------------|
-| 1 | Upper Ganga River (Brijghat to Narora stretch) | Bulandshahr / Hapur / Sambhal | 8 November 2005 |
-| 2 | Nawabganj Bird Sanctuary (Shahid Chandra Shekhar Azad) | Unnao | 19 September 2019 |
-| 3 | Sarsai Nawar Jheel | Etawah | 19 September 2019 |
-| 4 | Samaspur Bird Sanctuary | Rae Bareli | 3 October 2019 |
-| 5 | Sandi Bird Sanctuary | Hardoi | 26 September 2019 |
-| 6 | Parvati Arga Bird Sanctuary | Gonda | 2 December 2019 |
-| 7 | Saman Bird Sanctuary | Mainpuri | 2 December 2019 |
-| 8 | Sur Sarovar (Keetham Lake) | Agra | 21 August 2020 |
-| 9 | Haiderpur Wetland | Muzaffarnagar / Bijnor | 13 April 2021 |
-| 10 | Bakhira Wildlife Sanctuary | Sant Kabir Nagar | 29 June 2021 |
-| 11 | Patna Bird Sanctuary | Etah | 4 December 2025 |
-| 12 | Shekha Jheel Bird Sanctuary (99th Ramsar Site of India) | Aligarh | 19 January 2026 |
-| 13 | Jai Prakash Narayan Bird Sanctuary / Surha Tal (100th Ramsar Site of India) | Ballia | Designated 5 June 2026 |
+*(Detailed chronological notification board of all 13 UP Ramsar sites with districts:* [UP Special — 13 Ramsar Sites Table](08_UP_Special.md#uttar-pradesh-achieves-13-ramsar-sites-milestone-world-environment-day-2026)*).*
 
 - **Recent Additions in Other States (2025–26)**:
   - **Chhattisgarh's 1st Ramsar Site**: **Kopra Reservoir** (Bilaspur district; notified 12 December 2025).

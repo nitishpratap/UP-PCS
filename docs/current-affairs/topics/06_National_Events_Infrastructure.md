@@ -741,6 +741,7 @@ Prime Minister **Narendra Modi** dedicated and laid foundation stones for multip
 | **Vemgal (Karnataka)** | **Airbus H-125 Final Assembly Line** | 17 Feb 2026 | PM Modi and Emmanuel Macron inaugurated India's 1st private sector helicopter assembly line set up by **Tata Advanced Systems Limited (TASL)** and **Airbus**. |
 | **Kaniyambetta (Kerala)** | **1st Disaster Living Lab** | August 2025 | Established India's first panchayat-level disaster-focused living laboratory for decentralized risk mitigation. |
 | **Korba (Chhattisgarh)** | **1st All-Women Coal Central Workshop** | 5 Oct 2025 | SECL (Coal India subsidiary) commissioned India's first heavy equipment central workshop managed and operated entirely by women. |
+| **Ropar / Rupnagar (Punjab)** | **North India's 1st Glass Skywalk / Bridge** | Early 2026 | Built across the **Sutlej River**, becoming North India's first glass-bottomed suspension skywalk/bridge. |
 
 ---
 
@@ -789,6 +790,20 @@ Prime Minister **Narendra Modi** dedicated and laid foundation stones for multip
   - **Kerala**: Notified as India's **first 100% digitally literate state** under the statewide *'Digi Kerala'* campaign.
   - **Maharashtra**: Launched the country's first dedicated network of **Menopause Clinics** across public district hospitals and urban primary health centres.
   - **NHAI 4 Guinness World Records (NH-544G)**: Set on the **Bengaluru–Kadapa–Vijayawada Economic Corridor** (NH-544G) in January 2026 for continuous bituminous concrete paving (28.89 lane km in 24 hours; 10,655 MT laid in 24 hours; and 57,500 MT continuous paving over 156 lane km).
+- **PM Narendra Modi Record Tenure (22 March 2026)**:
+  - On **22 March 2026**, Narendra Modi completed **8,931 cumulative days** as an elected head of government (Chief Minister of Gujarat: 4,610 days + Prime Minister of India: 4,321 days).
+  - Surpassed the previous all-time record of **8,930 days** held by former Sikkim Chief Minister **Pawan Kumar Chamling** to become the longest-serving elected head of government in Indian history.
+- **Assam Constitutes 8th State Pay Commission (Early 2026)**:
+  - **Assam** became the **first State in India** to constitute its **8th State Pay Commission**, headed by former IAS officer **Subhash Chandra Das** *(Note: Distinguish from the 8th Central Pay Commission headed by Justice Ranjana Prakash Desai)*.
+- **'Bharat Taxi' — India's 1st National Cooperative Mobility Platform**:
+  - Launched by Union Minister of Cooperation **Amit Shah** at Vigyan Bhawan, New Delhi; India's first cooperative-led ride-hailing app, operating on a zero-commission model with driver-partners as equity owners.
+- **PLASTINDIA 2026 (Bharat Mandapam, New Delhi)**:
+  - 12th International Plastics Exhibition held **5–10 February 2026**; Theme: *"Bharat Next - Driving Sustainable Plastics Innovations"*.
+- **Delhi 'Lakhpati Bitiya Yojana' (2 March 2026)**:
+  - Launched by President Droupadi Murmu in New Delhi; financial empowerment and maturity savings bond scheme for girl children born in Delhi government healthcare facilities.
+- **State Leadership Transitions**:
+  - **Maharashtra**: **Sunetra Pawar** sworn in as Deputy Chief Minister (**31 January 2026**).
+  - **Manipur**: **Yumnam Khemchand Singh** took oath as Chief Minister (**4 February 2026**).
 
 ---
 

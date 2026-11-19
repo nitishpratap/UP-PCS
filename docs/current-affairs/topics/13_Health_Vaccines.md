@@ -112,7 +112,7 @@ Union Home Minister **Amit Shah** laid the foundation stone for India's first st
 
 - **3 new All India Institutes of Ayurveda**.
 - Upgrade of AYUSH pharmacies and drug testing labs.
-- Upgrade of the **WHO Global Traditional Medicine Centre** at **Jamnagar**.
+- Infrastructure modernization of the WHO Global Traditional Medicine Centre (GTMC) at **Jamnagar**.
 
 **Hospital capacity**
 
@@ -311,15 +311,9 @@ The Ministry of Health and Family Welfare (**MoHFW**) released the national fact
   - **Stunting (chronic)**: **29.3%** (significant drop from 35.5% in NFHS-5).
   - **Wasting (acute)**: **18.7%**; **Severe Wasting**: **5.2%**.
   - **Underweight**: **31.8%** (down from 32.1%).
-- **Women's Health & Autonomy**:
-  - **Independent Bank Account**: **89.0%** (up from 78.6%).
-  - **Internet Use**: **64.3%**.
-  - **Mobile Phone Ownership**: **63.6%**.
-  - **Spousal Violence**: Experienced by **22.3%** of ever-married women (declined from 29.3%).
-- **Demographics & Coverage**:
-  - **Health Insurance**: **60.2%** of households covered by health insurance/financing scheme (up from 41.4%).
-  - **Elderly Population ($\ge$60 years)**: **12.9%**.
-  - **Overweight or Obese Adults (BMI $\ge$ 25)**: Women **30.7%**, Men **26.8%**.
+- **Lifestyle & Health Insurance**:
+  - **Adult Obesity (BMI $\ge$ 25)**: Women **30.7%**, Men **26.8%**; **Health Insurance Coverage**: **60.2%** of households.
+- *Complete socioeconomic, digital, gender autonomy and demographic indicators:* [Indices & Reports — NFHS-6 Full Board](07_Indices_Reports.md#national-family-health-survey-nfhs-6--released-may-2026).
 
 ### Sample Registration System (SRS) Bulletin 2024 | Released 20 May 2026
 
@@ -598,7 +592,7 @@ D. 1, 2 and 3
 **Q6.** With reference to Biopharma SHAKTI, which of the following statements is/are correct?
 
 1. Outlay locked at ₹10,000 crore over five years.
-2. Coverage spoke of three new NIPER institutes and upgrading seven older ones.
+2. Coverage emphasized strengthening national biopharma clusters and upgrading existing NIPER institutes.
 3. Coverage spoke of 1,000+ clinical trial sites.
 
 Select the correct answer from the code given below:

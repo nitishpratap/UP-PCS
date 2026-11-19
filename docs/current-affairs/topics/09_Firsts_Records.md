@@ -53,9 +53,7 @@ On **27 January 2026**, India and the EU announced that FTA negotiations were co
 
 ### Firsts from sports and policy
 
-- India became the **first** team to **defend** the Men’s T20 World Cup title.
-- India became the **first host** country to win the Men’s T20 World Cup.
-- India became the **first** team to win the Men’s T20 World Cup **three times**.
+- **Men's T20 World Cup Records**: India created three unprecedented tournament records by becoming the **first team to defend the title**, the **first host nation to win**, and the **first 3-time champion**.
 - Gujarat became the **second** Indian state to pass a full UCC law after Uttarakhand.
 - NavIC fell below the minimum **four** positioning satellites after the IRNSS-1F clock failure.
 
@@ -67,8 +65,7 @@ On **27 January 2026**, India and the EU announced that FTA negotiations were co
 
 - Census 2027 is India’s **first** mainly **digital** Census with online **self-enumeration**.
 - **PFBR** at Kalpakkam attained **first criticality** (start of controlled fission) on **6 April 2026**.
-- **NASM-SR** maiden **salvo** launch from a helicopter (two missiles from the same platform).
-- **NASM-SR** is India’s **first indigenous air-launched anti-ship missile**.
+- **NASM-SR**: India’s first indigenous air-launched anti-ship missile conducted its maiden salvo firing from a naval helicopter off Odisha.
 - **INS Aridhaman** is India’s **third** indigenous SSBN.
 - **INS Taragiri** is the **fourth** Project 17A / Nilgiri-class frigate commissioned.
 - **Kankaria Coaching Depot** (Ahmedabad) was covered as India’s **first water-neutral** railway depot.
@@ -201,7 +198,7 @@ D. 1, 2 and 3
 **Q2.** With reference to India’s Men’s T20 World Cup win (March 2026), which of the following statements is/are correct?
 
 1. India became the first team to defend the Men’s T20 World Cup title.
-2. India became the first host country to win the Men’s T20 World Cup.
+2. India became the first country to win the Men’s T20 World Cup while serving as tournament host.
 3. Gujarat became the first Indian state to implement a Uniform Civil Code.
 
 Select the correct answer from the code given below:

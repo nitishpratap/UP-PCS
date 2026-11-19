@@ -704,26 +704,11 @@ To qualify as a Classical Language, a language must meet four stringent criteria
 
 ---
 
-### CCEA Approves Minimum Support Prices (MSP) for Rabi Crops | October 2026
+### Minimum Support Prices (MSP) for Rabi Crops (October 2026)
 
-**What happened**
-The Cabinet Committee on Economic Affairs (CCEA), chaired by Prime Minister **Narendra Modi**, approved the **Minimum Support Prices (MSP)** for all mandated **Rabi crops** for the upcoming marketing season to ensure remunerative prices to growers.
-
-**Mandated Rabi Crops MSP & Absolute Increase Board**
-
-| Rabi Crop | Revised MSP (₹/quintal) | Absolute Increase (₹/quintal) | Cost of Production (₹/q) | Margin / Return over Cost (%) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Wheat (गेहूँ)** | **₹2,425** | **₹150** | ₹1,128 | **115%** |
-| **Rapeseed & Mustard (सरसों)** | **₹5,950** | **₹300** *(Highest hike)* | ₹3,005 | **98%** |
-| **Barley (जौ)** | **₹1,980** | **₹130** | ₹1,238 | **60%** |
-| **Gram / Chana (चना)** | **₹5,650** | **₹210** | ₹3,531 | **60%** |
-| **Lentil / Masur (मसूर)** | **₹6,700** | **₹275** | ₹3,545 | **89%** |
-| **Safflower (कुसुम)** | **₹5,940** | **₹140** | ₹3,960 | **50%** |
-
-**Core Policy Architecture**
-- In line with the **Union Budget 2018–19** commitment, all MSPs are fixed at a level of **at least 1.5 times (minimum 50% margin)** over the all-India weighted average cost of production.
-- The highest return over cost is for **Wheat (115%)**, followed by **Rapeseed & Mustard (98%)** and **Lentil (89%)**.
-- The highest absolute increase in price was approved for **Rapeseed & Mustard (₹300 per quintal)**.
+- CCEA approved revised MSPs for all 6 mandated Rabi crops ensuring a minimum 50% margin over weighted average cost of production (A2+FL).
+- Highest absolute increase: **Rapeseed & Mustard (+₹300/q)**; Highest margin: **Wheat (115%, MSP: ₹2,425/q)**.
+- *Detailed crop-wise price board and cost breakdown:* [Economy, Budget & Trade — Rabi MSP Board](10_Economy_Budget_Trade.md#ccea-approves-minimum-support-prices-msp-for-rabi-crops--october-2026).
 
 ---
 

@@ -144,32 +144,12 @@ Some lists show early-2026 designation paperwork. For prelims, fact the **month 
 - **Padma Vibhushan:** **N Rajam** (Art), Uttar Pradesh.
 - Several Padma Shri names from UP were also announced. The full list is under [Awards](04_Awards.md).
 
-### UP Statehood Day (24 January 2026) — New Schemes
-
-**What happened**
-UP Statehood Day was celebrated at **Rashtra Prerna Sthal, Lucknow**. Union Home and Cooperation Minister **Amit Shah** attended as chief guest alongside CM Yogi Adityanath.
-
-**Core schemes launched**
-- **'One District, One Cuisine' (ODOC) Scheme:** Launched on the lines of ODOP to promote traditional and local culinary heritage of each district.
-- **Sardar Patel Industrial Area Scheme:** Inaugurated to accelerate balanced industrial infrastructure across districts.
-
-### Lucknow — India's First "Zero Fresh Waste Dump City" (21 January 2026)
-
-- **Lucknow** became the **first city in Uttar Pradesh** to attain the milestone of **"Zero Fresh Waste Dump City"**, processing 100% of its daily generated municipal solid waste without sending fresh unsegregated waste to legacy landfills.
-
-### UP Governor's Residence Renamed "Jan Bhavan" (17 January 2026)
-
-- The official residence of the Governor of Uttar Pradesh in Lucknow (formerly **Raj Bhavan**) has been officially renamed as ***"Jan Bhavan"***.
-
-### 86th All India Presiding Officers' Conference (AIPOC)
-
-- **Dates & Venue:** **19–21 January 2026** at the **Uttar Pradesh Vidhan Sabha, Lucknow**.
-- **Inauguration:** Addressed by Lok Sabha Speaker **Om Birla**.
-
-### Republic Day Parade 2026 — UP Tableau
-
-- **Uttar Pradesh Tableau Theme:** ***"Culture of Bundelkhand"*** (showcasing historical heritage, local arts, and folk culture of the Bundelkhand region).
-- *(Note: Ministry of Culture Tableau theme was "150 Years of Vande Mataram").*
+### January 2026 UP Milestones Quick Board
+- **UP Day (24 Jan 2026)**: ODOC & Sardar Patel Industrial Area schemes launched at Rashtra Prerna Sthal, Lucknow → [Full Details below](#one-district-one-cuisine-odoc-initiative).
+- **Raj Bhavan Renamed**: Officially renamed **"Jan Bhavan"** on 17 Jan 2026 → [Details below](#jan-bhavan-governors-residence-renamed).
+- **Zero Fresh Waste Dump City**: **Lucknow** certified first in UP on 21 Jan 2026 → [Details below](#first-zero-fresh-waste-dump-city-in-up).
+- **86th AIPOC**: Hosted at UP Vidhan Sabha, Lucknow (19–21 Jan 2026) addressed by Lok Sabha Speaker Om Birla → [Details below](#86th-all-india-presiding-officers-conference-aipoc).
+- **Republic Day 2026 Tableau**: Themed *"Culture of Bundelkhand"*; won 2nd Prize in Popular Choice category → [Details below](#republic-day-2026--up-tableau-milestone).
 
 ---
 
@@ -843,6 +823,7 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 #### One District-One Cuisine (ODOC) Initiative
 - **Launch Event**: Launched by Union Home Minister Amit Shah on **Uttar Pradesh Day (24 January 2026)** at Rashtra Prerna Sthal, Lucknow.
 - **Concept**: Modeled on the ODOP success; identifies, standardizes, brands, and exports the distinctive traditional cuisine and culinary delicacies of each of UP's 75 districts.
+- **Sardar Patel Industrial Area Scheme**: Concurrently launched on UP Day by Union Home Minister Amit Shah to spur balanced industrial infrastructure across backward districts.
 
 #### Uttar Pradesh Gaurav Samman 2025–26
 - **Presented on**: UP Day (**24 January 2026**); carries a cash prize of **₹11 lakh, citation, and shawl** each.
