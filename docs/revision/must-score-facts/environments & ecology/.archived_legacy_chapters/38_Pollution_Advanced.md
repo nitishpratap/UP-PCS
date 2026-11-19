@@ -14,55 +14,96 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Primary** air pollutants are emitted directly (SO₂, PM, CO, NOx, lead). **Secondary** pollutants form in air (O₃, PAN, photochemical smog, acid mist).
+
 2. **Lichens** are pollution indicators and do **not** grow well in badly polluted air.
+
 3. India’s AQI uses **eight** pollutants (**PM10, PM2.5, NO₂, CO, O₃, SO₂, NH₃, Pb**) — **not CO₂/CH₄**. Bands: **Good (0–50)** to **Severe (401–500)**. NAQI launched **2014**.
+
 4. **NCAP (2019)** targets non-attainment cities with about a **20–30%** particulate cut goal.
+
 5. **London smog** is SO₂ plus smoke. **Photochemical smog** needs NOx, VOCs, and sunlight and yields **ozone + PAN**; **PAN** is a strong eye irritant.
+
 6. **Fly ash** is a thermal-power primary pollutant usable in bricks/cement; oxides SiO₂/Al₂O₃/CaO **plus toxic metals**. **BS-VI** began **1 Apr 2020**.
-7. **SAFAR** (सफर) is an IITM air-quality and weather forecast system. **WAYU** units were installed in **Delhi**.
-8. **CO** forms carboxyhaemoglobin (**~200–300×** affinity vs O₂). **Radon** is the top indoor air-pollutant teaching fact.
+
+7. **NAAQS 12 Monitored Pollutants & Standard Limits:** CPCB National Ambient Air Quality Standards specify 12 criteria pollutants: PM10 (annual limit 60 µg/m³, 24-hr 100 µg/m³), PM2.5 (annual 40 µg/m³, 24-hr 60 µg/m³), SO₂ (annual 50 µg/m³, 24-hr 80 µg/m³), NO₂ (annual 40 µg/m³, 24-hr 80 µg/m³), CO (8-hr 2 mg/m³, 1-hr 4 mg/m³), Ammonia (annual 100 µg/m³), Ozone (8-hr 100 µg/m³), Lead (annual 0.5 µg/m³), Benzo(a)pyrene (annual 1 ng/m³), Benzene (annual 5 µg/m³), Arsenic (annual 6 ng/m³), and Nickel (annual 20 ng/m³).
+
+8. **Commission for Air Quality Management (CAQM) Powers:** Statutory apex regulatory authority established under the CAQM in NCR and Adjoining Areas Act, 2021; has overriding authority over state pollution control boards; empowered to issue binding directions, inspect industrial premises, regulate crop residue burning, and levy environmental compensation with non-compliance penalized up to ₹1 crore.
+
 9. **BOD** measures organic pollution through microbial oxygen demand. High BOD means worse water quality.
-10. **COD** is usually greater than or equal to BOD. Clean water often shows DO above about **6 mg/L** and BOD below about **3 mg/L**.
+
+10. **Graded Response Action Plan (GRAP) Stage-Wise Triggers:** Emergency air pollution mitigation schedule operational in Delhi-NCR: Stage I 'Poor' (AQI 201–300), Stage II 'Very Poor' (AQI 301–400: ban on diesel generator sets, enhanced parking fees), Stage III 'Severe' (AQI 401–450: ban on BS-III petrol & BS-IV diesel cars, cessation of non-essential construction), Stage IV 'Severe+' (AQI >450: ban on non-essential diesel truck entry, online schooling).
+
 11. **Eutrophication** (सुपोषण) is nutrient (N/P) overload → algal bloom → dissolved-oxygen crash — water, not air.
+
 12. The **Central Ground Water Board (CGWB)** (केंद्रीय भूजल बोर्ड) issues the groundwater quality report. **CPCB** (केंद्रीय प्रदूषण नियंत्रण बोर्ड) is not CGWB.
-13. Classic arsenic hotspot teaching points to **Bangladesh** / Gangetic plains. **Knock-knee** = fluoride; **Black Foot** = arsenic; **Minamata** = Hg; **Itai-itai** = Cd.
+
+13. **Bio-Medical Waste Color-Coded Segregation Bins:** Bio-medical Waste Management Rules 2016 mandate 4 color-coded waste streams: Yellow (human/animal anatomical, soiled dressings, expired drugs for incineration), Red (contaminated recyclable plastics like tubing, IV bottles, catheters for autoclaving/shredding), White Translucent (needles, scalpels, sharps for autoclaving and dry heat), Blue (broken glassware and metal implants for sodium hypochlorite disinfection).
+
 14. **Damodar** (दामोदर) = biological desert. Ganga (गंगा) BOD peak classically **Kanpur (कानपुर)–Allahabad (इलाहाबाद)**. Leather industry = high chemical pollution.
-15. Many pesticides are **not** readily biodegradable — a frequent true statement in papers.
-16. Heavy-metal facts include **chromium** around Kanpur plus lead, cadmium, and mercury elsewhere. Mercury sources include **gold mining** and **coal TPPs**; **no known safe exposure level**.
+
+15. **Solid Waste Management (SWM) Rules 2016 Tripartite Stream:** Mandates source segregation into three distinct categories: (1) Biodegradable / Wet waste, (2) Non-biodegradable / Dry recyclable waste, and (3) Domestic Hazardous waste (spent batteries, discarded paints, pesticide cans, tube lights); waste generators must wrap sanitary waste (napkins, diapers) in separate pouches.
+
+16. **Construction & Demolition (C&D) Waste Management Rules:** Enforces mandatory waste management plans for large bulk waste generators (generating &ge;20 tonnes/day or 300 tonnes/month); mandates separate collection and prohibits dumping into drains or waterbodies; promotes the utilization of Recycled Concrete Aggregate (RCA) in non-structural road embankments and paving tiles.
+
 17. Daytime noise standards (dB): Silence **50**, Residential **55**, Commercial **65**, Industrial **75**. **Green muffler** = tree belts for noise.
-18. **Moradabad** was flagged among the world’s noisiest cities in UNEP (संयुक्त राष्ट्र पर्यावरण कार्यक्रम) Frontier reporting.
+
+18. **Noise Pollution (Regulation and Control) Rules 2000 Limits:** Ambient noise standards: Industrial Area (75 dB Day / 70 dB Night); Commercial Area (65 dB Day / 55 dB Night); Residential Area (55 dB Day / 45 dB Night); Silence Zone (50 dB Day / 40 dB Night, designated within 100 meters around hospitals, educational institutions, and courts); Day time is 6:00 AM to 10:00 PM; Night is 10:00 PM to 6:00 AM.
+
 19. About **80%** of marine pollution comes from land. **MARPOL** governs ship-source pollution. **IMO HQ = London**. Ocean acidification (महासागरीय अम्लीकरण) harms calcareous life and corals.
+
 20. Plastic Waste Management Rules date from **2016**. The SUP ban push is **2022**. EPR is the producer-responsibility tool. Microbeads harm marine ecosystems.
-21. India ranks among the world’s largest plastic-waste generators (often taught as about **third**).
-22. Indoor air pollution is driven by solid cooking fuels, tobacco smoke, poor ventilation, and **radon**.
-23. Surface-water pollution includes sewage, industrial effluent, and agricultural runoff into rivers and lakes.
-24. Drinking-water quality in India is commonly referenced to **IS 10500** standards.
+
+21. **Hazardous and Other Wastes Management Rules 2016:** Classifies industrial hazardous wastes based on hazardous characteristics (ignitability, corrosivity, reactivity, toxicity); strictly prohibits the import of hazardous waste for disposal; permits import exclusively for recycling, recovery, or reuse under prior informed consent from MoEFCC.
+
+22. **Batteries Management Rules 2022 EPR Architecture:** Replaced the Batteries Rules 2001; applies comprehensively to all battery chemistries (electric vehicle batteries, portable electronics batteries, industrial batteries); mandates manufacturers and importers to establish Extended Producer Responsibility (EPR) collection mechanisms and achieve mandatory minimum recycled lead and cobalt content.
+
+23. **Fly Ash Utilization Notification 2021 Compliance:** Mandates 100% utilization of coal/lignite fly ash by all thermal power plants within 3 to 5 years; promotes wide utilization in Portland Pozzolana Cement (PPC), fly ash bricks, concrete blocks, and highway embankments; imposes ₹1,000 per unutilized tonne fine, with proceeds ring-fenced for environmental remediation.
+
+24. **IS 10500:2012 Drinking Water Chemical Parameters:** Bureau of Indian Standards acceptable limits (vs permissible limit without alternative source): pH (6.5–8.5), Total Dissolved Solids (500 / 2,000 mg/L), Total Hardness as CaCO₃ (200 / 600 mg/L), Nitrate (45 mg/L max, no relaxation), Fluoride (1.0 / 1.5 mg/L), Arsenic (0.01 / 0.05 mg/L), and Lead (0.01 mg/L max).
+
 25. Vehicular emissions: **catalytic converters** (Pt/Pd/Rh); Euro-II diesel S **≤0.05%**; India leapfrogged to **BS-VI (2020)**.
-26. Coastal pollution includes oil, plastics, sewage, and industrial discharge along the shoreline belt.
+
+26. **Coastal Regulation Zone (CRZ) Classification 2019:** Classifies coastal stretches: CRZ-I (Ecologically Sensitive Areas including mangroves, corals, turtle nesting sites); CRZ-II (developed urban shoreline); CRZ-III (rural coastal zones: III-A with population density >2,161/sq km has 50m No Development Zone; III-B has 200m NDZ); CRZ-IV (aquatic area up to 12 nautical miles).
+
 27. Do not call photochemical smog a simple SO₂–smoke fog. Ozone chemistry is the key.
-28. SAMEER-type apps publish AQI for public warning; they do not replace NCAP city action plans.
+
+28. **SAMEER Mobile Application (CPCB):** Official mobile application developed by Central Pollution Control Board; provides public real-time hourly National Air Quality Index (NAQI) feeds from continuous automated air quality monitoring stations (CAAQMS) across 300+ Indian cities; features a citizen grievance redressing portal for uploading geo-tagged garbage burning photos.
+
 29. **CCAC** focuses on **methane, black carbon, HFCs** — not a G20-only initiative.
+
 30. **Asian Brown Cloud** is especially associated with **South Asia**. Bag filter ≠ cyclone divider.
+
 31. **Bioremediation** cleans via microbes; **Cd/Pb** not readily treated; **Oilzapper** (TERI) for oily waste.
+
 32. **Bhopal MIC (Dec 1984)**; **Chernobyl (1986)** radioactive disaster teaching pair.
-33. **SWM Rules 2016** give elaborate landfill/site criteria. **R2 Code** = responsible electronics recycling.
-34. **H-CNG** reduces CO/HC/CO₂ vs CNG but does **not eliminate** CO; up to ~**1/5** H₂ by volume; not cheaper than CNG.
-35. Geoengineering (भू-इंजीनियरिंग) teaching: **cirrus thinning** and **sulphate aerosol** injection aim at cooling / offsetting warming — not cyclone control.
-36. Steel industry emits **CO, CO₂, SOx, and NOx**. **Aflatoxins** = mould toxins on poorly stored grains.
-37. Excess **nitrogen and phosphorus** fertilisers drive **eutrophication**, raise nitrate in groundwater, and link to **N₂O** climate forcing — Indo-Gangetic wheat–rice systems are high-input geography.
-38. Fertiliser pollution is mostly **nutrient overload**, not heavy-metal tanning chemistry.
+
+33. **Microplastics (<5 mm) Ecotoxicology & Trophic Transfer:** Microscopic plastic fibers and beads with diameter <5 mm; primary microplastics (cosmetics microbeads, plastic pellets/nurdles) and secondary microplastics (breakdown of synthetic textiles and packaging); adsorb toxic persistent organic pollutants (POPs) and heavy metals, bioaccumulating across marine food chains from zooplankton to fish.
+
+34. **Continuous Emission Monitoring Systems (CEMS):** Mandated by CPCB for 17 categories of highly polluting industries (thermal power, cement, chemical, paper, distillery); requires online real-time stack emission and effluent discharge sensors streaming 24x7 telemetry data directly to central CPCB and State PCB monitoring dashboards.
+
+35. **Bioremediation In-Situ vs Ex-Situ Techniques:** In-situ methods treat soil/water in place without excavation: Bioventing (delivering oxygen to stimulate indigenous aerobic vadose zone microbes), Biosparging (injecting air into groundwater), and Phytoremediation (using vegetation); Ex-situ methods excavate waste: Biopiles, Landfarming, Windrow composting, and Slurry-phase bioreactors.
+
+36. **Phytoremediation Hyperaccumulator Plant Species:** Specialized botanical hyperaccumulators: Indian Mustard (*Brassica juncea*) hyperaccumulates lead (Pb), cadmium (Cd), and selenium; Sunflowers (*Helianthus annuus*) extract radioactive cesium-137 and strontium-90; Water Hyacinth (*Eichhornia crassipes*) absorbs heavy metals and industrial dyes from wastewater.
+
+37. **Minamata Disease Neurological Pathology:** Severe environmental toxicity disorder caused by bioaccumulation of methylmercury (CH₃Hg⁺) in seafood; organic mercury easily crosses blood-brain and placental barriers, damaging the central nervous system (ataxia, sensory loss, visual constriction, congenital neurological defects); first recognized in 1956 around Minamata Bay, Japan.
+
+38. **Itai-Itai Disease & Cadmium Bone Toxicity:** Severe chronic cadmium (Cd) poisoning first identified in Toyama Prefecture, Japan (1912) due to Kamioka mining discharges into the Jinzu River basin; cadmium accumulates in proximal renal tubules, disrupting calcium metabolism and inducing painful osteomalacia, pseudo-fractures, and kidney failure ('Itai-itai' = 'It hurts, it hurts').
+
 39. **Point sources** are chimneys, stacks, and pipes; **non-point sources** include roads, farms, and open burning.
-40. **Air quality** is judged against CPCB **National Ambient Air Quality Standards (NAAQS)**.
-41. **Lichens** are sensitive bio-indicators of air pollution, especially SO₂ stress.
-42. **SAFAR** (System of Air Quality and Weather Forecasting and Research) is run with **IITM** support for forecast products.
-43. **NCAP** (राष्ट्रीय स्वच्छ वायु कार्यक्रम) launched in **2019** to improve air quality in non-attainment cities.
-44. **Smog** is a secondary air pollution mixture; classical **London smog** is linked to **SO₂ + smoke** in cold, humid air.
-45. **Photochemical smog** forms when **NOx and VOCs/hydrocarbons** react in strong sunlight.
-46. **PAN (peroxyacetyl nitrate)** is a powerful **eye irritant** (lachrymator) and damages plant chloroplasts.
-47. **Fly ash** pollution is caused by **thermal power plants**.
-48. **Cyclone divider** is **not** a standard instrumental device name for air-pollution control.
-49. **Catalytic converters** use **platinum, palladium, and rhodium** to convert CO → CO₂, NOx → N₂, and HC → CO₂ + H₂O.
-50. **H-CNG** (hydrogen-enriched CNG) can cut CO/HC/CO₂ versus CNG; hydrogen up to about **one-fifth** by volume can be blended; it does **not eliminate** CO and is **not** cheaper than CNG.
+
+40. **Thermal Pollution Ecological Mechanisms:** Discharge of high-temperature cooling condenser effluent from thermal power plants and nuclear facilities directly into natural waterbodies; elevated water temperature sharply reduces dissolved oxygen (DO) saturation capacity while simultaneously accelerating fish metabolic rates, causing severe aquatic thermal shock and asphyxiation.
+
+41. **E-Waste Heavy Metals & Toxic Additives:** Printed circuit boards contain toxic lead solder, mercury switches, and brominated flame retardants; cathode ray tubes (CRTs) contain 1.5–3 kg of lead oxide shielding; cold cathode fluorescent lamps (CCFLs) in older flat screens contain hazardous mercury vapor; lithium-ion batteries contain toxic cobalt and organic solvents.
+
+42. **Classical London Smog (Reducing / Industrial Smog):** Major lethal smog event occurring in London in December 1952; formed under cold, damp, stagnant meteorological conditions with high fog and heavy sulfur dioxide (SO₂) emissions from coal-burning fireplaces and power stations; chemically reducing; produced high concentrations of sulfuric acid mist and carbonaceous soot.
+
+43. **Photochemical Smog (Los Angeles / Oxidizing Smog) Chemistry:** Formed in warm, sunny, dry urban atmospheres with high automobile traffic; primary pollutants (NOx and volatile hydrocarbons) undergo solar UV photolysis: NO₂ + hν &rarr; NO + O(³P), O + O₂ &rarr; O₃; peroxy radicals react to produce peroxyacetyl nitrate (PAN: CH₃COOONO₂), an eye-irritating powerful lachrymator.
+
+44. **PAN (peroxyacetyl nitrate)** is a powerful **eye irritant** (lachrymator) and damages plant chloroplasts.
+
+45. **Cyclone divider** is **not** a standard instrumental device name for air-pollution control.
+
+46. **Catalytic converters** use **platinum, palladium, and rhodium** to convert CO → CO₂, NOx → N₂, and HC → CO₂ + H₂O.
 
 ## 📊 Quick Reference Grid
 

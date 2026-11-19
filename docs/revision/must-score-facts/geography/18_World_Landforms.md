@@ -20,59 +20,219 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. Area order (largest → smallest): **Asia → Africa → North America → South America → Antarctica → Europe → Australia**. Australia is the **smallest** continent; Africa has the **most countries (~54)**.
-2. Mean elevation leader is **Antarctica** (~2300 m). Europe has the **highest share of plains** in its area. **Guyana** is in **South America**, not Africa.
-3. The **Andes** are the world’s **longest** fold chain. The **Himalaya** are the **highest**. **Aconcagua** stands in the Andes of Argentina.
-4. Length ladder pair: Andes > Rockies > Great Dividing Range > Himalaya.
-5. **Pyrenees** = Spain–France; **Alps** = Switzerland / central Europe (**not England**); **Apennine** = Italy; **Balkan** = Bulgaria; **Urals** mark Europe–Asia.
-6. **Toubkal** (Atlas) is in **Morocco**. **Hoggar** is in **Algeria**. **Stanley / Rwenzori** is in Uganda. **Kilimanjaro** is in **Tanzania**. **Darling Range** = SW Australia.
-7. **Chimborazo** is in **Ecuador**. The Atlas system is North African. **Sierra Nevada** = block mountain (not young fold like Rockies/Alps/Himalaya).
-8. **Kilimanjaro** sits on the **East African Rift** and is **not** in the Pacific Ring of Fire. **Etna** is in Italy / the Mediterranean.
-9. Tertiary young folds: Alps, Andes, Himalaya, Rockies, Atlas; Appalachians = **Caledonian / old** residual fold belt.
-10. **Tibet** is the highest large plateau (~4500 m). The **Pamir** is the “**Roof of the world**”. The **Altiplano** is Bolivia–Peru. The **Meseta** / Madrid is Spain.
-11. The **Colorado Plateau** holds the Grand Canyon. The **Columbia Plateau** is a lava plateau. Do not swap the two. **Telegraphic Plateau** sits on the **North Atlantic Ridge**.
-12. Grassland names: **Pampas** = Argentina; **Campos** = Brazil; **Llanos** = Venezuela–Colombia; **Puszta** = Hungary; **Prairie** = North America; **Steppe** = Eurasia; **Veld** = South Africa; **Downs** = Australia.
-13. **Borneo** is shared by three countries and is **not** a volcanic dump. **Java** and **Sumatra** sit on a volcanic arc.
-14. Island rank by size: **Greenland > New Guinea > Borneo > Madagascar > Baffin > Sumatra > Honshu > Victoria > Great Britain > Ellesmere**. Australia is a continent, not ranked as an island here.
-15. **Honshu** = Japan’s largest island; **Faroe** = Sheep Islands (Denmark).
-16. The **Gobi** lies in **Mongolia and China** only. It is a cold desert, not Russia or Kazakhstan.
-17. Hot-desert size order: **Great Sandy < Gobi < Arabian < Sahara**. The **Sahara** is the largest hot desert. **Thar** = densest populated desert; **Atacama** = driest.
-18. **Gibson** = Australia (not Brazil). **Sonoran** = USA. **Taklamakan** = China. **Karakum** = Turkmenistan.
-19. The **Atacama** (N Chile / S Peru) is the driest. The **Namib** is a fog coast. **Patagonia** is Argentina’s rain-shadow / temperate desert.
-20. Hot deserts favour **west coasts** because of Horse Latitudes plus cold ocean currents (~15–30°).
-21. “Land of Big Games” points to the tropical **savanna**, not the Sahara.
-22. Sclerophyll scrub: **Maquis** = Mediterranean; **Fynbos** = South Africa; **Chaparral** = California; **Matorral** = Chile.
-23. **Epiphytes** mark equatorial forest; **baobab** marks savanna; **cedars** mark the Mediterranean; **acacia** marks the Sahara fringe.
-24. In Brazil, **Selva** is the rainforest and **Terra Roxa** is the famous coffee soil.
-25. The **Mediterranean** climate has **winter rain** on five **west coasts** near **30–45°**. Summer is dry under the subtropical high.
-26. **Taiga** is boreal conifer forest. **Tundra** is treeless. Climate letters: Savanna **Aw**, Steppe **BS**, Tundra **ET**.
-27. Volcano pairs: **Rainier** USA; **Etna** Italy; **Paricutin** Mexico; **Apo** Philippines; also Fuji (Japan), Pinatubo (Philippines), St Helens (USA).
-28. Peak continents: **Elbrus** = Europe (Caucasus / Russia); **Mont Blanc** = Alps; **Denali / McKinley** = North America; **Kosciuszko** = Australia mainland; **Cook / Aoraki** = New Zealand.
-29. Temperate grasslands (Prairie, Steppe, Pampas, Veld, Downs) sit on **chernozem**-type wheat soils.
-30. **Death Valley** (California) = rift valley, extreme heat. **Silicon Valley** = California chip belt. **Great Artesian Basin** = Australia. Blind valley / sinkhole = **karst**.
-31. **Arakan Yoma** = Myanmar. **Golan Heights** = Middle East (SW Syria / occupied note). **Black Forest** = Germany (east of Rhine; Vosges west).
-32. Plateau types: intermontane (**Tibet**), piedmont, and volcanic / lava (**Columbia**, Deccan).
-33. Valley tags: rift valleys (East Africa, Rhine), glacial U-valleys, and structural vales.
-34. Residual and dome mountains are worn or laccolith leftovers, not young fold belts like the Himalaya.
-35. British Columbia = “Sea of Mountains.” **Patagonia Plateau** = mineral storehouse pair in coaching notes.
-36. Europe has the least desertification problem among continents in the usual teaching contrast.
-37. Young fold vs block: Rockies/Alps/Himalaya/Andes = fold; Sierra Nevada / Vosges–Black Forest class = block / rift flanks.
-38. Equatorial rainforest ≠ Mediterranean sclerophyll ≠ taiga conifers — vegetation belts follow climate, not continent labels alone.
-39. Savanna Aw climate supports large herbivore / “big game” parks; hot desert does not get that tag.
-40. Island size list excludes Australia as an island; Greenland remains largest island.
-41. Atacama dryness pairs with cold current + subtropical high on a west coast — same logic as Namib fog-coast desert.
-42. Pamir phrase “Roof of the world” ≠ Tibet “highest large plateau” — keep the two plateau tags distinct.
-43. Appalachians are old/Caledonian; do not park them with Tertiary Alps–Himalaya–Andes–Rockies young folds.
-44. Pampas–Argentina vs Campos–Brazil vs Llanos–Venezuela/Colombia is the South American grassland triangle.
-45. Maquis–Mediterranean vs Chaparral–California vs Fynbos–South Africa vs Matorral–Chile is the sclerophyll west-coast set.
+### Part A: Major Mountain Ranges of the World: Fold Mountains, Block Mountains & Volcanic Peaks
 
+1. **Global Orogenic Phases & Mountain Building Cycles**:
+    - **Pre-Cambrian Orogeny:** Formed ancient continental crystalline shields and relict cratons (Canadian Shield, Baltic Shield, Deccan Shield, Aravalli Range).
+    - **Caledonian Orogeny (~450–400 Ma):** Formed Scottish Highlands, Scandinavian Mountains, and older Northern Appalachians.
+    - **Hercynian / Variscan Orogeny (~350–250 Ma):** Formed the Ural Mountains (Russia), Central Massif (France), Vosges and Black Forest (Germany), Pennines (UK), and Tien Shan.
+    - **Alpine-Himalayan Orogeny (~65–2 Ma, Tertiary):** Formed young fold mountain chains with sharp relief, deep gorges, and active seismicity: Himalayas, Alps, Rockies, Andes, Atlas, Caucasus, Pyrenees, Zagros, and Karakoram.
 
----
-46. **Mount Stromboli**: Located on the Aeolian Islands north of Sicily, Italy; continuously active for millennia, earning the title **'Lighthouse of the Mediterranean'** (*Faro del Mediterraneo*).
-47. **Ojos del Salado**: Stratovolcano in the Andes on the Argentina–Chile border (**6,893 m / 22,615 ft**); **highest active volcano in the world** and second-highest peak in the Western Hemisphere.
-48. **Mauna Loa & Mauna Kea**: Located on Hawaii; **Mauna Loa** is the world's largest shield volcano by volume; **Mauna Kea** is the tallest mountain from underwater oceanic base to peak (~10,210 m).
-49. **Krakatoa (Krakatau)**: Volcanic island in the **Sunda Strait** between Java and Sumatra, Indonesia; historic 1883 VEI-6 catastrophic explosion triggered massive tsunamis; new cone is *Anak Krakatau*.
-50. **Barren Island**: Located in the Andaman Sea (~138 km NE of Port Blair); **India's and South Asia's only confirmed active volcano**; primitive basaltic stratovolcano on the Sunda Arc subduction zone.
+2. **World's Longest Fold Mountain Ranges (Length Order)**:
+    - **Andes:** ~7,000 km (World's #1 longest mountain chain, South America).
+    - **Rocky Mountains:** ~4,800 km (#2 longest, North America Western Cordillera).
+    - **Great Dividing Range:** ~3,500 km (#3 longest, Eastern Australia).
+    - **Himalayas:** ~2,500 km (World's highest mountain system, Asia; contains all 14 peaks >8,000 m).
+
+3. **Continental Mountain Summits (Highest Peak per Continent)**:
+    - **Asia:** **Mount Everest** (Sagarmatha) — **8,848.86 m** (Himalayas, Nepal/China border).
+    - **South America:** **Mount Aconcagua** — **6,961 m** (Andes, Argentina).
+    - **North America:** **Mount Denali** (Mount McKinley) — **6,190 m** (Alaska Range, USA).
+    - **Africa:** **Mount Kilimanjaro** (Uhuru Peak) — **5,895 m** (Tanzania, free-standing volcanic cone along East African Rift).
+    - **Europe:** **Mount Elbrus** — **5,642 m** (Caucasus Mountains, Russia; dormant twin-cone stratovolcano).
+    - **Antarctica:** **Vinson Massif** — **4,892 m** (Sentinel Range, Ellsworth Mountains).
+    - **Australia:** **Mount Kosciuszko** — **2,228 m** (Snowy Mountains, New South Wales; mainland Australia).
+
+4. **Major European Mountain Ranges & National Frontiers**:
+    - **Pyrenees:** Natural boundary separating **Spain and France** (and enclosing Andorra).
+    - **Alps:** Arc across south-central Europe spanning France, Switzerland, Italy, Austria, Germany, and Slovenia (highest peak: **Mont Blanc**, 4,808 m).
+    - **Apennines:** Forms the structural backbone of peninsular **Italy**.
+    - **Balkans:** Extends across Bulgaria into southeastern Europe.
+    - **Ural Mountains:** North–south chain in Russia forming the traditional physiographic boundary between **Europe and Asia**.
+
+5. **Major African Mountain Ranges & Peaks**:
+    - **Atlas Mountains:** Young fold mountain chain in NW Africa spanning **Morocco, Algeria, and Tunisia**; highest peak is **Mount Toubkal** (4,167 m, Morocco).
+    - **Hoggar (Ahaggar) Mountains:** Ancient crystalline highland plateau in the central Sahara of southern **Algeria** (Mount Tahat, 2,908 m).
+    - **Rwenzori Mountains (Mountains of the Moon):** Non-volcanic fault-block range on the **Uganda–DRC border**; highest point is Mount Stanley (Margherita Peak, 5,109 m).
+    - **Drakensberg Mountains:** Great Escarpment of southern Africa spanning South Africa and Lesotho (highest point: Thabana Ntlenyana, 3,482 m).
+
+6. **Asian & Middle Eastern Mountain Belts**:
+    - **Pontic Mountains:** Northern Turkey along the Black Sea coast.
+    - **Zagros Mountains:** Western and southern Iran forming the Zagros fold-and-thrust belt.
+    - **Hindu Kush:** Extends southwest from the Pamir Knot across Afghanistan and northern Pakistan.
+    - **Karakoram:** Northern South Asia hosting K2 (8,611 m) and extensive glaciated valleys (Siachen Glacier).
+    - **Arakan Yoma:** Fold mountain belt in western **Myanmar** acting as the continental continuation of the Himalayas towards the Andaman arc.
+
+7. **Major American Mountain Ranges**:
+    - **North American Western Cordillera:** Rocky Mountains, Alaska Range, Coast Mountains, Cascade Range, and Sierra Nevada.
+    - **Appalachian Mountains:** Ancient Caledonian/Paleozoic residual fold belt in eastern North America extending from Newfoundland to Alabama (Mount Mitchell, 2,037 m).
+    - **Andes Mountain System:** Extends continuously along western South America from Venezuela through Colombia, Ecuador, Peru, Bolivia, Chile, and Argentina.
+    - **Mount Chimborazo:** Stratovolcano in **Ecuador**; due to Earth's equatorial bulge, its summit is the farthest terrestrial point from Earth's center (~6,384.4 km).
+
+8. **Structural Mountain Typology: Fold vs. Block Mountains**:
+    - **Young Fold Mountains:** Formed by convergent plate collision (Himalayas, Alps, Rockies, Andes, Atlas); characterized by folded sedimentary strata, high relief, and synclines/anticlines.
+    - **Block Mountains (Horsts) & Graben:** Formed by crustal tension and normal faulting: **Sierra Nevada** (California, USA; massive tilted fault block); **Vosges** (France) and **Black Forest (Schwarzwald)** (Germany) flanking the Rhine Graben.
+    - **Old / Residual Fold Belts:** Severely denuded residual stumps of ancient orogenies (Aravallis in India, Urals in Russia, Appalachians in USA).
+
+9. **British Columbia Cordillera**:
+    - In Canadian physiography, the extensive mountainous terrain of British Columbia within the Canadian Western Cordillera is popularly designated as the **'Sea of Mountains'**.
+
+10. **Southern Alps & Mount Cook**:
+    - **Mount Cook (Aoraki):** Highest peak in New Zealand (**3,724 m**), located in the glaciated Southern Alps of the South Island; separated from the North Island by Cook Strait.
+
+11. **Darling Range**:
+    - Coastal highland plateau running north–south in southwestern **Western Australia**, forming an escarpment separating the coastal plain from the interior Yilgarn plateau.
+
+12. **Major Structural Valleys & Graben Systems**:
+    - **Rift Valleys (Graben):** Formed by divergent crustal extension: East African Rift System, Rhine Rift Valley, and Narmada-Tapi rift valleys in India.
+    - **Glacial Valleys:** U-shaped troughs, hanging valleys, and fjords created by alpine glaciation (classic examples in the European Alps and Norwegian coast).
+
+### Part B: Continental Plateaus, Structural Plains, Shields & Valleys
+
+13. **Tibetan Plateau ('Roof of the World' / 'Third Pole')**:
+    - World's highest and largest plateau (~4,500 m average elevation, >2.5 million km²), formed by the ongoing collision between the Indian and Eurasian tectonic plates; source of Asia's major rivers (Indus, Ganga, Brahmaputra, Yangtze, Mekong, Yellow River).
+
+14. **Pamir Knot**:
+    - Massive central Asian orogenic junction (spanning Tajikistan, Kyrgyzstan, Afghanistan, and China) where the Himalayas, Karakoram, Hindu Kush, Tian Shan, and Kunlun ranges converge; historically called the **'Roof of the World'** (*Bam-i-Dunya*).
+
+15. **Altiplano (Bolivian Plateau)**:
+    - World's second-highest high-altitude plateau (~3,750 m), situated between the Eastern and Western Cordilleras of the Andes across **Bolivia and Peru**; hosts Lake Titicaca (world's highest navigable lake) and Salar de Uyuni (world's largest salt flat).
+
+16. **Meseta Central**:
+    - High elevated plateau occupying the interior of peninsular **Spain** (Madrid is situated near its center), divided into northern and southern Mesetas by the Sistema Central.
+
+17. **Colorado Plateau**:
+    - Extensive intermontane structural plateau in southwestern USA (Utah, Colorado, Arizona, New Mexico) composed of horizontal sedimentary strata, deeply incised by the Colorado River to carve the **Grand Canyon**.
+
+18. **Columbia Plateau**:
+    - High volcanic flood basalt plateau in the Pacific Northwest of the USA (Washington, Oregon, Idaho), formed by extensive Neogene fissure lava flows and dissected by the Columbia and Snake rivers.
+
+19. **Patagonian Plateau**:
+    - Semi-arid, mineral-rich plateau in southern **Argentina**, situated in the rain shadow of the southern Andes Mountains; bordered on the east by the Atlantic Ocean.
+
+20. **Telegraph Plateau**:
+    - Submarine oceanic plateau situated along the Mid-Atlantic Ridge in the North Atlantic Basin between Ireland and Newfoundland, chosen as the historic seabed route for the first transatlantic telegraph cable in 1858.
+
+21. **Continental Physiography & Landmass Extremes**:
+    - **Continents by Surface Area (Largest to Smallest):** **Asia > Africa > North America > South America > Antarctica > Europe > Australia**.
+    - **Mean Elevation:** **Antarctica** has the world's highest mean elevation (~2,300 m) due to its thick continental ice sheet.
+    - **Plains Distribution:** **Europe** has the highest percentage of its land area covered by plains (Great European Plain extending from the Pyrenees to the Urals).
+    - **Country Count:** **Africa** contains the largest number of sovereign countries (~54).
+
+22. **Death Valley & Great Rift Depressions**:
+    - **Death Valley (California, USA):** Deep fault-bounded graben in the Mojave Desert; Badwater Basin (-86 m / -282 ft) is the lowest point in North America; holds the world record for the highest reliably recorded ambient air temperature (56.7°C at Furnace Creek).
+    - **East African Rift Valley:** Divergent tectonic depression stretching ~6,000 km from the Afar Triangle (Ethiopia) south to Mozambique; contains deep tectonic rift lakes (Tanganyika, Malawi, Albert, Edward).
+
+### Part C: Global Deserts & Grasslands: Arid Mechanics, Steppes & Savannas
+
+23. **Major Hot Subtropical Deserts of the World**:
+    - **Sahara Desert:** World's largest hot desert (~9.2 million km²) spanning 11 North African nations; formed by the subtropical high-pressure belt; features vast sand seas (*Ergs*) and rocky desert plateaus (*Hamadas*).
+    - **Arabian Desert:** Extends across the Arabian Peninsula; contains **Rub' al Khali** ('Empty Quarter'), the world's largest contiguous sand desert.
+    - **Australian Deserts:** Great Victoria Desert, Great Sandy Desert, Gibson Desert, and Simpson Desert covering Western and Central Australia.
+    - **Thar Desert (Great Indian Desert):** Located across NW India (Rajasthan) and eastern Pakistan; recognized as the **most densely populated desert** in the world (~83 persons/km²).
+
+24. **Global Desert Mechanics (Why Deserts Form on West Coasts)**:
+    - Subtropical hot deserts (15°–30° N/S) are concentrated on the western margins of continents due to:
+        * Sinking air in subtropical high-pressure belts (Horse Latitudes) causing atmospheric stability and adiabatic warming.
+        * Offshore-blowing Trade Winds carrying moisture away from western margins.
+        * Cold ocean currents along western coasts (Humboldt, Benguela, Canary, California, West Australian) that cool onshore air, suppressing convective rain.
+
+25. **Atacama Desert (Coastal Cold-Current Desert)**:
+    - Located in **northern Chile and southern Peru**; recognized as the **driest non-polar desert on Earth**; extreme hyper-aridity caused by the double rain-shadow of the Andes and Chilean Coast Range combined with the desiccating cold **Humboldt (Peru) Current**; contains vast deposits of sodium nitrate (*caliche*) and lithium brines.
+
+26. **Namib Desert (Fog Coast Desert)**:
+    - Hyper-arid coastal desert in **Namibia** (SW Africa) influenced by the cold **Benguela Current**; coastal fog (*cassimbo*) penetrates inland, sustaining specialized endemic flora like ***Welwitschia mirabilis***; contains the towering sand dunes of Sossusvlei.
+
+27. **Gobi Desert (Continental Cold Desert)**:
+    - Located in **Mongolia and northern China**; mid-latitude continental cold desert lying in the rain shadow of the Himalayas and Tibetan Plateau; features extreme seasonal temperature fluctuations (-40°C in winter to +45°C in summer); native habitat of the two-humped Bactrian camel.
+
+28. **Taklamakan Desert**:
+    - Shifting sand cold desert in the Tarim Basin of Xinjiang, **China**, enclosed between the Kunlun Mountains (south) and Tian Shan (north); historic northern and southern branches of the Silk Road skirted its periphery.
+
+29. **Karakum & Kyzylkum Deserts**:
+    - **Karakum Desert ('Black Sand'):** Occupies over 70% of **Turkmenistan**; location of the famous Darvaza gas crater ('Door to Hell').
+    - **Kyzylkum Desert ('Red Sand'):** Spans Uzbekistan and Kazakhstan in the interfluvial basin between the Amu Darya and Syr Darya rivers.
+
+30. **Polar Deserts & Regional Aridity Status**:
+    - **Antarctic Desert:** World's **largest cold polar desert** (~14.2 million km²); receives <50 mm annual precipitation in the interior McMurdo Dry Valleys.
+    - **Europe's Unique Aridity Status:** Europe is the only continent on Earth that lacks an extensive hyper-arid hot or cold desert region.
+
+31. **World Temperate Grasslands (Chernozem Wheat Belts)**:
+    - Mid-latitude continental grasslands characterized by deep, humus-rich, dark **Chernozem (Black Earth)** soils, functioning as the world's commercial grain baskets:
+        * **Prairies:** Interior plains of North America (USA and Canada).
+        * **Pampas:** Fertile lowlands of South America (**Argentina** and Uruguay).
+        * **Steppes:** Vast mid-latitude Eurasian grasslands from Ukraine and southern Russia across Central Asia to Mongolia.
+        * **Veld (Highveld):** Elevated temperate grassland plateau of southern **South Africa**.
+        * **Downs:** Temperate grassland basin of southeastern **Australia** (Murray-Darling Basin).
+        * **Puszta:** Flat temperate steppe plains of the Pannonian Basin in **Hungary**.
+        * **Campos:** Temperate and subtropical grasslands of southern **Brazil**.
+
+32. **Tropical Savanna Biome (Aw Climate — 'Land of Big Games')**:
+    - Tropical grassland characterized by distinct alternating wet summer and dry winter seasons, coarse tall grasses (elephant grass), and scattered drought-resistant baobab and umbrella thorn acacia trees; designated the **'Land of Big Games'** due to abundant herbivore and carnivore wildlife.
+
+33. **Mediterranean Sclerophyll Scrub (Cs Climate)**:
+    - Evergreen scrub woodland adapted to dry, hot summers and mild, rainy winters on western coasts (30°–45° N/S); broad-leaved waxy cuticles:
+        * **Maquis / Garigue:** Mediterranean Basin
+        * **Chaparral:** California (USA)
+        * **Fynbos:** Cape region (South Africa)
+        * **Matorral:** Central Chile
+        * **Mallee:** Southern & Western Australia
+
+34. **Global Forest Belts (Taiga vs. Selva vs. Tundra)**:
+    - **Selva:** Equatorial tropical rainforest of the Amazon Basin (Brazil); multi-layered evergreen canopy, dense epiphytes, and lianas.
+    - **Taiga (Boreal Forest):** Circumpolar northern coniferous forest (spruce, fir, pine, larch); world's largest reservoir of commercial softwood timber.
+    - **Tundra (ET Climate):** Treeless circumpolar arctic plains characterized by permafrost, mosses, lichens, and dwarf shrubs.
+
+### Part D: Major Islands, Archipelagos & Active Volcanism
+
+35. **World's Largest Islands (Area Ranking)**:
+    - **1. Greenland:** ~2,166,000 km² (World's largest non-continental island; North America geographically, autonomous territory of Denmark).
+    - **2. New Guinea:** ~785,753 km² (Divided between Indonesia's West Papua and Papua New Guinea).
+    - **3. Borneo:** ~743,330 km² (Shared by three nations: **Indonesia (Kalimantan), Malaysia (Sabah & Sarawak), and Brunei**; non-volcanic ancient crystalline block).
+    - **4. Madagascar:** ~587,041 km² (Indian Ocean island nation off SE Africa; isolated ancient Gondwanan fragment).
+    - **5. Baffin Island:** ~507,451 km² (Largest island in Canada, Nunavut territory).
+    - **6. Sumatra:** ~443,065 km² (Indonesia; volcanic arc island along the Sunda Trench).
+    - **7. Honshu:** ~227,960 km² (Main and largest island of Japan; hosts Tokyo, Mount Fuji, and Kanto Plain).
+    - **8. Victoria Island:** ~217,291 km² (Canadian Arctic Archipelago).
+    - **9. Great Britain:** ~209,331 km² (Largest island of Europe).
+    - **10. Ellesmere Island:** ~196,235 km² (Northernmost Canadian Arctic).
+    - *(Note: Continental landmasses like Australia and Antarctica are defined as continents and excluded from island rankings)*.
+
+36. **Island Geography & National Sovereignties**:
+    - **Borneo:** The only island in the world shared by three sovereign countries: Indonesia, Malaysia, and Brunei.
+    - **Faroe Islands:** Archipelago in the North Atlantic Ocean between Scotland and Iceland; autonomous territory of the Kingdom of Denmark.
+    - **Java & Sumatra:** Highly populated islands of Indonesia situated along the volcanic subduction arc of the Sunda Trench.
+
+37. **Pacific Ring of Fire (Circum-Pacific Belt)**:
+    - Horseshoe-shaped 40,000-km zone along convergent subduction boundaries containing >75% of Earth's active and dormant volcanoes and generating ~90% of global earthquakes.
+
+38. **Mount Stromboli ('Lighthouse of the Mediterranean')**:
+    - Active stratovolcano on the Aeolian Islands north of Sicily, **Italy**; has erupted continuously with rhythmic incandescent gas explosions for millennia, earning the historic sobriquet **'Lighthouse of the Mediterranean'** (*Faro del Mediterraneo*).
+
+39. **Ojos del Salado (World's Highest Active Volcano)**:
+    - Stratovolcano in the Andes on the **Argentina–Chile border** (**6,893 m / 22,615 ft**); **highest active volcano in the world** and the second-highest peak in the Western Hemisphere after Mount Aconcagua.
+
+40. **Mauna Loa & Mauna Kea (Hawaii Hotspot, USA)**:
+    - **Mauna Loa:** World's largest active shield volcano by volume, built by basaltic fluid lava flows.
+    - **Mauna Kea:** Dormant shield volcano; measured from its underwater oceanic base to its summit, it is the tallest mountain on Earth (~10,210 m total height; 4,207 m above sea level).
+
+41. **Krakatoa (Krakatau)**:
+    - Volcanic caldera island in the **Sunda Strait** between Java and Sumatra, Indonesia; historic catastrophic 1883 VEI-6 explosion generated 30-meter tsunamis and global atmospheric cooling; active emergent cone is *Anak Krakatau*.
+
+42. **Barren Island**:
+    - Located in the Andaman Sea (~138 km NE of Port Blair); **India's and South Asia's only confirmed active volcano**; primitive basaltic stratovolcano situated along the active convergent boundary between the Indian and Burma plates.
+
+43. **Active & Historic Italian Volcanoes**:
+    - **Mount Etna (Sicily):** Europe's highest and most active volcano (3,357 m); declared a UNESCO World Heritage site; fertile volcanic soils sustain intensive viticulture and olive groves.
+    - **Mount Vesuvius (Bay of Naples):** Explosive stratovolcano; infamous for its historic Plinian eruption in 79 CE that destroyed the Roman cities of **Pompeii and Herculaneum**.
+
+44. **Other High-Yield World Volcanoes**:
+    - **Cotopaxi:** High active stratovolcano (5,897 m) in the Andes of **Ecuador**; famous for its symmetrical snow-capped cone located near the Equator.
+    - **Mount Fuji (Fujisan):** Symmetrical dormant stratovolcano (3,776 m); highest peak in Japan and a sacred national cultural icon.
+    - **Mount Pinatubo:** Stratovolcano on Luzon, **Philippines**; its colossal 1991 eruption injected ~20 million tons of SO₂ into the stratosphere, lowering global temperatures by ~0.5°C.
+    - **Mount St. Helens:** Stratovolcano in Washington, **USA**; experienced a catastrophic lateral blast and debris avalanche in May 1980.
+    - **Parícutin:** Cinder cone volcano in Michoacán, **Mexico**; famously erupted out of a local farmer's cornfield in 1943, growing to 424 m over nine years.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -237,7 +397,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> East African Rift; not Ring of Fire.
 
-**Logic:** Fuji/Pinatubo/St Helens are Circum-Pacific distractors.</div>
+**Logic:** Mount Vesuvius and Mount Etna are situated in Italy within the Mediterranean Alpine-Himalayan seismic belt, distinct from the Circum-Pacific Ring of Fire.</div>
   </div>
 </div>
 
@@ -349,7 +509,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Tropical **savanna**.
 
-**Logic:** Sahara safari wording is the distractor.</div>
+**Logic:** Ergs are broad, flat areas of desert covered with wind-swept sand and dunes, characteristic of the central Sahara.</div>
   </div>
 </div>
 
@@ -366,7 +526,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Mediterranean = **winter rain**, dry summer.
 
-**Logic:** Do not confuse with all-month westerly Western Europe.</div>
+**Logic:** Mediterranean climate features dry hot summers and winter rainfall; Western European maritime climate receives rain in all seasons.</div>
   </div>
 </div>
 
@@ -398,7 +558,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Kosciuszko = Australia mainland high peak teaching tag.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Mount Kosciuszko (2,228 m) in the Snowy Mountains of New South Wales is the highest peak on the Australian mainland.
 
 **Logic:** Elbrus = Europe (Caucasus/Russia); Denali = North America; Aconcagua = South America.</div>
   </div>
@@ -443,7 +603,7 @@ hide:
     <span class="pyq-num">Q15</span>
     <span class="pyq-badge">UP RO/ARO 2014</span>
   </div>
-  <div class="pyq-stem">Which desert is the driest in the usual set?</div>
+  <div class="pyq-stem">Which of the following is the driest non-polar desert in the world?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Thar</div><div class="pyq-opt"><span class="opt-letter">B</span> Sahara</div><div class="pyq-opt"><span class="opt-letter">C</span> Atacama</div><div class="pyq-opt"><span class="opt-letter">D</span> Gobi</div>
   </div>

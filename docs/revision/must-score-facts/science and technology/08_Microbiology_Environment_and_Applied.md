@@ -453,7 +453,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Decide from the stem options; keyed answer is Pseudomonas putida.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: Pseudomonas putida ('Superbug') was genetically engineered by Dr. Ananda Mohan Chakrabarty for bioremediation of marine crude oil spills.
 
 **Ans: B.** Pseudomonas putida</div>
   </div>

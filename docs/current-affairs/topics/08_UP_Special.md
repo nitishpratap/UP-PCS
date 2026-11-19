@@ -33,6 +33,9 @@
 | **Cultural Legend Obituary** | **Varanasi** | **Pt. Chhannulal Mishra** passed away (2 Oct 2025 at 89); Kirana & Benaras gharana; Padma Vibhushan (2020), Yash Bharti; PM Modi's Varanasi proposer in 2014. |
 | **Axiom Mission 4 (Ax-4) Pilot** | **Lucknow** | Group Captain **Shubhanshu Shukla** (born in **Lucknow**) served as Pilot of SpaceX Crew Dragon 'Grace' to the ISS; **1st Indian astronaut on the ISS**, 2nd Indian in orbit after Rakesh Sharma (1984). |
 | **Supercomputer 'Arunika' (Global Rank #251)** | **NCMRWF, Noida (Gautam Buddha Nagar)** | NCMRWF's high-performance weather forecasting supercomputer ranked **#251 globally** in the TOP 500 Supercomputers list (Nov 2025, 5.94 PFlop/s Rmax); 3rd fastest supercomputer in India. |
+| **Regional Meteorological Centre (RMC)** | **Lucknow** | Inaugurated on **8 June 2026** by Union MoS Dr. Jitendra Singh & CM Yogi Adityanath to upgrade radar, agromet, and extreme weather forecasting. |
+| **UP State Transformation Commission (UP-STC)** | **Statewide / Lucknow** | Former Chief Secretary **Manoj Kumar Singh** appointed as the Chief Executive Officer (**CEO**) on **17 November 2025**. |
+| **Political Leader Obituary** | **Kanpur** | **Shriprakash Jaiswal** passed away on **28 November 2025**; former Union Minister for Coal (MoS Home) and 3-term Lok Sabha MP from Kanpur. |
 | **Sambhav Campaign 6.0 (संभव अभियान 6.0)** | **All 75 Districts of UP** | Flagship nutrition drive (July–Sept 2026); Core theme: *"गर्भावस्था से बाल्यावस्था तक पोषण सुरक्षा"* (Nutritional Security from Pregnancy to Childhood). |
 
 ### Sambhav Campaign 6.0 (संभव अभियान 6.0) | July–September 2026 | All 75 Districts

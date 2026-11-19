@@ -19,59 +19,81 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Universe Genesis, Cosmological Theories, Stars & Galaxies
+
 1. **Big Bang** is linked to **Lemaître** / **Gamow** (~**13.7–13.8 bn yr**) with **Hubble** redshift expansion. **Steady State** is **Hoyle–Bondi–Gold**. Solar-system **Nebular** theory is **Kant–Laplace**. **Otto Schmidt** = interstellar dust capture by the Sun.
+
 2. The **Milky Way** is a **barred spiral**. **Andromeda (M31)** is the nearest major spiral and the farthest naked-eye object. **Chandrasekhar limit** ≈ **1.44 M☉** is the white-dwarf ceiling; above it the path runs to neutron star / black hole.
+
 3. One **galactic year** for the Sun is ~**22.5–25 crore** years. IAU lists **88** constellations; **Saptarishi** points to the Pole Star. A **light-year** measures **distance**; star colour tracks **temperature** (blue hottest). **Brittle star** is a sea animal, not a star class.
-4. Planet order from the Sun is **MVEMJSUN**. **Venus** is hottest (greenhouse / “veiled planet”) and rotates **retrograde**. **Earth** has the highest mean density. **Jupiter** is largest. **Saturn** has the clearest rings. **Mercury** has the fastest orbit; Mercury and Venus have **no moon**.
-5. **Copernicus** is the classic heliocentric name. **Kepler** gave planetary-motion laws; **Newton** explained orbits by universal gravitation. **Uranus** (Herschel, 1781) tilts ~**98°** (“planet on its side”) and also rotates retrograde. **Neptune** is farthest and coldest among the eight and has the longest year (~**165** Earth years).
-6. Largest moon is **Ganymede** (Jupiter — not Titan). **Titan** (Saturn) has a thick atmosphere. Mars moons are **Phobos** and **Deimos**. Asteroid belt sits between **Mars and Jupiter**; **Trojans** share Jupiter’s orbit at L4/L5 (~60° ahead/behind).
-7. A **meteor** burns in the **mesosphere**; an unburned fragment on ground is a **meteorite**. A **comet** tail always points **away from the Sun**; Halley’s period is ~**76** years. **Pluto** became a **dwarf planet** (IAU, Prague, **24 Aug 2006**; MPC number **134340**).
-8. A **solar eclipse** occurs at **New Moon**; a **lunar eclipse** at **Full Moon**. Sunlight takes ~**8 min 20 s** to reach Earth. Sun’s energy is **nuclear fusion**. One **AU** ≈ **149.6 million km**. Photosphere ≈ **6000°C**; corona is the outer solar atmosphere.
-9. In the 2022 set, Saturn’s atmosphere is linked with **methane**. Mars is the classic life-candidate planet (2018 subsurface-lake news). **Mangalyaan / MOM** = India’s first Mars orbiter. **Aditya-L1** = solar; **Chandrayaan** = lunar — do not swap.
-10. Earth **rotates** ~**24 h** (day–night, west→east) and **revolves** ~**365¼ days** (year / leap year). Shape is an **oblate spheroid**. **Perihelion** ≈ **3–4 January**; **aphelion** ≈ **4 July**.
-11. Seasons come from **23½° axial tilt**, not perihelion distance. Equinoxes ≈ **21 March / 23 September**; solstices ≈ **21 June / 22 December**. On equinox, day and night are about equal everywhere; Arctic / Antarctic Circles mark 24-hour day or night at solstice.
-12. One degree of latitude ≈ **111 km**. Tropics = **23½°**; polar circles = **66½°**. Heat zones: torrid between tropics, temperate to 66½°, frigid to the poles. **Great circles** = Equator + **all meridians**; a parallel such as **60°N is not** a great circle.
-13. **0° lat and 0° long** meet in the **Atlantic** (Gulf of Guinea), not on land. **Not** on Equator: **Mexico**, **Equatorial Guinea**, **Rwanda**. **Not** on Cancer: **Iran**. **Not** on Capricorn: **Bolivia**.
-14. India’s area rank is **7th** (not 6th); land share ≈ **2.4%**. Tropic of Cancer runs through the **middle** of India — India is **not** wholly tropical. **Uttar Pradesh** does **not** lie on the Tropic of Cancer.
-15. **IST** is based on **82°30′ E** near **Mirzapur (UP)** and is **GMT + 5 h 30 min** for the **whole** country. Time zones use ~**15° = 1 hour** (**1° = 4 min**). **IDL** ≈ **180°** (zigzag); the **west** side is a day ahead.
-16. Earth’s spheres: **lithosphere** (crust + upper mantle), **atmosphere**, **hydrosphere**, **biosphere** (where the other three meet). Rocks cycle among igneous, sedimentary and metamorphic states.
-17. Atmosphere upward order: **troposphere → stratosphere → mesosphere → thermosphere/ionosphere → exosphere**. Weather lives in the **troposphere**; **ozone UV shield** sits in the **stratosphere** (ideal for jet flight); mesosphere is coldest / meteors burn; ionosphere reflects radio waves and hosts auroras.
-18. Dry-air abundance: **N₂ (~78%) → O₂ (~21%) → Ar (~0.93%) → CO₂ (~0.04%)**. Permanent gases = **N₂, O₂, Ar**; variable = vapour, CO₂, O₃, dust. **Argon is not** a greenhouse gas. **Ozone (O₃)** is variable.
-19. Atmosphere is heated mainly by **long-wave terrestrial radiation**, not direct short-wave alone. Normal lapse ≈ **6.5°C/km**. **Albedo** = reflecting power (fresh snow highest). Max heating belt often ~**20°N**. Same-latitude **Agra vs Darjeeling** contrast is an **altitude** fact.
-20. Heat budget (NCERT 100-unit picture): about **35**/100 insolation is reflected (planetary albedo) and about **51**/100 reaches the surface; surface returns **long-wave**. **Nuclear** and **geothermal** energy are **not** stored solar energy.
-21. Greenhouse gases include water vapour, CO₂, CH₄, N₂O, O₃ and CFCs. **Montreal** = ozone / CFCs; **Kyoto** / **Paris** = climate / GHG path. Ozone-hole focus = **Antarctica** in spring.
-22. **Weather** is short-term; **climate** is the long-term average. Light scattering / diffusion is classically linked to **dust**. Earth Day is **22 April**.
-23. Cyclone regional names: **Hurricane**–USA, **Typhoon**–China Sea, **Willy-Willy**–Australia, **Baguio**–Philippines. Tornado scale = **Fujita**; hurricane = **Saffir–Simpson**. Cumulonimbus = thunder / intense rain.
-24. **El Niño** = warm eastern Pacific / Peru phase with **less upwelling**, so **plankton and fish fall**; it can disturb the Indian monsoon. **La Niña** is the cold opposite phase.
-25. **Coriolis** deflects to the **right in the NH** and **left in the SH**; it is **zero at the equator** (Ferrel’s law).
-26. Jet streams are mainly high-altitude **westerlies** (polar + subtropical). **Tropical Easterly Jet (TEJ)** is the summer easterly exception (~14°N). Speeds can reach **300–500 km/h**. “All jets are easterly” is false.
-27. Pressure belts: **ITCZ** / doldrums = equatorial **low**; horse latitudes = subtropical **high** ~**30°**; subpolar low ~**60°**; polar high. Planetary winds = trades, westerlies, polar easterlies. Belts shift with the solstice seasons.
-28. **Roaring Forties** = strong westerlies near **40°S** (Furious Fifties / Shrieking Sixties farther south). Mediterranean winter rain links to southward belt shift around NH winter solstice.
-29. Interior shells: **Sial** (continental crust), **Sima** (oceanic crust), **Nife** (core). Discontinuities: crust–**Moho**–mantle–**Gutenberg** (~**2900 km**, S-wave stop)–**Lehmann**–inner core.
-30. **P-wave** shadow ≈ **103–142°**; **S-wave** shadow beyond ~**103°** because the outer core is **liquid**. **P** waves are fastest (all states); **S** waves solids only; surface waves are slowest and most damaging.
-31. **Wegener (1912)** proposed continental drift with **Pangaea** and **Panthalassa**. Plate margins: **divergent** (MOR / new crust), **convergent** (trenches / fold mountains), **transform** (side-slip). New ocean crust forms by **sea-floor spreading**. Himalaya = continent–continent collision.
-32. **Fold mountains**: Himalaya, Alps, Andes, Rockies. **Fault / block mountains**: Vosges, Black Forest, Sierra Nevada, Rhine graben.
-33. **Igneous** = cooled magma/lava (**no fossils**); **sedimentary** = layered + fossils; **metamorphic** = heat/pressure remake. Pairs: granite → **gneiss**; limestone → **marble**; sandstone → **quartzite**; shale → **slate**. Magma = underground; lava = surface melt.
-34. Volcano types: shield (**Mauna Loa**), composite (**Fuji / Etna / Vesuvius**), cinder (**Paricutin**), fissure (**Deccan**), caldera (**Krakatoa**). Most abundant volcanic gas = **water vapour**. **Stromboli** = “lighthouse of the Mediterranean.” **Barren Island** = India’s only confirmed active volcano (Andaman).
-35. Match pairs: **Rainier = USA**, **Etna = Italy**, **Paricutin = Mexico**, **Apo = Philippines**. **Kilimanjaro** = East African Rift (**dormant**), **not** Ring of Fire. **Aconcagua** is a peak, not an active-volcano match like Etna.
-36. Earthquake–volcano belts: Pacific **Ring of Fire** (~**90%** of world quakes), Mid-Atlantic Ridge, Alpine–Himalayan belt, East African Rift. India’s seismic map uses Zones **II–V**. NW India shakes mainly from **Indian–Eurasian** convergence.
-37. Earthquake **focus / hypocentre** = rupture point inside Earth; **epicentre** = surface point above it. **Richter** = magnitude (~**10×** amplitude / ~**32×** energy per step); **Mercalli** = intensity. **Tsunami** = Japanese for harbour wave; classic cases = **2004** Indian Ocean and **2011 Fukushima**.
-38. The Moon always shows roughly the same face because rotation ≈ revolution (~**27.3 days** sidereal). Weight on the Moon ≈ **1/6** of Earth weight. Apollo 11 (**1969**) landed in the **Sea of Tranquillity**. Moon has **no atmosphere**, no twilight, no sound.
-39. Humidity terms: absolute vs relative humidity; dew point is the temperature where air becomes saturated. Fog is a cloud on the ground; frost forms when dew freezes.
-40. Local mountain winds often asked: **chinook** (warm downslope, Rockies), **mistral** (cold, Rhône), **bora** (cold Adriatic), **foehn** (Alps warm downslope), **loo** (hot dry North Indian summer wind).
-41. Homosphere (mixed major-gas ratios) roughly reaches ~**80–100 km**; above that the **heterosphere** sorts gases more by molecular weight.
-42. Temperature **inversion** = temperature rises with height in a short layer; common on calm valley nights and can trap pollution near the ground.
-43. Prime Meridian land set in coaching lists includes UK, France, Spain, Algeria, Mali, Burkina Faso, Togo, Ghana — **not Niger / Nigeria**. Cairo ≈ **30° E** ≈ **+2 h** on GMT.
-44. China keeps **one** official time zone despite its width; India also keeps **one** (IST). Russia has the most time zones among large states in the usual teaching map.
-45. If the Pole Star is on your **left**, you are walking **east**. If stars rise **perpendicular to the horizon**, the observer is on the **Equator**.
-46. Inner planets are rocky terrestrials; outer set is gas giants (**Jupiter, Saturn**) plus ice giants (**Uranus, Neptune**). Sun holds ~**99.8–99.9%** of solar-system mass; H:He in the Sun is roughly **3:1**.
-47. Kuiper Belt = icy leftovers beyond Neptune; **Oort Cloud** = far comet reservoir. A nebula is a star-forming cloud, **not** a solar-system “member” like planets/moons/asteroids/comets.
-48. Earth’s axis makes about **66½°** with the orbital plane (complement of 23½°). Sidereal day ≈ **23 h 56 min**; mean solar day = **24 h**. Century years are leap only if divisible by **400**.
-49. India’s Tropic of Cancer states matter for map stems; do not park UP on Cancer. Nuclear fission energy and Earth’s internal heat (geothermal) are the classic “**not** from the Sun” pair in energy stems.
-50. Plate-tectonic quick map: divergent = plates apart / MOR; convergent = trenches or collision mountains; transform = side-slip faults (e.g. San Andreas class). Himalaya ≠ fault-block Vosges type.
 
+4. **Copernicus** is the classic heliocentric name. **Kepler** gave planetary-motion laws; **Newton** explained orbits by universal gravitation. **Uranus** (Herschel, 1781) tilts ~**98°** (“planet on its side”) and also rotates retrograde. **Neptune** is farthest and coldest among the eight and has the longest year (~**165** Earth years).
 
----
+5. If the Pole Star is on your **left**, you are walking **east**. If stars rise **perpendicular to the horizon**, the observer is on the **Equator**.
+
+### Part D: Latitudes, Longitudes, Prime Meridian, International Date Line & Time Zones
+
+### Part B: The Solar System: Terrestrial vs Jovian Planets, Moons & ISRO Missions
+
+6. Planet order from the Sun is **MVEMJSUN**. **Venus** is hottest (greenhouse / “veiled planet”) and rotates **retrograde**. **Earth** has the highest mean density. **Jupiter** is largest. **Saturn** has the clearest rings. **Mercury** has the fastest orbit; Mercury and Venus have **no moon**.
+
+7. Inner planets are rocky terrestrials; outer set is gas giants (**Jupiter, Saturn**) plus ice giants (**Uranus, Neptune**). Sun holds ~**99.8–99.9%** of solar-system mass; H:He in the Sun is roughly **3:1**.
+
+8. Largest moon is **Ganymede** (Jupiter — not Titan). **Titan** (Saturn) has a thick atmosphere. Mars moons are **Phobos** and **Deimos**. Asteroid belt sits between **Mars and Jupiter**; **Trojans** share Jupiter’s orbit at L4/L5 (~60° ahead/behind).
+
+9. A **meteor** burns in the **mesosphere**; an unburned fragment on ground is a **meteorite**. A **comet** tail always points **away from the Sun**; Halley’s period is ~**76** years. **Pluto** became a **dwarf planet** (IAU, Prague, **24 Aug 2006**; MPC number **134340**).
+
+10. Kuiper Belt = icy leftovers beyond Neptune; **Oort Cloud** = far comet reservoir. A nebula is a star-forming cloud, **not** a solar-system “member” like planets/moons/asteroids/comets.
+
+11. **Indian Space Exploration Missions & Planetary Targets**:
+    - **Mars Orbiter Mission (Mangalyaan / MOM):** India's first interplanetary spacecraft launched by PSLV-C25 in November 2013; successfully entered Mars orbit on 24 September 2014.
+    - **Aditya-L1:** India's premier dedicated solar observatory positioned at Lagrange Point 1 (L1).
+    - **Chandrayaan Series:** Lunar exploration program; Chandrayaan-3 achieved historic soft landing near the lunar south pole on 23 August 2023 (celebrated as National Space Day).
+
+### Part C: Earth's Celestial Geometry: Rotation, Revolution, Seasons & Eclipses
+
+12. Earth **rotates** ~**24 h** (day–night, west→east) and **revolves** ~**365¼ days** (year / leap year). Shape is an **oblate spheroid**. **Perihelion** ≈ **3–4 January**; **aphelion** ≈ **4 July**.
+
+13. Seasons come from **23½° axial tilt**, not perihelion distance. Equinoxes ≈ **21 March / 23 September**; solstices ≈ **21 June / 22 December**. On equinox, day and night are about equal everywhere; Arctic / Antarctic Circles mark 24-hour day or night at solstice.
+
+14. Earth’s axis makes about **66½°** with the orbital plane (complement of 23½°). Sidereal day ≈ **23 h 56 min**; mean solar day = **24 h**. Century years are leap only if divisible by **400**.
+
+15. A **solar eclipse** occurs at **New Moon**; a **lunar eclipse** at **Full Moon**. Sunlight takes ~**8 min 20 s** to reach Earth. Sun’s energy is **nuclear fusion**. One **AU** ≈ **149.6 million km**. Photosphere ≈ **6000°C**; corona is the outer solar atmosphere.
+
+16. The Moon always shows roughly the same face because rotation ≈ revolution (~**27.3 days** sidereal). Weight on the Moon ≈ **1/6** of Earth weight. Apollo 11 (**1969**) landed in the **Sea of Tranquillity**. Moon has **no atmosphere**, no twilight, no sound.
+
+### Part D: Geographic Coordinates, Time Zones & Atmospheric Heat Budget
+
+17. One degree of latitude ≈ **111 km**. Tropics = **23½°**; polar circles = **66½°**. Heat zones: torrid between tropics, temperate to 66½°, frigid to the poles. **Great circles** = Equator + **all meridians**; a parallel such as **60°N is not** a great circle.
+
+18. The **Prime Meridian (0° Longitude)** passes through 8 sovereign countries across Europe and Africa: the United Kingdom, France, Spain, Algeria, Mali, Burkina Faso, Togo, and Ghana (it does **not** cross Niger or Nigeria). Cairo (approx. 30° E) is at GMT+2.
+
+### Part B: The Planets: Terrestrial vs Jovian Planets, Orbital Dynamics & Moons
+
+19. **0° lat and 0° long** meet in the **Atlantic** (Gulf of Guinea), not on land. **Not** on Equator: **Mexico**, **Equatorial Guinea**, **Rwanda**. **Not** on Cancer: **Iran**. **Not** on Capricorn: **Bolivia**.
+
+20. **IST** is based on **82°30′ E** near **Mirzapur (UP)** and is **GMT + 5 h 30 min** for the **whole** country. Time zones use ~**15° = 1 hour** (**1° = 4 min**). **IDL** ≈ **180°** (zigzag); the **west** side is a day ahead.
+
+21. China maintains a **single official time zone** (UTC+8) across its vast longitudinal span; India also observes a **single time zone** (IST, UTC+5:30). Russia spans **11 contiguous time zones**, the highest of any sovereign nation.
+
+22. Earth’s spheres: **lithosphere** (crust + upper mantle), **atmosphere**, **hydrosphere**, **biosphere** (where the other three meet). Rocks cycle among igneous, sedimentary and metamorphic states.
+
+23. Atmosphere upward order: **troposphere → stratosphere → mesosphere → thermosphere/ionosphere → exosphere**. Weather lives in the **troposphere**; **ozone UV shield** sits in the **stratosphere** (ideal for jet flight); mesosphere is coldest / meteors burn; ionosphere reflects radio waves and hosts auroras.
+
+24. Dry-air abundance: **N₂ (~78%) → O₂ (~21%) → Ar (~0.93%) → CO₂ (~0.04%)**. Permanent gases = **N₂, O₂, Ar**; variable = vapour, CO₂, O₃, dust. **Argon is not** a greenhouse gas. **Ozone (O₃)** is variable.
+
+25. Homosphere (mixed major-gas ratios) roughly reaches ~**80–100 km**; above that the **heterosphere** sorts gases more by molecular weight.
+
+26. Atmosphere is heated mainly by **long-wave terrestrial radiation**, not direct short-wave alone. Normal lapse ≈ **6.5°C/km**. **Albedo** = reflecting power (fresh snow highest). Max heating belt often ~**20°N**. Same-latitude **Agra vs Darjeeling** contrast is an **altitude** fact.
+
+27. Heat budget (NCERT 100-unit picture): about **35**/100 insolation is reflected (planetary albedo) and about **51**/100 reaches the surface; surface returns **long-wave**. **Nuclear** and **geothermal** energy are **not** stored solar energy.
+
+28. Temperature **inversion** = temperature rises with height in a short layer; common on calm valley nights and can trap pollution near the ground.
+
+29. Greenhouse gases include water vapour, CO₂, CH₄, N₂O, O₃ and CFCs. **Montreal** = ozone / CFCs; **Kyoto** / **Paris** = climate / GHG path. Ozone-hole focus = **Antarctica** in spring.
+
+30. **Weather** is short-term; **climate** is the long-term average. Light scattering / diffusion is classically linked to **dust**. Earth Day is **22 April**.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -124,14 +146,12 @@ hide:
 | Planet | Distance from Sun (Rank) | Moons (Satellites) | Rotation Period | Revolution Period | Atmosphere / Distinctive Physical Features | High-Yield Prelims Exam Lock |
 |---|---|---|---|---|---|---|
 | **Mercury (बुध)** | #1 (Closest, 58M km) | **0 (None)** | 59 Earth days | **88 Earth days (Fastest)** | Virtually atmosphere-less; extreme temperature swing (-180°C to +430°C) | Smallest planet in solar system; fastest orbital speed (47 km/s) |
-| **Venus (शुक्र)** | #2 (108M km) | **0 (None)** | **243 days (Longest, Retrograde E $
-ightarrow$ W)** | 225 days | **~96% $CO_2$**; runaway greenhouse effect; sulphuric acid clouds | **Hottest planet (~465°C)**; "Morning Star" & "Evening Star"; "Earth's Twin" |
-| **Earth (पृथ्वी)** | #3 (150M km) | 1 (Moon) | 23h 56m 4s | 365.25 days | 78% $N_2$, 21% $O_2$, 0.93% Ar, 0.04% $CO_2$; liquid water | **Densest planet in solar system (5.51 g/cm³)**; "Blue Planet" |
-| **Mars (मंगल)** | #4 (228M km) | **2 (Phobos & Deimos)** | 24h 37m | 687 days | Thin $CO_2$ atmosphere; polar dry-ice caps; iron oxide dust | **"Red Planet"**; **Olympus Mons** (largest volcano in solar system); Deimos is smallest moon |
-| **Jupiter (बृहस्पति)** | #5 (778M km) | **95+ (Ganymede, Europa, Io, Callisto)** | **9h 55m (Fastest rotation)** | 11.86 Earth years | $H_2$, $He$, methane; faint ring system; **Great Red Spot** anticyclone | **Largest planet in solar system**; **Ganymede** is largest satellite (bigger than Mercury) |
+| **Venus (शुक्र)** | #2 (108M km) | **0 (None)** | **243 days (Longest, Retrograde E → W)** | 225 days | **~96% CO₂**; runaway greenhouse effect; sulphuric acid clouds | **Hottest planet (~465°C)**; "Morning Star" & "Evening Star"; "Earth's Twin" |
+| **Earth (पृथ्वी)** | #3 (150M km) | 1 (Moon) | 23h 56m 4s | 365.25 days | 78% N₂, 21% O₂, 0.93% Ar, 0.04% CO₂; liquid water | **Densest planet in solar system (5.51 g/cm³)**; "Blue Planet" |
+| **Mars (मंगल)** | #4 (228M km) | **2 (Phobos & Deimos)** | 24h 37m | 687 days | Thin CO₂ atmosphere; polar dry-ice caps; iron oxide dust | **"Red Planet"**; **Olympus Mons** (largest volcano in solar system); Deimos is smallest moon |
+| **Jupiter (बृहस्पति)** | #5 (778M km) | **95+ (Ganymede, Europa, Io, Callisto)** | **9h 55m (Fastest rotation)** | 11.86 Earth years | H₂, He, methane; faint ring system; **Great Red Spot** anticyclone | **Largest planet in solar system**; **Ganymede** is largest satellite (bigger than Mercury) |
 | **Saturn (शनि)** | #6 (1,427M km) | **146+ (Titan, Enceladus, Mimas)** | 10h 33m | 29.45 Earth years | Hydrogen and helium; spectacular ring system composed of water ice | **Lowest density (0.69 g/cm³ — less than water!)**; **Titan** has dense nitrogen atmosphere |
-| **Uranus (अरुण)** | #7 (2,870M km) | 28 (Titania, Oberon, Miranda) | 17h 14m (**Retrograde E $
-ightarrow$ W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; pale cyan/green color | Rotates on its side (**axial tilt 98°** — "Rolling Planet"); ice giant |
+| **Uranus (अरुण)** | #7 (2,870M km) | 28 (Titania, Oberon, Miranda) | 17h 14m (**Retrograde E → W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; pale cyan/green color | Rotates on its side (**axial tilt 98°** — "Rolling Planet"); ice giant |
 | **Neptune (वरुण)** | #8 (Farthest, 4,498M km) | 16 (Triton, Proteus) | 16h 6m | **164.8 Earth years (Slowest)** | Methane, ammonia, hydrogen; violent supersonic winds (>2,000 km/h) | Farthest planet; deep azure blue color; **Triton** has retrograde orbit & nitrogen geysers |
 
 ### 2. Earth's Interior Layers & Seismic Discontinuities
@@ -201,7 +221,7 @@ ightarrow$ W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; 
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Only statement 1 is correct.
 
-**Logic:** Steady State = Hoyle–Bondi–Gold; Nebular = Kant–Laplace. The stem swaps those two pairs.</div>
+**Logic:** Steady State Theory was proposed by Fred Hoyle, Hermann Bondi, and Thomas Gold; Nebular Hypothesis was formulated by Immanuel Kant and Pierre-Simon Laplace.</div>
   </div>
 </div>
 
@@ -218,7 +238,7 @@ ightarrow$ W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; 
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> The Chandrasekhar limit is about **1.44 M☉**, the white-dwarf ceiling.
 
-**Logic:** Above that mass the remnant path runs toward a neutron star or black hole. Do not confuse with Eddington or brown-dwarf mass floors.</div>
+**Logic:** Above that mass the remnant path runs toward a neutron star or black hole. The Chandrasekhar Limit (1.44 solar masses) determines whether a dying star becomes a white dwarf, neutron star, or black hole.rs.</div>
   </div>
 </div>
 
@@ -269,7 +289,7 @@ ightarrow$ W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; 
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Statements 2 and 3 are correct.
 
-**Logic:** Seasons come from **23½° axial tilt**, not perihelion distance. NH winter is near perihelion — classic trap.</div>
+**Logic:** Seasons come from **23½° axial tilt**, not perihelion distance. NH winter is near perihelion — common pitfall.</div>
   </div>
 </div>
 
@@ -371,7 +391,7 @@ ightarrow$ W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; 
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Argon is a permanent dry-air gas but **not** a greenhouse gas.
 
-**Logic:** GHG set = vapour, CO₂, CH₄, N₂O, O₃, CFCs. Argon is the classic distractor.</div>
+**Logic:** Major greenhouse gases include water vapour, carbon dioxide, methane, nitrous oxide, and ozone. Argon is a noble, non-greenhouse gas.</div>
   </div>
 </div>
 
@@ -526,14 +546,12 @@ ightarrow$ W**) | 84 Earth years | Hydrogen, helium, methane; faint dark rings; 
     <span class="pyq-num">Q20</span>
     <span class="pyq-badge">UPPCS Prelims 2022</span>
   </div>
-  <div class="pyq-stem">Which of the following energy sources is/are NOT ultimately derived from the Sun’s energy?<br><br>1. Biomass energy<br>2. Nuclear energy<br>3. Wind energy<br>4. Geothermal energy</div>
+  <div class="pyq-stem">Which planet in the Solar System possesses the longest period of rotation on its axis, rotating in a retrograde (clockwise) direction?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 3</div><div class="pyq-opt"><span class="opt-letter">B</span> 2 and 4</div><div class="pyq-opt"><span class="opt-letter">C</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 4</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Mercury</div><div class="pyq-opt"><span class="opt-letter">B</span> Venus</div><div class="pyq-opt"><span class="opt-letter">C</span> Mars</div><div class="pyq-opt"><span class="opt-letter">D</span> Uranus</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Nuclear (fission) and geothermal (Earth’s internal heat) are **not** stored solar energy.
-
-**Logic:** Wind and biomass are solar-linked. Prelims often parks both non-solar options together.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Venus has the longest rotational period of any planet in the solar system (243 Earth days, which is longer than its orbital revolution period of 224.7 days). It rotates retrograde (east to west / clockwise), along with Uranus.</div>
   </div>
 </div>

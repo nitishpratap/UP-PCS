@@ -29,113 +29,151 @@ hide:
 
 1. **Public finance** is the branch of economics that examines government revenue generation, public expenditure, borrowing, and national debt management to accomplish economic stability and social equity.
 
+
 2. **Revenue receipts** are regular, recurring earnings of the government that **neither create a financial liability nor cause a reduction in government assets**. They comprise tax revenue and non-tax revenue.
+
 
 3. **Capital receipts** are receipts that **either create a financial liability** (e.g., market borrowings, external loans) **or reduce government assets** (e.g., disinvestment of PSU equity, recoveries of loans advanced to States).
 
+
 4. **Revenue expenditure** represents operational outlays incurred for the normal day-to-day running of government departments and administrative services (salaries, pensions, interest payments, subsidies) that **do not create physical or financial assets**.
+
 
 5. **Capital expenditure** consists of outlays that result in the **creation of durable physical/financial assets** (infrastructure, highways, schools, hospitals, equity investment) or a **reduction in financial liabilities** (repayment of public debt principal).
 
+
 6. **Tax revenue** is categorized into direct taxes (corporation tax, personal income tax, securities transaction tax) and indirect taxes (GST, basic customs duties, central excise on petroleum).
+
 
 7. **Non-tax revenue** includes interest receipts on loans advanced to States and public entities, dividends and profits from Public Sector Enterprises (PSUs) and the RBI, user fees, administrative penalties, and external cash grants.
 
+
 8. Under **Article 112** of the Constitution, the Union Budget is officially introduced as the **Annual Financial Statement**. At the State level, the corresponding budget is presented under **Article 202**.
+
 
 9. The budget documents present three distinct data sets: **Budget Estimates (BE)** for the upcoming financial year, **Revised Estimates (RE)** for the ongoing year, and **Actuals** (audited figures) for the preceding year.
 
+
 10. A **Vote on Account (Article 116(a))** is an interim parliamentary authorization allowing the executive to withdraw funds from the Consolidated Fund to cover essential expenditures for a fraction of the year (usually two months) pending passage of the full Appropriation Bill.
+
 
 11. Public expenditure is classified as either **voted** (requiring formal voting and approval by the Lok Sabha as Demands for Grants) or **charged upon the Consolidated Fund of India** (non-votable; discussed by Parliament but not voted upon, such as emoluments of the President, judges' salaries, and debt servicing).
 
+
 12. The **Consolidated Fund of India (Article 266(1))** is the premier public treasury into which all government revenues, loans raised, and loan recoveries flow; no money can be withdrawn from it without an **Appropriation Act** passed by Parliament.
+
 
 13. The **Public Account of India (Article 266(2))** accounts for moneys where the government acts as a trustee or banker (Provident Funds, postal small savings, court deposits); withdrawals do not require prior parliamentary appropriation.
 
+
 14. The **Contingency Fund of India (Article 267)** is an emergency imprest fund placed at the disposal of the **President of India** to meet unforeseen, urgent national expenditures pending subsequent parliamentary sanction and replenishment from the Consolidated Fund.
+
 
 15. **Revenue Deficit** is the excess of revenue expenditure over revenue receipts: **Revenue Deficit = Revenue Expenditure − Revenue Receipts**. It reflects government dissaving and borrowing to fund consumption.
 
+
 16. **Fiscal Deficit** represents the total excess of government expenditure over non-debt receipts: **Fiscal Deficit = Total Expenditure − (Revenue Receipts + Non-Debt Capital Receipts)**. It precisely measures the government's **total net borrowing requirement** from all sources.
+
 
 17. **Primary Deficit** isolates current fiscal operations from past debt legacies: **Primary Deficit = Fiscal Deficit − Interest Payments**. A zero primary deficit indicates that all borrowings are utilized solely to service existing debt.
 
+
 18. **Effective Revenue Deficit (ERD)** is defined as Revenue Deficit minus grants-in-aid given to States for the creation of capital assets.
+
 
 19. In historical budget accounting, **Budget Deficit** represented the overall net gap (Total Expenditure − Total Receipts). In modern Indian macroeconomics, the Fiscal Deficit has replaced it as the definitive metric of budgetary shortfall.
 
+
 20. The **Fiscal Responsibility and Budget Management (FRBM) Act, 2003** mandates institutional fiscal discipline, setting statutory targets for deficit reduction and mandating key macroeconomic disclosure statements in Parliament.
+
 
 21. The **N.K. Singh FRBM Review Committee (2017)** recommended anchoring fiscal policy to a **general government debt ceiling of 60% of GDP** (40% for the Centre and 20% for the States), alongside a 3% fiscal deficit target.
 
+
 22. **Direct taxes** are levied directly on the income, wealth, or profits of individuals and corporate entities; the statutory incidence and real economic burden fall on the same entity (non-shiftable).
 
-23. **Indirect taxes** are levied on the manufacture, sale, or consumption of goods and services; the taxpayer shifts the tax incidence to the final consumer through market pricing.
 
-24. A **progressive tax** levies higher percentage tax rates as the income base increases. A **proportional tax** maintains an unchanging percentage rate across all income levels. A **regressive tax** consumes a larger percentage of income from low-income earners than from high-income earners.
+23. A **progressive tax** levies higher percentage tax rates as the income base increases. A **proportional tax** maintains an unchanging percentage rate across all income levels. A **regressive tax** consumes a larger percentage of income from low-income earners than from high-income earners.
 
-25. The Indian personal income tax system is structurally characterized as **degressive**: progressive across introductory and middle income slabs, but leveling into a proportional top marginal rate for upper income brackets.
 
-26. The **Goods and Services Tax (GST)** is a comprehensive, multi-stage, destination-based consumption tax levied on the supply of goods and services, eliminating cascading ("tax on tax") through seamless **Input Tax Credit (ITC)**.
+24. The Indian personal income tax system is structurally characterized as **degressive**: progressive across introductory and middle income slabs, but leveling into a proportional top marginal rate for upper income brackets.
 
-27. GST was introduced through the **101st Constitutional Amendment Act, 2016**, and rolled out nationally on **1 July 2017**.
 
-28. India operates a **Dual GST model**: **CGST** (Central GST) and **SGST / UTGST** (State/UT GST) are levied concurrently on intra-State supplies; **IGST** (Integrated GST) is levied on inter-State commerce and imports.
+25. The **Goods and Services Tax (GST)** is a comprehensive, multi-stage, destination-based consumption tax levied on the supply of goods and services, eliminating cascading ("tax on tax") through seamless **Input Tax Credit (ITC)**.
 
-29. GST subsumed 17 major central and state levies, including Central Excise Duty, Service Tax, State VAT, Entry Tax, Luxury Tax, and Entertainment Tax. Corporate tax, personal income tax, and basic customs duty were **not** subsumed.
 
-30. The **GST Council (Article 279A)** is a constitutional federal forum chaired by the **Union Finance Minister**. The Centre holds a **one-third** voting weight, all States combined hold a **two-thirds** weight, and decisions require a **three-fourths majority** of weighted votes present.
+26. GST was introduced through the **101st Constitutional Amendment Act, 2016**, and rolled out nationally on **1 July 2017**.
 
-31. **Basic Customs Duty** remains outside GST and continues as a border tariff. Residual **Central Excise** continues to be levied on select non-GST goods (petroleum crude, motor spirit, high-speed diesel, natural gas, aviation turbine fuel, and tobacco).
 
-32. The proposed **Direct Tax Code (DTC)** was conceptualized to overhaul and consolidate direct tax legislation, principally replacing the archaic **Income Tax Act, 1961**.
+27. India operates a **Dual GST model**: **CGST** (Central GST) and **SGST / UTGST** (State/UT GST) are levied concurrently on intra-State supplies; **IGST** (Integrated GST) is levied on inter-State commerce and imports.
 
-33. The **Tobin Tax** is a theoretical levy proposed by Nobel laureate James Tobin on spot **foreign-exchange transactions** to discourage short-term volatile currency speculation.
 
-34. The **Finance Commission** is a constitutional body established under **Article 280** of the Constitution, constituted by the President of India every five years or earlier.
+28. GST subsumed 17 major central and state levies, including Central Excise Duty, Service Tax, State VAT, Entry Tax, Luxury Tax, and Entertainment Tax. Corporate tax, personal income tax, and basic customs duty were **not** subsumed.
 
-35. The Finance Commission consists of a **Chairman and four other members** appointed by the President.
 
-36. Under Article 280(2), **Parliament by law determines the qualifications** and selection procedure of Commission members (**Finance Commission Act, 1951**); the President does not prescribe qualifications.
+29. The **GST Council (Article 279A)** is a constitutional federal forum chaired by the **Union Finance Minister**. The Centre holds a **one-third** voting weight, all States combined hold a **two-thirds** weight, and decisions require a **three-fourths majority** of weighted votes present.
 
-37. Under Article 280(3), the Commission submits its recommendations to the **President of India**, who causes them, along with an explanatory memorandum, to be laid before Parliament under **Article 281**. It does **not report to NITI Aayog**.
 
-38. The statutory mandate of the Finance Commission comprises: recommending the distribution of the net divisible pool of taxes between the Union and States (vertical devolution); allocation among States (horizontal devolution); principles governing **grants-in-aid (Article 275)**; and measures to augment State Consolidated Funds to supplement local bodies.
+30. **Basic Customs Duty** remains outside GST and continues as a border tariff. Residual **Central Excise** continues to be levied on select non-GST goods (petroleum crude, motor spirit, high-speed diesel, natural gas, aviation turbine fuel, and tobacco).
 
-39. The **First Finance Commission** was instituted in 1951 under the chairmanship of **K.C. Neogy** (award period 1952–57).
 
-40. The **14th Finance Commission (Dr. Y.V. Reddy)** recommended an unprecedented increase in vertical devolution to States from 32% to **42%** of the divisible pool. The **15th Finance Commission (N.K. Singh)** adjusted this to **41%** following the conversion of Jammu & Kashmir into Union Territories.
+31. The proposed **Direct Tax Code (DTC)** was conceptualized to overhaul and consolidate direct tax legislation, principally replacing the archaic **Income Tax Act, 1961**.
 
-41. Historical Chairmen of Finance Commissions: **11th A.M. Khusro**, **12th Dr. C. Rangarajan**, **13th Dr. Vijay Kelkar**, **14th Dr. Y.V. Reddy**, and **15th N.K. Singh**.
 
-42. **State Finance Commissions (Articles 243-I and 243-Y)** are constituted by State Governors every five years to review the financial position of Panchayats and Municipalities.
+32. The **Tobin Tax** is a theoretical levy proposed by Nobel laureate James Tobin on spot **foreign-exchange transactions** to discourage short-term volatile currency speculation.
 
-43. Under **Article 113(3)**, no Demand for Grant can be introduced in the Lok Sabha except on the **recommendation of the President of India**.
 
-44. **Cut Motions** in Lok Sabha: A **Policy Cut** reduces the demand amount to **₹1** (disapproval of policy); an **Economy Cut** reduces it by a specified lump sum; a **Token Cut** reduces it by **₹100** (ventilating a specific grievance).
+33. The **Finance Commission** is a constitutional body established under **Article 280** of the Constitution, constituted by the President of India every five years or earlier.
 
-45. **Zero-Based Budgeting (ZBB)**, pioneered by Peter Pyhrr in the United States, requires every budget program to be justified from a zero base each financial year rather than incrementally building on historical allocations. India introduced ZBB experimentally in the Department of Science and Technology in the mid-1980s.
 
-46. The **2017–18 Union Budget** instituted three structural reforms: advanced budget presentation to **1 February**, merged the 92-year-old standalone **Railway Budget** with the General Budget, and abolished the traditional **Plan vs Non-Plan expenditure** distinction.
+34. The Finance Commission consists of a **Chairman and four other members** appointed by the President.
 
-47. **Interest payments** constitute the largest single component of revenue expenditure in the Union Budget, reflecting the accumulated public debt stock.
 
-48. **Project Saksham** is an integrated indirect tax IT modernization project approved in 2016 for CBEC (now CBIC) to support the digital rollout of GST and customs processing.
+35. Under Article 280(2), **Parliament by law determines the qualifications** and selection procedure of Commission members (**Finance Commission Act, 1951**); the President does not prescribe qualifications.
 
-49. The **Direct Taxes Committee** (Kelkar Task Force, 2002) laid the foundation for rationalized personal income tax slabs and recommended the conceptual design of GST.
 
-50. **Tax Buoyancy** measures the responsiveness of tax revenue growth relative to GDP growth: **Tax Buoyancy = (% Change in Tax Revenue) / (% Change in GDP)**. A buoyancy greater than 1 signifies that tax collections expand faster than the underlying national output.
-51. **Constitutional Provisions for Budget (Article 112):** Constitution does not use the word 'Budget'; refers to it as the **'Annual Financial Statement'**; laid before both Houses of Parliament by the President; distinguishes expenditure charged upon the Consolidated Fund of India from other expenditures.
-52. **Charged Expenditures (Non-Votable by Parliament):** Discussed in Parliament but **NOT submitted to the vote of Parliament** (Article 113(1)); includes: (1) Emoluments and allowances of the **President**; (2) Salaries, allowances, and pensions of **Judges of the Supreme Court**; (3) **Pensions of High Court Judges** (Note: Salaries of HC judges are charged on State Consolidated Fund, but Pensions are charged on Union Consolidated Fund); (4) Salary, allowances, and pension of the **CAG**; (5) Debt charges of Government of India; (6) Salaries and allowances of Chairman/Deputy Chairman of Rajya Sabha and Speaker/Deputy Speaker of Lok Sabha.
-53. **Three Funds of Government of India:** (1) **Consolidated Fund of India (Article 266(1)):** All revenues received, loans raised, and money received in repayment of loans; no money can be appropriated out of it except in accordance with an **Appropriation Act**; (2) **Public Account of India (Article 266(2)):** All other public moneys received (Provident funds, small savings, postal deposits); operated by executive action without legislative appropriation; (3) **Contingency Fund of India (Article 267):** Corpus of ₹30,000 crore (raised from ₹500 crore in 2021); held by the **Finance Secretary** on behalf of the President; used to meet unforeseen urgent expenditures pending parliamentary authorization.
-54. **Types of Deficits in Government Budget:** (1) **Fiscal Deficit:** Total Expenditure - Total Receipts excluding borrowings = Net borrowing requirement of the government; best indicator of government indebtedness; (2) **Revenue Deficit:** Revenue Expenditure - Revenue Receipts; indicates dissaving on current account; (3) **Effective Revenue Deficit:** Revenue Deficit - Grants for creation of capital assets (introduced by Pranab Mukherjee in 2011–12); (4) **Primary Deficit:** **Fiscal Deficit - Interest Payments**; indicates current year borrowing needs excluding past debt interest burden; (5) **Monetized Deficit:** Borrowing from RBI against treasury bills / printing currency.
-55. **FRBM Act (Fiscal Responsibility and Budget Management Act, 2003):** Enacted to institutionalize financial discipline and eliminate revenue deficit; mandated reducing Fiscal Deficit to **3% of GDP**; N.K. Singh Committee (FRBM Review Committee 2017) recommended debt-to-GDP ratio of **60% (40% Centre, 20% States)** as primary target and fiscal deficit of 2.5%–3.0%.
-56. **Direct vs Indirect Taxes Taxonomy:** (1) **Direct Taxes:** Incidence and impact fall on the same entity; non-transferable; progressive; e.g. **Income Tax, Corporation Tax, Securities Transaction Tax (STT), Equalisation Levy**; administered by Central Board of Direct Taxes (**CBDT**); (2) **Indirect Taxes:** Impact and incidence fall on different entities; transferable to consumers; regressive; e.g. **GST, Customs Duty, Central Excise on petroleum/tobacco**; administered by Central Board of Indirect Taxes and Customs (**CBIC**).
-57. **Goods and Services Tax (GST) Architecture:** Enacted via **101st Constitutional Amendment Act, 2016** (enforced **1 July 2017** - 'One Nation, One Tax'); destination-based consumption tax subsuming 17 central and state indirect taxes; four standard tax slabs: **5%, 12%, 18%, 28%**; **Article 279A** created the **GST Council** chaired by Union Finance Minister; voting weightage: Central Government has **1/3rd** weightage, all State Governments combined have **2/3rd** weightage; decisions require **75% (3/4th) majority**; petroleum crude, petrol, diesel, ATF, natural gas, and alcohol for human consumption kept outside GST.
-58. **Finance Commission of India (Article 280):** Quasi-judicial body constituted by President every 5 years; recommends devolution of net tax proceeds between Centre and States (Vertical Devolution) and among States (Horizontal Devolution); **15th Finance Commission** chaired by **N.K. Singh** (recommended **41% vertical devolution** to states for 2021–26, 1% retained for newly created UTs of J&K and Ladakh); horizontal formula criteria: Income Distance (45%), Population 2011 (15%), Area (15%), Forest & Ecology (10%), Demographic Performance (12.5%), Tax Effort (2.5%).
-59. **Merger of Railway Budget & Advancement of Budget Date (2017):** Based on recommendations of the **Bibek Debroy Committee**; (1) 92-year-old separate Railway Budget (separated in 1924 on recommendations of **Acworth Committee**) was merged with the General Budget from 2017–18; (2) Budget presentation date advanced from the last working day of February to **1st February** to enable legislative approval before start of financial year on 1 April.
-60. **Tax-to-GDP Ratio & Progressive Taxation:** India's overall Tax-to-GDP ratio hovers around **16%–18%** (Centre: ~11%, States: ~6%–7%); Corporation Tax and Personal Income Tax form the largest sources of gross tax revenue for the Union Government; Laffer Curve demonstrates the theoretical relationship between tax rates and total tax revenue.
+36. Under Article 280(3), the Commission submits its recommendations to the **President of India**, who causes them, along with an explanatory memorandum, to be laid before Parliament under **Article 281**. It does **not report to NITI Aayog**.
+
+
+37. The statutory mandate of the Finance Commission comprises: recommending the distribution of the net divisible pool of taxes between the Union and States (vertical devolution); allocation among States (horizontal devolution); principles governing **grants-in-aid (Article 275)**; and measures to augment State Consolidated Funds to supplement local bodies.
+
+
+38. The **First Finance Commission** was instituted in 1951 under the chairmanship of **K.C. Neogy** (award period 1952–57).
+
+
+39. The **14th Finance Commission (Dr. Y.V. Reddy)** recommended an unprecedented increase in vertical devolution to States from 32% to **42%** of the divisible pool. The **15th Finance Commission (N.K. Singh)** adjusted this to **41%** following the conversion of Jammu & Kashmir into Union Territories.
+
+
+40. Historical Chairmen of Finance Commissions: **11th A.M. Khusro**, **12th Dr. C. Rangarajan**, **13th Dr. Vijay Kelkar**, **14th Dr. Y.V. Reddy**, and **15th N.K. Singh**.
+
+
+41. Under **Article 113(3)**, no Demand for Grant can be introduced in the Lok Sabha except on the **recommendation of the President of India**.
+
+
+42. **Cut Motions** in Lok Sabha: A **Policy Cut** reduces the demand amount to **₹1** (disapproval of policy); an **Economy Cut** reduces it by a specified lump sum; a **Token Cut** reduces it by **₹100** (ventilating a specific grievance).
+
+
+43. **Zero-Based Budgeting (ZBB)**, pioneered by Peter Pyhrr in the United States, requires every budget program to be justified from a zero base each financial year rather than incrementally building on historical allocations. India introduced ZBB experimentally in the Department of Science and Technology in the mid-1980s.
+
+
+44. The **2017–18 Union Budget** instituted three structural reforms: advanced budget presentation to **1 February**, merged the 92-year-old standalone **Railway Budget** with the General Budget, and abolished the traditional **Plan vs Non-Plan expenditure** distinction.
+
+
+45. **Interest payments** constitute the largest single component of revenue expenditure in the Union Budget, reflecting the accumulated public debt stock.
+
+
+46. **Project Saksham** is an integrated indirect tax IT modernization project approved in 2016 for CBEC (now CBIC) to support the digital rollout of GST and customs processing.
+
+
+47. **Tax Buoyancy** measures the responsiveness of tax revenue growth relative to GDP growth: **Tax Buoyancy = (% Change in Tax Revenue) / (% Change in GDP)**. A buoyancy greater than 1 signifies that tax collections expand faster than the underlying national output.
+
+48. **Constitutional Provisions for Budget (Article 112):** Constitution does not use the word 'Budget'; refers to it as the **'Annual Financial Statement'**; laid before both Houses of Parliament by the President; distinguishes expenditure charged upon the Consolidated Fund of India from other expenditures.
+
+49. **Charged Expenditures (Non-Votable by Parliament):** Discussed in Parliament but **NOT submitted to the vote of Parliament** (Article 113(1)); includes: (1) Emoluments and allowances of the **President**; (2) Salaries, allowances, and pensions of **Judges of the Supreme Court**; (3) **Pensions of High Court Judges** (Note: Salaries of HC judges are charged on State Consolidated Fund, but Pensions are charged on Union Consolidated Fund); (4) Salary, allowances, and pension of the **CAG**; (5) Debt charges of Government of India; (6) Salaries and allowances of Chairman/Deputy Chairman of Rajya Sabha and Speaker/Deputy Speaker of Lok Sabha.
+
+50. **Three Funds of Government of India:** (1) **Consolidated Fund of India (Article 266(1)):** All revenues received, loans raised, and money received in repayment of loans; no money can be appropriated out of it except in accordance with an **Appropriation Act**; (2) **Public Account of India (Article 266(2)):** All other public moneys received (Provident funds, small savings, postal deposits); operated by executive action without legislative appropriation; (3) **Contingency Fund of India (Article 267):** Corpus of ₹30,000 crore (raised from ₹500 crore in 2021); held by the **Finance Secretary** on behalf of the President; used to meet unforeseen urgent expenditures pending parliamentary authorization.
+
+51. **Merger of Railway Budget & Advancement of Budget Date (2017):** Based on recommendations of the **Bibek Debroy Committee**; (1) 92-year-old separate Railway Budget (separated in 1924 on recommendations of **Acworth Committee**) was merged with the General Budget from 2017–18; (2) Budget presentation date advanced from the last working day of February to **1st February** to enable legislative approval before start of financial year on 1 April.
 
 ## ⏱️ Timeline / Chronology
 

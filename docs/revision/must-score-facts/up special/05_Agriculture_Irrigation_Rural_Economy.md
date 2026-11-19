@@ -60,7 +60,7 @@ hide:
 45. **Saryupar Plain** (Gorakhpur, Deoria, Basti) has witnessed the fastest growth in shallow tubewell irrigation.
 46. The **Pradeshik Cooperative Dairy Federation (PCDF)** markets milk under the popular brand name **"Parag"**.
 47. Under the UP Bovine Breeding Policy, the **Frieswal crossbred cattle** was developed at **CIRC, Meerut**.
-48. **Badua Dam** is located in **Bihar** (often placed as a distractor in UP PSC dam matching questions).
+48. **Regional Dam Geography**: **Badua Dam** is located on the Badua River in Banka district, **Bihar**; dams located in Uttar Pradesh include **Matatila** (Betwa, Lalitpur), **Parichha** (Betwa, Jhansi), **Rihand** (Rihand, Sonbhadra), and **Chittaurgarh Dam** (Balarampur).
 49. **Ahraura Dam, Adwa Dam, and Sirsi Dam** are located in **Mirzapur district**.
 50. **Parichha Dam** is built on the **Betwa River in Jhansi district**.
 

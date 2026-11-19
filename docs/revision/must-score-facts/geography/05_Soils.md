@@ -20,67 +20,151 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Soil Genesis, Soil Horizons (CLORPT) & Classification Systems (USDA & ICAR)
+
 1. Ancient Indian names: **Urvara** = fertile and **Usara** = sterile. Jenny’s five factors are Climate, Living organisms, Relief, Parent rock, and Time (**CLORPT**).
+
 2. **Edaphic** means a **soil** factor — not climate, biotic, or topography. Residual / sedentary soils form on bedrock (regur, red). Transported / azonal soils are the alluvium of the plains.
+
 3. World zonal pairs: **Podzol** = cold temperate woods; **Chernozem** = temperate steppe; **Laterite** = hot humid; **Terra Rossa** = limestone/dolomite weathering; **Sierozem** = mid-latitude desert. **Terra Roxa** = Brazil’s basaltic coffee soil (not Indian regur).
-4. Capillary action is strongest in **clay** (Clay > silt/loam > sand). Halophytes live on saline soils. Contour bunding belongs on **hill slopes**, not desert margins or flood plains.
-5. Profile downward is **O → A (topsoil) → E → B → C → R**. **Eluviation** washes material **out** of A/E; **illuviation** deposits it **into B**. Young khadar has weak horizons; mature residual soils show clear horizons.
-6. The usual eight-type teaching set is Alluvial, Black / Regur, Red & Yellow, Laterite, Arid / Desert, Saline / Usara, Peaty / Marshy, and Forest / Mountain.
-7. Parent-material pairs: crystalline rock → red; Cuddapah–Vindhyan → calcareous / clay; Gondwana → immature poor; Deccan Trap → regur; extra-peninsular sediment → alluvium. Climate can override rock — granite becomes laterite if wet, or sandy if arid.
-8. **Pedocal** soils accumulate lime in arid tracts such as Rajasthan. Himalayan soils develop better on gentler **north-facing** slopes; many south faces are too steep for deep profiles.
-9. **Alluvial** is India’s **largest** soil group (about **33.5%–40%**, covering ~11 lakh sq km). It is rich in potash and lime but **poor in phosphorus, nitrogen, and humus** (NCERT). Uttar Pradesh is about **90%** alluvial.
-10. **Khadar** is new, fine, and fertile. **Bangar / Bhangar** is older, coarser, and has **more kankar**. **Bhur** is sandy ridges of the western Gangetic belt. **Rarh** is older West Bengal / Jharkhand fringe upland.
-11. **Bhabar** (about 8–16 km) is pebble fans where streams **disappear**. **Tarai** (about 15–30 km) lies south, where streams **re-emerge**; it is moist and nitrogen-rich but phosphorus-poor.
-12. **Black / regur** sits mainly on Deccan and Rajmahal Trap basalt; Tamil Nadu black may sit on gneiss / schist. Clay is often **≥62%**, montmorillonite is the key clay, and cotton is the crop. Black soil is **not** Himalayan.
-13. Black soil area is about **16.6% / ~5.46 lakh km²**. It holds moisture well, sticks when wet, and cracks when dry (**self-ploughing**). It lacks nitrogen, phosphorus, and humus.
-14. **Red / yellow** soils form on ancient crystalline and metamorphic rocks. Colour comes from **ferric oxides**; hydrated form looks yellow. Coverage is about **8.7 lakh sq km**.
-15. **Laterite** was named by **F. Buchanan (1807)** from Latin *later* (brick). Hot-wet leaching leaves soils **rich in Fe and Al oxides** but poor in N, lime, P, and humus. Most widespread in **Kerala (Malabar)**, then Maharashtra.
-16. Laterite crops classically include **cashew, tapioca, tea, and coffee** on well-drained slopes — not default cotton (cotton = black / regur).
-17. **Desert / arid** soils cover about **29 million ha**. Western Rajasthan soils are often alkaline/saline with a calcareous **kankar** base and high calcium.
-18. **Saline / usara** soils carry sodium, potassium, and magnesium salts. **Gujarat** has the largest saline soil area; **Uttar Pradesh** has the largest alkaline / sodic wasteland area (~2,129 sq km).
-19. **Peaty / kari** soils of Kerala (Kottayam–Alappuzha / Kuttanad), plus Sundarbans and north Bihar pockets, grow paddy after rains. Their black colour is **not** Deccan cotton regur.
-20. **Forest / mountain** soils cover about **8.67%**. Steep Himalayan slopes often lack deep humus despite forest cover because of erosion and slow accumulation.
-21. **Karewa** soils are Kashmir **lacustrine** deposits with moraines, famous for **saffron (zafran)**, almond, and walnut — not ordinary Gangetic alluvium.
-22. Texture: sand drains, clay holds, loam is best for crops. Clay particles are smaller than **0.002 mm**; silt is **0.002–0.06 mm**; sand is about **0.06–2.0 mm**.
+
+4. Profile downward is **O → A (topsoil) → E → B → C → R**. **Eluviation** washes material **out** of A/E; **illuviation** deposits it **into B**. Young khadar has weak horizons; mature residual soils show clear horizons.
+
+5. ICAR Soil Classification (8 Major Groups): The Indian Council of Agricultural Research (ICAR) classifies Indian soils into 8 major groups: Alluvial, Black (Regur), Red & Yellow, Laterite, Arid/Desert, Saline/Alkaline (Usar), Peaty/Marshy (Kari), and Forest/Mountain soils.
+
+6. Parent-material pairs: crystalline rock → red; Cuddapah–Vindhyan → calcareous / clay; Gondwana → immature poor; Deccan Trap → regur; extra-peninsular sediment → alluvium. Climate can override rock — granite becomes laterite if wet, or sandy if arid.
+
+7. **Pedocal** soils accumulate lime in arid tracts such as Rajasthan. Himalayan soils develop better on gentler **north-facing** slopes; many south faces are too steep for deep profiles.
+
+8. **USDA Soil Taxonomy Dominance**: According to the United States Department of Agriculture (USDA) Soil Taxonomy, **Inceptisols (~39.4%)** occupy the largest area in India, followed by **Entisols (~28.1%)**, **Alfisols (~13.6%)**, and **Vertisols (~8.5%)**.
+
+9. **ICAR Soil Classification (1953 / 8 Soil Groups)**:
+    - Alluvial soils (43%)
+    - Black soils (15%)
+    - Red and Yellow soils (18.5%)
+    - Laterite soils (3.7%)
+    - Arid/Desert soils
+    - Saline/Alkaline soils
+    - Peaty/Marshy soils
+    - Forest/Mountain soils. (USDA Soil Taxonomy: Inceptisols dominate 39%, followed by Entisols 28%, Alfisols 13%, Vertisols 8%)
+
+### Part B: Major Soil Types of India (Alluvial, Black, Red-Yellow, Laterite, Arid, Saline, Peaty)
+
+10. **Alluvial Soils (Largest Soil Group of India)**:
+    - **Geographical Extent:** Covers ~15 lakh sq km (approx. 40% of India's total land area); predominantly in the Indo-Gangetic-Brahmaputra plains, river valleys, and coastal deltas. Uttar Pradesh is ~90% alluvial.
+    - **Formation & Texture:** Transported depositional soil formed by fluvial sedimentation; ranges from sandy loam to clayey silt; sand content decreases progressively from west to east.
+    - **Nutrient Profile:** Rich in **Potash ($K_2O$) and Lime ($CaO$)**, but severely deficient in **Nitrogen ($N$), Phosphorus ($P$), and Humus**.
+    - **Sub-Types:** 
+      - **Khadar:** Newer, light-colored, fine-textured sandy-loam alluvium deposited by annual river floods; highly fertile.
+      - **Bhangar:** Older, dark, clayey alluvium found in higher flood plains; contains calcareous concretions (**Kankar**).
+      - **Bhabar & Tarai:** Bhabar is an 8–16 km wide piedmont pebble zone where rivers disappear underground; Tarai (15–30 km south) is the marshy, re-emergent zone rich in organic nitrogen.
+    - **Agricultural Suitability:** Premier agricultural belt supporting wheat, paddy, sugarcane, jute, pulses, and oilseeds.
+
+11. **Black Soil (Regur / Black Cotton Soil / Vertisols)**:
+    - **Geographical Extent:** Covers ~5.46 lakh sq km (~16.6% of India); widespread in Maharashtra, Malwa Plateau (MP), Kathiawar (Gujarat), northern Karnataka, and Telangana.
+    - **Parent Rock & Formation:** Residual soil formed by the in-situ weathering of **Deccan Trap basaltic lava rocks** under semi-arid conditions.
+    - **Mineralogy & Characteristics:** Dominated by **Montmorillonite clay** ($\ge 62\%$ clay fraction); exhibits high moisture retention, swells and becomes highly sticky when wet, and shrinks developing deep vertical fissures when dry (**'Self-Ploughing Soil'**).
+    - **Nutrient Profile:** Rich in **Iron, Lime, Calcium, Magnesium, and Potash**; deficient in **Nitrogen, Phosphorus, and Organic Matter**.
+    - **Agricultural Suitability:** Ideal for **Cotton**, soybean, pigeon pea (tur), sugarcane, wheat, and citrus fruits.
+
+12. **Red and Yellow Soils (Alfisols)**:
+    - **Geographical Extent:** Second-largest soil group, covering ~8.7 lakh sq km (~18.5% of India); occupies the Periphery of Deccan plateau, Odisha, Chhattisgarh, Chotanagpur, and southern Western Ghats.
+    - **Parent Rock & Formation:** Formed by the in-situ weathering of ancient **Archean crystalline igneous and metamorphic rocks** (granites, gneisses) in areas of low rainfall.
+    - **Color & Texture:** Red coloration is caused by wide diffusion of **ferric oxides (iron)** in crystalline rocks; hydrated form looks **yellow**; texture varies from sandy-loam on uplands to fertile clay in lowlands.
+    - **Nutrient Profile:** Porous, friable, well-drained, and slightly acidic; **poor in Nitrogen, Phosphorus, and Humus**; highly responsive to fertilizers and irrigation.
+    - **Local Variants & Crops:** Known as **Matasi** (yellow-red paddy soil) in Chhattisgarh, and **Parua / Rakar** in Bundelkhand; supports millets (ragi, bajra), pulses, groundnut, and tobacco.
+
+13. **Laterite Soils (Latin *Later* = Brick / Oxisols & Ultisols)**:
+    - **Origin & Discovery:** First scientifically described by **Francis Buchanan (1807)** from Malabar, Kerala; derived from Latin *later* meaning brick.
+    - **Formation Mechanism:** Formed under tropical conditions of **high temperature and heavy alternate wet and dry spells**; characterized by intense **Leaching (Desilication)** where silica and lime are leached downward, leaving an insoluble residue of **hydrated Iron and Aluminium oxides**.
+    - **Key Characteristics:** Highly acidic (pH 4.5–5.5); hardens irreversibly into durable stone-like blocks upon drying and exposure to atmospheric air (extensively cut for building bricks).
+    - **Nutrient Profile:** Severely impoverished in **Nitrogen, Potassium, Phosphorus, Calcium, and Humus**.
+    - **Geographical Zones & Crops:** High summits of Western Ghats (Kerala, Karnataka, Maharashtra), Eastern Ghats, Meghalaya (Shillong plateau), and Rajmahal hills; ideal for **Tea, Coffee, Rubber, Cashewnut, and Tapioca** with intensive manuring.
+
+14. **Arid and Desert Soils**:
+    - **Geographical Extent:** Covers ~29 million hectares (approx. 7% of India), primarily in Western Rajasthan (Thar Desert), southern Haryana, Punjab fringes, and northern Gujarat (Rann of Kutch).
+    - **Texture & Composition:** Sandy to gravelly texture, low water retention capacity, high soluble salt content, and alkaline pH; contains high calcium carbonate resulting in impervious lower **kankar layers** that restrict downward water percolation.
+    - **Nutrient Profile:** Severely deficient in **Nitrogen and Humus**, but holds normal to high **Phosphate** content.
+    - **Agricultural Suitability:** Drought-resistant millets (bajra, jowar), pulses, and oilseeds; with canal irrigation (Indira Gandhi Canal), highly productive for wheat, barley, and cotton.
+
+15. **Saline and Alkaline Soils (Reh / Usar / Kallar / Thur / Chopan)**:
+    - **Origin & Formation:** Occur in arid, semi-arid, and waterlogged/canal-irrigated regions where poor drainage and high evaporation induce intense capillary action, pulling soluble sodium, calcium, and magnesium salts to the surface.
+    - **Distribution:** Gujarat holds the largest area of **saline soils** (coastal marshes and Little Rann); Uttar Pradesh possesses the largest area of **alkaline / sodic wastelands** (~2,129 sq km in canal commands).
+    - **Reclamation Techniques:** Application of **Gypsum ($CaSO_4 \cdot 2H_2O$)** to replace harmful exchangeable sodium ($Na^+$) with calcium ($Ca^{2+}$), followed by flushing with clean water, installation of subsurface drainage pipes, and cultivation of salt-tolerant green manure crops like **Dhaincha (*Sesbania aculeata*)**.
+
+16. **Peaty and Marshy Soils (Kari Soils)**:
+    - **Formation & Characteristics:** Develop in humid coastal pockets characterized by heavy rainfall and high humidity; poor drainage creates waterlogged anaerobic conditions that retard decomposition, causing massive accumulation of undecomposed organic matter (humus up to 40–50%).
+    - **Properties:** Dark black, heavy clayey, highly acidic (pH often < 4.0), and rich in organic matter.
+    - **Geographical Occurrence:** Classically found in the Kuttanad region of **Kottayam and Alappuzha districts of Kerala (known locally as Kari)**, the Sundarbans mangrove tract of West Bengal, and coastal deltas of Odisha and Tamil Nadu; submerged during monsoon, reclaimed for paddy (*pokkali* / flood rice) post-monsoon.
+
+17. **Forest and Mountain Soils & Karewas**:
+    - **Forest Soils:** Heterogeneous soils formed on forested mountain slopes; acidic and deficient in humus in steep high-altitude zones due to active denudation; fertile and loamy in valley bottoms.
+    - **Karewa Formations of Kashmir:** Thick lacustrine (lake) and fluvio-glacial deposits of clay, silt, and morainic gravels occurring as flat-topped plateaus/terraces in the Kashmir Valley; internationally renowned for the cultivation of **Zafran (Saffron)**, almonds, and walnuts.
+
+18. **Regional Soil Classifications of Uttar Pradesh & Bundelkhand**:
+    - **Bundelkhand Clayey Black Soils:** Known locally as **Mar** (rich in organic matter, highly fertile) and **Kabar** (sticky black clay, difficult to plough when wet).
+    - **Bundelkhand Sandy-Loam Red Soils:** Known as **Parua** (light sandy loam, responsive to irrigation) and **Rakar** (stony, eroded gravelly soil found along river banks).
+    - **Vindhyan Foothill Soils:** Categorized as **Bhonta / Monta** gravelly soils.
+    - **Sodic & Salt-Affected Tracts:** Termed **Usar, Reh, Kallar, and Thur** across canal commands in Western and Central UP.
+
+### Part C: Soil Chemistry, Textures, Nutrient Dynamics & Agricultural Suitability
+
+19. Capillary action is strongest in **clay** (Clay > silt/loam > sand). Halophytes live on saline soils. Contour bunding belongs on **hill slopes**, not desert margins or flood plains.
+
+20. Texture: sand drains, clay holds, loam is best for crops. Clay particles are smaller than **0.002 mm**; silt is **0.002–0.06 mm**; sand is about **0.06–2.0 mm**.
+
+21. Loam Soil Texture Composition: A typical loam soil possesses an ideal textural balance for agriculture, comprising approximately **40% sand, 40% silt, and 20% clay**, providing both high moisture retention and good aeration.
+
+22. Sand content of Indo-Gangetic alluvium **decreases from west to east**. Minimum water retention = sandy alluvium; maximum = **clay**.
+
 23. Among copper, iron, manganese, and zinc, **zinc (Zn)** is the most deficient micronutrient across Indian soils.
-24. Water-erosion ladder: **Splash (raindrop) → Sheet → Rill → Gully → Ravine / stream channel**. **Chambal** ravines (badlands) hit Morena, Bhind, Gwalior, and Shivpuri hardest.
-25. Farmland often erodes fastest under row crops such as **sorghum (jowar)**; cover crops such as **clover** keep erosion lowest among common options.
-26. Crop rotation, mixed cropping, and multiple cropping replenish fertility. **Seed modification** raises yield / pest resistance but does **not** raise soil fertility by itself.
-27. Agricultural water tricks: reduced / zero tillage, gypsum on clay–salt hardpans, and residue / mulch to cut evaporation.
-28. Usar / sodic soils have **pH > 7** and need **gypsum (CaSO₄·2H₂O)**, pyrites, or green manure — **not lime**. Tolerant paddy lines include Narendra Usar Paddy–1 and –2.
-29. Optimal crop pH is about **6.0–7.0**. Acid soils of heavy-rain tracts are treated with **agricultural lime (CaCO₃ / CaO)**. Tea prefers **slightly acidic, calcium-poor**, well-drained slopes.
-30. Sand content of Indo-Gangetic alluvium **decreases from west to east**. Minimum water retention = sandy alluvium; maximum = **clay**.
-31. Standard loam is about **40% sand, 40% silt/clay mix teaching**, and **20%** silt in many coaching ratios — loam = balanced texture for crops.
-32. Legumes (pea, soybean, alfalfa, black gram / urd) fix atmospheric nitrogen via root nodules and restore fertility.
-33. In laterite profiles the **upper horizons are more acidic** than lower ones; excess iron oxides also cut fertility.
-34. **Matasi** of Chhattisgarh is red–yellow soil covering about **55–60%** of the state and is prime for paddy; **Kanhar** is the lower black clay — do not swap.
-35. Soil leaching is most severe in **tropical rainforest / high-rainfall monsoon** tracts (Western Ghats, Meghalaya).
-36. West Bengal has about **60%** net sown area; Andhra Pradesh is near **40%** — do not invent laterite as Andhra’s sole soil.
-37. **Mitti Bachao** began at **Hoshangabad (Narmadapuram), Madhya Pradesh**. **World Soil Day** is **5 December** (not 5 June).
-38. UP local names: Bundelkhand black = **Mar / Kabar**; Bundelkhand red = **Parua / Rakar**; Vindhyan = **Bhonta / Monta**; alkaline canal tracts = **Usar / Reh / Kallar / Thur**.
-39. Saline soils = high soluble salts; sodic / alkali = high exchangeable sodium and high pH. **Gypsum** treats sodic; **lime** treats acid — never swap the remedies.
+
+24. Optimal crop pH is about **6.0–7.0**. Acid soils of heavy-rain tracts are treated with **agricultural lime (CaCO₃ / CaO)**. Tea prefers **slightly acidic, calcium-poor**, well-drained slopes.
+
+25. Legumes (pea, soybean, alfalfa, black gram / urd) fix atmospheric nitrogen via root nodules and restore fertility.
+
+26. In laterite profiles the **upper horizons are more acidic** than lower ones; excess iron oxides also cut fertility.
+
+27. Soil leaching is most severe in **tropical rainforest / high-rainfall monsoon** tracts (Western Ghats, Meghalaya).
+
+28. Acid soils concentrate in the North-East, Western Ghats, Kerala, and other heavy-leaching belts; arid pedocals concentrate lime in the west.
+
+29. **Doab** belts of the plains are classically alluvial; Bundelkhand mixes red and black; the Tarai is a moist rice–sugarcane fringe south of Bhabar.
+
+30. Alluvial soils of the plains support rice–wheat systems where irrigation exists; black soils favour cotton–jowar–soy; red soils need fertiliser for millets and pulses.
+
+31. Net Sown Area & Soil Distribution: West Bengal has over **60%** of its geographical area under net cultivation (dominated by fertile alluvial soils); Andhra Pradesh has approximately **40%** net sown area, dominated by red and black soils.
+
+### Part D: Soil Erosion Patterns, Badland Topography, Reclamation & Conservation Initiatives
+
+32. Water-erosion ladder: **Splash (raindrop) → Sheet → Rill → Gully → Ravine / stream channel**. **Chambal** ravines (badlands) hit Morena, Bhind, Gwalior, and Shivpuri hardest.
+
+33. Sheet erosion removes a thin uniform layer; rill cuts small channels; gully is the deep stage that creates ravines — do not start the ladder at gully alone.
+
+34. **Crop Canopy & Soil Erosion Dynamics**: Soil loss from agricultural land is highest under clean-tilled row crops like **sorghum (jowar)** and maize due to wide spacing, while dense ground-cover crops like **clover, cowpea, and groundnut** provide maximum erosion protection.
+
+35. Crop rotation, mixed cropping, and multiple cropping replenish fertility. **Seed modification** raises yield / pest resistance but does **not** raise soil fertility by itself.
+
+36. Agricultural water tricks: reduced / zero tillage, gypsum on clay–salt hardpans, and residue / mulch to cut evaporation.
+
+37. Problem Soils & Reclamation Measures: **Saline soils** (excess soluble salts: NaCl, Na₂SO₄) are reclaimed through freshwater leaching; **Alkaline/Sodic soils** (high exchangeable sodium, pH >8.5) are reclaimed using **Gypsum (CaSO₄·2H₂O)**; **Acid soils** (pH <5.5) are neutralized using **Agricultural Lime (CaCO₃)**.
+
+38. Usar / sodic soils have **pH > 7** and need **gypsum (CaSO₄·2H₂O)**, pyrites, or green manure — **not lime**. Tolerant paddy lines include Narendra Usar Paddy–1 and –2.
+
+39. **Soil Chemical Amendments & Reclamation**: Saline soils possess high electrical conductivity ($EC > 4\text{ dS/m}$) and are reclaimed by leaching with fresh water; alkaline/sodic soils ($ESP > 15\%$, $pH > 8.5$) are reclaimed by applying **Gypsum ($CaSO_4 \cdot 2H_2O$)**; acidic soils ($pH < 5.5$) are neutralized using **Agricultural Lime ($CaCO_3 / CaO$)**.
+
 40. Wind erosion control uses **shelter belts / windbreaks**; gully control uses **check dams / bunds**. Contour ploughing and terracing cut slope wash.
-41. Soil Health Card launched **19 Feb 2015** at **Suratgarh (Rajasthan)** with slogan *Swasth Dharaa, Khet Haraa*. Card reports **12 parameters**. By Jul 2025, **>25 crore** cards had been issued; the scheme now sits under RKVY as **Soil Health and Fertility**.
-42. Acid soils concentrate in the North-East, Western Ghats, Kerala, and other heavy-leaching belts; arid pedocals concentrate lime in the west.
-43. **Doab** belts of the plains are classically alluvial; Bundelkhand mixes red and black; the Tarai is a moist rice–sugarcane fringe south of Bhabar.
-44. Sheet erosion removes a thin uniform layer; rill cuts small channels; gully is the deep stage that creates ravines — do not start the ladder at gully alone.
-45. **ICAR / teaching problem-soil set** pairs saline, alkaline / sodic, and acidic soils as reclaimable classes with distinct chemistry and remedies.
-46. Alluvial soils of the plains support rice–wheat systems where irrigation exists; black soils favour cotton–jowar–soy; red soils need fertiliser for millets and pulses.
-47. Laterite can harden into a brick-like crust when exposed; the name itself points to that brick-making use in humid tropics.
-48. Conservation package for slopes: contour bunding + terracing + cover crops + check dams; for dunes / arid wind: shelter belts and mulching — match method to agent (water vs wind).
 
+41. Conservation package for slopes: contour bunding + terracing + cover crops + check dams; for dunes / arid wind: shelter belts and mulching — match method to agent (water vs wind).
 
----
-49. **USDA Soil Taxonomy Dominance**: According to the United States Department of Agriculture (USDA) Soil Taxonomy, **Inceptisols (~39.4%)** occupy the largest area in India, followed by **Entisols (~28.1%)**, **Alfisols (~13.6%)**, and **Vertisols (~8.5%)**.
-50. **Central Arid Zone Research Institute (CAZRI)**: Located at **Jodhpur, Rajasthan** (established 1959 under ICAR); apex national institute conducting research on sand dune stabilization, shelterbelts, and soil moisture conservation in arid tracts.
-51. **ICAR Soil Classification (1953 / 8 Soil Groups):** (1) Alluvial soils (43%); (2) Black soils (15%); (3) Red and Yellow soils (18.5%); (4) Laterite soils (3.7%); (5) Arid/Desert soils; (6) Saline/Alkaline soils; (7) Peaty/Marshy soils; (8) Forest/Mountain soils. (USDA Soil Taxonomy: Inceptisols dominate 39%, followed by Entisols 28%, Alfisols 13%, Vertisols 8%).
-52. **Alluvial Soil Characteristics:** Formed by depositional work of rivers; covers >15 lakh sq km in Indo-Gangetic-Brahmaputra plains and coastal deltas; **rich in Potash and Lime**, but **deficient in Nitrogen and Phosphorus**; divided into: (1) **Khadar:** New alluvium, pale brown, sandy-loam, highly fertile; (2) **Bhangar:** Old alluvium, dark clayey, contains calcium carbonate nodules (**Kankar**); best suited for wheat, rice, sugarcane, jute.
-53. **Black Soil (Regur / Black Cotton Soil):** Derived from weathering of Deccan Trap basaltic lava rocks; covers Maharashtra, Malwa plateau, Kathiawar, northern Karnataka, parts of Telangana; **rich in Iron, Lime, Calcium, Magnesium, and Potash**, but **deficient in Nitrogen, Phosphorus, and Organic Matter**; rich in **Montmorillonite clay** giving high moisture retentiveness; swells and becomes sticky when wet, develops wide deep cracks when dry (**'Self-Ploughing Soil'**); ideal for cotton, soybean, sugarcane, citrus fruits.
-54. **Red and Yellow Soils:** Developed on Archean crystalline igneous rocks (granites, gneisses) in areas of low rainfall in eastern and southern Deccan, Odisha, Chhattisgarh, and Chotanagpur; **red colour is due to wide diffusion of ferric oxides (iron)**; looks yellow in hydrated form; coarse-grained, porous, well-drained; **deficient in Nitrogen, Phosphorus, and Humus**; highly responsive to fertilizers and irrigation; ideal for millets, pulses, oilseeds, groundnut.
-55. **Laterite Soils (Latin *Later* = Brick):** Formed under conditions of high temperature and alternate wet and dry spells with heavy seasonal tropical rainfall; characterized by **intense Leaching (Desilication)** where silica and lime are leached away leaving behind **insoluble oxides of Iron and Aluminium**; acidic in nature (pH < 5.5); **poor in Nitrogen, Phosphorus, Potassium, Calcium, and Humus**; hardens like rock upon exposure to air (used for building bricks); found on summits of Western Ghats (Kerala, Karnataka), Eastern Ghats, Meghalaya plateau, Rajmahal hills; ideal for **Tea, Coffee, Rubber, Cashewnut** (with heavy manure).
-56. **Saline and Alkaline Soils (Reh / Usar / Kallar / Chopan):** Contain large proportions of sodium, potassium, and magnesium salts; developed in arid/semi-arid regions and canal-irrigated command areas with poor drainage (capillary action pulls salts to surface); widespread in Western Rajasthan, Rann of Kutch, canal irrigated areas of Punjab, Haryana, and Western UP; **reclaimed by applying Gypsum ($CaSO_4 \cdot 2H_2O$)** to displace sodium ions and improving subsurface drainage.
-57. **Peaty and Organic Soils (Kari):** Found in areas of heavy rainfall and high humidity with rich vegetation growth; contains large amounts of dead organic matter (humus up to 40–50%); black, heavy, and highly acidic; found in Kottayam and Alappuzha districts of Kerala (**Kari soils**), Sundarbans delta, and coastal tracts of Odisha and Tamil Nadu.
-58. **Soil Degradation & Conservation Techniques:** (1) **Soil Erosion Types:** Sheet erosion (unnoticed uniform removal of topsoil layer by overland runoff) -> Rill erosion (formation of finger-like small channels) -> Gully erosion (deep valleys cutting land into ravines / **Badland topography** as in Chambal and Yamuna basins); (2) **Conservation Methods:** Contour bunding, Terracing on hill slopes, Shelterbelts / Windbreaks in arid plains, Strip cropping, Mulching, Afforestation, Check dams across gullies.
+42. **Central Arid Zone Research Institute (CAZRI)**: Located at **Jodhpur, Rajasthan** (established 1959 under ICAR); apex national institute conducting research on sand dune stabilization, shelterbelts, and soil moisture conservation in arid tracts.
+
+43. Soil Health Card launched **19 Feb 2015** at **Suratgarh (Rajasthan)** with slogan *Swasth Dharaa, Khet Haraa*. Card reports **12 parameters**. By Jul 2025, **>25 crore** cards had been issued; the scheme now sits under RKVY as **Soil Health and Fertility**.
+
+44. **Mitti Bachao** began at **Hoshangabad (Narmadapuram), Madhya Pradesh**. **World Soil Day** is **5 December** (not 5 June).
+
+45. **Soil Degradation & Conservation Techniques:** (1) **Soil Erosion Types:** Sheet erosion (unnoticed uniform removal of topsoil layer by overland runoff) -> Rill erosion (formation of finger-like small channels) -> Gully erosion (deep valleys cutting land into ravines / **Badland topography** as in Chambal and Yamuna basins); (2) **Conservation Methods:** Contour bunding, Terracing on hill slopes, Shelterbelts / Windbreaks in arid plains, Strip cropping, Mulching, Afforestation, Check dams across gullies.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -153,8 +237,7 @@ hide:
 
 | Problem / Condition | Cause / Mechanism | Chemical / Biological Remedy | Key Scientific Detail |
 |---|---|---|---|
-| **Alkaline Soil (Usar / Reh)** | Excessive sodium carbonate/bicarbonate; high pH (>8.5); impervious hardpan | Application of **Gypsum (CaSO4·2H2O)** or **Iron Pyrites (FeS2)** | Calcium replaces exchangeable sodium on clay complex: $Na	ext{-Clay} + CaSO_4 
-ightarrow Ca	ext{-Clay} + Na_2SO_4$ (leached away) |
+| **Alkaline Soil (Usar / Reh)** | Excessive sodium carbonate/bicarbonate; high pH (>8.5); impervious hardpan | Application of **Gypsum (CaSO4·2H2O)** or **Iron Pyrites (FeS2)** | Calcium replaces exchangeable sodium on clay complex: $Na-Clay + CaSO_4 → Ca-Clay + Na_2SO_4$ (leached away) |
 | **Acidic Soil** | Intense rainfall leaching bases (Ca, Mg, K); low pH (<5.5); common in Laterites | Application of **Agricultural Lime (CaCO3)** or **Dolomite** | Neutralizes excess $H^+$ and $Al^{3+}$ ions in soil solution; restores microbial activity |
 | **Waterlogging / Salinity** | Over-irrigation in canal commands; capillary rise of saline groundwater | Sub-surface tile drainage, green manuring (**Dhaincha / *Sesbania aculeata***) | Lowers water table and washes accumulated soluble salts below root zone |
 | **Gully Erosion (Badlands)** | Severe concentrated runoff carving deep ravines (*Khad*) in unconsolidated soil | Check dams, gully plugging, bench terracing, afforestation | Prevalent in **Chambal Basin** (Morena, Bhind, MP; Agra, Etawah, UP) |
@@ -348,7 +431,7 @@ ightarrow Ca	ext{-Clay} + Na_2SO_4$ (leached away) |
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Zinc is the most widespread micronutrient deficiency.
 
-**Logic:** Iron deficiency appears in places, but Zn is the standard “most deficient” teaching line.</div>
+**Core Memory Fact:** Zinc (Zn) is the most widespread micronutrient deficiency in Indian soils (~43% of soil samples), followed by Boron and Iron.</div>
   </div>
 </div>
 
@@ -518,7 +601,7 @@ ightarrow Ca	ext{-Clay} + Na_2SO_4$ (leached away) |
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Chambal badlands are the deep **gully / ravine** stage.
 
-**Logic:** Splash and sheet are earlier; wind is not the Chambal teaching agent.</div>
+**Core Memory Fact:** The Chambal badland topography (ravines) is formed by catastrophic **gully erosion** caused by running water in semi-arid alluvial terrain.</div>
   </div>
 </div>
 

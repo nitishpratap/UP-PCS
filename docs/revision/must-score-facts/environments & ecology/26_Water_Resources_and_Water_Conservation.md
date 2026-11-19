@@ -14,55 +14,90 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. World water rough shares: oceans about **97.2%**, ice/glaciers about **2%**, groundwater about **0.6%**, rivers about **0.01%**. Descending order is **Oceans > Polar ice > Groundwater > Rivers**.
+
 2. India holds roughly **4%** of world freshwater for about **18%** of world population (जनसंख्या). Per-capita availability around **1400 m³** marks water stress in many readings.
+
 3. The **water cycle** is driven primarily by **solar radiation** through evaporation from oceans, lakes, and rivers. Humidity is measured with a **hygrometer** or psychrometer.
+
 4. Amount of rainfall depends strongly on **humidity** in the atmosphere — more vapour means greater chance of cloud and rain when temperature falls.
+
 5. Many transplanted seedlings fail because most **root hairs** are lost during transplantation; root hairs absorb water and mineral nutrients.
+
 6. **Freshwater is not a biotic resource.** Biotic resources come from living/organic material (forests, animals, fish); **coal and petroleum** are classed biotic because they form from decayed organic matter.
+
 7. **World Water Day (विश्व जल दिवस) = 22 March** (UN observance from **1993**; UN-Water since **2003**). Theme **2024** = *Leveraging Water for Peace* (also taught as prosperity and peace).
+
 8. **Rajendra Singh** (“Jal Purush” / Waterman of India; **Tarun Bharat Sangh**, Alwar) won **Ramon Magsaysay 2001** and **Stockholm Water Prize 2015**.
+
 9. **IWRM** follows Dublin Principles (**1992**) and treats the **river basin** as the planning unit. National Water Policy **2012** priority language puts drinking first, then ecology (पारिस्थितिकी), agriculture, and industry.
+
 10. **National Water Mission** (NAPCC, from **30 June 2008**) aims at conservation, less wastage, equitable distribution via IWRM. Five goals include public water database + climate impact assessment, citizen/state conservation action, focus on over-exploited areas, **+20% water-use efficiency**, and basin-level IWRM. Urban (नगरीय) wastewater recycling and ocean-water tech for coastal cities fit NWM; **Himalayan–peninsular river linking and free borewell reimbursement do not**.
+
 11. The **Ministry of Jal Shakti (शक्ति)** (**2019**) merged water resources and drinking-water departments.
+
 12. **Rainwater harvesting** captures rain for use or recharge — rooftops, pits, check dams, johads. Tamil Nadu (नाडु)’s mandatory RWH (**2003**) is a state flagship fact.
+
 13. A **watershed** is land draining to a common outlet. **Hariyali** is the GOI watershed project for rural water conservation (≠ Pani Sansad / Jal Kranti as the 2022 key).
+
 14. Desert plants conserve water via hard/waxy leaves, tiny/absent leaves, and thorns instead of leaves.
+
 15. River cleaning spine: **Central Ganga (गंगा) Authority / GAP 1985 → NRCA 1995 → NGRBA 20 Feb 2009 (EPA; PM chair) → Namami Gange 2014** (NMCG). **STP** = domestic; **CETP** = industrial.
+
 16. **Yamuna (यमुना) Action Plan** launched **1993** (YAP-I to ~2003; YAP-II Dec 2004; **YAP-III 7 May 2016** under Namami Gange).
+
 17. **Ganges River Dolphin** (*Platanista gangetica*) = **National Aquatic Animal (2009)**; dams, nets, agrochemicals threaten it — crocodile increase is **not** a standard decline cause in UPSC (संघ लोक सेवा आयोग) framing.
+
 18. Kanpur (कानपुर) is the Ganga tannery pollution fact. **Gomti** is Lucknow (लखनऊ)’s river — do not put Gomti’s main story on Kanpur.
+
 19. **NLCP (June 2001)** restored urban/semi-urban lakes; merged with NWCP into **NPCA (Feb 2013)**. NLCP lakes include Bhoj, Sukhna, Pichola, Bhimtal — **Chilika is not NLCP**.
+
 20. Wetlands follow **Ramsar (रामसर) 1971**, Wise Use, World Wetlands Day (विश्व आर्द्रभूमि दिवस) on **2 February** (रामसर), and Wetland Rules **2017**. UP Ramsar sites exist; **Rudrasagar** and **Sultanpur** are **not** UP.
+
 21. **CGWB** prepares the Annual Groundwater Quality Report. **CGWA** (groundwater regulation) is under **EPA 1986** (पर्यावरण संरक्षण 1986). India has the **largest groundwater-irrigated area** in the world. Arsenic drinking-water teaching often points to **Kolkata**.
+
 22. Disinfection: **chlorine**, chloramine, chlorine dioxide, ozone; **UV** kills microbes without changing taste/odour — UV does **not** remove odour or settle turbidity.
+
 23. Water Act **1974** (amended **1988**); Water Cess Act **1977** (enforced **1 Apr 1978**).
+
 24. **Atal Bhujal Yojana (2019)** is a groundwater management scheme tag.
+
 25. **Jal Jeevan Mission** launched in **August 2019** for rural household taps (Har Ghar Jal). Do not date JJM as **2014**.
+
 26. Drinking-water standard fact **IS 10500:2012**: fluoride about **≤1.5 mg/L**, arsenic about **≤0.01 mg/L**, pH about **6.5–8.5**.
+
 27. Heavy sand mining lowers water table and can pollute groundwater — it does **not** decrease river salinity as a standard consequence.
+
 28. **Lisbon Declaration** (UN Ocean Conference) is about **oceans**, not freshwater glaciers.
+
 29. Rivers are **not** second after oceans in global freshwater ranking — ice/glaciers are.
+
 30. CGWB ≠ CPCB (केंद्रीय प्रदूषण नियंत्रण बोर्ड) on the groundwater quality report; CGWA ≠ CGWB.
-31. Namami Gange is **2014**; GAP is **1985**. NGRBA chair is the **Prime Minister**, not rotating CMs.
-32. IWRM is basin coordination; watershed is the local drainage unit used in ridge-to-valley works.
-33. Aquifer is the underground storage layer; it is not a surface canal.
-34. BOD measures organic pollution strength in water (mg/L) — a quality metric, not a volume share.
-35. Bundelkhand scarcity, Kanpur tanneries, Gomti–Lucknow, and arsenic plains are the UP colour set.
-36. JJM is rural tap connectivity; it is not Namami Gange’s river-cleaning mission.
-37. STP vs CETP: domestic vs industrial effluent trains — swap them and consent logic breaks.
-38. National Water Policy priority order starts with **drinking water**, not industry.
-39. **Surface water:** rivers, lakes, reservoirs — highly seasonal under monsoon.
-40. **Groundwater:** India's largest **extractable** freshwater source (~45% irrigation, ~80% rural domestic).
-41. **Ganga–Brahmaputra (ब्रह्मपुत्र)** system carries about **40%** of India's river water.
-42. **Solar radiation** plays the main role in driving the water cycle by evaporating water from oceans, lakes, and rivers.
-43. **Humidity** measures water-vapour content of air and is measured with a **hygrometer** or psychrometer.
-44. **Biotic resources** come from living or organic material (forests, animals, fish) and from materials obtained from them. **Coal and petroleum** are counted as biotic because they form from decayed organic matter.
-45. **Freshwater / pure water is not a biotic resource** — it is an abiotic natural resource, and usable drinking freshwater is scarce, so conservation techniques matter.
-46. **World Water Day (22 March)** highlights freshwater and sustainable management (UN designation; first observed **1993**; **UN-Water** coordination from **2003**). Theme **2024**: *Leveraging Water for Peace*.
-47. **Rajendra Singh** of Alwar (Rajasthan), called **Jal Purush / Waterman of India**, runs **Tarun Bharat Sangh** for community water harvesting; awards include **Ramon Magsaysay (2001)** and **Stockholm Water Prize (2015)**.
-48. **IWRM** coordinates water, land, and related resources within a **river basin** to balance economy, society, and ecosystems.
-49. **Dublin Principles (1992):** freshwater is finite; participatory management; women central; water has **economic value**.
-50. **National Water Policy 2012:** river basin as planning unit; allocation priority **drinking water > ecology > agriculture > industry**.
+
+31. IWRM is basin coordination; watershed is the local drainage unit used in ridge-to-valley works.
+
+32. Aquifer is the underground storage layer; it is not a surface canal.
+
+33. BOD measures organic pollution strength in water (mg/L) — a quality metric, not a volume share.
+
+34. Bundelkhand scarcity, Kanpur tanneries, Gomti–Lucknow, and arsenic plains are the UP colour set.
+
+35. JJM is rural tap connectivity; it is not Namami Gange’s river-cleaning mission.
+
+36. STP vs CETP: domestic vs industrial effluent trains — swap them and consent logic breaks.
+
+37. **Surface water:** rivers, lakes, reservoirs — highly seasonal under monsoon.
+
+38. **Groundwater:** India's largest **extractable** freshwater source (~45% irrigation, ~80% rural domestic).
+
+39. **Ganga–Brahmaputra (ब्रह्मपुत्र)** system carries about **40%** of India's river water.
+
+40. **Solar radiation** plays the main role in driving the water cycle by evaporating water from oceans, lakes, and rivers.
+
+41. **Humidity** measures water-vapour content of air and is measured with a **hygrometer** or psychrometer.
+
+42. **Freshwater / pure water is not a biotic resource** — it is an abiotic natural resource, and usable drinking freshwater is scarce, so conservation techniques matter.
+
+43. **Dublin Principles (1992):** freshwater is finite; participatory management; women central; water has **economic value**.
 
 ## 📊 Quick Reference Grid
 
@@ -98,11 +133,11 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Freshwater fraction ranking — ice caps > groundwater > rivers; oceans are saline (often listed as distractor in stem).
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: Global freshwater distribution: Glaciers and permanent ice caps (~68.7%) > Groundwater (~30.1%) > Permafrost (~0.8%) > Surface lakes and rivers (~0.3%).
 
 **Ans: A (1-3-4-2).** Among freshwater stores: **ice > groundwater > rivers**.
 
-**Trap:** Rivers second after oceans — rivers are the **smallest** usable freshwater fraction.</div>
+**Key Distinction: ** Rivers second after oceans — rivers are the **smallest** usable freshwater fraction.</div>
   </div>
 </div>
 
@@ -121,7 +156,7 @@ hide:
 
 **Ans: B (Only 3).** **CGWB** publishes the Annual Groundwater Quality Report.
 
-**Trap:** **CPCB** (surface/air pollution board) or **CWC** confusion.</div>
+**Key Distinction: ** **CPCB** (surface/air pollution board) or **CWC** confusion.</div>
   </div>
 </div>
 
@@ -140,7 +175,7 @@ hide:
 
 **Ans: B (3 and 4).** **Rudrasagar = Tripura**; **Sultanpur = Haryana**.
 
-**Trap:** Assuming all four names are UP Ramsar sites.</div>
+**Key Distinction: ** Assuming all four names are UP Ramsar sites.</div>
   </div>
 </div>
 
@@ -159,7 +194,7 @@ hide:
 
 **Ans: A.** A **watershed** collects, stores, and releases water.
 
-**Trap:** **Wetland** — stores water but is an ecosystem type, not the drainage-unit definition.</div>
+**Key Distinction: ** **Wetland** — stores water but is an ecosystem type, not the drainage-unit definition.</div>
   </div>
 </div>
 
@@ -178,7 +213,7 @@ hide:
 
 **Ans: C.** **Hariyali** is the watershed development project.
 
-**Trap:** **Jal Kranti** or **Atal Bhujal** (groundwater-specific, 2019).</div>
+**Key Distinction: ** **Jal Kranti** or **Atal Bhujal** (groundwater-specific, 2019).</div>
   </div>
 </div>
 
@@ -197,7 +232,7 @@ hide:
 
 **Ans: A.** GAP aimed to make Ganga water **pollution-free**.
 
-**Trap:** River-linking or dam-building distractors — GAP is **pollution control**.</div>
+**Core Mandate:** Ganga Action Plan (GAP, launched 1985) was conceived exclusively as an aquatic pollution abatement program via sewage treatment plants (STPs).</div>
   </div>
 </div>
 
@@ -216,7 +251,7 @@ hide:
 
 **Ans: D.** **Jal Jeevan Mission was announced in FY 2019–20**.
 
-**Trap:** Post-COVID years (2020–21 onward) as launch window.</div>
+**Key Distinction: ** Post-COVID years (2020–21 onward) as launch window.</div>
   </div>
 </div>
 
@@ -235,7 +270,7 @@ hide:
 
 **Ans: A.** The **Water Act year is 1974**.
 
-**Trap:** **1981** (Air Act) or **1986** (EPA).</div>
+**Key Distinction: ** **1981** (Air Act) or **1986** (EPA).</div>
   </div>
 </div>
 
@@ -254,7 +289,7 @@ hide:
 
 **Ans: B.** **Tamil Nadu (2003)** mandated RWH in new buildings.
 
-**Trap:** **Rajasthan** (traditional johad/taanka) without mandatory urban law date.</div>
+**Key Distinction: ** **Rajasthan** (traditional johad/taanka) without mandatory urban law date.</div>
   </div>
 </div>
 
@@ -273,7 +308,7 @@ hide:
 
 **Ans: A.** **Sukhomajri exemplifies community watershed management**.
 
-**Trap:** National river-linking megaproject distractor.</div>
+**Core Program:** Namami Gange is an Integrated Ganga Conservation Mission under the National Mission for Clean Ganga (NMCG).</div>
   </div>
 </div>
 

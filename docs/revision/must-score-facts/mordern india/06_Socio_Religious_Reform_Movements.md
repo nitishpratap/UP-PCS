@@ -30,25 +30,30 @@ hide:
    - Journalistic pioneer: published ***Sambad Kaumudi* (Bengali, 1821)** and ***Mirat-ul-Akhbar* (Persian, 1822)**.
    - Wrote ***Tuhfat-ul-Muwahhidin* ("A Gift to Monotheists", 1803–04)** in Persian and *Precepts of Jesus* (1820).
    - Mughal Emperor **Akbar II** conferred the title **"Raja"** on him in 1830 and sent him to England as his envoy; died at **Bristol (England) on 27 September 1833** where his mausoleum stands.
+
 2. **Ishwar Chandra Vidyasagar (1820–1891):**
    - Served as Principal of Sanskrit College, Calcutta (opened it to non-Brahmin students).
    - Champion of widow remarriage: cited Vedic texts to prove widows could remarry; petition led to the enactment of the **Hindu Widows' Remarriage Act (Act XV of 1856)** under Lord Canning.
    - Personally solemnized the first legal widow remarriage in Calcutta on **7 December 1856**.
    - Associated as secretary with J.E.D. Bethune in establishing the **Bethune School (1849)** in Calcutta, the first school for higher education of girls.
+
 3. **Jyotirao Govindrao Phule (1827–1890) & Savitribai Phule:**
    - Founded first modern school for girls of depressed classes in Pune at **Bhide Wada (1848)** run by his wife **Savitribai Phule** (India’s first female teacher).
    - Founded the **Satyashodhak Samaj (Truth-Seeking Society) on 24 September 1873** in Maharashtra to liberate Shudras and Ati-Shudras from Brahmanical tyranny and priestly exploitation.
    - Authored the landmark book ***Gulamgiri* (Slavery, 1873)** (dedicated to American anti-slavery fighters) and *Shetkaryacha Asud* (The Whipcord of the Peasant, 1881).
    - Conferred the title **"Mahatma"** in 1888 by the social reformer Vithalrao Krishnaji Vandekar in Bombay.
+
 4. **Behramji Merwanji Malabari (1853–1912):**
    - Parsi social reformer who campaigned tirelessly against infant marriage; published his famous "Notes on Infant Marriage and Enforced Widowhood" (1884).
    - Instrumental in the passage of the **Age of Consent Act, 1891** (raising the legal age of consent for sexual intercourse for married and unmarried girls from 10 to **12 years**).
    - **Bal Gangadhar Tilak** vehemently opposed the Act, arguing that a foreign Christian colonial government had no right to legislate on intimate Hindu social customs.
+
 5. **Dhondo Keshav Karve (1858–1962):**
    - Pioneer of widow rehabilitation in Western India; secretary of the Widow Remarriage Association; married a widow (Godubai) in 1893.
    - Established the **Widows' Home Association at Hingne (near Pune) in 1896**.
    - Founded the first women's university in India, **SNDT Indian Women’s University (1916)** in Bombay.
    - Awarded the **Bharat Ratna in 1958** on his centenary (100th birthday).
+
 6. **Swami Dayanand Saraswati (1824–1883) & Arya Samaj:**
    - Original name **Mula Shankar**, born at Tankara (Gujarat); disciple of the blind sage **Swami Virjanand** at Mathura.
    - Founded **Arya Samaj on 10 April 1875 at Bombay**; shifted headquarters to **Lahore in 1877**.
@@ -56,70 +61,88 @@ hide:
    - Authored ***Satyarth Prakash* (1875)** in Hindi (the "Bible of Arya Samaj"), *Veda Bhashya Bhumika*, and *Rigvedadi Bhashya Bhumika*.
    - First Indian to use the term **Swaraj** and advocate **Hindi as the national language**; called the "Martin Luther of India".
    - Launched the **Shuddhi Movement** to reconvert Hindus who had converted to Islam or Christianity, and **Gaurakshini Sabhas (1882)** for cow protection.
+
 7. **Prarthana Samaj (1867, Bombay):**
    - Founded in Bombay in **1867** by **Dr. Atmaram Pandurang** with the encouragement of Keshab Chandra Sen.
    - Leading stalwarts: **Justice Mahadev Govind Ranade** and historian **Sir R.G. Bhandarkar**.
    - Emphasized social action: inter-caste dining, inter-caste marriage, widow remarriage, and education of women and depressed classes.
    - Secret precursor: **Paramahansa Mandali (1849)** founded by Dadoba Pandurang and Durgaram Mehtaji (members pledged to break caste rules and ate food cooked by lower castes).
+
 8. **Swami Vivekananda (1863–1902) & Ramakrishna Mission:**
    - Born Narendranath Datta in Calcutta; disciple of **Ramakrishna Paramahansa** (saint of Dakshineswar Kali temple).
    - Delivered historic address at the **Parliament of Religions, Chicago (11 September 1893)** opening with *"Sisters and Brothers of America"*.
    - Founded the **Ramakrishna Mission on 1 May 1897** at Belur Math (near Calcutta); motto: *"Atmano mokshartham jagat hitaya cha"* (For one's own salvation and the welfare of humanity).
    - Emphasized practical Vedanta and selfless service to humanity ("Service to Jiva is service to Shiva").
+
 9. **Sir Syed Ahmad Khan (1817–1898) & Aligarh Movement:**
    - Pioneer of modern Muslim educational renaissance; believed modern scientific education and loyalty to British rule were vital for Muslim advancement.
    - Founded the **Scientific Society (1864)** at Ghazipur (shifted to Aligarh) to translate Western scientific works into Urdu.
    - Published the Urdu journal ***Tahzib-ul-Akhlaq* (Mohammedan Social Reformer, 1870)**.
    - Founded the **Muhammadan Anglo-Oriental (MAO) College at Aligarh in 1875** (became Aligarh Muslim University in 1920).
    - Opposed the Indian National Congress; founded the **United Indian Patriotic Association (1888)** with Raja Shiv Prasad of Banaras.
+
 10. **Theosophical Society:**
     - Founded in **New York in 1875** by Russian occultist **Madame H.P. Blavatsky** and American Army Colonel **Henry Steel Olcott**.
     - Shifted international headquarters to **Adyar (near Madras) in 1882**.
     - **Annie Besant** joined in England (1889), arrived in India in 1893, and was elected President in 1907.
     - Founded **Central Hindu College at Banaras (1898)** which became Banaras Hindu University (BHU) in 1916 under Madan Mohan Malaviya.
+
 11. **Sri Narayana Guru (1856–1928) & Kerala Reform:**
     - From the underprivileged Ezhava (toddy-tapper) community of Kerala.
     - Consecrated a Shiva lingam at **Aruvippuram (Kerala) on Shivaratri 1888**, defying the Brahmin monopoly over temple consecration ("Here sits the Shiva free from caste prejudices").
     - Founded **SNDP Yogam (Sri Narayana Dharma Paripalana Yogam) in 1903** with poet Kumaran Asan.
     - Propounded the famous universal motto: **"One Caste, One Religion, One God for Man"** (*Oru Jathi, Oru Matham, Oru Daivam Manushyanu*).
+
 12. **Self-Respect Movement (1925, Tamil Nadu):**
     - Founded by **Periyar E.V. Ramasamy Naicker (Periyar)** in 1925 after leaving the Congress over Brahminical dining segregation.
     - Rationalist, atheistic, and fiercely anti-Brahmin movement; advocated non-priestly civil marriages ("Self-Respect Marriages"), burning of *Manusmriti*, and Tamil pride.
     - Published the weekly journal ***Kudi Arasu* (Republic, 1925)**.
+
 13. **Singh Sabha Movement (1873):**
     - Founded at **Amritsar in 1873** by Thakur Singh Sandhawalia and Khem Singh Bedi to counter Christian missionary conversions and Arya Samaj polemics.
     - More radical Tat Khalsa branch founded at **Lahore in 1879** by Gurmukh Singh and Ditt Singh; established **Khalsa College at Amritsar (1892)**; paved way for the **Akali Movement (1920–25)** and creation of SGPC.
+
 14. **Pandita Ramabai (1858–1922):**
     - Sanskrit scholar given the titles "Pandita" and "Saraswati" at Calcutta.
     - Founded **Arya Mahila Samaj (1882)** in Pune to promote women's education.
     - Founded **Sharada Sadan (1889)** in Bombay for educating young Hindu child-widows.
     - Founded **Mukti Mission (1898)** at Kedgaon (Pune) for destitute women and famine victims.
+
 15. **Young Bengal Movement (1826–1831):**
     - Led by **Henry Louis Vivian Derozio** (1809–1831), Anglo-Indian teacher at Hindu College, Calcutta.
     - Inspired by French Revolutionary ideals of liberty, equality, and rationalism; students known as "Derozians" openly mocked Hindu rituals, demanded press freedom, and supported women's rights; Derozio dismissed from Hindu College in 1831; called the "first nationalist poet of modern India".
+
 16. **Brahmo Samaj Splits (Master Sequence):**
     - Revived after Roy’s death by **Debendranath Tagore** (founded **Tattvabodhini Sabha in 1839**).
     - Joined by charismatic **Keshab Chandra Sen** in 1858.
     - **First Schism (1866):** Debendranath's conservative faction became **Adi Brahmo Samaj**; Keshab’s radical faction formed **Brahmo Samaj of India**.
     - **Second Schism (1878):** Keshab married his 13-year-old daughter to the minor Maharaja of Cooch Behar; disgusted followers led by **Anand Mohan Bose** and **Shibanath Shastri** broke away to found the **Sadharan Brahmo Samaj**.
+
 17. **Arya Samaj Split (1892–1893):**
     - Split over education medium and vegetarianism:
     - **College Party (Progressive/English-medium):** Lala Hansraj and Lala Lajpat Rai; established **Dayanand Anglo-Vedic (DAV) College, Lahore (1886)**.
     - **Gurukul Party (Traditional/Vedic):** Swami Shraddhanand (Lala Munshi Ram); established **Gurukul Kangri at Haridwar (1902)** (purely Sanskrit/Hindi and strictly vegetarian).
+
 18. **Deoband Movement (1866):**
     - Founded at Deoband (Saharanpur district, UP) in **1866** by **Muhammad Qasim Nanautawi** and **Rashid Ahmad Gangohi** as the *Darul Uloom*.
     - Traditionalist, orthodox revivalist movement aimed at purifying Islam from syncretic innovations; welcomed the formation of the Indian National Congress (issued a fatwa in 1888 supporting INC and condemning Sir Syed's pro-British stance); led the **Silk Letter Conspiracy (1913–16)** under Maulana Mahmud-ul-Hasan.
+
 19. **Ahmadiyya Movement (1889):**
     - Founded by **Mirza Ghulam Ahmad** at Qadian (Gurdaspur, Punjab) in **1889**.
     - Believed himself to be the promised Messiah and Mahdi; advocated universal tolerance and opposed violent Jihad; wrote *Barahin-e-Ahmadiyya*.
+
 20. **Wahabi Movement in India:**
     - Founded by **Sayyid Ahmad of Rae Bareli (1786–1831)**, inspired by Shah Waliullah of Delhi; aimed at overthrowing infidel rule and establishing an Islamic state; operational center at **Patna** with military base at Sithana; crushed by British trials in the 1860s.
+
 21. **Dharma Sabha (1830, Calcutta):**
     - Founded by **Radhakant Deb** in **1830** as an orthodox Hindu association to oppose Raja Ram Mohan Roy’s anti-Sati campaign; petitioned British government against Bentinck's Regulation XVII; simultaneously supported modern western girls' education.
+
 22. **Dev Samaj (1887, Lahore):**
     - Founded in **1887** at Lahore by **Shiv Narayan Agnihotri** (former Brahmo reformer); preached high moral conduct, obedience to guru, and vegetarianism; textbook was *Dev Shastra*.
+
 23. **Radhasoami Satsang (1861, Agra):**
     - Founded in **1861 at Agra** by **Tulsi Ram** (popularly known as **Shiv Dayal Saheb / Soamiji Maharaj**); preached devotion to the Supreme Being (*Sat Naam*), supremacy of the Guru, and simple moral living without renunciation of worldly life.
+
 24. **Social Reform Legislation Ladder (Chronological Ratta):**
     - **1829:** Abolition of Sati (Regulation XVII, Bentinck).
     - **1843:** Abolition of Slavery (Act V, Ellenborough).
@@ -128,59 +151,84 @@ hide:
     - **1872:** Native / Brahmo Marriage Act (Civil Marriage Act, fixed marriage age: girls 14, boys 18; legalized inter-caste marriages).
     - **1891:** Age of Consent Act (Act X, raised girl’s age of consent from 10 to 12; Malabari).
     - **1929:** Child Marriage Restraint Act (**Sharda Act**, Rai Sahib Harbilas Sharda; minimum age: girls 14, boys 18).
+
 25. **Indian National Social Conference (1887):**
     - Founded in **1887** by **Mahadev Govind Ranade** and **Raghunath Rao**; functioned as the social reform wing of the Indian National Congress, meeting annually at the same venue after Congress sessions; launched the famous **"Pledge Movement"** to take vows against child marriage.
+
 26. **Servants of India Society (1905, Pune):**
     - Founded on **12 June 1905** by **Gopal Krishna Gokhale** (political guru of Gandhi); aimed to train national missionaries for the service of India and promote education, tribal welfare, and depressed class uplift.
+
 27. **Seva Sadan (1908, Bombay):**
     - Founded in **1908** by Parsi reformer **Behramji M. Malabari** and Diwan Dayaram Gidumal; specialized in the care of exploited, destitute, and ill-treated women of all castes.
+
 28. **Social Service League (1911, Bombay):**
     - Founded in **1911** by **Narayan Malhar Joshi (N.M. Joshi)**; established night schools, dispensaries, and libraries for industrial workers; N.M. Joshi later founded the **All India Trade Union Congress (AITUC) in 1920**.
+
 29. **Parsi Reform Movement (1851):**
     - **Rahnumai Mazdayasnan Sabha** (Religious Reform Association) founded in **1851** in Bombay by Naoroji Furdonji, Dadabhai Naoroji, S.S. Bengalee, and K.R. Cama.
     - Official journal: ***Rast Goftar* (Truth Teller)** in Gujarati (1851).
+
 30. **Vaikom Satyagraha (1924–1925, Kerala):**
     - First organized temple-entry movement in India, demanding access for Ezhavas and Pulayas to roads around the Vaikom Shiva Temple (Travancore).
     - Led by **K.P. Kesava Menon**, **T.K. Madhavan**, and **K. Kelappan ("Kerala Gandhi")**; Periyar E.V. Ramasamy participated actively and was imprisoned; resolved after Mahatma Gandhi intervened with the Maharani of Travancore.
+
 31. **Guruvayur Satyagraha (1931–1932):**
     - Temple-entry struggle at the Guruvayur Krishna temple (Malabar); led by **K. Kelappan** (went on fast unto death) and **A.K. Gopalan**; paved way for the **Travancore Temple Entry Proclamation of 1936** opening all state temples to all Hindus.
+
 32. **Justice Party / South Indian Liberal Federation (1916):**
     - Founded in **1916** in Madras by **Dr. T.M. Nair**, **P. Theagaraya Chetty**, and **C. Natesa Mudaliar**; non-Brahmin political movement that won provincial elections under 1919 Act and introduced reservations for non-Brahmins.
+
 33. **Aravippuram Consecration Significance (1888):**
     - Sri Narayana Guru consecrated an ordinary stone idol taken from the Neyyar river, inscribing: *"Without difference of caste or bias of religion, here sits in brotherhood the ideal abode of all"*.
+
 34. **Sahodaran Ayyappan (1889–1968):**
     - Disciple of Sri Narayana Guru in Kerala; modified Guru’s slogan to radical rationalist motto: **"No Caste, No Religion, No God for Man"** (*Jathi Venda, Matham Venda, Daivam Venda Manushyanu*); organized inter-caste dining (*Misra Bhojanam*).
+
 35. **Mahadev Govind Ranade's Philosophy:**
     - Ranade famously preached: *"You cannot have a good social system when you find yourself low in the scale of political rights, nor can you be fit to exercise political rights and privileges unless your social system is based on reason and justice."*
+
 36. **Gopal Hari Deshmukh "Lokahitwadi":**
     - Wrote under the pen name "Lokahitwadi" in the weekly *Prabhakar*; urged Indians to cast off fatalism, abolish caste distinctions, and adopt Western science; proclaimed that if religion does not sanction social reform, religion itself must be changed.
+
 37. **Kandukuri Veeresalingam Pantulu (1848–1919):**
     - Celebrated as the **"Father of the Renaissance in Andhra"**; founded the *Viveka Vardhini* journal (1874); established first girls' school in Dowlaiswaram (1874) and conducted first widow remarriage in Telugu-speaking regions in 1881.
+
 38. **Raja Ram Mohan Roy's Defense of Monotheism:**
     - Roy based his monotheism on ancient Hindu scriptures: the *Upanishads* and *Vedanta*; argued that polytheism and idol-worship were later degenerate corruptions promoted by priestly self-interest.
+
 39. **Debendranath Tagore’s Tattvabodhini Sabha (1839):**
     - Formed in **1839** to counter Christian missionary propaganda and promote systematic study of India's classical past through Bengali language; merged into Brahmo Samaj in 1842; journal *Tattvabodhini Patrika* edited by Akshay Kumar Dutt.
+
 40. **Keshab Chandra Sen's Contribution & Radicalism:**
     - Joined Brahmo Samaj in 1858; made the movement an all-India force by touring Bombay, Madras, and UP; introduced inclusion of teachings from Christian, Islamic, and Parsi scriptures into Brahmo prayer meetings.
+
 41. **Radhakant Deb's Paradox:**
     - Founder of Dharma Sabha (1830) defending Sati, yet was an active proponent of Western English education and female schooling; helped found Hindu College (1817) and authored the 8-volume Sanskrit encyclopedia *Sabdakalpadruma*.
+
 42. **B.R. Ambedkar’s Landmark Early Movements:**
     - Founded **Bahishkrit Hitakarini Sabha (1924)** in Bombay; motto: *"Educate, Agitate, Organize"*.
     - Led the **Mahad Satyagraha (20 March 1927)** to assert the right of untouchables to draw water from the Chawdar tank.
     - Publicly burnt the ***Manusmriti* on 25 December 1927** (celebrated as Manusmriti Dahan Din).
     - Founded the journal ***Mooknayak* (1920)** with financial help from Chhatrapati Shahu Maharaj of Kolhapur, followed by *Bahishkrit Bharat* (1927).
+
 43. **Chhatrapati Shahu Maharaj of Kolhapur (1874–1922):**
     - Non-Brahmin royal social reformer; issued historic decree on **26 July 1902** granting **50% reservation** in government jobs to backward classes in Kolhapur State (first statutory affirmative action in India); patronized Jyotiba Phule’s Satyashodhak Samaj and Dr. B.R. Ambedkar.
+
 44. **Bahujan Samaj & Satyashodhak Movement Continuation:**
     - In 1910, **Mukundrao Patil** and **Shankarrao Jadhav** founded the **Satyashodhak Samaj in Vidarbha/Central Provinces** and the **Bahujan Samaj**; published the journal *Din Mitra*.
+
 45. **Faraizi Movement (Bengal, 1818):**
     - Founded by **Haji Shariatullah** in East Bengal; urged Muslims to adhere to the obligatory duties of Islam (*fara'iz*); under his son **Dudu Miyan (Muhsin-ud-Din Ahmad)**, it turned into an egalitarian peasant movement against oppressive Hindu zamindars and British indigo planters.
+
 46. **Titu Mir’s Uprising (Bengal, 1831):**
     - Led by **Mir Nithar Ali (Titu Mir)**, disciple of Sayyid Ahmad of Rae Bareli; organized Muslim peasant weavers of 24 Parganas against Hindu zamindars imposing taxes on beards (*Darhi-tax*); built a bamboo fortress (*Bansher Kella*) at Narkelberia; killed in battle by British troops in Nov 1831.
+
 47. **T.K. Madhavan & Temple Entry Movement:**
     - Kerala journalist and follower of Sri Narayana Guru; brought the issue of temple entry for untouchables onto the Indian National Congress platform at the Kakinada Session (1923), paving the way for Vaikom Satyagraha.
+
 48. **Swami Shraddhanand’s Martyrdom:**
     - Leader of Arya Samaj (Gurukul section); played prominent role in 1919 anti-Rowlatt Satyagraha (dared British soldiers to shoot him at Chandni Chowk, Delhi); preached from the pulpit of the Jama Masjid; spearheaded the Shuddhi Movement in UP; assassinated by a fanatic named Abdul Rashid in Delhi on **23 December 1926**.
+
 49. **Master Match of Key Journals and Reformers:**
     - *Sambad Kaumudi* & *Mirat-ul-Akhbar* → **Raja Ram Mohan Roy**
     - *Tattvabodhini Patrika* → **Debendranath Tagore / Akshay Kumar Dutt**
@@ -191,30 +239,28 @@ hide:
     - *Rast Goftar* → **Dadabhai Naoroji**
     - *Kudi Arasu* → **Periyar E.V. Ramasamy**
     - *Mooknayak* → **Dr. B.R. Ambedkar**.
+
 50. **Core Philosophical Convergence:** Despite theological differences (reason vs Vedic infallibility vs rationalism), all 19th-century socio-religious reform movements shared three universal goals:
+    - **Eradication of caste oppression and untouchability.**
+    - **Liberation, education, and legal protection of women.**
+    - **Application of humanistic rationality to religious dogmas.**
+
 51. **Raja Ram Mohan Roy's Landmark Works:** Authored *Tuhfat-ul-Muwahhidin* ('A Gift to Monotheists', 1803 in Persian with Arabic preface); *Precepts of Jesus: The Guide to Peace and Happiness* (1820); translated Kena, Katha, Mundaka, and Mandukya Upanishads into Bengali (1815–19).
-52. **Ram Mohan Roy's Press & Public Initiatives:** Founded Bengali weekly **Sambad Kaumudi (1821)** (advocated abolition of Sati); founded Persian weekly **Mirat-ul-Akhbar (1822)**; co-founded **Hindu College, Calcutta (1817)** with David Hare and Sir Edward Hyde East; founded **Anglo-Hindu School (1822)** and **Vedanta College (1825)**.
-53. **Ram Mohan Roy's Title & Passing:** Mughal Emperor **Akbar II** bestowed upon him the title of **'Raja'** in 1830 and sent him as his envoy to the court of King William IV in England to demand increased pension; passed away at **Stapleton Grove near Bristol** on 27 September 1833, where his tomb stands.
-54. **Young Bengal Movement & Henry Louis Vivian Derozio:** Derozio was teacher at Hindu College (1826–31); inspired students to think freely, question authority, and cherish liberty and equality; hailed by Surendranath Banerjee as *'the pioneer of modern civilization in Bengal'*; died of cholera at age 22.
-55. **Debendranath Tagore & Tattvabodhini Sabha:** Established **Tattvabodhini Sabha (1839)** at Calcutta to promote study of India's past and Upanishadic monotheism; ran monthly journal **Tattvabodhini Patrika** (edited by Akshay Kumar Dutt); joined Brahmo Samaj in 1842.
-56. **Keshab Chandra Sen & Brahmo Schisms:** Joined Brahmo Samaj in 1857; expelled by Debendranath in 1865 due to radical universalist views, leading to first schism: Debendranath headed **Adi Brahmo Samaj** while Keshab founded **Brahmo Samaj of India (1866)**; second schism in 1878 occurred when Keshab married his 13-year-old daughter to the Maharaja of Cooch Behar violating his own Native Marriage Act 1872, leading Anand Mohan Bose and Shibnath Shastri to form **Sadharan Brahmo Samaj**.
-57. **Prarthana Samaj (1867, Bombay):** Founded by **Dr. Atmaram Pandurang** with guidance of Keshab Chandra Sen; prominent leaders included **Justice Mahadev Govind Ranade** and **R.G. Bhandarkar**; focused on social reform: widow remarriage, women's education, inter-caste dining, and uplift of depressed classes.
-58. **M.G. Ranade's Broad Contributions:** Co-founded **Poona Sarvajanik Sabha (1870)**; founded **Indian National Social Conference (1887)** ('social reform wing of INC', started 'Pledge Movement' against child marriage); founded Widow Remarriage Association (1861).
-59. **Ishwar Chandra Vidyasagar's Crusade:** Principal of Sanskrit College, Calcutta (1851); opened college to non-Brahmin students; led relentless campaign for widow remarriage citing Parashara Samhita; submitted petition to government culminating in **Hindu Widows' Remarriage Act (Act XV of 1856)** passed on 26 July 1856 under Lord Canning; established first model schools for girls as secretary of Bethune School (1849).
-60. **Dayanand Saraswati's Life & Teachings:** Born Mula Shankar (1824) in Tankara (Gujarat); studied under blind guru **Swami Virjanand** at Mathura; gave clarion calls: **'Go Back to the Vedas'** and **'India for the Indians'**; proclaimed Vedas alone are infallible; founded **Arya Samaj on 10 April 1875 at Bombay** (shifted headquarters to **Lahore in 1877**).
-61. **Dayanand's Magnum Opus & Reforms:** Authored **Satyarth Prakash (1875)** in Hindi; founded **Gaurakshini Sabhas (1882)**; initiated **Shuddhi Movement** for reconverting non-Hindus; condemned caste by birth, idol worship, untouchability, child marriage, and animal sacrifice; first to use the word **'Swaraj'** and promote Hindi as national language.
-62. **Arya Samaj Educational Split (1893):** Split over curriculum (Western vs Sanskrit) and dietary habits (vegetarianism); **Lala Lajpat Rai and Lala Hansraj** founded the moderate **DAV (Dayanand Anglo-Vedic) College at Lahore (1886)**; orthodox section led by **Swami Shraddhanand (Mahatma Munshi Ram)** founded **Gurukul Kangri at Haridwar (1902)**.
-63. **Swami Vivekananda & Ramakrishna Mission:** Born Narendranath Datta (1863); disciple of Ramakrishna Paramahamsa; electrifying speech at the **World Parliament of Religions, Chicago (11 September 1893)** ('Sisters and brothers of America'); founded **Ramakrishna Mission on 1 May 1897** at Belur near Calcutta; doctrine of *Daridra Narayana* (service to poor is worship of God).
-64. **Theosophical Society (1875):** Founded in **New York** by Russian noblewoman **Madame H.P. Blavatsky** and American Colonel **H.S. Olcott**; headquarters shifted to **Adyar (near Madras) in 1886**; **Annie Besant** arrived in India in 1893, became Society's President in 1907; founded **Central Hindu College, Benaras (1898)** (developed into Banaras Hindu University by Madan Mohan Malaviya in 1916).
-65. **Jyotirao Phule & Satyashodhak Samaj:** Born into Mali (gardener) caste in Pune (1827); founded **Satyashodhak Samaj (Truth Seekers' Society) on 24 September 1873**; championed rights of Shudras and Ati-Shudras; authored **Gulamgiri (1873)** (dedicated to American abolitionists fighting slavery) and *Shetkaryacha Asud* ('The Cultivator's Whipcord'); opened first school for girls at Bhidewada, Pune (1848) with wife **Savitribai Phule**.
-66. **Sir Syed Ahmad Khan & Aligarh Movement:** Founded Scientific Society at Ghazipur (1864, translated English scientific books into Urdu); founded **Muhammadan Anglo-Oriental (MAO) College at Aligarh (1875)** (elevated to Aligarh Muslim University in 1920); published Urdu journal **Tahzib-ul-Akhlaq** ('Social Reformer'); advocated modern western scientific education for Muslims; opposed INC as representative solely of Hindu interests.
-67. **Pandita Ramabai:** Pioneering woman reformer; testified before Hunter Education Commission (1882); founded **Arya Mahila Samaj (1882)** in Pune; established **Sharada Sadan (1889)** in Bombay for destitute Hindu widows; established Mukti Mission (1898) at Kedgaon; authored *The High-Caste Hindu Woman* (1887).
-68. **E.V. Ramasamy Naicker (Periyar) & Self-Respect Movement:** Founded **Self-Respect Movement (1925)** in Tamil Nadu; advocated anti-Brahminism, rationalism, women's liberation, and self-respect marriages without Brahmin priests; published Tamil journal **Kudi Arasu**; founded Dravidar Kazhagam (DK) in 1944.
-69. **SNDP Movement (Kerala):** Founded in 1903 by **Sri Narayana Guru** among the oppressed Ezhava community; gave immortal slogan: **'One Caste, One Religion, One God for All Men'** (*Oru Jathi, Oru Matham, Oru Daivam Manushyanu*); consecrated Shiva linga at Aruvippuram (1888) defying Brahmin monopoly.
-70. **Child Marriage Legislation Milestones:** **Age of Consent Act (1891)** (fathered by Behramji Malabari, raised consent age from 10 to 12 years; opposed by Bal Gangadhar Tilak); **Child Marriage Restraint Act / Sharda Act (1929)** (sponsored by Harbilas Sarda, fixed minimum marriage age at **14 for girls** and **18 for boys**).
-    1. **Eradication of caste oppression and untouchability.**
-    2. **Liberation, education, and legal protection of women.**
-    3. **Application of humanistic rationality to religious dogmas.**
+
+52. **Ram Mohan Roy's Title & Passing:** Mughal Emperor **Akbar II** bestowed upon him the title of **'Raja'** in 1830 and sent him as his envoy to the court of King William IV in England to demand increased pension; passed away at **Stapleton Grove near Bristol** on 27 September 1833, where his tomb stands.
+
+53. **Young Bengal Movement & Henry Louis Vivian Derozio:** Derozio was teacher at Hindu College (1826–31); inspired students to think freely, question authority, and cherish liberty and equality; hailed by Surendranath Banerjee as *'the pioneer of modern civilization in Bengal'*; died of cholera at age 22.
+
+54. **Keshab Chandra Sen & Brahmo Schisms:** Joined Brahmo Samaj in 1857; expelled by Debendranath in 1865 due to radical universalist views, leading to first schism: Debendranath headed **Adi Brahmo Samaj** while Keshab founded **Brahmo Samaj of India (1866)**; second schism in 1878 occurred when Keshab married his 13-year-old daughter to the Maharaja of Cooch Behar violating his own Native Marriage Act 1872, leading Anand Mohan Bose and Shibnath Shastri to form **Sadharan Brahmo Samaj**.
+
+55. **M.G. Ranade's Broad Contributions:** Co-founded **Poona Sarvajanik Sabha (1870)**; founded **Indian National Social Conference (1887)** ('social reform wing of INC', started 'Pledge Movement' against child marriage); founded Widow Remarriage Association (1861).
+
+56. **Ishwar Chandra Vidyasagar's Crusade:** Principal of Sanskrit College, Calcutta (1851); opened college to non-Brahmin students; led relentless campaign for widow remarriage citing Parashara Samhita; submitted petition to government culminating in **Hindu Widows' Remarriage Act (Act XV of 1856)** passed on 26 July 1856 under Lord Canning; established first model schools for girls as secretary of Bethune School (1849).
+
+57. **Dayanand's Magnum Opus & Reforms:** Authored **Satyarth Prakash (1875)** in Hindi; founded **Gaurakshini Sabhas (1882)**; initiated **Shuddhi Movement** for reconverting non-Hindus; condemned caste by birth, idol worship, untouchability, child marriage, and animal sacrifice; first to use the word **'Swaraj'** and promote Hindi as national language.
+
+58. **Child Marriage Legislation Milestones:** **Age of Consent Act (1891)** (fathered by Behramji Malabari, raised consent age from 10 to 12 years; opposed by Bal Gangadhar Tilak); **Child Marriage Restraint Act / Sharda Act (1929)** (sponsored by Harbilas Sarda, fixed minimum marriage age at **14 for girls** and **18 for boys**).
+
 
 ## ⏱️ Timeline / Chronology
 

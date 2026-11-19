@@ -25,69 +25,120 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Nagara style** (नागर शैली) of temple architecture prevailed in Northern India, characterized by a curvilinear beehive-shaped tower called **Shikhara** (शिखर), absence of elaborate boundary walls or gopurams, and construction on a raised platform (**Jagati**).
+
 2. **Dravida style** (द्रविड़ शैली) prevailed in Southern India, characterized by a stepped pyramidal tower called **Vimana** (विमान), towering entrance gateways called **Gopurams** (गोपुरम), boundary walls (**Prakara**), and an enclosed temple water reservoir (**Kalyani / Teerthakund**).
+
 3. **Vesara style** (वेसर शैली) is an architectural hybrid combining Nagara and Dravida elements, developed in the Deccan under the **Later Chalukyas of Kalyani**, **Rashtrakutas**, and **Hoysalas**.
+
 4. The linear axial sequence of an Indian temple consists of: **Garbhagriha** (गर्भगृह / innermost sanctum sanctorum housing the deity) → **Antarala** (अंतराल / vestibule) → **Mandapa** (मंडप / pillared assembly hall) → **Ardhamandapa** (entrance porch).
+
 5. The summit of a Nagara shikhara is crowned by a ribbed stone disc called **Amalaka** (आमलक), over which rests the vase-shaped finial called **Kalasha** (कलश).
+
 6. In Nagara temples, the circumambulatory path around the sanctum is called **Pradakshina Patha** (प्रदक्षिणा पथ), which can be covered (**Sandhara**) or open/without ambulatory wall (**Nirandhara**).
+
 7. In Dravida temples, the Vimana rises strictly over the **Garbhagriha**, while the massive towering gateways at the boundary perimeter are called **Gopurams**. In late Dravida and Nayaka styles, the Gopuram became far taller than the sanctum Vimana.
-8. The architectural evolution of the **Odisha (Kalinga) Nagara style** progressed chronologically: **Parasuramesvara Temple** (7th c.) → **Mukteshvara Temple** ('gem of Odissan architecture', 10th c.) → **Lingaraja Temple** (Bhubaneswar, 11th c.) → **Jagannath Temple** (Puri, 12th c.) → **Konark Sun Temple** (13th c.).
-9. In Odisha temple architecture, the sanctum tower is called **Rekha Deul** (रेखा देउल / tall curving tower), the assembly hall is called **Pidha Deul** / **Jagamohana** (पीढ़ा देउल / stepped pyramidal roof), the dance pavilion is **Natamandira**, and the dining hall is **Bhogamandapa**.
-10. **Konark Sun Temple** (कोणार्क सूर्य मंदिर), built by Eastern Ganga King **Narasimhadeva I** in the 13th century, is conceived as the colossal stone chariot of Surya, supported by **24 exquisitely carved stone wheels** and pulled by **7 horses**; it is called the **Black Pagoda** (ब्लैक पैगोडा), whereas Jagannath Temple Puri is the **White Pagoda**.
-11. **Khajuraho temples** (खजुराहो) in Chhatrapati Sambhajinagar/Chhatarpur district of **Madhya Pradesh** were built by the **Chandela dynasty** (950–1050 CE) in sandstone using the **Panchayatana** layout on high masonry platforms (*Jagati*).
-12. Khajuraho temples are famous for miniature replica shikharas clustered around the central tower called **Urushringas**, giving the impression of a mountain range (e.g., Mount Kailash); the largest and most magnificent is the **Kandariya Mahadeva Temple**.
-13. Khajuraho includes temples dedicated to both **Hinduism** (Shaivite, Vaishnavite like Lakshmana Temple) and **Jainism** (Parshvanatha, Adinatha); the **Chausath Yogini Temple** at Khajuraho is built of granite and is hypaethral (open to the sky).
-14. The **Solanki / Maru-Gurjara style** of Gujarat and Rajasthan is celebrated for intricate carving without cement, ornate cusped arches (**Toranas**), and stepped water reservoirs (**Surya Kund**).
-15. Key masterworks of the Solanki school: **Sun Temple at Modhera** (built by Bhima I in 1026 CE, where equinox sun rays illuminate the sanctum) and the **Dilwara Jain Temples** at Mount Abu, Rajasthan (built in pure white Makrana marble by Vimal Shah and brothers Vastupala-Tejpala).
-16. **Rani ki Vav** (The Queen’s Stepwell) at Patan, Gujarat, built by Queen Udayamati in memory of Bhima I (11th century Solanki), is a subterranean seven-storey stepwell inscribed in UNESCO World Heritage (2014) featuring over 500 major sculptures.
-17. The **Gupta Period** (4th–6th c. CE) marked the foundational transition from rock-cut caves to freestanding structural stone and brick temples.
-18. Five stages of Gupta temple evolution:
+
+8. In Odisha temple architecture, the sanctum tower is called **Rekha Deul** (रेखा देउल / tall curving tower), the assembly hall is called **Pidha Deul** / **Jagamohana** (पीढ़ा देउल / stepped pyramidal roof), the dance pavilion is **Natamandira**, and the dining hall is **Bhogamandapa**.
+
+9. **Konark Sun Temple** (कोणार्क सूर्य मंदिर), built by Eastern Ganga King **Narasimhadeva I** in the 13th century, is conceived as the colossal stone chariot of Surya, supported by **24 exquisitely carved stone wheels** and pulled by **7 horses**; it is called the **Black Pagoda** (ब्लैक पैगोडा), whereas Jagannath Temple Puri is the **White Pagoda**.
+
+10. **Khajuraho temples** (खजुराहो) in Chhatrapati Sambhajinagar/Chhatarpur district of **Madhya Pradesh** were built by the **Chandela dynasty** (950–1050 CE) in sandstone using the **Panchayatana** layout on high masonry platforms (*Jagati*).
+
+11. Khajuraho temples are famous for miniature replica shikharas clustered around the central tower called **Urushringas**, giving the impression of a mountain range (e.g., Mount Kailash); the largest and most magnificent is the **Kandariya Mahadeva Temple**.
+
+12. Khajuraho includes temples dedicated to both **Hinduism** (Shaivite, Vaishnavite like Lakshmana Temple) and **Jainism** (Parshvanatha, Adinatha); the **Chausath Yogini Temple** at Khajuraho is built of granite and is hypaethral (open to the sky).
+
+13. The **Solanki / Maru-Gurjara style** of Gujarat and Rajasthan is celebrated for intricate carving without cement, ornate cusped arches (**Toranas**), and stepped water reservoirs (**Surya Kund**).
+
+14. Key masterworks of the Solanki school: **Sun Temple at Modhera** (built by Bhima I in 1026 CE, where equinox sun rays illuminate the sanctum) and the **Dilwara Jain Temples** at Mount Abu, Rajasthan (built in pure white Makrana marble by Vimal Shah and brothers Vastupala-Tejpala).
+
+15. **Rani ki Vav** (The Queen’s Stepwell) at Patan, Gujarat, built by Queen Udayamati in memory of Bhima I (11th century Solanki), is a subterranean seven-storey stepwell inscribed in UNESCO World Heritage (2014) featuring over 500 major sculptures.
+
+16. The **Gupta Period** (4th–6th c. CE) marked the foundational transition from rock-cut caves to freestanding structural stone and brick temples.
+
+17. Five stages of Gupta temple evolution:
     - *Stage 1:* Flat-roofed, square sanctum, shallow porch with four pillars (e.g., **Temple 17 at Sanchi**, Tigawa Kankali Devi).
     - *Stage 2:* Flat roof with covered circumambulatory passage around sanctum (*Sandhara*), two-storeyed (e.g., **Parvati Temple at Nachna Kuthara**, Shiva temple at Bhumara).
     - *Stage 3:* Emergence of a low, curvilinear shikhara, **Panchayatana plan** with 4 subsidiary shrines (e.g., **Dashavatara Temple at Deogarh**, Lalitpur district, Uttar Pradesh).
     - *Stage 4:* Rectangular temple with barrel-vaulted roof (Valabhi type; e.g., Kapoteswara at Cezarla).
     - *Stage 5:* Circular shrines with four projected cardinal entrances (e.g., Maniyar Math at Rajgir).
-19. **Bhitargaon Temple** (भीतरगांव मंदिर) in Kanpur district, Uttar Pradesh, is the **oldest surviving complete terracotta brick temple** of the Gupta period (5th–6th c. CE), featuring an early true arch (*keystone arch*) in its sanctum roof and stepped pyramid shikhara.
-20. The **Dashavatara Temple at Deogarh** (Lalitpur, UP) is the first full-fledged stone temple featuring a **Panchayatana** layout, crowned by an early shikhara and adorned with the famous **Sheshashayi Vishnu** (Anantasayana) sculptural relief on its outer wall.
-21. **Pallava temple architecture** in Tamil Nadu evolved through four clear chronological phases:
+
+18. **Bhitargaon Temple** (भीतरगांव मंदिर) in Kanpur district, Uttar Pradesh, is the **oldest surviving complete terracotta brick temple** of the Gupta period (5th–6th c. CE), featuring an early true arch (*keystone arch*) in its sanctum roof and stepped pyramid shikhara.
+
+19. The **Dashavatara Temple at Deogarh** (Lalitpur, UP) is the first full-fledged stone temple featuring a **Panchayatana** layout, crowned by an early shikhara and adorned with the famous **Sheshashayi Vishnu** (Anantasayana) sculptural relief on its outer wall.
+
+20. **Pallava temple architecture** in Tamil Nadu evolved through four clear chronological phases:
     - *Mahendra style (600–630 CE):* Entirely rock-cut pillared excavation halls / *Mandapas* (e.g., Mandagapattu, Trichy).
     - *Mamalla style (630–668 CE):* Monolithic free-standing shrines carved out of single boulders, known as **Rathas** or **Sapt Pagodas** at Mahabalipuram (Dharmaraja Ratha, Bhima, Arjuna, Draupadi, Nakula-Sahadeva).
     - *Rajasimha style (700–728 CE):* First structural stone temples built facing the sea (e.g., **Shore Temple at Mahabalipuram** and **Kailasanathar Temple at Kanchipuram**).
     - *Nandivarman style (8th–9th c. CE):* Smaller structural temples (e.g., **Vaikuntha Perumal Temple at Kanchipuram**).
-22. The **Dharmaraja Ratha** at Mahabalipuram is the largest of the five rathas and is the structural prototype of the Southern Indian multi-tiered Dravidian **Vimana**. The **Draupadi Ratha** is the smallest, shaped like a simple thatched village hut (*Bangla* roof).
-23. **Chola architecture** represents the imperial zenith of Dravidian structural temple design, characterized by colossal stone vimanas towering dramatically over modest gopurams.
-24. **Brihadeeswara Temple at Thanjavur** (तंजावुर का बृहदीश्वर मंदिर / Rajarajeswaram), built by Chola Emperor **Rajaraja I** in **1010 CE**, has a 66-meter monolithic granite vimana crowned by an **80-ton single granite cupola** (*Shikhara/Stupi*); it is designated as a UNESCO World Heritage site under the 'Great Living Chola Temples'.
-25. **Brihadeeswara Temple at Gangaikondacholapuram**, built by **Rajendra I** to commemorate his victorious military expedition to the Ganges River, features a softer, curvilinear contour on its vimana.
-26. **Airavatesvara Temple at Darasuram**, built by **Rajaraja II** (12th c.), is the third of the UNESCO Great Living Chola Temples, shaped like a chariot pulled by elephants.
-27. The **Hoysala architecture** (11th–14th c., Karnataka) is built of soft **chloritic schist (soapstone)**, featuring an intricate **star-shaped (stellate) ground plan**, elevated star platform (*Jagati*), miniature horizontal narrative friezes, and lathe-turned polished stone pillars.
-28. Iconic Hoysala temples: **Hoysaleswara Temple at Halebidu** (twin temples dedicated to Shiva, with thousands of continuous wall friezes), **Chennakeshava Temple at Belur**, and **Keshava Temple at Somanathapura** (Trikuta / three sanctums).
-29. The **Early Chalukyas of Badami** (6th–8th c. CE) developed experiments in Aihole, Badami, and Pattadakal:
+
+21. The **Dharmaraja Ratha** at Mahabalipuram is the largest of the five rathas and is the structural prototype of the Southern Indian multi-tiered Dravidian **Vimana**. The **Draupadi Ratha** is the smallest, shaped like a simple thatched village hut (*Bangla* roof).
+
+22. **Chola architecture** represents the imperial zenith of Dravidian structural temple design, characterized by colossal stone vimanas towering dramatically over modest gopurams.
+
+23. **Brihadeeswara Temple at Thanjavur** (तंजावुर का बृहदीश्वर मंदिर / Rajarajeswaram), built by Chola Emperor **Rajaraja I** in **1010 CE**, has a 66-meter monolithic granite vimana crowned by an **80-ton single granite cupola** (*Shikhara/Stupi*); it is designated as a UNESCO World Heritage site under the 'Great Living Chola Temples'.
+
+24. **Brihadeeswara Temple at Gangaikondacholapuram**, built by **Rajendra I** to commemorate his victorious military expedition to the Ganges River, features a softer, curvilinear contour on its vimana.
+
+25. **Airavatesvara Temple at Darasuram**, built by **Rajaraja II** (12th c.), is the third of the UNESCO Great Living Chola Temples, shaped like a chariot pulled by elephants.
+
+26. The **Hoysala architecture** (11th–14th c., Karnataka) is built of soft **chloritic schist (soapstone)**, featuring an intricate **star-shaped (stellate) ground plan**, elevated star platform (*Jagati*), miniature horizontal narrative friezes, and lathe-turned polished stone pillars.
+
+27. Iconic Hoysala temples: **Hoysaleswara Temple at Halebidu** (twin temples dedicated to Shiva, with thousands of continuous wall friezes), **Chennakeshava Temple at Belur**, and **Keshava Temple at Somanathapura** (Trikuta / three sanctums).
+
+28. The **Early Chalukyas of Badami** (6th–8th c. CE) developed experiments in Aihole, Badami, and Pattadakal:
     - **Aihole** is hailed as the 'Cradle of Indian Temple Architecture' (over 100 temples; e.g., the horseshoe-apsidal **Durga Temple**, Lad Khan Temple, Meguti Jain Temple with Ravikirti’s inscription).
     - **Pattadakal** (UNESCO site) served as the royal coronation city; contains both Nagara temples (Papanatha, Kadasiddheshwara) and Dravida temples (**Virupaksha Temple**, built by Queen Lokamahadevi to commemorate Vikramaditya II's victory over the Pallavas).
-30. The **Kailasa Temple (Cave 16) at Ellora**, Maharashtra, commissioned by Rashtrakuta king **Krishna I** in the 8th century, is the world's largest **monolithic rock-cut excavation**, carved vertically from top to bottom out of a single basalt cliff.
-31. The **Ajanta Caves** (Aurangabad/Chhatrapati Sambhajinagar, Maharashtra) consist of **29/30 Buddhist rock-cut caves** spanning 2nd c. BCE to 5th c. CE (Satavahana and Vakataka patrons), containing Chaitya halls and Vihara monasteries with world-famous fresco-secco murals.
-32. The **Ellora Caves** comprise **34 caves** cut into the Charanandri hills representing three major religions in chronological harmony: Caves 1–12 (Buddhist), Caves 13–29 (Hindu, including Cave 16 Kailasa), and Caves 30–34 (Jain, including Indra Sabha).
-33. **Elephanta Caves** (Gharapuri Island, Mumbai harbor) are 6th-century Shaivite rock-cut cave temples celebrated for the colossal 20-foot three-headed bust of Shiva known as **Sadashiva / Trimurti** (representing Aghora/Creator, Tatpurusha/Preserver, Vamadeva/Destroyer).
-34. The **Barabar Caves** (near Gaya, Bihar) are the **oldest surviving rock-cut caves in India**, excavated during the 3rd century BCE under Mauryan Emperor **Ashoka** and his grandson **Dasharatha** for the ascetic **Ajivika sect** (e.g., Lomas Rishi Cave with chaitya-arch facade, Sudama Cave, Karan Chaupar).
-35. The **Stupa architecture** represents the Buddhist cosmic axis: **Medhi** (circular raised terrace/drum) → **Anda** (hemispherical earthen dome containing relics) → **Harmika** (square balcony atop anda representing the dwelling of gods) → **Yasti** (central axis spire) → **Chhatravali** (three umbrella discs symbolizing the Three Jewels / Triratna: Buddha, Dharma, Sangha).
-36. The Great Stupa at **Sanchi** (Stupa 1, Madhya Pradesh) was originally commissioned by Ashoka in brick, enlarged in stone under the **Sungas**, and adorned with four elaborately carved ceremonial torana gateways under the **Satavahanas**.
-37. **Amaravati Stupa** (Mahachaitya, Andhra Pradesh) on the Krishna River, patronised by the Satavahanas and Ikshvakus, was constructed using white **Palnad limestone/marble** relief panels, featuring distinctive **Aryaka pillars** (आर्यक स्तम्भ) projecting at the cardinal platforms.
-38. Indo-Islamic architecture introduced the **Arcuate system** (true arches, vaults, and keystones) and **True Domes**, replacing the traditional indigenous Indian **Trabeate system** (post-and-lintel and corbelled beams).
-39. The **Quwwat-ul-Islam Mosque** (Mehrauli, Delhi), built by **Qutb-ud-din Aibak** in 1192 CE, is the earliest surviving mosque of the Delhi Sultanate, erected using the dismantled architectural columns of 27 Hindu and Jain temples.
-40. The **Qutub Minar** (72.5m) was commenced by Qutb-ud-din Aibak in 1199 (completed base storey), raised to four storeys by **Iltutmish**, and repaired/expanded to five storeys using red sandstone and white marble by **Firoz Shah Tughlaq** after lightning damage.
-41. **Alai Darwaza** (1311 CE), constructed by **Alauddin Khalji** as the southern gateway to the Quwwat-ul-Islam complex, is the **first structure in India to employ a true horseshoe arch and true dome** with red sandstone and white marble inlay.
-42. The **Tughlaq architecture** is defined by rugged, fortress-like starkness, battering (sloping) exterior walls for structural stability, and tomb complexes surrounded by artificial moats (e.g., **Tughlaqabad Fort** and the pentagonal tomb of **Ghiyasuddin Tughlaq**).
-43. The **Double Dome** (दोहरा गुंबद) architectural technique—creating an inner ceiling for proportionate interior aesthetics and an elevated outer shell for external monumentality—was first introduced in India at the **Tomb of Sikandar Lodi** (1517 CE, Delhi) and perfected at **Humayun's Tomb**.
-44. **Humayun’s Tomb** (Delhi, 1570 CE), commissioned by his chief consort **Bega Begum (Haji Begum)** and designed by Persian architect **Mirak Mirza Ghiyas**, is the first magnificent garden-tomb (**Charbagh style**) in the Indian subcontinent and the direct structural prototype of the Taj Mahal.
-45. **Fatehpur Sikri** (फतेहपुर सीकरी, Agra), founded by Emperor **Akbar** in 1571 to honour the Sufi saint **Shaikh Salim Chishti**, showcases red sandstone buildings combining Mughal, Persian, and indigenous Gujarati-Rajasthani architectural motifs (e.g., **Panch Mahal** 5-storeyed pyramidal open column pavilion, **Jodha Bai Palace**, **Diwan-i-Khas** with central lotus pillar).
-46. The **Buland Darwaza** (बुलंद दरवाज़ा / Gate of Magnificence, 54m high) at Fatehpur Sikri was erected by Akbar in **1601 CE** to commemorate his victorious military conquest of **Gujarat**.
-47. The **Tomb of Itmad-ud-Daulah** (Agra), built by Empress **Nur Jahan** for her father Mirza Ghiyas Beg (1622–1628 CE), is the **first Mughal structure constructed entirely in white Makrana marble** and marks the first widespread use of **Pietra Dura** (stone inlay of semi-precious gems: lapis lazuli, onyx, jasper, carnelian).
-48. The **Taj Mahal** (Agra), built by Emperor **Shah Jahan** (1631–1648 CE) as the mausoleum for Mumtaz Mahal, was designed by master architect **Ustad Ahmad Lahori**; it achieves supreme bilateral symmetry, four minarets tilted slightly outward to prevent earthquake collapse onto the central tomb, a bulbous double dome, and octagonal *hasht-bihisht* floor plan.
-49. The **Bara Imambara** (बड़ा इमामबाड़ा) in Lucknow, built by Nawab **Asaf-ud-Daula** in **1784** as a famine relief project, features the largest vaulted central hall in the world constructed **without any external pillars, beams, or iron girders**, and contains the famous labyrinth **Bhool Bhulaiya** and the grand **Rumi Darwaza** (Turkish Gate).
-50. The **Atala Masjid** in Jaunpur, Uttar Pradesh, built by Sultan **Ibrahim Shah Sharqi** in 1408 CE, is the benchmark of the **Jaunpur / Sharqi style**, characterized by massive sloping propylons (pylon gateways) masking the inner dome and a complete absence of minarets.
-51. **Adina Masjid** at Pandua (West Bengal), built by Sikandar Shah in 1373, was one of the largest mosques in the subcontinent, built on a vast hypostyle brick plan with 260 pillars and 387 domes.
-52. The **Gol Gumbaz** at Vijayapura (Bijapur, Karnataka), the mausoleum of **Muhammad Adil Shah** (1656 CE), possesses the second largest unsupported dome in the world and houses the acoustic marvel known as the **Whispering Gallery**.
-53. **Bibi Ka Maqbara** at Aurangabad (Maharashtra), commissioned by Prince Azam Shah in memory of his mother **Dilras Banu Begum** (Rabia-ud-Daurani), is known as the 'Taj of the Deccan' or 'Poor Man's Taj', copying the Taj Mahal design with inferior plaster and stunted proportions.
+
+29. The **Kailasa Temple (Cave 16) at Ellora**, Maharashtra, commissioned by Rashtrakuta king **Krishna I** in the 8th century, is the world's largest **monolithic rock-cut excavation**, carved vertically from top to bottom out of a single basalt cliff.
+
+30. The **Ajanta Caves** (Aurangabad/Chhatrapati Sambhajinagar, Maharashtra) consist of **29/30 Buddhist rock-cut caves** spanning 2nd c. BCE to 5th c. CE (Satavahana and Vakataka patrons), containing Chaitya halls and Vihara monasteries with world-famous fresco-secco murals.
+
+31. The **Ellora Caves** comprise **34 caves** cut into the Charanandri hills representing three major religions in chronological harmony: Caves 1–12 (Buddhist), Caves 13–29 (Hindu, including Cave 16 Kailasa), and Caves 30–34 (Jain, including Indra Sabha).
+
+32. **Elephanta Caves** (Gharapuri Island, Mumbai harbor) are 6th-century Shaivite rock-cut cave temples celebrated for the colossal 20-foot three-headed bust of Shiva known as **Sadashiva / Trimurti** (representing Aghora/Creator, Tatpurusha/Preserver, Vamadeva/Destroyer).
+
+33. The **Barabar Caves** (near Gaya, Bihar) are the **oldest surviving rock-cut caves in India**, excavated during the 3rd century BCE under Mauryan Emperor **Ashoka** and his grandson **Dasharatha** for the ascetic **Ajivika sect** (e.g., Lomas Rishi Cave with chaitya-arch facade, Sudama Cave, Karan Chaupar).
+
+34. The **Stupa architecture** represents the Buddhist cosmic axis: **Medhi** (circular raised terrace/drum) → **Anda** (hemispherical earthen dome containing relics) → **Harmika** (square balcony atop anda representing the dwelling of gods) → **Yasti** (central axis spire) → **Chhatravali** (three umbrella discs symbolizing the Three Jewels / Triratna: Buddha, Dharma, Sangha).
+
+35. The Great Stupa at **Sanchi** (Stupa 1, Madhya Pradesh) was originally commissioned by Ashoka in brick, enlarged in stone under the **Sungas**, and adorned with four elaborately carved ceremonial torana gateways under the **Satavahanas**.
+
+36. **Amaravati Stupa** (Mahachaitya, Andhra Pradesh) on the Krishna River, patronised by the Satavahanas and Ikshvakus, was constructed using white **Palnad limestone/marble** relief panels, featuring distinctive **Aryaka pillars** (आर्यक स्तम्भ) projecting at the cardinal platforms.
+
+37. Indo-Islamic architecture introduced the **Arcuate system** (true arches, vaults, and keystones) and **True Domes**, replacing the traditional indigenous Indian **Trabeate system** (post-and-lintel and corbelled beams).
+
+38. The **Quwwat-ul-Islam Mosque** (Mehrauli, Delhi), built by **Qutb-ud-din Aibak** in 1192 CE, is the earliest surviving mosque of the Delhi Sultanate, erected using the dismantled architectural columns of 27 Hindu and Jain temples.
+
+39. The **Qutub Minar** (72.5m) was commenced by Qutb-ud-din Aibak in 1199 (completed base storey), raised to four storeys by **Iltutmish**, and repaired/expanded to five storeys using red sandstone and white marble by **Firoz Shah Tughlaq** after lightning damage.
+
+40. **Alai Darwaza** (1311 CE), constructed by **Alauddin Khalji** as the southern gateway to the Quwwat-ul-Islam complex, is the **first structure in India to employ a true horseshoe arch and true dome** with red sandstone and white marble inlay.
+
+41. The **Tughlaq architecture** is defined by rugged, fortress-like starkness, battering (sloping) exterior walls for structural stability, and tomb complexes surrounded by artificial moats (e.g., **Tughlaqabad Fort** and the pentagonal tomb of **Ghiyasuddin Tughlaq**).
+
+42. The **Double Dome** (दोहरा गुंबद) architectural technique—creating an inner ceiling for proportionate interior aesthetics and an elevated outer shell for external monumentality—was first introduced in India at the **Tomb of Sikandar Lodi** (1517 CE, Delhi) and perfected at **Humayun's Tomb**.
+
+43. **Humayun’s Tomb** (Delhi, 1570 CE), commissioned by his chief consort **Bega Begum (Haji Begum)** and designed by Persian architect **Mirak Mirza Ghiyas**, is the first magnificent garden-tomb (**Charbagh style**) in the Indian subcontinent and the direct structural prototype of the Taj Mahal.
+
+44. **Fatehpur Sikri** (फतेहपुर सीकरी, Agra), founded by Emperor **Akbar** in 1571 to honour the Sufi saint **Shaikh Salim Chishti**, showcases red sandstone buildings combining Mughal, Persian, and indigenous Gujarati-Rajasthani architectural motifs (e.g., **Panch Mahal** 5-storeyed pyramidal open column pavilion, **Jodha Bai Palace**, **Diwan-i-Khas** with central lotus pillar).
+
+45. The **Buland Darwaza** (बुलंद दरवाज़ा / Gate of Magnificence, 54m high) at Fatehpur Sikri was erected by Akbar in **1601 CE** to commemorate his victorious military conquest of **Gujarat**.
+
+46. The **Tomb of Itmad-ud-Daulah** (Agra), built by Empress **Nur Jahan** for her father Mirza Ghiyas Beg (1622–1628 CE), is the **first Mughal structure constructed entirely in white Makrana marble** and marks the first widespread use of **Pietra Dura** (stone inlay of semi-precious gems: lapis lazuli, onyx, jasper, carnelian).
+
+47. The **Taj Mahal** (Agra), built by Emperor **Shah Jahan** (1631–1648 CE) as the mausoleum for Mumtaz Mahal, was designed by master architect **Ustad Ahmad Lahori**; it achieves supreme bilateral symmetry, four minarets tilted slightly outward to prevent earthquake collapse onto the central tomb, a bulbous double dome, and octagonal *hasht-bihisht* floor plan.
+
+48. The **Bara Imambara** (बड़ा इमामबाड़ा) in Lucknow, built by Nawab **Asaf-ud-Daula** in **1784** as a famine relief project, features the largest vaulted central hall in the world constructed **without any external pillars, beams, or iron girders**, and contains the famous labyrinth **Bhool Bhulaiya** and the grand **Rumi Darwaza** (Turkish Gate).
+
+49. The **Atala Masjid** in Jaunpur, Uttar Pradesh, built by Sultan **Ibrahim Shah Sharqi** in 1408 CE, is the benchmark of the **Jaunpur / Sharqi style**, characterized by massive sloping propylons (pylon gateways) masking the inner dome and a complete absence of minarets.
+
+50. **Adina Masjid** at Pandua (West Bengal), built by Sikandar Shah in 1373, was one of the largest mosques in the subcontinent, built on a vast hypostyle brick plan with 260 pillars and 387 domes.
+
+51. The **Gol Gumbaz** at Vijayapura (Bijapur, Karnataka), the mausoleum of **Muhammad Adil Shah** (1656 CE), possesses the second largest unsupported dome in the world and houses the acoustic marvel known as the **Whispering Gallery**.
+
+52. **Bibi Ka Maqbara** at Aurangabad (Maharashtra), commissioned by Prince Azam Shah in memory of his mother **Dilras Banu Begum** (Rabia-ud-Daurani), is known as the 'Taj of the Deccan' or 'Poor Man's Taj', copying the Taj Mahal design with inferior plaster and stunted proportions.
+
 
 ## ⏱️ Timeline / Chronology
 

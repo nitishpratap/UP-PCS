@@ -14,55 +14,95 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Renewable** sources replenish on a human timescale (sun, wind, water, biomass, geothermal). **Non-renewable** sources are finite stocks (coal, oil, gas, uranium). Notes usually treat **nuclear as non-renewable** even though it is low-carbon.
-2. In Indian usage, **conventional** energy means coal, oil, gas, **large hydro**, and nuclear. **Non-conventional** means solar, wind, biomass, biogas, tidal, geothermal, ocean, and **small hydro ≤25 MW** — treated as roughly equal to **renewable** in many stems.
-3. Non-conventional is treated as roughly equal to renewable in many prelims stems — but large hydro sits on the conventional side of that Indian classification.
-4. **Energy crisis** in bank language means the danger of exhaustion of **fossil fuels** (coal, oil, gas) — not merely “short hydro” or malnutrition.
-5. UNGA declared **2014–2024** the **Decade of Sustainable Energy for All** (supports SDG 7). Initiative is of the **United Nations**, not World Bank alone.
-6. Ultimate source of energy stored in fossil fuels is the **Sun** (ancient photosynthesis).
-7. Among coal / oil-gas / nuclear / hydro options, **hydroelectricity** is often the best answer for electricity generation under **sustainable development** (water not depleted by the generation cycle).
-8. **Uranium is not a fossil fuel** — nuclear fuel, non-renewable. Coal / petroleum / natural gas are fossils.
-9. **Biogas** major constituents are **methane and carbon dioxide**. Butane or carbon monoxide as the major pair is wrong.
-10. **Bioethanol** (maize, sugarcane, etc.) blends with petrol. **Biodiesel** (Jatropha, Pongamia, UCO) blends with diesel. Biofuels are eco-friendly and can ease crisis but are often **not cost-effective** vs fossils.
-11. Biomass gasification of shells/husk yields **producer gas** (CO, H₂, traces of CH₄ — not CO₂-only); can run IC engines.
-12. Solar facts include National Solar Mission **2010**, ISA at **Gurugram**, **500 GW** non-fossil by **2030**, and **PM-KUSUM**.
-13. Wind leadership often names Tamil Nadu (नाडु) and Gujarat. **SHP ≤25 MW**. **Tidal** is Moon-driven. **Ocean energy** is a wider set that includes wave, OTEC, and tidal.
-14. **OTEC** uses the temperature difference between warm surface water and cold deep water — not the same as tidal barrage power.
-15. Energy security: India imports a very large share of crude oil (often taught near **~85%**), while coal is mostly domestic. Strategic Petroleum Reserves sit at **Vizag, Mangalore, and Padur**.
-16. **Energy Conservation Act 2001** created **BEE**. **PAT (2012)** trades **ESCerts**. Star labels and UJALA LEDs are efficiency/conservation tools. PAT is **not** CCTS carbon credits.
-17. Coal is fossil non-renewable; biomass is renewable organic matter — do not call coal “biomass.” Nuclear is **not** a biomass energy (बायोमास ऊर्जा) source.
-18. Tidal ≠ wave ≠ OTEC, even though all are ocean-related.
-19. Conventional includes large hydro; calling all hydro “non-conventional” is wrong under the Indian split.
-20. E20 is the higher ethanol blend ambition beyond E10 — do not freeze policy forever at E10.
-21. BEE sits under the EC Act **2001** efficiency architecture.
-22. SPR locations are Vizag, Mangalore, Padur — three coastal storage facts.
-23. Western UP sugarcane supports bioethanol; bagasse supports cogeneration; UP wind remains limited; rooftop solar is the distributed play.
-24. **Hydrogen** is the least-polluting common fuel option (burns to water); called a **future fuel**. National Hydrogen Energy Board set up **3 October 2003**.
-25. Fuel cells: pure H₂ → electricity + **heat and water**; can power buildings **and** small devices; output is **DC** (not AC).
-26. Microbial fuel cells use living microbes as catalysts; useful in wastewater plants — substrates are mainly **organic**, not “only inorganic.”
-27. **Bioasphalt** is non-petroleum / renewable-based paving binder — eco-friendlier road surfacing.
-28. Green hydrogen can be used in IC engines, blended with natural gas, and in fuel-cell vehicles — all three routes appear in stems.
-29. Ocean energy is the umbrella; tidal is one member of that set.
-30. ISA is solar diplomacy/IGO; BEE is domestic efficiency regulation — different lanes.
-31. PAT certificates measure energy savings trading; carbon markets measure CO₂ units — related climate politics, different instruments.
-32. Small hydro cutoff **≤25 MW** is the recurring MNRE number.
-33. Nuclear’s classification is usually non-renewable/conventional, not “renewable because low carbon.”
-34. Energy conservation (using less) and energy efficiency (more service per unit energy) are neighbours under BEE/PAT, not synonyms for renewable capacity addition alone.
-35. **SATAT** promotes **compressed biogas (CBG)** for transport; oil-marketing companies procure CBG. **GOBAR-Dhan** is the community/dung biogas neighbour scheme — do not invent butane as a major biogas gas.
-36. Biogas forms by **anaerobic** digestion; slurry is useful bio-fertiliser after gas capture.
-37. **Renewable energy** comes from sources replenished continuously on a human timescale — sun, wind, flowing water, tides, biomass, geothermal heat.
-38. **Energy crisis** commonly means the danger of exhaustion of **fossil fuels** such as coal and petroleum.
-39. **Nuclear** is usually classified as **non-renewable** (finite uranium + waste).
-40. **Non-renewable** sources form over geological time — use depletes the stock.
-41. **Coal:** India's primary electricity fuel; large domestic reserves in Jharkhand, Odisha, Chhattisgarh, West Bengal — eastern belt.
-42. **Petroleum:** India imports ~**85%** of crude — main energy-security vulnerability.
-43. **Natural gas:** cleaner than coal; used in power, fertiliser, CNG; partly imported (LNG).
-44. **Uranium/thorium:** nuclear fuel — low operational carbon, finite ore, radioactive waste — **not a fossil fuel**.
-45. **Non-conventional** sources are newer/alternative sources — solar, wind, biomass, biogas, tidal, geothermal, ocean energy, small hydro.
-46. **PV** converts sunlight directly to electricity; **CSP** uses mirrors to heat fluid for steam turbines.
-47. **National Solar Mission (2010)** under NAPCC — solar capacity scaled toward ~100 GW by early 2020s.
-48. **ISA (2015):** India–France treaty IGO, HQ **Gurugram**; OSOWOG linked to ISA.
-49. **PM-KUSUM (2019):** solar pumps and farmer solarisation.
-50. **Bagasse** cogeneration is major in western UP sugar mills.
+
+2. **Coal Ranks & Fixed Carbon Hierarchy:** Coal is classified into four major ranks based on carbon content, heat value, and moisture: Anthracite (80–95% carbon, highest calorific value, non-smoky flame, found only in Jammu & Kashmir / Kalakot); Bituminous (60–80% carbon, dominant Gondwana coal in India); Lignite / Brown coal (40–55% carbon, mined at Neyveli, Tamil Nadu); Peat (<40% carbon, initial organic stage).
+
+3. **Indian Gondwana Coal Petrographic Features:** Over 98% of India's coal reserves belong to the Gondwana geological formation (Permian age), deposited in river graben valleys (Damodar, Mahanadi, Son, Godavari); characterized by intrinsically high mineral ash content (35–45%) and low sulfur (<0.5%), necessitating domestic coal washing and blending with imported coking coal.
+
+4. **Petroleum Refining Landscape in India:** India is the second-largest petroleum refining hub in Asia with over 250 MMTPA capacity across 23 refineries; Reliance Industries' Jamnagar refinery complex in Gujarat is the world's largest single-location refinery (1.24 million barrels/day); Digboi in Assam (commissioned 1901) is the oldest continuously operating refinery.
+
+5. **India's Three-Stage Nuclear Power Programme (Bhabha Blueprint):** Formulated by Dr. Homi J. Bhabha to optimize India's limited uranium and abundant thorium: Stage 1 uses Pressurized Heavy Water Reactors (PHWRs) fueled by natural uranium with heavy water (D₂O) moderator; Stage 2 uses Fast Breeder Reactors (FBRs) fueled by plutonium-239; Stage 3 uses Advanced Heavy Water Reactors (AHWRs) fueled by thorium-232 / uranium-233.
+
+6. **Nuclear Power Stations in India Geography:** Major operational nuclear plants: Narora (Bulandshahr, Uttar Pradesh - twin 220 MWe PHWRs), Rawatbhata (Rajasthan), Kakrapar (Gujarat), Tarapur (Maharashtra - India's oldest commercial nuclear plant 1969), Kaiga (Karnataka), Kudankulam (Tamil Nadu - 1,000 MWe Russian VVER reactors, highest capacity), and Kalpakkam (MAPS, Tamil Nadu).
+
+7. **Uranium Deposits & Mining in India:** Uranium Corporation of India Limited (UCIL) operates underground mines at Jaduguda, Bhatin, Narwapahar, and Turamdih in the Singhbhum thrust belt of Jharkhand; major stratabound uranium reserves discovered at Tummalapalle in YSR Kadapa district of Andhra Pradesh (hosted in phosphatic dolostone) and Domiasiat in Meghalaya.
+
+8. **Biogas** major constituents are **methane and carbon dioxide**. Butane or carbon monoxide as the major pair is wrong.
+
+9. **Strategic Petroleum Reserves (ISPRL) Capacity:** Underground unlined rock caverns constructed by Indian Strategic Petroleum Reserves Limited: Phase 1 created 5.33 million metric tonnes (MMT) storage capacity across Visakhapatnam (1.33 MMT), Mangalore (1.5 MMT), and Padur (2.5 MMT) providing ~9.5 days crude cover; Phase 2 approved at Chandikhol (Odisha, 4 MMT) and Padur (2.5 MMT).
+
+10. **Coal Bed Methane (CBM) Exploration in India:** Natural gas (predominantly methane) stored in adsorbed state within deep underground coal seams; extracted by dewatering the coal matrix to lower reservoir pressure; commercial CBM blocks operational in Raniganj (West Bengal), Jharia and Bokaro (Jharkhand), and Sohagpur (Madhya Pradesh).
+
+11. **National Green Hydrogen Mission Targets (2023):** Approved with an initial financial outlay of ₹19,744 crore; targets producing at least **5 million metric tonnes (MMT)** of green hydrogen per annum by 2030, associated with 125 GW renewable energy addition; includes the SIGHT (Strategic Interventions for Green Hydrogen Transition) scheme for domestic electrolyser manufacturing subsidies.
+
+12. **Hydrogen Color Spectrum & Production Pathways:** Green hydrogen (electrolysis of water powered by renewable electricity); Blue hydrogen (steam methane reforming of natural gas coupled with Carbon Capture & Storage - CCS); Grey hydrogen (steam reforming venting CO₂); Brown/Black hydrogen (gasification of coal); Pink/Purple hydrogen (nuclear-powered electrolysis); Turquoise hydrogen (pyrolysis yielding solid carbon).
+
+13. **PM KUSUM Tripartite Structural Architecture:** Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan: Component A (10,000 MW decentralized ground-mounted grid-connected solar plants on barren farmland); Component B (installation of 20 lakh standalone solar agriculture pumps); Component C (solarisation of 15 lakh grid-connected pumps including feeder-level solarisation).
+
+14. **PM Surya Ghar Muft Bijli Yojana (February 2024):** Central rooftop solar scheme with ₹75,000 crore outlay; provides up to **300 units of free electricity per month** to 1 crore rural and urban households; offers direct financial subsidy of ₹30,000 for 1 kW systems, ₹60,000 for 2 kW, and up to ₹78,000 for 3 kW or higher capacity rooftop installations.
+
+15. **Offshore Wind Energy Potential in India:** Ministry of New and Renewable Energy (MNRE) identified high offshore wind potential zones off the western coast (Gulf of Khambhat and coast of Gujarat) and southern coast (Gulf of Mannar, Tamil Nadu); target of 30 GW offshore wind installations by 2030 with dedicated seabed leasing and viability gap funding.
+
+16. **Geothermal Energy Fields in India:** Geological Survey of India mapped over 300 geothermal hot springs; prime exploration sites include Puga Valley and Chumathang in Ladakh (hottest geothermal field, pilot plant drilled by ONGC), Manikaran in Parbati Valley (Himachal Pradesh), Tatapani in Surguja (Chhattisgarh), Bakreswar (West Bengal), and Tuwa (Gujarat).
+
+17. Tidal ≠ wave ≠ OTEC, even though all are ocean-related.
+
+18. **Pumped Storage Hydro (PSP) Energy Storage:** Operates as a grid-scale 'water battery' to counter solar/wind intermittency; pumps water from a lower reservoir to an upper reservoir using surplus off-peak solar power, releasing it through hydro turbines during peak evening demand; India has ~4.7 GW operational PSP capacity with >50 GW under active development.
+
+19. **National Policy on Biofuels 2018 (2022 Amendment):** Advanced the national target of achieving **20% ethanol blending in petrol (E20)** from the year 2030 to **Ethanol Supply Year (ESY) 2025–26**; permitted expanded domestic feedstocks including sugarcane juice, sugar syrup, B-heavy molasses, damaged foodgrains (broken rice, maize), and surplus FCI rice.
+
+20. **Generations of Biofuels Classification:** 1G biofuels (derived from edible food crops like sugarcane, corn, rapeseed); 2G biofuels (produced from non-food lignocellulosic crop residues like rice straw, bagasse, bamboo; India's first commercial 2G ethanol refinery set up by IOCL at Panipat, Haryana); 3G biofuels (extracted from microalgae with high lipid content); 4G biofuels (genetically engineered solar-to-fuel organisms).
+
+21. **SATAT (Sustainable Alternative Towards Affordable Transportation):** Launched in October 2018 by Ministry of Petroleum & Natural Gas; promotes setting up 5,000 commercial Compressed Bio-Gas (CBG) plants utilizing agricultural residues, cattle dung, and municipal solid waste; CBG is compressed to 250 bar and retailed through OMC pumps under the brand name 'IndiGreen'.
+
+22. **City Gas Distribution (CGD) Expansion in India:** Regulated by Petroleum and Natural Gas Regulatory Board (PNGRB); expands clean infrastructure for Piped Natural Gas (PNG) to domestic kitchens and Compressed Natural Gas (CNG) for vehicles; 11th and 12th CGD bidding rounds expanded authorization to over 300 Geographical Areas (GAs) covering 98% of India's population.
+
+23. **Green Energy Corridor (GEC) Inter-State Transmission:** Dedicated high-voltage transmission infrastructure developed by POWERGRID and state transmission utilities to evacuate and transmit large-scale intermittent renewable power (solar and wind) from resource-rich states (Rajasthan, Gujarat, MP, Tamil Nadu) to central industrial load centers.
+
+24. Fuel cells: pure H₂ → electricity + **heat and water**; can power buildings **and** small devices; output is **DC** (not AC).
+
+25. **Carbon Border Adjustment Mechanism (CBAM) Export Impacts:** European Union regulation entering definitive financial phase in 2026; levies carbon equalization tariffs on carbon-intensive industrial imports (steel, aluminum, cement, fertilizers, hydrogen, electricity) based on embedded emissions, incentivizing Indian manufacturers to decarbonize industrial processes.
+
+26. **Energy Conservation (Amendment) Act 2022 Mandates:** Enacted statutory backing for the Indian Carbon Credit Trading Scheme (CCTS); empowers Central Government to specify minimum non-fossil energy consumption shares for designated industrial consumers; brought large commercial buildings with connected load &ge;100 kW under the Energy Conservation and Sustainable Building Code.
+
+27. Green hydrogen can be used in IC engines, blended with natural gas, and in fuel-cell vehicles — all three routes appear in stems.
+
+28. Ocean energy is the umbrella; tidal is one member of that set.
+
+29. **BEE Star Labeling Programme Standards:** Formulated by Bureau of Energy Efficiency under the Energy Conservation Act, 2001; rates electrical appliances from 1 to 5 stars based on energy efficiency performance; mandatory labeling applies to frost-free refrigerators, tubular fluorescent lamps, room air conditioners, distribution transformers, and storage water heaters.
+
+30. **Perform, Achieve and Trade (PAT) Scheme Architecture:** Flagship market-based regulatory mechanism under the National Mission for Enhanced Energy Efficiency (NMEEE); covers over 1,000 Designated Consumers (DCs) across 13 energy-intensive sectors (thermal power, cement, steel, fertilizers); DCs that exceed energy reduction targets are issued tradeable Energy Saving Certificates (ESCerts).
+
+31. Small hydro cutoff **≤25 MW** is the recurring MNRE number.
+
+32. **Proton-Exchange Membrane (PEM) Fuel Cell Vehicles:** Electrochemical devices that combine stored compressed hydrogen gas with atmospheric oxygen across a platinum catalyst membrane to generate direct current electricity, emitting only pure water vapor; offers high energy density and 5-minute refueling compared to chemical lithium-ion battery charging.
+
+33. **Lithium Exploration & Reserves in India:** Geological Survey of India (GSI) discovered inferred lithium resources (G4 stage) of **5.9 million tonnes** in the Salal-Haimana area of Reasi district, Jammu & Kashmir (2023), hosted in bauxite-bearing limestone; additional prospective deposits identified in Katghora (Korba district, Chhattisgarh).
+
+34. **Battery Energy Storage Systems (BESS) Viability Gap Funding:** Cabinet approved ₹9,400 crore Viability Gap Funding (VGF) scheme to develop 4,000 MWh of BESS projects by 2030–31; targets lowering levelized cost of battery storage to ₹5.50–6.60 per kWh to facilitate seamless renewable integration into the national electricity grid.
+
+35. **National Hydroelectric Power Infrastructure:** Large hydroelectric projects (>25 MW) were officially classified as renewable energy sources in 2019; premier Himalayan central PSUs include NHPC, SJVN, and THDC; major installations include Tehri Hydro Complex (2,400 MW in Uttarakhand, India's highest dam) and Nathpa Jhakri (1,500 MW run-of-the-river in Himachal Pradesh).
+
+36. **Renewable energy** comes from sources replenished continuously on a human timescale — sun, wind, flowing water, tides, biomass, geothermal heat.
+
+37. **Kirit Parikh Committee on Natural Gas Pricing (2022):** Recommended formula-based pricing for Administered Price Mechanism (APM) gas produced by ONGC/OIL linked to 10% of the Indian crude basket monthly price, with an established price floor of $4.0/MMBTU and a cap of $6.5/MMBTU to ensure affordable CNG/PNG supplies.
+
+38. **Shale Gas Prospective Basins in India:** Unconventional natural gas trapped in fine-grained sedimentary shale rock formations; extracted via horizontal drilling and high-pressure hydraulic fracturing (fracking); ONGC drilled India's first exploratory shale gas well at Jambusar in Cambay Basin (Gujarat); other prospective basins include Krishna-Godavari and Gondwana.
+
+39. **CNG vs LNG Physical Properties & Applications:** Compressed Natural Gas (CNG) is natural gas compressed to 200–250 bar stored as a high-pressure gas for urban light-duty transport; Liquefied Natural Gas (LNG) is natural gas cooled cryogenically to -162°C at atmospheric pressure, reducing volume by 600 times, ideal for long-haul intercity heavy trucking and coastal shipping.
+
+40. **Uranium/thorium:** nuclear fuel — low operational carbon, finite ore, radioactive waste — **not a fossil fuel**.
+
+41. **PV** converts sunlight directly to electricity; **CSP** uses mirrors to heat fluid for steam turbines.
+
+42. **National Solar Mission (2010)** under NAPCC — solar capacity scaled toward ~100 GW by early 2020s.
+
+43. **ISA (2015):** India–France treaty IGO, HQ **Gurugram**; OSOWOG linked to ISA.
+
+44. **PM-KUSUM (2019):** solar pumps and farmer solarisation.
+
+45. **Uttar Pradesh Bio-Energy & Solar Policy 2022:** UP Solar Energy Policy sets an ambitious target of 22,000 MW solar capacity (including 6,000 MW solar parks in Bundelkhand); UP Bio-energy Policy provides capital subsidies and stamp duty exemptions for setting up CBG, bio-coal briquette, and bio-diesel plants utilizing agricultural parali (paddy straw).
+
 
 ## 📊 Quick Reference Grid
 

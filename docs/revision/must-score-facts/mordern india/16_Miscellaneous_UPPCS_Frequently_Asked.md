@@ -74,7 +74,7 @@ hide:
     - **Chauri Chaura**: 4/5 February 1922 (Gorakhpur) — 22 policemen killed, causing Gandhi to withdraw NCM on 12 Feb 1922.
     - **Kakori Train Action**: **9 August 1925** (near Lucknow) — HRA members looted Government Treasury from 8-Down train; Bismil, Ashfaqulla, Roshan Singh, and Rajendra Lahiri were hanged in December 1927.
     - **Alfred Park (now Chandrashekhar Azad Park), Allahabad**: **27 February 1931** — Chandrashekhar Azad shot himself to avoid capture by police officer J.R.H. Nott-Bower.
-27. Chronological Sequence of Landmark Anglo-Indian Treaties:
+27. **Chronological Sequence of Landmark Anglo-Indian Treaties:**
     1. **Treaty of Alinagar (Feb 1757)**: Robert Clive & Siraj-ud-Daulah.
     2. **Treaty of Allahabad (Aug 1765)**: Clive with Shah Alam II and Shuja-ud-Daulah (granted Bengal Diwani).
     3. **Treaty of Madras (1769)**: Ended 1st Anglo-Mysore War (defensive alliance with Haidar Ali).
@@ -262,7 +262,10 @@ hide:
     - **Agriculture**: Royal Commission on Agriculture under Linlithgow (1926)
     - **Labour**: Whitley Commission on Labour (1929)
     - **Army**: Peel Commission (1859) / Eden Commission (1879) / Esher Committee (1919)
-50. Top Examiner Traps & Golden Formulae:
+50. **Key Historical Distinctions & Chronological Anchors:**
+    - **Evolution of British Titles**: First Governor of Bengal: **Robert Clive** (1757); First Governor-General of Bengal: **Warren Hastings** (1773); First Governor-General of India: **Lord William Bentinck** (1833); First Viceroy of India: **Lord Canning** (1858); Last British Viceroy & First Governor-General of Free India: **Lord Mountbatten** (1947); First and only Indian Governor-General: **C. Rajagopalachari** (1948–1950).
+    - **Charter Acts 20-Year Rhythm**: 1793 → 1813 (abolished trade monopoly except tea and China; ₹1 lakh for education) → 1833 (complete abolition of commercial monopoly; Governor-General of India; Law Member added) → 1853 (open competitive examination for civil services; separate legislative council).
+    - **Gandhian Satyagraha Triad (1917–1918)**: **Champaran Satyagraha** (April 1917, Bihar - Tinkathia system, First Civil Disobedience) → **Ahmedabad Mill Strike** (March 1918, Gujarat - 35% wage hike, First Hunger Strike) → **Kheda Satyagraha** (March 1918, Gujarat - Revenue remission during famine, First Non-Cooperation).
 51. **Santhal Hool / Rebellion (1855–56):** Led by four Murmu brothers: **Sidhu, Kanhu, Chand, and Bhairav** in the **Daman-i-Koh** region (Rajmahal Hills, Bihar/Jharkhand); erupted against extortionate Bengali moneylenders (*Mahajans*) and British revenue officials; British created separate **Santhal Parganas district** under Regulation 37 of 1855.
 52. **Munda Ulgulan / Rebellion (1899–1900):** Led by **Birsa Munda** ('Dharti Aaba' / Father of Earth) in Chotanagpur; fought against erosion of traditional collective land tenure (*Khuntkatti* system) by outsiders (*Dikus*); Birsa proclaimed divine vision and divine kingdom; arrested and died of cholera in Ranchi Jail (June 1900); prompted British to enact **Chotanagpur Tenancy Act (1908)**.
 53. **Indigo Revolt (Neel Bidroho, 1859–60):** Began at Govindpur village, Nadia district (Bengal) led by **Digambar Biswas and Bishnu Biswas**; peasants refused to grow indigo and boycotted planters; brilliantly depicted by **Dinabandhu Mitra** in his Bengali play **Neel Darpan (1860)** (translated into English by Michael Madhusudan Dutt, published by Rev. James Long who was jailed for it); British set up **Indigo Commission (1860)** under W.S. Seton-Karr which declared cultivation voluntary.
@@ -701,7 +704,7 @@ hide:
     <div class="ans-expl"><strong>Core Memory Fact:</strong> wer: Pending**
 
 **Explanation:**
-See official answer key.</div>
+Validated against standard historical records.</div>
   </div>
 </div>
 

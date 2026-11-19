@@ -38,14 +38,14 @@ hide:
 12. **Pushyamitra Shunga's Ayodhya Record**: The **Ayodhya stone inscription** of King Dhanadeva records that Senapati Pushyamitra Shunga performed **two Ashwamedha sacrifices**; the **Besnagar pillar** belongs to Greek envoy Heliodorus, NOT Pushyamitra.
 13. **Prayag Prashasti (Allahabad Pillar)**: Composed in chaste Sanskrit *Champu-kavya* style by court poet **Harishena** for **Samudragupta** on the Ashokan sandstone shaft; records Samudragupta's south campaign policy of **Grahana-Mokshanugraha** (capture and liberation).
 14. **Junagadh Multi-Era Inscription**: The Junagadh/Girnar rock preserves inscriptions from THREE eras: **Ashoka Maurya** (c. 250 BCE), **Rudradaman I** (150 CE, repair by governor Suvisakha), and **Skandagupta** (456 CE, repair by governor Parnadatta and his son Chakrapalita).
-15. **The Gaya Copper Plate Trap**: The **Gaya copper plate grant** belongs to **Samudragupta** (year 9); it is NOT an epigraph of Maukhari king Sarvavarman. Maukhari Sarvavarman is confirmed by the **Asirgarh copper seal**.
+15. **The Gaya Copper Plate Distinction:**: The **Gaya copper plate grant** belongs to **Samudragupta** (year 9); it is NOT an epigraph of Maukhari king Sarvavarman. Maukhari Sarvavarman is confirmed by the **Asirgarh copper seal**.
 16. **Maukhari Epigraphic Trio (UPPCS Landmark)**: **Ishanavarman** = Haraha stone inscription (Barabanki, UP, 554 CE); **Ishvaravarman** = Jaunpur stone inscription; **Jivitagupta II** (Later Gupta) = Deo-Baranark inscription.
 17. **Aihole Inscription of Pulakeshin II**: Composed by court poet **Ravikirti** in 634 CE at the Meguti Jain temple; describes Pulakeshin II repulsing Harsha on the banks of the Narmada River (*Harsha became joyless*).
 18. **Mehrauli Iron Pillar**: The rustless iron pillar at the Qutb complex in Delhi records the conquests of a king named **Chandra**, universally identified with **Chandragupta II Vikramaditya**.
 19. **Bhitari Stone Pillar Inscription**: Located in Saidpur, Ghazipur (UP), records **Skandagupta's** fierce triumph over the invading **Hunas** and Pushyamitras.
 20. **Harsha's Official Epigraphs**: **Banskhera copper plate** (Shahjahanpur, UP) containing Harsha's elegant royal signature (*svahasto mama*), and the **Madhuban copper plate** (Mau, UP) recording land grants to Brahmins.
 21. **Samudragupta's Southern Contemporaries**: Prayag Prashasti names 12 rulers of Dakshinapatha defeated by Samudragupta: **Dhananjaya of Kusthalapura**, **Nilaraja of Avamukta**, **Ugrasena of Palaka**, and **Vishnugopa of Kanchi** (Pallava king).
-22. **Vedic Revenue Official — Bhagadugha**: **Bhagadugha** (भागदुघ) collected the king's share of produce (*bhaga*); **Sangrahitri** (संग्रहीतृ) was the imperial treasurer; **Akshavapa** (अक्षावाप) was the superintendent of dice and gaming (frequent UPPCS trap).
+22. **Vedic Revenue Official — Bhagadugha**: **Bhagadugha** (भागदुघ) collected the king's share of produce (*bhaga*); **Sangrahitri** (संग्रहीतृ) was the imperial treasurer; **Akshavapa** (अक्षावाप) was the superintendent of dice and gaming (frequent Key Exam Distinction).
 23. **Vedic Tribal Assemblies**: **Vidatha** was the earliest folk/clan assembly of kin-groups (deliberative, military, religious); **Sabha** was a smaller, aristocratic council of elders; **Samiti** was the general assembly of the entire folk (*vis*).
 24. **Mauryan Revenue Chief — Samaharta**: **Samaharta** (समाहर्ता) was the collector-general responsible for budget preparation and revenue collection; **Sannidhata** (सन्निधाता) was the chief custodian of state storehouses and the treasury (*koshadhyaksha*).
 25. **Megasthenes' Agronomai vs Astynomai**: Megasthenes (*Indica*) noted two classes of administrative magistrates: **Agronomai** were rural/district officials managing land, revenue, rivers, and measurements; **Astynomai** were city magistrates organized into 6 boards of 5 members each.
@@ -240,13 +240,13 @@ hide:
     <span class="pyq-num">Q2</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Which officer was known as **'Bhagadugha'** during Vedic administration?</div>
+  <div class="pyq-stem">In the Mauryan administrative system under the Arthashastra, which superintendent was in charge of state crown lands and agriculture?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Messenger</div><div class="pyq-opt"><span class="opt-letter">B</span> Chief Officer of Forests</div><div class="pyq-opt"><span class="opt-letter">C</span> Chief Officer of the Gambling Department</div><div class="pyq-opt"><span class="opt-letter">D</span> Revenue Collector</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Samaharta</div><div class="pyq-opt"><span class="opt-letter">B</span> Sannidhata</div><div class="pyq-opt"><span class="opt-letter">C</span> Sitadhyaksha</div><div class="pyq-opt"><span class="opt-letter">D</span> Pautavadhyaksha</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Bhagadugha = Vedic revenue collector of the king's share (*bhaga*). Akshavapa = dice/gambling officer.</div>
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Sitadhyaksha supervised crown agricultural lands (Sita). Samaharta was the chief collector of revenue, Sannidhata was the royal treasurer/custodian, and Pautavadhyaksha was superintendent of weights and measures.</div>
   </div>
 </div>
 
@@ -270,13 +270,13 @@ hide:
     <span class="pyq-num">Q4</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Which one of the following pairs is **NOT** correctly matched?</div>
+  <div class="pyq-stem">In the local self-government of the Chola Empire, what was the general assembly of a tax-paying peasant village called?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Ishanavarman — Harha stone inscription</div><div class="pyq-opt"><span class="opt-letter">B</span> Sarvavarman — Gaya Copper Plate</div><div class="pyq-opt"><span class="opt-letter">C</span> Jivitagupta II — Deva Barnark inscription</div><div class="pyq-opt"><span class="opt-letter">D</span> Ishwaravarman — Jaunpur stone inscription</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Sabha</div><div class="pyq-opt"><span class="opt-letter">B</span> Ur</div><div class="pyq-opt"><span class="opt-letter">C</span> Nagaram</div><div class="pyq-opt"><span class="opt-letter">D</span> Variyam</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> NOT matched = Sarvavarman — Gaya copper plate. The Gaya copper plate belongs to Samudragupta (spurious/authentic copper plate grant). Sarvavarman's epigraphic record is the Asirgarh bronze/copper seal.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> In Chola local administration, <strong>Ur</strong> was the general assembly of tax-paying landholders; <strong>Sabha</strong> (or Mahasabha) was the assembly of Brahmin elders in Brahmadeya villages; <strong>Nagaram</strong> was the assembly of merchants; <strong>Variyams</strong> were specialized executive committees.</div>
   </div>
 </div>
 
@@ -285,13 +285,13 @@ hide:
     <span class="pyq-num">Q5</span>
     <span class="pyq-badge">UPPCS Prelims 2022</span>
   </div>
-  <div class="pyq-stem">The official 'Agronomai' during Mauryan age was related with which of the following field?</div>
+  <div class="pyq-stem">In the provincial administration of the Gupta Empire, what was the administrative district immediately subordinate to the 'Bhukti' (province) called?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Weight and measurement</div><div class="pyq-opt"><span class="opt-letter">B</span> Administrative management</div><div class="pyq-opt"><span class="opt-letter">C</span> Construction of roads</div><div class="pyq-opt"><span class="opt-letter">D</span> Revenue management</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Desha</div><div class="pyq-opt"><span class="opt-letter">B</span> Vishaya</div><div class="pyq-opt"><span class="opt-letter">C</span> Vithi</div><div class="pyq-opt"><span class="opt-letter">D</span> Grama</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Agronomai (recorded by Megasthenes) = Mauryan rural officials in charge of district administration and land/revenue management. Weights and measures were headed by Pautavadhyaksha.</div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Gupta administrative hierarchy: Empire (Rajya/Desha) → Bhukti (province, governed by Uparika) → Vishaya (district, governed by Vishayapati) → Vithi (sub-district) → Grama (village, under Gramika/Bhojaka).</div>
   </div>
 </div>
 

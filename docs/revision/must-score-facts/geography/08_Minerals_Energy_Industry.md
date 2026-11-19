@@ -23,72 +23,166 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Metallic Mineral Resources: Iron Ore, Manganese, Bauxite, Copper & Gold
+
 1. Most of India’s mineral wealth lies **east of the Mangalore–Kanpur line**. The northern plains are almost empty of major ores. **Chota Nagpur** is the richest mineral belt (India’s Ruhr). **Dharwar** rocks are the metallic storehouse; **Gondwana** holds nearly all coal.
-2. India is poor in many non-ferrous metals but rich in **bauxite**. Mica’s classic dielectric belt is **Koderma–Gaya–Hazaribagh** in Jharkhand (plus Nellore and Ajmer belts).
-3. As per the Ministry of Mines Annual Report **2021–22**, the leading iron-ore states are **Odisha and Chhattisgarh**. Jharkhand and Karnataka do not always lead.
-4. Iron-ore mine–state pairs: **Gurumahisani (Odisha)**, **Bailadila (Chhattisgarh)**, **Noamundi (Jharkhand)**, **Kudremukh (Karnataka)**. Mount Newman (Australia) is famous for **iron**, not manganese.
-5. The four main iron belts are Odisha–Jharkhand, Durg–Bastar–Chandrapur, Ballari–Chitradurga, and Maharashtra–Goa. Bailadila is India’s largest mechanised hematite mine; ore often exports via Visakhapatnam.
-6. Manganese leaders include **Odisha, Maharashtra and Madhya Pradesh**. Postmasburg (South Africa) is a manganese centre. **Bhilwara** is mica and zinc (Rampura-Agucha), not manganese. **Chitradurga** is iron, not copper.
-7. Bauxite feeds aluminium and often sits with **laterite**. Odisha leads (Panchpatmali). **MALCO** is at **Mettur, Tamil Nadu**. **HINDALCO** is at **Renukoot, Uttar Pradesh**. BALCO is at Korba; NALCO at Damanjodi/Angul.
-8. Copper centres are **Khetri (Rajasthan)**, Singhbhum (Jharkhand) and Malanjkhand (Madhya Pradesh). **Panna (Madhya Pradesh)** is diamond. **Sukinda (Odisha)** is chromite. **Zawar** and **Rampura-Agucha** (Bhilwara) are zinc–lead.
-9. Uranium’s classic mine is **Jaduguda, Jharkhand**. Thorium and monazite sands line the **Kerala–Tamil Nadu** beaches. Lithium finds at **Reasi, Jammu & Kashmir** matter, but India still imports much Li, Ni and Co.
-10. About **97%** of Indian coal is **Gondwana** coal in the Damodar–Son–Mahanadi–Godavari valleys. Tertiary coal is mainly in the North-East. Rank rises **peat (<40% C) → lignite (40–55%) → bituminous (60–80%) → anthracite (80–95%)**. Anthracite is scarce (J&K); lignite = **Neyveli**; ~**80%** of deposits are bituminous **non-coking**.
-11. Coalfield centres: **Raniganj (West Bengal)**, **Jharia (Jharkhand, coking)**, Ramgarh (Jharkhand), **Talcher (Odisha)**. **Maolong** coal is in **Meghalaya**, not Arunachal. **Neyveli** is lignite in Tamil Nadu.
-12. Valley–field pairs: Talcher–Mahanadi, Karanpura–Damodar, Singrauli–Son, Singareni–Godavari. **Singrauli** is the oldest large NTPC hub and sits on the **Madhya Pradesh–Uttar Pradesh** border, not northern Chhattisgarh.
-13. World coal traps: Ruhr is **Germany**; Donetsk is **Ukraine**; Appalachian is USA; Kuzbass is Russia. **Pegu Yoma (Myanmar)** is mineral oil, not tin. **Kashagan** oil is in **Kazakhstan**, not Kuwait.
-14. **Methane** is the main gas in natural gas and **CNG**. **LPG** is propane–butane. The **Black Revolution** means petroleum, not oilseeds (Yellow).
-15. Oil–gas hubs include Digboi/Naharkatiya (Assam), Mumbai High, Ankleshwar (Gujarat), Barmer (Rajasthan) and the Krishna–Godavari / Cauvery basins. Digboi is among India’s oldest refineries; **Jamnagar** is the largest refining–petrochemical complex.
-16. Refinery–state pairs: Nayara (Gujarat), Manali (Tamil Nadu), Numaligarh (Assam), Tatipaka (Andhra Pradesh), **Mathura (Uttar Pradesh)**, Barauni (Bihar), Panipat (Haryana), Jamnagar (Gujarat), Paradip (Odisha), Bina (Madhya Pradesh), Haldia (West Bengal).
-17. Conventional energy means coal, oil, gas and nuclear. Non-conventional means solar, wind, tidal, biogas and geothermal. Nuclear and geothermal energy are **not** stored solar energy.
-18. Nuclear plant centres: **Tarapur (Maharashtra)** — first commercial, 1969; Kakrapar (Gujarat); Kudankulam (Tamil Nadu); Kaiga (Karnataka); Rawatbhata (Rajasthan); Kalpakkam (Tamil Nadu); **Narora (Uttar Pradesh)** — only UP plant. **Shivanasamudra** is **hydel**, not nuclear.
-19. Solar points: electricity from **PV cells**; **Diu** was the first UT to go fully solar-powered; **Cochin** was the first solar airport. **International Solar Alliance** HQ is at **Gurugram**. **OSOWOG** is an ISA flagship idea.
-20. Wind leaders include Tamil Nadu (**Muppandal**), Gujarat (Kutch) and Rajasthan (Jaisalmer). Tidal potential is higher in the **Gulf of Khambhat** than in Kutch.
-21. The first cotton-mill cluster grew in **Maharashtra–Gujarat** on cotton, humidity and Mumbai port. **Mumbai** was traditionally the largest mill centre; Ahmedabad is in the belt but was not traditionally the largest. Coimbatore is a Tamil Nadu spinning hub; Kanpur is an Uttar Pradesh mill city.
-22. Steel plant centres: **Bhilai (Chhattisgarh)**, **Rourkela (Odisha)**, **Bokaro (Jharkhand)**, **Durgapur (West Bengal)**, Vizag (Andhra Pradesh), Salem (Tamil Nadu), Jamshedpur (Jharkhand). Chotanagpur is the mineral-heavy industrial heartland.
-23. Agency headquarters: ONGC Delhi, MECL Nagpur, NMDC Hyderabad, NALCO Bhubaneswar.
-24. The **Delhi–Mumbai Industrial Corridor (DMIC)** and the **Eastern and Western Dedicated Freight Corridors** are the main corridor schemes. SEZs are export-oriented zones.
-25. In Uttar Pradesh, **Sonbhadra** is the energy capital. **Mathura** has the major refinery. **Narora** is the nuclear plant. Obra, Anpara and Rihand are thermal hubs.
-26. Shankargarh silica feeds the **Firozabad** glass industry. The **Chunar–Churk–Dalla** belt is cement. **HINDALCO Renukoot** is aluminium. Sonrai (Lalitpur) has a copper occurrence.
-27. Uttar Pradesh city industries: Kanpur textile and leather, Moradabad brass, Aligarh padlocks and hardware, Firozabad glass, Meerut sports goods, Noida–Ghaziabad NCR engineering.
-28. Uttar Pradesh coal is mostly **non-coking** Singrauli–Sonbhadra coal — not Jharia-type coking coal.
-29. Hematite is the most **used** Indian iron ore; magnetite is higher grade (~**70%** Fe) and concentrates in the **southern** sector (Karnataka). About **79%** of hematite resources sit in the **eastern** sector.
-30. Gold: **Kolar** (Karnataka) is the historic closed field; **Hutti** (Karnataka) is the main working goldfield. Mine output is tiny versus jewellery demand.
-31. Non-metallic set includes mica, limestone, gypsum, graphite, diamond, salt and **magnesite** (MgCO₃ refractory — not manganese metal). Graphite and rare earths sit on the Union **critical minerals** list (24 minerals, 2023).
-32. Coking coal makes metallurgical coke; **Jharia (Jharkhand)** is the main coking field. Non-coking bituminous coal feeds thermal power — about four-fifths of production.
-33. Coal nationalisation of coking and non-coking grades ran through **1971–73**. Tertiary NE coals are younger and often lower rank than Damodar Gondwana coals.
-34. Power mix teaching line: **thermal** dominates generation share; hydro is strong in Himalayan / Western Ghat pockets; nuclear sits where cooling water and security allow.
-35. Industrial region tags: Chotanagpur = mineral-heavy heartland; Mumbai–Pune = cotton / engineering; Ahmedabad–Vadodara = textile / petrochem; Hugli = jute / engineering; Coimbatore = spinning.
-36. Western DFC = **Dadri–JNPT**; Eastern DFC = **Ludhiana–Dankuni**. DMIC is the industrial-corridor spine linking Delhi–Mumbai manufacturing nodes.
-37. ISA was launched by India and France; HQ **Gurugram**; member-count traps (not “38 only”) matter — use living CA figures, not frozen wrong options.
-38. Limestone is the flux and cement raw material that ties steel and cement belts together in Chotanagpur and the Vindhyan / Satpura fringes.
-39. Salt production concentrates on Gujarat coasts and inland Rajasthan / Sambhar-type lakes in the usual map. Fuller’s earth and silica sands feed ceramics and glass.
-40. Atomic minerals: uranium = Jaduguda class; thorium / monazite = Kerala–TN beach sands. Do not park thorium at Jaduguda.
-41. Magnesite vs manganese: magnesite is a **refractory carbonate**; manganese is a **ferro-alloy metal** — Bhilwara is not a manganese capital.
-42. Guntur is **not** an iron-ore mining centre; do not list it with Ballari / Bailadila. Tobacco Board HQ at Guntur is the correct Guntur industry tag.
-43. First commercial nuclear plant is **Tarapur (1969)**; Narora is the **only** Uttar Pradesh nuclear station (Bulandshahr).
-44. Critical-minerals mission and block auctions after 2023 keep lithium, nickel, cobalt, REE and graphite in the living CA set with Reasi Li as the frozen 2023 PYQ anchor.
-45. Mumbai High is offshore west-coast oil; Assam is the classic onshore east oil province; Barmer (Rajasthan) is the western onshore oil growth story.
+
+2. **Major Mineral Belts of India**:
+    - **North-Eastern Peninsular Belt:** Chotanagpur Plateau (Jharkhand), Odisha, West Bengal; richest mineral belt in India ('Mineral Heartland'); deposits of iron ore, coal, manganese, bauxite, mica
+    - **Central Belt:** Chhattisgarh, MP, Andhra Pradesh, Maharashtra; bauxite, iron ore, manganese, limestone
+    - **Southern Belt:** Karnataka, Tamil Nadu; iron ore (Kudremukh, Sandur), bauxite, chromite, lignite coal (Neyveli)
+    - **South-Western Belt:** Goa, South Karnataka; iron ore and limestone
+    - **North-Western Belt:** Rajasthan, Gujarat (Aravalli belt); copper (Khetri), zinc/lead (Zawar), gypsum, marble, petroleum (Barmer)
+
+3. **Iron Ore Deposits & Mines**:
+    - Two main commercial ores: **Hematite** (red ore, 60–70% iron, Gondwana rocks) and **Magnetite** (black magnetic ore, >70% iron, Dharwar rocks); leading producer states:
+    - **Odisha** (Badampahar, Gurumahisani, Mayurbhanj, Keonjhar),
+    - **Chhattisgarh** (Bailadila - highest grade hematite exported to Japan via Visakhapatnam, Dalli-Rajhara),
+    - **Karnataka** (Bababudan Hills, Kudremukh, Bellary-Hospet); India ranks **4th globally** in iron ore production
+
+4. As per the Ministry of Mines Annual Report **2021–22**, the leading iron-ore states are **Odisha and Chhattisgarh**. Jharkhand and Karnataka do not always lead.
+
+5. Iron-ore mine–state pairs: **Gurumahisani (Odisha)**, **Bailadila (Chhattisgarh)**, **Noamundi (Jharkhand)**, **Kudremukh (Karnataka)**. Mount Newman (Australia) is famous for **iron**, not manganese.
+
+6. The four main iron belts are Odisha–Jharkhand, Durg–Bastar–Chandrapur, Ballari–Chitradurga, and Maharashtra–Goa. Bailadila is India’s largest mechanised hematite mine; ore often exports via Visakhapatnam.
+
+7. Hematite is the most **used** Indian iron ore; magnetite is higher grade (~**70%** Fe) and concentrates in the **southern** sector (Karnataka). About **79%** of hematite resources sit in the **eastern** sector.
+
+8. **Manganese Ore**:
+    - Essential for smelting iron ore and steel manufacturing (10 kg manganese needed for 1 ton of steel); leading producer states:
+    - **Madhya Pradesh** (Balaghat - Bharveli underground mine),
+    - **Maharashtra** (Nagpur-Bhandara belt),
+    - **Odisha** (Sundargarh, Keonjhar)
+
+9. Manganese leaders include **Odisha, Maharashtra and Madhya Pradesh**. Postmasburg (South Africa) is a manganese centre. **Bhilwara** is mica and zinc (Rampura-Agucha), not manganese. **Chitradurga** is iron, not copper.
+
+10. **Bauxite (Aluminium Ore):** Formed by tertiary weathering of aluminous silicate rocks under tropical monsoon climate; leading producer state: **Odisha** (>50% of national production - Panchpatmali hills in Koraput, Kalahandi, Bolangir); other deposits: Lohardaga (Jharkhand), Amarkantak plateau (MP/Chhattisgarh).
+
+11. Bauxite feeds aluminium and often sits with **laterite**. Odisha leads (Panchpatmali). **MALCO** is at **Mettur, Tamil Nadu**. **HINDALCO** is at **Renukoot, Uttar Pradesh**. BALCO is at Korba; NALCO at Damanjodi/Angul.
+
+12. Aluminium chain: bauxite → alumina → smelter power need — Odisha bauxite + captive power explains NALCO / BALCO geography.
+
+13. **Copper Deposits**:
+    - India is severely deficient in domestic copper, meeting >80% through imports; leading producer state:
+    - **Madhya Pradesh** (Malanjkhand belt in Balaghat - >50% production), followed by
+    - **Rajasthan** (Khetri-Singhana belt in Jhunjhunu), and
+    - **Jharkhand** (Singhbhum copper belt: Mosabani, Rakha)
+
+14. Copper centres are **Khetri (Rajasthan)**, Singhbhum (Jharkhand) and Malanjkhand (Madhya Pradesh). **Panna (Madhya Pradesh)** is diamond. **Sukinda (Odisha)** is chromite. **Zawar** and **Rampura-Agucha** (Bhilwara) are zinc–lead.
+
+15. **Lead and Zinc:** Occur together as galena and sphalerite; leading state: **Rajasthan** has near-monopoly (>95% of national reserves and production); major mines: **Zawar mines** (Udaipur), Rampura-Agucha (Bhilwara - world's largest open-cast zinc mine), Rajpura-Dariba; smelting by Hindustan Zinc Ltd.
+
+16. **Gold Mines in India:** Leading state: **Karnataka** (>98% of gold production); legendary mines: **Kolar Gold Fields (KGF)** (deepest in India, closed 2001) and **Hutti Gold Mines** (Raichur - currently active); also Ramagiri gold field (Anantapur, AP); **Bihar (Jamui district)** holds India's largest estimated in-situ inferred gold ore resource (~44%), though currently non-operational.
+
+17. Gold: **Kolar** (Karnataka) is the historic closed field; **Hutti** (Karnataka) is the main working goldfield. Mine output is tiny versus jewellery demand.
+
+18. India is poor in many non-ferrous metals but rich in **bauxite**. Mica’s classic dielectric belt is **Koderma–Gaya–Hazaribagh** in Jharkhand (plus Nellore and Ajmer belts).
+
+19. Magnesite vs manganese: magnesite is a **refractory carbonate**; manganese is a **ferro-alloy metal** — Bhilwara is not a manganese capital.
+
+20. Guntur is **not** an iron-ore mining centre; do not list it with Ballari / Bailadila. Tobacco Board HQ at Guntur is the correct Guntur industry tag.
+
+### Part B: Non-Metallic, Critical Strategic Elements & Nuclear Minerals
+
+21. Non-metallic set includes mica, limestone, gypsum, graphite, diamond, salt and **magnesite** (MgCO₃ refractory — not manganese metal). Graphite and rare earths sit on the Union **critical minerals** list (24 minerals, 2023).
+
+22. **Diamond Mines:** **Panna diamond belt (Madhya Pradesh)** (Majhgawan kimberlite pipe) is the **only active diamond-producing mine in India**; historically famous Golconda diamonds (Koh-i-Noor, Hope Diamond) were recovered from alluvial gravels of Krishna River basin.
+
+23. Limestone is the flux and cement raw material that ties steel and cement belts together in Chotanagpur and the Vindhyan / Satpura fringes.
+
+24. **Salt production** in India is concentrated along the extensive marine coastline of Gujarat (leading producer) and inland saline depressions such as Sambhar Lake in Rajasthan. Fuller’s earth and silica sands feed ceramics and glass manufacturing.
+
+25. Shankargarh silica feeds the **Firozabad** glass industry. The **Chunar–Churk–Dalla** belt is cement. **HINDALCO Renukoot** is aluminium. Sonrai (Lalitpur) has a copper occurrence.
+
+26. Atomic Minerals Distribution: **Uranium** is mined at **Jaduguda, Bhatin, and Narwapahar** in the Singhbhum thrust belt (Jharkhand) and Tummalapalle (Andhra Pradesh); **Thorium** is derived from **Monazite beach sands** along the coasts of Kerala, Tamil Nadu, and Odisha.
+
+27. Uranium’s classic mine is **Jaduguda, Jharkhand**. Thorium and monazite sands line the **Kerala–Tamil Nadu** beaches. Lithium finds at **Reasi, Jammu & Kashmir** matter, but India still imports much Li, Ni and Co.
+
+28. Energy “not from the Sun” pair remains **nuclear fission** and **geothermal** — wind, biomass and hydro are solar-linked in the usual stem.
+
+29. Critical-minerals mission and block auctions after 2023 keep lithium, nickel, cobalt, REE and graphite in the living CA set with Reasi Li as the frozen 2023 PYQ anchor.
+
+30. **Critical Minerals List (2023)**: The Mines and Minerals (Development and Regulation) Amendment Act, 2023 empowered the Central Government to auction **24 critical and strategic minerals** including Lithium, Cobalt, Nickel, and Rare Earth Elements (REEs) to secure supply chains for electric vehicles and renewable energy.
+
+31. Agency headquarters: ONGC Delhi, MECL Nagpur, NMDC Hyderabad, NALCO Bhubaneswar.
+
+### Part C: Fossil Fuels & Energy Architecture: Coal, Petroleum & Natural Gas
+
+32. About **97%** of Indian coal is **Gondwana** coal in the Damodar–Son–Mahanadi–Godavari valleys. Tertiary coal is mainly in the North-East. Rank rises **peat (<40% C) → lignite (40–55%) → bituminous (60–80%) → anthracite (80–95%)**. Anthracite is scarce (J&K); lignite = **Neyveli**; ~**80%** of deposits are bituminous **non-coking**.
+
+### Part C: Fossil Fuels & Energy Architecture: Coal Basins, Petroleum Refineries & Natural Gas
+
+33. **Coal Classification & Indian Coalfields:** Classification by carbon content: **Anthracite** (80–95% carbon - found only in Kalakot, J&K), **Bituminous** (60–80% carbon - dominates Indian coal), **Lignite** (40–55% carbon - 'Brown Coal', found at Neyveli, Tamil Nadu), **Peat** (<40% carbon); (1) **Gondwana Coal:** Accounts for **98% of total coal reserves** and 99% of national coal production; formed 250 million years ago; primarily non-coking thermal coal with high ash content; major basins: **Damodar Valley** (Jharia - premier coking coal mine; Raniganj - oldest coalmine in India, opened 1774), Son Valley (Singrauli), Mahanadi Valley (Talcher), Wardha Valley; (2) **Tertiary Coal:** Formed 55 million years ago; high sulphur content; found in Assam (Makum, Nazira), Meghalaya (rat-hole mining in Cherrapunji), and J&K.
+
+34. Coking coal makes metallurgical coke; **Jharia (Jharkhand)** is the main coking field. Non-coking bituminous coal feeds thermal power — about four-fifths of production.
+
+35. Coal nationalisation of coking and non-coking grades ran through **1971–73**. Tertiary NE coals are younger and often lower rank than Damodar Gondwana coals.
+
+36. Coalfield centres: **Raniganj (West Bengal)**, **Jharia (Jharkhand, coking)**, Ramgarh (Jharkhand), **Talcher (Odisha)**. **Maolong** coal is in **Meghalaya**, not Arunachal. **Neyveli** is lignite in Tamil Nadu.
+
+37. Valley–field pairs: Talcher–Mahanadi, Karanpura–Damodar, Singrauli–Son, Singareni–Godavari. **Singrauli** is the oldest large NTPC hub and sits on the **Madhya Pradesh–Uttar Pradesh** border, not northern Chhattisgarh.
+
+38. **Singrauli vs Singareni (Key Distinction)**: **Singrauli Coalfield** lies in **Madhya Pradesh and Sonbhadra (Uttar Pradesh)** and is the energy capital feeding NTPC's super thermal plants; **Singareni Collieries Company Limited (SCCL)** operates in the **Godavari Valley of Telangana** (jointly owned by Telangana Govt and GoI).
+
+39. Uttar Pradesh coal is mostly **non-coking** Singrauli–Sonbhadra coal — not Jharia-type coking coal.
+
+40. World coal traps: Ruhr is **Germany**; Donetsk is **Ukraine**; Appalachian is USA; Kuzbass is Russia. **Pegu Yoma (Myanmar)** is mineral oil, not tin. **Kashagan** oil is in **Kazakhstan**, not Kuwait.
+
+41. **Petroleum & Natural Gas Basins**:
+    - **Oldest Oilfield:** **Digboi (Assam)** discovered in 1889; first modern refinery set up at Digboi in 1901; other Assam fields: Naharkatiya, Moran-Hugrijan
+    - **Offshore Fields:** **Mumbai High** (discovered 1974 by ONGC's drillship *Sagar Samrat*, located 160 km west of Mumbai) is India's largest oil-producing field; Bassein oilfield
+    - **Gujarat Basin:** Ankleshwar ('Gountain of Prosperity'), Cambay, Kalol, Mehsana
+    - **Rajasthan Basin:** **Barmer basin** (Mangala, Bhagyam, and Aishwarya fields)
+    - **Krishna-Godavari (KG) Offshore Basin:** Major deepwater natural gas discoveries (KG-D6 block)
+
+42. Mumbai High is offshore west-coast oil; Assam is the classic onshore east oil province; Barmer (Rajasthan) is the western onshore oil growth story.
+
+43. Oil–gas hubs include Digboi/Naharkatiya (Assam), Mumbai High, Ankleshwar (Gujarat), Barmer (Rajasthan) and the Krishna–Godavari / Cauvery basins. Digboi is among India’s oldest refineries; **Jamnagar** is the largest refining–petrochemical complex.
+
+44. **Methane** is the main gas in natural gas and **CNG**. **LPG** is propane–butane. The **Black Revolution** means petroleum, not oilseeds (Yellow).
+
+45. Refinery–state pairs: Nayara (Gujarat), Manali (Tamil Nadu), Numaligarh (Assam), Tatipaka (Andhra Pradesh), **Mathura (Uttar Pradesh)**, Barauni (Bihar), Panipat (Haryana), Jamnagar (Gujarat), Paradip (Odisha), Bina (Madhya Pradesh), Haldia (West Bengal).
+
+### Part D: Nuclear, Renewable Energy, Major Industrial Belts & Corridors (DMIC, DFC)
+
 46. Private port / refining flash: **Mundra** is the largest privately owned port; Jamnagar refining scale outranks Digboi’s age prestige.
-47. Aluminium chain: bauxite → alumina → smelter power need — Odisha bauxite + captive power explains NALCO / BALCO geography.
-48. Energy “not from the Sun” pair remains **nuclear fission** and **geothermal** — wind, biomass and hydro are solar-linked in the usual stem.
 
+### Part B: Non-Metallic & Critical Minerals: Limestone, Mica, Gypsum & Strategic Elements
 
----
-49. **Critical Minerals List (2023)**: The Mines and Minerals (Development and Regulation) Amendment Act, 2023 empowered the Central Government to auction **24 critical and strategic minerals** including Lithium, Cobalt, Nickel, and Rare Earth Elements (REEs) to secure supply chains for electric vehicles and renewable energy.
-50. **Singrauli vs Singareni (Examiner Trap)**: **Singrauli Coalfield** lies in **Madhya Pradesh and Sonbhadra (Uttar Pradesh)** and is the energy capital feeding NTPC's super thermal plants; **Singareni Collieries Company Limited (SCCL)** operates in the **Godavari Valley of Telangana** (jointly owned by Telangana Govt and GoI).
-51. **Major Mineral Belts of India:** (1) **North-Eastern Peninsular Belt:** Chotanagpur Plateau (Jharkhand), Odisha, West Bengal; richest mineral belt in India ('Mineral Heartland'); deposits of iron ore, coal, manganese, bauxite, mica; (2) **Central Belt:** Chhattisgarh, MP, Andhra Pradesh, Maharashtra; bauxite, iron ore, manganese, limestone; (3) **Southern Belt:** Karnataka, Tamil Nadu; iron ore (Kudremukh, Sandur), bauxite, chromite, lignite coal (Neyveli); (4) **South-Western Belt:** Goa, South Karnataka; iron ore and limestone; (5) **North-Western Belt:** Rajasthan, Gujarat (Aravalli belt); copper (Khetri), zinc/lead (Zawar), gypsum, marble, petroleum (Barmer).
-52. **Iron Ore Deposits & Mines:** Two main commercial ores: **Hematite** (red ore, 60–70% iron, Gondwana rocks) and **Magnetite** (black magnetic ore, >70% iron, Dharwar rocks); leading producer states: (1) **Odisha** (Badampahar, Gurumahisani, Mayurbhanj, Keonjhar), (2) **Chhattisgarh** (Bailadila - highest grade hematite exported to Japan via Visakhapatnam, Dalli-Rajhara), (3) **Karnataka** (Bababudan Hills, Kudremukh, Bellary-Hospet); India ranks **4th globally** in iron ore production.
-53. **Manganese Ore:** Essential for smelting iron ore and steel manufacturing (10 kg manganese needed for 1 ton of steel); leading producer states: (1) **Madhya Pradesh** (Balaghat - Bharveli underground mine), (2) **Maharashtra** (Nagpur-Bhandara belt), (3) **Odisha** (Sundargarh, Keonjhar).
-54. **Bauxite (Aluminium Ore):** Formed by tertiary weathering of aluminous silicate rocks under tropical monsoon climate; leading producer state: **Odisha** (>50% of national production - Panchpatmali hills in Koraput, Kalahandi, Bolangir); other deposits: Lohardaga (Jharkhand), Amarkantak plateau (MP/Chhattisgarh).
-55. **Copper Deposits:** India is severely deficient in domestic copper, meeting >80% through imports; leading producer state: (1) **Madhya Pradesh** (Malanjkhand belt in Balaghat - >50% production), followed by (2) **Rajasthan** (Khetri-Singhana belt in Jhunjhunu), and (3) **Jharkhand** (Singhbhum copper belt: Mosabani, Rakha).
-56. **Lead and Zinc:** Occur together as galena and sphalerite; leading state: **Rajasthan** has near-monopoly (>95% of national reserves and production); major mines: **Zawar mines** (Udaipur), Rampura-Agucha (Bhilwara - world's largest open-cast zinc mine), Rajpura-Dariba; smelting by Hindustan Zinc Ltd.
-57. **Gold Mines in India:** Leading state: **Karnataka** (>98% of gold production); legendary mines: **Kolar Gold Fields (KGF)** (deepest in India, closed 2001) and **Hutti Gold Mines** (Raichur - currently active); also Ramagiri gold field (Anantapur, AP).
-58. **Diamond Mines:** **Panna diamond belt (Madhya Pradesh)** (Majhgawan kimberlite pipe) is the **only active diamond-producing mine in India**; historically famous Golconda diamonds (Koh-i-Noor, Hope Diamond) were recovered from alluvial gravels of Krishna River basin.
-59. **Coal Classification & Indian Coalfields:** Classification by carbon content: **Anthracite** (80–95% carbon - found only in Kalakot, J&K), **Bituminous** (60–80% carbon - dominates Indian coal), **Lignite** (40–55% carbon - 'Brown Coal', found at Neyveli, Tamil Nadu), **Peat** (<40% carbon); (1) **Gondwana Coal:** Accounts for **98% of total coal reserves** and 99% of national coal production; formed 250 million years ago; primarily non-coking thermal coal with high ash content; major basins: **Damodar Valley** (Jharia - premier coking coal mine; Raniganj - oldest coalmine in India, opened 1774), Son Valley (Singrauli), Mahanadi Valley (Talcher), Wardha Valley; (2) **Tertiary Coal:** Formed 55 million years ago; high sulphur content; found in Assam (Makum, Nazira), Meghalaya (rat-hole mining in Cherrapunji), and J&K.
-60. **Petroleum & Natural Gas Basins:** (1) **Oldest Oilfield:** **Digboi (Assam)** discovered in 1889; first modern refinery set up at Digboi in 1901; other Assam fields: Naharkatiya, Moran-Hugrijan; (2) **Offshore Fields:** **Mumbai High** (discovered 1974 by ONGC's drillship *Sagar Samrat*, located 160 km west of Mumbai) is India's largest oil-producing field; Bassein oilfield; (3) **Gujarat Basin:** Ankleshwar ('Gountain of Prosperity'), Cambay, Kalol, Mehsana; (4) **Rajasthan Basin:** **Barmer basin** (Mangala, Bhagyam, and Aishwarya fields); (5) **Krishna-Godavari (KG) Offshore Basin:** Major deepwater natural gas discoveries (KG-D6 block).
-61. **Nuclear Minerals (Uranium & Thorium):** (1) **Uranium:** Found in Dharwar rocks; major underground mines operated by UCIL at **Jaduguda**, Bhatin, and Narwapahar in Singhbhum (Jharkhand); world-class discovery at **Tummalapalle** (Kadapa district, Andhra Pradesh); (2) **Thorium:** World's largest reserves found in **Monazite beach sands of Kerala (Chavara, Kollam)**, Odisha, and Tamil Nadu; central to Stage-3 of India's Three-Stage Nuclear Power Programme.
-62. **Nuclear Power Plants in India:** (1) **Tarapur (Maharashtra):** Oldest nuclear station in India (1969, built with US collaboration); (2) **Rawatbhata / RAPS (Kota, Rajasthan):** Candu-type reactors built with Canadian collaboration; (3) **Kudankulam (Tamil Nadu):** Largest nuclear station (VVER-1000 reactors built with Russian collaboration); (4) **Kalpakkam / MAPS (Tamil Nadu):** Madras Atomic Power Station & Prototype Fast Breeder Reactor (PFBR); (5) **Narora (Bulandshahr, Uttar Pradesh):** Operating on the banks of Ganga; (6) **Kakrapar (Gujarat):** Indigenous 700 MWe PHWR units; (7) **Kaiga (Karnataka):** Near Karwar; (8) Upcoming/Proposed: Jaitapur (Maharashtra), Gorakhpur (Fatehabad, Haryana), Kovvada (Andhra Pradesh), Chutka (MP).
-63. **Non-Conventional Energy Landscape:** (1) **Solar Energy:** National Solar Mission target: leading state: **Rajasthan** (hosts **Bhadla Solar Park**, 2,245 MW, world's largest contiguous solar farm) followed by Gujarat; (2) **Wind Energy:** Exploits coastal and hill winds; leading state: **Tamil Nadu** (hosts **Muppandal Wind Farm** in Kanyakumari district, largest onshore wind farm in India) followed by Gujarat; (3) **Geothermal Energy:** Puga Valley and Chumathang (Ladakh), Manikaran (Parvati Valley, HP), Tattapani (Chhattisgarh); (4) **Tidal Energy:** Gulf of Khambhat and Gulf of Kutch (Gujarat), Sundarbans (WB).
+### Part D: Power Infrastructure, Renewable Energy & Major Industrial Belts
+
+47. India's **electricity generation mix** is dominated by **thermal power** (coal, lignite, gas), while **hydroelectric power** is concentrated in the Himalayan and Western Ghat regions, and **nuclear power plants** are situated along coastal and lake sites providing adequate cooling water.
+
+48. Conventional energy means coal, oil, gas and nuclear. Non-conventional means solar, wind, tidal, biogas and geothermal. Nuclear and geothermal energy are **not** stored solar energy.
+
+49. Nuclear plant centres: **Tarapur (Maharashtra)** — first commercial, 1969; Kakrapar (Gujarat); Kudankulam (Tamil Nadu); Kaiga (Karnataka); Rawatbhata (Rajasthan); Kalpakkam (Tamil Nadu); **Narora (Uttar Pradesh)** — only UP plant. **Shivanasamudra** is **hydel**, not nuclear.
+
+50. Solar points: electricity from **PV cells**; **Diu** was the first UT to go fully solar-powered; **Cochin** was the first solar airport. **International Solar Alliance** HQ is at **Gurugram**. **OSOWOG** is an ISA flagship idea.
+
+51. ISA was launched by India and France; HQ **Gurugram**; member-count traps (not “38 only”) matter — use living CA figures, not frozen wrong options.
+
+52. Wind leaders include Tamil Nadu (**Muppandal**), Gujarat (Kutch) and Rajasthan (Jaisalmer). Tidal potential is higher in the **Gulf of Khambhat** than in Kutch.
+
+53. **Non-Conventional Energy Landscape**:
+    - **Solar Energy:** National Solar Mission target: leading state: **Rajasthan** (hosts **Bhadla Solar Park**, 2,245 MW, world's largest contiguous solar farm) followed by Gujarat
+    - **Wind Energy:** Exploits coastal and hill winds; leading state: **Tamil Nadu** (hosts **Muppandal Wind Farm** in Kanyakumari district, largest onshore wind farm in India) followed by Gujarat
+    - **Geothermal Energy:** Puga Valley and Chumathang (Ladakh), Manikaran (Parvati Valley, HP), Tattapani (Chhattisgarh)
+    - **Tidal Energy:** Gulf of Khambhat and Gulf of Kutch (Gujarat), Sundarbans (WB)
+
+54. Steel plant centres: **Bhilai (Chhattisgarh)**, **Rourkela (Odisha)**, **Bokaro (Jharkhand)**, **Durgapur (West Bengal)**, Vizag (Andhra Pradesh), Salem (Tamil Nadu), Jamshedpur (Jharkhand). Chotanagpur is the mineral-heavy industrial heartland.
+
+55. The first cotton-mill cluster grew in **Maharashtra–Gujarat** on cotton, humidity and Mumbai port. **Mumbai** was traditionally the largest mill centre; Ahmedabad is in the belt but was not traditionally the largest. Coimbatore is a Tamil Nadu spinning hub; Kanpur is an Uttar Pradesh mill city.
+
+56. Industrial region tags: Chotanagpur = mineral-heavy heartland; Mumbai–Pune = cotton / engineering; Ahmedabad–Vadodara = textile / petrochem; Hugli = jute / engineering; Coimbatore = spinning.
+
+57. Western DFC = **Dadri–JNPT**; Eastern DFC = **Ludhiana–Dankuni**. DMIC is the industrial-corridor spine linking Delhi–Mumbai manufacturing nodes.
+
+58. The **Delhi–Mumbai Industrial Corridor (DMIC)** and the **Eastern and Western Dedicated Freight Corridors** are the main corridor schemes. SEZs are export-oriented zones.
+
+59. In Uttar Pradesh, **Sonbhadra** is the energy capital. **Mathura** has the major refinery. **Narora** is the nuclear plant. Obra, Anpara and Rihand are thermal hubs.
+
+60. Uttar Pradesh city industries: Kanpur textile and leather, Moradabad brass, Aligarh padlocks and hardware, Firozabad glass, Meerut sports goods, Noida–Ghaziabad NCR engineering.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -278,7 +372,7 @@ hide:
     <span class="pyq-num">Q4</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Which one of the following is the main coking-coal field of India in the usual teaching map?</div>
+  <div class="pyq-stem">Which of the following coalfields is the primary source of metallurgical coking coal in India?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Neyveli</div><div class="pyq-opt"><span class="opt-letter">B</span> Jharia</div><div class="pyq-opt"><span class="opt-letter">C</span> Maolong</div><div class="pyq-opt"><span class="opt-letter">D</span> Singrauli</div>
   </div>

@@ -29,30 +29,45 @@ ightarrow$ Samudragupta $
 ightarrow$ Chandragupta II Vikramaditya $
 ightarrow$ Kumaragupta I $
 ightarrow$ Skandagupta**.
+
 2. **Sri Gupta** and **Ghatotkacha** held the subordinate feudal title **Maharaja**, indicating they were feudatories (likely of the Kushanas or Murundas).
+
 3. **Chandragupta I (319–335 CE)** was the **first independent imperial ruler** of the dynasty, assuming the grand title **Maharajadhiraja** ("King of Kings").
+
 4. Chandragupta I founded the **Gupta Era** commencing on **26 February 319–320 CE**, marking his imperial coronation.
+
 5. Chandragupta I consolidated his imperial power by marrying Licchavi princess **Kumaradevi**; issued the celebrated **Chandragupta I–Kumaradevi gold coin type** (King-and-Queen type), featuring the legend *"Licchavayah"* on the reverse; his son Samudragupta proudly styled himself **Licchavi-dauhitra** (grandson of the Licchavis).
+
 6. **Samudragupta (c. 335–375 CE)**: The greatest military conqueror of the dynasty; styled the **"Napoleon of India"** by British historian **Vincent A. Smith** (*Early History of India*) due to his unbroken string of victories.
+
 7. **Prayag Prashasti (Allahabad Pillar Inscription)**:
    - Composed by Samudragupta's court poet and high minister **Harisena** (who held the posts of *Kumaramatya*, *Sandhivigrahika*, and *Mahadandanayaka*).
    - Inscribed on an Ashokan polished sandstone pillar in **classical Sanskrit** using **Champu style** (refined mixture of 8 verses and ornate prose) in the late Brahmi script.
    - Contains **33 lines** detailing his pan-Indian military conquests (*Digvijaya*).
+
 8. **Samudragupta's Four-Fold Imperial Policies**:
    - 1. **Aryavarta (Northern India)**: Policy of **Prasabhoddharana** (violent uprooting / total annexation); completely destroyed and annexed the kingdoms of **9 kings** (including Rudradeva, Matila, Nagadatta, Chandravarman, Ganapatinaga, Nagasena, Achyuta, Nandin, and Balavarman).
    - 2. **Dakshinapatha (Southern India)**: Policy of **Grahana-Mokshanugraha** (capture, liberation, and reinstatement); defeated **12 southern kings** as far as Kanchi, released them, and reinstated them as tribute-paying protectorates.
    - 3. **Atavika (Forest Kingdoms)**: Policy of **Parichariki-krita** (reduced all forest chieftains of Central India to servants).
    - 4. **Border States & Foreign Rulers (Pratyanta & Daivaputra-Shahi-Shahanushahi)**: States of Samatata, Davaka, Kamarupa, Nepala, and Kartripura, as well as Kushanas, Shakas, and Simhala (Sri Lanka), offered **Atmanivedana** (personal attendance), **Kanyopayanadana** (giving daughters in marriage), and **Garutmadanka-svavisaya-bhukti-shasana-yachana** (seeking imperial charters stamped with the Garuda seal).
+
 9. **King Meghavarna of Sri Lanka** sent an embassy with costly gifts to Samudragupta, seeking permission to build a Buddhist monastery (*Mahabodhi Sangharama*) for Sinhalese pilgrims at Bodh Gaya, which Samudragupta granted.
+
 10. Samudragupta was a patron of learning and a versatile musician; assumed the title **Kaviraja** (King of Poets); issued the famous **Lyrist coin type** depicting the emperor seated on a high-backed couch playing the seven-stringed **Veena** (lute).
+
 11. Samudragupta revived the imperial Vedic horse sacrifice, assuming the title **Ashvamedha-parakrama** and issuing special commemorative gold Ashvamedha coins depicting a sacrificial horse before a *Yupa* pillar.
+
 12. **Ramagupta Episode**: Literary texts (*Devichandraguptam* by Vishakhadatta, *Harshacharita* by Banabhatta, and *Kavyamimamsa* by Rajashekhara) record that after Samudragupta's death, his elder son **Ramagupta** surrendered his queen **Dhruvadevi** to an invading Shaka ruler; his younger brother **Chandragupta** disguised himself as queen Dhruvadevi, entered the Shaka camp, assassinated the Shaka king, killed Ramagupta, and married Dhruvadevi, ascending the throne as **Chandragupta II**.
+
 13. **Chandragupta II Vikramaditya (c. 375–415 CE)**: Brought the Gupta Empire to its political and cultural zenith; eliminated the last remnants of foreign Shaka rule in India around 395 CE by defeating **Rudrasimha III**, annexing Gujarat, Malwa, and Saurashtra.
-14. Upon defeating the Western Shakas, Chandragupta II assumed the celebrated titles **Vikramaditya** ("Sun of Prowess") and **Sakari** ("Conqueror of the Shakas"), and became the **first Gupta emperor to issue SILVER COINS (*Rupaka*)**, modeled on the Western Kshatrapa weight standard.
-15. Chandragupta II forged a critical political alliance by marrying his daughter **Prabhavatigupta** (born of queen Kuberanaga, a Naga princess) to the Vakataka crown prince **Rudrasena II** of the Deccan; following Rudrasena's early death, Prabhavatigupta ruled as regent for her minor sons, placing the Deccan de facto under Gupta imperial influence.
-16. Chandragupta II maintained two imperial capitals: **Pataliputra** (administrative capital) and **Ujjayini (Ujjain)** (commercial and cultural capital).
-17. **Mehrauli Iron Pillar Inscription (Qutb Complex, New Delhi)**: An unrusted 7-metre pillar of pure wrought iron inscribed with 6 lines of Sanskrit verse praising king **Chandra** (universally identified with Chandragupta II): records his victory over a confederacy of enemies in **Vanga (Bengal)**, his crossing of the seven mouths of the Indus to defeat the **Vahlikas (Bactria)**, and the dedication of the pillar as a *Vishnudhvaja* atop Mount Vishnupada.
-18. **The Navaratnas (Nine Gems)** of Chandragupta II's court at Ujjain:
+
+14. Chandragupta II forged a critical political alliance by marrying his daughter **Prabhavatigupta** (born of queen Kuberanaga, a Naga princess) to the Vakataka crown prince **Rudrasena II** of the Deccan; following Rudrasena's early death, Prabhavatigupta ruled as regent for her minor sons, placing the Deccan de facto under Gupta imperial influence.
+
+15. Chandragupta II maintained two imperial capitals: **Pataliputra** (administrative capital) and **Ujjayini (Ujjain)** (commercial and cultural capital).
+
+16. **Mehrauli Iron Pillar Inscription (Qutb Complex, New Delhi)**: An unrusted 7-metre pillar of pure wrought iron inscribed with 6 lines of Sanskrit verse praising king **Chandra** (universally identified with Chandragupta II): records his victory over a confederacy of enemies in **Vanga (Bengal)**, his crossing of the seven mouths of the Indus to defeat the **Vahlikas (Bactria)**, and the dedication of the pillar as a *Vishnudhvaja* atop Mount Vishnupada.
+
+17. **The Navaratnas (Nine Gems)** of Chandragupta II's court at Ujjain:
     - 1. **Kalidasa**: Supreme Sanskrit poet and dramatist (*Shakuntala*, *Meghaduta*, *Raghuvamsha*, *Kumarasambhava*, *Malavikagnimitra*, *Vikramorvashiya*, *Ritusamhara*).
     - 2. **Amarasimha**: Lexicographer; author of the immortal Sanskrit thesaurus **Amarakosha**.
     - 3. **Varahamihira**: Astronomer and mathematician; author of *Pancha-Siddhantika*, *Brihat Samhita*, and *Brihat Jataka*.
@@ -62,45 +77,61 @@ ightarrow$ Skandagupta**.
     - 7. **Kahapanaka (Kshapanaka)**: Renowned astrologer.
     - 8. **Vararuchi**: Grammarian and poet; author of *Prakrita-Prakasha*.
     - 9. **Vetala Bhatta**: Magician and author of *Mantrashastra*.
-19. **Fa-Hien (Faxian, 399–414 CE)**: Chinese Buddhist pilgrim who visited India during the reign of Chandragupta II; spent 3 years at Pataliputra studying Sanskrit; author of **Fo-Kwo-Ki** ("Record of Buddhist Kingdoms"); observed that:
+
+18. **Fa-Hien (Faxian, 399–414 CE)**: Chinese Buddhist pilgrim who visited India during the reign of Chandragupta II; spent 3 years at Pataliputra studying Sanskrit; author of **Fo-Kwo-Ki** ("Record of Buddhist Kingdoms"); observed that:
     - The people were prosperous, peaceful, and predominantly vegetarian; no one killed living things, drank wine, or ate onions/garlic.
     - Punishments were mild; **no capital punishment (death penalty)** existed; crimes were punished only with fines, and treason by cutting off the right hand.
     - Daily petty retail transactions were conducted using **Cowries (Kaudi)** as small change.
     - Chandalas (untouchables) lived outside the cities and struck a piece of wood on entering town to warn people not to touch them.
-    - **Key Exam Trap:** Fa-Hien **NEVER mentions the name of Emperor Chandragupta II** in his entire travelogue!
-20. **Kumaragupta I (Mahendraditya, c. 415–455 CE)**: Enjoyed a long, peaceful reign of 40 years; issued the largest number of inscriptions and coin hoards (including the Bayana hoard); founded the world-renowned **Nalanda Mahavihara (University)** around **427 CE**.
-21. Performed the **Ashvamedha sacrifice**, issuing rare Ashvamedha-type and peacock-riding Kartikeya-type gold coins.
-22. Toward the close of Kumaragupta I's reign, the empire faced severe rebellions from the **Pushyamitras** and the initial barbarian wave of the **White Hunas (Hephthalites)**.
-23. **Skandagupta (c. 455–467 CE)**: The last great imperial Gupta emperor; assumed the titles **Vikramaditya** and **Kramaditya**; heroically crushed the invading Hunas, as recorded in his famous **Bhitari Pillar Inscription (Ghazipur district, UP)**: *"He joined in close conflict with the Hunas, by the staggering impact of whose forces the earth shook"*.
-24. **Junagarh Rock Inscription of Skandagupta (456–458 CE)**: Records that when the embankment of the ancient **Sudarshana Lake** in Saurashtra burst due to catastrophic rains, his provincial governor **Parnadatta** and Parnadatta’s son **Chakrapalita** (magistrate of Girnar) rebuilt the massive dam in two months using masonry and erected a temple to Lord Vishnu on its bank.
-25. After Skandagupta's death in 467 CE, the empire rapidly disintegrated due to recurring Huna invasions, internal succession wars, weak successors (Purugupta, Narasimhagupta Baladitya, Kumaragupta II, Budhagupta, Bhanugupta), and the rise of autonomous feudatories (*Maukharis, Maitrakas, Later Guptas*).
-26. **Eran Stone Pillar Inscription of Bhanugupta (510 CE, MP)**: Mentions that king Bhanugupta and his noble general **Goparaja** fought a fierce battle against the Hunas; Goparaja fell on the field, and his devoted wife immolated herself on his funeral pyre — **the earliest dated epigraphic record of Sati in India**.
-27. **Gupta Administrative Structure**:
+    - **Crucial Epigraphic & Literary Fact:** The Chinese Buddhist pilgrim **Fa-Hien never mentions the personal name of Emperor Chandragupta II** anywhere in his travelogue (*Fo-Kwo-Ki*), referring to the sovereign only obliquely.
+
+19. **Kumaragupta I (Mahendraditya, c. 415–455 CE)**: Enjoyed a long, peaceful reign of 40 years; issued the largest number of inscriptions and coin hoards (including the Bayana hoard); founded the world-renowned **Nalanda Mahavihara (University)** around **427 CE**.
+
+20. Performed the **Ashvamedha sacrifice**, issuing rare Ashvamedha-type and peacock-riding Kartikeya-type gold coins.
+
+21. Toward the close of Kumaragupta I's reign, the empire faced severe rebellions from the **Pushyamitras** and the initial barbarian wave of the **White Hunas (Hephthalites)**.
+
+22. **Skandagupta (c. 455–467 CE)**: The last great imperial Gupta emperor; assumed the titles **Vikramaditya** and **Kramaditya**; heroically crushed the invading Hunas, as recorded in his famous **Bhitari Pillar Inscription (Ghazipur district, UP)**: *"He joined in close conflict with the Hunas, by the staggering impact of whose forces the earth shook"*.
+
+23. **Junagarh Rock Inscription of Skandagupta (456–458 CE)**: Records that when the embankment of the ancient **Sudarshana Lake** in Saurashtra burst due to catastrophic rains, his provincial governor **Parnadatta** and Parnadatta’s son **Chakrapalita** (magistrate of Girnar) rebuilt the massive dam in two months using masonry and erected a temple to Lord Vishnu on its bank.
+
+24. After Skandagupta's death in 467 CE, the empire rapidly disintegrated due to recurring Huna invasions, internal succession wars, weak successors (Purugupta, Narasimhagupta Baladitya, Kumaragupta II, Budhagupta, Bhanugupta), and the rise of autonomous feudatories (*Maukharis, Maitrakas, Later Guptas*).
+
+25. **Eran Stone Pillar Inscription of Bhanugupta (510 CE, MP)**: Mentions that king Bhanugupta and his noble general **Goparaja** fought a fierce battle against the Hunas; Goparaja fell on the field, and his devoted wife immolated herself on his funeral pyre — **the earliest dated epigraphic record of Sati in India**.
+
+26. **Gupta Administrative Structure**:
     - **Empire (*Rajya*)** $
 ightarrow$ divided into **Provinces (*Bhuktis*)**, governed by **Uparikas** (appointed directly by the emperor).
     - **Bhuktis** $
 ightarrow$ divided into **Districts (*Vishayas*)**, governed by **Vishayapatis**.
     - **Vishayas** $
 ightarrow$ divided into sub-districts (**Vithis**), and finally into **Villages (*Gramas*)**, governed by the **Gramika** / *Gramadhyaksha* assisted by village elders (*Mahattaras*).
-28. In district administration, the **Vishayapati** was advised by a representative advisory council (**Adhisthana-adhikarana**) composed of four leading municipal figures:
+
+27. In district administration, the **Vishayapati** was advised by a representative advisory council (**Adhisthana-adhikarana**) composed of four leading municipal figures:
     - 1. **Nagara-sreshthi**: Chief of the city merchant guild / head banker.
     - 2. **Sarthavaha**: Chief of the traveling trade caravans.
     - 3. **Prathama-kulika**: Chief of the artisan / craftsman guild.
     - 4. **Prathama-kayastha**: Chief scribe / head of the state secretarial department.
-29. **Kumaramatya**: The premier bureaucratic elite cadre of the Gupta administrative hierarchy; high-ranking officers equivalent to modern civil servants, from whom imperial ministers, generals, and provincial governors were recruited.
-30. **Sandhivigrahika**: The supreme minister for foreign affairs, war, and peace; created by Samudragupta (first held by Harisena).
-31. **Pustapala**: The official keeper and auditor of land revenue records and title deeds in district offices.
-32. **Gupta Land Types (Amarakosha)**:
+
+28. **Kumaramatya**: The premier bureaucratic elite cadre of the Gupta administrative hierarchy; high-ranking officers equivalent to modern civil servants, from whom imperial ministers, generals, and provincial governors were recruited.
+
+29. **Sandhivigrahika**: The supreme minister for foreign affairs, war, and peace; created by Samudragupta (first held by Harisena).
+
+30. **Pustapala**: The official keeper and auditor of land revenue records and title deeds in district offices.
+
+31. **Gupta Land Types (Amarakosha)**:
     - **Kshetra**: Cultivable agricultural land.
     - **Khila**: Uncultivated, fallow, or waste land.
     - **Aprahata**: Virgin, uncultivated jungle / forest land.
     - **Vasti**: Habitable land suitable for building residential houses.
     - **Gapata-Sarah**: Pasture land set aside for grazing cattle.
-33. **Gupta Land Tenures**:
+
+32. **Gupta Land Tenures**:
     - **Nivi-dharma**: Perpetual land endowment where the recipient enjoys the revenue forever without the legal right to sell, mortgage, or transfer the land.
     - **Aprada-dharma**: Grantee enjoys the annual revenue but cannot alienate or divide the property.
     - **Bhumi-chhidra-nyaya**: Customary law granting permanent property ownership rights to whoever first clears virgin/fallow land (*first clearance right*).
-34. **Gupta Taxes**:
+
+33. **Gupta Taxes**:
     - **Bhaga**: The king's royal share of agricultural harvest (standard **1/6th** / *Shadbhaga*).
     - **Bhoga**: Daily customary tribute of fruits, flowers, vegetables, and firewood offered to the king.
     - **Kara**: Periodic property tax levied on rural landholdings.
@@ -108,29 +139,36 @@ ightarrow$ divided into sub-districts (**Vithis**), and finally into **Villages 
     - **Uparikara**: Surcharge levied on temporary or non-permanent tenants.
     - **Hiranya**: Tax paid in cash/gold.
     - **Vishti**: Forced unpaid labor demanded by state officials for public works.
-35. **Gupta Coinage (Numismatics)**:
+
+34. **Gupta Coinage (Numismatics)**:
     - Issued the **largest quantity/number of GOLD COINS** in ancient India, known as **Dinar** (derived from the Roman *Denarius*).
     - Issued **SILVER COINS (*Rupaka*)**, first struck by Chandragupta II after conquering the Western Kshatrapas.
     - Issued **COPPER COINS (*Mashaka*)**, relatively rare, proving that daily retail trade was largely conducted using **Cowries (Kaudi)**.
-36. **Gupta Temple Architecture**: The Gupta period marks the **birth of freestanding structural Hindu stone temples with a sanctum (*Garbhagriha*), pillared porch (*Mandapa*), and nascent spire (*Shikhara*)**:
+
+35. **Gupta Temple Architecture**: The Gupta period marks the **birth of freestanding structural Hindu stone temples with a sanctum (*Garbhagriha*), pillared porch (*Mandapa*), and nascent spire (*Shikhara*)**:
     - **Dashavatara Temple at Deogarh (Lalitpur district, UP)**: Earliest surviving temple with a classical **Shikhara** (~12 m high); dedicated to Lord Vishnu; features magnificent high-relief panels of *Sheshashayi Vishnu* (Vishnu reclining on cosmic serpent Shesha), *Gajendramoksha*, and *Nara-Narayana*.
     - **Bhitargaon Temple (Kanpur district, UP)**: The **oldest surviving terracotta and brick temple** in India; features a tall stepped curvilinear shikhara and elaborate terracotta decorative panels.
     - **Parvati Temple at Nachna Kuthara (MP)**.
     - **Shiva Temple at Bhumara (Satna, MP)**: Features an exquisite one-faced Shivalinga (*Ekamukha Linga*).
     - **Vishnu Temple at Tigawa (Jabalpur, MP)**: Flat-roofed temple with square sanctum and pillared porch.
-37. **Gupta Sculptural Masterpieces**:
+
+36. **Gupta Sculptural Masterpieces**:
     - **Sarnath Seated Buddha**: Carved from Chunar sandstone; depicts Buddha in **Dharmachakrapravartana Mudra** with an ornately carved circular halo, radiant spiritual tranquility, and downcast meditative eyes; supreme zenith of classical Indian sculpture.
     - **Sultanganj Colossal Bronze Buddha**: 7.5-foot high copper/bronze standing Buddha cast by lost-wax technique (cire-perdue); now preserved in the Birmingham Museum, UK.
     - **Varaha Colossus at Udayagiri Caves (Vidisha, MP)**: Monumental high-relief rock carving of the Boar incarnation of Vishnu rescuing Earth Goddess (*Bhudevi*) from the cosmic ocean.
-38. **Ajanta and Bagh Caves**:
+
+37. **Ajanta and Bagh Caves**:
     - **Ajanta Caves (Chhatrapati Sambhajinagar, Maharashtra)**: 29 rock-cut Buddhist caves; caves **16, 17, and 19** belong to the Gupta-Vakataka age (patronized by Vakataka king Harishena); cave 16 features the moving painting of the *"Dying Princess"* (Sundari); cave 17 is known for master frescoes of the *Mother and Child before Buddha* and Jataka scenes.
     - **Bagh Caves (Dhar district, MP)**: 9 rock-cut caves carved in sandstone on the Bagh river; famous for secular and courtly fresco tempera paintings of musicians, dancers, and royal processions.
-39. **Science & Mathematics in Gupta Age**:
+
+38. **Science & Mathematics in Gupta Age**:
     - **Aryabhata I (born 476 CE at Kusumapura/Pataliputra)**: Authored **Aryabhatiya** (at age 23) and *Surya Siddhanta*; formulated the **place-value decimal system and zero**; calculated the value of $\pi$ (pi) accurately to **3.1416**; established that the **earth is spherical and rotates on its own axis**, causing day and night; explained the true scientific cause of solar and lunar eclipses (shadow of earth and moon, refuting Rahu-Ketu myth); calculated the solar year at **365.258 days**.
     - **Varahamihira (6th c. CE, court of Avanti)**: Authored **Pancha-Siddhantika** (summary of 5 ancient astronomical systems: Surya, Romaka, Paulisa, Vasistha, Paitamaha), **Brihat Samhita** (encyclopedia of astronomy, geology, botany, architecture), and **Brihat Jataka** (foundational treatise on astrology).
     - **Brahmagupta (born 598 CE at Bhinmal, Rajasthan)**: Authored **Brahmasphutasiddhanta** (628 CE) and *Khandakhadyaka*; first mathematician in history to formulate the comprehensive **arithmetic rules for computing with Zero (Shunya)** and negative numbers; anticipated Newton’s law of universal gravitation by declaring: *"All heavy things fall to the earth by a law of nature, for it is the nature of the earth to attract and to keep things"*.
-40. **Dhanvantari and Sushruta**: Dhanvantari was celebrated as the divine patron of medicine in Vikramaditya's court; **Sushruta** authored the **Sushruta Samhita** (compendium on surgical procedures, rhinoplasty, cataract extraction, and over 120 surgical instruments).
-41. **Classical Sanskrit Literature Golden Age**:
+
+39. **Dhanvantari and Sushruta**: Dhanvantari was celebrated as the divine patron of medicine in Vikramaditya's court; **Sushruta** authored the **Sushruta Samhita** (compendium on surgical procedures, rhinoplasty, cataract extraction, and over 120 surgical instruments).
+
+40. **Classical Sanskrit Literature Golden Age**:
     - **Kalidasa**: *Abhijnanashakuntalam* (translated into English in 1789 by Sir William Jones), *Meghaduta*, *Raghuvamsha*, *Kumarasambhava*.
     - **Vishakhadatta**: *Mudrarakshasa* (political thriller on Chanakya's diplomacy against Nanda minister Rakshasa) and *Devichandraguptam*.
     - **Sudraka**: *Mrichchakatika* ("The Little Clay Cart" — romance of impoverished merchant Charudatta and courtesan Vasantasena in Ujjain).
@@ -138,38 +176,52 @@ ightarrow$ divided into sub-districts (**Vithis**), and finally into **Villages 
     - **Vishnu Sharma**: **Panchatantra** (didactic animal fables written to educate royal princes, translated into dozens of world languages).
     - **Ishwarakrishna**: *Samkhyakarika*.
     - **Vatsyayana**: *Kamasutra*.
-42. **Gold Coin Types of Samudragupta (Six Classic Types)**:
+
+41. **Gold Coin Types of Samudragupta (Six Classic Types)**:
     - 1. **Archer Type** (most common; emperor holding bow and arrow).
     - 2. **Standard Type** (*Dhavaja-dhari*).
     - 3. **Battle-Axe Type** (*Kritantaparashu*).
     - 4. **Tiger-Slayer Type** (emperor shooting tiger with bow; legend *Vyaghra-parakrama*).
     - 5. **Lyrist Type** (seated on couch playing Veena; legend *Maharajadhiraja Sri Samudragupta*).
     - 6. **Ashvamedha Type** (sacrificial horse before yupa; legend *Ashvamedha-parakrama*).
-43. **Gold Coin Types of Chandragupta II (Eight Classic Types)**:
+
+42. **Gold Coin Types of Chandragupta II (Eight Classic Types)**:
     - Archer type, Chhatra (umbrella) type, Lion-Slayer type (*Simha-vikrama*), Horseman type, Couch type, Chakra-Vikrama type.
-44. **Position of Women**:
+
+43. **Position of Women**:
     - Women's legal status declined further; early child marriage began to appear in smriti law; denial of right to Vedic study; however, women were granted the legal right to hold personal property (**Stridhana**); classical literature depicts elite women educated in fine arts and poetry.
-45. **Religious Synthesis**:
+
+44. **Religious Synthesis**:
     - Guptas were devout followers of **Bhagavatism (Vaishnavism)**, adopting the titles **Paramabhagavata** and depicting the royal crest of **Garuda** (vehicle of Vishnu) and Goddess **Lakshmi** on coins and seals.
     - Maintained absolute religious tolerance: Samudragupta permitted Meghavarna to build a Buddhist monastery; Chandragupta II’s general **Amrakardava** was a Buddhist who donated to Sanchi; his foreign minister **Viransena Saba** was a Shaivite who excavated the Udayagiri cave temple; Kumaragupta I patronized both Kartikeya and Buddhist Nalanda.
-46. **Evolution of the Caste System**:
+
+45. **Evolution of the Caste System**:
     - Proliferation of new sub-castes (*Jatis*) due to absorption of foreign invaders (Shakas, Hunas as Rajputs), assimilation of tribal forest communities, and multiplication of craft guilds into distinct hereditary jatis; emergence of the **Kayastha** caste as a specialized hereditary class of professional scribes and revenue record-keepers.
-47. **Decline of Trade and De-Urbanization**:
+
+46. **Decline of Trade and De-Urbanization**:
     - Loss of the Roman silk market around the mid-6th century CE (after the Roman Empire learned silk-weaving technology from China) dealt a severe blow to western Indian ports like Bharuch; the Guild of Silk Weavers migrated from Lata (Gujarat) to Mandasor (Malwa) around 473 CE, abandoning silk weaving for other occupations (recorded in the **Mandasor Inscription of Kumaragupta I and Bandhuvarman**).
-48. **Agrarian Feudalism (Samanta System)**:
+
+47. **Agrarian Feudalism (Samanta System)**:
     - Rapid acceleration of tax-free royal land grants (**Brahmadeya** to Brahmanas and **Devadana** to temples) with complete transfer of administrative and judicial powers over resident peasants (*Sarva-kara-parihara*); fostered the emergence of powerful local landlords and feudal lords (**Samantas / Mahasamantas**) that weakened central imperial authority.
-49. **Paharpur Copper Plate (479 CE, Bengal)**: Records land donation by a Brahmana couple to a Jain Vihara at Vatagohali, illustrating inter-religious communal harmony.
-50. **Vishnugupta**: The last recognized ruler of the imperial Gupta line, ruling around **540–550 CE**, after whom the imperial line completely vanished, giving way to regional successor kingdoms.
-51. **Founding & Chronology of Gupta Dynasty:** Founded by **Sri Gupta** (~275 CE) followed by Ghatotkacha (both carried modest feudatory title *Maharaja*); **Chandragupta I (319–335 CE)** assumed imperial title **Maharajadhiraja** ('King of Kings') and established the **Gupta Era starting in 319–320 CE**; married Lichchhavi princess Kumaradevi, issuing commemorative gold 'King-and-Queen' coins with title *Lichchhavayah*.
-52. **Samudragupta (335–375 CE) - 'Napoleon of India':** Son of Chandragupta I and Kumaradevi; historian **V.A. Smith** termed him the **'Indian Napoleon'** for his undefeated military campaigns; performed Vedic **Ashvamedha sacrifice** (issued Ashvamedha gold coins showing sacrificial horse); accomplished musician depicted on coins **playing the Veena**; patron of arts, carried titles *Kaviraja* ('King of Poets') and *Param Bhagavata*.
-53. **Prayag Prashasti (Allahabad Pillar Inscription):** Masterpiece of classical Sanskrit *Champu* (mixture of verse and prose) composed by royal court poet **Harisena**; inscribed on an Ashokan sandstone pillar at Allahabad; details Samudragupta's conquests in 5 categories: (1) Annexation of 9 kings of Aryavarta (Northern India) under policy of *Prasabhoddharana* (violent extermination); (2) Defeat of 12 kings of Dakshinapatha (Southern India) under noble policy of **Grahana-Moksha-Anugraha** (capture, release, and restoration of tributary autonomy - Mahendra of Kosala, Vyaghraraja of Mahakantara, Vishnugopa of Kanchi); (3) Subjugation of Atavika (forest) kingdoms; (4) Frontier kingdoms (Samatata, Davaka, Kamarupa, Kartripura, Nepal) and republican tribes paying tribute (*Sarvakaradana*); (5) Distant foreign rulers (Daivaputra-Shahi-Shahanushahi [Kushans], Shaka-Murundas, and Meghavarna of Sri Lanka) who rendered personal service (*Atmanivedana*).
-54. **Chandragupta II 'Vikramaditya' (375–415 CE):** Eliminated elder brother Rama Gupta (story recorded in Vishakhadatta's play *Devichandraguptam*); annihilated the Western Kshatrapas (Shakas) of Malwa and Kathiawar by defeating last ruler Rudrasimha III, assuming titles **Sakari** ('Destroyer of Shakas') and **Vikramaditya**; issued silver coins (*Rupaka*) for the first time in Gupta history modeled on Shaka coinage; established second capital at **Ujjain**.
-55. **Navaratnas (Nine Gems) of Chandragupta II Court:** (1) **Kalidasa** (Greatest classical Sanskrit dramatist and poet: *Abhijnanasakuntalam*, *Meghaduta*, *Raghuvamsha*, *Kumarasambhava*, *Malavikagnimitram*, *Vikramorvasiyam*, *Ritusamhara*); (2) **Varahamihira** (Astronomer and astrologer: *Brihat Samhita*, *Pancha Siddhantika*, *Brihat Jataka*); (3) **Amarsimha** (Lexicographer: *Amarakosha* - classical Sanskrit thesaurus); (4) **Dhanvantari** (Ayurvedic physician / Father of Indian Medicine); (5) **Vararuchi** (Grammarian: *Prakrita Prakasha*); (6) **Shanku** (Architect: *Shilpashastra*); (7) **Kshapanaka** (Astrologer: *Jyotishashastra*); (8) **Ghatakarpara** (Poet); (9) **Vetala Bhatta** (Magician / author of *Mantrashastra*).
-56. **Fa-Hien's Visit (399–414 CE):** Chinese Buddhist pilgrim visited India during Chandragupta II's reign (though he never mentions Chandragupta II by name in his travelogue *Fo-Kwo-Ki* / 'Record of Buddhist Kingdoms'); travelled overland via Gobi desert, Khotan, and Taxila, returning by sea via Sri Lanka and Java; spent 3 years at Pataliputra copying Vinaya manuscripts; noted peaceful kingdom, mild penal code (no capital punishment, only fines and amputation for repeated treason), widespread vegetarianism, and that common people used **cowrie shells** as medium of daily exchange; described untouchables (*Chandalas*) living outside towns who struck wooden clappers when entering streets to alert others.
-57. **Kumaragupta I 'Mahendraditya' (415–455 CE):** Long peaceful reign; issued largest variety and number of Gupta gold coins (*Dinaras*); performed Ashvamedha sacrifice; founded the world-renowned **Nalanda Mahavihara (Nalanda University)** in Bihar as an international center of Mahayana Buddhist higher learning; defended northern frontier against first incursions of the **White Huns (Hunas / Hephthalites)** through his crown prince Skandagupta.
-58. **Skandagupta (455–467 CE) - Saviour of India:** Ascended throne amidst severe Huna invasions; crushed the fierce Hunas under Toramana and Mihirakula, saving Indian civilization from catastrophic barbarian destruction (recorded in **Bhitari Pillar Inscription, Ghazipur, UP**); **Junagadh Rock Inscription (Kathiawar):** Records that his provincial governor Parnadatta and his son Chakrapalita reconstructed and repaired the historic dam of **Sudarshana Lake** in 456 CE after it breached due to excessive rains.
-59. **Scientific and Mathematical Giants of Gupta Era:** (1) **Aryabhata (born 476 CE at Kusumapura/Pataliputra):** Authored **Aryabhatiya** (at age 23) and *Arya-Siddhanta*; stated that Earth is spherical and rotates on its own axis causing day and night; accurately calculated the value of **Pi ($\pi = 3.1416$)** and solar year (365.258 days); formulated scientific explanations for solar and lunar eclipses (shadow of Earth on Moon); invented the decimal place-value system and zero; (2) **Varahamihira:** Stated that Moon rotates around Earth and Earth rotates around Sun; (3) **Brahmagupta (7th century):** Authored *Brahmasphuta Siddhanta*; formulated arithmetic rules for Zero and negative numbers; anticipated Newton's Law of Universal Gravitation by declaring: *'All things fall to the Earth by a law of nature; for it is the nature of the Earth to attract and keep things'*.
-60. **Classical Sanskrit Literature & Metallurgy:** **Shudraka** authored celebrated play *Mrichchhakatika* ('The Little Clay Cart'); **Vishakhadatta** authored *Mudrarakshasa* and *Devichandraguptam*; **Bhasa** composed *Svapnavasavadattam*; **Vishnu Sharma** compiled the immortal fables of **Panchatantra**; **Mehrauli Iron Pillar (Delhi):** 7.2 m high unrusted wrought-iron pillar erected by 'Chandra' (Chandragupta II) in 4th century CE at Vishnu-dhvaja (now Qutb complex), standing exposed to open weather for >1,600 years without corrosion, demonstrating apex metallurgical mastery.
+
+48. **Paharpur Copper Plate (479 CE, Bengal)**: Records land donation by a Brahmana couple to a Jain Vihara at Vatagohali, illustrating inter-religious communal harmony.
+
+49. **Vishnugupta**: The last recognized ruler of the imperial Gupta line, ruling around **540–550 CE**, after whom the imperial line completely vanished, giving way to regional successor kingdoms.
+
+50. **Founding & Chronology of Gupta Dynasty:** Founded by **Sri Gupta** (~275 CE) followed by Ghatotkacha (both carried modest feudatory title *Maharaja*); **Chandragupta I (319–335 CE)** assumed imperial title **Maharajadhiraja** ('King of Kings') and established the **Gupta Era starting in 319–320 CE**; married Lichchhavi princess Kumaradevi, issuing commemorative gold 'King-and-Queen' coins with title *Lichchhavayah*.
+
+51. **Samudragupta (335–375 CE) - 'Napoleon of India':** Son of Chandragupta I and Kumaradevi; historian **V.A. Smith** termed him the **'Indian Napoleon'** for his undefeated military campaigns; performed Vedic **Ashvamedha sacrifice** (issued Ashvamedha gold coins showing sacrificial horse); accomplished musician depicted on coins **playing the Veena**; patron of arts, carried titles *Kaviraja* ('King of Poets') and *Param Bhagavata*.
+
+52. **Chandragupta II 'Vikramaditya' (375–415 CE):** Eliminated elder brother Rama Gupta (story recorded in Vishakhadatta's play *Devichandraguptam*); annihilated the Western Kshatrapas (Shakas) of Malwa and Kathiawar by defeating last ruler Rudrasimha III, assuming titles **Sakari** ('Destroyer of Shakas') and **Vikramaditya**; issued silver coins (*Rupaka*) for the first time in Gupta history modeled on Shaka coinage; established second capital at **Ujjain**.
+
+53. **Fa-Hien's Visit (399–414 CE):** Chinese Buddhist pilgrim visited India during Chandragupta II's reign (though he never mentions Chandragupta II by name in his travelogue *Fo-Kwo-Ki* / 'Record of Buddhist Kingdoms'); travelled overland via Gobi desert, Khotan, and Taxila, returning by sea via Sri Lanka and Java; spent 3 years at Pataliputra copying Vinaya manuscripts; noted peaceful kingdom, mild penal code (no capital punishment, only fines and amputation for repeated treason), widespread vegetarianism, and that common people used **cowrie shells** as medium of daily exchange; described untouchables (*Chandalas*) living outside towns who struck wooden clappers when entering streets to alert others.
+
+54. **Kumaragupta I 'Mahendraditya' (415–455 CE):** Long peaceful reign; issued largest variety and number of Gupta gold coins (*Dinaras*); performed Ashvamedha sacrifice; founded the world-renowned **Nalanda Mahavihara (Nalanda University)** in Bihar as an international center of Mahayana Buddhist higher learning; defended northern frontier against first incursions of the **White Huns (Hunas / Hephthalites)** through his crown prince Skandagupta.
+
+55. **Skandagupta (455–467 CE) - Saviour of India:** Ascended throne amidst severe Huna invasions; crushed the fierce Hunas under Toramana and Mihirakula, saving Indian civilization from catastrophic barbarian destruction (recorded in **Bhitari Pillar Inscription, Ghazipur, UP**); **Junagadh Rock Inscription (Kathiawar):** Records that his provincial governor Parnadatta and his son Chakrapalita reconstructed and repaired the historic dam of **Sudarshana Lake** in 456 CE after it breached due to excessive rains.
+
+56. **Classical Sanskrit Literature & Metallurgy:** **Shudraka** authored celebrated play *Mrichchhakatika* ('The Little Clay Cart'); **Vishakhadatta** authored *Mudrarakshasa* and *Devichandraguptam*; **Bhasa** composed *Svapnavasavadattam*; **Vishnu Sharma** compiled the immortal fables of **Panchatantra**; **Mehrauli Iron Pillar (Delhi):** 7.2 m high unrusted wrought-iron pillar erected by 'Chandra' (Chandragupta II) in 4th century CE at Vishnu-dhvaja (now Qutb complex), standing exposed to open weather for >1,600 years without corrosion, demonstrating apex metallurgical mastery.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -337,11 +389,13 @@ ightarrow$ **F**a-Hien (Gupta / Chandragupta II) came before **X**uanzang (Harsh
     <span class="pyq-num">Q4</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">With reference to the Puranas, which one of the following statements is correct?<br><br>1. Information about the Mauryan dynasty is found in the Vishnu Purana.<br>2. Vayu Purana throws light on the Gupta system of governance.<br><br>A. Only 1 B. Only 2 C. Both 1 and 2 D. Neither 1 nor 2</div>
-  
+  <div class="pyq-stem">Which Gupta ruler was the first to assume the imperial title of <strong>'Maharajadhiraja'</strong> and established the Gupta Era in 319–320 CE?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Srigupta</div><div class="pyq-opt"><span class="opt-letter">B</span> Ghatotkacha</div><div class="pyq-opt"><span class="opt-letter">C</span> Chandragupta I</div><div class="pyq-opt"><span class="opt-letter">D</span> Samudragupta</div>
+  </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Only 1.** Vishnu Purana has Mauryas. Vayu is not a Gupta admin manual.</div>
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Chandragupta I married Lichchhavi princess Kumaradevi, assumed the title 'Maharajadhiraja' (his predecessors were called 'Maharaja'), and founded the Gupta Samvat (Gupta Era) in 319–320 CE.</div>
   </div>
 </div>
 
@@ -447,7 +501,7 @@ ightarrow$ **F**a-Hien (Gupta / Chandragupta II) came before **X**uanzang (Harsh
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Both (A) and (R) are true, but (R) is not the correct explanation of (A).
 
-**A/R logic:** Both (A) and (R) are true, but (R) does NOT explain (A). Specific example, evidence artifact, or negative distractor is not a causal explanation.</div>
+**A/R logic:** Both (A) and (R) are true, but (R) does NOT explain (A). Specific example or independent evidence is not a causal explanation.</div>
   </div>
 </div>
 

@@ -14,49 +14,85 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. A **habitat** (वास स्थान) is the physical **place** where an organism lives. A **niche** is the **role**. An **ecosystem** (पारिस्थितिकी तंत्र) is the functional unit. **Environment** (पर्यावरण) is the total surroundings.
+
 2. Habitats are commonly classed as **terrestrial, aquatic, or transitional** (mangrove/wetland). Transitional habitats are not purely terrestrial.
+
 3. Adaptation labels include **arboreal** (trees), **fossorial** (burrows), **cursorial** (open plains), and **xericole** (desert).
+
 4. **Habitat loss** is the number-one biodiversity threat. **Fragmentation** splits patches; **corridors** reconnect them.
+
 5. **MISHTI** is the Mangrove Initiative for Shoreline Habitats & Tangible Income from Budget **2023–24** under MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय). It is **not** a 2019 scheme.
+
 6. **NUHHP** is the National Urban (नगरीय) Housing and Habitat Policy of **2007** (MoHUA).
+
 7. Habitat–scheme chronology: **JNNURM 2005 → NUHHP 2007 → AMRUT 2015 → Jal Jeevan Mission 2019**.
-8. **Flora** means plant life of a region. **Fauna** means animal life. Do not swap the two.
+
+8. **Flora vs Fauna**: **Flora** refers specifically to the plant life occurring within a particular region or geological period, whereas **Fauna** denotes the collective animal life of a given habitat.
+
 9. India has roughly **45,000** plant species and **91,000+** animal species on about **2.4%** of world land.
+
 10. **BSI (1890, Kolkata)** surveys plants. **ZSI (1916, Kolkata)** surveys animals. Both sit in Kolkata; kingdoms differ.
+
 11. Engler is linked to world floral regions. **C.O. Sauer** is linked to planting hearths in cultural geography.
+
 12. A **microhabitat** (सूक्ष्म आवास) is a small subdivision inside a larger habitat.
+
 13. In-situ (स्थान पर) conservation (स्व-स्थाने संरक्षण) protects species in natural habitat; ex-situ (स्थानांतरित) is outside habitat — same fact as biodiversity sheets.
+
 14. Uttar Pradesh (उत्तर प्रदेश)’s richest wildlife habitat belt is the **Terai** (तराई) (Dudhwa (दुधवा), Pilibhit, Kishanpur).
+
 15. UP state animal is **barasingha**. UP state bird is **Sarus crane**.
+
 16. The **Terai Arc Landscape** corridor links UP Terai protected areas toward Nepal.
+
 17. Aquatic fauna facts for UP include the **Gangetic dolphin** in the Ganga (गंगा)–Yamuna (यमुना) system.
+
 18. **Water hyacinth** is a common invasive threat in UP village ponds.
+
 19. Uttar Pradesh has **no mangrove habitat** purposes — it is landlocked for that category.
+
 20. Habitat is an address; niche is a job description. Mixing the two loses marks on definition stems.
-21. Wetlands and mangroves are **transitional**, not “purely terrestrial forest” options.
-22. MISHTI is mangrove-focused coastal income and protection — not a Terai tiger scheme.
-23. Jal Jeevan Mission (**2019**) is the latest fact in the urban/habitat chronology set above; do not date NUHHP as 2019.
-24. Corridor questions for UP should start from Terai Arc links, not from Western Ghat mangrove corridors.
-25. **Terrestrial habitats** exist on land. Organisms that live on land are called **terrestrial habitants**.
-26. **Aquatic habitats** exist in freshwater or marine water. Rivers are lotic and lakes are lentic aquatic habitats.
-27. **Transitional habitats** such as wetlands, mangroves, and estuaries are neither purely terrestrial nor purely aquatic.
-28. **Abiotic factors** in a habitat include temperature, moisture, light, soil, pH, and salinity.
-29. **Biotic factors** include food availability, predators, competitors, and symbiotic partners.
-30. **Habitat conservation** protects the natural dwelling place of species so ecological processes can continue.
-31. **Habitat loss** completely removes an area's ability to support native species.
-32. **Habitat fragmentation** breaks a large habitat into small isolated patches and blocks movement and gene flow.
-33. **Habitat degradation** reduces habitat quality without removing it entirely, such as river pollution affecting dolphin habitat.
-34. **In-situ conservation** protects species inside their natural habitat. National parks and wildlife sanctuaries are examples.
-35. **Wildlife corridors** link fragmented habitats. The **Terai Arc Landscape** connects Dudhwa with Katarniaghat across the Nepal border.
-36. **Habitat restoration** rebuilds damaged ecosystems through afforestation, wetland revival, and mangrove planting.
-37. **MISHTI** stands for **Mangrove Initiative for Shoreline Habitats and Tangible Income**.
-38. **NUHHP** addresses urban habitat quality through housing and green-space planning in cities.
-39. **Flora** is the collective **plant** life of a particular region, habitat, or geological period.
-40. **Fauna** is the collective **animal** life of a particular region, habitat, or geological period.
-41. **Adolf Engler** mapped the world's major **floral regions**.
-42. **C.O. Sauer** introduced the concept of **planting hearth**, the region where domesticated plants first originated.
-43. **Red Sanders (*Pterocarpus santalinus*)** is a South India dry-deciduous endemic (Palkonda–Seshachalam / southern Eastern Ghats (पूर्वी घाट)) — **not** a tropical rainforest tree.
-44. **Taxus** occurs naturally in the Himalaya, is Red Data–listed, and yields **taxol** (anti-cancer; older stems also cite Parkinson’s).
+
+21. MISHTI is mangrove-focused coastal income and protection — not a Terai tiger scheme.
+
+22. Jal Jeevan Mission (**2019**) is the latest fact in the urban/habitat chronology set above; do not date NUHHP as 2019.
+
+23. Corridor questions for UP should start from Terai Arc links, not from Western Ghat mangrove corridors.
+
+24. **Terrestrial habitats** exist on land. Organisms that live on land are called **terrestrial habitants**.
+
+25. **Aquatic habitats** exist in freshwater or marine water. Rivers are lotic and lakes are lentic aquatic habitats.
+
+26. **Transitional habitats** such as wetlands, mangroves, and estuaries are neither purely terrestrial nor purely aquatic.
+
+27. **Abiotic factors** in a habitat include temperature, moisture, light, soil, pH, and salinity.
+
+28. **Biotic factors** include food availability, predators, competitors, and symbiotic partners.
+
+29. **Habitat conservation** protects the natural dwelling place of species so ecological processes can continue.
+
+30. **Habitat loss** completely removes an area's ability to support native species.
+
+31. **Habitat fragmentation** breaks a large habitat into small isolated patches and blocks movement and gene flow.
+
+32. **Habitat degradation** reduces habitat quality without removing it entirely, such as river pollution affecting dolphin habitat.
+
+33. **In-situ conservation** protects species inside their natural habitat. National parks and wildlife sanctuaries are examples.
+
+34. **Wildlife corridors** link fragmented habitats. The **Terai Arc Landscape** connects Dudhwa with Katarniaghat across the Nepal border.
+
+35. **Habitat restoration** rebuilds damaged ecosystems through afforestation, wetland revival, and mangrove planting.
+
+36. **Fauna** is the collective **animal** life of a particular region, habitat, or geological period.
+
+37. **Adolf Engler** mapped the world's major **floral regions**.
+
+38. **C.O. Sauer** introduced the concept of **planting hearth**, the region where domesticated plants first originated.
+
+39. **Red Sanders (*Pterocarpus santalinus*)** is a South India dry-deciduous endemic (Palkonda–Seshachalam / southern Eastern Ghats (पूर्वी घाट)) — **not** a tropical rainforest tree.
+
+40. **Taxus** occurs naturally in the Himalaya, is Red Data–listed, and yields **taxol** (anti-cancer; older stems also cite Parkinson’s).
+
 
 ## 📊 Quick Reference Grid
 
@@ -87,9 +123,13 @@ hide:
     <span class="pyq-num">Q1</span>
     <span class="pyq-badge">UPPCS Prelims 2025</span>
   </div>
-  <div class="pyq-stem">Plants and animals that live on land are called:</div>
+  <div class="pyq-stem">The narrow transitional zone of tension between two distinct ecological communities or biomes (such as between forest and grassland, or marshland and dryland) is known as:</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Abiotic</div><div class="pyq-opt"><span class="opt-letter">B</span> Aquatic habitants</div><div class="pyq-opt"><span class="opt-letter">C</span> Terrestrial habitants</div><div class="pyq-opt"><span class="opt-letter">D</span> Biotic</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Ecotype</div><div class="pyq-opt"><span class="opt-letter">B</span> Ecotone</div><div class="pyq-opt"><span class="opt-letter">C</span> Ecological Niche</div><div class="pyq-opt"><span class="opt-letter">D</span> Biotope</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> An <strong>Ecotone</strong> is a transition zone between two ecosystems possessing high biological diversity and species density, a phenomenon termed the <strong>Edge Effect</strong> (e.g., mangroves, estuaries, forest edges).</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
@@ -179,9 +219,13 @@ hide:
     <span class="pyq-num">Q6</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2021</span>
   </div>
-  <div class="pyq-stem">Desert-dwelling animals are called:</div>
+  <div class="pyq-stem">Which of the following physiological and anatomical adaptations is characteristically found in xerophytic desert vegetation (e.g., *Opuntia*, *Acacia*) to minimize water transpiration?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Arboreal</div><div class="pyq-opt"><span class="opt-letter">B</span> Terrestrial</div><div class="pyq-opt"><span class="opt-letter">C</span> Fossorial</div><div class="pyq-opt"><span class="opt-letter">D</span> Xericole</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Broad thin leaves and shallow fibrous roots</div><div class="pyq-opt"><span class="opt-letter">B</span> Sunken stomata, thick waxy cuticle, and leaves reduced to spines</div><div class="pyq-opt"><span class="opt-letter">C</span> Large open stomata on the upper epidermis</div><div class="pyq-opt"><span class="opt-letter">D</span> Absence of root hair and presence of air cavities (aerenchyma)</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Xerophytic plants adapt to arid water scarcity through sunken stomata (often opening only at night via CAM pathway), thick cuticle, extensive deep taproot systems, fleshy stems performing photosynthesis (phylloclades), and spine-like reduced leaves.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (D)</span>

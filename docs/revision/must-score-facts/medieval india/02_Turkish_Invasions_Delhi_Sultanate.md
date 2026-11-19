@@ -24,66 +24,117 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. In **712**, Arab **Muhammad bin Qasim** took **Sindh** from **Dahir** (**Chachnama**; capital **Arod**); this was an Indus (सिंधु) foothold, not Gangetic conquest.
+
 2. **Sind 712** Cause–Course–Result: Arab push for Indus ports → Qasim took Debal and killed Dahir → Multan–Sindh foothold only, no Gangetic empire.
+
 3. **Alptigin** founded the **Ghaznavid (गज़नवी) (Yamini)** dynasty at **Ghazni**; **Mahmud** (**998**) led about **17** raids, plundered **Somnath** (सोमनाथ) under **Bhimdev I**, and usually **raided and withdrew**.
+
 4. **Somnath ~1025/26** Cause–Course–Result: temple plunder prestige → Mahmud stormed the shrine → **Bhimdev I** later rebuilt; no lasting Gujarat annexation.
+
 5. **Utbi** was Mahmud’s court historian (**Kitab-ul-Yamini** / **Tarikh-i-Yamini**); **Firdausi** (फिरदौसी) wrote **Shahnama**; **Al-Biruni** wrote **Kitab-ul-Hind / Tahqiq-i-Hind** and was the first Muslim to study the **Puranas**.
+
 6. **Muhammad Ghori** practised **territorial conquest** — governors, garrisons, and coinage — unlike Mahmud’s raid-and-return pattern. His **first defeat in India** was near **Mount Abu (1178)** by **Naika Devi** (नायका देवी) (regent for **Mularaja II / Bhimdev II**).
+
 7. **First Tarain (1191)** Cause–Course–Result: Ghori sought the Delhi–Ajmer corridor → Prithviraj (पृथ्वीराज) broke the Ghurid left and Ghori fled wounded → no pursuit, so the **1192** rematch followed.
+
 8. **Second Tarain (1192)** Cause–Course–Result: Ghori returned stronger → feigned retreat and archery captured Prithviraj near Sirsa → Ajmer–Delhi fell and Turkish garrisons stayed (unlike Mahmud’s raids).
+
 9. **Chandawar (1194)** Cause–Course–Result: after Tarain, Kannauj (कन्नौज) still blocked the upper Ganga → Ghori killed **Jay Chandra** near **Firozabad (Yamuna (यमुना))** → the upper Ganga valley opened to Ghurid agents.
+
 10. At **First Panipat (1526) Babur (बाबर)** defeated **Ibrahim Lodi** and ended the Delhi Sultanate.
+
 11. Five dynasties span **1206–1526**: **Slave 1206–1290** → **Khalji 1290–1320** → **Tughlaq 1320–1414** → **Sayyid 1414–1451** → **Lodi 1451–1526**.
+
 12. **Qutb-ud-din Aibak** ruled from **Lahore (1206–10)** as **Malik/Sipahsalar** (not “Sultan”), was called **Lakh Baksh / Quran Khwan**, and died playing **chaugan**.
+
 13. **Iltutmish** (इल्तुतमिश) (**1210–1236**), **Ilbari** “slave of a slave,” made **Delhi** the capital, coined **tanka/jital**, took Caliph’s **khilat (1229)**, organised the **Turkan-i-Chahalgani (Forty)**, and refused asylum to **Jalaluddin Mingburni**.
+
 14. **Razia** (रजिया) (**1236–1240**) was the **only woman Sultan** of Delhi; **Altunia (Bhatinda)** and anger over **Yaqut** ended her rule.
+
 15. **Balban** used **Blood and Iron** (लौह एवं रक्त की नीति), **Zil-i-Ilahi / Niyabat-i-Khudai** (ज़िल्ल-ए-इलाही / नियाबत-ए-ख़ुदाई), **Sijda (सिजदा)/Paibos** (सिजदा / पैबोस), **Nawruz** (नौरोज़), and **Diwan-i-Arz** (दीवान-ए-अर्घ - सैन्य विभाग) (**Imad-ul-Mulk**); the Slave line closed with weak **Kaiqubad** and infant **Kayumars** before the **1290 Khalji coup**.
+
 16. **Jalaluddin Khalji** (**1290–1296**) founded the dynasty, was crowned at **Kilokhari**, and was killed by Alauddin at **Kara**.
+
 17. **Alauddin Khalji** kept a cash-paid standing army (सेना) and used **Dagh** (दाग़ - horse branding) and **Chehra (चेहरा) / Huliya** (चेहरा / हुलिया - soldier descriptive rolls) against fake musters.
+
 18. Alauddin’s four revolt ordinances hit noble gifts and land grants, widened intelligence, banned wine and gambling, and curbed free noble feasts and intermarriage.
+
 19. Alauddin’s north–Deccan (दक्कन) conquest order is **Gujarat 1299 → Ranthambor 1301 → Chittor (चित्तौड़) 1303 → Malwa → Devagiri → Warangal (वारंगल) → Dwarasamudra → Madurai**; **Malik Kafur** rose from Cambay.
+
 20. Alauddin took about **50%** by measurement (**Diwan-i-Mustakharaj** (दीवान-ए-मुस्तख़राज) / दीवान-ए-मुस्तख़राज - arrears dept), added **Ghari/Charai** (घरी / चराई कर), built **Siri**, used **Sikandar-i-Sani** (सिकंदर-ए-सानी - second Alexander (सिकंदर)), and died in **1316**; **Malik Kafur** = **Hazar-Dinari** (हज़ार दिनारी).
-21. **Shahna-i-Mandi** (शहना-ए-मंडी - market controller) was Alauddin’s market controller; **Amir-i-Kohi** (अमीर-ए-कोही / दीवान-ए-कोही) was Muhammad bin Tughlaq’s agriculture department — do not swap them.
+
+21. **Delhi Sultanate Administrative Departments**:
+    - **Shahna-i-Mandi:** Market controller appointed by Alauddin Khalji to maintain price stability, inspect weights and measures, and register merchants.
+    - **Diwan-i-Amir-Kohi:** Dedicated department of agriculture created by Muhammad bin Tughlaq to bring uncultivated land under crops and disburse agricultural loans (*sondhar*).
+
 22. **Ghazi Malik / Ghiyasuddin Tughlaq** (**1320–1325**) killed usurper **Khusrau Khan**, founded the Tughlaqs, and built **Tughlaqabad**; he did **not** build Qutub Minar.
+
 23. **Muhammad bin Tughlaq** (मुहम्मद बिन तुगलक) was the most learned Sultan; his main experiments were **Daulatabad**, **token currency** (सांकेतिक मुद्रा), **Amir-i-Kohi**, Doab (दोआब) tax, and Khurasan/Qarachil plans; **Ibn Battuta** (इब्न बतूता) wrote *Rihla* (रिहला).
+
 24. **Firoz Shah** built canals and levied **Haqq-i-Sharb** (हक़-ए-शर्ब - irrigation tax), ran **Diwan-i-Khairat** (दीवान-ए-ख़ैरात - charity) / **Bandagan** (दीवान-ए-बंदगान - slaves) and **Dar-ul-Shafa** (दार-उल-शफ़ा - charitable hospital), funded Haj from the treasury, moved Ashoka (अशोक) pillars (**Topra/Meerut (मेरठ)**), used **Azizuddin Khan** for Nagarkot texts, made **iqta (इक्ता) hereditary** (इक्ता वंशानुगत), and put **jizya (जज़िया) on Brahmins** (जज़िया).
+
 25. **Khizr Khan** (**1414–1421**) founded the **Sayyid** house as Timur’s Multan–Delhi nominee (**Rayat-i-Ala** style); **Alam Shah** abdicated to **Bahlul Lodi** in **1451**.
+
 26. **Bahlul Lodi** founded the first **Afghan** Sultanate dynasty, issued the **Bahluli** coin, and annexed **Sharqi Jaunpur (1484)**; **Sikandar Lodi** built up **Agra** (आगरा) and used **Gaz-i-Sikandari**; **Ibrahim Lodi** (**1517–1526**) was the last Delhi Sultan.
+
 27. **Iltutmish** institutionalised the **Iqta** (इक्ता) system in India; **Siyasatnama** (निजाम-उल-मुल्क) (Nizam-ul-Mulk (निजाम-उल-मुल्क)) is the classical source on Muqti duties; Iqta revenue went to the **Muqti** (मुक़्ती / वली), not directly to the Sultan; **Khalsa** (ख़ालिसा) was crown land.
+
 28. **Khams** (ख़म्स) was one-fifth of war booty; **jizya** (जज़िया) was the tax on non-Muslims.
+
 29. Admin facts: **Diwan-i-Insha** (दीवान-ए-इंशा) = correspondence; **Diwan-i-Tan** (दीवान-ए-तन) = salaries/jagirs; **Mustarfi** (मुस्तौफ़ी) = audit; **Mushrif** (मुशरिफ़) = accounts/records; **Vakianvis** (वाक़ियानवीस) = firmans/events list; **Khareetadar** (खरीतादार) = despatch of decrees.
+
 30. **Tarikh-i-Firoz Shahi** is by **Barani** (बरनी) (or **Afif** for Firoz’s reign alone); **Tughlaqnama** (तुग़लक़नामा) is by **Amir Khusrau** (अमीर खुसरो), not Ibn Battuta; **Rihla** is Ibn Battuta’s travel book.
+
 31. **Tabaqat-i-Nasiri** is by **Minhaj**; Amir Khusrau wrote **Khazain-ul-Futuh** and **Khaliq-e-Bari**; **Rag Vibodh** (राग विबोध) is **Somnath’s** music treatise (**1609**), not Khusrau’s.
+
 32. Architecture facts: **Sultan Garhi** = Iltutmish; **Red Palace** = Balban; **Jamat Khana** = Alauddin; **Dhai Din Ka Jhopra** = Aibak; **Tughlaqabad** = Ghiyasuddin; **Hauz Khas** = Firoz.
+
 33. **Qutub (कुतुब) Minar** (कुतुब मीनार) was started by Aibak and finished by Iltutmish; **Firuz** repaired the fourth storey and added the fifth; **Alai Darwaza** (अलाई दरवाज़ा) is Alauddin’s gateway of **1311**.
+
 34. **Bakhtiyar Khalji** took **Odantapuri** (उदंतपुरी), destroyed **Nalanda** (नालंदा) and **Vikramshila** (विक्रमशिला), took **Nadia** (~**1204**), and made **Lakhnauti** his capital; **Lakshmana Sena** fled to East Bengal.
+
 35. Ghori’s coins (रूपक) show **Goddess Lakshmi** with Arabic **Kalma**; Mahmud issued bilingual silver (रूपक) with Sanskrit **“Avyaktamekam Muhammad Avatar Nripati Mahmud”**.
+
 36. After Tarain, Ghori granted the first Indian **iqta** charge to **Qutbuddin Aibak** (कुतुबुद्दीन ऐबक) (**Kuhram** and **Samana**); **Iltutmish** later made Iqta the Sultanate’s regular framework; **Timur** sacked Delhi in **1398**.
-37. UP facts: **Chandawar** **1194**; **Jaunpur** (जौनपुर) annexed **1484**; **Kol (Aligarh (अलीगढ़))** garrison; do not confuse **Sikandar (Agra)** with **Ibrahim (Panipat 1526)**.
+
+37. **Key Historical Milestones in Uttar Pradesh**:
+    - **Battle of Chandawar (1194):** Muhammad Ghori defeated Jaichandra of Kannauj.
+    - **Jaunpur Sultanate Annexation (1484):** Annexed to the Delhi Sultanate by Bahlul Lodi.
+    - **Foundation of Agra (1504):** Founded by **Sikandar Lodi**, who shifted the sultanate capital to Agra in 1506.
+    - **First Battle of Panipat (1526):** Babur defeated Ibrahim Lodi, concluding the Delhi Sultanate.
+
 38. Turkish success rested on Rajput (राजपूत) **disunity** after Pratihara (गुर्जर-प्रतिहार) decline — Chauhans, Gahadavalas, Chandelas (**Vidyadhar** alone held Mahmud in **1019–20**), and Paramaras fought separately.
-39. Ghaznavids **raided**; Ghurids **conquered and stayed** — that contrast is the first Turkish-invasion trap. **Firdausi ≠ Firishta (फरिश्ता)** (Shahnama vs Bijapur (बीजापुर) chronicle).
+
+39. **Ghaznavid vs Ghurid Invasions**: Mahmud of Ghazni (1000–1027 CE) conducted military raids primarily for temple wealth and plunder (chronicled by Firdausi in the *Shahnama*); in contrast, Muhammad Ghori (1175–1206 CE) laid the permanent foundation of Muslim rule in northern India.
+
 40. Longest Sultanate house is often **Tughlaq**; shortest major house is often **Khalji**; first Afghan house is **Lodi**.
+
 41. **Mubarak Shah Khalji** declared himself **Khalifa** and relaxed Alauddin’s controls; **Khusrau Khan**’s brief usurpation ended with Ghazi Malik’s victory (**1320**).
+
 42. **Yahiya Sirhindi**’s *Tarikh-i-Mubarak Shahi* is the main Sayyid-age chronicle; **Mubarakabad** on the Yamuna is Mubarak Shah Sayyid’s city, not a Khalji monument.
+
 43. **Chahalgani / Chalisa (चहलगानी / चालीसा)** was the corporate body of forty powerful Turkish slave-officers created by **Iltutmish** and subsequently liquidated by **Balban** to restore absolute monarchical prestige.
-44. **Balban** introduced the extreme Persian court ceremonies of **Sijda (प्रणिपात / prostration)** and **Paibos (चरण चुंबन / kissing the monarch's feet)**, tracing his own ancestry to the legendary Turanian hero **Afrasiyab**.
-45. **Alauddin Khalji** was the first Delhi Sultan to fix land revenue strictly on **measurement of land (मसाहत / Masahat)** using the standard unit **Biswa**, charging **50% (half of gross produce)** in the fertile Doab.
-46. **Dagh (घोड़ों को दागना / branding of horses)** and **Chehra (सैनिकों का हुलिया / descriptive roll of soldiers)** were strictly instituted by **Alauddin Khalji** to prevent fraudulent troop substitutions.
-47. **Muhammad bin Tughlaq** established an advanced agricultural loan system termed **Sondhar (सोंधर)** and **Takkavi (तकावी)** loans distributed to peasants through his new agricultural ministry **Diwan-i-Kohi**.
-48. **Firoz Shah Tughlaq** was the first Delhi Sultan to levy a dedicated **irrigation cess (हक-ए-शर्ब / Haqq-i-Sharb)** at the rate of **10% (1/10th of crop produce)** on lands irrigated by state canals.
-49. **Sikandar Lodi** founded the city of **Agra in 1504 CE** and shifted the imperial capital there in **1506 CE** to better control the Rajput borderlands and trade routes of the Chambal-Yamuna basin.
-50. **First Battle of Panipat (21 April 1526)** marked the decisive defeat and death of **Ibrahim Lodi** — the only Delhi Sultan to die on the battlefield — ending the Delhi Sultanate and establishing Mughal rule under **Babur**.
-51. **Qutb-ud-din Aibak (1206–1210) - 'Lakh Baksh':** Founder of the Slave / Mamluk Dynasty; former slave of Muhammad Ghori; ruled from Lahore; carried titles *Malik* and *Sipahsalar* (never struck coins or read Khutbah in his own name); famous for excessive generosity as **'Lakh Baksh'** (giver of lakhs); laid foundation of **Qutb Minar** in Delhi (dedicated to Sufi saint Khwaja Qutb-ud-din Bakhtiyar Kaki); built **Quwwat-ul-Islam Mosque** in Delhi and **Adhai Din Ka Jhonpra** in Ajmer; died in 1210 of injuries sustained while playing **Chaugan (Polo)** at Lahore.
-52. **Iltutmish (1211–1236) - Real Founder of Delhi Sultanate:** Secured letter of investiture (*Mansur*) from Abbasid Caliph Al-Mustansir of Baghdad (1229) assuming title of *Sultan-i-Azam*; organized the aristocratic oligarchy of forty Turkish nobles known as **Turkan-i-Chahalgani (The Forty / Chalisa)**; introduced the **Iqta System** (land revenue assignments in lieu of cash salary to officers); introduced the pure Arabic coinage in India: silver coin **Tanka (175 grains)** and copper coin **Jital**; completed construction of Qutb Minar; successfully averted Mongol invasion by politely refusing shelter to Jalal-ud-din Mangbarni (Shah of Khwarizm) chased by Genghis Khan (1221).
-53. **Razia Sultan (1236–1240):** First and only female Muslim monarch of the Delhi Sultanate; daughter of Iltutmish (nominated by him over incompetent sons); abandoned the veil (*purdah*), held open court dressed in male tunic (*qaba*) and hat (*kulah*), and rode elephants; appointed Abyssinian slave **Jamal-ud-din Yaqut** to the high military post of *Amir-i-Akhur* (Master of Royal Stables), provoking conservative Turkish nobles (*The Forty*); married rebellious governor **Malik Ikhtiyar-ud-din Altunia** of Bhatinda; defeated and killed near Kaithal (Haryana) by bandits while fleeing.
-54. **Ghiyas-ud-din Balban (1266–1287) - Blood and Iron Policy:** Smashed the power of the *Turkan-i-Chahalgani*; propounded the divine theory of kingship (*Niyabat-i-Khudai* - Deputy of God on Earth; *Zill-i-Ilahi* - Shadow of God); enforced Persian court etiquettes of **Sijda** (prostration) and **Paibos** (kissing the Sultan's feet); introduced the Persian spring festival of **Nauroz**; organized the imperial spy network (**Barid-i-Mamalik**); created separate military department (**Diwan-i-Arz**) under Imad-ul-Mulk; defended North-West frontier against Mongols by building chain of forts, where his favourite son Prince Muhammad fell fighting in 1285.
-55. **Alauddin Khalji (1296–1316) - Market Regulations & Price Control:** Formulated centralized price control system in Delhi under **Shahna-i-Mandi** (market superintendent) and *Diwan-i-Riyasat*; established 4 separate specialized markets: (1) Grain market (*Mandi*), (2) Cloth and dry fruits market (*Sarai-i-Adl*), (3) Horses, slaves, and cattle market, (4) General merchandise market; enforced draconian punishments for under-weighing (cutting equal weight of flesh from vendor's body); maintained royal grain reserves in state granaries to prevent famine price hikes.
-56. **Alauddin's Military & Revenue Innovations:** First Sultan to maintain a permanent, centralized standing army paid fully in **cash**; introduced system of **Dagh** (branding of army horses to prevent substitution) and **Chehra / Huliya** (descriptive descriptive rolls of soldiers); introduced measurement of land (*Masahat*) based on standard unit *Biswa*; fixed state revenue at **50% of gross agricultural produce**; imposed two new taxes: **Ghari** (house tax) and **Charai** (pasture grazing tax); created revenue department **Diwan-i-Mustakhraj** to collect arrears.
-57. **Malik Kafur's Deccan Campaigns:** Alauddin's military general (a converted Gujarati Hindu eunuch slave purchased at Khambhat for 1,000 dinars - **Hazar Dinari**); led consecutive expeditions subduing: (1) **Yadavas of Devagiri** (King Ramachandra Deva, awarded title *Rai Rayan*); (2) **Kakatiyas of Warangal** (King Prataparudra II surrendered legendary **Koh-i-Noor diamond** to Kafur in 1310); (3) **Hoysalas of Dvarasamudra** (King Veera Ballala III); (4) **Pandyas of Madurai** (Sundara Pandya); built mosque at Rameswaram.
-58. **Muhammad bin Tughlaq (1325–1351) - Five Ambitious Experiments:** Highly educated intellectual yet mercurial visionary; (1) **Taxation in Doab (1326):** Increased land revenue in fertile Ganga-Yamuna Doab during severe drought, precipitating peasant rebellion; (2) **Transfer of Capital (1327):** Shifted capital from Delhi to **Devagiri (renamed Daulatabad)** in Maharashtra to control South India better; forced entire civilian population of Delhi to march 1,500 km; hundreds died on way; experiment abandoned after 2 years; (3) **Introduction of Token Currency (1330):** Issued copper and brass coins on par with silver Tanka; lacked state monopoly on minting, leading to counterfeit coinage in 'every Hindu goldsmith's house' (*Khana-i-Zargar*); cancelled tokens, redeeming all copper coins with pure gold/silver from treasury; (4) **Khurasan Expedition:** Mobilized massive standing army of 370,000 soldiers for 1 year with advance pay, but abandoned scheme; (5) **Qarachil Expedition (Kumaon Himalayas):** Entire army perished in mountainous snow and guerrilla ambushes.
-59. **Ibn Battuta's Travels (1333–1342):** Moroccan globetrotter from Tangier; arrived at Delhi in 1333; Muhammad bin Tughlaq appointed him **Qazi (Chief Judge) of Delhi** for 8 years; sent him as imperial ambassador to Mongol Yuan court in China (1342); authored celebrated Arabic travelogue **Rihla** ('The Travel'); described postal system (*Ulaq* [horse-post] and *Dawa* [foot-post]), Sati rituals, and Indian trade.
-60. **Firoz Shah Tughlaq (1351–1388) - Administrative & Welfare Projects:** Built 5 major **irrigation canal networks** (longest from Yamuna to Hisar, 150 miles); levied water cess **Haqq-i-Sharb (10% of produce)** approved by Ulema; founded 300 new cities: **Fatehabad, Hisar, Firozpur, Jaunpur** (named after cousin Jauna Khan / Muhammad bin Tughlaq), and **Firozabad (Delhi)**; established hospital **Dar-ul-Shifa (Shifakhana)** offering free medicine; created employment bureau and marriage bureau (*Diwan-i-Khairat*); maintained 180,000 slaves managed by separate department **Diwan-i-Bandagan**; first Sultan to impose **Jizya on Brahmins**.
-61. **Timur's Devastating Invasion of India (1398):** Turco-Mongol conqueror Amir Timur (Tamerlane) of Samarkand invaded North India during reign of last Tughlaq Sultan, **Nasir-ud-din Mahmud Shah**; captured and plundered Delhi in December 1398, orchestrating catastrophic slaughter of 100,000 citizens; appointed **Khizr Khan** as his deputy in Multan and Lahore, who founded the **Sayyid Dynasty (1414–1451)**.
+
+44. **Alauddin Khalji** was the first Delhi Sultan to fix land revenue strictly on **measurement of land (मसाहत / Masahat)** using the standard unit **Biswa**, charging **50% (half of gross produce)** in the fertile Doab.
+
+45. **Dagh (घोड़ों को दागना / branding of horses)** and **Chehra (सैनिकों का हुलिया / descriptive roll of soldiers)** were strictly instituted by **Alauddin Khalji** to prevent fraudulent troop substitutions.
+
+46. **Firoz Shah Tughlaq** was the first Delhi Sultan to levy a dedicated **irrigation cess (हक-ए-शर्ब / Haqq-i-Sharb)** at the rate of **10% (1/10th of crop produce)** on lands irrigated by state canals.
+
+47. **Sikandar Lodi** founded the city of **Agra in 1504 CE** and shifted the imperial capital there in **1506 CE** to better control the Rajput borderlands and trade routes of the Chambal-Yamuna basin.
+
+48. **Iltutmish (1211–1236) - Real Founder of Delhi Sultanate:** Secured letter of investiture (*Mansur*) from Abbasid Caliph Al-Mustansir of Baghdad (1229) assuming title of *Sultan-i-Azam*; organized the aristocratic oligarchy of forty Turkish nobles known as **Turkan-i-Chahalgani (The Forty / Chalisa)**; introduced the **Iqta System** (land revenue assignments in lieu of cash salary to officers); introduced the pure Arabic coinage in India: silver coin **Tanka (175 grains)** and copper coin **Jital**; completed construction of Qutb Minar; successfully averted Mongol invasion by politely refusing shelter to Jalal-ud-din Mangbarni (Shah of Khwarizm) chased by Genghis Khan (1221).
+
+49. **Ghiyas-ud-din Balban (1266–1287) - Blood and Iron Policy:** Smashed the power of the *Turkan-i-Chahalgani*; propounded the divine theory of kingship (*Niyabat-i-Khudai* - Deputy of God on Earth; *Zill-i-Ilahi* - Shadow of God); enforced Persian court etiquettes of **Sijda** (prostration) and **Paibos** (kissing the Sultan's feet); introduced the Persian spring festival of **Nauroz**; organized the imperial spy network (**Barid-i-Mamalik**); created separate military department (**Diwan-i-Arz**) under Imad-ul-Mulk; defended North-West frontier against Mongols by building chain of forts, where his favourite son Prince Muhammad fell fighting in 1285.
+
+50. **Alauddin's Military & Revenue Innovations:** First Sultan to maintain a permanent, centralized standing army paid fully in **cash**; introduced system of **Dagh** (branding of army horses to prevent substitution) and **Chehra / Huliya** (descriptive descriptive rolls of soldiers); introduced measurement of land (*Masahat*) based on standard unit *Biswa*; fixed state revenue at **50% of gross agricultural produce**; imposed two new taxes: **Ghari** (house tax) and **Charai** (pasture grazing tax); created revenue department **Diwan-i-Mustakhraj** to collect arrears.
+
+51. **Malik Kafur's Deccan Campaigns:** Alauddin's military general (a converted Gujarati Hindu eunuch slave purchased at Khambhat for 1,000 dinars - **Hazar Dinari**); led consecutive expeditions subduing: (1) **Yadavas of Devagiri** (King Ramachandra Deva, awarded title *Rai Rayan*); (2) **Kakatiyas of Warangal** (King Prataparudra II surrendered legendary **Koh-i-Noor diamond** to Kafur in 1310); (3) **Hoysalas of Dvarasamudra** (King Veera Ballala III); (4) **Pandyas of Madurai** (Sundara Pandya); built mosque at Rameswaram.
+
+52. **Ibn Battuta's Travels (1333–1342):** Moroccan globetrotter from Tangier; arrived at Delhi in 1333; Muhammad bin Tughlaq appointed him **Qazi (Chief Judge) of Delhi** for 8 years; sent him as imperial ambassador to Mongol Yuan court in China (1342); authored celebrated Arabic travelogue **Rihla** ('The Travel'); described postal system (*Ulaq* [horse-post] and *Dawa* [foot-post]), Sati rituals, and Indian trade.
+
+53. **Timur's Devastating Invasion of India (1398):** Turco-Mongol conqueror Amir Timur (Tamerlane) of Samarkand invaded North India during reign of last Tughlaq Sultan, **Nasir-ud-din Mahmud Shah**; captured and plundered Delhi in December 1398, orchestrating catastrophic slaughter of 100,000 citizens; appointed **Khizr Khan** as his deputy in Multan and Lahore, who founded the **Sayyid Dynasty (1414–1451)**.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -239,7 +290,7 @@ The correct chronological order of military expeditions undertaken during the re
 3. **4. Chittor (1303 CE):** Besieged and conquered from Guhila ruler Rawal Ratan Singh; renamed *Khizrabad* after prince Khizr Khan.
 4. **3. Warangal (1309–1310 CE):** Southern campaign led by general Malik Kafur against Kakatiya ruler Prataparudra II, who surrendered vast treasures including the Koh-i-Noor diamond.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Rajasthan forts (**Ranthambore 1301 → Chittor 1303**) preceded the deep peninsular Deccan campaigns (**Warangal 1309–1310, Dvarasamudra 1311, Madurai 1311**).</div>
   </div>
 </div>
@@ -261,7 +312,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **Assertion (A) is correct:** Under the Delhi Sultanate agrarian and fiscal framework, crown-controlled territory was divided broadly into two primary categories: **Khalsa** (lands managed directly by the central revenue ministry, whose collections flowed straight into the royal treasury) and **Iqtas / Jagirs** (tracts assigned to military commanders and nobles in lieu of cash salaries).
 - **Reason (R) is false:** **Jagirs / Iqtas were NOT under the direct administrative control of the State.** Instead, they were assigned to *Muqtis* or *Iqtadars*, who collected land revenue locally, maintained mandatory military contingents from these proceeds, deducted their own maintenance expenses, and remitted only the surplus balance (*Fawazil*) to the Sultan. It was **Khalsa** land that was kept under the direct management and revenue collection of the central state.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Khalsa* = Crown land under direct royal supervision.
 - *Iqta / Jagir* = Assigned revenue land granted for military service and maintenance.</div>
   </div>
@@ -286,7 +337,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **Pair C: Hamida Banu Begum — Wife of Alauddin Khilji (INCORRECT):** **Hamida Banu Begum (Maryam Makani)** was the wife of the second Mughal Emperor **Humayun** and the mother of **Akbar the Great**. She belongs to the 16th-century Mughal dynasty, not the 13th/14th-century Khalji dynasty.
 - **Pair D: Gulbadan Begum — Daughter of Babur (Correct):** Gulbadan Begum was Babur's daughter, Humayun's sister, and author of the historical memoir *Humayun-nama*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - UPPCS regularly mixes prominent medieval royal women across dynasties: Hamida Banu and Gulbadan are **Mughal**, whereas Shah Turkan and Razia are **Mamluk/Slave Dynasty**.</div>
   </div>
 </div>
@@ -309,7 +360,7 @@ The correct chronological order of military expeditions undertaken during the re
 - Firoz Shah, who patronized translation from indigenous languages, commissioned the eminent court scholar **Azzuddin Khalid Khani (Azizuddin Khan)** to translate selected texts (around 300 volumes on astronomy, music, and omens) into Persian verse.
 - The resulting famous Persian compilation was titled **Dalail-i-Firoz Shahi** (*Arguments / Proofs of Firoz Shah*).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The Nagarkot Sanskrit translation (*Dalail-i-Firoz Shahi*) was authored by **Azizuddin Khan**.
 - Do not confuse him with 17th-century Mughal translators or Persian chroniclers like Ziauddin Barani and Shams-i Siraj Afif.</div>
   </div>
@@ -344,7 +395,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **C. Jamat Khana Masjid → 1. Alauddin Khalji:** Oldest intact congregational mosque in Delhi constructed entirely in Islamic architectural style (true arch and dome), located at Nizamuddin.
 - **D. Dhai Din Ka Jhopra → 2. Qutbuddin Aibak:** Early mosque built at **Ajmer** (Rajasthan) in 1192–1199 CE on the orders of Aibak, converting a Sanskrit college into a mosque with pillared cloisters.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Sultan Garhi (First tomb) = **Iltutmish**.
 - Dhai Din Ka Jhopra is located at **Ajmer**, built by **Qutbuddin Aibak** (not Delhi).</div>
   </div>
@@ -386,7 +437,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **C. Mushrif → 1. Looked after accounts / records:** Imperial accountant general and keeper of revenue ledgers and financial registers.
 - **D. Vakianvis → 2. Maintained list of imperial firmans / news-writer:** Royal court intelligencer and official recorder who documented Sultan's decrees (*firmans*) and court proceedings.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Distinguish the financial duo: **Mushrif** = Accountant / ledger keeper vs. **Mustarfi** = Auditor.
 - *Khareetadar* dispatched royal letters/diplomatic bags, distinct from *Vakianvis* who recorded daily decrees.</div>
   </div>
@@ -411,7 +462,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **Pair C: Tughlaqnama — Ibn Battuta (INCORRECT):** The **Tughlaqnama** was composed by the great poet **Amir Khusrau** (commemorating the rise of Ghiyasuddin Tughlaq and the defeat of Khusrau Khan in 1320 CE). **Ibn Battuta** authored the celebrated travelogue **Kitab-ur-Rihla** (*The Travels*).
 - **Pair D: Humayunnama — Gulbadan Begam (Correct):** Written by Babur's daughter and Humayun's sister at Akbar's request.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Tughlaqnama* = **Amir Khusrau**.
 - *Rihla* = **Ibn Battuta**.
 - *Tarikh-i-Firozshahi* was authored independently by **Ziauddin Barani** and **Shams-i-Siraj Afif**.</div>
@@ -436,7 +487,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **Statement 2 is correct:** **Muhammad bin Qasim** defeated Raja Dahir at the Battle of Rawar in **712 CE**, annexing Sindh to the Umayyad Caliphate.
 - **Statement 3 is incorrect:** The **Chachnama** (originally written in Arabic and translated into Persian by Ali Kufi) records the history of the Chach dynasty and the Arab conquest of Sindh with its capital at **Aror (Al-Ror)**, completely independent of Delhi.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Arab capital of early Sindh was **Aror / Mansurah**, NOT Delhi.
 - First Muslim invader of India = **Muhammad bin Qasim (712 CE)**.
 - First Turkish invader of India = **Sabuktigin (977 CE)**.</div>
@@ -472,7 +523,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **C. Second Battle of Tarain → 1. 1192; Ghori wins:** Decisive battle where Ghori used superior cavalry tactics to defeat and capture Prithviraj, laying the foundation of Turkish rule in north India.
 - **D. Battle of Chandawar → 4. 1194; Jay Chandra killed:** Muhammad Ghori defeated Gahadavala king **Jayachandra** of Kannauj/Banaras near modern Firozabad/Etawah.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Ghori's first defeat in India was NOT at Tarain (1191), but at **Kayadara/Mount Abu in 1178** by **Naika Devi / Solankis of Gujarat**.</div>
   </div>
 </div>
@@ -495,7 +546,7 @@ The correct chronological order of military expeditions undertaken during the re
 - **Reason (R) is correct:** **Mahmud of Ghazni** conducted seventeen destructive military campaigns (1000–1026 CE) essentially designed to plunder wealth, demolish iconic temples (e.g. Somnath), and finance his Central Asian empire, returning to Ghazni after each raid. In contrast, **Muhammad Ghori** aimed at permanent territorial empire-building in India; he appointed resident viceroys (like Qutbuddin Aibak), established permanent garrisons, created *Iqtas*, and issued local coinage.
 - **Why (R) explains (A):** The contrasting institutional models—plunder-and-retreat versus conquest-and-colonize—directly explains why Ghori founded an enduring Muslim empire in India while Ghazni left only an isolated province in Punjab.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Mahmud of Ghazni = Plunder and return.
 - Muhammad Ghori = Territorial conquest and founding of state structures.</div>
   </div>
@@ -522,7 +573,7 @@ The Delhi Sultanate comprises five successive dynasties:
 4. **5. Sayyid Dynasty (1414–1451 CE):** Founded by Khizr Khan (37 years).
 5. **3. Lodi Dynasty (1451–1526 CE):** Founded by Bahlul Lodi; ended at First Panipat (75 years — first Afghan dynasty).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Longest reigning dynasty = **Tughlaq** (94 years).
 - Shortest reigning dynasty = **Khalji** (30 years).
 - First Afghan dynasty = **Lodi**.</div>
@@ -547,7 +598,7 @@ The Delhi Sultanate comprises five successive dynasties:
 - **Pair 2: Iltutmish — first lasting Delhi capital (Correct):** Shamsuddin Iltutmish permanently shifted the capital from Lahore to **Delhi**, making it the enduring imperial seat.
 - **Pair 3: Aibak — title "Sultan" as regular style (INCORRECT):** Aibak never assumed sovereign regalia: he never had the *Khutba* read in his name, did not strike coins in his name, and styled himself modestly as **Malik** and **Sipahsalar** (commander) under Ghorid overlordship. It was **Iltutmish** who obtained formal recognition (*Manshur*) from the Abbasid Caliph of Baghdad in 1229 CE and took the sovereign title of *Sultan*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - First de facto ruler = **Qutbuddin Aibak** (ruled as *Malik/Sipahsalar* from Lahore; known as *Lakh Baksh*).
 - First real sovereign Sultan of Delhi = **Iltutmish** (capital Delhi; Caliphal investiture 1229).</div>
   </div>
@@ -571,7 +622,7 @@ The Delhi Sultanate comprises five successive dynasties:
 - **Statement 2 is correct:** He introduced the system of **Dagh** (branding of horses with the royal emblem) to prevent corrupt soldiers from presenting hired or substandard packhorses during military inspections.
 - **Statement 3 is correct:** He introduced **Chehra / Huliya** (detailed physical descriptive muster rolls of every recruit) to prevent fraudulent proxy substitutions on the battlefield.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Dagh = Branding of warhorses.
 - Chehra / Huliya = Descriptive identity rolls of soldiers.
 - Both reforms were later revived on a grand scale by **Sher Shah Suri** and **Akbar**.</div>
@@ -596,7 +647,7 @@ The Delhi Sultanate comprises five successive dynasties:
 - **Statement 2 is incorrect:** **Shahna-i-Mandi** was the supreme market superintendent under **Alauddin Khalji's** market regulations, NOT an officer of Muhammad bin Tughlaq.
 - **Statement 3 is incorrect:** **Amir-i-Kohi** was the director of the agricultural development department under **Muhammad bin Tughlaq**, NOT Alauddin's market controller.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Shahna-i-Mandi* = **Alauddin Khalji** (Market inspector).
 - *Amir-i-Kohi* = **Muhammad bin Tughlaq** (Agricultural department head).</div>
   </div>
@@ -620,7 +671,7 @@ The Delhi Sultanate comprises five successive dynasties:
 - **Reason (R) is correct:** To elevate royal prestige above the nobility, Balban claimed descent from the mythical Turanian hero **Afrasiyab**, proclaimed the Sultan to be the "Shadow of God on Earth" (**Zill-i-Ilahi**) and the "Viceregent of God" (**Niyabat-i-Khudai**), and enforced strict Persian court etiquette, requiring all nobles to perform **Sijda** (prostration) and **Paibos** (kissing the Sultan's feet).
 - **Why (R) explains (A):** The institutionalization of divine titles and humiliating prostration ceremonies was the deliberate psychological instrument through which Balban visually and symbolically elevated the monarchy, directly implementing his "Blood and Iron" prestige policy.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Persian rituals **Sijda**, **Paibos**, and the spring festival **Nauroz** were introduced to Delhi by **Balban**.</div>
   </div>
 </div>

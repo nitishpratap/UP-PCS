@@ -14,55 +14,89 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Under the Constitution of India, the **Census** is a subject enumerated in **Entry 69 of the Union List (List I)** of the Seventh Schedule.
+
 2. The **Census Act, 1948** was piloted by **Sardar Vallabhbhai Patel** to provide permanent statutory authority for census operations.
+
 3. Individual census information is strictly confidential and protected from judicial disclosure under **Section 15 of the Census Act, 1948**.
+
 4. The **Registrar General and Census Commissioner of India (RGCCI)** operates under the **Ministry of Home Affairs (MHA)**.
+
 5. The first non-synchronous census in modern India was conducted in **1872** during the viceroyalty of **Lord Mayo**.
+
 6. The first complete synchronous decennial census of India was conducted in **1881** under **Lord Ripon**.
+
 7. **W. C. Plowden** was the first Census Commissioner of India during the 1881 Census.
+
 8. The **Year 1921** is known as the **"Year of the Great Divide"** in Indian demographic history because it recorded negative population growth (**-0.31%**).
+
 9. The last caste-based census covering all castes in British India was conducted in **1931** under Census Commissioner **J. H. Hutton**.
+
 10. The **1951 Census** was the **first census of independent India**, conducted under Census Commissioner **R. A. Gopalaswami**.
+
 11. **Census 2011** was the **15th National Census** of India since 1872 and the **7th Census after Independence**.
+
 12. The Census Commissioner of India for Census 2011 was **Dr. C. Chandramouli**.
+
 13. The official motto of Census 2011 was **"Our Census, Our Future"**, with the mascot of a **Female Enumerator**.
+
 14. The reference point for Census 2011 was **00:00 hours on 1st March 2011** (1st October 2010 for snowbound Himalayan areas).
+
 15. India's total population as per Census 2011 stood at **1,210.85 Million (121.08 Crore)**.
+
 16. India's population accounted for **17.5% of the total world population** in 2011, living on **2.4% of the world's land area**.
+
 17. The **Decadal Population Growth Rate** of India during 2001–2011 was **17.70%** (Annual exponential rate of **1.64%**).
+
 18. The population density of India in Census 2011 was **382 persons per square kilometer** (up from 325 in 2001).
+
 19. The overall **Sex Ratio** of India in Census 2011 was **943 females per 1,000 males** (up from 933 in 2001).
-20. The **Child Sex Ratio (0–6 years)** in Census 2011 dropped to an all-time low of **919 females per 1,000 males** (down from 927 in 2001).
-21. The effective **Literacy Rate** of India in Census 2011 was **73.0%** (Male literacy: **80.9%**, Female literacy: **64.6%**).
-22. The gender gap in literacy at the national level in 2011 stood at **16.3 percentage points**.
-23. In Census 2011, **Kerala** had the highest literacy rate (**94.0%**), while **Bihar** had the lowest (**61.8%**).
-24. **Kerala** had the highest sex ratio among Indian States (**1,084**), while **Haryana** had the lowest (**879**).
-25. Among Union Territories, **Puducherry** had the highest sex ratio (**1,037**), while **Daman and Diu** had the lowest (**618**).
-26. **Meghalaya** recorded the highest decadal population growth rate among States (**27.95%**), followed by Arunachal Pradesh (26.03%).
-27. **Nagaland** was the only Indian State to record a **negative decadal growth rate (-0.58%)** during 2001–2011.
-28. **Bihar** has the highest population density among States (**1,106 persons / sq km**), followed by West Bengal (1,028).
-29. **Arunachal Pradesh** has the lowest population density in India (**17 persons / sq km**).
-30. Among UTs, **Delhi** has the highest density (**11,320 persons / sq km**), while **Andaman & Nicobar Islands** has the lowest (**46**).
-31. The Scheduled Caste (SC) population in India was **20.14 Crore (16.63% of total population)** in 2011.
-32. The Scheduled Tribe (ST) population in India was **10.43 Crore (8.61% of total population)** in 2011.
-33. **Punjab** has the highest proportion of Scheduled Castes (**31.9%**), while **Uttar Pradesh** has the largest absolute SC population.
-34. **Madhya Pradesh** has the highest absolute Scheduled Tribe population, while **Lakshadweep (94.8%)** and **Mizoram (94.4%)** have the highest ST percentages.
-35. The States of **Punjab, Haryana, Delhi, Chandigarh, and Puducherry** have **NO notified Scheduled Tribe population**.
-36. The States of **Nagaland, Mizoram, Meghalaya, Lakshadweep, and Andaman & Nicobar Islands** have **NO notified Scheduled Caste population**.
-37. The proportion of **Urban Population** in India as per Census 2011 was **31.16%** (Rural: **68.84%**).
-38. **Goa** is the most urbanised State in India (**62.2% urban population**), while **Himachal Pradesh** is the least urbanised (**10.0%**).
-39. The total population of **Uttar Pradesh** in Census 2011 was **19.98 Crore (199,812,341)**, accounting for **16.51% of India's population**.
-40. The decadal growth rate of Uttar Pradesh during 2001–2011 was **20.22%**.
-41. The population density of Uttar Pradesh in 2011 was **829 persons per square kilometer** (4th highest among States).
-42. The sex ratio of Uttar Pradesh in 2011 was **912** (Child Sex Ratio: **902**).
-43. The overall literacy rate of Uttar Pradesh in 2011 was **67.7%** (Male: **77.3%**, Female: **57.2%**; Gap: **20.1%**).
-44. The most populous district of Uttar Pradesh is **Prayagraj (Allahabad)** (59.54 Lakh), and the least populous is **Mahoba** (8.75 Lakh).
-45. **Gautam Buddha Nagar** recorded the highest decadal growth rate in UP (**49.1%**), while **Kanpur Nagar** recorded the lowest (**9.9%**).
-46. **Ghaziabad** has the highest population density in UP (**3,971 / km²**), while **Lalitpur** has the lowest (**242 / km²**).
-47. **Jaunpur** has the highest sex ratio in UP (**1,024**), while **Gautam Buddha Nagar** has the lowest (**851**).
-48. **Gautam Buddha Nagar** has the highest literacy rate in UP (**80.12%**), while **Shravasti** has the lowest (**46.74%**).
-49. **Kanpur Nagar** has the highest female literacy rate in UP (**75.05%**), while **Shravasti** has the lowest female literacy (**34.78%**).
-50. The **Sample Registration System (SRS)** under the Registrar General of India is the premier annual source for estimating IMR, MMR, CBR, and CDR in India.
+
+20. The effective **Literacy Rate** of India in Census 2011 was **73.0%** (Male literacy: **80.9%**, Female literacy: **64.6%**).
+
+21. The gender gap in literacy at the national level in 2011 stood at **16.3 percentage points**.
+
+22. In Census 2011, **Kerala** had the highest literacy rate (**94.0%**), while **Bihar** had the lowest (**61.8%**).
+
+23. Among Union Territories, **Puducherry** had the highest sex ratio (**1,037**), while **Daman and Diu** had the lowest (**618**).
+
+24. **Meghalaya** recorded the highest decadal population growth rate among States (**27.95%**), followed by Arunachal Pradesh (26.03%).
+
+25. **Nagaland** was the only Indian State to record a **negative decadal growth rate (-0.58%)** during 2001–2011.
+
+26. **Bihar** has the highest population density among States (**1,106 persons / sq km**), followed by West Bengal (1,028).
+
+27. **Arunachal Pradesh** has the lowest population density in India (**17 persons / sq km**).
+
+28. Among UTs, **Delhi** has the highest density (**11,320 persons / sq km**), while **Andaman & Nicobar Islands** has the lowest (**46**).
+
+29. The Scheduled Caste (SC) population in India was **20.14 Crore (16.63% of total population)** in 2011.
+
+30. The Scheduled Tribe (ST) population in India was **10.43 Crore (8.61% of total population)** in 2011.
+
+31. **Punjab** has the highest proportion of Scheduled Castes (**31.9%**), while **Uttar Pradesh** has the largest absolute SC population.
+
+32. **Madhya Pradesh** has the highest absolute Scheduled Tribe population, while **Lakshadweep (94.8%)** and **Mizoram (94.4%)** have the highest ST percentages.
+
+33. The States of **Punjab, Haryana, Delhi, Chandigarh, and Puducherry** have **NO notified Scheduled Tribe population**.
+
+34. The States of **Nagaland, Mizoram, Meghalaya, Lakshadweep, and Andaman & Nicobar Islands** have **NO notified Scheduled Caste population**.
+
+35. The proportion of **Urban Population** in India as per Census 2011 was **31.16%** (Rural: **68.84%**).
+
+36. **Goa** is the most urbanised State in India (**62.2% urban population**), while **Himachal Pradesh** is the least urbanised (**10.0%**).
+
+37. The total population of **Uttar Pradesh** in Census 2011 was **19.98 Crore (199,812,341)**, accounting for **16.51% of India's population**.
+
+38. The sex ratio of Uttar Pradesh in 2011 was **912** (Child Sex Ratio: **902**).
+
+39. The most populous district of Uttar Pradesh is **Prayagraj (Allahabad)** (59.54 Lakh), and the least populous is **Mahoba** (8.75 Lakh).
+
+40. **Gautam Buddha Nagar** recorded the highest decadal growth rate in UP (**49.1%**), while **Kanpur Nagar** recorded the lowest (**9.9%**).
+
+41. **Ghaziabad** has the highest population density in UP (**3,971 / km²**), while **Lalitpur** has the lowest (**242 / km²**).
+
+42. The **Sample Registration System (SRS)** under the Registrar General of India is the premier annual source for estimating IMR, MMR, CBR, and CDR in India.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -247,15 +281,13 @@ hide:
     <span class="pyq-num">Q7</span>
     <span class="pyq-badge">UPPCS Prelims 2021</span>
   </div>
-  <div class="pyq-stem">World Population Day is observed on</div>
+  <div class="pyq-stem">According to the 2011 Census, which State of India recorded the lowest female literacy rate?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> 11 July</div><div class="pyq-opt"><span class="opt-letter">B</span> 8 May</div><div class="pyq-opt"><span class="opt-letter">C</span> 5 June</div><div class="pyq-opt"><span class="opt-letter">D</span> 16 October</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Bihar</div><div class="pyq-opt"><span class="opt-letter">B</span> Rajasthan</div><div class="pyq-opt"><span class="opt-letter">C</span> Jharkhand</div><div class="pyq-opt"><span class="opt-letter">D</span> Uttar Pradesh</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** World Population Day (UN) is 11 July; 5 June is World Environment Day; 16 October is World Food Day.
-
-**Ans: A.** 11 July.</div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> According to Census 2011, Rajasthan has the lowest female literacy rate (52.12%), followed by Bihar (51.50% rural / 53.33% total). Bihar has the lowest overall literacy (61.80%).</div>
   </div>
 </div>
 

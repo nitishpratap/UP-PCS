@@ -706,6 +706,35 @@ Prime Minister **Narendra Modi** dedicated and laid foundation stones for multip
 
 ---
 
+## Prominent National Places in News & Milestone Hubs (Ghatna Chakra Eye Drishti 2026)
+
+> **UPPCS Pattern Alert:** Match List questions frequently pair newly designated districts, unique first-of-its-kind infrastructure, and environmental/urban hubs with their respective states and districts.
+
+| Location / District / State | Milestone / Project | Date / Context | Core Prelims Facts & Significance |
+| :--- | :--- | :--- | :--- |
+| **Sanand (Gujarat)** | **Semiconductor ATMP & Satellite Plant** | Feb 2026 & Jan 2026 | Micron Technology's Semiconductor Assembly, Test & Packaging (**ATMP**) Centre inaugurated (₹22,516 crore outlay); also foundation for **'Palmnaro'**, India's first integrated private satellite manufacturing facility. |
+| **Vadinar (Gujarat)** | **Modern Ship Repair Facility** | 5 May 2026 | Cabinet Committee on Economic Affairs (CCEA) approved modern commercial ship repair hub; ₹1,570 crore joint venture between **Deendayal Port Authority (DPA)** and **Cochin Shipyard Limited (CSL)**. |
+| **Kushawati (Goa)** | **3rd District of Goa** | 31 Dec 2025 | Goa Government announced formation of the state's **3rd district** named after the **Kushawati River** in South Goa (joining North Goa and South Goa). |
+| **Hyderabad (Telangana)** | **1st Battery-Grade Lithium Refinery** | Dec 2025 | Singareni Collieries Company Limited (**SCCL**) and Altmin signed an MoU to set up India's first large-scale domestic battery-grade lithium refinery. |
+| **Juvvaladinne (Andhra Pradesh)** | **Autonomous Marine Shipbuilding Facility** | 12 March 2026 | Sagar Defence Engineering laid foundation for the **world's first autonomous marine vessel manufacturing & systems facility** at Juvvaladinne Fishing Harbour. |
+| **Kalpetta, Wayanad (Kerala)** | **1st Completely Paperless District Court** | 6 January 2026 | Chief Justice of India **Justice Surya Kant** inaugurated India's **first 100% paperless district court** at Kalpetta in Wayanad district. |
+| **Gauribidanur (Chikkaballapur, Karnataka)** | **1st Women-Led Industrial Park** | 4 February 2026 | Established by FICCI Ladies Organisation (**FLO**) as India's first industrial park owned, managed, and operated entirely by women entrepreneurs. |
+| **Bamanwas Kankar (Rajasthan)** | **1st Fully Certified Organic Panchayat** | January 2026 | Recognized as the state's first gram panchayat certified for 100% sustainable chemical-free organic farming practices. |
+| **Dhamtari (Chhattisgarh)** | **1st Online Tax Collection District** | 29 January 2026 | Became the first district in India to operationalise 100% digital property and local tax collections via the **Samarth Panchayat Portal**. |
+| **Keyi Panyor (Arunachal Pradesh)** | **1st 'Bio-Happy District'** | 2026 | Newly carved 26th district of Arunachal Pradesh officially declared as India's first eco-conscious **"Bio-Happy District"**. |
+| **Satnavari (Nagpur, Maharashtra)** | **1st 'Smart Intelligent Village'** | 2025–2026 | Developed as India's prototype smart rural settlement integrating IoT, automated waste segregation, and solar smart grids. |
+| **Yakten Village (Pakyong, Sikkim)** | **1st Digital Nomad Village** | July 2025 | Formally notified as India's first dedicated **Digital Nomad Village**, providing co-working and high-speed satellite connectivity for remote professionals. |
+| **Waddhamna (Nagpur, Maharashtra)** | **1st AI-Operated Anganwadi** | 27 July 2025 | Inaugurated as the country's first Artificial Intelligence (AI) monitored Anganwadi centre for child health tracking and interactive learning. |
+| **Balod (Chhattisgarh)** | **1st Child Marriage Free District** | October 2025 | Notified as the first complete district in India to achieve verified zero child marriage status under state administrative audit. |
+| **Gurugram (Haryana)** | **1st Automated LPG ATM** | 18 March 2026 | Bharat Petroleum Corporation Limited (**BPCL**) launched India's first automated self-service LPG dispensing ATM for composite cylinders. |
+| **Amravati (Andhra Pradesh)** | **Quantum & AI University Campus** | 20 February 2026 | National Institute of Electronics & Information Technology (**NIELIT**) and AP Government signed an MoU to build India's first dedicated Quantum Computing & AI academic campus. |
+| **Daman (UT of DNH & DD)** | **NAMO Hospital & Airport Terminal** | 5 June 2026 | PM Modi inaugurated projects worth ₹2,970 crore including NAMO Hospital, modern terminal at NAMO Airport, and an Iconic Cable Bridge. |
+| **Lakshadweep (UT)** | **Kalpeni & Kadmat Port Expansion** | 5 June 2026 | Foundation laid for ₹885 crore port development at **Kalpeni and Kadmat islands** enabling year-round all-weather berthing for 300m passenger cruise vessels. |
+| **Gandhinagar (Gujarat)** | **CBDC-Based PDS & Shivaji Statue** | Feb 2026 | Dedicated India's first **Central Bank Digital Currency (CBDC / e-Rupee) based Public Distribution System**; also 21-foot equestrian statue of Chhatrapati Shivaji Maharaj. |
+| **Kootathupatti / Alwar (Rajasthan)** | **1st Namo Biodiversity Park** | 5 October 2025 | Dedicated as Rajasthan's first Namo Biodiversity Park in Pratap Bandh, Alwar. |
+
+---
+
 ## Practice Zone — UPPCS Format
 
 > **20 questions** for this sheet only — drill after you revise the months above.

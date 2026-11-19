@@ -14,66 +14,101 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Memorise the act-year chain: **WPA 1972 → Water 1974 → FCA 1980 → Air 1981 → EPA 1986 → BDA 2002 → FRA 2006 → NGT Act 2010**.
-2. **Article 48A** (DPSP (राज्य के नीति निदेशक तत्व)) directs the State to protect the environment (पर्यावरण). **Article 51A(g)** is the citizen’s Fundamental Duty to protect nature. Do not swap them.
+
+2. **Constitutional Provisions for Environmental Protection**:
+    - **Article 48A (Part IV, DPSP):** Directs the **State** to protect and improve the environment and safeguard forests and wildlife of the country.
+    - **Article 51A(g) (Part IVA, Fundamental Duties):** Imposes a fundamental duty on **every citizen of India** to protect and improve the natural environment, including forests, lakes, rivers, and wildlife.
+
 3. **Article 21** (अनुच्छेद 21) has been read to include a healthy environment. **Article 48** is about agriculture and cattle — it is **not** the environment article (**48A** is).
+
 4. The **Environment (Protection) Act, 1986** is the post-Bhopal umbrella law under **Article 253**. Section **3** powers support EIA, CRZ, ESZ, **GEAC**, and **CGWA**. It **supplements** Water and Air Acts; it does not repeal them.
+
 5. EIA Notification and related clearances flow from **EPA**, not from the Water Act.
+
 6. The **Wildlife (Protection) Act, 1972** uses **six** Schedules. Schedules **I–IV** protect animals; Schedule **V** is vermin; Schedule **VI** covers plants. **Schedule I** is the highest protection; Schedule **V** animals may be hunted as vermin.
+
 7. Under WPA, a **National Park** (Section **35**) is stricter than a **Sanctuary** (Section **18**). Tiger Reserves rest on Section **38V** (2006 amendment path).
+
 8. The **Forest (Conservation) Act, 1980** requires prior **Central** approval before diverting forest land. CAMPA and NPV sit in this clearance world.
+
 9. The **Forest Rights Act, 2006** recognises rights of Scheduled Tribes and Other Traditional Forest Dwellers. Individual forest rights are capped around **4 hectares**, with a cutoff of **13 December 2005**, and recognition (मान्यता) begins at the **Gram Sabha** (ग्राम सभा).
+
 10. **FCA** controls **diversion** of forest land. **FRA** recognises **rights** of forest dwellers. Do not treat them as one Act.
+
 11. The **Biological Diversity Act, 2002** implements the CBD through **NBA** (national), **SBB** (state), and **BMC** (local) with People’s Biodiversity Registers.
+
 12. The **Water Act, 1974** created **CPCB (केंद्रीय प्रदूषण नियंत्रण बोर्ड)/SPCB** and the consent regime. The **Air Act, 1981** covers air pollution and NAAQS. Water is **1974**; Air is **1981** — do not reverse the years.
+
 13. Industry **consent** (CTE/CTO) is under Water/Air Acts via **SPCB**. **Environmental Clearance** is under EPA/EIA via **MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय)/SEIAA**. Forest clearance is under **FCA** via MoEFCC.
+
 14. The **NGT Act, 2010** creates the green tribunal for environmental appeals and compensation, with a six-month disposal target.
+
 15. National Forest Policy **1952** was revenue-leaning. Later practice follows National Forest Policy **1988** targets of about **33%** forest cover (वन आवरण) nationally and **66%** in hills.
-16. EPA is **1986**, not 1972. WPA is **1972**, not 1986. Mixing those years is a standard trap.
+
+16. **Milestone Environmental Acts of India**:
+    - **Wildlife (Protection) Act (WPA):** Enacted in **1972**.
+    - **Water (Prevention and Control of Pollution) Act:** Enacted in **1974**.
+    - **Forest (Conservation) Act:** Enacted in **1980**.
+    - **Air (Prevention and Control of Pollution) Act:** Enacted in **1981**.
+    - **Environment (Protection) Act (EPA):** Enacted in **1986** under Article 253.
+
 17. Schedule **V** under WPA is **not** the highest protection tier — Schedule **I** is.
+
 18. Consent is not EC, and EC is not forest clearance. Keep the three tools on separate legal tracks.
+
 19. FRA’s nodal line is tribal (आदिवासी) forest rights, not MoEFCC forest diversion under FCA.
+
 20. BDA is about biodiversity access and benefit-sharing institutions — not the same as WPA schedules or NGT appeals.
+
 21. Article **48A** binds the State as a Directive Principle; **51A(g)** binds the citizen as a duty. Both environment hooks sit beside Article **21** case law.
+
 22. Water Act creates the pollution-board architecture; EPA is the later umbrella for broader environmental regulation including EIA.
+
 23. Air Act year fact is **1981**. Pairing Air with **1974** or Water with **1981** is wrong.
+
 24. NGT hears appeals; it does not rewrite the year of EPA or replace CPCB’s standards role.
+
 25. CAMPA/NPV issues arise after forest diversion under FCA — they are not FRA Gram Sabha rights tools.
-26. Match clearance labels carefully: **SPCB consent**, **MoEFCC/SEIAA EC**, **MoEFCC forest clearance**.
-27. Wildlife and forests sit on the **Concurrent List** (समवर्ती सूची) — Centre and states both legislate.
-28. Indian courts have adopted Rio principles — **Precautionary**, **Polluter Pays**, and **Public Trust** (*Vellore Citizens’ Welfare Forum*).
-29. **Environmental law** in India combines **constitutional duties**, **statutory Acts**, and **Supreme Court/NGT jurisprudence**.
-30. **Article 48A** (DPSP) directs the **State** to protect and improve the environment and safeguard forests and wildlife.
-31. **Article 51A(g)** (Fundamental Duty) requires every **citizen** to protect and improve the natural environment.
-32. **Article 21** (Right to Life) was expanded by the Supreme Court to include the **right to a wholesome environment** (*M.C. Mehta*, *Subhash Kumar*).
-33. **Article 48** deals with **agriculture and animal husbandry** — it is **not** the environment article. Do not confuse with **48A**.
-34. **Section 6** empowers the Centre to make **rules** for environmental protection.
-35. **Environmental Clearance** under EIA is distinct from SPCB **consent** under Water/Air Acts. Large projects may need **both**.
-36. **CGWA** (regulatory authority under EPA) is **not** the same as **CGWB** (assessment board under Jal Shakti (शक्ति)).
-37. **MoEFCC** (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) is the nodal ministry for EPA implementation.
-38. **Six Schedules** classify species by protection level.
-39. **Hunting** is banned for Schedule **I–IV** species with narrow exceptions for research or public safety with permission.
-40. **National Park (Section 35)** has the **strictest** protection — no grazing or exploitation.
-41. **Wildlife Sanctuary (Section 18)** allows more regulated human use under the Chief Wildlife Warden.
-42. **Tiger Reserves** are notified under **Section 38V** (2006 amendment) with **NTCA** oversight.
-43. **Prior Central Government approval** is mandatory before using **forest land** for **non-forest purposes** like mining, dams, or industry.
-44. **Community Forest Resource (CFR)** (सामुदायिक वन संसाधन अधिकार) rights allow communities to manage and protect forest resources.
-45. **State Biodiversity Boards (SBB)** operate at state level.
-46. **Biodiversity Management Committees (BMC)** function at local panchayat level.
-47. **People's Biodiversity Registers (PBR)** document local biodiversity.
 
-### Chronological Sequence of Environmental Legislation & Governance in India
+26. Wildlife and forests sit on the **Concurrent List** (समवर्ती सूची) — Centre and states both legislate.
 
-```
-1972 ──► Wildlife (Protection) Act (WPA) ➔ Apex PA statute, hunting prohibition, statutory schedules
-1974 ──► Water (Prevention & Control of Pollution) Act ➔ Established Central & State Pollution Control Boards (CPCB/SPCB)
-1980 ──► Forest (Conservation) Act (FCA) ➔ Mandatory prior central approval for diversion of forest land
-1981 ──► Air (Prevention & Control of Pollution) Act ➔ Air pollution control; noise included via 1987 amendment
-1986 ──► Environment (Protection) Act (EPA) ➔ Post-Bhopal umbrella statute under Art 253; EIA, CRZ, ESZ notifications
-1991 ──► Public Liability Insurance Act ➔ Mandatory insurance for handling hazardous substances
-2002 ──► Biological Diversity Act (BDA) ➔ 3-tier decentralized framework: NBA (Chennai) -> SBB -> BMC
-2006 ──► Scheduled Tribes & Other Traditional Forest Dwellers (FRA) Act ➔ Individual & community forest rights
-2010 ──► National Green Tribunal (NGT) Act ➔ Specialized judicial body for environmental disputes under Article 21
-```
+27. Indian courts have adopted Rio principles — **Precautionary**, **Polluter Pays**, and **Public Trust** (*Vellore Citizens’ Welfare Forum*).
+
+28. **Environmental law** in India combines **constitutional duties**, **statutory Acts**, and **Supreme Court/NGT jurisprudence**.
+
+29. **Article 51A(g)** (Fundamental Duty) requires every **citizen** to protect and improve the natural environment.
+
+30. **Article 21** (Right to Life) was expanded by the Supreme Court to include the **right to a wholesome environment** (*M.C. Mehta*, *Subhash Kumar*).
+
+31. **Article 48 vs Article 48A**:
+    - **Article 48 (DPSP):** Mandates the organization of agriculture and animal husbandry on modern and scientific lines, and prohibits the slaughter of cows, calves, and other milch and draught cattle.
+    - **Article 48A (DPSP):** Mandates the protection and improvement of the environment and safeguarding of forests and wildlife (inserted by the 42nd Amendment, 1976).
+
+32. **Section 6** empowers the Centre to make **rules** for environmental protection.
+
+33. **Environmental Clearance** under EIA is distinct from SPCB **consent** under Water/Air Acts. Large projects may need **both**.
+
+34. **CGWA** (regulatory authority under EPA) is **not** the same as **CGWB** (assessment board under Jal Shakti (शक्ति)).
+
+35. **MoEFCC** (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) is the nodal ministry for EPA implementation.
+
+36. **Six Schedules** classify species by protection level.
+
+37. **Hunting** is banned for Schedule **I–IV** species with narrow exceptions for research or public safety with permission.
+
+38. **National Park (Section 35)** has the **strictest** protection — no grazing or exploitation.
+
+39. **Wildlife Sanctuary (Section 18)** allows more regulated human use under the Chief Wildlife Warden.
+
+40. **Tiger Reserves** are notified under **Section 38V** (2006 amendment) with **NTCA** oversight.
+
+41. **Prior Central Government approval** is mandatory before using **forest land** for **non-forest purposes** like mining, dams, or industry.
+
+42. **Community Forest Resource (CFR)** (सामुदायिक वन संसाधन अधिकार) rights allow communities to manage and protect forest resources.
+
+43. **State Biodiversity Boards (SBB)** operate at state level.
+
+44. **Biodiversity Management Committees (BMC)** function at local panchayat level.
 
 ## 📊 Quick Reference Grid
 
@@ -112,7 +147,7 @@ hide:
 
 **Ans: D.** The **Environment (Protection) Act was enacted in 1986** as India's umbrella environmental law.
 
-**Trap:** Pairing EPA with **1974** (Water Act year) or **1981** (Air Act year).</div>
+**Key Distinction: ** Pairing EPA with **1974** (Water Act year) or **1981** (Air Act year).</div>
   </div>
 </div>
 
@@ -131,7 +166,7 @@ hide:
 
 **Ans: A.** The **Water Act was passed in 1974** — not 1981.
 
-**Trap:** Reversing Water **1974** with Air **1981**.</div>
+**Key Distinction: ** Reversing Water **1974** with Air **1981**.</div>
   </div>
 </div>
 
@@ -150,7 +185,7 @@ hide:
 
 **Ans: C.** The **EIA Notification is issued under the EPA, 1986**.
 
-**Trap:** Crediting EIA to the **Water Act 1974** because pollution boards handle consent.</div>
+**Key Distinction: ** Crediting EIA to the **Water Act 1974** because pollution boards handle consent.</div>
   </div>
 </div>
 
@@ -169,7 +204,7 @@ hide:
 
 **Ans: B.** The **Bhopal Gas Tragedy (1984)** led to the **EPA in 1986**.
 
-**Trap:** Picking Stockholm 1972 (which influenced Water Act 1974) instead of Bhopal.</div>
+**Key Distinction: ** Picking Stockholm 1972 (which influenced Water Act 1974) instead of Bhopal.</div>
   </div>
 </div>
 
@@ -188,7 +223,7 @@ hide:
 
 **Ans: B.** **Schedule I** species get the **highest protection**; **Schedule V** lists **vermin**.
 
-**Trap:** Swapping Schedule **V** (vermin) with Schedule **I** (highest protection).</div>
+**Key Distinction: ** Swapping Schedule **V** (vermin) with Schedule **I** (highest protection).</div>
   </div>
 </div>
 
@@ -207,7 +242,7 @@ hide:
 
 **Ans: B.** **Forest diversion needs Central approval under the FCA, 1980**.
 
-**Trap:** Mixing **FCA 1980** (diversion) with **FRA 2006** (tribal forest rights).</div>
+**Key Distinction: ** Mixing **FCA 1980** (diversion) with **FRA 2006** (tribal forest rights).</div>
   </div>
 </div>
 
@@ -226,7 +261,7 @@ hide:
 
 **Ans: C.** **Tiger Reserves are notified under Section 38V** with NTCA oversight.
 
-**Trap:** Section **35** (National Park) or **18** (Sanctuary) distractors.</div>
+**Key Legal Provision:** Section 38V of the Wildlife (Protection) Act, 1972 mandates the statutory notification of Tiger Reserves.</div>
   </div>
 </div>
 
@@ -245,7 +280,7 @@ hide:
 
 **Ans: C.** The **NGT was created by the NGT Act, 2010**.
 
-**Trap:** **EPA 1986** or **2006** (FRA year) as false neighbours.</div>
+**Key Distinction: ** **EPA 1986** or **2006** (FRA year) as false neighbours.</div>
   </div>
 </div>
 
@@ -264,7 +299,7 @@ hide:
 
 **Ans: B.** **Water Act 1974** and **Air Act 1981** is the correct pair.
 
-**Trap:** Reversing **1974** and **1981** — the most common UPPCS trap in this chapter.</div>
+**Key Distinction: ** Reversing **1974** and **1981** — the most common Key Exam Distinction in this chapter.</div>
   </div>
 </div>
 
@@ -283,7 +318,7 @@ hide:
 
 **Ans: C.** **Bhopal 1984** preceded **EPA 1986** — both statements are correct.
 
-**Trap:** Shifting EPA to **1972** (WPA year) or Bhopal to **1986**.</div>
+**Key Distinction: ** Shifting EPA to **1972** (WPA year) or Bhopal to **1986**.</div>
   </div>
 </div>
 

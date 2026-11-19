@@ -20,59 +20,118 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Earth's Interior, Rock Typology, Rock Cycle & Endogenic Vulcanicity
+
 1. **Endogenic** processes (folding, faulting, volcanism, uplift) build relief from inside the Earth. **Exogenic** processes wear and deposit at the surface. **Gradation** = degradation + aggradation.
-2. Davis’s cycle of erosion is framed as **structure–process–time** (youth–mature–old). Penck and King modify timing, but the landform vocabulary stays useful.
-3. **Igneous** rocks are primary: **granite** is intrusive (acidic); **basalt** is extrusive (basic). Fossils belong to **sedimentary** rocks.
-4. Igneous bodies: batholith, laccolith, lopolith, phacolith; a **sill** is parallel to beds; a **dyke** cuts across beds.
+
+2. **Igneous** rocks are primary: **granite** is intrusive (acidic); **basalt** is extrusive (basic). Fossils belong to **sedimentary** rocks.
+
+3. Igneous bodies: batholith, laccolith, lopolith, phacolith; a **sill** is parallel to beds; a **dyke** cuts across beds.
+
+4. Conglomerate has rounded pebbles; breccia has angular fragments. Organic sedimentary rock pair includes coal.
+
 5. Metamorphic pairs: **limestone → marble**, **sandstone → quartzite**, **granite → gneiss**, **shale → slate / schist**. Marble and quartzite are non-foliated.
-6. **Weathering** breaks rock **in situ**. **Erosion** picks up and carries material. **Denudation** is weathering plus erosion. Chemical routes include carbonation, oxidation, hydrolysis and hydration.
-7. River load moves by traction, saltation, suspension and solution. Agents of erosion are river, wind, glacier, sea, groundwater (karst) and gravity (mass wasting).
-8. Fluvial stages: youth = **V-valley / waterfall / pothole**; mature = **meander / floodplain / levee**; old = **ox-bow / delta / peneplain**. Rejuvenation adds knickpoints, terraces and incised meanders.
-9. On a meander, the **concave** bank erodes and the **convex** bank builds a **point bar**. A **yazoo** stream is deferred behind a levee. Mountain-foot dumps are **alluvial fans**; coalescing fans form a **bajada**.
-10. Stream genetic types include consequent, subsequent, obsequent and resequent. **Antecedent** streams cut rising land; **superimposed** streams inherit a course from a cover.
-11. The **only** bird’s-foot example is the **Mississippi**. **Arcuate** examples include the **Nile** and the **Ganga–Brahmaputra**. The usual cuspate example is the **Tiber**.
-12. East-flowing Indian mouths often build deltas; **Narmada** and **Tapi** usually form estuaries into the Arabian Sea.
-13. Drainage patterns: **folded** beds → **trellis**; homogeneous rock → **dendritic**; dome → **radial**; joints / faults → **rectangular**; inward drain → **centripetal**.
-14. The classic fault-valley river tag is the **Damodar**, not the Chambal. **Narmada–Tapi** are rift / fault-line pairs as well.
-15. The **Imphal** basin is **lacustrine** (lake-filled), not loess or glacial. Kashmir Vale also has lacustrine / structural pairs. **Loess** is wind-laid silt (China belt).
-16. Structure landforms include cuesta, hogback, mesa and butte. A **mesa** is broader than a **butte**. Davis’s humid old-age plain is a **peneplain** with leftover **monadnocks**; King’s arid form is a **pediplain**.
-17. Glacial erosional forms: cirque, arête, horn, **U-valley**, hanging valley, fjord, tarn. Depositional forms: moraine, drumlin, esker, kame, outwash, erratic.
-18. A **fjord** is a drowned glacial trough. A **ria** is a drowned river valley. Do not treat them as the same estuary type.
-19. Aeolian points: **barchan** horns point **downwind**; parabolic dunes often show horns upwind. Yardang, zeugen and mushroom rocks are wind-eroded forms.
-20. Coastal deposition builds **spit, bar, tombolo and lagoon** with longshore drift. Coral reefs include fringing, barrier and atoll types. An **atoll** is horseshoe / ring around a lagoon.
-21. Karst needs **limestone plus carbonation**. **Stalactite** hangs from the **ceiling**; **stalagmite** grows from the **floor**. Forms include doline, cave, uvala and polje.
-22. River capture vocabulary includes pirate stream, beheaded stream, wind gap and elbow of capture.
-23. Conglomerate has rounded pebbles; breccia has angular fragments. Organic sedimentary rock pair includes coal.
-24. Intertrappean beds between Deccan lava flows hold **land and freshwater** fossils, not marine plant–animal assemblages.
-25. Himadri is fossil-poor crystalline rock; Lesser Himalaya carries marine fossils; Shiwalik holds human remains — keep the three belts distinct.
-26. A gorge is a steep mountain cut; a canyon is often the arid stair-step equivalent. U-valley = glacier; V-valley = youthful river.
-27. The rock cycle links magma ⇄ igneous → sedimentary → metamorphic → melt, so the same material can reappear as a different rock type.
-28. Mass wasting moves material downslope under gravity (creep, slide, flow, fall). It is an agent alongside river, wind, glacier, sea and groundwater.
-29. If the stem calls a moribund delta a **subdivision**, the answer is the **Bengal Delta** (moribund, mature, active). If it asks which river’s delta is the moribund **lobe**, the answer is the **Cauvery**.
-30. World delta locations: **Irrawaddy–southern Myanmar**; **Nile–northern Egypt**; **Indus–Sindh (Pakistan)**; **Danube–Black Sea (Romania/Ukraine)**; **Rhine–Netherlands**; **Volga–Caspian**; **Mekong–Vietnam**.
-31. The **Niger** has an inland delta in **Mali** and a sea delta in **Nigeria**. The **Amazon** meets the Atlantic in **Brazil** as a broad estuary. **Red River** delta = northern Vietnam.
-32. Indian delta States: Godavari and Krishna → **Andhra Pradesh**; Mahanadi → **Odisha**; Cauvery → **Tamil Nadu**.
+
+6. The rock cycle links magma ⇄ igneous → sedimentary → metamorphic → melt, so the same material can reappear as a different rock type.
+
+7. **Deccan Trap Volcanism (Cretaceous-Tertiary boundary, ~66 Ma):** Formed by fissure eruptions over the **Reunion Hotspot**; individual flood basalt flows are separated by sedimentary intertrappean horizons indicating quiescent periods between consecutive volcanic episodes.
+
+### Part C: Endogenic Processes: Diastrophism, Faulting, Folding & Volcanism
+
+8. Structure landforms include cuesta, hogback, mesa and butte. A **mesa** is broader than a **butte**. Davis’s humid old-age plain is a **peneplain** with leftover **monadnocks**; King’s arid form is a **pediplain**.
+
+9. The classic fault-valley river tag is the **Damodar**, not the Chambal. **Narmada–Tapi** are rift / fault-line pairs as well.
+
+### Part B: Weathering, Mass Wasting & Fluvial Geomorphology (Davis Erosion Cycle)
+
+10. **Weathering** breaks rock **in situ**. **Erosion** picks up and carries material. **Denudation** is weathering plus erosion. Chemical routes include carbonation, oxidation, hydrolysis and hydration.
+
+11. Mass wasting moves material downslope under gravity (creep, slide, flow, fall). It is an agent alongside river, wind, glacier, sea and groundwater.
+
+12. River load moves by traction, saltation, suspension and solution. Agents of erosion are river, wind, glacier, sea, groundwater (karst) and gravity (mass wasting).
+
+13. Fluvial stages: youth = **V-valley / waterfall / pothole**; mature = **meander / floodplain / levee**; old = **ox-bow / delta / peneplain**. Rejuvenation adds knickpoints, terraces and incised meanders.
+
+14. On a meander, the **concave** bank erodes and the **convex** bank builds a **point bar**. A **yazoo** stream is deferred behind a levee. Mountain-foot dumps are **alluvial fans**; coalescing fans form a **bajada**.
+
+15. Point-bar deposition on the convex bank pairs with cut-bank erosion on the concave bank — the meander migrates laterally toward the cut bank.
+
+16. A gorge is a steep mountain cut; a canyon is often the arid stair-step equivalent. U-valley = glacier; V-valley = youthful river.
+
+17. River capture vocabulary includes pirate stream, beheaded stream, wind gap and elbow of capture.
+
+18. Rejuvenation signs — knickpoints, river terraces, incised meanders — mean renewed downcutting after uplift or base-level fall.
+
+19. Davis’s cycle of erosion is framed as **structure–process–time** (youth–mature–old). Penck and King modify timing, but the landform vocabulary stays useful.
+
+20. **Peneplain vs Pediplain**: W. M. Davis termed the ultimate undulating featureless erosion plain of the fluvial cycle a **Peneplain** (with residual monadnocks); L. C. King termed the coalescence of pediments produced by scarp retreat in arid/semi-arid regions a **Pediplain** (with residual bornhardts/inselbergs).
+
+### Part C: Delta Morphology, Drainage Patterns & Genetic River Classification
+
+21. The **only** bird’s-foot example is the **Mississippi**. **Arcuate** examples include the **Nile** and the **Ganga–Brahmaputra**. The usual cuspate example is the **Tiber**.
+
+22. Bird’s-foot delta grows finger distributaries into standing water (Mississippi); arcuate deltas have a bowed seaward front (Nile / Ganga–Brahmaputra).
+
+23. **Moribund, Mature & Active Delta Subdivisions**:
+    - **Bengal Delta (Ganga–Brahmaputra):** Classically subdivided into three developmental morphological zones: (1) **Moribund Delta** (districts of Nadia, Murshidabad, and northern 24 Parganas, where distributaries have decayed and choked with silt); (2) **Mature Delta** (central plain where rivers flow along stable channels); and (3) **Active Delta** (coastal Sundarbans and Meghna estuary undergoing active seaward sedimentation).
+    - **Cauvery Delta Moribund Features:** The northern deltaic lobe of the Cauvery River system displays decaying moribund channels around the branching of the Coleroon (Kollidam) River.
+
+24. World delta locations: **Irrawaddy–southern Myanmar**; **Nile–northern Egypt**; **Indus–Sindh (Pakistan)**; **Danube–Black Sea (Romania/Ukraine)**; **Rhine–Netherlands**; **Volga–Caspian**; **Mekong–Vietnam**.
+
+25. The **Niger** has an inland delta in **Mali** and a sea delta in **Nigeria**. The **Amazon** meets the Atlantic in **Brazil** as a broad estuary. **Red River** delta = northern Vietnam.
+
+26. Mekong source is Tibet; its delta is in **Vietnam**, not Cambodia.
+
+### Part D: Exogenic Processes: Weathering, Mass Wasting, Erosion & Cycle of Erosion (Davis, Penck)
+
+27. Indian delta States: Godavari and Krishna → **Andhra Pradesh**; Mahanadi → **Odisha**; Cauvery → **Tamil Nadu**.
+
+28. East-flowing Indian mouths often build deltas; **Narmada** and **Tapi** usually form estuaries into the Arabian Sea.
+
+### Part B: Plate Tectonics, Continental Drift Theory (Wegener) & Seafloor Spreading
+
+29. West-flowing Narmada–Tapi estuary habit contrasts with east-coast delta habit — Arabian Sea macrotidal / structural factors sit behind the estuary tag.
+
+30. Stream genetic types include consequent, subsequent, obsequent and resequent. **Antecedent** streams cut rising land; **superimposed** streams inherit a course from a cover.
+
+31. Antecedent Himalayan streams keep courses while land rises; superimposed streams are let down from an older cover onto different structure below.
+
+32. Drainage patterns: **folded** beds → **trellis**; homogeneous rock → **dendritic**; dome → **radial**; joints / faults → **rectangular**; inward drain → **centripetal**.
+
 33. Dendritic rivers include Ganga and Indus plains, Godavari, Mahanadi, Krishna and Kaveri. From **Amarkantak**, Narmada west and Son toward Ganga give a **radial** spread (Mahanadi at Sihawa is outside that set).
+
 34. Indian **trellis** ground is the old folded belt of **Singhbhum** on the Chotanagpur plateau. **Rectangular** streams follow joints on **Vindhyan** rocks.
+
 35. **Centripetal** streams drain into **Loktak** and **Sambhar**. The **Sharavati** follows a **parallel** pattern down the Western Ghats.
-36. Mekong source is Tibet; its delta is in **Vietnam**, not Cambodia.
-37. Antecedent Himalayan streams keep courses while land rises; superimposed streams are let down from an older cover onto different structure below.
-38. Point-bar deposition on the convex bank pairs with cut-bank erosion on the concave bank — the meander migrates laterally toward the cut bank.
-39. Pediplain (King / arid) ≠ peneplain (Davis / humid old age). Monadnocks are resistant leftovers on a peneplain.
-40. Tombolo links an island to the mainland by a depositional bar; a spit is a free depositional finger built by longshore drift.
-41. Karst carbonation needs CO₂-charged water on limestone — sandstone country does not produce classic stalactite caves.
-42. Bird’s-foot delta grows finger distributaries into standing water (Mississippi); arcuate deltas have a bowed seaward front (Nile / Ganga–Brahmaputra).
+
+### Part D: Specialized Landforms: Karst, Glacial, Aeolian & Coastal Systems
+
+36. Karst needs **limestone plus carbonation**. **Stalactite** hangs from the **ceiling**; **stalagmite** grows from the **floor**. Forms include doline, cave, uvala and polje.
+
+37. Karst carbonation needs CO₂-charged water on limestone — sandstone country does not produce classic stalactite caves.
+
+38. Glacial erosional forms: cirque, arête, horn, **U-valley**, hanging valley, fjord, tarn. Depositional forms: moraine, drumlin, esker, kame, outwash, erratic.
+
+39. Erratics are glacier-transported blocks left far from source; they are depositional evidence, not wind yardangs.
+
+40. Hanging valleys mark tributary glaciers that did not cut as deep as the main U-trough — waterfalls often mark their mouths after ice retreat.
+
+41. A **fjord** is a drowned glacial trough. A **ria** is a drowned river valley. Do not treat them as the same estuary type.
+
+42. Aeolian points: **barchan** horns point **downwind**; parabolic dunes often show horns upwind. Yardang, zeugen and mushroom rocks are wind-eroded forms.
+
 43. Bajada is coalesced alluvial fans along a mountain front; a single fan is not yet a bajada.
-44. Erratics are glacier-transported blocks left far from source; they are depositional evidence, not wind yardangs.
-45. Hanging valleys mark tributary glaciers that did not cut as deep as the main U-trough — waterfalls often mark their mouths after ice retreat.
-46. Rejuvenation signs — knickpoints, river terraces, incised meanders — mean renewed downcutting after uplift or base-level fall.
-47. Loess is wind-laid silt; do not tag Imphal basin as loess when the teaching key is lacustrine.
-48. West-flowing Narmada–Tapi estuary habit contrasts with east-coast delta habit — Arabian Sea macrotidal / structural factors sit behind the estuary tag.
 
+44. Coastal deposition builds **spit, bar, tombolo and lagoon** with longshore drift. Coral reefs include fringing, barrier and atoll types. An **atoll** is horseshoe / ring around a lagoon.
 
----
-49. **Peneplain vs Pediplain**: W. M. Davis termed the ultimate undulating featureless erosion plain of the fluvial cycle a **Peneplain** (with residual monadnocks); L. C. King termed the coalescence of pediments produced by scarp retreat in arid/semi-arid regions a **Pediplain** (with residual bornhardts/inselbergs).
-50. **Tombolo**: A depositional coastal wave landform consisting of a spit or sand ridge that connects an offshore island to the mainland (e.g. Chesil Beach connecting Isle of Portland in England; Ram Setu / Adam's Bridge chain).
+45. Tombolo links an island to the mainland by a depositional bar; a spit is a free depositional finger built by longshore drift.
+
+46. **Tombolo**: A depositional coastal wave landform consisting of a spit or sand ridge that connects an offshore island to the mainland (e.g. Chesil Beach connecting Isle of Portland in England; Ram Setu / Adam's Bridge chain).
+
+47. The **Imphal** basin is **lacustrine** (lake-filled), not loess or glacial. Kashmir Vale also has lacustrine / structural pairs. **Loess** is wind-laid silt (China belt).
+
+48. Himadri is fossil-poor crystalline rock; Lesser Himalaya carries marine fossils; Shiwalik holds human remains — keep the three belts distinct.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -123,15 +182,11 @@ hide:
 
 | Plate Boundary Type | Relative Motion | Stress & Faulting | Representative Global Example | Landforms Created |
 |---|---|---|---|---|
-| **Divergent (Constructive)** | Moving away from each other ($\leftarrow 
-ightarrow$) | Tensional stress; Normal faulting | **Mid-Atlantic Ridge**, East African Rift Valley, Iceland | Mid-ocean ridges, central rift valleys, fissure volcanoes, new basaltic seafloor |
-| **Convergent: Ocean–Continent** | Moving toward each other ($
-ightarrow \leftarrow$) | Compressional stress; Reverse/thrust | **Andes Mountains** (Nazca plate under South American plate); **Cascade Range** | Deep ocean trenches, volcanic mountain chains, high seismicity |
-| **Convergent: Continent–Continent** | Colliding continental crust ($
-ightarrow \leftarrow$) | Intense crustal shortening & folding | **Himalayas** (Indian plate into Eurasian plate); **Alps** | Ultra-high fold mountain ranges, crustal thickening, deep earthquakes, **no volcanism** |
+| **Divergent (Constructive)** | Moving away from each other ($\leftarrow → ) | Tensional stress; Normal faulting | **Mid-Atlantic Ridge**, East African Rift Valley, Iceland | Mid-ocean ridges, central rift valleys, fissure volcanoes, new basaltic seafloor |
+| **Convergent: Ocean–Continent** | Moving toward each other ( → \leftarrow$) | Compressional stress; Reverse/thrust | **Andes Mountains** (Nazca plate under South American plate); **Cascade Range** | Deep ocean trenches, volcanic mountain chains, high seismicity |
+| **Convergent: Continent–Continent** | Colliding continental crust ( → \leftarrow$) | Intense crustal shortening & folding | **Himalayas** (Indian plate into Eurasian plate); **Alps** | Ultra-high fold mountain ranges, crustal thickening, deep earthquakes, **no volcanism** |
 | **Convergent: Ocean–Ocean** | Oceanic plate subducts under another oceanic plate | Subduction into asthenosphere | **Mariana Trench**, Aleutian Islands, Japan, Philippines | Island arc volcanic chains, ultra-deep trenches, tsunami generation |
-| **Transform (Conservative)** | Sliding past each other horizontally ($
-ightleftharpoons$) | Shear stress; Strike-slip faulting | **San Andreas Fault** (California); Alpine Fault (New Zealand) | Severe shallow earthquakes, offset streams, linear fault scarps, **no volcanism** |
+| **Transform (Conservative)** | Sliding past each other horizontally ( ⇌ ) | Shear stress; Strike-slip faulting | **San Andreas Fault** (California); Alpine Fault (New Zealand) | Severe shallow earthquakes, offset streams, linear fault scarps, **no volcanism** |
 
 ### 3. Seismic Waves & Earth Interior Diagnostics
 
@@ -204,7 +259,7 @@ ightleftharpoons$) | Shear stress; Strike-slip faulting | **San Andreas Fault** 
     <span class="pyq-num">Q3</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
   </div>
-  <div class="pyq-stem">The only classic bird’s-foot delta example in the usual set is the:</div>
+  <div class="pyq-stem">Which of the following major rivers forms a classic 'bird's foot' delta at its mouth?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Nile</div><div class="pyq-opt"><span class="opt-letter">B</span> Ganga–Brahmaputra</div><div class="pyq-opt"><span class="opt-letter">C</span> Mississippi</div><div class="pyq-opt"><span class="opt-letter">D</span> Tiber</div>
   </div>
@@ -290,7 +345,7 @@ ightleftharpoons$) | Shear stress; Strike-slip faulting | **San Andreas Fault** 
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Imphal = **lacustrine** (lake-filled) basin.
 
-**Logic:** Loess is the wind-silt distractor.</div>
+**Logic:** Moraines are depositional landforms formed by glacial action, whereas loess consists of windblown silt deposits.</div>
   </div>
 </div>
 

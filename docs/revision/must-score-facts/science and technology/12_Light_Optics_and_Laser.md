@@ -34,14 +34,24 @@ hide:
 13. **Total Internal Reflection (TIR) Conditions**: (1) Light must travel from an optically **denser to a rarer medium**, and (2) Angle of incidence must exceed the **critical angle ($i > i_c$)**.
 14. **Critical Angles for Common Media**: Water-air: $i_c \approx 48.75^\circ$; Glass-air: $i_c \approx 41.14^\circ$; Diamond-air: $i_c \approx \mathbf{24.4^\circ}$ (extremely small, causing repeated internal reflections).
 15. **Sparkle of Diamond**: A cut diamond's brilliant sparkle is due to **Total Internal Reflection** enabled by its very high refractive index ($2.42$) and tiny critical angle ($24.4^\circ$).
-16. **Applications of TIR**:
+16. **Applications of Total Internal Reflection (TIR)**:
+    - **Optical Fibres**: Light signals travel long distances without loss via repeated TIR along core ($n_{\text{core}} > n_{\text{cladding}}$); used in telecommunications and high-speed internet.
+    - **Medical Endoscopes**: Inverted image bundles of flexible optical fibres allow doctors to visually inspect internal organs (stomach, colon) non-invasively.
+    - **Mirage Formation**: In hot deserts, layers of air near the ground become hotter and optically rarer; light rays from tall trees bend away from normal until $i > i_c$, reflecting upward to simulate a pool of water.
+    - **Brilliance of Cut Diamonds**: Expertly cut diamond facets ensure light entering diamond ($i_c \approx 24.4^\circ$) suffers multiple total internal reflections before exiting through the top.
+    - **Porro Prisms**: Right-angled total reflecting prisms in binoculars and periscopes bend light by $90^\circ$ or $180^\circ$ without reflective silvering losses.
 17. **Soap Film & Bubble Colours vs Spherical Droplets**: The shimmering rainbow colors seen on soap bubbles and oil films in daylight are produced by the **Interference of light** reflecting from front and back surfaces. *(Cross-Concept Note: Liquid droplets and soap bubbles assume an inherently spherical shape due to **Surface Tension**, which minimizes surface area for a given volume; their optical brilliance and colors are due to thin-film light interference)*.
 18. **Compact Disc (CD) Iridescence**: A CD viewed in sunlight displays brilliant rainbow colors due to **Reflection and Diffraction** of light from microscopic pits and tracks behaving as a diffraction grating.
 19. **Dispersion in a Prism**: White light splits into 7 constituent colors (VIBGYOR). **Violet light has the shortest wavelength, highest frequency, travels slowest in glass, has highest refractive index, and deviates the most**. **Red light has the longest wavelength, lowest frequency, travels fastest in glass, has lowest refractive index, and deviates the least**.
 20. **Rainbow Formation Physics**: Rainbows are formed by the combined action of **refraction, dispersion, and total internal reflection** within falling raindrops.
 21. **Rainbow Colors and Position**:
+    - **Primary Rainbow**: Formed by **two refractions and one internal reflection** inside raindrops; outer arc is **Red** ($42^\circ$ angular radius), inner arc is **Violet** ($40^\circ$); brighter.
+    - **Secondary Rainbow**: Formed by **two refractions and two internal reflections** inside raindrops; outer arc is **Violet** ($53^\circ$), inner arc is **Red** ($50^\circ$); colors are reversed and intensity is fainter.
+    - **Observation Geometry**: Rainbow is always visible in the sky **opposite to the Sun** (observer's back must face the Sun; impossible to see a rainbow at noon on flat ground).
 22. **Rayleigh's Law of Scattering**: The intensity of scattered light is inversely proportional to the fourth power of its wavelength: $I \propto \frac{1}{\lambda^4}$. Shorter wavelengths (blue/violet) scatter $\approx 16$ times more than red.
-23. **Blue Sky & Red Sunset**:
+23. **Blue Sky & Red Sunset (Scattering Phenomena)**:
+    - **Blue Sky at Midday**: Gas molecules in the atmosphere have dimensions smaller than visible light wavelengths; shorter blue wavelengths ($\approx 400\text{ nm}$) scatter $\approx 16$ times more intensely than red wavelengths ($\approx 700\text{ nm}$), making the sky appear deep blue.
+    - **Red/Orange Sunset & Sunrise**: Sun rays traverse a much thicker atmospheric path at dawn and dusk; shorter blue/green wavelengths are scattered away before reaching the observer, leaving only least-scattered **longer wavelengths (Red and Orange)** to reach the eyes.
 24. **Sky Appearance to Astronauts & High-Altitude Flyers**: At very high altitudes or in outer space where there is no atmosphere to scatter light, the sky appears **completely black**.
 25. **Red Danger Signals**: Red light has the longest visible wavelength and suffers the **least atmospheric scattering**, allowing it to penetrate fog and smoke and remain visible from the greatest distance.
 26. **Green Grass Appearance**: Grass appears green because its chlorophyll **reflects green light** while absorbing red, blue, and other wavelengths.
@@ -51,10 +61,10 @@ hide:
 30. **Minimum Height of Plane Mirror**: To view one's full standing height ($H$), the minimum vertical height of a plane mirror must be **$H/2$ (half the person's height)**.
 31. **Images Between Parallel Mirrors**: When an object is placed between two parallel plane mirrors ($\theta = 0^\circ$), the number of images formed is **infinite ($\infty$)**.
 32. **Formula for Number of Images**: If two mirrors are inclined at angle $\theta$: $n = \frac{360^\circ}{\theta} - 1$ (if $360/\theta$ is even).
-33. **Concave Mirror (Converging Mirror)**:
-34. **Convex Mirror (Diverging Mirror)**:
-35. **Convex Lens (Converging Lens)**:
-36. **Concave Lens (Diverging Lens)**:
+33. **Concave Mirror (Converging Mirror)**: Focal length is negative ($f < 0$). Forms real and inverted images for all positions beyond the focus ($F$); forms an **enlarged, virtual, and erect image** when object is placed between Pole ($P$) and Focus ($F$). Applications: **Shaving and makeup mirrors**, dentist / ENT head mirrors, automobile headlights and searchlights (bulb placed at focus for parallel beam), solar cookers and concentrators.
+34. **Convex Mirror (Diverging Mirror)**: Focal length is positive ($f > 0$). **Always forms a virtual, erect, and diminished image** regardless of object distance, providing a wide field of view. Applications: **Rear-view mirrors in automobiles**, blind-spot traffic safety mirrors at sharp mountain curves, anti-theft surveillance mirrors in shops.
+35. **Convex Lens (Converging Lens)**: Thicker at center than edges; focal length is positive ($f > 0$, power $+D$). Converges parallel light rays to a real focus. Forms real, inverted images (except when object is between optical centre and focus, yielding an erect, magnified, virtual image). Applications: **Magnifying glasses (simple microscope)**, spectacles for correcting **Hypermetropia (Farsightedness)**, camera and telescope objective lenses.
+36. **Concave Lens (Diverging Lens)**: Thinner at center than edges; focal length is negative ($f < 0$, power $-D$). Diverges parallel light rays. **Always forms a virtual, erect, and diminished image** between the optical center and principal focus. Applications: Spectacles for correcting **Myopia (Nearsightedness)**, wide-angle peepholes in hotel doors, eyepieces in Galilean telescopes.
 37. **Air Bubble in Water**: An air bubble trapped inside water has convex physical surfaces, but because the refractive index of water ($1.33$) is greater than air ($1.0$), it behaves optically as a **concave (divergent) lens**.
 38. **Convex + Concave Lens in Contact**: If a convex lens and concave lens of identical focal length are placed in contact, their combined focal length is $1/F = 1/f - 1/f = 0 \implies F = \infty$. The combination acts as a **flat plane glass sheet**.
 39. **Power of Lens ($P$)**: Defined as the reciprocal of focal length in metres: $P = \frac{1}{f(\text{m})}$. Measured in **Dioptres ($D$)**. Converging (convex) lens has positive power ($+D$); diverging (concave) lens has negative power ($-D$).

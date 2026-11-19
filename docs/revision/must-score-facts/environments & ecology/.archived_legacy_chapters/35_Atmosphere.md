@@ -14,47 +14,79 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. From bottom to top the layers run **Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere**.
+
 2. The **troposphere** (क्षोभमंडल) holds weather. Temperature **falls** with height in this layer.
+
 3. The **stratosphere** (समतापमंडल) holds the **ozone layer**. Temperature **rises** with height here.
+
 4. The **mesosphere** is the **coldest** layer and is where most meteors burn.
+
 5. The **thermosphere** is very hot but thin. Auroras, the ISS path, and much of the ionosphere sit here.
+
 6. The **exosphere** is the outermost fringe and merges into space.
+
 7. Dry air composition is about **N₂ 78%**, **O₂ 21%**, **argon ~0.93%**, and **CO₂ ~0.04%**.
+
 8. **Nitrogen gas (N₂) is not a greenhouse gas.Nitrous oxide (N₂O)** is a greenhouse gas. Do not confuse the two.
+
 9. **Argon is not a greenhouse gas.** Oxygen and helium are also not greenhouse gases.
+
 10. Earth’s air is heated mainly by **long-wave terrestrial radiation (भौमिक विकिरण)** from the warmed surface, not by direct shortwave alone.
+
 11. The Sun sends **shortwave** insolation (सूर्यताप). The surface emits **longwave** radiation that warms the air.
-12. Maximum ozone concentration is in the **stratosphere**, not the troposphere.
-13. The **homosphere** (सममंडल) is well mixed to about **80 km**. Above that the **heterosphere** (विषममंडल) separates gases by mass.
-14. Tropospheric ozone (क्षोभमंडलीय ओजोन) is a pollutant and greenhouse gas. Stratospheric ozone (समतापमंडलीय ओजोन) is the UV shield.
-15. Temperature inversion and weather systems live in the troposphere. Commercial jets often cruise near the tropopause.
-16. Do not place the ozone layer in the troposphere on a match list.
-17. Mesosphere cold and thermosphere hot can both be true because density differs — thin hot air is not the same as surface heat.
-18. Exosphere atoms can escape to space. It is not a weather layer.
-19. Composition percentages are for **dry air**. Water vapour varies strongly by place and season.
-20. Atmospheric studies for climate start from this layer ladder plus greenhouse-gas composition facts.
-21. Ionosphere radio reflection is mainly a thermosphere–upper-atmosphere feature, not a troposphere fact.
-22. Stratospheric heating with height comes largely from ozone absorbing ultraviolet radiation.
-23. Never reverse the order of troposphere and stratosphere in a bottom-to-top ladder.
-24. Long-wave terrestrial radiation is the standard answer for how the lower atmosphere is heated after surface warming.
-25. **Dry air near the surface: Nitrogen ~78.08%**, **Oxygen ~20.95%**, **Argon ~0.93%**, **CO₂ ~0.04%**.
-26. **Permanent gases** (N₂, O₂, Ar) stay roughly constant in the homosphere.
-27. **Variable gases** include water vapour (0–4%), CO₂, CH₄, O₃, and aerosols.
-28. **N₂ is not a greenhouse gas**; **N₂O** is. Do not confuse N₂ with nitrogen oxides or nitrous oxide.
-29. **Argon is not a GHG** (also covered in Topic 34 greenhouse-gas questions).
-30. **Water vapour** is the strongest natural tropospheric greenhouse gas by volume, but mainly a climate **feedback**.
-31. Assertion (A): Dry air is about N₂ 78%, O₂ 21%, argon ~0.93%, CO₂ ~0.04%.
-32. Reason (R): Argon is a major greenhouse gas.
-33. Assertion (A): Stratospheric temperature rises with height largely because ozone absorbs UV.
-34. Reason (R): The ozone layer’s maximum concentration is in the stratosphere.
-35. Assertion (A): Commercial jets often cruise near the tropopause.
-36. Reason (R): The tropopause sits atop the troposphere neighbourhood.
-37. Assertion (A): Do not place the ozone layer in the troposphere on a match list.
-38. Reason (R): Maximum ozone concentration is in the stratosphere.
-39. Assertion (A): Temperature falls with height in the troposphere.
-40. Reason (R): Temperature rises with height in the stratosphere.
-41. Assertion (A): Oxygen and helium are not greenhouse gases.
-42. Reason (R): Only CO₂ among all atmospheric gases can ever affect radiation.
+
+12. The **homosphere** (सममंडल) is well mixed to about **80 km**. Above that the **heterosphere** (विषममंडल) separates gases by mass.
+
+13. Tropospheric ozone (क्षोभमंडलीय ओजोन) is a pollutant and greenhouse gas. Stratospheric ozone (समतापमंडलीय ओजोन) is the UV shield.
+
+14. Temperature inversion and weather systems live in the troposphere. Commercial jets often cruise near the tropopause.
+
+15. Do not place the ozone layer in the troposphere on a match list.
+
+16. Mesosphere cold and thermosphere hot can both be true because density differs — thin hot air is not the same as surface heat.
+
+17. Exosphere atoms can escape to space. It is not a weather layer.
+
+18. Composition percentages are for **dry air**. Water vapour varies strongly by place and season.
+
+19. Atmospheric studies for climate start from this layer ladder plus greenhouse-gas composition facts.
+
+20. Ionosphere radio reflection is mainly a thermosphere–upper-atmosphere feature, not a troposphere fact.
+
+21. Stratospheric heating with height comes largely from ozone absorbing ultraviolet radiation.
+
+22. Never reverse the order of troposphere and stratosphere in a bottom-to-top ladder.
+
+23. Long-wave terrestrial radiation is the standard answer for how the lower atmosphere is heated after surface warming.
+
+24. **Dry air near the surface: Nitrogen ~78.08%**, **Oxygen ~20.95%**, **Argon ~0.93%**, **CO₂ ~0.04%**.
+
+25. **Permanent gases** (N₂, O₂, Ar) stay roughly constant in the homosphere.
+
+26. **Variable gases** include water vapour (0–4%), CO₂, CH₄, O₃, and aerosols.
+
+27. **Argon is not a GHG** (also covered in Topic 34 greenhouse-gas questions).
+
+28. **Water vapour** is the strongest natural tropospheric greenhouse gas by volume, but mainly a climate **feedback**.
+
+29. Assertion (A): Dry air is about N₂ 78%, O₂ 21%, argon ~0.93%, CO₂ ~0.04%.
+
+30. Reason (R): Argon is a major greenhouse gas.
+
+31. Assertion (A): Stratospheric temperature rises with height largely because ozone absorbs UV.
+
+32. Reason (R): The ozone layer’s maximum concentration is in the stratosphere.
+
+33. Reason (R): The tropopause sits atop the troposphere neighbourhood.
+
+34. Assertion (A): Temperature falls with height in the troposphere.
+
+35. Reason (R): Temperature rises with height in the stratosphere.
+
+36. Assertion (A): Oxygen and helium are not greenhouse gases.
+
+37. Reason (R): Only CO₂ among all atmospheric gases can ever affect radiation.
+
 
 ## 📊 Quick Reference Grid
 

@@ -14,60 +14,106 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. The total geographical area of Uttar Pradesh is **240,928 km²**, which constitutes **7.33%** of India's total area.
+
 2. Uttar Pradesh ranks **4th in India by area** (after Rajasthan, Madhya Pradesh, and Maharashtra).
+
 3. The latitudinal extent of UP is from **$23^\circ 52'	ext{ N}$ to $31^\circ 28'	ext{ N}$**, and longitudinal extent is from **$77^\circ 03'	ext{ E}$ to $84^\circ 39'	ext{ E}$**.
+
 4. The east-to-west length of Uttar Pradesh is **650 km**, and the north-to-south width is **240 km**.
+
 5. Uttar Pradesh shares its borders with **8 States, 1 Union Territory (Delhi), and 1 Foreign Country (Nepal)**.
+
 6. The only foreign country sharing a boundary with Uttar Pradesh is **Nepal (579 km border)**.
+
 7. Exactly **7 districts of UP** share an international border with Nepal: **Pilibhit, Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Siddharthnagar, and Maharajganj**.
+
 8. **Sonbhadra** is the only district in India that shares boundaries with **4 different States**: Madhya Pradesh, Chhattisgarh, Jharkhand, and Bihar.
+
 9. **Lalitpur** district is surrounded on **three sides by Madhya Pradesh**.
+
 10. **Lakhimpur Kheri** is the **largest district in UP by area (7,680 km²)**.
+
 11. **Hapur** is the **smallest district in UP by area (660 km²)**.
+
 12. The **northernmost district** of UP is **Saharanpur**; the **southernmost district** is **Sonbhadra**.
+
 13. The **easternmost district** of UP is **Ballia**; the **westernmost district** is **Shamli**.
+
 14. Uttar Pradesh shares its **longest border** with **Madhya Pradesh (11 districts)** and its **shortest border** with **Himachal Pradesh (1 district: Saharanpur)**.
+
 15. The state capital, **Lucknow**, is surrounded by **5 districts**: Barabanki, Unnao, Raebareli, Sitapur, and Hardoi.
+
 16. The **Bhabhar tract** is a narrow, boulder-strewn porous piedmont belt at the base of the Siwalik hills where rivers sink underground.
+
 17. The **Terai tract** is a marshy, humid, swampy lowland immediately south of Bhabhar where underground streams re-emerge.
+
 18. **Sugarcane and Paddy (Rice)** are the primary commercial crops cultivated extensively in the fertile Terai belt of UP.
+
 19. **Bangar** soil is the older alluvium situated above flood levels, containing calcareous deposits known as **Kankar**.
+
 20. **Khadar** soil is the newer, highly fertile silt deposited annually in the river floodplains.
+
 21. The **Southern Plateau region** of UP is part of the ancient **Vindhyan and Bundelkhand Gneissic shield**.
+
 22. The **Bundelkhand region** in UP comprises **7 districts**: Jhansi, Jalaun, Lalitpur, Hamirpur, Mahoba, Banda, and Chitrakoot.
+
 23. The **Ganga River** enters Uttar Pradesh in **Bijnor district** and exits the state from **Ballia district** into Bihar.
+
 24. The Ganga traverses **28 districts** of Uttar Pradesh over a length of approximately **1,450 km**.
+
 25. The **Yamuna River** enters Uttar Pradesh at **Faizabad village in Saharanpur district**.
+
 26. The **Yamuna River** merges with the Ganga at the sacred **Triveni Sangam in Prayagraj**.
+
 27. The **Gomti River** originates in the plains from **Gomat Taal (Fulhar Jheel) in Pilibhit district**.
+
 28. The Gomti River flows through **Lucknow, Sultanpur, and Jaunpur** before meeting the Ganga at **Kaithi (Ghazipur)**.
+
 29. The **Ramganga River** enters the UP plains at **Bijnor (near Kalagarh)** and joins the Ganga near **Kannauj**.
+
 30. The **Chambal River** enters UP near Agra and joins the Yamuna at **Pachnada (Etawah)**.
+
 31. The badlands and deep ravines (*Beehad*) of UP are most notoriously formed along the basins of the **Chambal and Yamuna rivers**.
+
 32. The **Ken-Betwa River Link Project** is India's first river interlinking project, connecting the Ken River (Banda) with the Betwa River (Hamirpur).
+
 33. **Govind Ballabh Pant Sagar** on the Rihand River in **Sonbhadra district** is the **largest artificial reservoir in India**.
+
 34. The climate of Uttar Pradesh is classified as **Sub-tropical Humid Monsoon (*Cwg*)**.
+
 35. The summer wind in UP is a hot, dry westerly wind known as **Loo**.
+
 36. The highest summer temperatures in UP are recorded in **Agra and Jhansi**.
+
 37. The lowest average summer temperature in UP is recorded in **Bareilly**.
+
 38. Approximately **85%–90%** of UP's annual rainfall is received during the **South-West Monsoon (Bay of Bengal branch)**, locally called **Purva**.
+
 39. **Gorakhpur** district receives the **highest rainfall in UP (184.7 cm)**.
+
 40. **Mathura** district receives the **lowest rainfall in UP (54.4 cm)**.
+
 41. Winter rainfall in north-western UP is caused by **Western Disturbances** originating in the Mediterranean Sea.
+
 42. **Mar** and **Kabar** are local varieties of **Black Soil** found in the Bundelkhand region of UP.
+
 43. **Parwa** is a light yellow sandy-loam soil, while **Rakar** is a shallow reddish gravelly soil found on rocky slopes in Bundelkhand.
+
 44. **Bhur** refers to elevated sandy mounds found in the floodplains of the Ganga-Yamuna Doab.
+
 45. **Reh** or **Kallar** refers to white saline/alkaline crusts appearing on barren uncultivated lands (*Usar*) in UP.
+
 46. **Keetham Lake (Sur Sarovar)**, a Ramsar wetland site, is located in **Agra district**.
+
 47. **Bakhira Bird Sanctuary Lake**, a Ramsar wetland site, is located in **Sant Kabir Nagar district**.
+
 48. **Suraha Taal (Loknayak Bird Sanctuary)** is a large natural oxbow lake located in **Ballia district**.
+
 49. **Haiderpur Wetland**, a Ramsar site situated on the Madhya Ganga Canal, spans **Muzaffarnagar and Bijnor districts**.
+
 50. **Sarsai Nawar Wetland** in **Etawah district** is famous as a premier breeding habitat for India's State Bird, the **Sarus Crane**.
-51. **Geographical Extent & Latitudinal Span:** UP lies between **23°52'N to 31°28'N latitudes** and **77°30'E to 84°39'E longitudes**; latitudinal expansion is 7°36' and longitudinal expansion is 7°09'; East-to-West length is approximately **650 km**; North-to-South breadth is **240 km**; total geographical area is **2,40,928 sq km** (accounting for **7.33% of the total area of India**; 4th largest state after Rajasthan, MP, and Maharashtra).
-52. **Four Extreme Districts of Uttar Pradesh:** (1) Northernmost district: **Saharanpur** (borders HP, Uttarakhand, and Haryana); (2) Southernmost district: **Sonbhadra** (borders 4 states: MP, Chhattisgarh, Jharkhand, and Bihar - only district in India bordering 4 states); (3) Easternmost district: **Ballia** (borders Bihar); (4) Westernmost district: **Shamli** (carved out of Muzaffarnagar in 2011, borders Haryana).
-53. **Inter-State Borders Count:** UP borders **8 States and 1 Union Territory (Delhi)**, total 9 entities: (1) Uttarakhand, (2) Himachal Pradesh (shortest border with Saharanpur), (3) Haryana, (4) Rajasthan (borders Mathura & Agra), (5) Madhya Pradesh (longest border with 11 UP districts), (6) Chhattisgarh, (7) Jharkhand, (8) Bihar, and (9) Delhi (borders Ghaziabad & Gautam Buddha Nagar); also shares an **international border of 579 km with Nepal** across 7 districts (Pilibhit, Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Siddharthnagar, Maharajganj).
-54. **Lakhimpur Kheri & Bhadohi Area Records:** **Lakhimpur Kheri (7,680 sq km)** is the **largest district of UP by geographical area**; **Hapur / Bhadohi (Sant Ravidas Nagar, 660 sq km)** is the **smallest district by area**.
-55. **Three Distinct Physiographic Zones of UP:** (1) **Bhabhar and Terai Belt:** Narrow strip along the foothills of Shiwaliks in the north; Bhabhar is a porous pebble/boulder belt with disappearing streams; Terai is moist, marshy, humid, malaria-prone, rich in tall elephant grass and Sal forests; (2) **Gangetic Plain:** Covers 3/4th of the state; flat alluvium formed by Ganga, Yamuna, Ghaghara; divided into Upper Gangetic Plain, Middle Gangetic Plain, and Trans-Ghaghara Plain; slope is from North-West to South-East; (3) **Southern Plateau Region (Bundelkhand & Baghelkhand):** Part of Deccan Peninsular Shield; Archean granites and Vindhyan sandstones; undulating rocky terrain prone to severe droughts; covers 7 Bundelkhand districts (Jhansi, Jalaun, Lalitpur, Hamirpur, Mahoba, Banda, Chitrakoot).
+
+51. **Four Extreme Districts of Uttar Pradesh:** (1) Northernmost district: **Saharanpur** (borders HP, Uttarakhand, and Haryana); (2) Southernmost district: **Sonbhadra** (borders 4 states: MP, Chhattisgarh, Jharkhand, and Bihar - only district in India bordering 4 states); (3) Easternmost district: **Ballia** (borders Bihar); (4) Westernmost district: **Shamli** (carved out of Muzaffarnagar in 2011, borders Haryana).
 
 ## ⏱️ Timeline / Chronology
 

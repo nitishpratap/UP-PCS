@@ -14,55 +14,97 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Global environmental geography asks **where and why** Earth’s climate–biome patterns occur. Climate (temperature and rainfall) shapes biomes, biodiversity, and degradation belts.
+
 2. Major biomes to ratta: tropical rainforest (Amazon **Selva** (सेल्वा)), tropical deciduous (Indian monsoon forests), desert (**<25 cm** rain), savanna (सवाना) (scattered trees with wet–dry seasons), temperate grassland (**Prairie (प्रेयरी), Steppe (स्टेपी), Pampas, Puszta (पुस्ज़टा)**), taiga/boreal, tundra (टुंड्रा), Mediterranean chaparral, and coastal mangrove as a transitional belt.
+
 3. **Köppen** letters: **A** tropical, **B** arid, **C** temperate, **D** cold, **E** polar. India is largely monsoon (**Am** type language); Thar (थार) is hot desert (**BWh**); Gobi is cold desert (**BWk**).
+
 4. **Sahara** is the largest hot desert. **Atacama** is among the driest. **Gobi** spans **Mongolia and China**.
+
 5. Australia’s interior desert is explained mainly by **subtropical high pressure and continentality** — not by calling northern Australia “temperate.”
-6. Brazil facts: **Selva** = Amazon equatorial rainforest name; **Terra Roxa** = fertile dark volcanic soil. Both can be true together in match stems.
-7. Floral matching classics: Planting Hearth → **C.O. Sauer**; World Floral Regions → **Adolf Engler**; Cryophyte Steppe → Arctic tundra setting; **Puszta** → **Hungary**.
-8. Tribe–region facts: Bushman–Kalahari; Eskimo–northern Canada; Pygmy–Congo. **Masai are East Africa**, not West Africa.
-9. **Permafrost** (स्थायी हिम मृदा) appears in **taiga and tundra**. It is **not** a savanna feature.
-10. Global biome counts (often **14** in textbook lists) are **not** the same as India’s **ten** biogeographic zones (Rodgers and Panwar).
-11. Biome is a large climate-defined vegetation–fauna (प्राणीजात) region. Ecosystem is a local biotic–abiotic functional unit. Do not treat them as identical scales.
-12. Temperate grassland names: Pampas (Argentina), Prairie (North America), Steppe (Eurasia), Puszta (Hungary).
-13. Taiga is boreal conifer forest; tundra is moss–lichen cold treeless belt. Savanna is tropical grassland with trees.
-14. Mangrove is coastal transitional vegetation — not a purely inland terrestrial biome.
-15. Hotspot (Myers) means high endemism plus severe habitat (वास स्थान) loss (often taught as **≥70%** loss). It is not merely “any rich forest.”
-16. Gobi is cold desert Asia — not Sahara Africa and not Atacama Chile.
-17. Selva ≠ Terra Roxa. Forest name versus soil name.
-18. Masai wrong-option trap is West Africa; correct region is East Africa.
-19. India’s monsoon deciduous belt is not Amazon Selva.
-20. Permafrost continuous cover is strongest in tundra; taiga may show patches — still not savanna.
-21. Mediterranean biome is winter-rain shrubland (chaparral type), distinct from monsoon India.
-22. Desert rainfall fact **<25 cm** is the quick arid filter in many MCQs.
-23. Engler floral regions and Sauer planting hearth are cultural–biogeography matchs, not climate-classification letters.
-24. Keep “14 biomes vs 10 Indian biogeographic zones” as a numbers trap pair.
-25. **Global environmental geography** studies *where* environmental systems occur and *why* — linking physical geography (climate, relief, oceans) to biomes, biodiversity, and degradation.
-26. **Climate** (temperature + precipitation) is the primary control on biome distribution.
-27. **Latitude:** equatorial regions receive direct sunlight year-round → high productivity and biodiversity; polar regions receive oblique rays → low productivity.
-28. **Continentality:** interior continents (central Australia, central Asia) have extreme temperatures and aridity.
-29. **Altitude:** Himalaya (हिमालय), Andes, Alps show vertical zonation — tropical forest at base, alpine/nival at summit.
-30. **Ocean currents:** warm currents (Gulf Stream) mild climate; cold currents (Humboldt) support fisheries and coastal deserts (Atacama).
-31. **Subtropical highs (horse latitudes (हॉर्स अक्षांश) ~20–35° N/S)** suppress rainfall — major desert belt (Sahara, Arabian, Thar, Australian interior).
-32. **Latitudinal biodiversity gradient:** species richness highest near equator, decreases toward poles.
-33. **Tropical rainforest:** hot, wet year-round; layered canopy; highest biodiversity — Amazon (**Selva**), Congo, SE Asia, Western Ghats (पश्चिमी घाट).
-34. **Tropical deciduous:** wet–dry monsoon — sal/teak forests of peninsular India.
-35. **Desert:** typically **<25 cm** rain; sparse xerophytes — Sahara, Arabian, Gobi, Thar, Atacama.
-36. **Savanna:** tropical grassland with **scattered trees** and distinct wet/dry seasons — East Africa ("Land of Big Games"); Gir (गीर) (Gujarat) is India patch.
-37. **Temperate grassland:** few trees; fertile soils — Prairies (N America), Steppes (Eurasia), **Pampas (Argentina)**, **Puszta (Hungary)**.
-38. **Taiga (boreal):** cold winters; spruce/fir/pine; **permafrost patches** — Siberia, Canada, Scandinavia.
-39. **Tundra:** short summer; moss/lichen; **continuous permafrost** — Arctic coasts; no trees.
-40. **Mediterranean (chaparral):** wet winters, dry summers; fire-adapted shrubs — California, Mediterranean Basin, Cape Town.
-41. **Mangrove / wetland:transitional** terrestrial–aquatic — not purely terrestrial.
-42. **Köppen Group A (Tropical):** all months ≥18°C — Af rainforest, **Am monsoon**, Aw savanna. India mainly **Am**.
-43. **Group B (Arid):** evaporation > precipitation — BW desert, BS steppe. Thar **BWh** (hot); Gobi **BWk** (cold).
-44. **Group C (Temperate):** mild winters — Mediterranean Csa, humid subtropical Cwa.
-45. **Group D (Cold/Continental):** cold winters — taiga belt Siberia/Canada.
-46. **Group E (Polar):** always cold — tundra ET, ice cap EF (Antarctica).
-47. **ITCZ** seasonal shift drives monsoon and equatorial rain; failure causes Sahel drought (सूखा).
-48. **Sahara (Africa):** largest **hot desert**.
-49. **Atacama (Chile):** among the **driest** deserts on Earth — cold Humboldt Current + rain shadow (छाया).
-50. **Gobi:** cold desert extending mainly into **Mongolia and China**.
+
+6. Floral matching classics: Planting Hearth → **C.O. Sauer**; World Floral Regions → **Adolf Engler**; Cryophyte Steppe → Arctic tundra setting; **Puszta** → **Hungary**.
+
+7. Tribe–region facts: Bushman–Kalahari; Eskimo–northern Canada; Pygmy–Congo. **Masai are East Africa**, not West Africa.
+
+8. **Permafrost** (स्थायी हिम मृदा) appears in **taiga and tundra**. It is **not** a savanna feature.
+
+9. Global biome counts (often **14** in textbook lists) are **not** the same as India’s **ten** biogeographic zones (Rodgers and Panwar).
+
+10. Biome is a large climate-defined vegetation–fauna (प्राणीजात) region. Ecosystem is a local biotic–abiotic functional unit. Do not treat them as identical scales.
+
+11. Temperate grassland names: Pampas (Argentina), Prairie (North America), Steppe (Eurasia), Puszta (Hungary).
+
+12. Taiga is boreal conifer forest; tundra is moss–lichen cold treeless belt. Savanna is tropical grassland with trees.
+
+13. Mangrove is coastal transitional vegetation — not a purely inland terrestrial biome.
+
+14. Hotspot (Myers) means high endemism plus severe habitat (वास स्थान) loss (often taught as **≥70%** loss). It is not merely “any rich forest.”
+
+15. Gobi is cold desert Asia — not Sahara Africa and not Atacama Chile.
+
+16. Selva ≠ Terra Roxa. Forest name versus soil name.
+
+17. **Indigenous Pastoralist Tribes**: The **Maasai** are semi-nomadic pastoralists inhabiting the East African savannas of **Kenya and northern Tanzania**.
+
+18. Permafrost continuous cover is strongest in tundra; taiga may show patches — still not savanna.
+
+19. Mediterranean biome is winter-rain shrubland (chaparral type), distinct from monsoon India.
+
+20. Desert rainfall fact **<25 cm** is the quick arid filter in many MCQs.
+
+21. Engler floral regions and Sauer planting hearth are cultural–biogeography matchs, not climate-classification letters.
+
+22. **Biogeographical Classification Frameworks**: Global terrestrial ecology recognizes **14 major biomes** (WWF classification), whereas Rodgers and Panwar (1988) classified India into **10 distinct Biogeographic Zones** and 25 Biogeographic Provinces.
+
+23. **Global environmental geography** studies *where* environmental systems occur and *why* — linking physical geography (climate, relief, oceans) to biomes, biodiversity, and degradation.
+
+24. **Climate** (temperature + precipitation) is the primary control on biome distribution.
+
+25. **Latitude:** equatorial regions receive direct sunlight year-round → high productivity and biodiversity; polar regions receive oblique rays → low productivity.
+
+26. **Altitude:** Himalaya (हिमालय), Andes, Alps show vertical zonation — tropical forest at base, alpine/nival at summit.
+
+27. **Ocean currents:** warm currents (Gulf Stream) mild climate; cold currents (Humboldt) support fisheries and coastal deserts (Atacama).
+
+28. **Subtropical highs (horse latitudes (हॉर्स अक्षांश) ~20–35° N/S)** suppress rainfall — major desert belt (Sahara, Arabian, Thar, Australian interior).
+
+29. **Latitudinal biodiversity gradient:** species richness highest near equator, decreases toward poles.
+
+30. **Tropical rainforest:** hot, wet year-round; layered canopy; highest biodiversity — Amazon (**Selva**), Congo, SE Asia, Western Ghats (पश्चिमी घाट).
+
+31. **Tropical deciduous:** wet–dry monsoon — sal/teak forests of peninsular India.
+
+32. **Desert:** typically **<25 cm** rain; sparse xerophytes — Sahara, Arabian, Gobi, Thar, Atacama.
+
+33. **Savanna:** tropical grassland with **scattered trees** and distinct wet/dry seasons — East Africa ("Land of Big Games"); Gir (गीर) (Gujarat) is India patch.
+
+34. **Taiga (boreal):** cold winters; spruce/fir/pine; **permafrost patches** — Siberia, Canada, Scandinavia.
+
+35. **Tundra:** short summer; moss/lichen; **continuous permafrost** — Arctic coasts; no trees.
+
+36. **Mediterranean (chaparral):** wet winters, dry summers; fire-adapted shrubs — California, Mediterranean Basin, Cape Town.
+
+37. **Mangrove / wetland:transitional** terrestrial–aquatic — not purely terrestrial.
+
+38. **Köppen Group A (Tropical):** all months ≥18°C — Af rainforest, **Am monsoon**, Aw savanna. India mainly **Am**.
+
+39. **Group B (Arid):** evaporation > precipitation — BW desert, BS steppe. Thar **BWh** (hot); Gobi **BWk** (cold).
+
+40. **Group C (Temperate):** mild winters — Mediterranean Csa, humid subtropical Cwa.
+
+41. **Group D (Cold/Continental):** cold winters — taiga belt Siberia/Canada.
+
+42. **Group E (Polar):** always cold — tundra ET, ice cap EF (Antarctica).
+
+43. **ITCZ** seasonal shift drives monsoon and equatorial rain; failure causes Sahel drought (सूखा).
+
+44. **Sahara (Africa):** largest **hot desert**.
+
+45. **Atacama (Chile):** among the **driest** deserts on Earth — cold Humboldt Current + rain shadow (छाया).
+
+46. **Gobi:** cold desert extending mainly into **Mongolia and China**.
+
 
 ## 📊 Quick Reference Grid
 
@@ -102,7 +144,7 @@ hide:
 
 **Ans: C.** Interior desert from **subtropical high + continentality**, not temperate-zone location.
 
-**Trap:** Accepting northern Australia as **temperate** to explain desert.</div>
+**Key Distinction: ** Accepting northern Australia as **temperate** to explain desert.</div>
   </div>
 </div>
 
@@ -121,7 +163,7 @@ hide:
 
 **Ans: B (Only 4).** **Masai–West Africa** is the incorrectly matched pair.
 
-**Trap:** Bushman–Kalahari or Pygmy–Congo — both are standard correct pairs.</div>
+**Key Distinction: ** Bushman–Kalahari or Pygmy–Congo — both are standard correct pairs.</div>
   </div>
 </div>
 
@@ -136,11 +178,11 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Gobi cold desert spans Mongolia–China core; Russia/Kazakhstan are marginal distractors.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: The cold Gobi Desert spans southern Mongolia and northern/northwestern China.
 
 **Ans: A.** **Gobi extends mainly into Mongolia and China**.
 
-**Trap:** Adding **Russia** or **Kazakhstan** as primary extent countries.</div>
+**Key Distinction: ** Adding **Russia** or **Kazakhstan** as primary extent countries.</div>
   </div>
 </div>
 
@@ -159,7 +201,7 @@ hide:
 
 **Ans: C (Both 1 and 2).** **Selva** and **Terra Roxa** statements are both correct.
 
-**Trap:** Terra Roxa confused with **latosol/terra firme** generic labels only.</div>
+**Key Distinction: ** Terra Roxa confused with **latosol/terra firme** generic labels only.</div>
   </div>
 </div>
 
@@ -188,7 +230,7 @@ hide:
 
 **Ans: A (3 4 2 1).** Sauer (3), Arctic Tundra (4), Engler (2), Hungary (1).
 
-**Trap:** Swapping **Engler** and **Sauer**.</div>
+**Key Distinction: ** Swapping **Engler** and **Sauer**.</div>
   </div>
 </div>
 
@@ -207,7 +249,7 @@ hide:
 
 **Ans: D.** **Tropical Savanna** is the Land of Big Games.
 
-**Trap:** **Temperate grassland** (Pampas/Prairie) or **hot desert** safari confusion.</div>
+**Key Distinction: ** **Temperate grassland** (Pampas/Prairie) or **hot desert** safari confusion.</div>
   </div>
 </div>
 
@@ -236,7 +278,7 @@ hide:
 
 **Ans: A (2 3 4 1).** Code **2 3 4 1** for equatorial–Sahara–savanna–Mediterranean pairs.
 
-**Trap:** Baobab on Sahara or acacia on equatorial rainforest.</div>
+**Key Distinction: ** Baobab on Sahara or acacia on equatorial rainforest.</div>
   </div>
 </div>
 
@@ -255,7 +297,7 @@ hide:
 
 **Ans: A.** **Pampas grassland is in Argentina**.
 
-**Trap:** **Hungary** (Puszta) or **Kazakhstan** (steppe).</div>
+**Key Distinction: ** **Hungary** (Puszta) or **Kazakhstan** (steppe).</div>
   </div>
 </div>
 
@@ -274,7 +316,7 @@ hide:
 
 **Ans: B.** **Permafrost occurs in taiga and tundra**.
 
-**Trap:** **Savanna** or **desert** — no continuous permafrost.</div>
+**Key Distinction: ** **Savanna** or **desert** — no continuous permafrost.</div>
   </div>
 </div>
 
@@ -293,7 +335,7 @@ hide:
 
 **Ans: B.** **Species diversity decreases from equator to poles**.
 
-**Trap:** Statement "diversity increases toward poles" — false stem in 2019 Q58 trap family.</div>
+**Key Distinction: ** Statement "diversity increases toward poles" — false stem in 2019 Q58 trap family.</div>
   </div>
 </div>
 

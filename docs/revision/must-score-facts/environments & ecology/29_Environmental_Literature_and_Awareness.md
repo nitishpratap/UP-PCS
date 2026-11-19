@@ -3,66 +3,112 @@ hide:
   - toc
 ---
 
-# Topic 30 — Environmental Literature & Awareness — Must-Score Facts
+# Topic 29 — Environmental Literature & Awareness — Must-Score Facts
 
 <div class="rev-hero-banner rev-facts-hero" markdown="0">
   <div class="rev-hero-badge">🎯 MUST-SCORE RATTA LAYER</div>
   <div class="rev-hero-meta">🌿 Environment & Ecology • Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">High-density prelims revision facts, examiner traps, confused pairs, and memory anchors for <strong>Topic 30 — Environmental Literature & Awareness</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
+  <p class="rev-hero-lead">High-density prelims revision facts, examiner traps, confused pairs, and memory anchors for <strong>Topic 29 — Environmental Literature & Awareness</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
 </div>
 
 ## 🎯 Consolidated Must-Score Facts
 
 1. Four (चातुर्याम) pillars on this sheet: **literature** (landmark books/reports), **education** (formal EE), **awareness** (public campaigns), and **communication** (science to citizens).
+
 2. ***Silent Spring* (1962)** by **Rachel Carson** exposed pesticide/DDT harms. It is not Hardin’s commons essay.
+
 3. **“Tragedy of the Commons” (1968)** by **Garrett Hardin** is about overuse of shared resources.
+
 4. ***Limits to Growth* (1972)** is the **Club of Rome** systems study. ***Our Common Future* (1987)** is the **Brundtland Report** that popularised sustainable development. Brundtland ≠ Limits to Growth.
+
 5. ***Small Is Beautiful* (1973)** by **E.F. Schumacher** critiques mass-production economics — “economics as if people mattered.” It is not Carson’s pesticide book.
+
 6. Assertion–reason traps often make Brundtland and Limits to Growth look interchangeable — they are different books/years/authors.
+
 7. Environmental education landmarks include **Tbilisi (1977)**, MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) **NGC/ECO Clubs**, **GSDP (2017)**, and **NEP 2020** ESD language.
+
 8. Environmental awareness hooks include **Article 51A(g)**, **NEAC**, **Van Mahotsav** (July tree planting), and **LiFE** (launched **June 2022** from a COP26 idea).
+
 9. LiFE is **not** a COP-25 product. Idea pitch is Glasgow COP26; launch is June 2022.
+
 10. Environmental communication flagships include CSE’s ***Down To Earth***, Gobar Times, and IEC components inside schemes. **KSSP** also sits in science–public communication memory from Kerala.
+
 11. Carson ≠ Hardin. Pesticides book versus commons essay.
-12. Brundtland ≠ Limits to Growth. SD definition report versus Club of Rome growth study.
-13. Literature shapes thought; education is curriculum and clubs; awareness is campaigns and duties; communication is media/IEC — keep the four jobs distinct.
-14. NGC/ECO Clubs are MoEFCC school eco-action programmes — not a Bharat Nirman infrastructure scheme.
-15. Agenda 21 is a sustainable-development action plan from Rio; it is not “only environmental education.”
-16. Article **51A(g)** is the constitutional citizen duty to protect the environment (पर्यावरण) — an awareness/duty fact.
-17. Van Mahotsav is the July greening festival fact for schools and public tree planting.
-18. NEP 2020 supports education for sustainable development language; it does not replace Tbilisi as the classic EE conference fact.
-19. Down To Earth is CSE journalism for environment — a communication pillar example.
-20. **Eco-mark (1991)** is the BIS earthen-pot label for certified environment-friendly consumer goods. It is **not** AGMARK and not a FAO mark.
-21. **Indira Gandhi Paryavaran Puraskar (1987, MoEF)** honours measurable contribution to environment protection. **Rajiv Gandhi Environment Award** recognises clean technology and industrial pollution reduction.
-22. **Tyler Prize** (University of Southern California) is often called the “Nobel of Environment” for environmental science, health, and energy.
-23. UNEP’s **Global 500 Award** (from **1987**) was later succeeded in spirit by **Champions of the Earth** (from **2005**). Narendra Modi received Champions of the Earth in **2018**.
-24. The **Borlaug Award** is for outstanding agricultural research. Norman Borlaug’s Nobel was the **Peace** Prize (Green Revolution (हरित क्रांति)), not medicine.
-25. UP colour: NEAC district campaigns, Van Mahotsav in schools, NCAP (राष्ट्रीय स्वच्छ वायु कार्यक्रम) city awareness (Kanpur (कानपुर)), and ECO Clubs in UP schools.
-26. Silent Spring’s year is **1962**; Limits to Growth is **1972**; Brundtland is **1987** — three different decades.
-27. Hardin’s commons logic is shared-resource overuse; it is not Carson’s pesticide narrative.
-28. Match pillar → flagship before matching author names: Carson/Hardin/Brundtland/Schumacher for literature; Tbilisi/ECO Club for education; 51A(g)/LiFE for awareness; Down To Earth for communication; awards for recognition traps.
-29. **Environmental literature** includes books and landmark reports that shaped ecological thought and policy.
-30. **Rachel Carson, *Silent Spring* (1962):** exposed DDT/pesticide harm to birds, food chains, and health — triggered the modern environmental movement.
-31. **Garrett Hardin, "Tragedy of the Commons" (1968):** argued individuals overuse shared resources (pasture, fisheries, air) for private gain.
-32. **Club of Rome, *The Limits to Growth* (1972):** modelled exponential growth hitting planetary resource limits — **not** the Brundtland Report.
-33. **Brundtland Commission, *Our Common Future* (1987):** defined and **popularised Sustainable Development** — meeting present needs without compromising future generations.
-34. **W.M. Adams, *Green Development* (first edition 1990):** environment and sustainability in the developing world.
-35. **Masanobu Fukuoka** was a Japanese farmer-philosopher who pioneered **natural farming** and re-vegetation of desertified lands.
-36. **Aldo Leopold, *A Sand County Almanac* (1949):** "Land Ethic" — moral duty to the biotic community.
-37. **Paul Ehrlich, *The Population (जनसंख्या) Bomb* (1968):** population growth vs resource limits debate.
-38. **Indian voices:** Gandhi (गांधी) *Hind Swaraj (स्वराज)* (हिंद स्वराज) (1909) — restraint vs reckless industrialism; Tagore/Shantiniketan — nature-linked education; Bahuguna — "ecology (पारिस्थितिकी) is permanent economy"; CSE (Anil Agarwal, Sunita Narain) — *Down To Earth*.
-39. **Environmental Education (EE)** builds knowledge, attitudes, skills, and participation for environmental protection.
-40. **Stockholm 1972** (स्टॉकहोम सम्मेलन) put EE on the global agenda; **Tbilisi Declaration (1977)** became the first intergovernmental EE framework.
-41. **Rio 1992 Agenda 21 Chapter 36** called for reorienting education toward sustainable development.
-42. **NEP 2020** integrates environmental awareness and ESD across stages through experiential, multidisciplinary learning.
-43. **National Green Corps (NGC) (नेशनल ग्रीन कॉर्प्स) / ECO Clubs (MoEFCC):** school/college clubs for plantation, waste management, biodiversity surveys, energy audits.
-44. **Paryavaran Mitra (मित्र -):** CEE Ahmedabad (अहमदाबाद) + MoEFCC — student/teacher green ambassadors.
-45. **Green Skill Development Programme (GSDP), 2017:** MoEFCC + Skill Ministry — vocational green skills.
-46. **Environmental awareness** is public understanding and concern that drives behaviour change and civic action.
-47. **Article 51A(g)** (42nd (42वां) Amendment, 1976): Fundamental Duty to protect and improve forests, lakes, rivers, and wildlife — pairs with **Art 48A** (state duty).
-48. **National Environment Awareness Campaign (NEAC):** MoEFCC-funded NGO/school campaigns since the 1980s.
-49. **Van Mahotsav:** tree-plantation week in **July**, popularised by **K.M. Munshi (1950)**.
-50. **LiFE Mission:** idea at **COP26 (2021)**; launched **June 2022** — 75 pro-planet lifestyle actions (awareness/nudge, not school curriculum).
+
+12. Literature shapes thought; education is curriculum and clubs; awareness is campaigns and duties; communication is media/IEC — keep the four jobs distinct.
+
+13. NGC/ECO Clubs are MoEFCC school eco-action programmes — not a Bharat Nirman infrastructure scheme.
+
+14. Agenda 21 is a sustainable-development action plan from Rio; it is not “only environmental education.”
+
+15. Article **51A(g)** is the constitutional citizen duty to protect the environment (पर्यावरण) — an awareness/duty fact.
+
+16. Van Mahotsav is the July greening festival fact for schools and public tree planting.
+
+17. NEP 2020 supports education for sustainable development language; it does not replace Tbilisi as the classic EE conference fact.
+
+18. Down To Earth is CSE journalism for environment — a communication pillar example.
+
+19. **Eco-mark (1991)** is the BIS earthen-pot label for certified environment-friendly consumer goods. It is **not** AGMARK and not a FAO mark.
+
+20. **Indira Gandhi Paryavaran Puraskar (1987, MoEF)** honours measurable contribution to environment protection. **Rajiv Gandhi Environment Award** recognises clean technology and industrial pollution reduction.
+
+21. **Tyler Prize** (University of Southern California) is often called the “Nobel of Environment” for environmental science, health, and energy.
+
+22. UNEP’s **Global 500 Award** (from **1987**) was later succeeded in spirit by **Champions of the Earth** (from **2005**). Narendra Modi received Champions of the Earth in **2018**.
+
+23. The **Borlaug Award** is for outstanding agricultural research. Norman Borlaug’s Nobel was the **Peace** Prize (Green Revolution (हरित क्रांति)), not medicine.
+
+24. UP colour: NEAC district campaigns, Van Mahotsav in schools, NCAP (राष्ट्रीय स्वच्छ वायु कार्यक्रम) city awareness (Kanpur (कानपुर)), and ECO Clubs in UP schools.
+
+25. Silent Spring’s year is **1962**; Limits to Growth is **1972**; Brundtland is **1987** — three different decades.
+
+26. Hardin’s commons logic is shared-resource overuse; it is not Carson’s pesticide narrative.
+
+27. Match pillar → flagship before matching author names: Carson/Hardin/Brundtland/Schumacher for literature; Tbilisi/ECO Club for education; 51A(g)/LiFE for awareness; Down To Earth for communication; awards for recognition traps.
+
+28. **Environmental literature** includes books and landmark reports that shaped ecological thought and policy.
+
+29. **Rachel Carson, *Silent Spring* (1962):** exposed DDT/pesticide harm to birds, food chains, and health — triggered the modern environmental movement.
+
+30. **Club of Rome, *The Limits to Growth* (1972):** modelled exponential growth hitting planetary resource limits — **not** the Brundtland Report.
+
+31. **Brundtland Commission, *Our Common Future* (1987):** defined and **popularised Sustainable Development** — meeting present needs without compromising future generations.
+
+32. **W.M. Adams, *Green Development* (first edition 1990):** environment and sustainability in the developing world.
+
+33. **Masanobu Fukuoka** was a Japanese farmer-philosopher who pioneered **natural farming** and re-vegetation of desertified lands.
+
+34. **Aldo Leopold, *A Sand County Almanac* (1949):** "Land Ethic" — moral duty to the biotic community.
+
+35. **Paul Ehrlich, *The Population (जनसंख्या) Bomb* (1968):** population growth vs resource limits debate.
+
+36. **Indian voices:** Gandhi (गांधी) *Hind Swaraj (स्वराज)* (हिंद स्वराज) (1909) — restraint vs reckless industrialism; Tagore/Shantiniketan — nature-linked education; Bahuguna — "ecology (पारिस्थितिकी) is permanent economy"; CSE (Anil Agarwal, Sunita Narain) — *Down To Earth*.
+
+37. **Environmental Education (EE)** builds knowledge, attitudes, skills, and participation for environmental protection.
+
+38. **Stockholm 1972** (स्टॉकहोम सम्मेलन) put EE on the global agenda; **Tbilisi Declaration (1977)** became the first intergovernmental EE framework.
+
+39. **Rio 1992 Agenda 21 Chapter 36** called for reorienting education toward sustainable development.
+
+40. **NEP 2020** integrates environmental awareness and ESD across stages through experiential, multidisciplinary learning.
+
+41. **National Green Corps (NGC) (नेशनल ग्रीन कॉर्प्स) / ECO Clubs (MoEFCC):** school/college clubs for plantation, waste management, biodiversity surveys, energy audits.
+
+42. **Paryavaran Mitra (मित्र -):** CEE Ahmedabad (अहमदाबाद) + MoEFCC — student/teacher green ambassadors.
+
+43. **Green Skill Development Programme (GSDP), 2017:** MoEFCC + Skill Ministry — vocational green skills.
+
+44. **Environmental awareness** is public understanding and concern that drives behaviour change and civic action.
+
+45. **Article 51A(g)** (42nd (42वां) Amendment, 1976): Fundamental Duty to protect and improve forests, lakes, rivers, and wildlife — pairs with **Art 48A** (state duty).
+
+46. **National Environment Awareness Campaign (NEAC):** MoEFCC-funded NGO/school campaigns since the 1980s.
+
+47. **Van Mahotsav:** tree-plantation week in **July**, popularised by **K.M. Munshi (1950)**.
+
+48. **LiFE Mission:** idea at **COP26 (2021)**; launched **June 2022** — 75 pro-planet lifestyle actions (awareness/nudge, not school curriculum).
+
 
 ## 📊 Quick Reference Grid
 
@@ -95,7 +141,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> A/R logic:** A tests Brundtland → SD popularisation; R wrongly names Limits to Growth as Brundtland Report.
 
-**Ans: D.** A is true — *Our Common Future* (1987) popularised SD. R is false — *Limits to Growth* (1972) is **Club of Rome**, not Brundtland. **Trap:** Club of Rome title glued to Brundtland name.</div>
+**Ans: D.** A is true — *Our Common Future* (1987) popularised SD. R is false — *Limits to Growth* (1972) is **Club of Rome**, not Brundtland. **Key Distinction: ** Club of Rome title glued to Brundtland name.</div>
   </div>
 </div>
 
@@ -112,7 +158,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Silent Spring authorship — Rachel Carson 1962, not Hardin or Club of Rome.
 
-**Ans: C.** Carson exposed pesticide harm (especially DDT) and catalysed modern environmental awareness. **Trap:** Garrett Hardin (*Tragedy of the Commons*, 1968) or Brundtland for Carson works.</div>
+**Ans: C.** Carson exposed pesticide harm (especially DDT) and catalysed modern environmental awareness. **Key Distinction: ** Garrett Hardin (*Tragedy of the Commons*, 1968) or Brundtland for Carson works.</div>
   </div>
 </div>
 
@@ -129,7 +175,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** 1987 WCED report title — Our Common Future = Brundtland Report.
 
-**Ans: B.** Brundtland Commission / WCED produced ***Our Common Future* (1987)**. **Trap:** Limits to Growth (1972) or Silent Spring (1962) year-title swap.</div>
+**Ans: B.** Brundtland Commission / WCED produced ***Our Common Future* (1987)**. **Key Distinction: ** Limits to Growth (1972) or Silent Spring (1962) year-title swap.</div>
   </div>
 </div>
 
@@ -146,7 +192,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Agenda 21 primary frame — Rio 1992 sustainable-development action plan (Chapter 36 covers EE as one part).
 
-**Ans: A.** Agenda 21 is Rio's non-binding **SD** action plan; EE appears inside it but is not the sole headline. **Trap:** Picking "Environmental Education only" because Tbilisi/EE syllabus overlap.</div>
+**Ans: A.** Agenda 21 is Rio's non-binding **SD** action plan; EE appears inside it but is not the sole headline. **Key Distinction: ** Picking "Environmental Education only" because Tbilisi/EE syllabus overlap.</div>
   </div>
 </div>
 
@@ -163,7 +209,7 @@ hide:
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** LiFE launch June 2022 true; COP-25 Madrid idea false — idea at COP-26 Glasgow 2021.
 
-**Ans: D.** Launch **June 2022** is correct; the idea came at **COP-26 Glasgow (2021)**, not COP-25 Madrid. **Trap:** Any "COP-25 LiFE" distractor.</div>
+**Ans: D.** Mission LiFE (Lifestyle for Environment) was conceptualized by India at COP-26 in Glasgow (2021) and formally launched at Kevadia, Gujarat in June 2022 in the presence of the UN Secretary-General.</div>
   </div>
 </div>
 
@@ -180,7 +226,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Tragedy of the Commons essay — Garrett Hardin 1968.
 
-**Ans: A.** Hardin's essay on overuse of shared resources — distinct from Carson (1962) and Club of Rome *Limits* (1972). **Trap:** Hardin credited with *Silent Spring*.</div>
+**Ans: A.** Hardin's essay on overuse of shared resources — distinct from Carson (1962) and Club of Rome *Limits* (1972). **Key Distinction: ** Hardin credited with *Silent Spring*.</div>
   </div>
 </div>
 
@@ -197,7 +243,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Tbilisi 1977 — landmark Environmental Education declaration; not Stockholm UNEP birth (1972).
 
-**Ans: A.** **Tbilisi (1977)** formalised global EE principles after Stockholm (1972) put EE on the agenda. **Trap:** Stockholm 1972 = UNEP creation, not Tbilisi EE milestone.</div>
+**Ans: A.** **Tbilisi (1977)** formalised global EE principles after Stockholm (1972) put EE on the agenda. **Key Distinction: ** Stockholm 1972 = UNEP creation, not Tbilisi EE milestone.</div>
   </div>
 </div>
 
@@ -214,7 +260,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Art 51A(g) — Fundamental Duty to protect environment; distinct from Art 48A State policy.
 
-**Ans: A.** **Art 51A(g)** is the citizen's fundamental duty; **Art 48A** is the State's directive principle. **Trap:** Mixing fundamental duty with DPSP or WPA sections.</div>
+**Ans: A.** **Art 51A(g)** is the citizen's fundamental duty; **Art 48A** is the State's directive principle. **Key Distinction: ** Mixing fundamental duty with DPSP or WPA sections.</div>
   </div>
 </div>
 
@@ -231,7 +277,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** ECO Club / National Green Corps under MoEFCC — not CPCB pollution enforcement.
 
-**Ans: A.** NGC/ECO Club is MoEFCC's school EE network (~2001-02 national push). **Trap:** CPCB because "environment" appears in both names.</div>
+**Ans: A.** NGC/ECO Club is MoEFCC's school EE network (~2001-02 national push). **Key Distinction: ** CPCB because "environment" appears in both names.</div>
   </div>
 </div>
 
@@ -248,7 +294,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Van Mahotsav — July plantation week; K.M. Munshi; not February or WED June.
 
-**Ans: A.** **Van Mahotsav = July** mass planting drive in India. **Trap:** 5 June (WED), 22 April (Earth Day), or 21 March (International Day of Forests).</div>
+**Ans: A.** **Van Mahotsav = July** mass planting drive in India. **Key Distinction: ** 5 June (WED), 22 April (Earth Day), or 21 March (International Day of Forests).</div>
   </div>
 </div>
 

@@ -25,73 +25,114 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Part XVIII (Articles 352–360)** of the Constitution contains the Emergency Provisions, designed to enable the Union government to meet grave threats to national security, constitutional machinery, or financial stability; converts the federal structure into a **unitary system without formal constitutional amendment**.
-2. Three Types of Emergencies: (1) **National Emergency (Article 352)**; (2) **President's Rule / State Emergency (Article 356)**; (3) **Financial Emergency (Article 360)**.
-3. **Grounds for National Emergency (Article 352(1)):** President can proclaim National Emergency when the security of India or any part thereof is threatened by: (1) **War**; (2) **External Aggression**; or (3) **Armed Rebellion**.
-4. **Armed Rebellion Substitution:** The term **'Armed Rebellion'** was substituted for the original phrase **'Internal Disturbance'** by the **44th Constitutional Amendment Act, 1978** to prevent misuse of emergency powers for political suppression.
-5. **Cabinet Written Advice Requirement:** Under **Article 352(3)** (inserted by 44th Amd 1978), the President can proclaim a National Emergency ONLY after receiving a **written recommendation from the Union Cabinet** (Prime Minister + other Ministers of Cabinet rank); Prime Minister alone cannot advise the President.
-6. **Parliamentary Approval for National Emergency:** A proclamation of National Emergency must be approved by **both Houses of Parliament within ONE MONTH** from the date of issue (reduced from 2 months by 44th Amd 1978).
-7. If Lok Sabha is dissolved when proclamation is issued without approving it, the proclamation survives until **30 days from the first sitting of the reconstituted Lok Sabha**, provided Rajya Sabha approves it within the 1-month window.
-8. **Majority Required for National Emergency:** Approval requires a **Special Majority** in each House: a majority of the **total membership** of that House AND a majority of not less than **two-thirds of the members present and voting** (Art. 352(6), introduced by 44th Amd 1978; originally simple majority).
-9. **Duration of National Emergency:** Once approved, emergency remains in operation for **6 months**; can be extended indefinitely for periods of **6 months at a time**, with each extension requiring parliamentary approval by special majority.
-10. **Revocation of National Emergency (Article 352(7) & (8)):** Revoked by President at any time without parliamentary approval; President **MUST revoke** if the **Lok Sabha passes a resolution disapproving its continuance by a Simple Majority**; 1/10th of Lok Sabha members can give written notice to summon a special sitting within 14 days to consider a disapproval resolution.
-11. **Executive Effect of National Emergency (Article 353(a)):** Executive power of the Union extends to giving directions to any State as to the manner in which its executive power is to be exercised; State governments are NOT suspended or dismissed—they remain functional but come under complete executive control of the Union.
-12. **Legislative Effect of National Emergency (Article 353(b)):** Parliament is empowered to make laws on any subject in the **State List (List II)**; state legislatures are NOT dissolved or suspended—they continue to make laws, but parliamentary laws override state laws in case of conflict (**Article 250**); state laws made by Parliament during emergency cease to operate **6 months** after emergency ends.
-13. **Financial Effect of National Emergency (Article 354):** President can modify the constitutional distribution of revenues between Union and States (Arts. 268 to 279); modifications cannot extend beyond the financial year in which the emergency ceases.
-14. **Extension of Legislative Life:** Life of **Lok Sabha** can be extended by Parliament by law for **one year at a time** for any length of time during emergency (Art. 83(2) proviso); cannot continue beyond **6 months** after emergency ends. (5th Lok Sabha 1971–77 was extended twice, each by 1 year). State Assembly lives can similarly be extended by 1 year at a time.
-15. **Suspension of Fundamental Rights under Article 358:** When National Emergency is declared on grounds of **War or External Aggression** (External Emergency), the six democratic freedoms under **Article 19 are AUTOMATICALLY SUSPENDED**; no separate presidential order is required.
-16. **44th Amendment Limit on Article 358:** Article 19 **CANNOT be suspended if National Emergency is declared on the ground of Armed Rebellion** (Internal Emergency); furthermore, only laws and executive actions having a direct nexus to the emergency are protected from judicial review under Art. 19.
-17. **Suspension of Enforcement of Fundamental Rights under Article 359:** President is empowered to suspend the right to move any court for the enforcement of specified Fundamental Rights by presidential order; rights themselves are not suspended, only their **judicial remedy** is suspended; can apply to entire country or any specified part.
-18. **Non-Suspendable Rights under Article 359:** Under the **44th Amendment Act, 1978**, the President **CANNOT SUSPEND the right to move courts for the enforcement of ARTICLES 20 AND 21** under any circumstances (protection in respect of conviction for offences, and protection of life and personal liberty).
-19. **President's Rule / State Emergency (Article 356):** Imposed when the President, on receipt of a report from the **Governor** of a State or otherwise, is satisfied that a situation has arisen in which the government of the State **cannot be carried on in accordance with the provisions of the Constitution**.
-20. **President's Rule via Article 365:** Under **Article 365**, if any State fails to comply with or give effect to lawful directions of the Union Executive, it is lawful for the President to hold that a situation has arisen where the government cannot be carried on in accordance with the Constitution, triggering Article 356.
-21. **Parliamentary Approval for President's Rule:** Must be approved by **both Houses of Parliament within TWO MONTHS** from date of issue; if Lok Sabha is dissolved, survives 30 days from reconstitution if RS approves within 2 months.
-22. **Majority Required for President's Rule:** Approved by a **Simple Majority** of members present and voting in each House (Art. 356(3)).
-23. **Duration of President's Rule:** Once approved, lasts for **6 months**; can be extended for 6 months at a time up to a **maximum of THREE YEARS** with parliamentary approval every 6 months.
-24. **Conditions for Extension Beyond One Year (44th Amendment Act, 1978):** Beyond 1 year, President's Rule can be extended up to 3 years ONLY if: (1) A **National Emergency** is in operation in the whole of India or in the State; AND (2) The **Election Commission certifies** that holding general assembly elections is difficult.
-25. **Executive Consequences of President's Rule (Article 356(1)(a)):** President dismisses the State Council of Ministers headed by Chief Minister; Governor administers the State on behalf of the President, assisted by the Chief Secretary or advisors appointed by the President.
-26. **Legislative Consequences of President's Rule (Article 356(1)(b)):** State Legislative Assembly is either **suspended or dissolved**; powers of State Legislature are exercised by or under the authority of **Parliament**; Parliament can delegate law-making power to the President (**Article 357**).
-27. Laws made by Parliament or President during President's Rule **remain in force even after President's Rule ends**, until repealed, altered, or amended by the State Legislature (amended by 44th Amd 1978; originally ceased after 1 year).
-28. **High Court Powers Immunity (Article 356(1) proviso):** The President **CANNOT assume the powers of the State High Court** or suspend any constitutional provision relating to High Courts during President's Rule; High Court continues to function independently.
-29. **Judicial Review of President's Rule (*S.R. Bommai v. Union of India, 1994*):** SC 9-judge bench ruled: (1) Proclamation of Art. 356 is subject to **Judicial Review** on grounds of mala fides or irrelevant material; (2) State Assembly cannot be dissolved until Parliament approves the proclamation (only suspended); (3) If proclamation is struck down, court can **restore the dismissed ministry and dissolved Assembly**; (4) **Floor test** in the Assembly is the only forum to test ministry's majority; (5) **Secularism is a Basic Feature** of the Constitution; anti-secular policies justify dismissal under Art. 356.
-30. **First Use of Article 356:** First imposed in **Punjab in June 1951** due to Congress ministerial rift; **Uttar Pradesh** and **Manipur** have faced President's Rule the most times (**10 times each**).
-31. **Financial Emergency (Article 360):** President can proclaim Financial Emergency if satisfied that a situation has arisen whereby the **financial stability or credit of India or any part of its territory is threatened**.
-32. **Approval & Duration of Financial Emergency:** Must be approved by **both Houses within TWO MONTHS** by a **Simple Majority**; once approved, it **continues indefinitely** until revoked by the President; no repeated 6-month parliamentary approval is required; no maximum period prescribed.
-33. **Consequences of Financial Emergency (Article 360(4)):** (1) Union can give directions to any State to observe financial canons; (2) State can be directed to reduce salaries and allowances of all or any class of persons in state service; (3) All Money Bills and Financial Bills passed by State Legislature can be **reserved for President's consideration**; (4) President can direct **reduction of salaries and allowances of Union servants, INCLUDING JUDGES OF THE SUPREME COURT AND HIGH COURTS**.
-34. **Article 360 Usage Record:** Financial Emergency has **NEVER been declared in India** since the Constitution commenced in 1950, not even during the severe 1991 Balance of Payments crisis.
-35. **Article 355 Duty of the Union:** Art. 355 places an affirmative constitutional duty on the Union to: (1) **Protect every State against external aggression and internal disturbance**; and (2) **Ensure that the government of every State is carried on in accordance with the provisions of the Constitution**.
-36. **Judicial Review of Emergency Proclamations:** The **38th Amendment (1975)** made the President's satisfaction in issuing emergency proclamations under Arts. 352, 356, and 360 "final and conclusive" and immune from judicial review. The **44th Amendment (1978)** deleted these exclusionary clauses, restoring judicial review; in *Minerva Mills (1980)* and *Bommai (1994)*, SC affirmed that emergency proclamations can be challenged on grounds of mala fides or perversity.
-37. **Three Proclamations of National Emergency in Indian History:**
+
+2. **Three Types of Emergencies in the Constitution**:
+    - **National Emergency (Article 352):** Proclaimed on grounds of War, External Aggression, or Armed Rebellion; approved within 1 month by special majority
+    - **President's Rule / State Emergency (Articles 356 & 365):** Failure of constitutional machinery in a State; approved within 2 months by simple majority
+    - **Financial Emergency (Article 360):** Threat to financial stability or credit of India; approved within 2 months by simple majority (*never declared in India*)
+
+3. **Armed Rebellion Substitution:** The term **'Armed Rebellion'** was substituted for the original phrase **'Internal Disturbance'** by the **44th Constitutional Amendment Act, 1978** to prevent misuse of emergency powers for political suppression.
+
+4. **Cabinet Written Advice Requirement:** Under **Article 352(3)** (inserted by 44th Amd 1978), the President can proclaim a National Emergency ONLY after receiving a **written recommendation from the Union Cabinet** (Prime Minister + other Ministers of Cabinet rank); Prime Minister alone cannot advise the President.
+
+5. **Parliamentary Approval for National Emergency:** A proclamation of National Emergency must be approved by **both Houses of Parliament within ONE MONTH** from the date of issue (reduced from 2 months by 44th Amd 1978).
+
+6. If Lok Sabha is dissolved when proclamation is issued without approving it, the proclamation survives until **30 days from the first sitting of the reconstituted Lok Sabha**, provided Rajya Sabha approves it within the 1-month window.
+
+7. **Majority Required for National Emergency:** Approval requires a **Special Majority** in each House: a majority of the **total membership** of that House AND a majority of not less than **two-thirds of the members present and voting** (Art. 352(6), introduced by 44th Amd 1978; originally simple majority).
+
+8. **Duration of National Emergency:** Once approved, emergency remains in operation for **6 months**; can be extended indefinitely for periods of **6 months at a time**, with each extension requiring parliamentary approval by special majority.
+
+9. **Executive Effect of National Emergency (Article 353(a)):** Executive power of the Union extends to giving directions to any State as to the manner in which its executive power is to be exercised; State governments are NOT suspended or dismissed—they remain functional but come under complete executive control of the Union.
+
+10. **Legislative Effect of National Emergency (Article 353(b)):** Parliament is empowered to make laws on any subject in the **State List (List II)**; state legislatures are NOT dissolved or suspended—they continue to make laws, but parliamentary laws override state laws in case of conflict (**Article 250**); state laws made by Parliament during emergency cease to operate **6 months** after emergency ends.
+
+11. **Financial Effect of National Emergency (Article 354):** President can modify the constitutional distribution of revenues between Union and States (Arts. 268 to 279); modifications cannot extend beyond the financial year in which the emergency ceases.
+
+12. **Extension of Legislative Life:** Life of **Lok Sabha** can be extended by Parliament by law for **one year at a time** for any length of time during emergency (Art. 83(2) proviso); cannot continue beyond **6 months** after emergency ends. (5th Lok Sabha 1971–77 was extended twice, each by 1 year). State Assembly lives can similarly be extended by 1 year at a time.
+
+13. **Suspension of Fundamental Rights under Article 358:** When National Emergency is declared on grounds of **War or External Aggression** (External Emergency), the six democratic freedoms under **Article 19 are AUTOMATICALLY SUSPENDED**; no separate presidential order is required.
+
+14. **44th Amendment Limit on Article 358:** Article 19 **CANNOT be suspended if National Emergency is declared on the ground of Armed Rebellion** (Internal Emergency); furthermore, only laws and executive actions having a direct nexus to the emergency are protected from judicial review under Art. 19.
+
+15. **Suspension of Enforcement of Fundamental Rights under Article 359:** President is empowered to suspend the right to move any court for the enforcement of specified Fundamental Rights by presidential order; rights themselves are not suspended, only their **judicial remedy** is suspended; can apply to entire country or any specified part.
+
+16. **Non-Suspendable Rights under Article 359:** Under the **44th Amendment Act, 1978**, the President **CANNOT SUSPEND the right to move courts for the enforcement of ARTICLES 20 AND 21** under any circumstances (protection in respect of conviction for offences, and protection of life and personal liberty).
+
+17. **President's Rule / State Emergency (Article 356):** Imposed when the President, on receipt of a report from the **Governor** of a State or otherwise, is satisfied that a situation has arisen in which the government of the State **cannot be carried on in accordance with the provisions of the Constitution**.
+
+18. **President's Rule via Article 365:** Under **Article 365**, if any State fails to comply with or give effect to lawful directions of the Union Executive, it is lawful for the President to hold that a situation has arisen where the government cannot be carried on in accordance with the Constitution, triggering Article 356.
+
+19. **Parliamentary Approval for President's Rule:** Must be approved by **both Houses of Parliament within TWO MONTHS** from date of issue; if Lok Sabha is dissolved, survives 30 days from reconstitution if RS approves within 2 months.
+
+20. **Duration of President's Rule:** Once approved, lasts for **6 months**; can be extended for 6 months at a time up to a **maximum of THREE YEARS** with parliamentary approval every 6 months.
+
+21. **Conditions for Extension Beyond One Year (44th Amendment Act, 1978):** Beyond 1 year, President's Rule can be extended up to 3 years ONLY if: (1) A **National Emergency** is in operation in the whole of India or in the State; AND (2) The **Election Commission certifies** that holding general assembly elections is difficult.
+
+22. **Executive Consequences of President's Rule (Article 356(1)(a)):** President dismisses the State Council of Ministers headed by Chief Minister; Governor administers the State on behalf of the President, assisted by the Chief Secretary or advisors appointed by the President.
+
+23. **Legislative Consequences of President's Rule (Article 356(1)(b)):** State Legislative Assembly is either **suspended or dissolved**; powers of State Legislature are exercised by or under the authority of **Parliament**; Parliament can delegate law-making power to the President (**Article 357**).
+
+24. Laws made by Parliament or President during President's Rule **remain in force even after President's Rule ends**, until repealed, altered, or amended by the State Legislature (amended by 44th Amd 1978; originally ceased after 1 year).
+
+25. **High Court Powers Immunity (Article 356(1) proviso):** The President **CANNOT assume the powers of the State High Court** or suspend any constitutional provision relating to High Courts during President's Rule; High Court continues to function independently.
+
+26. **Judicial Review of President's Rule (*S.R. Bommai v. Union of India, 1994*):** SC 9-judge bench ruled: (1) Proclamation of Art. 356 is subject to **Judicial Review** on grounds of mala fides or irrelevant material; (2) State Assembly cannot be dissolved until Parliament approves the proclamation (only suspended); (3) If proclamation is struck down, court can **restore the dismissed ministry and dissolved Assembly**; (4) **Floor test** in the Assembly is the only forum to test ministry's majority; (5) **Secularism is a Basic Feature** of the Constitution; anti-secular policies justify dismissal under Art. 356.
+
+27. **First Use of Article 356:** First imposed in **Punjab in June 1951** due to Congress ministerial rift; **Uttar Pradesh** and **Manipur** have faced President's Rule the most times (**10 times each**).
+
+28. **Financial Emergency (Article 360):** President can proclaim Financial Emergency if satisfied that a situation has arisen whereby the **financial stability or credit of India or any part of its territory is threatened**.
+
+29. **Approval & Duration of Financial Emergency:** Must be approved by **both Houses within TWO MONTHS** by a **Simple Majority**; once approved, it **continues indefinitely** until revoked by the President; no repeated 6-month parliamentary approval is required; no maximum period prescribed.
+
+30. **Article 360 Usage Record:** Financial Emergency has **NEVER been declared in India** since the Constitution commenced in 1950, not even during the severe 1991 Balance of Payments crisis.
+
+31. **Article 355 Duty of the Union:** Art. 355 places an affirmative constitutional duty on the Union to: (1) **Protect every State against external aggression and internal disturbance**; and (2) **Ensure that the government of every State is carried on in accordance with the provisions of the Constitution**.
+
+32. **Judicial Review of Emergency Proclamations:** The **38th Amendment (1975)** made the President's satisfaction in issuing emergency proclamations under Arts. 352, 356, and 360 "final and conclusive" and immune from judicial review. The **44th Amendment (1978)** deleted these exclusionary clauses, restoring judicial review; in *Minerva Mills (1980)* and *Bommai (1994)*, SC affirmed that emergency proclamations can be challenged on grounds of mala fides or perversity.
+
+33. **Three Proclamations of National Emergency in Indian History:**
    - **October 1962 – January 1968:** Chinese aggression in NEFA (Arunachal Pradesh); continued through 1965 war with Pakistan.
    - **December 1971 – March 1977:** Indo-Pak war leading to the creation of Bangladesh; declared on ground of external aggression.
    - **June 1975 – March 1977:** Proclaimed on ground of "Internal Disturbance" by President Fakhruddin Ali Ahmed; revoked in March 1977.
-38. **Shah Commission of Inquiry (1977–78):** Chaired by former CJI J.C. Shah; investigated misuse of emergency powers, unlawful detentions, press censorship, and excesses during the 1975–77 emergency; its recommendations formed the foundation of the 44th Amendment Act, 1978.
-39. **First State to Experience President's Rule:** **Punjab** in June 1951; followed by PEPSU in 1953 and Andhra in 1954.
-40. **States with Maximum Article 356 Invocations:** **Uttar Pradesh (10 times)** and **Manipur (10 times)** have experienced the highest number of President's Rule proclamations in independent India.
-41. **Longest Spell of President's Rule in a Single State:** **Punjab (1987–1992)** remained under President's Rule continuously for almost 5 years to combat militancy; required 4 constitutional amendments (59th, 64th, 67th, 68th Amendments) to relax the Article 356(5) 3-year maximum ceiling.
-42. **Article 355 Operational Hierarchy:** Article 355 is the foundational duty article; Article 352 provides the coercive external defense power, Article 356 provides the constitutional breakdown power, and Article 365 provides the directional compliance enforcement power.
-43. **Lok Sabha Extension Safeguard:** Under Article 83(2), parliamentary extension of Lok Sabha cannot exceed one year at a time; automatically lapses 6 months after emergency revocation; 5th Lok Sabha sat from 1971 to 1977 (extended twice).
-44. **State Assembly Extension Safeguard:** State Assembly normal terms can be extended by Parliament by law for up to one year at a time during National Emergency; terminates within 6 months of revocation.
-45. **Suspension of Fundamental Rights Origin:** Weimar Constitution of Germany provided the mechanism for suspension of fundamental rights during national emergencies; the overall emergency administrative framework is adapted from the Government of India Act, 1935.
-46. **Article 358 vs Article 359 Core Asymmetry:**
+
+34. **Shah Commission of Inquiry (1977–78):** Chaired by former CJI J.C. Shah; investigated misuse of emergency powers, unlawful detentions, press censorship, and excesses during the 1975–77 emergency; its recommendations formed the foundation of the 44th Amendment Act, 1978.
+
+35. **First State to Experience President's Rule:** **Punjab** in June 1951; followed by PEPSU in 1953 and Andhra in 1954.
+
+36. **States with Maximum Article 356 Invocations:** **Uttar Pradesh (10 times)** and **Manipur (10 times)** have experienced the highest number of President's Rule proclamations in independent India.
+
+37. **Longest Spell of President's Rule in a Single State:** **Punjab (1987–1992)** remained under President's Rule continuously for almost 5 years to combat militancy; required 4 constitutional amendments (59th, 64th, 67th, 68th Amendments) to relax the Article 356(5) 3-year maximum ceiling.
+
+38. **Article 355 Operational Hierarchy:** Article 355 is the foundational duty article; Article 352 provides the coercive external defense power, Article 356 provides the constitutional breakdown power, and Article 365 provides the directional compliance enforcement power.
+
+39. **Lok Sabha Extension Safeguard:** Under Article 83(2), parliamentary extension of Lok Sabha cannot exceed one year at a time; automatically lapses 6 months after emergency revocation; 5th Lok Sabha sat from 1971 to 1977 (extended twice).
+
+40. **State Assembly Extension Safeguard:** State Assembly normal terms can be extended by Parliament by law for up to one year at a time during National Emergency; terminates within 6 months of revocation.
+
+41. **Suspension of Fundamental Rights Origin:** Weimar Constitution of Germany provided the mechanism for suspension of fundamental rights during national emergencies; the overall emergency administrative framework is adapted from the Government of India Act, 1935.
+
+42. **Article 358 vs Article 359 Core Asymmetry:**
    - **Art. 358:** Auto-suspends Article 19; external emergency only; applies pan-India; no separate order needed.
    - **Art. 359:** Suspends court remedies for specified rights (Arts. 20 & 21 immune); internal & external; can be localized; requires explicit Presidential order.
-47. **S.R. Bommai Landmark Checklist:** (1) Judicial review available; (2) Assembly suspended, NOT dissolved, until Parliament ratifies; (3) Court can order restoration of assembly/government; (4) Floor test sole determinant of majority; (5) Secularism basic feature.
-48. **Two Conditions for Post-1-Year President's Rule:** Under Art. 356(5), extension beyond 1 year requires: (1) Active National Emergency in whole/part of State; AND (2) ECI certificate that holding elections is not possible.
-49. **Judicial Salary Reductions under Article 360:** During Financial Emergency, the President can direct salary reductions for all Union and State officials, uniquely including sitting **Supreme Court and High Court Judges** (otherwise constitutionally protected against adverse variation).
-50. **Three Emergencies Approval & Majority Matrix:**
-51. **Three Types of Emergencies (Part XVIII):** (1) **Article 352:** National Emergency due to War, External Aggression, or Armed Rebellion; (2) **Article 356:** President’s Rule / State Emergency on failure of constitutional machinery in State (or Art. 365 failure to follow Centre's directions); (3) **Article 360:** Financial Emergency due to threat to financial stability/credit of India.
-52. **Proclamation & Parliamentary Approval of National Emergency (Article 352):** Proclaimed by President ONLY upon the **written advice of the Union Cabinet** (word 'Cabinet' inserted in Art. 352 by 44th CAA 1978); must be approved by **both Houses of Parliament within 1 month** by a **Special Majority** (majority of total membership + not less than 2/3rd members present and voting); once approved, continues for **6 months**; can be extended indefinitely with approval every 6 months.
-53. **Revocation of National Emergency (Article 352(8)):** President can revoke by subsequent proclamation; must be revoked if **Lok Sabha passes a resolution disapproving it by a Simple Majority**; if 1/10th members of Lok Sabha give written notice to Speaker (or President if LS not in session), a special sitting of LS must be convened within **14 days** to consider disapproving the proclamation.
-54. **Effect on Fundamental Rights (Article 358 vs Article 359):** (1) **Article 358:** Automatically suspends the 6 Fundamental Rights under **Article 19**; operates ONLY during External Emergency (War or External Aggression), NOT during Armed Rebellion (44th CAA 1978); operates throughout India; (2) **Article 359:** Empowers President to suspend by order the **right to move any court for enforcement of specified FRs** (rights themselves not suspended, only remedy suspended); **44th CAA 1978 mandated that enforcement of Articles 20 and 21 CANNOT be suspended under any circumstances**.
-55. **President’s Rule Parliamentary Approval & Duration (Article 356):** Must be approved by **both Houses of Parliament within 2 months** by a **Simple Majority**; once approved, continues for 6 months; maximum normal period is **1 year**; can be extended beyond 1 year up to a maximum of **3 years** ONLY if two conditions are met (44th CAA): (a) National Emergency in operation in whole/part of India, and (b) Election Commission certifies that general elections to state assembly cannot be held.
-56. **Landmark Ruling in S.R. Bommai v. Union of India (1994):** 9-judge bench laid down comprehensive guidelines on Article 356: (a) Proclamation of President's Rule is subject to **Judicial Review** on grounds of malafide; (b) Court can restore dissolved assembly if proclamation is struck down; (c) State Assembly should NOT be dissolved until Parliament approves the proclamation (only suspended animation); (d) Floor test on the floor of the House is the **sole constitutional test for proving majority** of ministry; (e) Secularism is part of basic structure, and state government acting against secularism can be dismissed.
-57. **Financial Emergency (Article 360):** Proclaimed if President is satisfied that financial stability or credit of India or any part is threatened; must be approved by Parliament within **2 months by a Simple Majority**; continues indefinitely until revoked by President (no periodic parliamentary approval needed); during Financial Emergency, President may order reduction of salaries and allowances of all civil servants including **Judges of the Supreme Court and High Courts**; **Financial Emergency has NEVER been declared in India so far**.
-58. **Three Occasions of National Emergency in India:** (1) October 1962 to January 1968 (Chinese Aggression / 1965 Indo-Pak war); (2) December 1971 to March 1977 (Indo-Pak War / Bangladesh Liberation); (3) June 1975 to March 1977 (proclaimed on grounds of 'internal disturbance' by Fakhruddin Ali Ahmed on Indira Gandhi's advice).
-59. **Article 355 (Duty of the Union):** Declares it shall be the duty of the Union to **protect every State against external aggression and internal disturbance** and to ensure that government of every State is carried on in accordance with provisions of the Constitution.
-60. **Article 365 (Sanction Behind Union Directions):** Provides that where any State has failed to comply with, or to give effect to, any directions given in the exercise of the executive power of the Union, it shall be lawful for the President to hold that a situation has arisen in which the government of the State **cannot be carried on in accordance with the provisions of this Constitution (triggering Art. 356)**.
-   - **National (352):** Approved within **1 Month** by **Special Majority** (Majority total + 2/3rd present/voting).
-   - **State / President's Rule (356):** Approved within **2 Months** by **Simple Majority**.
-   - **Financial (360):** Approved within **2 Months** by **Simple Majority**; no periodic renewal required.
+
+43. **S.R. Bommai Landmark Checklist (9-Judge Constitution Bench, 1994)**:
+    - **Judicial Review Available:** Presidential proclamation under Article 356 is subject to judicial review on grounds of mala fides or irrationality
+    - **Suspension First Rule:** State Legislative Assembly can only be suspended, NOT dissolved, until both Houses of Parliament approve the proclamation
+    - **Restoration Power:** If proclamation is held unconstitutional, the court has the power to restore the dismissed ministry and revive the dissolved assembly
+    - **Floor Test Supreme:** The floor of the Legislative Assembly is the sole legitimate forum for testing the majority of the ministry, not Governor's subjective opinion
+    - **Secularism as Basic Feature:** Secularism is an essential part of the Basic Structure; state actions undermining secularism justify Article 356 imposition
+
+44. **Two Conditions for Post-1-Year President's Rule:** Under Art. 356(5), extension beyond 1 year requires: (1) Active National Emergency in whole/part of State; AND (2) ECI certificate that holding elections is not possible.
+
+45. **Judicial Salary Reductions under Article 360:** During Financial Emergency, the President can direct salary reductions for all Union and State officials, uniquely including sitting **Supreme Court and High Court Judges** (otherwise constitutionally protected against adverse variation).
+
+46. **Three Emergencies Approval & Majority Matrix:**
+
+47. **Effect on Fundamental Rights (Article 358 vs Article 359 Synthesis)**:
+    - **Article 358 (Automatic Suspension of Article 19):** Automatically suspends all six freedoms under Article 19 without separate order; operates ONLY during External Emergency (War or External Aggression), NOT during Armed Rebellion (44th CAA 1978); applies automatically to the entire country
+    - **Article 359 (Presidential Order for Remedy Suspension):** Empowers the President by order to suspend the right to move courts for enforcement of specified Fundamental Rights (the rights themselves remain alive, only judicial remedy is suspended); applies to both external and internal emergencies
+    - **The Non-Suspendable Core:** Under the 44th CAA 1978, **the right to move courts for enforcement of Articles 20 and 21 CANNOT BE SUSPENDED under any circumstances** even during a National Emergency
 
 ## ⏱️ Timeline / Chronology
 
@@ -183,9 +224,13 @@ hide:
     <span class="pyq-num">Q1</span>
     <span class="pyq-badge">UPPCS Prelims 2025</span>
   </div>
-  <div class="pyq-stem">Which Article of the Constitution provides for the establishment of the Supreme Court of India?</div>
+  <div class="pyq-stem">During the operation of a proclamation of National Emergency under Article 352, the enforcement of which Fundamental Rights CANNOT be suspended by Presidential Order under Article 359?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Article 124</div><div class="pyq-opt"><span class="opt-letter">B</span> Article 214</div><div class="pyq-opt"><span class="opt-letter">C</span> Article 226</div><div class="pyq-opt"><span class="opt-letter">D</span> Article 356</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Articles 14 and 19</div><div class="pyq-opt"><span class="opt-letter">B</span> Articles 19 and 20</div><div class="pyq-opt"><span class="opt-letter">C</span> Articles 20 and 21</div><div class="pyq-opt"><span class="opt-letter">D</span> Articles 21 and 22</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> By virtue of the 44th Constitutional Amendment Act, 1978, the right to protection in respect of conviction for offences (Article 20) and the right to life and personal liberty (Article 21) cannot be suspended under Article 359 during any Emergency proclamation.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>

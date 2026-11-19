@@ -200,7 +200,7 @@ ightarrow$ **S**atavahana.
    - **M**animekalai = **M**onastic daughter (Manimekalai)
 5. **The 135-Year Difference Rule:**
    - **Vikrama** (57 BCE) to **Saka** (78 CE) = $57 + 78 = \mathbf{135	ext{ years}}$.
-   - Exam Trap: Always add 135 to convert Saka year to Vikrama year!
+   - Mathematical Conversion: To convert a Saka Era year (78 CE) to a Vikrama Era year (57 BCE), add 135 years (Vikrama = Saka + 135).
 
 
 ## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)

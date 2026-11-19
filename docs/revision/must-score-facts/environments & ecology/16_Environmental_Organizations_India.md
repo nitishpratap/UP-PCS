@@ -14,53 +14,81 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **MoEFCC** (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) is India’s nodal ministry for environment (पर्यावरण), forests, wildlife, and climate change (जलवायु परिवर्तन). It began as MoEF in **1985** and was renamed MoEFCC in **2014**. Headquarters is **New Delhi**.
+
 2. MoEFCC grants **Category A Environmental Clearance**, runs the **PARIVESH** portal, and administers EPA, Wildlife Act, Forest Conservation Act, and Biodiversity Act. It does **not** set NAAQS pollution standards.
+
 3. **CPCB** (केंद्रीय प्रदूषण नियंत्रण बोर्ड) was created under the **Water Act, 1974**, sits in **New Delhi**, sets **NAAQS**, and coordinates State Pollution Control Boards. The Air Act **1981** widened its air-pollution role.
+
 4. CPCB does **not** grant Environmental Clearance, does **not** publish ISFR, and does **not** prepare the Annual Groundwater Quality Report — that report belongs to **CGWB**.
+
 5. Every state has an **SPCB**. SPCBs issue **Consent to Establish** and **Consent to Operate** under the Water and Air Acts. They do **not** grant Category B EC — that is **SEIAA**.
+
 6. **UPPCB** is Uttar Pradesh (उत्तर प्रदेश)’s board with headquarters at **Lucknow** (लखनऊ). It enforces norms on Kanpur (कानपुर) tanneries, Noida–Ghaziabad industry, and Ganga (गंगा)–Yamuna (यमुना) discharges.
+
 7. **NGT** was created by the **NGT Act, 2010** (operational **2011**). Headquarters is New Delhi, with regional benches at Bhopal, Pune (पुणे), Kolkata, and Chennai.
+
 8. NGT hears environmental appeals, including EC appeals, and can award compensation under Polluter Pays. The Act aims for disposal within **six months**. NGT does **not** itself grant EC.
+
 9. The NGT Chairperson must be a retired **Supreme Court** judge or a High Court Chief Justice.
+
 10. **WII** (**1982**, Dehradun (देहरादून)) does wildlife research and trains forest officers. It helped frame India’s **ten** biogeographic zones and tiger-census methods. It is **not** the plant or animal survey body.
+
 11. **BSI** (**1890**, Kolkata) surveys **plants** and publishes *Flora (वनस्पति) of India* and the plant Red Data Book (रेड डेटा बुक). **ZSI** (**1916**, Kolkata) surveys **animals** and publishes *Fauna (प्राणीजात) of India* and the animal Red Data Book.
+
 12. **FSI** (**1981**, Dehradun) maps forest cover (वन आवरण) and publishes the **India State of Forest Report** every **two years**. ISFR is **not** an annual CPCB product.
+
 13. **NEERI** (**1958**, **Nagpur**) began as **CPHERI** and is a CSIR laboratory for environmental science and engineering under the Ministry of Science and Technology.
+
 14. Headquarters fact: **Delhi** — MoEFCC, CPCB, NGT; **Dehradun** (देहरादून) — WII, FSI; **Kolkata** — BSI, ZSI; **Nagpur** — NEERI; **Lucknow** — UPPCB.
+
 15. Category A EC → **MoEFCC**. Category B EC → **SEIAA**. Industry consent → **SPCB**. EC appeal → **NGT**.
+
 16. Pollution standards → **CPCB**. Forest cover report → **FSI**. Plant taxonomy → **BSI**. Animal taxonomy → **ZSI**. Wildlife training → **WII**. Environmental engineering research → **NEERI**.
+
 17. MoEFCC was **not** created in **1972**. That year marks the Stockholm Conference and the Wildlife (Protection) Act.
-18. Consent under Water/Air Acts is **not** the same as Environmental Clearance under EPA/EIA rules. Confusing CTE/CTO with EC is a classic trap.
+
+18. Consent under Water/Air Acts is **not** the same as Environmental Clearance under EPA/EIA rules. Confusing CTE/CTO with EC is a Key Exam Distinction.
+
 19. Forest clearance for diversion of forest land sits with **MoEFCC** under the Forest (Conservation) Act — not with CPCB or NGT.
+
 20. BSI and ZSI both sit in Kolkata, but BSI is plants only and ZSI is animals only. Swapping kingdoms is a frequent wrong match.
+
 21. WII and FSI both sit in Dehradun, but WII is wildlife science/training and FSI is forest-cover assessment. Do not give ISFR to WII.
+
 22. NGT adjudicates; it does **not** replace CPCB on standards or MoEFCC on clearances. The older **NEAA (1997)** was dissolved after NGT was set up.
+
 23. SPCBs work under CPCB technical guidance and state administrative control. They enforce standards; they do not write national NAAQS.
+
 24. PARIVESH is MoEFCC’s online EC application system — not a CPCB monitoring portal.
+
 25. Match report to publisher: ISFR → **FSI**; Groundwater Quality Report → **CGWB**; NAAQS bulletins → **CPCB**; *Flora* → **BSI**; *Fauna* → **ZSI**.
+
 26. NEERI is **Nagpur 1958**, not New Delhi 1970 and not a pollution-standards board.
+
 27. **CAZRI = Jodhpur**; **IIFM = Bhopal**; operational Antarctica (भारती) stations = **Maitri + Bharati** (मैत्री).
+
 28. **INCOIS = Hyderabad (हैदराबाद)**; ENVIS population (जनसंख्या)–environment centre = **IIPS Mumbai**.
-29. **MoEFCC** is India's **nodal ministry** for environment, forests, wildlife, and climate change policy.
-30. **Headquarters** is **New Delhi**.
-31. **CPCB** was established in **1974** under the **Water (Prevention and Control of Pollution) Act, 1974**.
-32. **UPPCB** is Uttar Pradesh's board with HQ at **Lucknow**.
-33. **NGT** was established under the **National Green Tribunal Act, 2010** and became operational in **2011**.
-34. **Headquarters** is **New Delhi** with regional benches at **Bhopal, Pune, Kolkata, and Chennai**.
-35. **WII** was established in **1982** at **Dehradun** under **MoEFCC**.
-36. **BSI** was established in **1890** and is headquartered at **Kolkata**.
-37. **ZSI** was established in **1916** and is headquartered at **Kolkata**.
-38. **FSI** was established in **1981** at **Dehradun** under **MoEFCC**.
-39. **NEERI** is India’s pioneering CSIR laboratory for **environmental science and engineering**.
-40. **Wildlife Institute of India** — **Dehradun**. **Forest Research Institute** — **Dehradun**. **Indian Institute of Forest Management** — **Bhopal** (not Kolkata).
-41. **Central Arid Zone Research Institute (CAZRI)** — **Jodhpur** (ICAR; arid-zone research).
-42. **Indian Grassland and Fodder Research Institute** — **Jhansi** (झांसी). **IARI** — **New Delhi**.
-43. **National Institute of Nutrition** — **Hyderabad**. **National Institute of Ayurveda** — **Jaipur**. **National Institute of Naturopathy** — **Pune**.
-44. **Indian Institute of Ecology (पारिस्थितिकी) and Environment** — **New Delhi** (founded **5 June 1980** teaching).
-45. **ENVIS Centre on Population and Environment** — **IIPS Mumbai**.
-46. **Indian National Centre for Ocean Information Services (INCOIS)** — **Hyderabad** (1999; Ministry of Earth Sciences).
-47. **G.B. Pant Institute of Himalayan Environment and Development** — **Almora** (अल्मोड़ा). **Centre for Ecological Sciences** — **Bengaluru**.
-48. **Kailash Sacred Landscape Conservation and Development Initiative (KSLCDI)** partners: **India, China, Nepal**.
+
+29. **Headquarters** is **New Delhi**.
+
+30. **ZSI** was established in **1916** and is headquartered at **Kolkata**.
+
+31. **Wildlife Institute of India** — **Dehradun**. **Forest Research Institute** — **Dehradun**. **Indian Institute of Forest Management** — **Bhopal** (not Kolkata).
+
+32. **Central Arid Zone Research Institute (CAZRI)** — **Jodhpur** (ICAR; arid-zone research).
+
+33. **Indian Grassland and Fodder Research Institute** — **Jhansi** (झांसी). **IARI** — **New Delhi**.
+
+34. **National Institute of Nutrition** — **Hyderabad**. **National Institute of Ayurveda** — **Jaipur**. **National Institute of Naturopathy** — **Pune**.
+
+35. **Indian Institute of Ecology (पारिस्थितिकी) and Environment** — **New Delhi** (founded **5 June 1980** teaching).
+
+36. **Indian National Centre for Ocean Information Services (INCOIS)** — **Hyderabad** (1999; Ministry of Earth Sciences).
+
+37. **G.B. Pant Institute of Himalayan Environment and Development** — **Almora** (अल्मोड़ा). **Centre for Ecological Sciences** — **Bengaluru**.
+
+38. **Kailash Sacred Landscape Conservation and Development Initiative (KSLCDI)** partners: **India, China, Nepal**.
+
 
 ## 📊 Quick Reference Grid
 
@@ -95,7 +123,7 @@ hide:
 
 **Ans: B.** **CGWB** publishes the national groundwater quality report — not CPCB or CWC.
 
-**Trap:** CPCB is the reflex "central environment data" answer — groundwater quality is **CGWB's** mandate.</div>
+**Key Distinction: ** CPCB is the reflex "central environment data" answer — groundwater quality is **CGWB's** mandate.</div>
   </div>
 </div>
 
@@ -114,7 +142,7 @@ hide:
 
 **Ans: C.** **Chandauli** and **Shravasti** exceed 20% forest cover; Bahraich does not cross the threshold.
 
-**Trap:** Bahraich is Terai forest country but **below 20%** in ISFR 2023 — not Chandauli-Shravasti pair.</div>
+**Key Distinction: ** Bahraich is Terai forest country but **below 20%** in ISFR 2023 — not Chandauli-Shravasti pair.</div>
   </div>
 </div>
 
@@ -133,7 +161,7 @@ hide:
 
 **Ans: B.** **MoEFCC** (on EAC recommendation) grants **Category A EC**; CPCB does **not**.
 
-**Trap:** CPCB coordinates pollution control — **EC is MoEFCC/SEIAA**, not CPCB.</div>
+**Key Distinction: ** CPCB coordinates pollution control — **EC is MoEFCC/SEIAA**, not CPCB.</div>
   </div>
 </div>
 
@@ -152,7 +180,7 @@ hide:
 
 **Ans: B.** CPCB was constituted under the **Water Act, 1974**; Air Act **1981** extended its air-pollution functions.
 
-**Trap:** EPA **1986** is umbrella environmental law — CPCB predates it by **12 years**.</div>
+**Key Distinction: ** EPA **1986** is umbrella environmental law — CPCB predates it by **12 years**.</div>
   </div>
 </div>
 
@@ -171,7 +199,7 @@ hide:
 
 **Ans: C.** **NGT Act, 2010** created the tribunal for environmental civil appeals.
 
-**Trap:** EPA **1986** and NGT **2010** are often confused — tribunal came **after** EIA notification 2006.</div>
+**Key Distinction: ** EPA **1986** and NGT **2010** are often confused — tribunal came **after** EIA notification 2006.</div>
   </div>
 </div>
 
@@ -190,7 +218,7 @@ hide:
 
 **Ans: B.** **SPCB** issues **Consent to Establish** and **Consent to Operate** under Water Act 1974 and Air Act 1981.
 
-**Trap:** **SEIAA** grants Category B **EC** — SPCB grants **pollution consent**, a different clearance track.</div>
+**Key Distinction: ** **SEIAA** grants Category B **EC** — SPCB grants **pollution consent**, a different clearance track.</div>
   </div>
 </div>
 
@@ -209,7 +237,7 @@ hide:
 
 **Ans: B.** **BSI (1890, Kolkata)** surveys **plants** and publishes *Flora of India*; animals are **ZSI's** domain.
 
-**Trap:** Both BSI and ZSI are in **Kolkata** — swapping plant/animal mandates is the classic trap.</div>
+**Key Distinction: ** Both BSI and ZSI are in **Kolkata** — swapping plant/animal mandates is the Key Exam Distinction.</div>
   </div>
 </div>
 
@@ -228,7 +256,7 @@ hide:
 
 **Ans: B.** **BSI** publishes the plant Red Data Book; **ZSI** publishes the fauna Red Data Book.
 
-**Trap:** FSI publishes **ISFR** forest-cover reports — not species Red Data Books.</div>
+**Key Distinction: ** FSI publishes **ISFR** forest-cover reports — not species Red Data Books.</div>
   </div>
 </div>
 

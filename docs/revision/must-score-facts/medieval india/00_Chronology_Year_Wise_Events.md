@@ -282,7 +282,7 @@ hide:
 - *(Sayyid dynasty, 1414–1451: Founded by Khizr Khan).*
 - **3. Lodi dynasty (1451–1526):** Founded by Bahlol Lodi as the first Afghan dynasty in India; ended at the First Battle of Panipat (1526).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Mnemonic for Delhi Sultanate dynasties: **S-K-T-S-L** $\rightarrow$ **Slave $\rightarrow$ Khalji $\rightarrow$ Tughlaq $\rightarrow$ Sayyid $\rightarrow$ Lodi**. Longest reigning = Tughlaqs (94 yrs); Shortest reigning = Khaljis (30 yrs).</div>
   </div>
 </div>
@@ -306,7 +306,7 @@ hide:
 - **3. Foundation of the Delhi Sultanate (1206):** Following the assassination of Muhammad Ghori, his Turkish viceroy Qutbuddin Aibak declared independence at Lahore, establishing the Sultanate.
 - **4. Timur's sack of Delhi (1398):** The Central Asian conqueror Amir Timur invaded India during the reign of Nasir-ud-din Mahmud Tughlaq, pillaging Delhi and dealing a fatal blow to the Tughlaq dynasty.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Tarain I (1191) $\rightarrow$ Tarain II (1192) $\rightarrow$ Sultanate founded (1206) $\rightarrow$ Timur's invasion (1398)**.</div>
   </div>
 </div>
@@ -330,7 +330,7 @@ hide:
 - **3. Battle of Haldighati (18 June 1576):** Mughal army led by Man Singh of Amber and Asaf Khan fought Maharana Pratap of Mewar.
 - **4. Coronation of Shivaji at Raigad (6 June 1674):** Formal Vedic coronation of Shivaji as Chhatrapati by Gaga Bhatt of Varanasi.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Panipat I (1526) $\rightarrow$ Panipat II (1556) $\rightarrow$ Haldighati (1576) $\rightarrow$ Raigad Coronation (1674)**.</div>
   </div>
 </div>
@@ -354,7 +354,7 @@ hide:
 - **1. Humayun recovers Delhi (July 1555):** Aided by Safavid Persian troops, Humayun defeated Sikandar Suri at the Battle of Sirhind (June 1555) and reoccupied Delhi.
 - **4. Second Battle of Panipat (November 1556):** Fought months after Humayun's death, establishing Akbar's reign against Hemu.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Chausa (1539) $\rightarrow$ Sur Empire peak (1540–45) $\rightarrow$ Mughal restoration (1555) $\rightarrow$ Panipat II (1556)**.</div>
   </div>
 </div>
@@ -378,7 +378,7 @@ hide:
 - **3. Battle of Haldighati (1576):** Fought between Mughal forces and Maharana Pratap.
 - **1. Promulgation of Din-i-Ilahi (1582):** Following the *Mahzar* (Infallibility Decree) of 1579, Akbar promulgated his syncretic ethical code **Din-i-Ilahi** (Tauhid-i-Ilahi) in **1582**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Akbar chronology anchors: **Panipat II (1556) $\rightarrow$ Abolition of Pilgrimage Tax (1563) & Jizya (1564) $\rightarrow$ Ibadat Khana (1575) $\rightarrow$ Haldighati (1576) $\rightarrow$ Mahzar (1579) $\rightarrow$ Din-i-Ilahi (1582)**.</div>
   </div>
 </div>
@@ -402,7 +402,7 @@ hide:
 - **2. Foundation of the Khalsa (13 April 1699):** Instituted by Guru Gobind Singh at Anandpur Sahib on Baisakhi day.
 - **1. Death of Aurangzeb (3 March 1707):** Passed away at Ahmadnagar in the Deccan after a 49-year reign, inaugurating the decline of the Mughal Empire.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Shivaji Coronation (1674) $\rightarrow$ Jizya reimposed (1679) $\rightarrow$ Khalsa founded (1699) $\rightarrow$ Aurangzeb dies (1707)**.</div>
   </div>
 </div>
@@ -426,7 +426,7 @@ hide:
 - **4. Krishnadevaraya's reign peak (1509–1529):** The golden age of the Tuluva dynasty; conquered Raichur Doab (1520), patronized the *Ashtadiggajas*, and authored *Amuktamalyada*.
 - **1. Battle of Talikota / Rakshasi-Tangadi (23 January 1565):** Combined alliance of Deccan Sultanates (Bijapur, Golconda, Ahmadnagar, Bidar) routed the Vijayanagara army under Aliya Rama Raya, leading to the sack of Hampi.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Vijayanagara (1336) was founded **before** the Bahmani kingdom (1347). Talikota (1565) occurred decades after Krishnadevaraya's death (1529).</div>
   </div>
 </div>
@@ -450,7 +450,7 @@ hide:
 - **4. Razia Sultan (1236–1240):** Daughter of Iltutmish; first and only female Muslim sovereign of the Delhi Sultanate.
 - **1. Ghiyasuddin Balban (1266–1286):** Member of the Chahalgani who seized the throne; implemented the policy of "Blood and Iron", introduced Persian court etiquette (Sijda and Paibos), and celebrated Nauroz.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Aibak (1206–10) $\rightarrow$ Iltutmish (1211–36) $\rightarrow$ Razia (1236–40) $\rightarrow$ Balban (1266–86)**.</div>
   </div>
 </div>
@@ -473,7 +473,7 @@ hide:
 - **Reason (R) is false:** The **First Battle of Tarain (1191)** was won decisively by **Prithviraj Chauhan (Prithviraj III)**. Muhammad Ghori was severely wounded, routed, and forced to retreat to Ghazni.
 - Therefore, Assertion (A) is true, while Reason (R) is false.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Tarain I (1191) = **Prithviraj Chauhan won**. Tarain II (1192) = **Muhammad Ghori won**. Do not invert the victors!</div>
   </div>
 </div>
@@ -497,7 +497,7 @@ hide:
 - **3. Sir Thomas Roe at Jahangir's court (1615):** Arrived as royal ambassador of King James I, presenting his credentials at Ajmer in early 1616.
 - **4. Accession of Shah Jahan (January 1628):** Ascended the Mughal throne after the death of Jahangir (1627) and defeating rival claimants.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **1600 $\rightarrow$ 1605 $\rightarrow$ 1615 $\rightarrow$ 1628**.</div>
   </div>
 </div>
@@ -521,7 +521,7 @@ hide:
 - **1. Malik Kafur's southern expeditions (1309–1311):** Campaigns against the Kakatiyas of Warangal (1309–10, acquired Koh-i-Noor), Hoysalas of Dwarasamudra (1310), and Pandyas of Madurai (1311).
 - **4. End of Khalji dynasty (1320):** Khusrau Khan murdered the last Khalji Sultan Mubarak Shah, before being overthrown by Ghiyasuddin Tughlaq in late 1320.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Alauddin's campaigns followed a deliberate geographical progression: Northern Rajput forts first (**Ranthambore 1301 $\rightarrow$ Chittor 1303 $\rightarrow$ Malwa 1305**), followed by Southern trans-Vindhyan expeditions (**1307–1311**).</div>
   </div>
 </div>
@@ -562,7 +562,7 @@ hide:
 - **(c) Sher Shah:** Standardized Indian coinage by introducing the 178-grain silver **Rupiya** and restored the **Sadak-i-Azam (Grand Trunk Road)** (List-II: 3).
 - **(d) Shivaji:** Celebrated his grand Vedic coronation as Chhatrapati at **Raigad Fort in 1674** (List-II: 4).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Four pillar figures of medieval Indian history matched with their primary signature achievements.</div>
   </div>
 </div>
@@ -586,7 +586,7 @@ hide:
 - **3. Reign of Firoz Shah Tughlaq (1351–1388):** Succeeded Muhammad bin Tughlaq; famous for public works, canal building, and welfare departments (Diwan-i-Khairat, Diwan-i-Bandagan).
 - **1. Timur's invasion of India (1398):** Plundered Delhi during the reign of the last Tughlaq ruler, Nasir-ud-din Mahmud.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Accession of MBT (1325) $\rightarrow$ Vijayanagara founded (1336) $\rightarrow$ Firoz Shah Tughlaq (1351) $\rightarrow$ Timur (1398)**.</div>
   </div>
 </div>
@@ -610,7 +610,7 @@ hide:
 - **1. Annexation of Golconda (1687):** Aurangzeb captured Golconda Fort through bribery after an eight-month siege (annexed Bijapur earlier in 1686).
 - **4. Execution of Sambhaji (March 1689):** Captured at Sangameshwar and executed by Aurangzeb at Tulapur.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronological anchor: **Purandar (1665) $\rightarrow$ Shivaji Coronation (1674) $\rightarrow$ Bijapur annexed (1686) $\rightarrow$ Golconda annexed (1687) $\rightarrow$ Sambhaji executed (1689)**.</div>
   </div>
 </div>
@@ -634,7 +634,7 @@ hide:
 - **Pair C is correctly matched:** Akbar (represented in the field by his regent Bairam Khan) defeated Hemu at the **Second Battle of Panipat in 1556**.
 - **Pair D is correctly matched:** Guru Gobind Singh, the tenth Sikh Guru, instituted the **Khalsa Panth at Anandpur Sahib in 1699**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Talikota was an exclusively southern peninsular clash (Deccan Sultanates vs Vijayanagara in 1565).</div>
   </div>
 </div>

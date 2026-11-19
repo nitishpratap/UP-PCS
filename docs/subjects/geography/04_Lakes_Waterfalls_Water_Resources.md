@@ -100,13 +100,13 @@ D. Chilka, Michigan, Superior, Victoria
 39. **Jawai Project** is in **Rajasthan** (Luni tributary) — not Tamil Nadu.
 40. Jal Jeevan Mission is a rural tap-water **supply** overlay — not a dam–river multipurpose fact.
 41. Peninsula irrigation classic = **tanks / ponds** on hard rock + seasonal rivers; Indo-Gangetic irrigation mixes canals and tubewells.
-42. **Pant / Gobind / Chambal** reservoir names are high-swap traps: Gobind = Bhakra–Sutlej; Pant = Rihand; Chambal = Gandhi / RPS / Jawahar Sagar.
-43. **Idukki vs Mullaperiyar**: both on the **Periyar** belt; Idukki is the arch hydro tag — do not put Idukki on Cauvery.
-44. Waterfall formation teaching: youth stage / knickpoint / hard–soft rock contact — height crowns (Kunchikal / Nohkalikai) still decide most match stems.
-45. **Palani** fall teaching pair is Himachal in the usual match set — do not park it with South-Indian Cardamom hills without reading the stem.
-46. Surface vs groundwater: utilisable total ~**1122 BCM** splits roughly surface **690** + groundwater **433** in the standard teaching figures.
-47. Interlinking live project = **Ken–Betwa** only under NPP implementation; do not invent multiple “operational” national links.
-48. Ramsar count stems need both national (**100**) and UP (**13**) numbers plus the Ballia 100th-site name — count alone is not enough if the stem asks the latest site.
+42. **Major North-Indian Reservoirs**: Gobind Sagar is created by the Bhakra Dam on the Sutlej; Govind Ballabh Pant Sagar is formed by the Rihand Dam in Sonbhadra (UP); Gandhi Sagar and Rana Pratap Sagar are on the Chambal River.
+43. **Dams on the Periyar River**: Both the **Idukki Dam** (concrete arch dam) and **Mullaperiyar Dam** are located on the **Periyar River** in Kerala.
+44. **Waterfall Rejuvenation & Geomorphology**: Waterfalls typically form along knickpoints where resistant caprock overlies weaker rock layers in the youthful stage of river erosion.
+45. **Palani Waterfall**: Located near Kullu in Himachal Pradesh (distinct from the Palani Hills of Tamil Nadu).
+46. Surface vs Groundwater: Total utilisable water resources of India stand at approximately **1,122 BCM** (~690 BCM surface water and ~432 BCM replenishable groundwater).
+47. **Ken–Betwa Link Project**: India's first river interlinking project under implementation via the National Perspective Plan (NPP), transferring surplus water from the Ken River in MP to the Betwa River in UP to irrigate the Bundelkhand region.
+48. **Ramsar Wetland Milestones**: India has expanded its network of Ramsar Sites, with Tamil Nadu leading the national tally followed closely by Uttar Pradesh.
 
 </details>
 

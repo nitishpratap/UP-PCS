@@ -19,71 +19,120 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. **New Orleans** stands on the **Mississippi**, not the Missouri. The Missouri joins the Mississippi at **St Louis**.
-2. **Budapest** is on the **Danube**. **Cologne** is on the **Rhine**. India’s **Hyderabad** is on the **Musi**, not the Godavari or Paleru.
-3. The **Mekong** rises in Tibet, flows **south / south-east**, and builds its delta in **southern Vietnam** — not Cambodia and not south-west.
-4. Direction pairs: **Amur** north-east; **Syr Darya** north-west into the Aral; **Angara** north out of Baikal; **Volga** from the Valdai Hills into the **Caspian**.
-5. The main USA–Mexico border river is the **Rio Grande**. The **Colorado** is the usual trap option for that border stem.
-6. **Lake Onega** is in **Russia**, not Canada. **Lake Michigan** lies wholly in the **USA**. **Maracaibo** is in Venezuela. **Baikal** is in Russia.
-7. Superlatives: the **Nile** is longest for Prelims teaching; the **Amazon** has the largest discharge; the **Congo** is deepest and crosses the Equator **twice**; the **Yangtze** is Asia’s longest; the **Volga** is Europe’s longest.
-8. Delta shapes: **Mississippi** = bird’s-foot; **Nile**, **Hwang Ho**, and **Niger** = arcuate (bow).
-9. The **Danube** crosses the most countries. The **Rhine** is Europe’s busiest navigation artery.
-10. **Khartoum** is where the White and Blue Nile meet. **Aswan** created **Lake Nasser**. **GERD** sits on the **Blue Nile** in Ethiopia.
-11. Dam pairs: **Three Gorges–Yangtze**, **Aswan–Nile**, **Itaipu–Paraná**, **Hoover–Colorado**, **Kariba–Zambezi**.
-12. The **Caspian** is the largest lake. **Superior** is the largest freshwater lake by area. **Baikal** is deepest, holds the most fresh volume, and is among the oldest.
-13. **Tanganyika** is second deepest and the longest freshwater lake. **Titicaca** is the highest navigable lake. The **Dead Sea** is the lowest land surface and is hypersaline (~**34%** salt).
-14. Great Lakes west to east: **Superior → Michigan → Huron → Erie → Ontario** (Super Man Helps Every One).
-15. Falls: **Angel** (Venezuela) is highest; **Victoria** is on the Zambezi; **Niagara** is US–Canada; **Iguazu** is Brazil–Argentina.
-16. The **St Lawrence** is the Great Lakes seaway. The **Rhine–Main–Danube** canal links the Black Sea system to the Rhine.
-17. The **Aral Sea** shrinks mainly because the **Amu Darya** and **Syr Darya** were diverted. **Lake Chad** is also shrinking.
-18. The **Niger** is the paradox river that first flows inland. The Congo is also known as the **Zaire**.
-19. The **Darling Range** is a highland of south-west Australia. It is **not** the same as the **Murray–Darling** river system.
-20. **Endorheic** lakes have no ocean outlet — Caspian, Aral, Dead Sea, Chad, and Eyre.
-21. City–river pairs: **Baghdad–Tigris**, **Paris–Seine**, **London–Thames**, **Cairo–Nile**, Phnom Penh–Mekong, Hanoi–Red, Yangon–Irrawaddy, Bangkok–Chao Phraya, Basra–Shatt al-Arab.
-22. Lake types include tectonic/rift, glacial, crater, lagoon, oxbow and artificial reservoir.
-23. Continent spine: Nile (Africa), Amazon (South America), Yangtze (Asia), Mississippi–Missouri (North America), Volga (Europe), Murray–Darling (Australia).
-24. **Limpopo** crosses the Tropic of Capricorn **twice**. **Congo/Zaire** crosses the Equator **twice**.
-25. **Mahaweli** = longest Sri Lanka river; Sri Lanka drainage is **radial** from central highlands.
-26. **Grand Canyon** = Colorado. **Chisapani Gorge** = Nepal (Karnali). Largest delta = **Ganga–Brahmaputra**. Inselberg ≠ glacier.
-27. Delta mouths: Mekong → **South China Sea**; Nile → **Mediterranean**; Mississippi → **Gulf of Mexico**; Danube → **Black Sea**; Indus → **Arabian Sea**.
-28. Border rivers beyond Rio Grande: **Amur** (Russia–China), **Orange** (South Africa–Namibia), **Zambezi** (Zambia–Zimbabwe at Victoria Falls).
-29. More dam–river pairs: **Guri–Caroní** (Venezuela), **Tucuruí–Tocantins** (Brazil), **Grand Coulee–Columbia** (USA), **Tarbela–Indus** (Pakistan).
-30. Yangtze chain: Tibetan Plateau → China → **Three Gorges** → Shanghai belt → **East China Sea**.
-31. Nile chain: Victoria / Tana → Sudan–Egypt → **Aswan High Dam** → Nile Delta → **Mediterranean**.
-32. Only a marked stretch of a river is the international border — do not treat the whole Mekong or Colorado course as one continuous border.
-33. Navigation classics include the Rhine, Danube, Volga, St Lawrence, Yangtze and Mississippi.
-34. Madrid–Manzanares is a European capital–river pair often used against inventing a Tagus-only Madrid key.
-35. Victoria Falls is on the **Zambezi**; Niagara is US–Canada; do not park Angel Falls on the Zambezi.
-36. Lake Michigan is wholly USA; Superior/Huron/Erie/Ontario are shared — Michigan’s “wholly USA” tag is the trap.
-37. Dead Sea hypersalinity (~34%) and lowest land surface tag differ from Baikal’s fresh-volume / depth tag.
-38. Murray–Darling is Australia’s classic basin; Darling **Range** is a SW highland — name overlap is intentional trap fuel.
-39. Itaipu is on the **Paraná**; Hoover on the **Colorado**; Kariba on the **Zambezi** — dam–river swaps are frequent.
-40. Amazon discharge leadership does not make it the “longest river” key when the stem asks length (Nile teaching key).
-41. White Nile / Blue Nile confluence at **Khartoum** precedes the Egyptian main Nile; GERD is Ethiopian Blue Nile.
-42. Endorheic Aral shrinkage is diversion-driven; do not blame only climate without the Amu–Syr diversion story.
-43. Rhine–Main–Danube canal creates a North Sea–Black Sea inland link via the Rhine and Danube systems.
-44. Titicaca = highest navigable; Tanganyika = longest freshwater / second deepest — do not swap with Baikal depth leadership.
-45. Inselberg is a residual / wind-related residual hill tag in teaching, not a glacial horn.
+### Part A: Major River Systems & Waterfalls of the Americas (Amazon, Mississippi, Niagara, Angel)
 
+1. **Amazon River (South America):** Largest river in the world by water discharge volume and catchment area; second longest (6,400 km); originates from Nevado Mismi in Peruvian Andes; drains Amazon rainforest (*Selvas* / 'Lungs of the Planet'); flows eastward along Equator into Atlantic Ocean; has no bridges across its entire main stem; phenomenon of tidal bore called **Pororoca**.
 
----
-46. **Niagara Falls**: Located on the **Niagara River**, draining water from **Lake Erie into Lake Ontario**; forms the international boundary between New York (USA) and Ontario (Canada); comprises Horseshoe Falls, American Falls, and Bridal Veil Falls.
-47. **Angel Falls**: Highest uninterrupted waterfall in the world (**979 m / 3,212 ft**), located on the **Churun River** (tributary of Caroni / Orinoco basin) in **Canaima National Park, Venezuela**.
-48. **Victoria Falls (Mosi-oa-Tunya)**: World's largest sheet of falling water, located on the **Zambezi River** on the border between **Zambia and Zimbabwe**.
-49. **Livingstone Falls & Inga Falls**: Series of massive rapids on the lower **Congo River**; Congo is the world's deepest river (>220 m) and second largest by discharge after Amazon.
-50. **Three Gorges Dam**: World's largest hydroelectric power station (22,500 MW), constructed across the **Yangtze River** (Chang Jiang) in Hubei province, **China**; Yangtze is Asia's longest river (6,300 km).
-51. **Nile River (Africa):** Longest river in the world (6,650 km); formed by confluence of **White Nile** (originates from Lake Victoria in Uganda) and **Blue Nile** (originates from Lake Tana in Ethiopian Highlands) at **Khartoum (Sudan)**; flows northward through Sahara and empties into Mediterranean Sea forming arcuate delta; hosts **Aswan High Dam** (forms Lake Nasser).
-52. **Amazon River (South America):** Largest river in the world by water discharge volume and catchment area; second longest (6,400 km); originates from Nevado Mismi in Peruvian Andes; drains Amazon rainforest (*Selvas* / 'Lungs of the Planet'); flows eastward along Equator into Atlantic Ocean; has no bridges across its entire main stem; phenomenon of tidal bore called **Pororoca**.
-53. **Yangtze River (Chang Jiang, China):** Longest river in Asia and third longest in the world (6,300 km); originates in Tibetan Plateau (Tanggula Mountains); flows eastward through Three Gorges into East China Sea near Shanghai; hosts **Three Gorges Dam** (world's largest hydroelectric power station).
-54. **Mississippi-Missouri River System (North America):** Fourth longest river system; originates from Lake Itasca (Minnesota); Missouri is longest tributary; joins Ohio River; empties into Gulf of Mexico forming classic **Bird's-Foot Delta** (*Pied-de-poule*); drains >40% of continental USA.
-55. **Danube River (Europe):** Second longest river in Europe (after Volga); originates in **Black Forest (Germany)**; only major European river flowing west to east; passes through or touches **10 countries** (Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, Ukraine) and **4 national capital cities** (Vienna, Bratislava, Budapest, Belgrade); empties into Black Sea.
-56. **Volga River (Russia):** Longest river in Europe (3,530 km); originates in Valdai Hills northwest of Moscow; flows south into the landlocked **Caspian Sea**; drained by extensive canal systems connecting Baltic, White, Black, and Caspian seas ('Five Seas Canal Network').
-57. **Caspian Sea:** World's **largest enclosed inland body of water / lake** (saline); bordered by 5 countries (mnemonic: **TARIK** - Turkmenistan, Azerbaijan, Russia, Iran, Kazakhstan); fed by Volga and Ural rivers; has no natural outlets.
-58. **Lake Baikal (Siberia, Russia):** World's **deepest lake (1,642 m)** and **largest freshwater lake by volume** (contains 20% of world's unfrozen surface fresh water); ancient tectonic rift valley lake (~25 million years old); home to endemic freshwater seal (*Nerpa*).
-59. **Great Lakes of North America (West to East mnemonic: HOMES):** Lake Superior, Lake Michigan, Lake Huron, Lake Erie, Lake Ontario; (1) **Lake Superior:** World's largest freshwater lake by surface area; (2) **Lake Michigan:** Only Great Lake situated **entirely within the United States** (Chicago on shore); (3) **Niagara Falls:** Situated between Lake Erie and Lake Ontario on Niagara River; (4) **St. Lawrence River:** Outflow of Great Lakes into Atlantic Ocean; (5) **Soo Canal:** Connects Lake Superior and Lake Huron.
-60. **Lake Victoria (Africa):** Africa's largest lake by area; world's second largest freshwater lake; bordered by **Uganda, Kenya, and Tanzania**; crossed by the **Equator**; primary source of the White Nile River.
-61. **Lake Tanganyika (Africa):** World's longest freshwater lake (673 km) and second deepest (1,470 m); lies in the Western branch of the East African Rift; bordered by Tanzania, DRC, Burundi, and Zambia.
-62. **Dead Sea (Israel, Jordan, West Bank):** Lowest land elevation on Earth (-430 m below sea level); hyper-saline lake (~34% salinity, nearly 10 times saltier than ocean); bathers float naturally due to extreme buoyancy; fed by Jordan River.
+2. **New Orleans** stands on the **Mississippi**, not the Missouri. The Missouri joins the Mississippi at **St Louis**.
+
+3. Delta shapes: **Mississippi** = bird’s-foot; **Nile**, **Hwang Ho**, and **Niger** = arcuate (bow).
+
+4. The **Rio Grande** forms ~2,000 km of the international border between the United States and Mexico; the Colorado River drains into the Gulf of California.
+
+5. The **St Lawrence** is the Great Lakes seaway. The **Rhine–Main–Danube** canal links the Black Sea system to the Rhine.
+
+6. **Grand Canyon** = Colorado. **Chisapani Gorge** = Nepal (Karnali). Largest delta = **Ganga–Brahmaputra**. Inselberg ≠ glacier.
+
+7. Dam pairs: **Three Gorges–Yangtze**, **Aswan–Nile**, **Itaipu–Paraná**, **Hoover–Colorado**, **Kariba–Zambezi**.
+
+8. More dam–river pairs: **Guri–Caroní** (Venezuela), **Tucuruí–Tocantins** (Brazil), **Grand Coulee–Columbia** (USA), **Tarbela–Indus** (Pakistan).
+
+9. **Niagara Falls**: Located on the **Niagara River**, draining water from **Lake Erie into Lake Ontario**; forms the international boundary between New York (USA) and Ontario (Canada); comprises Horseshoe Falls, American Falls, and Bridal Veil Falls.
+
+10. **Angel Falls**: Highest uninterrupted waterfall in the world (**979 m / 3,212 ft**), located on the **Churun River** (tributary of Caroni / Orinoco basin) in **Canaima National Park, Venezuela**.
+
+### Part B: Major River Systems of Africa, Europe & Asia (Nile, Congo, Danube, Volga, Yangtze, Mekong)
+
+11. Superlatives: the **Nile** is the longest river; the **Amazon** carries the largest discharge volume; the **Congo** is the deepest river and crossess the Equator **twice**; the **Yangtze** is Asia’s longest; the **Volga** is Europe’s longest.
+
+12. The Nile (6,650 km) is the world's longest river; the Amazon carries the world's largest discharge volume (~209,000 m³/s).
+
+13. **Khartoum** is where the White and Blue Nile meet. **Aswan** created **Lake Nasser**. **GERD** sits on the **Blue Nile** in Ethiopia.
+
+14. Nile chain: Victoria / Tana → Sudan–Egypt → **Aswan High Dam** → Nile Delta → **Mediterranean**.
+
+15. The **Niger** is the paradox river that first flows inland. The Congo is also known as the **Zaire**.
+
+16. **Limpopo** crosses the Tropic of Capricorn **twice**. **Congo/Zaire** crosses the Equator **twice**.
+
+17. **Livingstone Falls & Inga Falls**: Series of massive rapids on the lower **Congo River**; Congo is the world's deepest river (>220 m) and second largest by discharge after Amazon.
+
+18. Falls: **Angel** (Venezuela) is highest; **Victoria** is on the Zambezi; **Niagara** is US–Canada; **Iguazu** is Brazil–Argentina.
+
+19. **Victoria Falls (Mosi-oa-Tunya)**: World's largest sheet of falling water, located on the **Zambezi River** on the border between **Zambia and Zimbabwe**.
+
+20. **Danube River (Europe):** Second longest river in Europe (after Volga); originates in **Black Forest (Germany)**; only major European river flowing west to east; passes through or touches **10 countries** (Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, Ukraine) and **4 national capital cities** (Vienna, Bratislava, Budapest, Belgrade); empties into Black Sea.
+
+21. The **Danube** crosses the most countries. The **Rhine** is Europe’s busiest navigation artery.
+
+22. **Volga River (Russia):** Longest river in Europe (3,530 km); originates in Valdai Hills northwest of Moscow; flows south into the landlocked **Caspian Sea**; drained by extensive canal systems connecting Baltic, White, Black, and Caspian seas ('Five Seas Canal Network').
+
+23. **Three Gorges Dam**: World's largest hydroelectric power station (22,500 MW), constructed across the **Yangtze River** (Chang Jiang) in Hubei province, **China**; Yangtze is Asia's longest river (6,300 km).
+
+### Part D: Strategic Hydrological Canals, Cataracts & Riverfront World Capitals
+
+24. The **Mekong** rises in Tibet, flows **south / south-east**, and builds its delta in **southern Vietnam** — not Cambodia and not south-west.
+
+25. Delta mouths: Mekong → **South China Sea**; Nile → **Mediterranean**; Mississippi → **Gulf of Mexico**; Danube → **Black Sea**; Indus → **Arabian Sea**.
+
+26. Direction pairs: **Amur** north-east; **Syr Darya** north-west into the Aral; **Angara** north out of Baikal; **Volga** from the Valdai Hills into the **Caspian**.
+
+27. Border rivers beyond Rio Grande: **Amur** (Russia–China), **Orange** (South Africa–Namibia), **Zambezi** (Zambia–Zimbabwe at Victoria Falls).
+
+28. The **Aral Sea** shrinks mainly because the **Amu Darya** and **Syr Darya** were diverted. **Lake Chad** is also shrinking.
+
+29. Endorheic Aral shrinkage is diversion-driven; do not blame only climate without the Amu–Syr diversion story.
+
+### Part C: World's Major Lakes, Tectonic Rifts & Saline Basins (Caspian, Baikal, Great Lakes, Dead Sea)
+
+30. The **Caspian** is the largest lake. **Superior** is the largest freshwater lake by area. **Baikal** is deepest, holds the most fresh volume, and is among the oldest.
+
+31. **Caspian Sea:** World's **largest enclosed inland body of water / lake** (saline); bordered by 5 countries (mnemonic: **TARIK** - Turkmenistan, Azerbaijan, Russia, Iran, Kazakhstan); fed by Volga and Ural rivers; has no natural outlets.
+
+32. **Lake Baikal (Siberia, Russia):** World's **deepest lake (1,642 m)** and **largest freshwater lake by volume** (contains 20% of world's unfrozen surface fresh water); ancient tectonic rift valley lake (~25 million years old); home to endemic freshwater seal (*Nerpa*).
+
+33. **Global Lake Superlatives**: Lake Baikal (Russia) is the **deepest** freshwater lake (1,642 m); Lake Tanganyika is the **longest** freshwater lake (~673 km) and second deepest (~1,470 m); Lake Titicaca (Peru–Bolivia) is the **highest commercially navigable lake** in the world (3,812 m).
+
+34. Great Lakes west to east: **Superior → Michigan → Huron → Erie → Ontario** (Super Man Helps Every One).
+
+35. **Great Lakes International Demarcation**: Lake Michigan is the **only Great Lake situated entirely within the United States**; Lakes Superior, Huron, Erie, and Ontario are shared across the US–Canada international boundary.
+
+36. **Lake Onega** is in **Russia**, not Canada. **Lake Michigan** lies wholly in the **USA**. **Maracaibo** is in Venezuela. **Baikal** is in Russia.
+
+37. **Lake Victoria (Africa):** Africa's largest lake by area; world's second largest freshwater lake; bordered by **Uganda, Kenya, and Tanzania**; crossed by the **Equator**; primary source of the White Nile River.
+
+38. **Tanganyika** is second deepest and the longest freshwater lake. **Titicaca** is the highest navigable lake. The **Dead Sea** is the lowest land surface and is hypersaline (~**34%** salt).
+
+39. **Lake Tanganyika (Africa):** World's longest freshwater lake (673 km) and second deepest (1,470 m); lies in the Western branch of the East African Rift; bordered by Tanzania, DRC, Burundi, and Zambia.
+
+40. **Endorheic** lakes have no ocean outlet — Caspian, Aral, Dead Sea, Chad, and Eyre.
+
+41. **Dead Sea (Israel, Jordan, West Bank):** Lowest land elevation on Earth (-430 m below sea level); hyper-saline lake (~34% salinity, nearly 10 times saltier than ocean); bathers float naturally due to extreme buoyancy; fed by Jordan River.
+
+42. Dead Sea hypersalinity (~34%) and lowest land surface tag differ from Baikal’s fresh-volume / depth tag.
+
+### Part D: Riverfront World Capitals, Strategic Inland Canals & Australian Hydrology
+
+43. City–river pairs: **Baghdad–Tigris**, **Paris–Seine**, **London–Thames**, **Cairo–Nile**, Phnom Penh–Mekong, Hanoi–Red, Yangon–Irrawaddy, Bangkok–Chao Phraya, Basra–Shatt al-Arab.
+
+44. **Budapest** is on the **Danube**. **Cologne** is on the **Rhine**. India’s **Hyderabad** is on the **Musi**, not the Godavari or Paleru.
+
+45. Madrid–Manzanares is a European capital–river pair often used against inventing a Tagus-only Madrid key.
+
+### Part C: World's Major Lakes: Caspian, Superior, Baikal, Victoria, Tanganyika & Dead Sea
+
+46. Navigation classics include the Rhine, Danube, Volga, St Lawrence, Yangtze and Mississippi.
+
+### Part B: Major River Systems of Africa, Europe & Asia (Nile, Congo, Danube, Rhine, Yangtze)
+
+47. Rhine–Main–Danube canal creates a North Sea–Black Sea inland link via the Rhine and Danube systems.
+
+48. **Australian Topography**: The **Murray–Darling Basin** is Australia's primary agricultural drainage system in the southeast; the **Darling Range** is a low coastal escarpment/plateau in southwest Western Australia near Perth.
+
+49. The **Darling Range** is a highland of south-west Australia. It is **not** the same as the **Murray–Darling** river system.
+
+50. **Mahaweli** = longest Sri Lanka river; Sri Lanka drainage is **radial** from central highlands.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -397,7 +446,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Statements 1 and 2 are correct.
 
-**Logic:** Baghdad = **Tigris** in the usual pair (not Euphrates-only).</div>
+**Core Memory Fact:** Baghdad is situated on the banks of the **Tigris River** (Dijla). The Euphrates flows further west through cities like Fallujah and Nasiriyah.</div>
   </div>
 </div>
 
@@ -414,7 +463,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Amu Darya and Syr Darya diversion.
 
-**Logic:** Lake Chad is the other shrinking-lake teaching pair.</div>
+**Core Memory Fact:** Like the Aral Sea in Central Asia, **Lake Chad** in the Sahel belt of Africa has shrunk by over 90% since the 1960s due to prolonged droughts and irrigation diversions.</div>
   </div>
 </div>
 
@@ -440,7 +489,7 @@ hide:
     <span class="pyq-num">Q14</span>
     <span class="pyq-badge">UPPCS (Pre) 2016</span>
   </div>
-  <div class="pyq-stem">Highest waterfall in the usual set is:</div>
+  <div class="pyq-stem">Which is the highest uninterrupted waterfall in the world?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Victoria</div><div class="pyq-opt"><span class="opt-letter">B</span> Niagara</div><div class="pyq-opt"><span class="opt-letter">C</span> Angel</div><div class="pyq-opt"><span class="opt-letter">D</span> Iguazu</div>
   </div>

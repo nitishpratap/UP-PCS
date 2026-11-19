@@ -19,104 +19,147 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Blood is a specialized fluid connective tissue consisting of **~55% liquid Plasma** and **~45% cellular Formed Elements**; slightly alkaline with a normal physiological **pH of 7.35–7.45**; total blood volume in a healthy adult is **5 to 6 litres** (~7–8% of body weight).
+
 2. Blood plasma is 90–92% water; plasma proteins include **Albumin** (maintains colloidal osmotic / oncotic pressure, ~4 g/dL), **Globulins** ($\alpha, \beta, \gamma$ — $\gamma$-globulins act as circulating **antibodies**), and **Fibrinogen** (essential for blood clotting); **$\text{Serum} = \text{Plasma} - \text{Clotting Factors (Fibrinogen)}$**.
+
 3. **Erythrocytes (Red Blood Cells / RBCs)**: Normal count is **5.0–5.5 million / $\mathbf{mm^3}$** in males and 4.5–5.0 million / $\text{mm}^3$ in females; mature mammalian RBCs are **biconcave, circular, and enucleated** (lack nucleus, mitochondria, and Golgi bodies; **Camel and Llama are exceptions: their RBCs are oval and nucleated**).
+
 4. Absence of mitochondria forces RBCs to generate ATP exclusively through **anaerobic glycolysis**, preventing them from consuming any of the oxygen they transport.
+
 5. RBCs are produced in the red bone marrow (**Erythropoiesis**); stimulated by the glycoprotein hormone **Erythropoietin (EPO)** secreted by renal juxtaglomerular cells in response to hypoxia.
+
 6. The average lifespan of a human red blood cell is **$\mathbf{\sim 120\text{ days}}$**; worn-out aged RBCs are destroyed by macrophages in the **Spleen**, which is universally designated as the **"Graveyard of RBCs"** (and acts as a reserve "Blood Bank").
+
 7. **Haemoglobin ($Hb$)**: Conjugated chromoprotein; normal concentration is **$14–17\text{ g/dL}$** in adult men and **$12–15\text{ g/dL}$** in women; consists of the protein globin and 4 iron-porphyrin **Haem** groups containing **ferrous iron ($\mathbf{Fe^{2+}}$)**; imparts the red colour to blood.
+
 8. Each molecule of haemoglobin can bind a maximum of **4 molecules of Oxygen ($O_2$)** to form bright red **Oxyhaemoglobin**; deoxygenated blood is darker bluish-red.
+
 9. **Methemoglobin & Blue Baby Syndrome**: When ferrous iron ($Fe^{2+}$) of haemoglobin is oxidized into ferric iron ($Fe^{3+}$), it forms **Methemoglobin**, which cannot bind or carry oxygen; infants ingesting groundwater contaminated with **Nitrates ($NO_3^-$)** suffer from **Methemoglobinemia (Blue Baby Syndrome)**, presenting with acute cyanosis and chocolate-brown blood.
+
 10. **Leukocytes (White Blood Cells / WBCs)**: Total count is **$6,000–8,000/\mathbf{mm^3}$**; nucleated, lack haemoglobin; divided into **Granulocytes** and **Agranulocytes**; the normal ratio of RBC to WBC is **$600:1$**.
+
 11. **Granulocytes**:
     - **Neutrophils (60–65%)**: Most numerous; multi-lobed nucleus; primary phagocytic first-responders that engulf bacteria and cell debris.
     - **Eosinophils / Acidophils (2–3%)**: Bilobed nucleus; release histaminase; counts surge in **allergic reactions and intestinal helminth parasitic infections**.
     - **Basophils (0.5–1%)**: Least numerous; secrete **Histamine** (vasodilator in inflammation), **Serotonin**, and **Heparin** (natural anticoagulant).
-12. **Agranulocytes**:
-    - **Monocytes (6–8%)**: Largest WBCs; bean/kidney-shaped nucleus; enter tissues to transform into massive phagocytic **Macrophages**.
-    - **Lymphocytes (20–25%)**: Large rounded nucleus; responsible for specific adaptive immunity: **B-lymphocytes** (produce humoral antibodies) and **T-lymphocytes** (mature in the thymus, execute cell-mediated immunity).
-13. **Thrombocytes (Blood Platelets)**: Normal count is **$\mathbf{1.5–4.5\text{ lakh}}/\mathbf{mm^3}$**; non-nucleated protoplasmic cell fragments budded from giant marrow **Megakaryocytes**; lifespan 7–10 days; aggregate at wound sites and release **Thromboplastin** to trigger blood clotting; depleted drastically in dengue fever.
-14. **Blood Clotting (Coagulation Cascade)**:
+
+12. **Thrombocytes (Blood Platelets)**: Normal count is **$\mathbf{1.5–4.5\text{ lakh}}/\mathbf{mm^3}$**; non-nucleated protoplasmic cell fragments budded from giant marrow **Megakaryocytes**; lifespan 7–10 days; aggregate at wound sites and release **Thromboplastin** to trigger blood clotting; depleted drastically in dengue fever.
+
+13. **Blood Clotting (Coagulation Cascade)**:
     - Step 1: Ruptured tissues and platelets release **Thromboplastin / Thrombokinase**.
     - Step 2: Prothrombin is converted to active **Thrombin** in the presence of **Calcium ions ($\mathbf{Ca^{2+}}$ / Factor IV)** and thrombokinase.
     - Step 3: Thrombin converts soluble **Fibrinogen** into insoluble **Fibrin polymer threads**, forming a network that traps blood cells to produce a clot (**Thrombus**).
-15. **Vitamin K** is indispensable for hepatic synthesis of four essential clotting factors: **Factor II (Prothrombin), Factor VII, Factor IX, and Factor X**.
-16. **Heparin** is a natural conjugated polysaccharide anticoagulant secreted by basophils and mast cells; prevents intravascular clotting inside healthy blood vessels.
-17. In clinical blood banks, blood clotting in collection bags is prevented by adding calcium-chelating chemical anticoagulants: **Sodium Citrate, EDTA, or CPD (Citrate Phosphate Dextrose)**.
-18. **ABO Blood Group System**: Discovered by Austrian biologist **Karl Landsteiner (1900–1901)**; blood groups ($A, B, AB, O$) are determined by specific oligosaccharide **antigens on the surface of RBC membranes** and complementary **antibodies in blood plasma**:
+
+14. **Vitamin K** is indispensable for hepatic synthesis of four essential clotting factors: **Factor II (Prothrombin), Factor VII, Factor IX, and Factor X**.
+
+15. **Heparin** is a natural conjugated polysaccharide anticoagulant secreted by basophils and mast cells; prevents intravascular clotting inside healthy blood vessels.
+
+16. In clinical blood banks, blood clotting in collection bags is prevented by adding calcium-chelating chemical anticoagulants: **Sodium Citrate, EDTA, or CPD (Citrate Phosphate Dextrose)**.
+
+17. **ABO Blood Group System**: Discovered by Austrian biologist **Karl Landsteiner (1900–1901)**; blood groups ($A, B, AB, O$) are determined by specific oligosaccharide **antigens on the surface of RBC membranes** and complementary **antibodies in blood plasma**:
     - **Group A**: Has A antigen on RBCs; anti-B antibody in plasma.
     - **Group B**: Has B antigen on RBCs; anti-A antibody in plasma.
     - **Group AB**: Has **both A and B antigens** on RBCs; **NEITHER anti-A nor anti-B antibody** in plasma.
     - **Group O**: Has **NEITHER A nor B antigen** on RBCs; **BOTH anti-A and anti-B antibodies** in plasma.
-19. Transfusion rules: **O Negative ($\mathbf{O^-}$)** is the **Universal Donor** for red-cell transfusions (lacks A, B, and Rh antigens, so donor RBCs cannot be attacked by recipient antibodies); **AB Positive ($\mathbf{AB^+}$)** is the **Universal Recipient** (lacks all anti-A, anti-B, and anti-Rh antibodies in plasma, so cannot attack transfused red cells).
-20. **Rh Factor (Rhesus Antigen / Antigen D)**: Discovered by **Karl Landsteiner and Alexander S. Wiener (1940)** in the Rhesus macaque monkey; present on RBCs of ~85% of humans (Rh-positive); ~15% are Rh-negative.
-21. **Erythroblastosis Fetalis (Haemolytic Disease of the Newborn)**: Occurs when an **Rh-negative mother** conceives an **Rh-positive fetus**; fetal Rh antigens leak into maternal blood during first delivery, sensitizing the mother to produce maternal anti-Rh antibodies (**IgG class**); during a subsequent Rh-positive pregnancy, maternal anti-Rh IgG crosses the placenta and hemolyses fetal erythrocytes, causing severe fatal anaemia, kernicterus, and hydrops fetalis; prevented by administering **Anti-D Rh-immunoglobulin (RhoGAM)** to the mother within 72 hours of delivering an Rh-positive baby.
-22. **Bombay Blood Group (hh Phenotype)**: Rare blood phenotype discovered in Mumbai by **Dr. Y. M. Bhende (1952)**; individuals lack the universal precursor **H-gene**, so cannot biosynthesise A or B antigens; tests as Group O in routine ABO grouping, but serum contains anti-A, anti-B, and **anti-H antibodies**; can donate blood to anyone in the ABO system, but can **receive blood ONLY from another Bombay blood group donor**.
-23. The human heart is a hollow, muscular, myogenic organ situated in the mediastinum of the thoracic cavity between the lungs, tilted slightly to the left; enclosed within a double-walled fibro-serous sac called the **Pericardium** filled with lubricating pericardial fluid.
-24. The human heart contains **$\mathbf{4\text{ chambers}}$**: two thin-walled superior receiving chambers called **Atria (Auricles)** and two thick-walled inferior pumping chambers called **Ventricles**.
-25. The **Left Ventricle** possesses the thickest, most muscular myocardial wall (about 3 times thicker than the right ventricle) because it must pump blood at high pressure into the **Aorta** across the entire systemic body circuit.
-26. Internal Heart Valves:
+
+18. Transfusion rules: **O Negative ($\mathbf{O^-}$)** is the **Universal Donor** for red-cell transfusions (lacks A, B, and Rh antigens, so donor RBCs cannot be attacked by recipient antibodies); **AB Positive ($\mathbf{AB^+}$)** is the **Universal Recipient** (lacks all anti-A, anti-B, and anti-Rh antibodies in plasma, so cannot attack transfused red cells).
+
+19. **Rh Factor (Rhesus Antigen / Antigen D)**: Discovered by **Karl Landsteiner and Alexander S. Wiener (1940)** in the Rhesus macaque monkey; present on RBCs of ~85% of humans (Rh-positive); ~15% are Rh-negative.
+
+20. **Erythroblastosis Fetalis (Haemolytic Disease of the Newborn)**: Occurs when an **Rh-negative mother** conceives an **Rh-positive fetus**; fetal Rh antigens leak into maternal blood during first delivery, sensitizing the mother to produce maternal anti-Rh antibodies (**IgG class**); during a subsequent Rh-positive pregnancy, maternal anti-Rh IgG crosses the placenta and hemolyses fetal erythrocytes, causing severe fatal anaemia, kernicterus, and hydrops fetalis; prevented by administering **Anti-D Rh-immunoglobulin (RhoGAM)** to the mother within 72 hours of delivering an Rh-positive baby.
+
+21. **Bombay Blood Group (hh Phenotype)**: Rare blood phenotype discovered in Mumbai by **Dr. Y. M. Bhende (1952)**; individuals lack the universal precursor **H-gene**, so cannot biosynthesise A or B antigens; tests as Group O in routine ABO grouping, but serum contains anti-A, anti-B, and **anti-H antibodies**; can donate blood to anyone in the ABO system, but can **receive blood ONLY from another Bombay blood group donor**.
+
+22. The human heart is a hollow, muscular, myogenic organ situated in the mediastinum of the thoracic cavity between the lungs, tilted slightly to the left; enclosed within a double-walled fibro-serous sac called the **Pericardium** filled with lubricating pericardial fluid.
+
+23. The human heart contains **$\mathbf{4\text{ chambers}}$**: two thin-walled superior receiving chambers called **Atria (Auricles)** and two thick-walled inferior pumping chambers called **Ventricles**.
+
+24. The **Left Ventricle** possesses the thickest, most muscular myocardial wall (about 3 times thicker than the right ventricle) because it must pump blood at high pressure into the **Aorta** across the entire systemic body circuit.
+
+25. Internal Heart Valves:
     - **Tricuspid Valve**: Possesses 3 muscular cusps; guards the right atrio-ventricular orifice between the right atrium and right ventricle.
     - **Bicuspid Valve (Mitral Valve)**: Possesses 2 muscular cusps; guards the left atrio-ventricular orifice between the left atrium and left ventricle.
     - **Semilunar Valves**: Guard the exit of the right ventricle into the **Pulmonary Artery** (Pulmonary semilunar valve) and the exit of the left ventricle into the **Aorta** (Aortic semilunar valve); prevent backflow into ventricles during diastole.
-27. Valve cusps are tethered to papillary muscles in the ventricular walls by tough, inextensible fibrous cords called **Chordae Tendineae ("Heart Strings")**, preventing cusps from inverting into atria during high-pressure ventricular systole.
-28. **Nodal Conduction System (Myogenic Autonomic Rhythmicity)**:
+
+26. Valve cusps are tethered to papillary muscles in the ventricular walls by tough, inextensible fibrous cords called **Chordae Tendineae ("Heart Strings")**, preventing cusps from inverting into atria during high-pressure ventricular systole.
+
+27. **Nodal Conduction System (Myogenic Autonomic Rhythmicity)**:
     - **SA Node (Sino-Atrial Node / "Heart of Hearts")**: Located in the upper-right corner of the right atrium near the entry of the superior vena cava; generates intrinsic rhythmic action potentials at **70–75 beats/minute**; functions as the natural **Pacemaker of the Heart**.
     - **AV Node (Atrio-Ventricular Node)**: Located in the lower-left corner of the right atrium near the inter-atrial septum; acts as a relay station, introducing a crucial **0.1-second delay** to allow atria to empty completely before ventricular contraction begins; called the **Pacesetter**.
     - **Bundle of His (AV Bundle)**: Specialized muscle fascicle descending down the interventricular septum, bifurcating into Right and Left Bundle Branches.
     - **Purkinje Fibres**: Microscopic conduction fibres spreading rapidly throughout the ventricular myocardium to trigger coordinated contraction from the cardiac apex upward.
-29. If the natural SA node pacemaker fails, an artificial battery-powered **Electronic Pacemaker** (invented by Wilson Greatbatch, containing a lithium-iodine battery) is surgically implanted under the skin to stimulate the heart electrically.
-30. The **Cardiac Cycle** lasts **$\mathbf{0.8\text{ seconds}}$** at a normal resting rate of 72 beats/minute:
+
+28. If the natural SA node pacemaker fails, an artificial battery-powered **Electronic Pacemaker** (invented by Wilson Greatbatch, containing a lithium-iodine battery) is surgically implanted under the skin to stimulate the heart electrically.
+
+29. The **Cardiac Cycle** lasts **$\mathbf{0.8\text{ seconds}}$** at a normal resting rate of 72 beats/minute:
     - **Atrial Systole**: 0.1 second (atria contract, topping up ventricles).
     - **Ventricular Systole**: 0.3 second (ventricles contract at high pressure, pumping blood into aorta and pulmonary artery).
     - **Joint Diastole (Complete Cardiac Diastole)**: 0.4 second (all four chambers relax simultaneously and refill passively).
-31. **Stroke Volume**: Volume of blood pumped out by each ventricle during each individual cardiac cycle = **$\mathbf{\sim 70\text{ mL}}$**.
-32. **Cardiac Output**: Volume of blood pumped by each ventricle per minute:
-    $$\text{Cardiac Output} = \text{Stroke Volume (70 mL)} \times \text{Heart Rate (72 bpm)} \approx \mathbf{5040\text{ mL/min}} \approx \mathbf{5\text{ Litres/min}}$$
-33. **Heart Sounds Auscultated via Stethoscope**:
+
+30. **Stroke Volume**: Volume of blood pumped out by each ventricle during each individual cardiac cycle = **$\mathbf{\sim 70\text{ mL}}$**.
+
+31. **Heart Sounds Auscultated via Stethoscope**:
     - **First Heart Sound ("LUBB")**: Low-pitched, booming, longer duration (~0.15s); produced by the sudden, simultaneous **closure of the Atrioventricular Valves (Tricuspid and Bicuspid)** at the onset of ventricular systole.
     - **Second Heart Sound ("DUPP")**: Higher-pitched, sharp, shorter duration (~0.10s); produced by the rapid **closure of the Semilunar Valves** at the onset of ventricular diastole.
     - **Logic:** Heart sounds are produced by the snapping shut of heart valves, **not** by the contraction of muscle tissue itself.
-34. **Electrocardiogram (ECG)**: Graphical recording of the electrical vector voltages generated by the heart during cardiac cycles; invented by Dutch physician **Willem Einthoven (Father of ECG, Nobel Prize 1924)**:
+
+32. **Electrocardiogram (ECG)**: Graphical recording of the electrical vector voltages generated by the heart during cardiac cycles; invented by Dutch physician **Willem Einthoven (Father of ECG, Nobel Prize 1924)**:
     - **P Wave**: Represents **Atrial Depolarization** (electrical excitation spreading from SA node across atria, preceding atrial contraction).
     - **QRS Complex**: Represents **Ventricular Depolarization** (rapid electrical spread triggering ventricular systole).
     - **T Wave**: Represents **Ventricular Repolarization** (return of ventricles from excitation to resting electrical state).
-35. **Blood Pressure (BP)**: Lateral hydrostatic pressure exerted by circulating blood against the elastic walls of major systemic arteries; measured in **mm Hg** using a **Sphygmomanometer** placed over the brachial artery at the level of the heart:
+
+33. **Blood Pressure (BP)**: Lateral hydrostatic pressure exerted by circulating blood against the elastic walls of major systemic arteries; measured in **mm Hg** using a **Sphygmomanometer** placed over the brachial artery at the level of the heart:
     - **Systolic Blood Pressure (SBP)**: Peak arterial pressure during left ventricular contraction = **$\mathbf{120\text{ mm Hg}}$**.
     - **Diastolic Blood Pressure (DBP)**: Minimum baseline arterial pressure during ventricular relaxation = **$\mathbf{80\text{ mm Hg}}$**.
     - **Standard Normal Resting BP**: **$\mathbf{120/80\text{ mm Hg}}$**.
     - **Pulse Pressure**: $\text{Systolic} - \text{Diastolic} = 120 - 80 = \mathbf{40\text{ mm Hg}}$.
     - **Hypertension**: Sustained resting arterial pressure $\ge 140/90\text{ mm Hg}$; damages kidneys, retina, and coronary vessels.
-36. **Arteries vs Veins Anatomical Distinctions**:
+
+34. **Arteries vs Veins Anatomical Distinctions**:
     - **Arteries**: Carry blood **away** from the heart under high pulsatile pressure; walls are thick, muscular, and rich in elastic fibres (thick tunica media); deep-seated; **lack internal valves**; carry bright red oxygenated blood (**Exception: The Pulmonary Artery carries deoxygenated blood from the right ventricle to the lungs**).
     - **Veins**: Carry blood **toward** the heart under low continuous pressure; walls are thin with a wide lumen; superficial; **contain crescent-shaped Semilunar Valves** to prevent backflow of blood under gravity; carry dark deoxygenated blood (**Exception: The Pulmonary Veins carry fully oxygenated blood from the lungs into the left atrium**).
     - **Capillaries**: Microscopic microscopic vessels whose walls consist of a single layer of endothelial cells; site of all nutrient, gas, and metabolic exchange between blood and tissue interstitial fluid.
-37. **Double Circulation in Humans**: Blood passes through the heart **twice** to complete one full systemic circuit:
+
+35. **Double Circulation in Humans**: Blood passes through the heart **twice** to complete one full systemic circuit:
     - **Pulmonary Circuit**: $\text{Right Ventricle} \xrightarrow[\text{Deoxygenated}]{\text{Pulmonary Artery}} \text{Lungs} \xrightarrow[\text{Oxygenated}]{\text{Pulmonary Veins}} \text{Left Atrium}$.
     - **Systemic Circuit**: $\text{Left Ventricle} \xrightarrow[\text{Oxygenated}]{\text{Aorta}} \text{Body Tissues} \xrightarrow[\text{Deoxygenated}]{\text{Venae Cavae}} \text{Right Atrium}$.
-38. **The Hepatic Portal System**: Specialized venous pathway in which venous blood draining the stomach, pancreas, spleen, and intestines does **not** return directly to the inferior vena cava, but is collected by the **Hepatic Portal Vein** and delivered to capillary sinusoids of the **Liver**; ensures absorbed toxins, glucose, and nutrients are processed and detoxified before reaching the systemic heart.
-39. **Coronary Circulation**: The heart myocardium does not absorb nutrients or oxygen directly from blood passing through its chambers; it is supplied exclusively by the **Right and Left Coronary Arteries** (the very first branches arising from the root of the ascending aorta); coronary venous blood returns directly to the right atrium via the **Coronary Sinus**.
-40. **Cardiovascular Pathology**:
+
+36. **The Hepatic Portal System**: Specialized venous pathway in which venous blood draining the stomach, pancreas, spleen, and intestines does **not** return directly to the inferior vena cava, but is collected by the **Hepatic Portal Vein** and delivered to capillary sinusoids of the **Liver**; ensures absorbed toxins, glucose, and nutrients are processed and detoxified before reaching the systemic heart.
+
+37. **Coronary Circulation**: The heart myocardium does not absorb nutrients or oxygen directly from blood passing through its chambers; it is supplied exclusively by the **Right and Left Coronary Arteries** (the very first branches arising from the root of the ascending aorta); coronary venous blood returns directly to the right atrium via the **Coronary Sinus**.
+
+38. **Cardiovascular Pathology**:
     - **Atherosclerosis**: Deposition of cholesterol, calcium, and fibrous tissue forming hard atheromatous plaques within arterial walls, narrowing the lumen.
     - **Arteriosclerosis**: Hardening and loss of elasticity of arterial walls due to calcification.
     - **Angina Pectoris**: Severe acute substernal chest pain radiating to the left shoulder and arm caused by transient cardiac ischemia (inadequate oxygen supply to heart muscle).
     - **Myocardial Infarction (Heart Attack)**: Sudden acute thrombotic occlusion of a coronary artery, causing irreversible ischemic necrosis (death) of a patch of myocardium.
-41. **Lymphatic System & Lymph (Tissue Fluid / Interstitial Fluid)**:
+
+39. **Lymphatic System & Lymph (Tissue Fluid / Interstitial Fluid)**:
     - As blood flows through arterial capillary beds, hydrostatic pressure forces fluid, water-soluble nutrients, and ions out through capillary pores into intercellular spaces, forming **Interstitial / Tissue Fluid**.
     - Interstitial fluid drained by specialized blind-ended **Lymphatic Capillaries** is termed **Lymph**.
     - **Chemical Composition of Lymph**: Straw-coloured, transparent fluid identical to blood plasma **minus red blood cells, platelets, and large plasma proteins (albumin/fibrinogen)**; contains abundant **Lymphocytes**.
-42. **Circulation of Lymph**: Lymphatic capillaries coalesce into lymphatic vessels resembling veins with numerous valves; drain into two large terminal trunks: the **Right Lymphatic Duct** (drains right upper quadrant) and the **Thoracic Duct (Left Lymphatic Duct)** (drains remaining 75% of body); both empty directly into the **Subclavian Veins** at the base of the neck.
-43. **Lymph Nodes**: Small oval glandular encapsulated filter organs distributed along lymphatic channels (in neck, armpits, groin, mesentery); filter lymph, trap circulating bacteria, viruses, and metastasizing cancer cells; packed with lymphocytes and plasma cells that mount adaptive immune responses.
-44. **The Spleen (Pliha / तिल्ली)**:
+
+40. **Circulation of Lymph**: Lymphatic capillaries coalesce into lymphatic vessels resembling veins with numerous valves; drain into two large terminal trunks: the **Right Lymphatic Duct** (drains right upper quadrant) and the **Thoracic Duct (Left Lymphatic Duct)** (drains remaining 75% of body); both empty directly into the **Subclavian Veins** at the base of the neck.
+
+41. **Lymph Nodes**: Small oval glandular encapsulated filter organs distributed along lymphatic channels (in neck, armpits, groin, mesentery); filter lymph, trap circulating bacteria, viruses, and metastasizing cancer cells; packed with lymphocytes and plasma cells that mount adaptive immune responses.
+
+42. **The Spleen (Pliha / तिल्ली)**:
     - Largest single mass of lymphatic tissue in the human body; located in the left hypochondriac region of the abdomen beneath the diaphragm.
     - Contains **Red Pulp** (vascular sinusoids that filter blood, remove old worn-out erythrocytes and blood-borne pathogens) and **White Pulp** (lymphoid sheaths housing T and B lymphocytes).
     - Functions: **Graveyard of RBCs**, **Blood Bank** (can contract to release stored red blood cells into systemic circulation during acute haemorrhage), and major antibody-producing lymphoid organ.
-45. **Cardiopulmonary Resuscitation (CPR)**: Emergency life-saving procedure comprising chest compressions (depth 5–6 cm at a rate of 100–120 compressions/minute) combined with artificial rescue breaths to manually preserve blood circulation to the brain and vital organs during cardiac arrest.
-46. **Frank-Starling Law of the Heart**: States that within physiological limits, the stroke volume of the heart increases in response to an increase in the end-diastolic volume (venous return); greater myocardial stretch before contraction lengthens sarcomeres closer to optimal overlap, generating greater contractile force during subsequent ventricular systole.
-47. **Coronary Sinus & Thebesian Veins**: Venous blood draining the left ventricular myocardium collects in the great cardiac vein, empties into the wide **Coronary Sinus**, and discharges directly into the right atrium; minute **Thebesian Veins (Venae Cordis Minimae)** drain inner myocardial layers directly into all four cardiac chambers, bypassing major coronary veins.
-48. **Hematopoietic Stem Cell Lineages**: Pluripotent hematopoietic stem cells (HSCs) in the red bone marrow differentiate into two primary progenitor lineages: the **Myeloid Lineage** (gives rise to erythrocytes, megakaryocytes/platelets, monocytes, and granulocytes) and the **Lymphoid Lineage** (gives rise to T-lymphocytes, B-lymphocytes, and Natural Killer cells).
-49. **Inherited Coagulation Factor Deficiencies (Hemophilia)**: **Hemophilia A (Classic Hemophilia)** is caused by a congenital deficiency of clotting **Factor VIII** (anti-hemophilic globulin); **Hemophilia B (Christmas Disease)** is caused by a deficiency of clotting **Factor IX**; both are X-linked recessive genetic traits transmitted by asymptomatic carrier mothers predominantly to male offspring.
-50. **Sphygmomanometer & Auscultatory Korotkoff Sounds**: Arterial blood pressure is measured clinically using an inflatable arm cuff and mercury or aneroid **Sphygmomanometer** (invented by Scipione Riva-Rocci); the physician inflates the cuff above systolic pressure and auscultates over the brachial artery with a stethoscope; the onset of tapping **Korotkoff sounds** marks Systolic BP (120 mm Hg), and their total disappearance marks Diastolic BP (80 mm Hg).
+
+43. **Cardiopulmonary Resuscitation (CPR)**: Emergency life-saving procedure comprising chest compressions (depth 5–6 cm at a rate of 100–120 compressions/minute) combined with artificial rescue breaths to manually preserve blood circulation to the brain and vital organs during cardiac arrest.
+
+44. **Frank-Starling Law of the Heart**: States that within physiological limits, the stroke volume of the heart increases in response to an increase in the end-diastolic volume (venous return); greater myocardial stretch before contraction lengthens sarcomeres closer to optimal overlap, generating greater contractile force during subsequent ventricular systole.
+
+45. **Coronary Sinus & Thebesian Veins**: Venous blood draining the left ventricular myocardium collects in the great cardiac vein, empties into the wide **Coronary Sinus**, and discharges directly into the right atrium; minute **Thebesian Veins (Venae Cordis Minimae)** drain inner myocardial layers directly into all four cardiac chambers, bypassing major coronary veins.
+
+46. **Hematopoietic Stem Cell Lineages**: Pluripotent hematopoietic stem cells (HSCs) in the red bone marrow differentiate into two primary progenitor lineages: the **Myeloid Lineage** (gives rise to erythrocytes, megakaryocytes/platelets, monocytes, and granulocytes) and the **Lymphoid Lineage** (gives rise to T-lymphocytes, B-lymphocytes, and Natural Killer cells).
+
+47. **Inherited Coagulation Factor Deficiencies (Hemophilia)**: **Hemophilia A (Classic Hemophilia)** is caused by a congenital deficiency of clotting **Factor VIII** (anti-hemophilic globulin); **Hemophilia B (Christmas Disease)** is caused by a deficiency of clotting **Factor IX**; both are X-linked recessive genetic traits transmitted by asymptomatic carrier mothers predominantly to male offspring.
+
+48. **Sphygmomanometer & Auscultatory Korotkoff Sounds**: Arterial blood pressure is measured clinically using an inflatable arm cuff and mercury or aneroid **Sphygmomanometer** (invented by Scipione Riva-Rocci); the physician inflates the cuff above systolic pressure and auscultates over the brachial artery with a stethoscope; the onset of tapping **Korotkoff sounds** marks Systolic BP (120 mm Hg), and their total disappearance marks Diastolic BP (80 mm Hg).
+
 
 ## ⏱️ Timeline / Chronology
 

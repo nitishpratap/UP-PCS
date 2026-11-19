@@ -24,55 +24,93 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Guru Nanak (गुरु नानक) (1469–1539)** founded Sikhism on **Ik Onkar**, the householder path, **langar** (लंगर), and **sangat** (संगत).
+
 2. The ethical triad is **Naam Japna**, **Kirat Karni**, and **Vand Chakna**.
+
 3. **Mardana** (मर्दाना) was Nanak's Muslim **rabab** companion and **disciple**, not a Guru.
+
 4. There are exactly **ten human Gurus** from Nanak to Gobind Singh (**1469–1708**); after that the Granth is eternal.
+
 5. **Guru Angad** (earlier **Bhai Lehna (लेहना)**) standardised **Gurmukhi**; **Guru Amar Das** organised **22 Manjis** and made langar firm at **Goindwal**.
+
 6. **Akbar** (अकबर) granted about **500 bighas** (with a pond) to **Bibi Bhani**, wife of **Guru Ram Das**; **Ramdaspur** on that land became **Amritsar** (अमृतसर).
+
 7. **Guru Arjan** (गुरु अर्जन) compiled the **Adi Granth (आदि ग्रंथ) in 1604**, built **Harmandir (हरमंदिर) Sahib** (हरमंदिर साहिब), started the **Masand** (मसंद) tenth, founded **Tarn Taran** and **Kartarpur**, and was martyred under **Jahangir (जहाँगीर) in 1606** after aiding **Khusrau**.
+
 8. **Guru Hargobind (हरगोबिंद)** introduced **miri (मीरी)–piri (पीरी)** and built the **Akal Takht** (अकाल तख़्त); he did **not** create the Khalsa.
+
 9. **Guru Tegh Bahadur** (गुरु तेग बहादुर) was executed in **Delhi in 1675** under **Aurangzeb** (औरंगजेब).
+
 10. **Guru Gobind Singh** (गुरु गोबिंद सिंह) founded the **Khalsa at Anandpur (आनंदपुर) on Vaisakhi 1699** with the **Panj Pyare** (पंज प्यारे).
+
 11. In **1708** at **Nanded (Hazur Sahib)**, Gobind Singh made **Guru Granth Sahib** (गुरु ग्रंथ साहिब) the eternal Guru; there is **no 11th human Guru**.
+
 12. **Adi Granth** (आदि ग्रंथ) names the 1604 book; **Guru Granth Sahib** names the same canon as living Guru after 1708.
+
 13. **Dasam Granth** (दसम ग्रंथ) is a separate corpus linked to Gobind Singh and is **not** the eternal Guru.
+
 14. **Japji Sahib** of Nanak opens the Granth; hymns of Kabir (कबीर), Namdev (नामदेव), Ravidas, and Sheikh Farid also appear.
+
 15. Five Ks are **Kesh, Kangha, Kara, Kachha, and Kirpan**; initiated names are **Singh** and **Kaur**.
+
 16. Sikh **Khalsa** (खालसा) is the 1699 initiated order; Mughal (मुग़ल) **Khalsa** means **crown land**.
+
 17. **Harmandir Sahib** is the spiritual centre; **Akal Takht** is the temporal seat beside it.
+
 18. At **Bhangani in 1688**, Gobind Singh defeated **Pahari (पहाड़ी) hill rajas** before founding the Khalsa.
+
 19. **Zafarnama** is Gobind Singh's **Persian** (फ़ारसी) letter to Aurangzeb.
+
 20. **Kabir did not found Sikhism**; his hymns later entered the Granth.
+
 21. **Har Krishan** (हर कृष्ण), the child eighth Guru, is remembered for service during a **Delhi** epidemic.
+
 22. Arjan's martyrdom led to Hargobind's militarisation; Tegh Bahadur's martyrdom led to Gobind Singh and later the Khalsa.
+
 23. Saint chronology bridge often used in matches: **Namdev → Kabir → Nanak → Chaitanya (चैतन्य)**.
+
 24. **Ranjit Singh (रणजीत सिंह)'s Adalat-i-Ala** at **Lahore** belongs to the later Sikh Empire, not the Guru period.
-25. **Guru Gobind Singh** was born at **Patna** (पटना); he died at **Nanded**, where **Hazur Sahib** stands.
-26. **Banda Bahadur** (बंदा बहादुर)’s earlier name was **Lachman Dev** (Lachhman Dev); Gobind Singh gave him the Sikh name.
-27. **Hem Kund** (Chamoli (चमोली), Uttarakhand (उत्तराखंड)) is a famous Sikh gurudwara site linked to Gobind Singh tradition.
-28. Among early Adi Granth compositions is **Jayadev**; among the last human additions is **Guru Tegh Bahadur**.
-29. **Guru Nanak's Four Spiritual Journeys (Udasis):** Traveled thousands of miles across India, Tibet, Sri Lanka, Mecca, and Baghdad accompanied by his faithful Muslim rabab player **Bhai Mardana**, preaching radical monotheism (*Ik Onkar*) and universal brotherhood.
-30. **Gurmukhi Script Standardization:** Standardized from earlier regional Lande and Sharada characters by **Guru Angad Dev (Bhai Lehna)** in the 16th century to ensure that Sikh sacred scriptures remained accessible to common peasants rather than monopolized by Sanskrit-literate elites.
-31. **Goindwal Baoli (Stepwell):** Constructed under **Guru Amar Das** at Goindwal Sahib with **84 steps**; Sikhs believe that meditating on divine name on each step liberates the soul from the 84 lakh cycles of rebirth.
-32. **Akbar's Visit to Goindwal:** Emperor Akbar personally visited Guru Amar Das at Goindwal, conformed to the mandatory custom of **'Pehle Pangat, Peeche Sangat'** (first dine in the communal kitchen, then enter the Guru's presence), and granted revenue rights over several villages to Guru's daughter Bibi Bhani.
-33. **The Masand System:** Instituted by **Guru Ram Das** and regularized by Guru Arjan Dev; a network of authorized community deputies (*Masands*) who supervised regional Sikh congregations and collected the voluntary tithe (**Dasvandh / 10% of income**) for the central Guru treasury.
-34. **Foundation of Harmandir Sahib (1588 CE):** Guru Arjan Dev invited revered Qadiri Sufi mystic **Hazrat Mian Mir of Lahore** to lay the foundation stone of Harmandir Sahib; uniquely designed with **four entrance doors** opening toward all four cardinal directions, signifying universal welcome to all castes and creeds.
-35. **Compilation of the Adi Granth (1604 CE):** Compiled by Guru Arjan Dev at Ramsar Sarovar (Amritsar) with scribe **Bhai Gurdas**; incorporated the devotional hymns of the first five Sikh Gurus along with verses of 15 Hindu and Muslim Bhakti-Sufi saints (**Kabir, Ravidas, Baba Farid, Namdev, Dhanna, Jaidev**); installed in Harmandir Sahib with **Baba Buddha** as the first Head Granthi.
-36. **Martyrdom of Guru Arjan Dev (30 May 1606):** Following the rebellion of Prince Khusrau against Emperor Jahangir, Guru Arjan Dev was arrested on charges of treason; subjected to horrific torture (seated on a burning hot iron plate and showered with boiling sand) on the banks of the Ravi at Lahore, becoming the **first great martyr in Sikh history**.
-37. **Akal Takht (The Throne of the Timeless One):** Established by **Guru Hargobind in 1606 CE** directly opposite Harmandir Sahib; a 12-foot raised concrete platform where temporal justice, martial affairs, and political directives (*Hukamnamas*) of the Sikh nation were deliberated.
-38. **The Two Swords of Miri and Piri:** Symbolized the dual responsibility of the Sikh faith: **Miri** (representing temporal, political, and defensive sovereignty) and **Piri** (representing spiritual leadership and devotional grace).
-39. **Guru Har Krishan at Bangla Sahib:** Summoned to Delhi by Aurangzeb; stayed at the haveli of Raja Jai Singh of Amber (now **Gurdwara Bangla Sahib**); tended fearlessly to the destitute during severe smallpox and cholera epidemics, succumbing to the disease on 30 March 1664 with his dying words: ***'Baba Bakale'*** (pointing to his grand-uncle Tegh Bahadur at Bakala).
-40. **Martyrdom of Guru Tegh Bahadur (24 November 1675):** Beheaded at Chandni Chowk, Delhi, by order of Aurangzeb after refusing forced conversion to Islam and championing the religious freedom of Kashmiri Pandits led by Pandit Kripa Ram; site marked by **Gurdwara Sis Ganj Sahib**.
-41. **Bhai Jaita's Heroic Feat (Ranghreta Guru ka Beta):** Following Guru Tegh Bahadur's execution, a low-caste devotee named **Bhai Jaita (Bhai Jiwan Singh)** daringly snatched the Guru's severed head from under the Mughal guard and carried it across 300 km to Anandpur Sahib, where Guru Gobind Singh embraced him with the famous blessing: ***'Ranghreta, Guru ka Beta'***.
-42. **Lakhi Shah Vanjara at Rakab Ganj:** Trader **Lakhi Shah Vanjara** carried Guru Tegh Bahadur's headless body in a hay cart to his house in Raisina village and set his own entire house and estate on fire to cremate the sacred body secretly; site marked by **Gurdwara Rakab Ganj Sahib**.
-43. **Creation of the Khalsa (13 April 1699):** At Anandpur Sahib on Baisakhi day, Guru Gobind Singh demanded five heads for sacrifice; five devoted disciples answered (**Daya Ram, Dharam Das, Himmat Rai, Mohkam Chand, Sahib Chand**), who were baptized as the **Panj Pyare** (Five Beloved Ones) with sweet nectar (**Amrit**) stirred with a double-edged dagger (**Khanda**).
-44. **The Five Mandatory Ks (Panj Kakar):** Guru Gobind Singh ordained every baptized Khalsa to perpetually wear: (1) **Kesh** (uncut hair), (2) **Kangha** (wooden comb), (3) **Kara** (iron bangle), (4) **Kachera** (cotton undergarment), and (5) **Kirpan** (curved defensive sword).
-45. **Martyrdom of the Four Sahibzadas (1704 CE):** The elder two sons (**Ajit Singh, 18, and Jujhar Singh, 14**) died fighting heroically at the **Battle of Chamkaur**; the younger two sons (**Zorawar Singh, 9, and Fateh Singh, 7**) were bricked alive at Sirhind by Mughal governor Wazir Khan for refusing to apostatize.
-46. ***Zafarnama* (Epistle of Victory):** A historic 111-verse letter in classical **Persian verse** written by Guru Gobind Singh in 1705 from Dina Kangar to Emperor Aurangzeb, rebuking the emperor for violating oaths taken on the Quran and declaring: ***'When all peaceful avenues have failed, it is righteous to lift the sword.'***
-47. **Banda Singh Bahadur's Agrarian Revolution:** Raised by Guru Gobind Singh at Nanded; routed Mughal armies at **Chappar Chiri (1710)** and executed governor Wazir Khan; struck coins bearing the inscriptions of Nanak and Gobind; abolished oppressive feudal absentee landlordism across eastern Punjab, transferring proprietary rights to the cultivating peasantry.
-48. **Execution of Banda Singh Bahadur (1716 CE):** Captured after an 8-month heroic siege at Gurdas Nangal; paraded in iron cages to Delhi and brutally executed near the Qutb Minar along with 700 followers under Emperor **Farrukhsiyar**.
-49. **The Twelve Sikh Misls (Confederacies):** Autonomous military fraternities organized under the Dal Khalsa: **Sukerchakia, Ahluwalia, Bhangi, Kanheya, Ramgarhia, Phulkian, Faizalpuria, Dallewalia, Nishanwalia, Shaheed, Karorsinghia, Nakai**; gathered semi-annually at Amritsar to pass unanimous national resolutions (**Gurmatta**).
-50. **Maharaja Ranjit Singh's Secular Rule (1799–1839 CE):** Belonged to the **Sukerchakia Misl**; unified Punjab; captured Lahore (1799) and Amritsar (1802); ruled in the name of the Khalsa (*Sarkar-i-Khalsa*); appointed Dogras (Gulab Singh, Dhian Singh), Muslims (Fakir Azizuddin, Nuruddin), and Europeans (Generals Allard, Ventura, Court, Avitabile) to supreme offices; gold-plated the sanctum of Harmandir Sahib.
+
+25. **Banda Bahadur** (बंदा बहादुर)’s earlier name was **Lachman Dev** (Lachhman Dev); Gobind Singh gave him the Sikh name.
+
+26. **Hem Kund** (Chamoli (चमोली), Uttarakhand (उत्तराखंड)) is a famous Sikh gurudwara site linked to Gobind Singh tradition.
+
+27. Among early Adi Granth compositions is **Jayadev**; among the last human additions is **Guru Tegh Bahadur**.
+
+28. **Gurmukhi Script Standardization:** Standardized from earlier regional Lande and Sharada characters by **Guru Angad Dev (Bhai Lehna)** in the 16th century to ensure that Sikh sacred scriptures remained accessible to common peasants rather than monopolized by Sanskrit-literate elites.
+
+29. **Goindwal Baoli (Stepwell):** Constructed under **Guru Amar Das** at Goindwal Sahib with **84 steps**; Sikhs believe that meditating on divine name on each step liberates the soul from the 84 lakh cycles of rebirth.
+
+30. **Akbar's Visit to Goindwal:** Emperor Akbar personally visited Guru Amar Das at Goindwal, conformed to the mandatory custom of **'Pehle Pangat, Peeche Sangat'** (first dine in the communal kitchen, then enter the Guru's presence), and granted revenue rights over several villages to Guru's daughter Bibi Bhani.
+
+31. **The Masand System:** Instituted by **Guru Ram Das** and regularized by Guru Arjan Dev; a network of authorized community deputies (*Masands*) who supervised regional Sikh congregations and collected the voluntary tithe (**Dasvandh / 10% of income**) for the central Guru treasury.
+
+32. **Foundation of Harmandir Sahib (1588 CE):** Guru Arjan Dev invited revered Qadiri Sufi mystic **Hazrat Mian Mir of Lahore** to lay the foundation stone of Harmandir Sahib; uniquely designed with **four entrance doors** opening toward all four cardinal directions, signifying universal welcome to all castes and creeds.
+
+33. **Compilation of the Adi Granth (1604 CE):** Compiled by Guru Arjan Dev at Ramsar Sarovar (Amritsar) with scribe **Bhai Gurdas**; incorporated the devotional hymns of the first five Sikh Gurus along with verses of 15 Hindu and Muslim Bhakti-Sufi saints (**Kabir, Ravidas, Baba Farid, Namdev, Dhanna, Jaidev**); installed in Harmandir Sahib with **Baba Buddha** as the first Head Granthi.
+
+34. **Martyrdom of Guru Arjan Dev (30 May 1606):** Following the rebellion of Prince Khusrau against Emperor Jahangir, Guru Arjan Dev was arrested on charges of treason; subjected to horrific torture (seated on a burning hot iron plate and showered with boiling sand) on the banks of the Ravi at Lahore, becoming the **first great martyr in Sikh history**.
+
+35. **Akal Takht (The Throne of the Timeless One):** Established by **Guru Hargobind in 1606 CE** directly opposite Harmandir Sahib; a 12-foot raised concrete platform where temporal justice, martial affairs, and political directives (*Hukamnamas*) of the Sikh nation were deliberated.
+
+36. **The Two Swords of Miri and Piri:** Symbolized the dual responsibility of the Sikh faith: **Miri** (representing temporal, political, and defensive sovereignty) and **Piri** (representing spiritual leadership and devotional grace).
+
+37. **Bhai Jaita's Heroic Feat (Ranghreta Guru ka Beta):** Following Guru Tegh Bahadur's execution, a low-caste devotee named **Bhai Jaita (Bhai Jiwan Singh)** daringly snatched the Guru's severed head from under the Mughal guard and carried it across 300 km to Anandpur Sahib, where Guru Gobind Singh embraced him with the famous blessing: ***'Ranghreta, Guru ka Beta'***.
+
+38. **Lakhi Shah Vanjara at Rakab Ganj:** Trader **Lakhi Shah Vanjara** carried Guru Tegh Bahadur's headless body in a hay cart to his house in Raisina village and set his own entire house and estate on fire to cremate the sacred body secretly; site marked by **Gurdwara Rakab Ganj Sahib**.
+
+39. **The Five Mandatory Ks (Panj Kakar):** Guru Gobind Singh ordained every baptized Khalsa to perpetually wear: (1) **Kesh** (uncut hair), (2) **Kangha** (wooden comb), (3) **Kara** (iron bangle), (4) **Kachera** (cotton undergarment), and (5) **Kirpan** (curved defensive sword).
+
+40. **Martyrdom of the Four Sahibzadas (1704 CE):** The elder two sons (**Ajit Singh, 18, and Jujhar Singh, 14**) died fighting heroically at the **Battle of Chamkaur**; the younger two sons (**Zorawar Singh, 9, and Fateh Singh, 7**) were bricked alive at Sirhind by Mughal governor Wazir Khan for refusing to apostatize.
+
+41. **Banda Singh Bahadur's Agrarian Revolution:** Raised by Guru Gobind Singh at Nanded; routed Mughal armies at **Chappar Chiri (1710)** and executed governor Wazir Khan; struck coins bearing the inscriptions of Nanak and Gobind; abolished oppressive feudal absentee landlordism across eastern Punjab, transferring proprietary rights to the cultivating peasantry.
+
+42. **Execution of Banda Singh Bahadur (1716 CE):** Captured after an 8-month heroic siege at Gurdas Nangal; paraded in iron cages to Delhi and brutally executed near the Qutb Minar along with 700 followers under Emperor **Farrukhsiyar**.
+
+43. **The Twelve Sikh Misls (Confederacies):** Autonomous military fraternities organized under the Dal Khalsa: **Sukerchakia, Ahluwalia, Bhangi, Kanheya, Ramgarhia, Phulkian, Faizalpuria, Dallewalia, Nishanwalia, Shaheed, Karorsinghia, Nakai**; gathered semi-annually at Amritsar to pass unanimous national resolutions (**Gurmatta**).
+
+44. **Maharaja Ranjit Singh's Secular Rule (1799–1839 CE):** Belonged to the **Sukerchakia Misl**; unified Punjab; captured Lahore (1799) and Amritsar (1802); ruled in the name of the Khalsa (*Sarkar-i-Khalsa*); appointed Dogras (Gulab Singh, Dhian Singh), Muslims (Fakir Azizuddin, Nuruddin), and Europeans (Generals Allard, Ventura, Court, Avitabile) to supreme offices; gold-plated the sanctum of Harmandir Sahib.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -211,7 +249,7 @@ hide:
 - **Statement 2 is correct:** Guru Nanak established the foundational egalitarian institutions of **Sangat** (congregational fellowship where all worship together without caste distinctions) and **Pangat / Langar** (free community kitchen where all sit on the ground to eat together as equals).
 - **Statement 3 is correct:** Rejecting dynastic succession and overlooking his two biological sons (Sri Chand, who founded the ascetic Udasi sect, and Lakhmi Das), Guru Nanak nominated his devoted disciple **Bhai Lehna**, renaming him **Guru Angad** ("a limb of my own body"), as his apostolic successor in 1539 CE at Kartarpur.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Succession Precedent:* Guru Nanak set the supreme precedent that spiritual succession must be determined by divine merit and devotion, not by biological hereditary inheritance.</div>
   </div>
 </div>
@@ -236,7 +274,7 @@ hide:
 - **3. Guru Arjan Dev (5th Guru, 1581–1606 CE):** Built Sri Harmandir Sahib (Golden Temple); compiled the **Adi Granth** in 1604 CE; martyred under Jahangir in 1606 CE.
 - **Chronological Sequence:** 2 → 4 → 1 → 3 = **2-4-1-3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *First Five Gurus Mnemonic:* **N**anak (1) → **A**ngad (2) → **A**mar Das (3) → **R**am Das (4) → **A**rjan (5) (**NAARA**).</div>
   </div>
 </div>
@@ -259,7 +297,7 @@ hide:
 - **Pair 2 is correctly matched:** Guru Arjan Dev compiled the sacred **Adi Granth** in 1604 CE at Amritsar, installing it in Sri Harmandir Sahib with Baba Buddha as the first head granthi.
 - **Pair 3 is NOT correctly matched (Correct Answer):** Guru Gobind Singh decreed that the **Guru Granth Sahib** (the augmented Adi Granth, containing hymns of the first five Gurus, Guru Tegh Bahadur, and 15 Bhaktas/Sufis) would be the eternal living Guru of the Sikhs. The *Dasam Granth* is a separate collection of Guru Gobind Singh's own poetic works (e.g., *Jaap Sahib*, *Chandi di Var*, *Zafarnama*), which never replaced the Guru Granth Sahib.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Eternal Guru:* The **Guru Granth Sahib** is the eternal Guru of the Sikhs, NOT the *Dasam Granth*.</div>
   </div>
 </div>
@@ -282,7 +320,7 @@ hide:
 - **Reason (R) is correct:** Guru Tegh Bahadur (9th Guru) was publicly beheaded at Chandni Chowk in Delhi on 11 November 1675 CE on the orders of Emperor Aurangzeb after refusing to embrace Islam and championing the religious freedom of Kashmiri Pandits (the site is commemorated by Gurudwara Sis Ganj Sahib).
 - **Why (R) does NOT explain (A):** Both statements are historical facts describing the two major martyrdoms of Sikh Gurus under different Mughal emperors separated by nearly 70 years; Reason (R) is not the causal explanation of Assertion (A).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Twin Martyrdoms:* **Guru Arjan Dev (1606 CE, Lahore)** by **Jahangir**; **Guru Tegh Bahadur (1675 CE, Delhi)** by **Aurangzeb**. Never swap the emperors or years.</div>
   </div>
 </div>
@@ -316,7 +354,7 @@ hide:
 - **C. Guru Ram Das → 3. Amritsar / Ramdaspur:** Excavated the sacred Amrit Sarovar on land granted by Akbar to his wife Bibi Bhani.
 - **D. Guru Hargobind → 4. Miri–Piri; Akal Takht:** Donned two swords representing temporal power (*Miri*) and spiritual authority (*Piri*), and constructed the *Akal Takht* ("Throne of the Timeless") in 1606–1609 CE.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Matching Code:* A-2, B-1, C-3, D-4 (**Option D**).</div>
   </div>
 </div>
@@ -339,7 +377,7 @@ hide:
 - **Statement 2 is correct:** Guru Gobind Singh mandated that every initiated Khalsa Sikh maintain the **Five Ks (Panj Kakar)**: **Kesh** (uncut hair), **Kangha** (wooden comb), **Kara** (iron/steel bangle), **Kachhera/Kachha** (cotton undergarment), and **Kirpan** (curved dagger/sword).
 - **Statement 3 is incorrect:** Guru Hargobind introduced the concepts of *Miri-Piri* and constructed the Akal Takht in 1606–1609 CE, but the **Khalsa** was instituted exclusively by the 10th Guru, **Guru Gobind Singh**, in **1699 CE**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Khalsa Founder & Date:* Created by **Guru Gobind Singh** on **Vaisakhi 1699** at **Anandpur Sahib**. Initiated men took the surname **Singh** ("Lion") and women took the surname **Kaur** ("Princess").</div>
   </div>
 </div>
@@ -362,7 +400,7 @@ hide:
 - **Statement 2 is correct (Course):** His son, Guru Hargobind (6th Guru), transformed the community into a saint-soldier order, sporting twin swords of **Miri** (temporal sovereignty) and **Piri** (spiritual authority), raising a fort (*Lohgarh*), organizing a standing cavalry, and building the **Akal Takht** opposite Harmandir Sahib.
 - **Statement 3 is correct (Result):** The subsequent martyrdom of Guru Tegh Bahadur in 1675 in Delhi convinced the 10th Guru, Guru Gobind Singh, that armed resistance against tyranny (*Dharam Yudh*) was righteous, culminating in the creation of the martial brotherhood of the **Khalsa in 1699**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Militarization Milestones:* First Wave of Militarization = **Guru Hargobind** (Miri-Piri, Akal Takht, 1606); Final Institutionalization = **Guru Gobind Singh** (Khalsa, 1699).</div>
   </div>
 </div>
@@ -385,7 +423,7 @@ hide:
 - **Reason (R) is correct:** The line of living personal human Gurus permanently terminated with Guru Gobind Singh (the 10th Guru); there was never an 11th human Guru.
 - **Why (R) does NOT explain (A): Consequence / Aftermath of the assertion, not the cause. Both statements are true facts, but Reason (R) is not the cause of Assertion (A).** The doctrine of the eternal Granth was specifically promulgated to bring the personal succession of human Gurus to an end, forever vesting spiritual authority in the *Shabad Guru* (Guru Granth Sahib) and temporal authority in the corporate community (*Guru Panth*).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *End of Human Guruship:* Human Gurus: exactly **Ten** (1469–1708 CE); 11th Guru: **Guru Granth Sahib** (Eternal Living Guru).</div>
   </div>
 </div>
@@ -407,7 +445,7 @@ hide:
 - **Statement 1 is correct:** **Sri Harmandir Sahib** (Golden Temple), designed by Guru Arjan Dev with four open doors symbolizing accessibility to all four varnas and faiths, is the supreme **spiritual sanctum** dedicated exclusively to prayer, meditation, and devotional singing (*Gurbani Kirtan*).
 - **Statement 2 is correct:** The **Akal Takht** ("Throne of the Timeless One"), built directly opposite Harmandir Sahib by Guru Hargobind in 1606–1609 CE, is the supreme **temporal and political seat** of the Sikh Panth, from where imperial edicts (*Hukamnamas*) are issued and political-military decisions were made.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Architectural Symbolism:* Harmandir Sahib (Spiritual, built at a lower elevation) represents humility and divine worship; Akal Takht (Temporal, built on an elevated plinth) represents sovereignty and political justice.</div>
   </div>
 </div>
@@ -430,7 +468,7 @@ hide:
 - **Pair 2 is correctly matched:** In Mughal administrative revenue terminology, **Khalsa** (or *Khalsa Sharifa*) refers to crown lands whose revenues were collected directly by imperial officials (*Amils*) and deposited into the central imperial treasury, as opposed to *Jagir* lands assigned to nobles.
 - **Pair 3 is NOT correctly matched (Correct Answer):** Conflates two entirely different historical terms that happen to share an etymological root. The Sikh Khalsa was a socio-religious order, not Mughal crown land.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Homonym Alert:* **Sikh Khalsa** = Brotherhood of initiated Sikhs (1699); **Mughal Khalsa** = Crown domain land.</div>
   </div>
 </div>
@@ -455,7 +493,7 @@ hide:
 - **3. Founding of the Khalsa (March 1699 CE):** Inaugurated by Guru Gobind Singh at Anandpur Sahib on Vaisakhi.
 - **Chronological Sequence:** 1 (1604) → 2 (1675) → 4 (1688) → 3 (1699) = **1-2-4-3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Battle of Bhangani Timing:* Bhangani was fought in **1688 CE**, eleven years *before* the formal creation of the Khalsa in **1699 CE**.</div>
   </div>
 </div>
@@ -489,7 +527,7 @@ hide:
 - **C. Anandpur Sahib (Punjab) → 3. Founding of the Khalsa (1699 CE):** Site of Kesgarh Sahib and the historic Vaisakhi congregation.
 - **D. Amritsar (Punjab) → 4. Ramdaspur / Harmandir Sahib:** Sacred city founded by Guru Ram Das and center of the Golden Temple.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Matching Code:* A-2, B-1, C-3, D-4 (**Option A**). Do not confuse Patna (Birth, Takht Patna Sahib) with Nanded (Demise, Takht Hazur Sahib).</div>
   </div>
 </div>
@@ -511,7 +549,7 @@ hide:
 - **Statement 1 is correct:** **Zafarnama** ("Epistle of Victory") is a famous philosophical and moral letter composed in 111 Persian couplets by Guru Gobind Singh in 1705 CE from Dina Kangar (Punjab) addressed to Mughal Emperor Aurangzeb. The letter reproaches Aurangzeb for breaking sacred oaths taken on the Quran during the siege of Anandpur and articulates the famous principle: *"Chun kar az hameh heelate dar guzasht, Halal ast burdan ba-shamsheer dast"* (When all other avenues fail, it is righteous to draw the sword).
 - **Statement 2 is incorrect:** The opening hymn of the Adi Granth is the **Japji Sahib**, composed by **Guru Nanak Dev**, not the Zafarnama.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Zafarnama Profile:* Author: **Guru Gobind Singh**; Language: **Persian**; Recipient: **Emperor Aurangzeb**; Year: **1705 CE**.</div>
   </div>
 </div>
@@ -533,7 +571,7 @@ hide:
 - **Assertion (A) is completely false:** **Guru Nanak Dev** (1469–1539 CE) is the sole founder and First Guru of Sikhism. Sant Kabir was a revered 15th-century Bhakti saint of Varanasi who did not establish the Sikh faith.
 - **Reason (R) is completely true:** Guru Arjan Dev incorporated the devotional verses (*Bhagat Bani*) of 15 non-Sikh saints into the Adi Granth in 1604 CE, including Kabir (541 hymns), Namdev (61 hymns), Ravidas (41 hymns), Sheikh Farid (134 hymns), Trilochan, Dhanna, Sain, and Jaidev.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Inclusion vs Authorship:* Non-Sikh Bhaktas and Sufis contributed compositions (*Bhagat Bani*) to the Guru Granth Sahib, but they were not Sikh Gurus.</div>
   </div>
 </div>
@@ -556,7 +594,7 @@ hide:
 - **Statement 2 is correct:** **Guru Arjan Dev** (5th Guru) formalized the **Masand system** (from Persian *Masnad* = seat of authority), appointing regional deputies to collect the mandatory voluntary tithe of one-tenth of a Sikh's earnings (**Daswandh**) to fund community kitchens and the construction of Harmandir Sahib.
 - **Statement 3 is incorrect:** Neither institution was created by Guru Nanak. Furthermore, Manji and Masand were distinct systems instituted by different Gurus for different administrative purposes. Guru Gobind Singh later abolished the Masand system in 1698 due to rampant corruption.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Institution Founders:* **Manji System (22 circles)** = **Guru Amar Das**; **Masand System & Daswandh (tithe)** = **Guru Arjan Dev**; **Abolition of Masands** = **Guru Gobind Singh**.</div>
   </div>
 </div>

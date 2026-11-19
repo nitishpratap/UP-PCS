@@ -311,7 +311,7 @@ C₂          = A₂ + FL + owned-land rent + interest on fixed capital
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Commercial/horticultural farmer premium is 5.0% of Sum Insured.
 
-**Ans: A.** Caps are 2% Kharif, 1.5% Rabi, 5% commercial/horticultural — do not park 5% on Kharif.</div>
+**Ans: A.** Pradhan Mantri Fasal Bima Yojana (PMFBY) premium caps: 2% for Kharif crops, 1.5% for Rabi crops, and 5% for annual commercial/horticultural crops.</div>
   </div>
 </div>
 

@@ -24,55 +24,110 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Firuz Shah** founded the city of **Jaunpur** (जौनपुर) in memory of cousin **Jauna Khan (Muhammad bin Tughlaq (मुहम्मद बिन तुगलक))**; **Malik Sarwar (Khwaja-i-Jahan / Malik-us-Sharq)** made it independent (**~1394**); **Ibrahim (इब्राहिम) Shah** made it **Siraj/Shiraz-i-Hind**.
+
 2. **Atala Masjid** (अटाला मस्जिद) and **Lal Darwaza Masjid** are classic **Sharqi** (शर्की) monuments at Jaunpur in eastern **UP**.
+
 3. Last Sharqi ruler **Hussain Shah** fell to **Bahlul Lodi** (**1479/1484** keys); **Vidyapati**’s *Kirtilata* praises Jaunpur under Ibrahim.
+
 4. **Malik Muhammad Jaisi** composed **Padmavat** (पद्मावत) in the Jaunpur cultural circle.
+
 5. **Zain-ul-Abidin** (**1420–1470**), called **Bud Shah**, abolished **jaziya** and cow slaughter and restored temples in Kashmir.
+
 6. **Sriya Bhatt** was Zain-ul-Abidin’s Hindu minister; **Zaina Lanka** was his island palace on **Wular Lake**.
+
 7. **Sikandar Shah** of Kashmir is the temple-destruction contrast (**Butshikan**) to tolerant **Zain-ul-Abidin**.
+
 8. **Vijayanagara** (विजयनगर) was founded in **1336** by **Harihara I** and **Bukka I** (Sangama) with capital at **Hampi** (हम्पी) on the Tungabhadra (तुंगभद्रा); tradition links guidance to **Vidyaranya**.
+
 9. Vijayanagara dynasties ran **Sangama → Saluva → Tuluva → Aravidu**.
+
 10. **Deva Raya I / II** mark Sangama military peak against Bahmani; **Saluva Narasimha** founded the Saluva house; **Krishnadevaraya** (कृष्णदेवराय) (**1509–1529**, Tuluva) wrote **Amuktamalyada** (आमुक्तमाल्यदा) and patronised the **Ashtadiggajas**.
+
 11. Vijayanagara used the **Nayankara / amara** system and celebrated the **Mahanavami** festival; do not equate Nayankara with Delhi Sultanate (दिल्ली सल्तनत) **iqta** (इक्ता).
+
 12. **Bahmani** was founded in **1347** by **Hasan Gangu** as **Alauddin Bahman Shah**; the capital moved **Gulbarga → Bidar**.
+
 13. Bahmani politics pitted **Afaqis (foreigners)** against **Deccanis (locals)**; **Mahmud Gawan** (Afaqi wazir) wrote **Riyaz-ul-Insha** (रियाज-उल-इंशा), organised **eight tarafs**, and was executed in **1481**.
+
 14. After **1518** Bahmani split into five Deccan Sultanates: **Bijapur (बीजापुर), Golkonda, Ahmadnagar, Bidar, and Berar**.
+
 15. **Bijapur (Adil Shahi)** holds **Gol Gumbaz (गोल गुम्बद) / Gol Gumbad** (tomb of **Muhammad Adil Shah**; among the world's largest domes); **Ibrahim Adil Shah II** (**Jagatguru / Ablababa**) wrote **Kitab-i-Nauras** (किताब-ए-नौरस), founded **Nauraspur**; **Firishta** (फरिश्ता) worked at his court.
+
 16. **Golkonda (Qutb (कुतुब) Shahi)** later centred on **Hyderabad** (हैदराबाद); **Abul Hasan Qutb Shah** fell to Aurangzeb (औरंगजेब) in **1687**.
+
 17. **Ahmadnagar** = Nizam (निजाम) Shahi; **Bidar** = Barid (बरीद-ए-मुमालिक) Shahi; **Berar** = Imad Shahi.
+
 18. **Talikota (1565)** Cause–Course–Result: Rama Raya (रामा राय)’s Deccan overreach after Krishnadevaraya → Deccan alliance crushed Vijayanagara at Rakkasa-Tangadi (**23 Jan 1565**) → **Hampi** sacked and the empire ceased to be a great power.
-19. **Raichur (1520)** was a **Krishnadevaraya** victory — do not confuse it with Talikota **1565**.
+
+19. **Decisive Battles of Vijayanagara**:
+    - **Battle of Raichur (May 1520):** Decisive victory of Emperor **Krishnadevaraya** over Ismail Adil Shah of Bijapur, securing the fertile Raichur Doab.
+    - **Battle of Talikota (Rakshasi-Tangadi, January 1565):** Combined confederacy of Deccan Sultanates (Bijapur, Ahmadnagar, Golconda, Bidar) defeated Rama Raya, leading to the sacking of Vijayanagara.
+
 20. **Riyaz-ul-Insha** is Gawan’s letters; **Riyaz-us-Salatin** (रियाज-उस-सलातीन) is Bengal history (इतिहास) — never swap the two.
+
 21. **Tin Darwaza** stands at **Bidar Fort**, not Ahmedabad (अहमदाबाद); Ahmedabad’s gate is **Teen Darwaza**. **Lal Darwaza–Jaunpur** is correctly matched.
+
 22. Among these regional states, only **Sharqi Jaunpur** has its capital in modern **Uttar Pradesh** (उत्तर प्रदेश).
+
 23. Chronology spine: Vijayanagara **1336** → Bahmani **1347** → Sharqi **1394** → Zain-ul-Abidin **1420–1470** → Gawan executed **1481** → Jaunpur annexed **1484** → Bahmani split **1518** → Talikota **1565**.
+
 24. **Vitthala Temple** at Hampi is Vijayanagara; **Charminar** (चारमीनार) is Qutb Shahi Hyderabad.
+
 25. **Kitab-i-Nauras** is Bijapur (Ibrahim Adil Shah II); **Amuktamalyada** is Krishnadevaraya’s Telugu epic.
+
 26. **Manucharitramu** by **Allasani Peddana** belongs to Krishnadevaraya’s Ashtadiggajas circle.
+
 27. **Burhan-e-Masir** is an Ahmadnagar chronicle; **Mirat-e-Sikandari** is a Gujarat narrative.
+
 28. **Muzaffar Shah (1407)** founded Gujarat; **Mahmud Begada** took **Champaner** and **Girnar**; **Bahadur Shah** conceded **Diu** to the Portuguese.
-29. **Yusuf Adil Shah** founded **Bijapur**; **Malik Ahmad** founded **Ahmadnagar** — do not swap founders.
+
+29. **Deccan Sultanates and Founders**:
+    - **Bijapur (Adil Shahi Dynasty):** Founded by **Yusuf Adil Shah** in 1489.
+    - **Ahmadnagar (Nizam Shahi Dynasty):** Founded by **Malik Ahmad Nizam Shah** in 1490.
+    - **Golconda (Qutb Shahi Dynasty):** Founded by **Sultan Quli Qutb Shah** in 1512.
+    - **Berar (Imad Shahi Dynasty):** Founded by **Fathullah Imad-ul-Mulk** in 1490.
+    - **Bidar (Barid Shahi Dynasty):** Founded by **Qasim Barid** in 1492.
+
 30. **Jami Masjid (Jaunpur)** joins Atala and Lal Darwaza in the Sharqi UP monument set.
+
 31. Vijayanagara–Bahmani rivalry centred on the **Raichur Doab** and Krishna–Tungabhadra frontier long before Talikota.
+
 32. Deccan Sultanate common pattern used Persianate courts with local Telugu/Marathi/Kannada intermediaries under the five successor houses.
+
 33. **Abul Hasan Tana Shah** is the last Qutb Shah memory paired with Aurangzeb’s **1687** Golkonda annexation.
+
 34. **Ibrahim Shah Sharqi**’s cultural peak (**Siraj-i-Hind**) is the UP Sharqi identity line before Lodi annexation.
+
 35. **Chand Bibi** of Ahmadnagar is the Deccan defence memory against Akbar’s late campaigns — do not place her at Talikota **1565**.
+
 36. Post-Talikota Aravidu rulers shifted power southward; Hampi ceased to be the imperial capital after the **1565** sack.
+
 37. **Vijayanagara Coinage:** The standard gold coin of Vijayanagara was the **Varaha (वराह / Pagoda)** weighing approximately **52 grains**, depicting images of Hindu deities like Venkateshwara, Shiva-Parvati, and Gandabherunda (double-headed eagle).
+
 38. **Ayagar System (आयंगार व्यवस्था):** In Vijayanagara village administration, a body of **12 hereditary village functionaries** (known as Ayagars) conducted civil, judicial, and revenue duties, remunerated through tax-free village land grants called **Manya**.
+
 39. **Nayankara System (नायंकर व्यवस्था):** The military-feudal system where the king granted territories called **Amaram** to military commanders (**Amaranayakas**) in lieu of service, troop maintenance, and fixed annual tribute to the royal treasury.
+
 40. **Ibrahim Adil Shah II (इब्राहिम आदिल शाह द्वितीय)** of Bijapur was renowned for his profound religious syncretism, earning the popular titles **Jagat Guru (जगत गुरु)** and **Abla Baba (अबला बाबा / protector of the poor)**; he authored the musical treatise ***Kitab-i-Navras*** in Dakhini Urdu.
+
 41. **Gol Gumbaz (गोल गुंबद)** at Bijapur, the mausoleum of Muhammad Adil Shah, features one of the largest single domes in the world (diameter 44 m) constructed without external pillar support, celebrated for its acoustic **Whispering Gallery**.
+
 42. **Charminar (चारमीनार)** at Hyderabad was constructed in **1591 CE** by the fifth Qutb Shahi Sultan, **Muhammad Quli Qutb Shah**, to commemorate the eradication of a devastating plague epidemic and establish his new capital.
+
 43. **Malik Ambar (मलिक अंबर)**, the Ethiopian (*Habshi*) prime minister of Ahmadnagar, pioneered guerrilla warfare (**Bargigiri / बर्गीगिरी**) in the Deccan against Mughal forces and introduced a systematic land revenue assessment based on the **Kathi** measuring rod.
+
 44. **Zain-ul-Abidin (जैन-उल-आबिदीन)** constructed the artificial island **Zaina Lanka (जैना लंका)** in Wular Lake, established the translation bureau *Dar-ul-Tarjuma*, and was affectionately designated by Kashmiris as **Budshah (बड़शाह / Great King)**.
-45. **Atala Masjid (अटाला मस्जिद)** in Jaunpur, completed in **1408 CE** by Sultan **Ibrahim Shah Sharqi**, represents the pinnacle of the Sharqi architectural style, featuring towering sloping pylon gateways (*propylons*) and no minarets.
-46. **Hoshang Shah's Tomb** at **Mandu (Madhya Pradesh)** is celebrated as India's **earliest monumental edifice built entirely of white marble**, serving as an architectural prototype for Shah Jahan's Taj Mahal.
-47. **Adina Mosque (अदीना मस्जिद)** at **Pandua (Bengal)**, constructed by Sultan Sikandar Shah in **1374 CE**, was the largest mosque in the entire Indian subcontinent, housing over 370 domed bays supported by basalt pillars.
-48. **Alauddin Husain Shah** of Bengal was an enlightened patron of Bengali literature, conferring the titles ***Gunaraja Khan*** on Maladhar Basu (translator of Bhagavata into *Sri Krishna Vijaya*) and ***Satyaraja Khan*** on his son.
-49. **Nicolo de Conti (निकोलो डी कोंटी)**, an Italian merchant, visited Vijayanagara in **1420 CE** during the reign of **Deva Raya I**, leaving detailed records of the city's vast 60-mile perimeter and the Diwali and Navaratri festivals.
-50. **Abdur Razzaq (अब्दुर रज्जाक)**, the Persian ambassador from Timurid ruler Shah Rukh of Samarkand, visited Vijayanagara in **1443 CE** during the reign of **Deva Raya II**, writing: *'The eye has not seen, nor the ear heard of any place to resemble Vijayanagara upon the whole earth.'*
+
+45. **Hoshang Shah's Tomb** at **Mandu (Madhya Pradesh)** is celebrated as India's **earliest monumental edifice built entirely of white marble**, serving as an architectural prototype for Shah Jahan's Taj Mahal.
+
+46. **Adina Mosque (अदीना मस्जिद)** at **Pandua (Bengal)**, constructed by Sultan Sikandar Shah in **1374 CE**, was the largest mosque in the entire Indian subcontinent, housing over 370 domed bays supported by basalt pillars.
+
+47. **Alauddin Husain Shah** of Bengal was an enlightened patron of Bengali literature, conferring the titles ***Gunaraja Khan*** on Maladhar Basu (translator of Bhagavata into *Sri Krishna Vijaya*) and ***Satyaraja Khan*** on his son.
+
+48. **Nicolo de Conti (निकोलो डी कोंटी)**, an Italian merchant, visited Vijayanagara in **1420 CE** during the reign of **Deva Raya I**, leaving detailed records of the city's vast 60-mile perimeter and the Diwali and Navaratri festivals.
+
+49. **Abdur Razzaq (अब्दुर रज्जाक)**, the Persian ambassador from Timurid ruler Shah Rukh of Samarkand, visited Vijayanagara in **1443 CE** during the reign of **Deva Raya II**, writing: *'The eye has not seen, nor the ear heard of any place to resemble Vijayanagara upon the whole earth.'*
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -202,7 +257,7 @@ hide:
 - **Statement 2 is correct:** Under the patronizing rule of the Sharqi monarchs (especially Ibrahim Shah Sharqi, 1402–1440 CE), Jaunpur became the foremost imperial center of Islamic learning, theology, Persian literature, and Hindustani classical music in northern India, earning the celebrated cultural title **Shiraz-i-Hind** (*The Shiraz of India*).
 - **Statement 3 is correct:** Sharqi architecture developed a distinct regional style marked by massive battered sloping propylon screens flanking the central archway and an **absence of tall minarets**, as exemplified by the **Atala Mosque** (1408 CE), **Jami Masjid**, and **Lal Darwaza Masjid**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Shiraz-i-Hind* = **Jaunpur**.
 - City founded by **Firoz Shah Tughlaq** (in memory of Jauna Khan) in 1359 CE; independent Sharqi dynasty founded by **Malik Sarwar** in 1394 CE.</div>
   </div>
@@ -238,7 +293,7 @@ Following the disintegration of the Bahmani Kingdom around 1489–1527 CE, five 
 - **C. Qutb Shahi → 3. Golkonda / Hyderabad:** Founded in 1512 CE by Sultan Quli Qutb-ul-Mulk; famed for Charminar and diamond trade.
 - **D. Barid Shahi → 4. Bidar:** Founded in 1492 CE by Qasim Barid; held the former Bahmani capital.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The fifth sultanate was **Imad Shahi of Berar** (capital Ellichpur/Gawilgarh, founded 1490).
 - Remember the pairs: Bijapur–Adil Shahi | Ahmadnagar–Nizam Shahi | Golkonda–Qutb Shahi | Bidar–Barid Shahi | Berar–Imad Shahi.</div>
   </div>
@@ -262,7 +317,7 @@ Following the disintegration of the Bahmani Kingdom around 1489–1527 CE, five 
 - **Reason (R) is correct:** Krishnadevaraya was an accomplished polymath who authored the celebrated Telugu political treatise **Amuktamalyada** and the Sanskrit drama *Jambavati Kalyanam*. His royal assembly (*Bhuvana Vijayam*) patronized the **Ashtadiggajas** (eight supreme Telugu literary titans), led by laureate **Allasani Peddana** (author of *Manucharitam*) and the witty court poet **Tenali Ramakrishna**.
 - **Why (R) explains (A):** The personal literary genius of the sovereign combined with his generous, institutionalized patronage of the *Ashtadiggajas* elevated Telugu literature to its peak classical renaissance, directly defining the cultural brilliance asserted in (A).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Ashtadiggajas* = 8 Telugu poets in **Krishnadevaraya's court (Vijayanagara)**.
 - *Ashtapradhan* = 8-minister administrative council of **Chhatrapati Shivaji Maharaj**. Never interchange them.</div>
   </div>
@@ -288,7 +343,7 @@ The precise chronological sequence is:
 3. **Foundation of Sharqi Sultanate of Jaunpur (1394 CE):** Founded by Malik Sarwar (Khwaja Jahan) as Tughlaq central control collapsed prior to Timur's invasion.
 4. **Battle of Talikota (1565 CE):** Historic confrontation on 23 January 1565 where the allied Deccan Sultanates defeated Vijayanagara and devastated Hampi.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Vijayanagara (1336) was founded **11 years before** the Bahmani Kingdom (1347).
 - Both arose during the reign of Sultan **Muhammad bin Tughlaq**.</div>
   </div>
@@ -312,7 +367,7 @@ The precise chronological sequence is:
 - **Pair 2: Burhan-e-Masir — History of Ahmadnagar (Correct):** Composed by Sayyid Ali Tabataba (1599 CE) on the Nizam Shahis.
 - **Pair 3: Riyaz-us-Salatin — Mahmud Gawan's letters (INCORRECT):** **Riyaz-us-Salatin** is the history of **Bengal** authored by Ghulam Husain Salim in 1788. Mahmud Gawan's collection of letters and state correspondence is titled **Riyaz-ul-Insha**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Riyaz-us-Salatin* = Bengal.
 - *Riyaz-ul-Insha* = Mahmud Gawan (Bahmani).</div>
   </div>
@@ -336,7 +391,7 @@ The precise chronological sequence is:
 - **Statement 2 is correct:** The capital city of **Hampi / Vijayanagara** was protected by massive concentric rings of stone walls that encircled not only residences and palaces, but also extensive **agricultural fields and irrigation canals**, enabling the city to withstand prolonged sieges.
 - **Statement 3 is correct:** The military-feudal structure was organized under the **Nayankara system**, where military commanders (*Amaranayakas*) were granted revenue tracts (*amaram*) in return for maintaining a fixed quota of foot-soldiers, cavalry, and war elephants.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The *Nayankara* system was the Vijayanagara counterpart to the Delhi Sultanate's *Iqta* system.</div>
   </div>
 </div>
@@ -359,7 +414,7 @@ The precise chronological sequence is:
 - **Statement 2 is correct:** The initial capital was established at **Ahsanabad (Gulbarga)**; it was later shifted to **Muhammadabad (Bidar)** in 1424 CE by Sultan Ahmad Shah Wali due to its better climate and strategic location.
 - **Statement 3 is correct:** The kingdom achieved its administrative and military zenith under prime minister **Mahmud Gawan** (1463–1481 CE), an Iranian merchant-statesman who divided the realm into eight provinces (*tarafs*) and founded the great Madrasa of Bidar.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - First Bahmani capital = **Gulbarga** (1347–1424 CE).
 - Second Bahmani capital = **Bidar** (1424–1527 CE).</div>
   </div>
@@ -382,7 +437,7 @@ The precise chronological sequence is:
 - **Assertion (A) is false:** The Bahmani Kingdom did **NOT** remain a unified empire down to the 18th century. Following the unjust execution of Mahmud Gawan in 1481 CE and the weakness of later Sultans, the kingdom fragmented between 1489 and 1527 CE into **five independent Deccan Sultanates** (Ahmadnagar, Bijapur, Golkonda, Bidar, Berar).
 - **Reason (R) is true:** Chronic factional warfare raged within the Bahmani nobility between the **Deccanis** (native Indian-born Muslims and local converts) and the **Afaqis / Pardesis** (foreign newcomers from Persia, Turkey, and Central Asia), which fatally undermined imperial unity.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The *Deccani* vs. *Afaqi* ethnic factionalism was the direct internal cause of the disintegration of the Bahmani state.</div>
   </div>
 </div>
@@ -416,7 +471,7 @@ The precise chronological sequence is:
 - **C. Atala Masjid → 3. Jaunpur:** Completed in 1408 CE by Ibrahim Shah Sharqi at Jaunpur (Uttar Pradesh).
 - **D. Mahmud Gawan Madrasa → 4. Bidar:** Monumental three-storey theological college with minarets and glazed blue tiles built in 1472 CE by Mahmud Gawan at Bidar.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Gol Gumbaz = **Bijapur** (Adil Shahi).
 - Charminar = **Hyderabad** (Qutb Shahi).
 - Mahmud Gawan Madrasa = **Bidar** (Bahmani).</div>
@@ -441,7 +496,7 @@ The precise chronological sequence is:
 - **Statement 2 is correct:** He was an engineering visionary who constructed extensive canals (e.g. Kakapur canal) and built the artificial island **Zaina Lank** in **Wular Lake**, upon which he erected a palace and mosque.
 - **Statement 3 is correct:** He patronized the continuation of Kalhana's *Rajatarangini* by commissioning historian **Jonaraja** (Second Rajatarangini) and subsequently **Srivara** (Third Rajatarangini), bringing the historical chronicle down to his reign.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Kalhana wrote *Rajatarangini* (12th c.); **Jonaraja** and **Srivara** continued it under **Zain-ul-Abidin (15th c.)**.</div>
   </div>
 </div>
@@ -465,7 +520,7 @@ The precise chronological sequence is:
 - **C. Lal Darwaza — Jaunpur (Correct):** Mosque and gateway complex built by Bibi Raji in Jaunpur (UP).
 - **D. Alai Darwaza — Delhi (Correct):** Masterpiece gateway built by Alauddin Khalji (1311 CE) at the Qutb complex.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Tin Darwaza* = **Ahmedabad (Gujarat)**.</div>
   </div>
 </div>
@@ -488,7 +543,7 @@ The precise chronological sequence is:
 - **Statement 2 is correct:** Its grand *Ranga Mandapa* features **56 musical pillars** (also called *Sa-Re-Ga-Ma pillars*) that emit distinct musical notes when gently tapped.
 - **Statement 3 is correct:** Characteristic features of Vijayanagara temple architecture include monumental soaring entrance gateways called **Raya Gopurams**, elaborately sculpted pillars depicting rearing mythical beasts (*Yalis*), and ornate wedding pavilions called **Kalyana Mandapas**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Musical pillars & Stone Chariot = **Vitthala Temple at Hampi (Vijayanagara)**.
 - *Raya Gopuram* = Monumental temple gateway named after Vijayanagara Rayas.</div>
   </div>
@@ -512,7 +567,7 @@ The precise chronological sequence is:
 - **Statement 2 is incorrect:** The **Ayagar system** was NOT a judicial council of royal princes; it was an autonomous **village administrative council comprising 12 hereditary functionaries** (headman/Reddi, accountant/Karnam, blacksmith, watchman/Talaiyari, washerman, etc.) who collectively managed village affairs and held tax-free plots (*Manyam*).
 - **Statement 3 is correct:** Amaranayakas were required to maintain a designated contingent of horses, elephants, and foot soldiers for the imperial army and submit an annual tribute to the king at the Mahanavami festival.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Nayankara system* = Provincial military land tenure (*Amaram*).
 - *Ayagar system* = 12 hereditary village functionaries.</div>
   </div>
@@ -536,7 +591,7 @@ The precise chronological sequence is:
 - **Reason (R) is correct:** Abdur Razzaq, an envoy of Timurid ruler Shah Rukh of Persia, famously wrote in his travelogue *Matla-us-Sadain*: "The city of Bijanagar is such that eyes have not seen nor ears heard of any place to resemble it upon the whole earth."
 - **Why (R) does NOT explain (A):** Abdur Razzaq's descriptive praise illustrates his personal admiration for Hampi's grandeur, but does not provide the causal explanation for why multiple travelers across Portugal, Italy, and Persia journeyed there (which was motivated by lucrative spice and horse trade, diplomacy, and exploration).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Nicolo Conti = Visited under **Devaraya I** (1420 CE).
 - Abdur Razzaq = Visited under **Devaraya II** (1443 CE).
 - Domingo Paes = Visited under **Krishnadevaraya** (c. 1520 CE).
@@ -564,7 +619,7 @@ The Vijayanagara Empire was governed successively by four distinct dynasties:
 3. **Tuluva Dynasty (1505–1570 CE):** Founded through the "Second Usurpation" by Vira Narasimha; reached its zenith under **Krishnadevaraya (1509–1529 CE)**; suffered defeat at Talikota in 1565 under Rama Raya.
 4. **Aravidu Dynasty (1570–1646 CE):** Founded by Tirumala Raya (brother of Rama Raya); shifted capital to Penukonda and later Chandragiri.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Remember the sequence: **Sangama → Saluva → Tuluva → Aravidu**.
 - Krishnadevaraya belonged to the **Tuluva** dynasty, NOT Sangama.</div>
   </div>

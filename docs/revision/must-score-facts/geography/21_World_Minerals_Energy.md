@@ -20,67 +20,227 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. Coalfield–country pairs: **Appalachian–USA**, **Lancashire–England**, **Ruhr–Germany**, **Kuzbass–Russia**. **Donetsk / Donbas** = Ukraine’s coal centre. **Karaganda** = Kazakhstan coal city.
-2. **Mount Newman / Pilbara / Hamersley** = **iron** in Western Australia. **Krivoy Rog** = Ukraine iron. **Lorraine** and **Normandy** = France (Germany–Normandy iron is wrong). **Kiruna** = Sweden magnetite. **Mesabi** = USA Lake Superior.
-3. Iron exporters = Australia (**Pilbara**) and Brazil (**Carajás** / Minas). China mines iron and still imports heavily. **Hematite** = red bulk ore; **magnetite** = black highest grade.
-4. **Chile** leads copper with northern Andes **porphyry** deposits (**Chuquicamata**, **El Teniente**, Escondida). Also fact Katanga (DRC), Copperbelt (Zambia), and Bingham Canyon (USA).
-5. Malaysia’s **Kinta Valley** = **tin** (cassiterite). Also tin centres: Bangka–Belitung (Indonesia) and the Andes of Bolivia. Myanmar’s **Pegu Yoma** = **mineral oil**, not tin (tin sits in Tenasserim).
-6. **Kashagan** oil is in **Kazakhstan**, not Kuwait. **Burgan** = Kuwait. Also fact Ghawar / Dhahran (Saudi), Kirkuk / Zubair (Iraq), Haft Kel (Iran), Baku (Azerbaijan). **Brent** = North Sea light crude.
-7. Natural gas’s main constituent is **methane**. **LPG** (propane–butane) is not the same as **CNG**. Qatar’s **North Field** and Iran’s **South Pars** are one continuous Gulf gas giant.
-8. **Postmasburg** (South Africa) = **manganese** (not uranium / mica / bauxite). Also Mn: Moanda (Gabon), Groote Eylandt (Australia), Nikopol (Ukraine).
-9. Bauxite → aluminium: **Weipa / Gove / Darling Range** (Australia); **Guinea** for reserves renown; Les Baux (France) is the name origin. Mount Newman is **iron**, not bauxite.
-10. Gold: **Witwatersrand** (South Africa historic); Kalgoorlie (Australia); modern volume often **China**. Diamond: **Kimberley** / kimberlite (South Africa); Golconda is historical **India**.
-11. Nickel: **Sudbury** (Canada) and **Norilsk** (Russia). Chromite: **Bushveld** (South Africa) and Great Dyke (Zimbabwe). Lead–zinc: **Broken Hill** / Mount Isa (Australia).
-12. Phosphate rock king = **Morocco**. Potash names include Canada (Saskatchewan) and the Dead Sea belt. **Iodine** (2018 spelling “lodine”) fact = **Chile** Atacama caliche.
-13. Uranium volume often facts on **Kazakhstan**; Canada **Athabasca**; Australia **Olympic Dam** (U + Cu + Au). **Uranium City** = **Canada**. Thorium / monazite sands = India (Kerala–TN), Brazil, Australia.
-14. **Lithium Triangle** = Chile–Argentina–Bolivia (Brazil is **not** in it). Cobalt volume = **DRC**. REE processing fact = **China**. Tungsten volume often **China**.
-15. Nuclear and geothermal energy are **not** “stored solar”. Wind, biomass and hydro are solar-linked renewables. Coal, oil and gas are conventional non-renewables. Tidal energy is linked to the Moon’s gravity in usual teaching.
-16. **OPEC** HQ = **Vienna**. Original OPEC five (**1960**): Iran, Iraq, Kuwait, Saudi Arabia, Venezuela. North Sea oil/gas = UK–Norway; West Siberia = Russia’s giant hydrocarbon province. IAEA HQ is also Vienna — different job.
-17. **Itaipu** = Brazil–Paraguay hydel on the Paraná. **Three Gorges** = China on the Yangtze. Steel tonnage top = **China**.
-18. Ancient **shields** host many metals. Sedimentary **basins** host coal, oil and gas. Andean porphyry belts host copper, with lithium brines nearby in the same broad story.
-19. **German silver** contains **no silver** (Cu–Ni–Zn). **Peace Pipeline** = Iran–Pakistan. Sheet **mica** classic = **India**. Platinum = Bushveld / Norilsk.
-20. Coal rank rises in carbon from peat → lignite → bituminous → anthracite. Coking coal is for steel; lignite is thermal-only. Pennsylvania anthracite and South Wales are high-rank names.
-21. Coal producer ≠ exporter: China is the huge volume miner–consumer; classic shippers include **Indonesia, Australia, Russia, USA and South Africa**.
-22. Brass = copper + zinc; bronze = copper + tin. Chalcopyrite is the chief copper ore. Do not swap brass / bronze alloys.
-23. Oil reserves names often put Venezuela / Saudi Arabia high; production names often put USA / Saudi / Russia high — freeze a year only when the paper quotes it.
-24. Gas reserves names often tag Russia / Iran / Qatar; LNG export classics = Qatar / Australia / USA. Groningen = historic Netherlands giant; Urengoy = West Siberia volume gas.
-25. Geothermal classics: Iceland (power + heating), New Zealand (Rotorua / Taupo), Philippines (Ring of Fire), USA The Geysers, Italy Larderello (first plant).
-26. Tidal classics: **La Rance** (France) and Sihwa (Korea). India’s potential teaching often ranks Gulf of Khambhat ahead of Kutch.
-27. Nuclear electricity **share** classic = **France**; large **capacity** classic = USA. Main nuclear fuel = uranium.
-28. Solar and wind capacity leadership often tags **China**; high wind-share teaching names include Denmark and the UK.
-29. Saar = Germany–France border coal story; Silesia Upper = Poland coal–steel; Lusatia / Rhineland lignite = Germany — do not dump Saar as an iron-field only.
-30. Australia Hunter Valley and Bowen Basin are export coal names; South Africa Witbank / Highveld are coal tags; India’s Damodar (Jharia coking / Raniganj) is the India-map contrast.
-31. Carajás = Brazil iron (Amazon-side giant); Itabira / Minas Gerais = Brazil iron quadrangle; Cerro Bolívar = Venezuela iron — keep them off the Pilbara list.
-32. Sudbury yields nickel **with** copper; Grasberg (Indonesia) is copper **with** gold — polymetallic traps sit next to pure Cu/Ni dumps.
-33. Morocco phosphate ≠ Moroccan oil; Broken Hill Pb–Zn ≠ Broken Hill iron; Mesabi = iron, not copper.
-34. Silver volume often tags **Mexico** in recent frames; primary aluminium volume often tags **China**; diamond volume often tags **Russia**.
-35. Non-ferrous teaching set = aluminium, copper, zinc, nickel, tin — pig iron and carbon steel are ferrous products.
-36. Ras Tanura = Saudi export / refining terminal; Masjid-i-Suleiman = early Iran commercial oil story; Yenangyaung–Chauk sit with Myanmar’s Pegu Yoma oil belt.
-37. IEA HQ = Paris; IRENA HQ = Abu Dhabi; OPEC and IAEA share Vienna as a city but not as a job description.
-38. Gasohol teaching ≈ 90% gasoline + 10% ethanol — USA classic producer/consumer frame.
-39. First commercial oil teaching often parks Romania (1857 register) beside Drake 1859 Titusville (USA) — two classic “first well” stories, not one exclusive key.
-40. Camphor tree native belt in coaching lists = China / Japan (*Cinnamomum camphora*) — not a mineral, but a GC extras neighbour on the same sheet.
-41. Producer vs exporter for iron and coal: China can lead volume and still import; Australia / Brazil / Indonesia often own the shipping nickname.
-42. Anthracite = highest-rank hard coal; lignite = brown soft thermal coal — swapping them flips coking / thermal logic.
-43. Katanga (DRC) and Zambia Copperbelt are the African copper–cobalt pair opposite Chile’s Andes porphyry story.
-44. Olympic Dam (Australia) is the multi-metal U + Cu + Au deposit — do not park it as a pure gold or pure iron dump.
-45. Hydro needs fall + discharge: Three Gorges / Itaipu / Grand Coulee / Aswan High / Guri are the usual world match bank.
-46. Energy classification check: coal / oil / gas = conventional non-renewable; wind / biomass / hydro = renewable solar-linked; nuclear and geothermal stand apart from “stored solar” wording.
+### Part A: World Coal Basins & Reserves (Appalachian, Ruhr, Kuzbass, Donbas, Shanxi)
 
+1. **Coal Classification & Carbon Rank Ladder**:
+    - **Anthracite (>90% Fixed Carbon):** Hardest, highest density, glossy luster; burns with a smokeless blue flame and leaves minimal ash; highest calorific value; premier fields in Pennsylvania (USA) and South Wales (UK).
+    - **Bituminous (70–85% Fixed Carbon):** Dense black coal; represents bulk of global commercial extraction; divided into metallurgical coking coal (essential for blast furnace iron smelting) and thermal non-coking coal.
+    - **Sub-Bituminous & Lignite (40–60% Fixed Carbon):** Brown coal with high moisture content and lower heating value; used almost exclusively for mine-mouth thermal electricity generation; extensive deposits in Lusatia and Central Germany, Victoria (Australia), and Neyveli (India).
+    - **Peat (<40% Carbon):** Decayed vegetal matter forming the initial geological stage of coalification; high moisture and smoky combustion.
 
----
-47. **Lithium Brines vs Hard Rock**: The **Lithium Triangle (Bolivia, Chile, Argentina)** extracts lithium from salt flat brines (*salares*); **Australia** is the world's leading lithium mine producer extracting from hard-rock spodumene ore (Greenbushes mine, Western Australia).
-48. **Bauxite & Aluminium Belt**: **Guinea** holds the world's largest bauxite reserves (Boké deposits); **Australia** is a leading producer (Weipa, Queensland); **China** is the world's largest producer of refined primary aluminium metal.
-49. **Uranium Distribution**: **Kazakhstan** is the world's largest uranium producer (>40% of global output via in-situ recovery); **Australia** holds the world's largest known recoverable uranium resources (Olympic Dam mine); **Canada** produces high-grade ore from the Athabasca Basin (McArthur River, Cigar Lake).
-50. **Strategic Petroleum Reserves (SPR)**: The **United States** maintains the world's largest government-owned emergency crude supply stored in underground salt caverns along the Gulf Coast (Texas and Louisiana).
-51. **Global Iron Ore Belts & Major Producers:** (1) **Australia:** Leading global producer and exporter (>35% of world output); Pilbara region in Western Australia (Mount Whaleback, Mount Tom Price); (2) **Brazil:** Carajas mine in Para state (world's largest open-pit iron ore mine operated by Vale), Minas Gerais; (3) **China:** Anshan-Benxi, Hebei, Liaoning; (4) **India:** Odisha (Barabil), Chhattisgarh (Bailadila); (5) **Russia:** Kursk Magnetic Anomaly (largest iron ore deposit by reserves), Magnitogorsk in Urals.
-52. **Global Coal Reserves & Mining Basins:** (1) **China:** Produces and consumes >50% of world's coal (Shanxi, Shaanxi, Inner Mongolia); (2) **USA:** Appalachian coal basin (Pennsylvanian anthracite), Powder River Basin (Wyoming - sub-bituminous low sulfur); (3) **India:** Damodar valley (Jharia, Raniganj); (4) **Australia:** Bowen Basin and Hunter Valley; (5) **Europe:** Ruhr Valley and Saar Basin (Germany), Silesian Basin (Poland), Donbas (Donets Basin, Ukraine/Russia).
-53. **Global Petroleum & Natural Gas Giants:** (1) **OPEC & Middle East:** Ghawar Field (Saudi Arabia - world's largest conventional onshore oilfield), Safaniya (world's largest offshore field), Burgan Field (Kuwait); (2) **USA:** Permian Basin (Texas/New Mexico - shale oil boom), Bakken Formation; (3) **Russia:** Western Siberian Basin (Samotlor field), Volga-Urals, Yamal Peninsula (massive Arctic natural gas reserves); (4) **Offshore:** North Sea (Brent Crude - UK and Norway).
-54. **Global Copper Belts ('Porphyry Copper'):** (1) **Chile:** World's undisputed leading copper producer (>28% of world output); **Escondida** in Atacama Desert (world's largest copper mine) and **Chuquicamata** (world's largest open-pit copper mine); (2) **Peru:** Cerro Verde, Antamina, Las Bambas; (3) **Central African Copperbelt:** Zambia and DRC (Katanga province); (4) **USA:** Bingham Canyon / Kennecott mine in Utah.
-55. **Global Bauxite & Aluminium Leaders:** (1) **Australia:** Weipa (Cape York), Darling Range (WA); (2) **Guinea (West Africa):** Holds world's largest bauxite reserves (Boke region); (3) **China:** Leading primary aluminium smelter; (4) **Brazil:** Trombetas and Paragominas in Amazon basin.
-56. **Global Gold Mining Centers:** (1) **China:** Leading producer (Shandong province); (2) **Australia:** Kalgoorlie ('Super Pit' / Golden Mile, WA); (3) **Russia:** Polyus Olimpiada (Siberia); (4) **South Africa:** Witwatersrand basin (deepest underground gold mines in the world: Mponeng mine >4 km deep, historically produced >40% of all gold ever mined); (5) **USA:** Carlin Trend in Nevada.
-57. **Global Uranium Mining Leaders:** (1) **Kazakhstan:** Produces >43% of world's mined uranium (Inkai, Tortkuduk - using In-Situ Recovery); (2) **Canada:** Athabasca Basin in northern Saskatchewan (McArthur River, Cigar Lake - highest grade uranium ore in world); (3) **Namibia:** Husab and Rossing open-pit mines; (4) **Australia:** Olympic Dam (South Australia - world's largest known single deposit of uranium, co-produced with copper and gold).
-58. **Lithium Triangle & Battery Metals:** **Lithium Triangle** in South America (high-altitude salt flats / *Salars* containing >55% of world's lithium reserves): **Salar de Atacama (Chile)**, **Salar de Uyuni (Bolivia)**, and **Salar del Hombre Muerto (Argentina)**; Australia is largest producer of hard-rock lithium (spodumene from Greenbushes); **Democratic Republic of Congo (DRC)** produces >70% of world's **Cobalt** (central to EV lithium-ion batteries).
+2. **Major North American Coal Basins**:
+    - **Appalachian Coal Basin:** Stretches across Pennsylvania, West Virginia, Ohio, and Kentucky; historic cradle of the American steel industry; yields premium bituminous and anthracite seams.
+    - **Powder River Basin:** Located in northeastern Wyoming and southeastern Montana; produces low-sulfur sub-bituminous coal from exceptionally thick near-surface seams via massive open-pit draglines.
+
+3. **Historic European Coal Basins**:
+    - **Ruhr Basin (Ruhrgebiet) & Saar Basin:** Germany's historic heavy industrial coal-mining heartlands along the Rhine basin; powered Europe's coal-and-steel Community.
+    - **Upper Silesian Coal Basin:** Major bituminous coal basin centered in southern Poland and the Czech Republic; Poland's primary industrial and power source.
+    - **Donets Basin (Donbas):** Premier coal basin of eastern Ukraine and southwestern Russia; provides high-grade coking coal for Donbas metallurgical works.
+    - **Lancashire & Yorkshire Coalfields:** Historic British coalfields that fueled the early Industrial Revolution in Manchester and Leeds.
+
+4. **Russian & Central Asian Coal Giants**:
+    - **Kuznetsk Basin (Kuzbass):** Located in southwestern Siberia; Russia's largest coal-producing basin containing massive high-quality coking and thermal coal reserves.
+    - **Karaganda Basin:** Located in central Kazakhstan; premier coalfield of Central Asia supplying coking coal to local iron and steel centers (Temirtau).
+    - **Pechora Basin:** Arctic Russian coal basin in the Komi Republic providing coking coal under permafrost conditions.
+
+5. **Asian Coal Reserves & Mining Leadership**:
+    - **China:** Produces and consumes over 50% of the world's coal; premier mining provinces include **Shanxi, Shaanxi, and Inner Mongolia**.
+    - **India:** Gondwana coalfields of the Damodar Valley (**Jharia** for prime coking coal, **Raniganj** for thermal coal), Son Valley, and Mahanadi Valley.
+
+6. **Southern Hemisphere Export Coal Giants**:
+    - **Bowen Basin & Hunter Valley (Australia):** Queensland and New South Wales; premier global exporter of premium metallurgical coking coal for blast furnaces.
+    - **Witbank / Highveld Coalfield (South Africa):** Mpumalanga province; feeds giant thermal power stations and exports steam coal through Richards Bay Coal Terminal.
+
+7. **Coal Producer vs. Exporter Dynamics**:
+    - China and India are the world's largest coal producers and consumers, yet both import substantial tonnages to meet deficit demand.
+    - **Top Global Exporters:** **Indonesia** (world's leading coal exporter by volume, primarily thermal coal) and **Australia** (world's leading exporter of metallurgical coking coal), followed by Russia, the USA, and South Africa.
+
+### Part B: World Petroleum & Natural Gas Fields (Middle East, North Sea, Permian, Maracaibo)
+
+8. **Global Crude Oil Reserves vs. Production Rankings**:
+    - **Proven Crude Oil Reserves:** **Venezuela** holds the world's largest proved reserves (~300 billion barrels in the Orinoco extra-heavy oil belt), followed by **Saudi Arabia, Canada** (Athabasca oil sands), Iran, and Iraq.
+    - **Top Crude Oil Producers:** The **United States** is the world's #1 crude oil producer (surpassing 13 million bpd via horizontal drilling and hydraulic fracturing in shale formations), followed by **Saudi Arabia** and **Russia**.
+
+9. **Middle Eastern Supergiant Oilfields**:
+    - **Ghawar Field (Saudi Arabia):** World's largest conventional onshore oilfield (~280 km long), producing high-grade Arab Light crude.
+    - **Safaniya Field (Saudi Arabia):** World's largest conventional offshore oilfield, located in the Persian Gulf.
+    - **Burgan Field (Kuwait):** World's second-largest onshore oilfield, located in the southeastern desert of Kuwait.
+    - **Kirkuk & Rumaila (Iraq):** Kirkuk is the historic northern supergiant field; Rumaila and Zubair anchor southern Iraqi production near Basra.
+    - **Haft Kel & Gachsaran (Iran):** Classic oilfields situated along the Zagros fold-and-thrust belt.
+    - **Ras Tanura (Saudi Arabia):** World's largest offshore crude export terminal and giant refining complex on the Persian Gulf.
+
+10. **North American Petroleum Provinces**:
+    - **Permian Basin (Texas & New Mexico):** Most prolific petroleum-producing basin in the United States, producing over 5 million bpd from tight shale intervals (Wolfcamp, Bone Spring).
+    - **Bakken Formation:** Tight oil formation in North Dakota and Montana that catalyzed the US light tight oil boom.
+    - **Gulf of Mexico:** Premier deepwater and ultra-deepwater offshore drilling province.
+    - **Strategic Petroleum Reserve (SPR):** World's largest emergency crude oil stockpile, stored in 60 deep underground salt caverns across Texas and Louisiana with a capacity exceeding 700 million barrels.
+
+11. **Russian & Caspian Hydrocarbon Basins**:
+    - **Western Siberian Basin:** Russia's primary oil and gas province; hosts the supergiant **Samotlor** oilfield and massive gas condensate fields (Urengoy, Yamburg).
+    - **Yamal Peninsula:** Arctic gas province containing supergiant fields (Bovanenkovo) supplying export pipelines.
+    - **Baku (Azerbaijan):** Historic birthplace of the modern commercial oil industry on the Absheron Peninsula (Caspian Sea).
+    - **Kashagan & Tengiz (Kazakhstan):** Supergiant offshore and onshore oilfields in the northern Caspian basin characterized by extreme reservoir pressures and high $H_2S$ content.
+
+12. **North Sea Offshore Petroleum Province**:
+    - Developed jointly by the **United Kingdom and Norway** since the 1970s; **Brent Crude** (light, sweet crude blend extracted from the UK North Sea) serves as the primary international benchmark pricing marker for two-thirds of the world's traded crude.
+    - Norway's sovereign wealth fund (Government Pension Fund Global) was built upon North Sea oil and gas revenues (Ekofisk, Statfjord, Johan Sverdrup).
+
+13. **Latin American Oil Basins**:
+    - **Lake Maracaibo Basin:** Traditional petroleum center of northwestern Venezuela with extensive offshore lake drilling.
+    - **Campos & Santos Basins (Brazil):** Deepwater offshore pre-salt carbonate reservoirs holding massive high-quality light crude reserves (Tupi / Lula field).
+
+14. **Natural Gas & LNG Giants of the World**:
+    - **North Field / South Pars:** Single continuous geologic gas reservoir spanning the Persian Gulf maritime boundary; the **North Field (Qatar)** and **South Pars (Iran)** constitute the world's largest non-associated natural gas field.
+    - **Groningen Gas Field (Netherlands):** Giant onshore gas field discovered in 1959; rapid Dutch gas exports led to currency appreciation and deindustrialization, coining the term **"Dutch Disease"**.
+    - **Top LNG Exporters:** **Qatar, Australia, and the United States** compete as the world's top three exporters of Liquefied Natural Gas (LNG).
+
+15. **Hydrocarbon Gas Fuel Chemistry**:
+    - **Natural Gas:** Composed predominantly of **Methane ($CH_4$, >85–95%)** alongside small fractions of ethane, propane, and nitrogen.
+    - **LPG (Liquefied Petroleum Gas):** Mixture of **Propane ($C_3H_8$) and Butane ($C_4H_{10}$)** compressed into liquid state at moderate pressure; used for domestic cooking and cylinder heating.
+    - **CNG (Compressed Natural Gas):** Natural gas (methane) compressed to 200–250 bar pressure for clean automotive vehicle fuel.
+
+16. **Historic Milestones of Commercial Petroleum**:
+    - **First Drilled Commercial Oil Well:** Drilled by Colonel Edwin Drake at **Titusville, Pennsylvania (USA)** in August 1859, striking oil at a depth of 69.5 feet.
+    - **Ploiești (Romania):** Site of the world's first commercial oil refinery and commercial production in 1857.
+    - **Digboi (Assam, India):** Oldest continuously operating commercial oil well and refinery in Asia, commissioned in 1889–1901.
+
+17. **OPEC & International Energy Institutions**:
+    - **OPEC (Organization of the Petroleum Exporting Countries):** Permanent intergovernmental organization created at the Baghdad Conference in September 1960 by five founding nations: **Iran, Iraq, Kuwait, Saudi Arabia, and Venezuela**; headquarters located in **Vienna, Austria** (Austria is not an OPEC member).
+    - **OPEC+:** Coalition of OPEC member countries and 10 non-OPEC oil-exporting nations (led by Russia) to manage crude output quotas.
+    - **IEA (International Energy Agency):** Established in 1974 in **Paris, France** under the OECD to ensure energy security and manage emergency oil stock releases.
+    - **IRENA (International Renewable Energy Agency):** Intergovernmental agency headquartered in **Abu Dhabi, UAE** supporting renewable energy adoption.
+
+### Part C: Major Metallic Mineral Belts (Iron Ore, Copper/Porphyry, Bauxite, Gold, Silver)
+
+18. **Global Iron Ore Belts & Major Producers**:
+    - **Australia:** Undisputed world leader in iron ore production and export (>35% of world output); concentrated in the **Pilbara** region of Western Australia (**Mount Whaleback, Mount Tom Price, Hamersley Range**).
+    - **Brazil:** World's #2 exporter; home to the **Carajás Mine** in Pará state (world's largest open-pit iron ore mine operated by Vale; premium high-grade hematite ~66% Fe) and the Iron Quadrangle (*Quadrilátero Ferrífero*) in Minas Gerais.
+    - **Sweden:** Famous for high-purity magnetite deposits at **Kiruna** and **Gällivare** in Arctic Lapland.
+    - **Ukraine:** **Krivoy Rog (Kryvyi Rih)** iron ore basin in Dnipropetrovsk Oblast.
+    - **United States:** Lake Superior district, notably the **Mesabi Range** in northern Minnesota (taconite iron).
+    - **Russia:** **Kursk Magnetic Anomaly (KMA)** (world's largest known iron ore deposit by reserves) and Magnitogorsk in the Ural Mountains.
+    - **France:** Historic sedimentary minette iron ores of **Lorraine** and Normandy.
+
+19. **Global Copper Belts & Porphyry Deposits**:
+    - **Chile:** World's leading copper producer (accounting for ~25–28% of global mine output); endowed with supergiant porphyry copper deposits in the high Atacama Andes:
+        * **Escondida:** World's largest copper mine by annual production.
+        * **Chuquicamata:** World's largest open-pit copper excavation by excavated volume and depth.
+        * **El Teniente:** World's largest underground copper mine.
+    - **Peru:** Second-largest global copper producer (Antamina, Cerro Verde, Las Bambas, Toquepala).
+    - **Central African Copperbelt:** Prolific stratiform sediment-hosted copper belt spanning **Zambia** and the **Democratic Republic of Congo (Katanga province)**.
+    - **United States:** **Bingham Canyon Mine (Kennecott)** in Utah; one of the deepest man-made open-pit excavations in the world (>1.2 km deep).
+    - **Copper Alloys & Mineralogy:** Primary commercial ore is **Chalcopyrite ($CuFeS_2$)**; **Brass** is an alloy of Copper + Zinc ($Cu + Zn$); **Bronze** is an alloy of Copper + Tin ($Cu + Sn$); **German Silver** is composed of Copper, Nickel, and Zinc (**contains 0% silver!**).
+
+20. **Bauxite & Aluminium Distribution**:
+    - Bauxite is the primary ore for aluminium metal, formed as a residual lateritic weathering product of aluminosilicate rocks in tropical high-rainfall environments.
+    - **Guinea:** Holds the world's largest known bauxite reserves (Boké and Kindia plateaus).
+    - **Australia:** World's leading bauxite mining nation; major mining centers at **Weipa** (Cape York, Queensland), **Gove** (Northern Territory), and the **Darling Range** (Western Australia).
+    - **Refined Aluminium:** China produces over 55% of the world's refined primary aluminium metal due to low-cost electricity for the energy-intensive Hall-Héroult electrolytic smelting process.
+
+21. **World Tin Belts (Cassiterite $SnO_2$)**:
+    - **Southeast Asian Tin Belt:** Extends from Myanmar through Thailand and peninsular Malaysia into Indonesia; includes the historic **Kinta Valley** in Perak, Malaysia, and the Indonesian islands of **Bangka and Belitung**.
+    - **South American Tin:** High-altitude hydrothermal veins in the Cordillera Real of **Bolivia** (historic Cerro Rico at Potosí).
+
+22. **World Lead & Zinc Belts**:
+    - Lead and zinc occur intimately together in sulfide hydrothermal replacement deposits as **Galena ($PbS$)** and **Sphalerite ($ZnS$)**.
+    - **Australia:** World-class stratiform deposits at **Broken Hill** (New South Wales) and **Mount Isa** (Queensland).
+    - **Red Dog Mine (Alaska, USA):** World's largest zinc mine by reserves and output.
+
+23. **World Nickel & Cobalt Belts**:
+    - **Nickel ($Ni$):** **Sudbury Basin** in Ontario, Canada (formed by a prehistoric 1.8-billion-year-old meteorite impact containing rich nickel-copper sulfides); **Norilsk-Talnakh** in Siberian Russia; and tropical nickel laterite deposits in **Indonesia** (world's #1 producer) and the Philippines.
+    - **Cobalt ($Co$):** The **Democratic Republic of the Congo (DRC)** accounts for over 70% of global mined cobalt extraction, obtained primarily as a byproduct of copper mining in Katanga; crucial for EV lithium-ion battery cathodes.
+
+24. **World Gold Mining Centers**:
+    - **China:** Undisputed world leader in annual gold mine production (centered in Shandong province).
+    - **Australia:** Second-largest producer; famous for the **Kalgoorlie 'Super Pit'** (the 'Golden Mile') in Western Australia.
+    - **Russia:** Third-largest producer; major open-pit operations at Polyus Olimpiada in the Krasnoyarsk region of Siberia.
+    - **South Africa:** **Witwatersrand Basin**; the most prolific gold accumulation in geological history, historically producing >40% of all gold ever mined; home to **Mponeng Mine**, the deepest underground mine in the world (>4 km depth).
+    - **United States:** Carlin Trend and Cortez Trend in **Nevada** (bulk microscopic disseminated gold).
+
+25. **World Silver Mining Centers**:
+    - **Mexico:** Undisputed world leader in mined silver production; historic silver mining districts include **Fresnillo, Zacatecas, and Guanajuato**.
+    - Other major silver-producing nations include China, Peru, Poland (KGHM Kupferschiefer copper-silver mines), and Chile.
+
+26. **Platinum Group Metals (PGM) & Chromite**:
+    - **Bushveld Igneous Complex (South Africa):** Colossal layered mafic-ultramafic intrusion holding >75% of world platinum reserves and massive chromite seams (Merensky Reef, UG2).
+    - **Great Dyke (Zimbabwe):** Linear layered intrusion rich in platinum and chromite.
+    - **Norilsk (Russia):** Leading producer of palladium and platinum as nickel byproducts.
+
+27. **World Diamond Mining & Kimberlites**:
+    - Diamonds are formed at extreme depths (>150 km) in Earth's mantle and brought to the surface via explosive volcanic pipe intrusions called **Kimberlites** and lamproites.
+    - **Kimberley (South Africa):** Site of the historic "Big Hole" diamond pipe discovered in 1871, establishing De Beers.
+    - **Top Diamond Producers by Value & Volume:** **Russia** (Mirny and Udachnaya open-pit pipes in Yakutia), **Botswana** (Jwaneng and Orapa mines, world's richest diamond mines by value), Canada, and Angola.
+    - Historic Indian diamonds: Golconda region in the Krishna River basin (Kollur mine yielded the Koh-i-Noor and Hope diamonds).
+
+28. **World Manganese Belts**:
+    - Essential alloying element in metallurgy (used to desulfurize and harden steel; ~10 kg manganese used per ton of steel).
+    - **South Africa:** Holds >70% of global identified manganese reserves; premier mining centers at **Postmasburg** and the Kalahari manganese field.
+    - Other key producers: Gabon (Moanda mine), Australia (Groote Eylandt), and Ukraine (Nikopol basin).
+
+### Part D: Strategic Non-Metallic Minerals, Critical Elements, Rare Earths & Nuclear Energy Fuels
+
+29. **The Lithium Triangle & Extraction Geographies**:
+    - **Andean Lithium Triangle:** The high-altitude salt flats (*salares*) across **Bolivia, Chile, and Argentina** contain over 50% of the world's known lithium brine reserves:
+        * **Salar de Uyuni (Bolivia):** World's largest salt flat (~10,500 km²), containing massive unexploited lithium reserves.
+        * **Salar de Atacama (Chile):** Most concentrated and cost-effective commercial lithium brine operation on Earth.
+        * **Salar del Hombre Muerto (Argentina):** Major active lithium brine extraction basin.
+    - **Hard-Rock Spodumene Lithium:** **Australia** is the world's leading lithium producer, mining hard-rock lithium pegmatite ores from the **Greenbushes mine** in Western Australia.
+
+30. **Rare Earth Elements (REE) Geopolitics**:
+    - Group of 17 chemically similar metallic elements (15 lanthanides plus Scandium and Yttrium) indispensable for permanent NdFeB magnets, wind turbine generators, electric vehicle traction motors, and defense radar.
+    - **China's Dominance:** China controls ~70% of global REE mine extraction and >90% of complex chemical refining capacity; the **Bayan Obo deposit** in Inner Mongolia is the world's largest REE deposit.
+    - Other key deposits: Mountain Pass (California, USA) and Mount Weld (Western Australia).
+
+31. **World Uranium Reserves & Extraction**:
+    - **Kazakhstan:** World's #1 uranium producer (accounting for >40% of global uranium supply), extracting low-grade sandstone deposits via low-cost in-situ recovery (ISR) acid leaching.
+    - **Canada:** High-grade underground uranium deposits in the **Athabasca Basin** of northern Saskatchewan (**Cigar Lake and McArthur River**); historic Uranium City.
+    - **Australia:** Holds the world's largest known recoverable uranium resources; home to **Olympic Dam** in South Australia (world's largest known single uranium deposit, mined as a polymetallic ore with copper, gold, and silver).
+    - **Namibia & Niger:** Leading African producers (Rössing and Husab open-pit alaskite mines in Namibia; Arlit in Niger).
+
+32. **Thorium & Monazite Beach Placer Sands**:
+    - Thorium-232 is a fertile nuclear fuel element that can be converted into fissile Uranium-233 in advanced fast-breeder and thermal thorium reactors.
+    - **India** possesses the world's largest known thorium reserves, concentrated in heavy mineral **monazite beach placer sands** along the coasts of Kerala (Chavara), Tamil Nadu (Manavalakurichi), and Odisha.
+
+33. **Agricultural Fertilizer Minerals (Phosphate, Potash, Nitrate)**:
+    - **Phosphate Rock:** **Morocco** holds >70% of the world's total phosphate rock reserves (Khouribga, Benguerir, Bou Craa in Western Sahara); forms the backbone of global phosphatic fertilizer supply.
+    - **Potash (Potassium Salts):** **Canada (Saskatchewan basin)** is the world's undisputed leading producer and exporter of potash, followed by Russia and Belarus.
+    - **Nitrate & Iodine:** The hyper-arid **Atacama Desert** in northern Chile holds the world's only commercial natural deposits of sodium nitrate (*caliche* / Chile saltpeter) and is the world's leading source of natural **iodine**.
+
+34. **Industrial Sheet Mica & Camphor Geography**:
+    - **Sheet Mica:** **India** historically held a near-monopoly on high-quality sheet muscovite mica extracted from the mica pegmatites of Jharkhand (**Koderma, Giridih**) and Andhra Pradesh (**Nellore**); prized for superior electrical dielectric insulation.
+    - **Camphor Tree (*Cinnamomum camphora*):** Large evergreen tree native to East Asia (China, Taiwan, southern Japan); historically tapped for distilling natural camphor for medicinal and industrial use.
+
+35. **World Nuclear Power Generation**:
+    - **Nuclear Share:** **France** leads the world in nuclear power dependence, generating ~70% of its total domestic electricity from nuclear reactors.
+    - **Installed Capacity:** The **United States** operates the world's largest commercial nuclear fleet (~93 operational reactors, ~95 GW capacity), followed by France and China.
+    - **IAEA (International Atomic Energy Agency):** Intergovernmental forum for peaceful nuclear technology, headquartered at the Vienna International Centre in **Vienna, Austria**.
+
+36. **World Hydroelectric Power Giants**:
+    - **Three Gorges Dam (China):** Spanning the Yangtze River in Hubei; world's largest power station by installed capacity (**22,500 MW**).
+    - **Itaipu Dam (Brazil / Paraguay):** Bi-national dam on the Paraná River; world's second-largest hydroelectric facility by power capacity (14,000 MW).
+    - **Grand Coulee Dam (USA):** Concrete gravity dam on the Columbia River, Washington (largest electric power facility in the US, ~6,800 MW).
+    - **Aswan High Dam (Egypt):** Rockfill dam impounding the Nile River to create Lake Nasser; controls seasonal floods and provides irrigation and power.
+
+37. **Geothermal Energy Global Provinces**:
+    - Exploits geothermal steam generated along volcanic and tectonic plate boundaries:
+        * **The Geysers (California, USA):** World's largest geothermal power complex (~1,500 MW).
+        * **Larderello (Tuscany, Italy):** Site of the world's first geothermal power generator in 1904.
+        * **Iceland:** Situated on the Mid-Atlantic Ridge; generates ~30% of its electricity and >90% of its residential heating from geothermal wells.
+        * **Philippines, Indonesia & New Zealand:** Significant geothermal generation along the volcanic Pacific Ring of Fire.
+
+38. **Tidal & Marine Energy Facilities**:
+    - **La Rance Tidal Power Station (Brittany, France):** Commissioned in 1966 across the Rance estuary; world's first large-scale tidal power plant (240 MW).
+    - **Sihwa Lake Tidal Power Station (South Korea):** World's largest tidal power station (254 MW capacity), utilizing a 12.5-km seawall.
+    - **India's Tidal Energy Potential:** Highest potential concentrated in the **Gulf of Khambhat** (~7,000 MW) and the **Gulf of Kutch** (~1,200 MW) in Gujarat, followed by the Sundarbans in West Bengal.
+
+39. **Wind & Solar Photovoltaic Leadership**:
+    - **Wind Power:** **China** possesses the world's largest installed wind power capacity; **Denmark** generates the highest percentage share of its domestic electricity from wind energy (>50%).
+    - **Solar Photovoltaic:** **China** is the undisputed world leader in solar cell manufacturing (>80% of global supply) and total cumulative solar PV installed capacity.
+
+40. **Gasohol & Biofuel Geography**:
+    - **Gasohol (E10):** Automotive fuel blend formulated with **90% unleaded gasoline and 10% bioethanol**; reduces carbon monoxide emissions and enhances octane rating.
+    - **Leading Bioethanol Nations:** The **United States** (producing ethanol from corn grain via dry milling) and **Brazil** (producing ethanol directly from sugarcane juice and molasses) collectively generate over 80% of the world's commercial bioethanol.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -226,7 +386,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Appalachian–USA; Lancashire–England; Ruhr–Germany; Kuzbass–Russia.
 
-**Logic:** Donetsk/Donbas is Ukraine’s coal centre — do not dump it onto Kuzbass.</div>
+**Core Memory Fact:** The **Donbas (Donets Basin)** is the historic heavy coal-mining basin in eastern Ukraine; Kuzbass (Kuznetsk Basin) is located in south-western Siberia, Russia.</div>
   </div>
 </div>
 
@@ -269,7 +429,7 @@ hide:
     <span class="pyq-num">Q4</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Assertion (A): Chile is the leading producer of copper in the world in the usual porphyry teaching frame.<br>Reason (R): The Andes region of northern Chile holds large porphyry copper deposits.</div>
+  <div class="pyq-stem">Assertion (A): Chile is the world's largest producer and exporter of copper.<br>Reason (R): The Atacama and Andes regions of northern Chile host the world's largest porphyry copper deposits (such as Escondida and Chuquicamata).</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Both (A) and (R) are true, but (R) is not the correct explanation of (A)</div><div class="pyq-opt"><span class="opt-letter">B</span> (A) is false, but (R) is true</div><div class="pyq-opt"><span class="opt-letter">C</span> (A) is true, but (R) is false</div><div class="pyq-opt"><span class="opt-letter">D</span> Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
   </div>
@@ -379,7 +539,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Nuclear and geothermal are not stored solar energy.
 
-**Logic:** Wind and biomass are solar-linked. Tidal is Moon-linked in usual teaching.</div>
+**Logic:** Wind and biomass are solar-linked. Tidal is Moon-linked .</div>
   </div>
 </div>
 
@@ -490,7 +650,7 @@ hide:
     <span class="pyq-num">Q17</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Which country is the usual modern volume leader for gold in recent teaching frames (e.g. 2023)?</div>
+  <div class="pyq-stem">Which country is the world's leading producer of newly mined gold?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> U.S.A.</div><div class="pyq-opt"><span class="opt-letter">B</span> Canada</div><div class="pyq-opt"><span class="opt-letter">C</span> South Africa</div><div class="pyq-opt"><span class="opt-letter">D</span> China</div>
   </div>
@@ -532,7 +692,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Peace Pipeline = Iran–Pakistan.
 
-**Logic:** Do not dump it onto Russia–Europe Nord Stream-type stories.</div>
+**Logic:** The Druzhba Pipeline is a trans-continental pipeline carrying crude oil from Russia to Central and Eastern Europe.</div>
   </div>
 </div>
 

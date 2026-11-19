@@ -14,33 +14,59 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Recent UPPCS papers give roughly **15–20 tagged environment marks** most years. Planning for only 8–10 is outdated.
+
 2. Tagged volume rose from about **12** questions (2018–20 average) to about **17.7** (2023–25 average).
+
 3. **2023** was the peak tagged year (**25** questions). **2025** stayed strong at **19**.
+
 4. **2020** and **2024** dips in tagged count still hide cross-subject environment leakage in Economy and Geography.
+
 5. The hottest topic cluster by frequency is **SDGs and sustainable development**, then **pollution**, then **ecology (पारिस्थितिकी) and ecosystem (पारिस्थितिकी तंत्र)**.
+
 6. Climate change (जलवायु परिवर्तन), wildlife conservation (वन्यजीव संरक्षण), biodiversity, biosphere reserves (जैवमंडल आरक्षित क्षेत्र), forests/ISFR, and Ramsar (रामसर)–UP traps also stay hot.
+
 7. From **2023–2025**, rising lines include SDGs, wildlife, biodiversity, biosphere, forests, and current schemes such as LiFE and MISHTI.
+
 8. The **2025** environment paper shifted toward **multi-statement, A/R, Match, and NOT-matched** formats — about two-thirds (ते-भागा) multi-format.
+
 9. Practice must include two-statement and Assertion–Reason drills, not only one-line date or HQ recall.
+
 10. 2025 blueprint clusters cover SDGs, current schemes, UP geography traps, ecology indicators, and international reports or funds.
+
 11. Scheme year traps: **LiFE** idea **COP-26 2021** / launch **June 2022** — not COP-25. **MISHTI** = **2023** Budget — not 2019.
+
 12. **DPAP = 1973**. India **net zero = 2070**. **GEF = 1991**. **Montreal = ozone**. **Kyoto (क्योटो)/Paris = climate**.
+
 13. UP negative geography repeats: Rudrasagar = Tripura; Sultanpur = Haryana; Nokrek ≠ Manipur; many “UP BR” claims are false.
+
 14. True environment ROI is higher than tagged count because reports and protected-area facts leak into other GS subjects.
+
 15. Study ROI priority puts SDGs and UP protected-area traps near the top, then current issues, ecology, climate/pollution, and treaties.
+
 16. Emissions Gap Report (उत्सर्जन अंतराल रिपोर्ट) = **UNEP** (संयुक्त राष्ट्र पर्यावरण कार्यक्रम) remains a cross-subject economy–environment fact.
+
 17. Format formula after 2025: prepare heavily for multi-statement and Match/NOT-matched, with a smaller share of pure direct MCQs.
+
 18. Volume formula for the next attempt: budget about **15–20 tagged** plus a few cross-subject environment hits.
+
 19. **Early period (2018–20):** average **12 questions** per paper.
+
 20. **Recent period (2023–25):** average **17.7 questions** per paper, **+47% increase**.
+
 21. ** planning rule:** budget **15–20 environment marks** in every attempt. Treating env as a 8-question afterthought is outdated.
-22. **2020 and 2024 dips** are anomalies. Cross-subject env-adjacent questions (Economy reports, Geography protected areas) keep true environment ROI higher than tagged count alone.
-23. **2-statement correct?** — Scheme years, treaty purposes, pollution facts
-24. **A/R** — SDGs, overgrazing→desertification, ecological concepts
-25. **Match List-I / II** — SDG ↔ goal; org ↔ report; erosion ↔ landform
-26. **NOT in UP / NOT in India** — Ramsar, sanctuaries, biosphere reserves
-27. **NOT correctly matched** — Treaty ↔ wrong purpose; wrong HQ; wrong year
-28. **Direct MCQ** — Movement identification; report publisher; single fact
+
+22. **2-statement correct?** — Scheme years, treaty purposes, pollution facts
+
+23. **A/R** — SDGs, overgrazing→desertification, ecological concepts
+
+24. **Match List-I / II** — SDG ↔ goal; org ↔ report; erosion ↔ landform
+
+25. **NOT in UP / NOT in India** — Ramsar, sanctuaries, biosphere reserves
+
+26. **NOT correctly matched** — Treaty ↔ wrong purpose; wrong HQ; wrong year
+
+27. **Direct MCQ** — Movement identification; report publisher; single fact
+
 
 ## 📊 Quick Reference Grid
 

@@ -13,56 +13,90 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. A **carbon footprint** totals greenhouse gases in **tCO₂e**. Scope **1** is direct, Scope **2** is purchased energy, Scope **3** is the wider value chain.
-2. India’s **per capita** carbon footprint is about **2 tCO₂e** — low versus global and USA averages — even though absolute (निरपेक्ष) emissions are high.
-3. An **ecological footprint** (पारिस्थितिक पदचिह्न) measures resource demand in **global hectares (gha)**. It is **not** the same unit as tCO₂e. The **Social Cost of Carbon** is the monetary long-term damage of **one tonne of CO₂**.
+1. **COP28 UAE Consensus & Fossil Fuel Transition:** The First Global Stocktake concluded in Dubai (December 2023) with a historic decision calling on all nations to 'transition away from fossil fuels in energy systems, in a just, orderly and equitable manner'; set global targets to triple renewable energy capacity and double energy efficiency rates by 2030.
+
+2. **Loss and Damage Fund Operationalization:** Formally operationalized on Day 1 of COP28 in Dubai with initial financial pledges exceeding $700 million; the World Bank was approved as the interim fund trustee and host for 4 years, governed by an independent 26-member board representing developing and developed nations.
+
+3. **Green Credit Programme (GCP, October 2023):** Notified by MoEFCC under the Environment (Protection) Act, 1986; innovative market mechanism incentivizing voluntary environmental actions (tree plantation on degraded forest/scrub lands, water harvesting, sustainable agriculture) with tradeable Green Credits administered by the Indian Council of Forestry Research and Education (ICFRE).
+
 4. **Net zero** balances remaining emissions with removals. India’s year fact is **2070**. It is not gross zero and not automatically **2050**.
-5. NDC-style facts include about **45%** intensity cut, about **50%** non-fossil capacity, and a large forest sink goal.
+
+5. **Carbon Credit Trading Scheme (CCTS) Framework:** Established under the Energy Conservation (Amendment) Act, 2022; jointly operationalized by the Bureau of Energy Efficiency (BEE) and Central Electricity Regulatory Commission (CERC); creates a domestic compliance carbon market for energy-intensive industries alongside a voluntary carbon offset registry.
+
 6. The **Emissions Gap Report** (उत्सर्जन अंतराल रिपोर्ट) is by **UNEP** (संयुक्त राष्ट्र पर्यावरण कार्यक्रम).
-7. A **green economy** (UNEP framing) is low-carbon, resource-efficient, and socially inclusive.
+
+7. **European Union CBAM Transitional Rollout:** The Carbon Border Adjustment Mechanism entered its transitional reporting phase in October 2023; mandates non-EU exporters of steel, aluminum, cement, fertilizers, hydrogen, and electricity to report direct and indirect embedded emissions, preceding financial tariff levies from January 2026.
+
 8. A **blue economy** is sustainable ocean use linked to **SDG 14**. **MISHTI** mangrove restoration is from the **2023** Budget, **not 2019**.
-9. A **circular economy** closes material loops through 3R/9R and EPR. It sits inside the broader green-economy idea and links to **SDG 12**.
-10. **Green hydrogen** uses electrolysis powered by renewables. India’s mission (January **2023**) targets about **5 MMT** by **2030**.
-11. **Grey hydrogen** reforms natural gas. **Blue hydrogen** adds CCS (सुरक्षा कैबिनेट समिति) to grey pathways. Do not call grey “green.”
+
+9. **Project Dolphin & River Dolphin Conservation:** Approved in 2020 by the National Ganga Council; focuses on conserving riverine Gangetic dolphins (*Platanista gangetica*, India's National Aquatic Animal) and coastal marine dolphins; Gangetic dolphins are blind, navigating via ultrasonic echolocation, serving as apex bioindicators of freshwater river health.
+
+10. **Project Lion (Lion @ 47: Vision for Amrutkal):** Comprehensive conservation master plan for the Asiatic Lion (*Panthera leo persica*) across the Saurashtra landscape of Gujarat; establishes Barda Wildlife Sanctuary (~100 km from Gir) as an official second habitat to disperse lion populations and safeguard against catastrophic disease outbreaks like Canine Distemper Virus (CDV).
+
+11. **Project Cheetah Translocation to Kuno National Park:** World's first intercontinental wild carnivore translocation; introduced 8 cheetahs from Namibia (September 2022) and 12 cheetahs from South Africa (February 2023) into Kuno National Park, Madhya Pradesh, to re-establish the species declared extinct in India in 1952; Gandhi Sagar Sanctuary prepared as second site.
+
 12. **Microplastics** are plastic pieces smaller than **5 mm**. They are primary (made small) or secondary (fragmented) and are not fast biodegradable.
-13. The **SUP ban** push of **2022** targets single-use plastics that feed microplastic pathways.
-14. **Climate refugees** are mostly **internally** displaced. They are **not** a separate legal category under the **1951** Refugee Convention.
-15. **Nature-based Solutions** protect, manage, or restore ecosystems (IUCN (आईयूसीएन) framing). They are not geoengineering (भू-इंजीनियरिंग) (cirrus thinning / sulphate aerosols are geoengineering ideas for cooling, not NbS).
+
+13. **Single-Use Plastics (SUP) Nationwide Ban (2022):** Enforced by MoEFCC from 1 July 2022; banned the manufacture, import, stocking, distribution, sale, and use of 19 identified single-use plastic items with low utility and high littering potential (including plastic earbuds, balloon sticks, candy sticks, thermocol plates, cups, cutlery, and PVC banners <100 microns).
+
+14. **Plastic Waste EPR Packaging Categories:** Extended Producer Responsibility guidelines mandate recyclability and minimum post-consumer recycled content across four plastic categories: Category I (rigid plastic packaging), Category II (flexible single-layer or multi-layer plastic), Category III (multi-layered plastic packaging with non-plastic layer), Category IV (plastic sheets and carry bags).
+
+15. **National Clean Air Programme (NCAP) Target Revision:** Central Government revised the NCAP target in 2022, mandating up to a **40% reduction in PM10 and PM2.5 concentrations by 2026** (using 2017 as the baseline) across 131 non-attainment and million-plus urban agglomerations.
+
 16. **LiFE** was an idea at **COP-26 (2021)** and launched in **June 2022** under MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) with a long action list. **COP-25 Madrid** is the false trap.
+
 17. Carbon footprint ≠ ecological footprint. Units are **tCO₂e** versus **gha**.
+
 18. Green economy ≠ circular economy as identical synonyms. Circular is the material-loop design inside a wider green agenda.
-19. Net zero allows balancing removals. Gross zero means nearly eliminating emissions without relying on offsets.
-20. MISHTI is a mangrove initiative. Pairing it with 2019 is wrong.
-21. Microplastic size fact is **<5 mm**, not 5 cm.
-22. NbS examples include mangroves, wetlands, and urban (नगरीय) forests — ecosystem (पारिस्थितिकी तंत्र) actions, not aerosol injection.
-23. LiFE is lifestyle and demand-side behaviour change, not a substitute for the entire NDC package.
-24. Blue economy is oceans and coasts. Green hydrogen is energy. Do not merge the two labels.
-25. **Scope 1** covers **direct** emissions from owned sources (boilers, fleet fuel).
-26. **Scope 2** covers **purchased electricity, heat, or steam**.
-27. **Scope 3** covers other indirect emissions (supply chain, product use, travel, waste) — often the largest share and hardest to measure.
-28. **Biocapacity** is nature’s regenerative capacity; if footprint exceeds biocapacity, there is an **ecological deficit**.
-29. **Earth Overshoot Day** marks when annual demand exceeds that year’s regeneration.
-30. **Net zero** means anthropogenic emissions are **balanced by anthropogenic removals** over a period — residual emissions may remain if matched by sinks or removals.
-31. **Gross zero** means eliminating virtually all emissions — harder than net zero.
-32. **UNEP Emissions Gap Report** measures the gap between pledges and 1.5°C/2°C pathways.
-33. **Green finance** (हरित वित्त) (sovereign green bonds, SEBI green-bond rules) funds this pathway — detailed market tools sit with Topic 24.
-34. **Blue economy** is sustainable use of ocean and coastal resources for growth and jobs while protecting marine ecosystems.
-35. **SDG 14** = **Life Below Water**.
-36. **Blue carbon** is carbon stored in mangroves, seagrass, and salt (लवणाध्यक्ष) marshes.
-37. **MISHTI** (Mangrove Initiative for Shoreline Habitats and Tangible Income) was announced in **Union Budget 2023–24** to restore mangroves for shoreline protection and income.
-38. **Sagarmala** is port-led coastal development; **Deep Ocean Mission** covers deep-sea exploration (Samudrayaan).
-39. **Plastic Waste Management Rules 2016** (amended 2022) and related EPR rules make producers responsible for end-of-life collection.
-40. **Green hydrogen** is H₂ from **water electrolysis** powered by **renewable electricity**.
-41. **Grey hydrogen** from natural-gas reforming dominates today’s supply and is **not** climate-friendly.
-42. **Blue hydrogen** is grey production plus **CCS** — a debated transition label.
-43. **National Green Hydrogen Mission (January 2023)**, coordinated under **MNRE**, targets about **5 MMT/year by 2030** for refining, ammonia/fertiliser, steel, and heavy transport.
-44. **Microplastics** are plastic particles **smaller than 5 mm**.
-45. **Primary** types are manufactured small (microbeads, nurdles).
-46. **Secondary** types form when larger plastics fragment (bags, nets, tyre wear) — most environmental mass is secondary.
-47. **Climate refugees / climate migrants** are people forced to move by climate impacts — cyclones, floods, drought (सूखा), sea-level rise, desertification (मरुस्थलीकरण).
-48. **Nature-based Solutions** protect, sustainably manage, or restore ecosystems to address societal challenges (climate, disasters, food, water) while aiding biodiversity and well-being.
-49. **MISHTI mangrove restoration** is a flagship Indian NbS example (Budget **2023–24**).
-50. **LiFE (Lifestyle for Environment)** nudges individual and community behaviour toward mindful consumption.
+
+19. **Namami Gange Mission Phase II (2021–2026):** Approved with an allocation of ₹22,500 crore; focuses on sewerage treatment plants (STPs) across Ganga basin tributaries (Yamuna, Hindon, Kali, Gomti), wetland rejuvenation along floodplains, promotion of organic chemical-free natural farming within 5 km of river banks, and real-time effluent monitoring.
+
+20. **Amrit Dharohar Scheme for Ramsar Wetlands:** Announced in Union Budget 2023–24; implemented over three years by MoEFCC to optimize the unique conservation values of India's 85 Ramsar sites; enhances local community incomes through sustainable nature tourism, carbon sequestration monitoring, and biodiversity documentation.
+
+21. **Marine Microplastics Contamination:** CPCB and National Institute of Ocean Technology (NIOT) baseline surveys detect microplastic particles (<5 mm) across the Arabian Sea, Bay of Bengal, and Indian Ocean; secondary microplastics arise from mechanical fragmentation and UV photodegradation of synthetic fishing nets, packaging, and polyester textiles.
+
+22. **Coastal Regulation Zone (CRZ) 2019 Notification:** Classifies coastal areas into CRZ-I (Ecologically Sensitive Areas), CRZ-II (developed urban coastal belts), CRZ-III (rural coastal zones: III-A with population density >2,161/sq km has a 50-meter No Development Zone; III-B has 200m NDZ), and CRZ-IV (water area from low tide line to 12 nautical miles).
+
+23. **Commission for Air Quality Management (CAQM):** Permanent statutory body established under the CAQM in NCR and Adjoining Areas Act, 2021; exercises overriding authority over state pollution boards in Delhi, Haryana, Punjab, Rajasthan, and UP; coordinates stubble burning mitigation and vehicular emission enforcement with power to impose ₹1 crore fines.
+
+24. **Revised Graded Response Action Plan (GRAP 2023):** Emergency action plan implemented by CAQM in NCR: Stage I 'Poor' (AQI 201–300), Stage II 'Very Poor' (AQI 301–400: bans diesel generator sets, increases parking fees), Stage III 'Severe' (AQI 401–450: halts non-essential construction, bans BS-III petrol & BS-IV diesel cars), Stage IV 'Severe+' (AQI >450: bans truck entry, shifts to online schooling).
+
+25. **Pusa Bio-Decomposer Microbial Formulation:** Fungal consortium developed by ICAR-Indian Agricultural Research Institute (IARI, Pusa); uses eight fungal strains that produce cellulase, pectinase, and xylanase enzymes; sprayed on paddy stubble (*parali*) to decompose crop residue in situ within 20–25 days, eliminating winter stubble burning.
+
+26. **Fly Ash Utilization Notification (December 2021):** Issued under EPA 1986; mandates 100% utilization of fly ash by all coal- and lignite-based thermal power plants within an enforced 3-to-5-year compliance cycle; imposes mandatory environmental compensation of ₹1,000 per unutilized tonne of ash, directing proceeds into clean fly ash research.
+
+27. **E-Waste (Management) Rules 2022 (In Force April 2023):** Covers 106 electrical and electronic equipment items; replaces the earlier PRO system with market-based tradeable Extended Producer Responsibility (EPR) certificates; mandates electronics producers to achieve 60% recycling targets in 2023–24, escalating to 80% by 2028.
+
+28. **Forest (Conservation) Amendment Act, 2023:** Enacted as *Van (Sanrakshan Evam Samvardhan) Adhiniyam*; clarifies that the Act applies only to officially notified forest lands and recorded government forests; exempts strategic linear national security infrastructure projects located within **100 km of international borders/LAC** from central clearance.
+
+29. **Biological Diversity (Amendment) Act, 2023:** Amends BDA 2002 to decriminalize non-compliance offences by substituting imprisonment with civil financial penalties; explicitly exempts registered AYUSH practitioners and local traditional knowledge holders from the requirement of prior intimation to State Biodiversity Boards for commercial access.
+
+30. **Gross zero** means eliminating virtually all emissions — harder than net zero.
+
+31. **UNEP Emissions Gap Report** measures the gap between pledges and 1.5°C/2°C pathways.
+
+32. **Green finance** (हरित वित्त) (sovereign green bonds, SEBI green-bond rules) funds this pathway — detailed market tools sit with Topic 24.
+
+33. **Deep Ocean Mission (Samudrayaan Expedition):** Flagship initiative of the Ministry of Earth Sciences; develops **MATSYA 6000**, a three-person human-occupied deep-submergence vehicle designed to reach 6,000 meters depth in the Central Indian Ocean to survey polymetallic nodules containing cobalt, copper, manganese, and nickel.
+
+34. **Blue carbon** is carbon stored in mangroves, seagrass, and salt (लवणाध्यक्ष) marshes.
+
+35. **One Sun One World One Grid (OSOWOG):** Global initiative conceptualized by India and launched in partnership with the UK at COP26; aims to connect regional clean energy grids across solar-rich equatorial regions into a single interconnected global transmission grid to ensure 24x7 solar energy transfer across time zones.
+
+36. **International Year of Millets (IYM 2023):** Declared by the UN General Assembly following a proposal by India; championed millets (*Shree Anna*: Jowar, Bajra, Ragi) as climate-resilient, drought-hardy grains requiring ~70% less water than paddy and with low carbon footprints, enhancing smallholder agricultural resilience.
+
+37. **Urban Heat Island (UHI) Mitigation in Indian Cities:** Urban microclimatic phenomenon where densely built concrete and asphalt areas experience ambient temperatures 2–6°C higher than surrounding rural peripheries; countered via cool roofs with high solar reflective index (SRI), permeable interlocking pavements, and urban green corridors.
+
+38. **G20 New Delhi Leaders' Declaration (Green Highlights):** Endorsed the Green Development Pact for a Sustainable Future; adopted the voluntary Chennai High-Level Principles for a Sustainable and Resilient Blue Economy; launched the Global Biofuels Alliance (GBA) to foster international biofuel adoption and certification.
+
+39. **Primary** types are manufactured small (microbeads, nurdles).
+
+40. **Secondary** types form when larger plastics fragment (bags, nets, tyre wear) — most environmental mass is secondary.
+
+41. **Sovereign Green Bonds (SGrBs) Issuance Framework:** Issued by the Government of India to raise domestic capital for public sector green infrastructure (solar/wind plants, clean urban transit, flood control); proceeds are ring-fenced into the Consolidated Fund of India for certified green projects verified by independent international ESG reviewers.
+
+42. **New Collective Quantified Goal (NCQG) on Climate Finance:** Central negotiating mandate at COP29 in Baku; sets the post-2025 international climate finance target from developed countries to developing nations, replacing the historic $100 billion annual commitment with needs-based trillions required for climate mitigation and adaptation.
+
 
 ## 📊 Quick Reference Grid
 

@@ -14,38 +14,52 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Mysore CCR ladder:** 1st (**1767–69**, Madras treaty) → 2nd (**1780–84**, Mangalore) → 3rd (**1790–92**, half kingdom ceded) → 4th (**1799**, Tipu dies / Subsidiary).
+
 2. **Maratha CCR ladder:** 1st (**1775–82**, Salbai peace) → 2nd (**1803–05**, after Bassein 1802) → 3rd (**1817–18**, Peshwa ends / Pindaris crushed).
+
 3. **Mass CCR ladder:** NCM (**1920–22**, boycott + Khilafat; ends Chauri Chaura) → CDM (**1930**, salt; Gandhi–Irwin) → Quit India (**1942**, Do or Die; suppressed but legitimacy crash).
+
 4. **Awadh 1856** is **misrule**, not Doctrine of Lapse. Lapse starts with **Satara 1848**.
+
 5. **Queen’s Proclamation 1858** ≠ **Kaiser-i-Hind / Empress Durbar 1877**.
+
 6. **Vernacular Press Act 1878 (Lytton)** before **Ilbert Bill 1883 (Ripon)**.
+
 7. **Partition announced / effected 1905**; **annulled + capital to Delhi 1911**.
+
 8. **Lahore Purna Swaraj Dec 1929** comes **before** Dandi **March–April 1930**.
+
 9. **Communal Award → Poona Pact** both sit in **1932**, Award first.
+
 10. **Cripps Mission** and **Quit India** share **1942**; Cripps fails first, then Quit India (**8 August**).
+
 11. **Wavell / Simla 1945 → Cabinet Mission 1946 → Mountbatten Plan 1947 → Independence 15 August 1947**.
+
 12. **Sikh / Punjab ladder:** Amritsar (**1809**) → Lahore (**1846**) → annexation (**1849**).
+
 13. **1857 CCR compact:** Causes (Lapse, Awadh 1856, cartridges) → Course (Meerut **10 May** → centres) → Result (**1858** Crown / Peel army).
+
 14. **Nepal / Burma / Sindh tags:** Sugauli (**1816**); Yandabo (**1826**) → 2nd Burma (**1852**) → 3rd (**1885**); Sindh (**1843**, Napier).
+
 15. **Subsidiary (1798 Hyderabad first)** before **Lapse (1848 Satara first)** — method ladder for annexation politics.
+
 16. **Buxar before Plassey** → Plassey **1757**, Buxar **1764**.
+
 17. **1813 ends all Company trade** → tea/China kept; **1833** ends all trade.
-18. **Awadh = Lapse** → **misrule 1856**; Lapse starts **Satara 1848**.
-19. **Victoria Empress in 1858** → Proclamation **1858**; Empress Durbar **1877**.
-20. **Ilbert before Vernacular Press** → Press **1878**, Ilbert **1883**.
-21. **Hunter 1919 = education** → education Hunter is **1882**; 1919 is Punjab inquiry.
-22. **Annulment of Partition in 1905** → Partition **1905**; annulment **1911**.
-23. **Dandi before Lahore Purna Swaraj** → Lahore **Dec 1929**, Dandi **1930**.
-24. **Quit India before Cripps** → both **1942**, but **Cripps first**.
-25. **Cabinet Mission before Wavell Plan** → Wavell/Simla **1945**, Cabinet **1946**.
-26. **Chauri Chaura after Kakori** → Chauri Chaura **1922**, Kakori **1925**.
-27. **First GG of India = Hastings** → Hastings is GG of **Bengal**; GG of India from **1833** = **Bentinck**.
-28. **French Company before Dutch** → Dutch **1602**, French **1664**.
-29. **2nd Afghan under Auckland** → Auckland = **1st**; Lytton = **2nd**.
-30. **Poona Pact before Communal Award** → Award first, then Pact, both **1932**.
 
+18. **Hunter 1919 = education** → education Hunter is **1882**; 1919 is Punjab inquiry.
 
----
+19. **Annulment of Partition in 1905** → Partition **1905**; annulment **1911**.
+
+20. **Quit India before Cripps** → both **1942**, but **Cripps first**.
+
+21. **Chauri Chaura after Kakori** → Chauri Chaura **1922**, Kakori **1925**.
+
+22. **First GG of India = Hastings** → Hastings is GG of **Bengal**; GG of India from **1833** = **Bentinck**.
+
+23. **French Company before Dutch** → Dutch **1602**, French **1664**.
+
+24. **2nd Afghan under Auckland** → Auckland = **1st**; Lytton = **2nd**.
 
 ## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)
 

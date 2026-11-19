@@ -24,60 +24,113 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Early Medieval India runs roughly **750–1200 CE** after Harsha (हर्ष) as an age of regional kingdoms and hereditary **samantas** (सामंत), not the Delhi Sultanate (दिल्ली सल्तनत) that begins in **1206**.
+
 2. The **Tripartite Struggle** for **Kannauj** (कन्नौज) was fought by the **Pala**, **Gurjara-Pratihara**, and **Rashtrakuta** (राष्ट्रकूट) powers — not by the Cholas.
+
 3. In the south, imperial power rotated **Pallava → Chalukya → Rashtrakuta → Chola**.
+
 4. The **Pallava** (पल्लव) capital was **Kanchi** (कांची); the **Pandya** capital was **Madurai** (मदुरै).
+
 5. Early Chalukyas ruled from **Badami (बादामी) / Vatapi**; **Eastern Chalukyas** from **Vengi** (**Pedavegi** near **Eluru**, West Godavari (गोदावरी), Andhra); later Western Chalukyas from **Kalyani** — do not merge the three seats.
+
 6. The **Rashtrakuta** capital was **Manyakheta** (Malkhed) in the Deccan (दक्कन).
+
 7. The imperial **Chola** capital moved from **Thanjavur** (तंजावुर) to **Gangaikondacholapuram** under Rajendra I.
+
 8. **Hoysala** power centred on **Halebid / Dvarasamudra**; **Kakatiya** on **Warangal** (वारंगल); **Yadava** on **Devagiri** (देवगिरी) (later Daulatabad).
+
 9. Ruler–dynasty facts: **Mahendravarman** was Pallava; **Kadungon** (कडुंगों) was Pandya; **Amoghavarsha** was Rashtrakuta; **Rajaraja** was Chola.
+
 10. Temple chronology runs **Shore Temple** (शोर मंदिर) (~7th, Pallava Mahabalipuram (महाबलीपुरम)) → **Brihadishwara** (बृहदीश्वर) (**1010**, Rajaraja at Thanjavur) → **Gangaikondacholapuram** (~**1025**, Rajendra).
+
 11. Sena succession (उत्तराधिकार क्रम) order is **Hemant → Vijaya → Ballal → Lakshman**.
+
 12. Chola administration ran **Mandalam (मंडलम) → Valanadu → Nadu (नाडु) → Village**, and the empire had **four** (चातुर्याम) mandalams at its peak.
+
 13. **Ur** was the ordinary village assembly; **Sabha (सभा) / Mahasabha** was the Brahmana (ब्राह्मण) **agrahara** assembly.
+
 14. The Chola navy struck **Sri Lanka**, the **Maldives**, and **Kadaram (Kedah)**; **Nagapattinam** was a key port (बंदरगाह); the Bay of Bengal was called a “**Chola Lake**.”
+
 15. In the Kannauj contest, **Dharmapala** (धर्मपाल) backed **Chakrayudha**; **Mihir Bhoja** (मिहिर भोज) recovered the city (~**836**); **Indra (इन्द्र) III** sacked it (**915–918**); **Krishna (कृष्णा) III** pressed again (**963**).
+
 16. **Gopala** was elected Pala founder; **Dharmapala** founded **Vikramashila** (विक्रमशिला); **Devapala** marked the Pala peak; **Atisha** (अतीश) carried Buddhism (बौद्ध धर्म) toward Tibet.
+
 17. Pratiharas moved from **Bhinmal** to **Kannauj**; **Nagabhatta I** checked the Arabs (अरब); **Mihir Bhoja** took the title **Adivaraha** (आदिवराह).
+
 18. **Mihir Bhoja** (Pratihara (गुर्जर-प्रतिहार), Adivaraha, Kannauj) is not **Bhoja I** of the **Paramaras** at **Dhara** (धारा) in Malwa.
+
 19. **Chandelas** held **Khajuraho (खजुराहो) / Mahoba / Kalinjar (कालिंजर)** in Bundelkhand; **Paramaras** held **Malwa / Dhara**.
+
 20. **Gahadavalas** ruled **Kannauj and Banaras** in the 11th–12th century after Pratihara decline.
+
 21. **Jay Chandra** of the Gahadavalas was killed at **Chandawar** (चंदावर) in **1194**.
+
 22. UP medieval name facts: **Kannauj = Kanyakubja**; **Ayodhya (अयोध्या) = Saketa**; **Varanasi (वाराणसी) = Kashi (काशी) / Avimukta**.
+
 23. **Mahoba** and **Kalinjar** (Banda district) are the Chandela strongholds in Bundelkhand **UP**.
+
 24. **Kalachuris** ruled from **Tripuri** in the Chedi / Dahala belt.
+
 25. **Pulakeshin II** (पुलकेशिन) of Badami defeated Harsha and left the **Aihole** (ऐहोल) prasasti; **Narasimhavarman I** took the title **Vatapikonda**.
+
 26. The poet **Rajasekhara** (राजशेखर) lived at the courts of Pratihara **Mahendrapala I** and **Mahipala I** (*Karpuramanjari* (कर्पूरमंजरी), *Kavyamimamsa*, and related works).
-27. Do not confuse **Kannauj (UP)** — the north sovereignty prize — with **Kanchi (TN)**, the Pallava capital.
+
+27. **Historic Sovereign Capitals (Kannauj vs Kanchi)**:
+    - **Kannauj (Kanyakubja, UP):** Sovereign imperial city of northern India; focal prize of the tripartite struggle between the Gurjara-Pratiharas, Palas, and Rashtrakutas.
+    - **Kanchipuram (Kanchi, TN):** Ancient capital city of the Pallava dynasty in South India.
+
 28. Sena capital under Lakshman Sen is linked with **Nadia**; Pala seats stayed in the Bengal–Bihar belt with only episodic Kannauj holds.
+
 29. Imperial Chola (साम्राज्य चोल) founder is **Vijayalaya** (विजयालय) (~**850**), not Rajaraja or Parantaka. **Parantaka I** took the title **Maduraikonda** after defeating the Madurai king.
+
 30. **Battle of Takkolam (949)** — Rashtrakuta **Krishna III** led a confederacy that killed Chola prince **Rajaditya** (son of Parantaka I) and broke Chola power for a generation.
+
 31. **Rajaraja I** (राजराज) created the standing **naval** arm, smashed the Chera fleet at **Kandalloor**, took **northern** Sri Lanka, and built **Brihadishwara** with its colossal **Nandi**.
+
 32. **Rajendra I** took **whole Sri Lanka** (prisoner **Mahendra V**), defeated Pala **Mahipala**, founded **Gangaikondacholapuram**, built the artificial lake **Chola Gangam**, and made the Bay of Bengal a “**Chola Lake**.”
+
 33. Under **Kulottunga I**, a Chola Buddhist / merchant mission of **72** traders went to **China (1077)**; he accepted Sinhala independence under **Vijayabahu** and married a daughter to prince **Virapperumal**.
+
 34. Chola village boards (**Variyam**): **Thotta** = gardens; **Samvatsara** = annual; **Eri** = tanks; **Pon** = gold / finance. **Uttaramerur** is the Sabha working-system inscription.
+
 35. **Eripatti** (एरिपट्टी) = land whose revenue maintains the village tank. **Taniyur** (तनियूर) = a very large village administered as a single unit (not a Brahmana gift). **Ghatika** = temple-attached college.
+
 36. Chola **Nataraja** (नटराज) bronzes show the dancing Shiva with **four** hands; **Dakshinamurti** (दक्षिणामूर्ति) is Shiva as **teacher**, installed facing **south**.
+
 37. Pallava **Simhavishnu** took the title **Avanisimha**; **Narasimhavarman I** is **Mahamalla** / **Vatapikonda** and sent naval help to Ceylon (**642**); **Mahendravarman I** (महेन्द्रवर्मन) wrote *Mattavilasa Prahasana (प्रहसन)* (मत्तविलास प्रहसन).
-38. **Pulakeshin I** founded the Badami / Vatapi Chalukya house. **Aihole** prasasti of **Ravikirti** names **Kalidasa** (कालिदास) and **Bharavi** (भारवि). Chalukyas appointed **women** to high office (**Vijaya Bhattarika**).
-39. **Kadamba** capital was **Vanavasi**; founder **Mayurasharman**; the state was annexed by **Pulakeshin II**. Chera capital memory is **Vanchi / Karuvur**.
-40. **Meenakshi** (मीनाक्षी) temple at Madurai is linked in tradition to **Kulasekara Pandya** (later rebuilt under Nayakas). **Motupalli** was the Kakatiya overseas port (Marco Polo).
-41. Cholas commonly designated a **Yuvraj** (heir) during the reigning king’s lifetime.
-42. Sailendra / Srivijaya expedition under **Rajaraja I** and especially **Rajendra I** answered trade (पण्याध्यक्ष) obstruction toward China.
-43. **Prithviraj (पृथ्वीराज) III** (Ajmer (अजमेर) Chauhan) won **First Tarain (तराइन) (1191)** and lost **Second Tarain (1192)** to Muhammad Ghori. **Vigraharaja IV** earlier took **Delhi** from the Tomaras.
-44. **Anangpal Tomar** founded **Dhillika (Delhi)** in the 8th century as a Pratihara feudatory. **Jejakabhukti** (जेजाकभुक्ति) = ancient **Bundelkhand** (from Jeja / Jayashakti, Chandela).
-45. Pala facts: **Gopala** (elected; **Odantapuri** (उदंतपुरी)); **Dharmapala** (**Vikramashila**, **Somapura / Paharpur**; title **Paramasaugata**); **Devapala** granted five villages for the **Sailendra / Balaputradeva** Nalanda (नालंदा) vihara (विहार).
-46. **Kumaradevi** (queen of Govind Chandra Gahadavala) built the **Dharmachakra (धर्मचक्र) Jaina Vihara** at **Sarnath** (सारनाथ). **Lakshmidhara** wrote *Krityakalpataru*.
-47. **Alha (आल्हा)–Udal** of **Mahoba** served Chandela **Parmardi / Paramardi**; struggle with Prithviraj appears in Chand Bardai’s *Prithviraj Raso* (पृथ्वीराज रासो) and Jagnik’s *Alha-khand* (*Parmal Raso*).
-48. Kannauj medieval names include **Kanyakubja**, **Mahodaya**, and **Mahodaya Shri / Nagar Mahoday Shri**. **Koil** = Aligarh (अलीगढ़); **Mahotsava Nagar** = Mahoba.
-49. **Paramara** power centre moved from **Ujjain** (उज्जैन) to **Dhara**. **Bhoja** wrote *Samarangana Sutradhara (सूत्रधार)* (architecture / devices) and founded **Bhojshala** (Saraswati (सरस्वती); Sanskrit school at Dhar, **1035**).
-50. **Solanki / Chaulukya** capital was **Anhilwada** (अणहिलवाड़); founder line **Mularaja I**. Jain scholar **Hemachandra** advised **Kumarapala** (after fame under Jayasimha Siddharaja).
-51. **Lakshmana Sena** started **Lakshmana Samvat**. Early medieval jurists are **Vijnaneshwara** (विज्ञानेश्वर) (*Mitakshara* (मिताक्षरा)), **Jimutavahana** (जीमूतवाहन) (*Dayabhaga* (दायाभाग)), and **Hemadri** — not **Rajasekhara** (poet).
-52. **Dantidurga** founded Rashtrakutas and performed **Hiranyagarbha** at Ujjain. **Amoghavarsha I** (अमोघवर्ष) was born in a military camp on the Narmada (नर्मदा) during Govinda III’s northern return.
-53. **Gangeyadeva** (Kalachuri of Tripuri) took the title **Vikramaditya** (विक्रमादित्य) and revived **gold** coinage; **Al-Biruni** mentions him and Tripuri.
-54. *Hammira Mahakavya* (महाकाव्य) treats Chauhans as **Suryavanshi** / Agnikula. *Hammir Raso* (हम्मीर रासो) is by **Sharangadeva** (not Abdur Rehman). *Prithviraja Vijaya* (विजय) is by **Jayanaka**.
-55. **Pundravardhana bhukti (भुक्ति)** was in **north Bengal** (later into north Bihar under Pala–Chandra–Sena). **Araghatta** = Persian-wheel style water device for irrigation.
+
+38. **Kadamba** capital was **Vanavasi**; founder **Mayurasharman**; the state was annexed by **Pulakeshin II**. Chera capital memory is **Vanchi / Karuvur**.
+
+39. **Meenakshi** (मीनाक्षी) temple at Madurai is linked in tradition to **Kulasekara Pandya** (later rebuilt under Nayakas). **Motupalli** was the Kakatiya overseas port (Marco Polo).
+
+40. Cholas commonly designated a **Yuvraj** (heir) during the reigning king’s lifetime.
+
+41. Sailendra / Srivijaya expedition under **Rajaraja I** and especially **Rajendra I** answered trade (पण्याध्यक्ष) obstruction toward China.
+
+42. **Prithviraj (पृथ्वीराज) III** (Ajmer (अजमेर) Chauhan) won **First Tarain (तराइन) (1191)** and lost **Second Tarain (1192)** to Muhammad Ghori. **Vigraharaja IV** earlier took **Delhi** from the Tomaras.
+
+43. **Anangpal Tomar** founded **Dhillika (Delhi)** in the 8th century as a Pratihara feudatory. **Jejakabhukti** (जेजाकभुक्ति) = ancient **Bundelkhand** (from Jeja / Jayashakti, Chandela).
+
+44. **Kumaradevi** (queen of Govind Chandra Gahadavala) built the **Dharmachakra (धर्मचक्र) Jaina Vihara** at **Sarnath** (सारनाथ). **Lakshmidhara** wrote *Krityakalpataru*.
+
+45. **Alha (आल्हा)–Udal** of **Mahoba** served Chandela **Parmardi / Paramardi**; struggle with Prithviraj appears in Chand Bardai’s *Prithviraj Raso* (पृथ्वीराज रासो) and Jagnik’s *Alha-khand* (*Parmal Raso*).
+
+46. Kannauj medieval names include **Kanyakubja**, **Mahodaya**, and **Mahodaya Shri / Nagar Mahoday Shri**. **Koil** = Aligarh (अलीगढ़); **Mahotsava Nagar** = Mahoba.
+
+47. **Paramara** power centre moved from **Ujjain** (उज्जैन) to **Dhara**. **Bhoja** wrote *Samarangana Sutradhara (सूत्रधार)* (architecture / devices) and founded **Bhojshala** (Saraswati (सरस्वती); Sanskrit school at Dhar, **1035**).
+
+48. **Solanki / Chaulukya** capital was **Anhilwada** (अणहिलवाड़); founder line **Mularaja I**. Jain scholar **Hemachandra** advised **Kumarapala** (after fame under Jayasimha Siddharaja).
+
+49. **Lakshmana Sena** started **Lakshmana Samvat**. Early medieval jurists are **Vijnaneshwara** (विज्ञानेश्वर) (*Mitakshara* (मिताक्षरा)), **Jimutavahana** (जीमूतवाहन) (*Dayabhaga* (दायाभाग)), and **Hemadri** — not **Rajasekhara** (poet).
+
+50. **Dantidurga** founded Rashtrakutas and performed **Hiranyagarbha** at Ujjain. **Amoghavarsha I** (अमोघवर्ष) was born in a military camp on the Narmada (नर्मदा) during Govinda III’s northern return.
+
+51. **Gangeyadeva** (Kalachuri of Tripuri) took the title **Vikramaditya** (विक्रमादित्य) and revived **gold** coinage; **Al-Biruni** mentions him and Tripuri.
+
+52. *Hammira Mahakavya* (महाकाव्य) treats Chauhans as **Suryavanshi** / Agnikula. *Hammir Raso* (हम्मीर रासो) is by **Sharangadeva** (not Abdur Rehman). *Prithviraja Vijaya* (विजय) is by **Jayanaka**.
+
+53. **Pundravardhana bhukti (भुक्ति)** was in **north Bengal** (later into north Bihar under Pala–Chandra–Sena). **Araghatta** = Persian-wheel style water device for irrigation.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -173,7 +226,7 @@ hide:
 
 ### 4. Chola Local Governance & Administrative Glossary
 
-| Term / Unit | Nature / Level | Specific Function & Examiner Trap |
+| Term / Unit | Nature / Level | Specific Function & Administrative Scope |
 |---|---|---|
 | **Mandalam (मंडलम)** | Province | Highest territorial division; empire divided into 4–9 mandalams headed by royal princes |
 | **Valanadu (वलनाडु)** | Division / Commissionary | Cluster of Nadus, introduced under Rajaraja I for revenue administration |
@@ -233,7 +286,7 @@ hide:
    - **E**ri = Earth & Irrigation Tank
    - **P**on = Pure Gold / Finance
 
-6. **The Bhoja Examiner Trap:**
+6. **Mihira Bhoja vs Bhoja of Dhar:**
    - **Mihir Bhoja:** Gurjara-Pratihara emperor, capital Kannauj, title **Adivaraha**, praised by Arab chronicler Sulaiman / Al-Masudi (Baura).
    - **Raja Bhoja (Bhoja I):** Paramara king of Malwa, capital **Dhara (Dhar)**, scholar-polymath, wrote *Samarangana Sutradhara*, built **Bhojshala** (Saraswati temple).
 
@@ -271,7 +324,7 @@ hide:
 - **C. Amoghavarsha I → 1. Rashtrakuta:** Famous 9th-century Rashtrakuta monarch of Manyakheta; patron of Jainism and author of *Kavirajamarga*, the earliest canonical Kannada work.
 - **D. Rajaraja I → 3. Chola:** Imperial Chola ruler (985–1014 CE); conquered northern Sri Lanka, built the Brihadishwara Temple at Thanjavur, and pioneered naval administration.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Kadungon revived the **Pandyas** (Madurai), while Simhavishnu simultaneously revived the **Pallavas** (Kanchi) around 575–590 CE.
 - Amoghavarsha I ruled for 64 years at **Manyakheta** (Rashtrakuta), completely separate from the Chola line.</div>
   </div>
@@ -297,7 +350,7 @@ The chronological sequence of the Sena kings of Bengal is:
 3. **1. Ballal Sen (c. 1158–1179 CE):** Instituted *Kulinism* and authored the renowned socio-legal texts *Danasagara* and *Adbhutisagara*.
 4. **2. Lakshman Sen (c. 1179–1206 CE):** Established the *Lakshmana Samvat* era; patronized Jayadeva (*Gita Govinda*); fled Nadia during Bakhtiyar Khalji's surprise raid in 1204 CE.
 
-**Mnemonic / Exam Trap:**
+**Core Memory Anchor:**
 - Use the mnemonic **H–V–B–L** (Hemant → Vijaya → Ballal → Lakshman).
 - Never place Ballal Sen before Vijaya Sen or reverse the Ballal–Lakshman order.</div>
   </div>
@@ -321,7 +374,7 @@ The chronological sequence of the Sena kings of Bengal is:
 - **Reason (R) is correct:** Starting with Rajaraja I (985–1014 CE), the Cholas established the custom of prefacing their stone inscriptions with a formal historical narrative (*Meikeerthi*) recounting their lineage and military victories, carved directly upon the stone walls of magnificent temples like Thanjavur.
 - **Why (R) explains (A):** The deliberate engraving of detailed historical accounts on permanent stone temple walls preserved a massive epigraphic archive, which directly accounts for the wealth of historical information available about the Cholas.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The *Meikeerthi* tradition was an epigraphic innovation of the Imperial Cholas, initiated by Rajaraja I.</div>
   </div>
 </div>
@@ -355,7 +408,7 @@ The chronological sequence of the Sena kings of Bengal is:
 - **C. Yadava → 4. Devagiri:** Capital at Devagiri (modern Daulatabad, Maharashtra) in the northern Deccan.
 - **D. Kakatiya → 1. Warangal:** Capital at Warangal (Orugallu, Telangana), famous for its rock fort and Thousand Pillar temple.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Do not invert Devagiri (Yadava) and Warangal (Kakatiya).</div>
   </div>
 </div>
@@ -380,7 +433,7 @@ Chronological sequence of temple construction:
 3. **I. Brihadishwara Temple at Thanjavur:** Grand granite structural temple completed by Imperial Chola king **Rajaraja I** in **1010 CE**.
 4. **II. Gangaikondacholapuram Temple:** Built by his son **Rajendra I** around **1035 CE** to commemorate his victorious expedition to the Ganga.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Rock-cut architecture (Sapt Pagoda) preceded structural masonry (Shore Temple).
 - Thanjavur (Rajaraja I, 1010) preceded Gangaikondacholapuram (Rajendra I, ~1035).</div>
   </div>
@@ -405,7 +458,7 @@ Chronological sequence of temple construction:
 - **C. Hoysal — Veer Ballal (Correct):** King Veera Ballala III ruled the Hoysalas from Dvarasamudra (Halebid).
 - **D. Madura — Veer Pandya (Correct):** Vira Pandya was a co-ruler in the Pandyan kingdom at Madurai during the 1311 CE invasion.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Ramachandra Dev is inextricably linked to **Devagiri (Maharashtra)**, not Warangal (Telangana).</div>
   </div>
 </div>
@@ -428,7 +481,7 @@ Chronological sequence of temple construction:
 - **Statement 2 is correct:** The Delhi Sultanate was formally founded in **1206 CE** by Qutb-ud-din Aibak following the death of Muhammad Ghori.
 - **Statement 3 is incorrect:** Early Medieval India is characterized by regional Rajput and Deccan kingdoms (Gurjara-Pratihara, Pala, Rashtrakuta, Chola), completely distinct from the centralized Turkish sultanate phase.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - UPPCS strictly demarcates the Early Medieval phase as c. 750–1200 CE, distinct from the Sultanate (1206–1526 CE).</div>
   </div>
 </div>
@@ -462,7 +515,7 @@ Chronological sequence of temple construction:
 - **C. Rashtrakuta → 3. Manyakheta:** Capital established at Manyakheta (modern Malkhed, Karnataka) by Amoghavarsha I.
 - **D. Early Chalukya → 4. Badami / Vatapi:** Capital at Vatapi (modern Badami, Bagalkot district, Karnataka) founded by Pulakeshin I.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Early Chalukyas ruled from **Badami**, whereas Later Western Chalukyas ruled from **Kalyani**. Do not combine them.</div>
   </div>
 </div>
@@ -485,7 +538,7 @@ Chronological sequence of temple construction:
 - **Reason (R) is correct:** Control of the rich agricultural delta of Vengi and the strategic Krishna–Tungabhadra (Raichur) doab was critical to the security and revenue of both empires.
 - **Why (R) explains (A):** The geopolitical competition over these fertile borderlands and commercial trade corridors directly caused recurring warfare between the two rival powers.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The conflict between Kalyani Chalukyas and Cholas centered specifically on **Vengi and the Tungabhadra doab**.</div>
   </div>
 </div>
@@ -509,7 +562,7 @@ The correct ascending chronological order is:
 2. **1. Brihadishwara Temple at Thanjavur (1010 CE):** Commissioned by Imperial Chola king Rajaraja I.
 3. **2. Gangaikondacholapuram Temple (c. 1035 CE):** Built by Rajendra I following his victorious Ganga expedition.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Remember: Pallava structural temples (~8th c.) preceded Chola imperial temples (11th c.).
 - Brihadishwara (father Rajaraja I) preceded Gangaikondacholapuram (son Rajendra I).</div>
   </div>
@@ -533,7 +586,7 @@ The correct ascending chronological order is:
 - **Pair 2: Bhoja I — Paramara of Dhara (Correct):** Authored *Samarangana Sutradhara* and founded the Bhojshala at Dhar.
 - **Pair 3: Amoghavarsha I — Rashtrakuta of Manyakheta (Correct):** Long-reigning monarch and author of *Kavirajamarga*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Confusing **Mihir Bhoja** (Gurjara-Pratihara of Kannauj; title *Adivaraha*) with **Bhoja I** (Paramara of Dhara; scholar-king) is one of the oldest UPPCS traps.</div>
   </div>
 </div>
@@ -556,7 +609,7 @@ The correct ascending chronological order is:
 - **Statement 2 is correct:** In classical Chola political structure, the core empire was divided into **four principal mandalams** (such as Chola-mandalam, Tondai-mandalam, Pandya-mandalam/Rajaraja-mandalam).
 - **Statement 3 is incorrect:** The empire was **not** divided into 20 mandalams; even at its greatest expansion under Rajendra I (including overseas territories), the total formal mandalams never reached 20.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Keep the descending administrative ladder clear: **Mandalam → Valanadu → Nadu → Kurram / Village**.</div>
   </div>
 </div>
@@ -579,7 +632,7 @@ The correct ascending chronological order is:
 - **Statement 2 is correct:** The **Kakatiyas** held their capital at **Warangal** (ancient **Orugallu**) in Telangana.
 - **Statement 3 is correct:** The **Yadavas (Seunas)** ruled from the hill-fort capital of **Devagiri** (modern Daulatabad) in Maharashtra.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Memorize the Deccan triangle: Hoysala–Halebid | Kakatiya–Warangal | Yadava–Devagiri.</div>
   </div>
 </div>
@@ -602,7 +655,7 @@ The correct ascending chronological order is:
 - **Reason (R) is correct:** **Rajendra I** deployed his massive navy across the Bay of Bengal in **1025 CE**, capturing Srivijaya's capital in Sumatra and subduing the strategic port of **Kadaram (Kedah, Malaysia)** to protect Indian Ocean trade lanes.
 - **Why (R) explains (A):** The complete maritime subjugation of the littoral states along the Bay of Bengal converted this vast body of water into an internal Chola highway.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - The naval assault on Kadaram occurred in **1025 CE** under **Rajendra I**.</div>
   </div>
 </div>
@@ -636,7 +689,7 @@ The correct ascending chronological order is:
 - **C. Pulakeshin II → 1. Badami Chalukya; Harsha defeat; Aihole:** Halted Harsha's southward expansion on the Narmada; immortalized in Ravikirti's Aihole prasasti.
 - **D. Dantidurga → 4. Rashtrakuta founder; Hiranyagarbha:** Overthrew the Badami Chalukyas in 753–757 CE and performed the sacred *Hiranyagarbha* ritual at Ujjain.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Vatapikonda* is **Narasimhavarman I** (Pallava).
 - *Hiranyagarbha at Ujjain* was performed by **Dantidurga** (Rashtrakuta founder).</div>
   </div>

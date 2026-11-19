@@ -14,55 +14,91 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Sustainable development** (Brundtland **1987**, *Our Common Future*) means meeting present needs without compromising future generations’ ability to meet theirs.
+
 2. Brundtland is **not** *Limits to Growth* (Club of Rome, **1972**).
+
 3. SD rests on **economic, social, and environmental** pillars (plus institutional capacity). It is not environment-only.
+
 4. Core objectives include basic needs, intra- and inter-generational equity, ecological limits, participation, and integrated planning.
+
 5. Priority objectives also include **poverty reduction**, **biodiversity conservation**, and **pollution control**.
+
 6. Indicators include **HDI (UNDP (यूएनडीपी))**, ecological footprint (पारिस्थितिक पदचिह्न), NITI (नीति) Aayog (नीति आयोग) SDG Index, global SDG indicator sets, and EPI.
+
 7. **Natural capital** means renewable and non-renewable environmental resources (air, water, land, minerals, forests). **Roads** are not natural capital.
+
 8. **SDGs** were adopted (अंगीकृत) in **September 2015**, run to **2030**, and include **17 goals** and **169 targets**.
+
 9. SDGs replaced **MDGs** (8 goals, **2000–2015**) and apply universally to all countries.
+
 10. Goal facts worth ratta include SDG **6** water, **7** energy, **13** climate, **14** life below water, and **15** life on land.
+
 11. Global SDG Index ranks often place **Finland** first. India was about **116th (2017)** and about **112th (2023)**.
+
 12. NITI Aayog **SDG India Index** has repeatedly placed **Kerala** first; Himachal (हिमाचल) Pradesh and Tamil Nadu (तमिलनाडु) sit near the top. **Gujarat** was **not** in the 2019–20 top-five set often tested.
+
 13. Conference chain: **Stockholm 1972 (स्टॉकहोम सम्मेलन) → Brundtland 1987 → Rio and Agenda 21 in 1992 → SDGs 2015**.
+
 14. **Agenda 21** is Rio **1992**, not 1995.
+
 15. **LiFE Mission** launched in **June 2022**; the idea was floated at **COP26 Glasgow 2021**, not COP25.
+
 16. MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) is the nodal environment (पर्यावरण) ministry. **NGT Act 2010** creates the green tribunal.
+
 17. Rio principles frequently tested are **Precautionary Principle, Polluter Pays, and Public Trust**.
+
 18. Constitutional hooks are **Article 48A**, **Article 51A(g)**, and **Article 21** (अनुच्छेद 21) read with a healthy environment.
+
 19. UP SDG reporting typically sits with the **Planning Department**.
+
 20. Environmental justice means fair distribution of environmental benefits and burdens plus fair participation in decisions.
+
 21. Bhopal **1984** led to EPA **1986**. UP justice/pollution examples include Kanpur (कानपुर) tanneries and the Singrauli coal belt.
+
 22. Ethics labels: **anthropocentrism** (human-centred), **biocentrism** (all life), **ecocentrism** (ecosystems). Leopold’s Land Ethic is **1949**; deep ecology (पारिस्थितिकी) links to **Arne Næss**.
+
 23. Gandhi (गांधी)’s **trusteeship** is a frequent Indian environmental-ethics fact.
+
 24. **Green economy** (UNEP (संयुक्त राष्ट्र पर्यावरण कार्यक्रम) **2011** line) means low-carbon, resource-efficient, socially inclusive growth.
+
 25. **Circular economy** redesigns take-make-dispose into reduce-reuse-recycle loops, often with **EPR** rules. Circular sits inside, but is not identical to, green economy.
+
 26. **Sustainable agriculture** means using land so its **quality remains intact**, with mixed cropping, organic manures, nitrogen-fixing plants, and pest-resistant varieties as the environment-friendly strategy set.
+
 27. **NMSA** (National Mission for Sustainable Agriculture) is a **NAPCC** mission on productivity, water-use efficiency, nutrient management, and livelihood diversification.
+
 28. Example scheme–SDG matches: Jal Jeevan / Swachh Bharat → SDG **6**; SAUBHAGYA / UJALA → SDG **7**; NAPCC / Net Zero 2070 → SDG **13**.
+
 29. MDGs had 8 goals; SDGs have 17 — do not reverse the counts.
+
 30. HDI is an UNDP development indicator; it is not itself an MoEFCC clearance tool.
+
 31. Polluter Pays allocates cleanup cost to the polluter; Precautionary Principle acts under scientific uncertainty — different tools.
+
 32. Public Trust treats certain natural resources as held for public benefit, not absolute (निरपेक्ष) private exhaustion.
-33. **Sustainable development** means meeting the needs of the present **without compromising** the ability of future generations to meet their own needs.
-34. **Inter-generational equity** protects future generations. **Intra-generational equity** ensures fair sharing among people alive today.
-35. **Objectives** include fulfilling **basic needs**, respecting **ecological limits** and carrying capacity, integrating environment into economic planning, and ensuring **public participation**.
-36. **Natural capital** includes all renewable and non-renewable environmental resources such as air, water, land, minerals, and forests. **Roads** and other purely human-made assets are **not** natural capital.
-37. **Indicators** include **HDI** (UNDP), **ecological footprint** (पारिस्थितिक पदचिह्न), **SDG Index**, **Environmental Performance Index (EPI)**, and **231 SDG indicators**.
-38. **NITI Aayog** (नीति आयोग) publishes the **SDG India Index** ranking states on SDG progress.
-39. **SDGs replaced MDGs**, which had **8 goals (2000–2015)** and focused mainly on developing countries.
-40. **SDGs are universal** — they apply to all countries, including developed ones.
-41. **Leave No One Behind** requires progress to reach the poorest and most vulnerable groups.
-42. **NITI Aayog** coordinates SDG localisation in India. **MoSPI** maintains the National Indicator Framework.
-43. **NITI Aayog’s SDG India Index** ranks states and UTs. **Kerala** has repeatedly held the **first** position (including the 2019–20 and 2020–21 editions).
-44. **Environmental governance** is the system of rules, institutions, and processes through which environmental decisions are made and enforced.
-45. **MoEFCC** (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) is India's nodal ministry for environment, forest, and climate policy.
-46. **Rio principles** include **Precautionary principle**, **Polluter Pays**, **Public Trust doctrine**, and **inter-generational equity** — adopted in Indian judgments like *Vellore Citizens' Welfare Forum*.
-47. **NGT (2010)** is the specialised tribunal for environmental cases and EC appeals.
-48. **Agenda 21 (1992)** is a Rio blueprint for sustainable development planning, including local-level action.
-49. **Environmental justice** means fair treatment of all in environmental benefits and burdens — both **distributive** (who gets pollution) and **procedural** (who participates in decisions).
-50. **Environmental ethics** asks what moral duties humans owe to nature.
+
+33. **Inter-generational equity** protects future generations. **Intra-generational equity** ensures fair sharing among people alive today.
+
+34. **Objectives** include fulfilling **basic needs**, respecting **ecological limits** and carrying capacity, integrating environment into economic planning, and ensuring **public participation**.
+
+35. **NITI Aayog** (नीति आयोग) publishes the **SDG India Index** ranking states on SDG progress.
+
+36. **SDGs are universal** — they apply to all countries, including developed ones.
+
+37. **Leave No One Behind** requires progress to reach the poorest and most vulnerable groups.
+
+38. **NITI Aayog** coordinates SDG localisation in India. **MoSPI** maintains the National Indicator Framework.
+
+39. **Environmental governance** is the system of rules, institutions, and processes through which environmental decisions are made and enforced.
+
+40. **NITI Aayog SDG India Index & Dashboard:** NITI Aayog is the nodal agency for tracking and monitoring the Sustainable Development Goals (SDGs) across all States and Union Territories; classifies states into four performance categories based on index score (0–100): Aspirant (0–49), Performer (50–64), Front Runner (65–99), and Achiever (100); evaluates progress on 115 indicators across 16 SDGs.
+
+41. **NGT (2010)** is the specialised tribunal for environmental cases and EC appeals.
+
+42. **Agenda 21 (1992)** is a Rio blueprint for sustainable development planning, including local-level action.
+
+43. **Environmental ethics** asks what moral duties humans owe to nature.
+
 
 ## 📊 Quick Reference Grid
 
@@ -97,7 +133,7 @@ hide:
 
 **Ans: C.** A states the core SD principle correctly; R is false — **Agenda 21 was adopted at Rio 1992**, not 1995.
 
-**Trap:** 1995 sounds like a plausible post-Rio follow-up year — the Earth Summit was **1992**.</div>
+**Key Distinction: ** 1995 sounds like a plausible post-Rio follow-up year — the Earth Summit was **1992**.</div>
   </div>
 </div>
 
@@ -116,7 +152,7 @@ hide:
 
 **Ans: D.** Brundtland did popularise SD in ***Our Common Future* (1987)**; *The Limits to Growth* is a **different 1972 Club of Rome report**.
 
-**Trap:** Both are famous environment reports — titles are **not interchangeable**.</div>
+**Key Distinction: ** Both are famous environment reports — titles are **not interchangeable**.</div>
   </div>
 </div>
 
@@ -145,7 +181,7 @@ hide:
 
 **Ans: B.** Goal **1 = No Poverty**; **3 = Good Health**; **4 = Quality Education**; **6 = Clean Water and Sanitation** (code **3 4 2 1** in paper notation).
 
-**Trap:** Swapping Goals **3 and 4** (health vs education) is the most common match-list error.</div>
+**Key Distinction: ** Swapping Goals **3 and 4** (health vs education) is the most common match-list error.</div>
   </div>
 </div>
 
@@ -164,7 +200,7 @@ hide:
 
 **Ans: A.** With ~**1/6 of world population**, India's SDG performance heavily shapes global totals — R correctly explains A.
 
-**Trap:** "Critical for global success" follows from **population scale + development footprint**, not geography alone.</div>
+**Key Distinction: ** "Critical for global success" follows from **population scale + development footprint**, not geography alone.</div>
   </div>
 </div>
 
@@ -183,7 +219,7 @@ hide:
 
 **Ans: B.** UP's **Planning Department** prepares the SDG National Indicator Framework Progress Report.
 
-**Trap:** Finance Department handles budgets — **Planning Department** owns SDG indicator reporting.</div>
+**Key Distinction: ** Finance Department handles budgets — **Planning Department** owns SDG indicator reporting.</div>
   </div>
 </div>
 
@@ -202,7 +238,7 @@ hide:
 
 **Ans: D.** LiFE launched **June 2022**; the concept was announced at **COP-26 Glasgow (2021)**, not COP-25.
 
-**Trap:** COP-25 Madrid is geographically plausible — Glasgow **2021** is correct.</div>
+**Key Distinction: ** COP-25 Madrid is geographically plausible — Glasgow **2021** is correct.</div>
   </div>
 </div>
 
@@ -217,11 +253,11 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** SDG 4 core targets vs unrelated agricultural expansion distractor.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: SDG 4 focuses strictly on Quality Education and lifelong learning opportunities for all.
 
 **Ans: A.** SDG 4 centres on **access, quality, and infrastructure** — agricultural programme expansion is not a core SDG 4 pillar.
 
-**Trap:** Statement 4 (technology investment) sounds education-relevant but the keyed combo is **1 and 2** — statement 3 is clearly off-topic.</div>
+**Key Distinction: ** Statement 4 (technology investment) sounds education-relevant but the keyed combo is **1 and 2** — statement 3 is clearly off-topic.</div>
   </div>
 </div>
 
@@ -240,7 +276,7 @@ hide:
 
 **Ans: A.** Statement 2 defines sustainable waste limits; statement 1 reverses the regeneration rule.
 
-**Trap:** SD governance stems often embed this carrying-capacity pair — only statement 2 survives scrutiny.</div>
+**Key Distinction: ** SD governance stems often embed this carrying-capacity pair — only statement 2 survives scrutiny.</div>
   </div>
 </div>
 
@@ -259,7 +295,7 @@ hide:
 
 **Ans: B.** Bhopal **1984** led to India's comprehensive **EPA 1986** and later EIA notification.
 
-**Trap:** NGT (**2010**) is much later — the **immediate legislative response** was EPA **1986**.</div>
+**Key Distinction: ** NGT (**2010**) is much later — the **immediate legislative response** was EPA **1986**.</div>
   </div>
 </div>
 
@@ -278,7 +314,7 @@ hide:
 
 **Ans: B.** Green economy pursues improved well-being and equity while **cutting environmental risk and ecological scarcity**.
 
-**Trap:** Green economy is **not** anti-industry — it redesigns growth to be **resource-efficient and inclusive**.</div>
+**Key Distinction: ** Green economy is **not** anti-industry — it redesigns growth to be **resource-efficient and inclusive**.</div>
   </div>
 </div>
 

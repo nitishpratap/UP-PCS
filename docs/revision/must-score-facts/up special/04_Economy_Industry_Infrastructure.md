@@ -14,55 +14,134 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Uttar Pradesh is the **3rd largest state economy** in India by nominal Gross State Domestic Product (GSDP).
+
+
 2. The Government of UP has set a formal strategic target to achieve a **$1 Trillion Economy**.
+
+
 3. The **Tertiary (Services) sector** is the largest contributor to UP's GSDP, accounting for nearly **48%–50%**.
+
+
 4. The **Primary (Agriculture) sector** employs roughly **45%–50%** of Uttar Pradesh's working population.
+
+
 5. India's first modern sugar mill was established in **1903 at Pratappur in Deoria district**.
+
+
 6. Uttar Pradesh is the **largest producer of sugarcane** in India.
+
+
 7. **Muzaffarnagar** hosts the largest jaggery (*Gud*) market in Asia.
+
+
 8. **Kanpur** was historically renowned as the **"Manchester of the East"** and the **"Leather City of the World"**.
+
+
 9. **Agra** accounts for approximately **28% of total Indian footwear exports**.
+
+
 10. **Moradabad** is known as **"Peetal Nagari" (Brass City)**, accounting for over 40% of India's metal handicraft exports.
+
+
 11. **Firozabad** is famous as **"Suhag Nagari"** and holds a virtual monopoly in glass bangles manufacturing.
+
+
 12. **Aligarh** is internationally famous as the **"City of Locks" (Taala Nagari)**.
+
+
 13. **Bhadohi** is officially recognized as the **"Carpet City"**, producing over half of India's exported handmade carpets.
+
+
 14. The **Indian Institute of Carpet Technology (IICT)** is located at **Bhadohi**.
+
+
 15. **Kannauj** is known as the **"Attar Nagari"** (Perfume City) or the "Grasse of the East" for traditional *Deg-Bhapka* attar distillation.
+
+
 16. The **Fragrance and Flavour Development Centre (FFDC)** is located at **Kannauj**.
+
+
 17. **Sonbhadra** is celebrated as the **"Energy Capital of India"** due to its immense pithead thermal power complexes.
+
+
 18. **Renukoot (Sonbhadra)** is the site of **HINDALCO**, one of Asia's largest integrated aluminium smelting plants.
+
+
 19. The **HINDALCO** plant at Renukoot draws hydro-electric power from the **Rihand Dam (Govind Ballabh Pant Sagar)**.
+
+
 20. **Singrauli (Sonbhadra)** is the only region in Uttar Pradesh with commercial **coal mining** deposits.
+
+
 21. **Khurja (Bulandshahr)** is world-famous as the **"Ceramic City"** for glazed pottery and electrical porcelain insulators.
+
+
 22. **Saharanpur** is internationally renowned for delicate **carved wooden handicrafts** in Sheesham wood.
+
+
 23. **Nizamabad (Azamgarh)** is famous for its unique GI-tagged **Black Clay Pottery**.
+
+
 24. **Gorakhpur** is renowned for its GI-tagged traditional terracotta horses, elephants, and clay artifacts.
+
+
 25. **Lalitpur** is the **only district in Uttar Pradesh** where traces of **Uranium** have been discovered.
+
+
 26. **Copper** mineralization in UP is concentrated in the **Sonrai area of Lalitpur district**.
+
+
 27. **Shankargarh (Prayagraj)** is the premier hub for high-grade **Silica Sand (Glass Sand)** extraction.
+
+
 28. UP is the leading producer of **Diaspore and Pyrophyllite** minerals in India (Jhansi, Lalitpur, Mahoba).
+
+
 29. **Kajrahat (Sonbhadra)** and **Bhalua (Mirzapur)** are major sources of high-grade **Limestone** for cement factories.
+
+
 30. The **Narora Atomic Power Station (NAPS)** in **Bulandshahr** is the **only nuclear power plant** in Uttar Pradesh.
+
+
 31. The oldest thermal power plant in Uttar Pradesh is the **Harduaganj Thermal Power Station (Aligarh)**, set up in **1942**.
+
+
 32. The **Mathura Oil Refinery (IOCL)**, commissioned in 1982, is the only petroleum refinery in Uttar Pradesh.
+
+
 33. The **UP Defence Industrial Corridor (UPDIC)** consists of exactly **6 nodes**: **Aligarh, Agra, Kanpur, Chitrakoot, Jhansi, and Lucknow**.
+
+
 34. The BrahMos Aerospace supersonic cruise missile manufacturing and integration unit is located at the **Lucknow node** of UPDIC.
+
+
 35. The flagship **One District One Product (ODOP)** scheme was launched on **24 January 2018 (UP Diwas)**.
+
+
 36. Under ODOP, **Moonj products** are assigned to **Amethi, Sultanpur, and Prayagraj**.
+
+
 37. Under ODOP, **Home Furnishings** (not wooden toys) is the designated product for **Baghpat**.
+
+
 38. Under ODOP, **Wooden Toys** are the designated handicraft for **Chitrakoot and Varanasi**.
+
+
 39. Under ODOP, **Aromatic Kalanamak Rice** is the designated product for **Siddharthnagar**.
+
+
 40. Under ODOP, **Aonla (Gooseberry)** products are designated for **Pratapgarh**.
+
+
 41. Under ODOP, **Shajar Stone Craft** is the designated GI product for **Banda**.
-42. Under ODOP, **Gaura Stone Craft** is the designated product for **Mahoba**.
-43. Under ODOP, **Tarkashi Woodcraft** (brass wire inlay) is designated for **Mainpuri**.
-44. The **Yamuna Expressway** (165 km) connects **Greater Noida to Agra**.
-45. The **Agra-Lucknow Expressway** (302 km) was constructed by UPEIDA and features a dedicated 3.3 km emergency airstrip in Unnao.
-46. The **Purvanchal Expressway** (340.8 km) connects **Lucknow (Chand Saray) to Ghazipur (Haidariya)**, passing through 9 districts.
-47. The Purvanchal Expressway **does NOT pass through Basti or Gorakhpur**.
-48. The **Bundelkhand Expressway** (296 km) connects **Chitrakoot (Bharatkoop) to Etawah (Kudrail)**, linking into the Agra-Lucknow Expressway.
-49. **Noida International Airport (Jewar)** in Gautam Buddha Nagar is developed as a major greenfield international cargo and passenger hub.
-50. Under the Central Smart Cities Mission, exactly **10 cities** were selected from Uttar Pradesh (**Ghaziabad is NOT on the Central 10 list**).
+
+
+42. Under ODOP, **Tarkashi Woodcraft** (brass wire inlay) is designated for **Mainpuri**.
+
+
+43. Under the Central Smart Cities Mission, exactly **10 cities** were selected from Uttar Pradesh (**Ghaziabad is NOT on the Central 10 list**).
+
+
 
 ## ⏱️ Timeline / Chronology
 

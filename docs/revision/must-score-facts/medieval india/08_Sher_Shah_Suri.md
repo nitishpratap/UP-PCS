@@ -24,55 +24,97 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Farid Khan** (फरीद खान) of **Sasaram** (सासाराम) became **Sher Khan** (शेर खान) after the tiger-kill tradition, then **Sher Shah Suri** as Padshah from **1540**.
+
 2. The Sur empire lasted only about **1540–1545**, yet its admin, roads, and revenue model shaped later Mughal (मुग़ल) practice.
+
 3. At **Chausa (चौसा) on 26 June 1539**, Sher Shah defeated Humayun (हुमायूँ), who escaped across the Ganga (गंगा) on a mashak.
+
 4. At **Kannauj (कन्नौज)/Bilgram (बिलग्राम) on 17 May 1540**, Sher Shah won decisively and Humayun fled into exile.
+
 5. **Daurah (दौराह) (1532)** was Humayun versus Afghan chiefs; it is **not** Sher Shah's Chausa battle.
+
 6. Chronology fact: **Daurah 1532 → Chausa 1539 → Kannauj 1540 → Samugarh (समुगढ़) 1658**.
+
 7. Sher Shah died in **May 1545** at the **Kalinjar** (कालिंजर) siege from a **gunpowder** blast; his tomb is the lake mausoleum at **Sasaram**.
+
 8. Successor **Islam Shah (Jalal Khan)** ruled **1545–1553**; Humayun returned to Delhi–Agra in **1555**.
+
 9. Each pargana (परगना) had a **Shiqdar** (शिक़दार) for law and order, a **Munsif** (मुंसिफ़) for accounts and justice, and an **Amil/Desai** (आमिल / देसाई) for collection.
+
 10. **Jarib** (जरीब) is the **measuring rope** used to fix the bigha; it is **not** a tax. Taxes included **Jaribana** (जरीबाना - survey fee) and **Muhasilana** (मुहसिलाना - tax collection fee). **Desai** is the revenue collector.
+
 11. Land was classed good, middle, or bad; **rai** (राय) was the crop rate per **bigha**; **zabt** (ज़ब्ती) fixed an annual cash demand.
+
 12. The state issued a **patta** (पट्टा - title deed) to the peasant; **qabuliat** (क़बूलियत - acceptance agreement) was the peasant's written acceptance.
+
 13. **Todar Mal** (टोडर मल) trained under Sher Shah's revenue system before carrying measurement practice into Akbar (अकबर)'s court.
+
 14. The **Grand Trunk Road** (सड़क-ए-आज़म) ran from **Sonargaon** in Bengal to **Peshawar**, with **sarais** (सराय) about every **12 kos**.
+
 15. Currency fact: silver (रूपक) **rupiya** (रुपिया - ~178 grains), copper **dam** (दाम - ~1/40 of a rupiya), and gold **mohur** (मोहर); Akbar continued the **dam**.
+
 16. Key forts include **Rohtas** (रोहतास) in Bihar against Humayun's return and **Purana (पुराण) Qila** (पुराना किला) in Delhi.
+
 17. At **Sammel/Giri-Sumel in 1544**, Sher Shah fought **Rao Maldeo Rathore of Marwar (मारवाड़)**.
+
 18. **Jayata and Kumpa** were loyal **Marwar** Rathore captains who died fighting; they were **not** Mewar (मेवाड़) warriors.
+
 19. Centre offices: **Diwan-i-Wazarat** (दीवान-ए-विज़ारत) for finance, **Diwan-i-Ariz** (दीवान-ए-अर्घ) for the army (सेना), and **Diwan-i-Risalat** (दीवान-ए-रसालत) for grants.
+
 20. Monument order places **Sher Shah's Sasaram tomb** after Atala Jaunpur (जौनपुर) and before Humayun's tomb at Delhi.
+
 21. **Barid** (बरीद - spy) watched officers; the **qazi** (क़ाज़ी) judged by sharia and stayed outside the revenue chain.
+
 22. Horses were branded with **dagh** (दाग़) and soldiers with **chehra** (चेहरा / हुलिया), a precursor to the later Mughal chehra–dagh system.
+
 23. Sher Shah kept a standing force with registered men; he did **not** create hereditary mansabdari (मनसबदारी व्यवस्था) like Akbar.
-24. **Farid Khan** was educated at **Jaunpur** (जौनपुर) (**Siraj-i-Hind**). He took **Hazrat-e-Ala** (हज़रत-ए-आला) in Bengal service, then **Sher Shah** (शेरशाह) after **Chausa (1539)**.
-25. **Khayr-ul-Manazil** near Purana Qila was built by **Maham Anaga** in Akbar's era, not by Sher Shah. **Qila-i-Kuhna** mosque stands **inside** Purana Qila — Sher Shah's work.
-26. **Farid's Early Administrative Training:** Acquired profound first-hand agrarian experience between 1497 and 1518 CE managing his father Hasan Khan's jagirs of **Sasaram, Khawaspur, and Tanda** in Bihar, where he experimented with survey-based revenue collection.
-27. **Title 'Sher Khan':** Conferred upon Farid by **Bahar Khan Lohani** (Sultan Muhammad), the Afghan governor of South Bihar, after Farid killed a full-grown tiger with a single blow of his sword.
-28. **Service under Babur:** Sher Khan served in the Mughal army of Babur for a brief period in 1527–1528 CE, participating in the Chanderi campaign; he astutely observed the internal weaknesses, arrogance, and corrupt habits of the Mughal ruling elite.
-29. **Capture of Chunar Fort (1530 CE):** Acquired the impregnable strategic fort of **Chunar (Mirzapur, UP)** — the 'Gateway of Eastern India' — through marriage with **Lad Malika**, the wealthy widow of Taj Khan Sarangkhani.
-30. **Battle of Surajgarh (1534 CE):** Sher Khan defeated the combined armies of Sultan Mahmud of Bengal and the Lohani Afghans, making himself the undisputed master of Bihar.
-31. **Rescue of Humayun by Nizam at Chausa:** Following the rout of the Mughal army at the **Battle of Chausa (June 1539)**, Humayun was thrown into the flooded Ganges and saved from drowning by a humble water-carrier named **Nizam** (whom Humayun rewarded with a half-day reign in Agra).
-32. **Assumption of Royal Dignity (1539 CE):** Following victory at Chausa, Sher Khan formally crowned himself king, assuming the regal style ***Farid-ud-Din Sher Shah Alam Sultan-ul-Adil***, minting coins and reading the Khutba in his own name.
-33. **Expulsion of Humayun at Bilgram (1540 CE):** The **Battle of Kannauj (Bilgram, 17 May 1540)** was won by Sher Shah without artillery superiority, relying on brilliant cavalry maneuvers that drove Humayun across the Yamuna into exile in Iran.
-34. **Territorial Extent of Second Afghan Empire:** By 1545 CE, Sher Shah's empire extended from the Brahmaputra in Bengal to the Indus in the west, and from the Himalayas in the north to Malwa and Gwalior in the south.
-35. **Conquest of Malwa and Raisen (1542–1543 CE):** Captured the fortress of **Raisen** from Rajput chieftain **Puranmal**; when Rajput forces surrendered under oath of safe conduct, they were attacked following a fatwa by fanatic theologians — universally viewed as the sole dark stain on Sher Shah's honor.
-36. **Campaign in Marwar (1544 CE):** Fought the bloody **Battle of Sammel (Giri-Sumel)** against **Maldeo of Marwar** and his brave generals **Jaita and Kumpa**; Sher Shah barely avoided defeat by forging letters that caused distrust between Maldeo and his chieftains.
-37. **Famous Quote on Marwar Campaign:** Relieved by the narrow and costly victory at Sammel, Sher Shah famously exclaimed: ***'For a handful of bajra (millet), I had nearly lost the empire of Hindustan.'***
-38. **Division into 47 Sarkars:** Sher Shah reorganized his entire realm into **47 administrative divisions termed Sarkars**, completely bypassing hereditary feudal governors (*Muqtis*) to prevent regional warlordism.
-39. **Officers of the Sarkar (Shiqdar-i-Shiqdaran & Munsif-i-Munsifan):** The **Shiqdar-i-Shiqdaran** maintained military forces and executive peace; the **Munsif-i-Munsifan** supervised revenue settlement and functioned as the chief civil judge.
-40. **Officers of the Pargana:** Each Pargana was staffed by five standing officials: one **Shiqdar** (police officer), one **Munsif / Amil** (revenue collector), one **Fotadar** (treasurer), and two **Karkuns** (clerks recording in Persian and Hindi).
-41. **Standard Measuring Unit (Gaz-i-Sikandari):** Sher Shah standardized the yard-stick as the **Gaz-i-Sikandari** comprising **39 anguls (digits)**, and instituted the **Jarib** (measuring rope joined with iron links) to precisely demarcate arable fields.
-42. **Patta and Qabuliyat:** Established the legal system of **Patta (पट्टा / royal title deed)** detailing the peasant's land boundaries and tax assessment, matched by the peasant's signed **Qabuliyat (कबूलियत / deed of agreement)**.
-43. **Revenue Cesses (Jaribana & Mahasilana):** In addition to the standard 1/3rd land revenue, the state levied **Jaribana (सर्वेक्षण शुल्क / survey fee at 2.5%)** and **Mahasilana (संग्रह शुल्क / collection fee at 5%)** to remunerate field surveyors and amils.
-44. **Introduction of Pure Silver Rupiya:** Abolished debased billon currency and issued the pure silver **Rupiya** weighing **178 grains** (containing 173 grains of pure silver), which became the precursor of the modern Indian Rupee and remained standard under Mughals and British.
-45. **The Copper Dam:** Introduced the heavy copper coin termed **Dam** weighing **380 grains**; fixed the official monetary exchange ratio at **1 Silver Rupiya = 64 Copper Dams**.
-46. **Sadak-i-Azam (Grand Trunk Road):** Constructed four major national highways with planted fruit trees and wells; the primary highway (**Sadak-i-Azam**) ran 1,500 kos from **Sonargaon (Bengal) through Kolkata, Varanasi, Agra, Delhi, and Lahore to Rohtas Fort on the Indus**.
-47. **Sarais and Dak Chauki Network:** Constructed **1,700 Sarais (inns)** along imperial highways at every 2 kos; each sarai had separate boarding and drinking facilities for Hindus and Muslims, a market, and two fresh post-horses for royal couriers (**Dak Chauki**).
-48. **Principle of Collective Police Responsibility:** Imposed absolute law and order by holding local village headmen (**Muqaddams**) criminally liable: *'If a robbery occurred on a highway, the Muqaddams of the adjoining villages had to apprehend the culprit or pay the compensation themselves.'*
-49. **Architecture of Sher Shah's Tomb (Sasaram):** Designed by master architect **Mir Muhammad Aliwal Khan**; a 150-foot majestic octagonal three-tiered red sandstone mausoleum set on a square plinth in the middle of a large artificial lake.
-50. **Tragic Death at Kalinjar (22 May 1545):** Besieging Raja Kirat Singh at **Kalinjar Fort (Banda, UP)**, an explosive grenade/rocket (**Uqqa**) ricocheted off the fort wall and detonated the surrounding powder magazine, fatally burning Sher Shah, who lived just long enough to hear the fort had fallen.
+
+24. **Khayr-ul-Manazil** near Purana Qila was built by **Maham Anaga** in Akbar's era, not by Sher Shah. **Qila-i-Kuhna** mosque stands **inside** Purana Qila — Sher Shah's work.
+
+25. **Farid's Early Administrative Training:** Acquired profound first-hand agrarian experience between 1497 and 1518 CE managing his father Hasan Khan's jagirs of **Sasaram, Khawaspur, and Tanda** in Bihar, where he experimented with survey-based revenue collection.
+
+26. **Title 'Sher Khan':** Conferred upon Farid by **Bahar Khan Lohani** (Sultan Muhammad), the Afghan governor of South Bihar, after Farid killed a full-grown tiger with a single blow of his sword.
+
+27. **Service under Babur:** Sher Khan served in the Mughal army of Babur for a brief period in 1527–1528 CE, participating in the Chanderi campaign; he astutely observed the internal weaknesses, arrogance, and corrupt habits of the Mughal ruling elite.
+
+28. **Capture of Chunar Fort (1530 CE):** Acquired the impregnable strategic fort of **Chunar (Mirzapur, UP)** — the 'Gateway of Eastern India' — through marriage with **Lad Malika**, the wealthy widow of Taj Khan Sarangkhani.
+
+29. **Battle of Surajgarh (1534 CE):** Sher Khan defeated the combined armies of Sultan Mahmud of Bengal and the Lohani Afghans, making himself the undisputed master of Bihar.
+
+30. **Rescue of Humayun by Nizam at Chausa:** Following the rout of the Mughal army at the **Battle of Chausa (June 1539)**, Humayun was thrown into the flooded Ganges and saved from drowning by a humble water-carrier named **Nizam** (whom Humayun rewarded with a half-day reign in Agra).
+
+31. **Assumption of Royal Dignity (1539 CE):** Following victory at Chausa, Sher Khan formally crowned himself king, assuming the regal style ***Farid-ud-Din Sher Shah Alam Sultan-ul-Adil***, minting coins and reading the Khutba in his own name.
+
+32. **Territorial Extent of Second Afghan Empire:** By 1545 CE, Sher Shah's empire extended from the Brahmaputra in Bengal to the Indus in the west, and from the Himalayas in the north to Malwa and Gwalior in the south.
+
+33. **Conquest of Malwa and Raisen (1542–1543 CE):** Captured the fortress of **Raisen** from Rajput chieftain **Puranmal**; when Rajput forces surrendered under oath of safe conduct, they were attacked following a fatwa by fanatic theologians — universally viewed as the sole dark stain on Sher Shah's honor.
+
+34. **Famous Quote on Marwar Campaign:** Relieved by the narrow and costly victory at Sammel, Sher Shah famously exclaimed: ***'For a handful of bajra (millet), I had nearly lost the empire of Hindustan.'***
+
+35. **Division into 47 Sarkars:** Sher Shah reorganized his entire realm into **47 administrative divisions termed Sarkars**, completely bypassing hereditary feudal governors (*Muqtis*) to prevent regional warlordism.
+
+36. **Officers of the Sarkar (Shiqdar-i-Shiqdaran & Munsif-i-Munsifan):** The **Shiqdar-i-Shiqdaran** maintained military forces and executive peace; the **Munsif-i-Munsifan** supervised revenue settlement and functioned as the chief civil judge.
+
+37. **Officers of the Pargana:** Each Pargana was staffed by five standing officials: one **Shiqdar** (police officer), one **Munsif / Amil** (revenue collector), one **Fotadar** (treasurer), and two **Karkuns** (clerks recording in Persian and Hindi).
+
+38. **Standard Measuring Unit (Gaz-i-Sikandari):** Sher Shah standardized the yard-stick as the **Gaz-i-Sikandari** comprising **39 anguls (digits)**, and instituted the **Jarib** (measuring rope joined with iron links) to precisely demarcate arable fields.
+
+39. **Patta and Qabuliyat:** Established the legal system of **Patta (पट्टा / royal title deed)** detailing the peasant's land boundaries and tax assessment, matched by the peasant's signed **Qabuliyat (कबूलियत / deed of agreement)**.
+
+40. **Revenue Cesses (Jaribana & Mahasilana):** In addition to the standard 1/3rd land revenue, the state levied **Jaribana (सर्वेक्षण शुल्क / survey fee at 2.5%)** and **Mahasilana (संग्रह शुल्क / collection fee at 5%)** to remunerate field surveyors and amils.
+
+41. **Introduction of Pure Silver Rupiya:** Abolished debased billon currency and issued the pure silver **Rupiya** weighing **178 grains** (containing 173 grains of pure silver), which became the precursor of the modern Indian Rupee and remained standard under Mughals and British.
+
+42. **The Copper Dam:** Introduced the heavy copper coin termed **Dam** weighing **380 grains**; fixed the official monetary exchange ratio at **1 Silver Rupiya = 64 Copper Dams**.
+
+43. **Sarais and Dak Chauki Network:** Constructed **1,700 Sarais (inns)** along imperial highways at every 2 kos; each sarai had separate boarding and drinking facilities for Hindus and Muslims, a market, and two fresh post-horses for royal couriers (**Dak Chauki**).
+
+44. **Principle of Collective Police Responsibility:** Imposed absolute law and order by holding local village headmen (**Muqaddams**) criminally liable: *'If a robbery occurred on a highway, the Muqaddams of the adjoining villages had to apprehend the culprit or pay the compensation themselves.'*
+
+45. **Architecture of Sher Shah's Tomb (Sasaram):** Designed by master architect **Mir Muhammad Aliwal Khan**; a 150-foot majestic octagonal three-tiered red sandstone mausoleum set on a square plinth in the middle of a large artificial lake.
+
+46. **Tragic Death at Kalinjar (22 May 1545):** Besieging Raja Kirat Singh at **Kalinjar Fort (Banda, UP)**, an explosive grenade/rocket (**Uqqa**) ricocheted off the fort wall and detonated the surrounding powder magazine, fatally burning Sher Shah, who lived just long enough to hear the fort had fallen.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -184,7 +226,7 @@ hide:
    - **P**argana (Shiqdar + Amil + Fotadar + 2 Karkuns)
    - **G**ram (Muqaddam + Patwari)
 
-4. **Kalinjar Death Trap:**
+4. **Kalinjar Death Distinction:**
    - Died on **22 May 1545** at **Kalinjar Fort (Banda district, UP)**.
    - Cause: An explosive rocket/grenade (**Uqqa**) bounced off the fort wall and detonated the gunpowder depot.
 
@@ -211,7 +253,7 @@ hide:
 - **Statement 2 is correct:** Although Sher Shah's personal reign was exceptionally brief (1540–1545 CE, five years), his administrative innovations in land revenue, provincial organization, currency, and communication networks served as the direct administrative blueprint adopted and institutionalized by Akbar.
 - **Statement 3 is incorrect:** Sher Shah maintained a direct standing military force using branding of horses (*Dagh*) and descriptive rolls (*Chehra*), modeled on Alauddin Khalji. The elaborate **Mansabdari** system (with its *Zat* and *Sawar* ranks) was formulated decades later by Emperor **Akbar**, and it was strictly **non-hereditary**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Name Progression:* **Farid Khan** (childhood name) → **Sher Khan** (title in Bihar) → **Sher Shah** (imperial title from 1540 CE).</div>
   </div>
 </div>
@@ -234,7 +276,7 @@ hide:
 - **Statement 2 is correct (Course):** On 26 June 1539 CE, Sher Khan launched a surprise night attack on the Mughal camp at Chausa (near Buxar, Bihar). Humayun's army was shattered; Humayun plunged into the Ganga on horseback and was rescued from drowning by a humble water-carrier (*bhishti*) named Nizam using an inflated leather water-skin (*mashak*). (Humayun later rewarded Nizam with a half-day reign on the Mughal throne, during which Nizam issued leather coins).
 - **Statement 3 is incorrect (Result):** Humayun did *not* recover Delhi; on the contrary, Sher Khan assumed the title *Sher Shah*, advanced west, and fought the Battle of Kannauj/Bilgram in 1540 CE, where he decisively expelled Humayun from India.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Battle of Chausa Details:* Date: **26 June 1539 CE**; Site: Near Buxar on Ganga; Savior: **Nizam the Bhishti** (*mashak*); Result: Sher Khan took the title **Sher Shah**.</div>
   </div>
 </div>
@@ -257,7 +299,7 @@ hide:
 - **Pair 2 is correctly matched:** *Rai* was the schedule of crop rates per bigha based on land fertility classifications (good, middling, bad).
 - **Pair 3 is NOT correctly matched (Correct Answer):** *Desai* (or *Amil*) was a revenue officer/collector, not a "measuring rope tax". The surveyor's fee charged for measurement was called *Jaribana* (approx. 2.5%), and the tax collector's fee was *Muhasilana* (approx. 5%).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Revenue Officers vs Levies:* **Desai/Amil** = Revenue collector; **Jarib** = Measuring rope; **Jaribana** = Survey fee; **Muhasilana** = Collection fee.</div>
   </div>
 </div>
@@ -280,7 +322,7 @@ hide:
 - **Reason (R) is correct:** The defeat at Kannauj was absolute; Humayun lost Delhi and Agra, wandered through Rajasthan and Sindh, and lived in exile at the Safavid court of Shah Tahmasp in Persia for 15 years, finally recovering Delhi and Agra in 1555 CE after the Sur Empire fragmented.
 - **Why (R) does NOT explain (A):** Reason (R) describes the **aftermath and historical consequence** of the battle, not the **cause** of Sher Shah's victory. Sher Shah won due to superior military tactics, entrenchment, weather advantages, and divisions in the Mughal leadership—not because Humayun fled into exile afterward. Hence, both statements are true, but (R) is not the correct explanation of (A).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Cause vs Consequence:* In Assertion-Reason questions, subsequent effects or political aftermaths (e.g. going into exile) do not explain the preceding battle's victory.
 - *Bilgram = Kannauj:* Bilgram and Kannauj refer to the exact same battle on **17 May 1540 CE**, which founded the Second Afghan Empire.</div>
   </div>
@@ -306,7 +348,7 @@ hide:
 - **3. Death of Sher Shah at Kalinjar (May 1545 CE):** Sher Shah died from an accidental gunpowder explosion during the siege of Kalinjar fort in Bundelkhand.
 - **Chronological Sequence:** 2 (1532) → 4 (1539) → 1 (1540) → 3 (1545) = **2-4-1-3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Sher Shah Timeline Spine:* Daurah (1532) → Chausa (1539) → Kannauj (1540) → Kalinjar Siege/Death (1545).</div>
   </div>
 </div>
@@ -340,7 +382,7 @@ hide:
 - **C. Amil / Desai → 3. Land revenue collection:** Responsible for assessing and physically collecting the agrarian taxes from peasants.
 - **D. Patta → 4. State title deed to peasant:** Formal imperial document granted by the state to the cultivator specifying the area of his land and the exact revenue dues demanded.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Pargana Officials:* Each Pargana had a **Shiqdar** (executive/military), an **Amil** (revenue collector), a **Munsif/Amin** (measurement and civil justice), and two **Karkuns** (clerks writing in Persian and Hindi).</div>
   </div>
 </div>
@@ -363,7 +405,7 @@ hide:
 - **Statement 2 is correct:** He introduced the standard copper coin **Dam** weighing approx. **380 grains**, which circulated at the ratio of **40 Dams to one silver Rupiya**.
 - **Statement 3 is correct:** He minted the gold **Mohur** (approx. 169 grains); Emperor Akbar retained Sher Shah's tri-metallic system and continued the copper Dam as the standard medium of exchange.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Coin Weights:* Silver Rupiya = **178 grains**; Copper Dam = **380 grains**; Gold Mohur = **169 grains**.</div>
   </div>
 </div>
@@ -385,7 +427,7 @@ hide:
 - **Statement 1 is correct:** Sher Shah constructed the historic **Sadak-i-Azam** (known in British times as the **Grand Trunk Road** / GT Road), which spanned approximately 1,500 kos (around 2,500 km) from **Sonargaon** (near modern Dhaka, Bangladesh) via Patna, Varanasi, Allahabad, Agra, Delhi, and Lahore to **Peshawar** (modern Pakistan).
 - **Statement 2 is correct:** Along the highways, Sher Shah constructed approximately **1,700 Sarais** (inns/rest-houses) spaced approximately every **two kos** (about 4 miles / 6 km), providing separate lodgings and free meals for Hindu and Muslim travelers, horse posts for royal couriers (*dak chowki*), and wells with shaded trees.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Four Imperial Roads:* 1. Sonargaon to Peshawar (Sadak-i-Azam / GT Road); 2. Agra to Burhanpur; 3. Agra to Jodhpur and Chittor; 4. Lahore to Multan.</div>
   </div>
 </div>
@@ -407,7 +449,7 @@ hide:
 - **Assertion (A) is completely false:** *Jarib* was **not** a tax; it was the standard **measuring rope** used to survey land. The surveyor's fee was *Jaribana*, but Jarib itself was an instrument of measurement.
 - **Reason (R) is completely true:** For revenue assessment under Sher Shah's *Zabt* system, cultivable land was categorized into three classes: **good** (*uttam*), **middling** (*madhyam*), and **bad** (*kharab*). An average yield was computed, and the state demand (*Rai*) was generally fixed at **one-third (1/3rd)** of the average produce, payable in cash or kind.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Revenue Rate:* Sher Shah generally collected **one-third (33.3%)** of the average gross produce as land revenue.</div>
   </div>
 </div>
@@ -430,7 +472,7 @@ hide:
 - **Statement 2 is correct (Course):** In January 1544 at Giri-Sumel, despite Maldeo withdrawing due to forged letters planted by Sher Shah, Rathore commanders **Jayata** and **Kumpa** launched a ferocious assault that nearly wiped out the Sur army before falling heroically on the battlefield.
 - **Statement 3 is incorrect (Result):** Jayata and Kumpa were **Rathores of Marwar**, **never** Sisodias of Mewar.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Clan Confusion:* Jayata and Kumpa = **Rathores of Marwar** (Jodhpur), not Sisodias of Mewar (Udaipur/Chittor).</div>
   </div>
 </div>
@@ -454,7 +496,7 @@ hide:
 - **Pair 2 is correctly matched:** *Sher Mandal* is an octagonal two-storey sandstone pavilion inside Purana Qila, later used by Humayun as a library (from whose stairs he tragically fell to his death in 1556 CE).
 - **Pair 3 is correctly matched:** *Rohtas Fort* (near Jhelum in modern Pakistan, a UNESCO World Heritage Site) was constructed by Sher Shah to block the route of Humayun and contain the hostile Gakhar tribes.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Death Site vs Tomb:* Sher Shah **died at Kalinjar** (Bundelkhand, UP); Sher Shah is **buried at Sasaram** (Bihar).</div>
   </div>
 </div>
@@ -477,7 +519,7 @@ hide:
 - **Statement 2 is correct:** Following his death, his second son Jalal Khan ascended the throne with the title **Islam Shah Suri** (reigned 1545–1553/54 CE).
 - **Statement 3 is correct:** Islam Shah maintained military discipline, curtailed the autonomy of Afghan tribal chiefs, and codified comprehensive civil and military regulations into a written legal code.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Succession Chain:* Sher Shah (1540–1545) → **Islam Shah** (1545–1553) → Muhammad Adil Shah / Sikandar Sur (internal collapse leading to Humayun's return in 1555).</div>
   </div>
 </div>
@@ -511,7 +553,7 @@ hide:
 - **C. Bega Begum / Akbar → 3. Humayun’s Tomb, Delhi (1565–1572 CE):** The first monumental double-domed garden tomb of Mughal India.
 - **D. Prince Azam Shah → 4. Bibi ka Maqbara, Aurangabad (1678 CE):** Built for Dilras Banu Begum (Rabia Daurani).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Matching Code:* A-1, B-2, C-3, D-4 (**Option A**).</div>
   </div>
 </div>
@@ -534,7 +576,7 @@ hide:
 - **Reason (R) is correct:** Sher Shah's systems—land measurement (*Zabt*), standardized weights, pure silver Rupiya and copper Dam, and highways connecting eastern and western frontiers—were directly inherited, refined, and institutionalized by Emperor Akbar (aided by Raja Todar Mal, who began his administrative career under Sher Shah).
 - **Why (R) explains (A):** The enduring institutional legacy of Sher Shah's reforms and their adoption by the Mughal Empire as their administrative bedrock is the exact historical justification for his high acclaim.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Todar Mal Connection:* Raja Todar Mal served Sher Shah Suri before becoming Akbar's famous finance minister, providing direct institutional continuity.</div>
   </div>
 </div>
@@ -557,7 +599,7 @@ hide:
 - **Statement 2 is correct:** He was conferred the title **Sher Khan** by Sultan Muhammad Shah (Bahar Khan Lohani), the independent Afghan governor of Bihar, after Farid killed a tiger with a single blow of his sword.
 - **Statement 3 is correct:** After crushing Humayun at Chausa (1539 CE) and Kannauj (1540 CE), he held a grand coronation and adopted the imperial title **Farid-ud-din Sher Shah Sultan-i-Adil**, striking coins and reading the *Khutba* in his name.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Farid's Title Stages:* Farid Khan (Childhood/Sasaram) → Sher Khan (Bihar Lohani court) → Sher Shah (Imperial Padshah from 1539/1540 CE).</div>
   </div>
 </div>

@@ -14,40 +14,63 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. A Biosphere Reserve is a **UNESCO MAB (1971)** landscape with **core → buffer → transition**. It is **not** a Wildlife Protection (वन्यजीव सुरक्षा) Act category.
+
 2. India has **18** notified national Biosphere Reserves. About **13** sit on the UNESCO World Network.
+
 3. India’s **first** Biosphere Reserve is **Nilgiri (नीलगिरि) (1986)**. The **largest** is **Great Rann of Kutch (Gujarat)**. The **smallest** is **Nokrek (Meghalaya (मेघालय))**.
+
 4. **Nokrek** is in **Meghalaya** (मेघालय). Pairing Nokrek with **Manipur** is always wrong.
+
 5. **Manas (Assam)** remains a national Biosphere Reserve but was **removed from the UNESCO World Network in 2011**.
+
 6. **Uttar Pradesh has zero Biosphere Reserves.** Nanda Devi (नंदा देवी) BR is in **Uttarakhand** (उत्तराखंड), not UP.
+
 7. Dudhwa (दुधवा) is a National Park. Valmiki (वाल्मीकि) is a Bihar National Park. Neither is a UP Biosphere Reserve.
+
 8. Match fact: **Simlipal–Odisha**, **Nokrek–Meghalaya**, **Agasthyamalai–Kerala**, **Manas–Assam**.
-9. Match fact: **Simlipal–Odisha**, **Pachmarhi–Madhya Pradesh**, **Nanda Devi–Uttarakhand**, **Nokrek–Meghalaya**.
-10. **Panna (Madhya Pradesh, 2011)** is India’s newest notified Biosphere Reserve.
-11. Madhya Pradesh has **three** Biosphere Reserves: Pachmarhi, Achanakmar–Amarkantak (with Chhattisgarh), and Panna.
-12. Multi-state classics: **Nilgiri** (नीलगिरि) (Tamil Nadu (नाडु)–Karnataka–Kerala), **Agasthyamalai** (Kerala–Tamil Nadu), **Achanakmar–Amarkantak** (MP–Chhattisgarh).
-13. Core allows **no exploitation**. Buffer allows limited research and education use. Transition supports livelihoods.
-14. A National Park is the strictest Wildlife Protection Act site. A Biosphere Reserve adds sustainable use and research under MAB.
-15. World Network membership is a UNESCO subset of national Biosphere Reserves. National listing alone is not enough for WNBR.
-16. Bihar and Rajasthan also have **zero** Biosphere Reserves. Valmiki remains an NP, not a BR.
-17. Gulf of Mannar is a **marine** Biosphere Reserve in Tamil Nadu. Sundarbans (सुंदरबन) BR is in West Bengal.
-18. Cold Desert BR is in **Himachal (हिमाचल) Pradesh**. Khangchendzonga BR is in **Sikkim**.
-19. Seshachalam Hills BR is in **Andhra Pradesh**. Great Nicobar (निकोबार) BR is in the Andaman (अंडमान) and Nicobar Islands.
-20. Periodic UNESCO review can delist a site from the World Network — India’s example is **Manas 2011**.
-21. Yellowstone, Serengeti–Ngorongoro, Galápagos, Lake Baikal, Doñana, and Mount Kenya are classic world Biosphere icons.
-22. Do not place Nanda Devi in Uttar Pradesh on a match list. After bifurcation it is an **Uttarakhand** site.
-23. Agasthyamalai paired only with Kerala is accepted as correct in recent papers even though the landscape also spans Tamil Nadu.
-24. Biosphere Reserves can overlap National Parks and World Heritage (विश्व धरोहर) tags, but the MAB label is still a separate tool.
-25. Among common options, **biosphere reserves** are the best strategy for conserving biodiversity **together with traditional human life / cultural diversity**. **Gulf of Mannar** is often cited as India’s richest marine biodiversity BR mosaic.
-26. **Three zones:** **Core** (no exploitative use / genetic diversity (आनुवंशिक विविधता)) → **Buffer** (research, education, regulated eco-tourism and grazing) → **Transition** (settlements, crop cultivation, livelihoods).
-27. **Triple mandate:** conservation + sustainable development + logistic support (research/monitoring/education).
-28. **Agasthyamalai** includes Neyyar, Peppara, Shendurney WLS and **Kalakad–Mundanthurai Tiger Reserve**.
-29. **Gulf of Mannar** is often the largest **UNESCO-certified** Indian BR by area; **Great Rann of Kutch** is the largest **national** BR.
-30. **Bundala** Biosphere Reserve is in **Sri Lanka**, not India.
-31. **Largest BR:Great Rann of Kutch**, Gujarat. **Smallest:Nokrek**, Meghalaya.
-32. **Newest notified:Panna**, Madhya Pradesh (2011).
-33. **Manas (Assam)** remains a **national BR** but was **removed from UNESCO WNBR in 2011**.
-34. **Madhya Pradesh** has three BRs: Pachmarhi, Achanakmar–Amarkantak (with Chhattisgarh), Panna.
-35. **Uttar Pradesh has no notified Biosphere Reserve.**
+
+9. **Panna (Madhya Pradesh, 2011)** is India’s newest notified Biosphere Reserve.
+
+10. Madhya Pradesh has **three** Biosphere Reserves: Pachmarhi, Achanakmar–Amarkantak (with Chhattisgarh), and Panna.
+
+11. Multi-state classics: **Nilgiri** (नीलगिरि) (Tamil Nadu (नाडु)–Karnataka–Kerala), **Agasthyamalai** (Kerala–Tamil Nadu), **Achanakmar–Amarkantak** (MP–Chhattisgarh).
+
+12. Core allows **no exploitation**. Buffer allows limited research and education use. Transition supports livelihoods.
+
+13. A National Park is the strictest Wildlife Protection Act site. A Biosphere Reserve adds sustainable use and research under MAB.
+
+14. Bihar and Rajasthan also have **zero** Biosphere Reserves. Valmiki remains an NP, not a BR.
+
+15. Gulf of Mannar is a **marine** Biosphere Reserve in Tamil Nadu. Sundarbans (सुंदरबन) BR is in West Bengal.
+
+16. Cold Desert BR is in **Himachal (हिमाचल) Pradesh**. Khangchendzonga BR is in **Sikkim**.
+
+17. Seshachalam Hills BR is in **Andhra Pradesh**. Great Nicobar (निकोबार) BR is in the Andaman (अंडमान) and Nicobar Islands.
+
+18. Periodic UNESCO review can delist a site from the World Network — India’s example is **Manas 2011**.
+
+19. Yellowstone, Serengeti–Ngorongoro, Galápagos, Lake Baikal, Doñana, and Mount Kenya are classic world Biosphere icons.
+
+20. Do not place Nanda Devi in Uttar Pradesh on a match list. After bifurcation it is an **Uttarakhand** site.
+
+21. Agasthyamalai paired only with Kerala is accepted as correct in recent papers even though the landscape also spans Tamil Nadu.
+
+22. Biosphere Reserves can overlap National Parks and World Heritage (विश्व धरोहर) tags, but the MAB label is still a separate tool.
+
+23. Among common options, **biosphere reserves** are the best strategy for conserving biodiversity **together with traditional human life / cultural diversity**. **Gulf of Mannar** is often cited as India’s richest marine biodiversity BR mosaic.
+
+24. **Three zones:** **Core** (no exploitative use / genetic diversity (आनुवंशिक विविधता)) → **Buffer** (research, education, regulated eco-tourism and grazing) → **Transition** (settlements, crop cultivation, livelihoods).
+
+25. **Triple mandate:** conservation + sustainable development + logistic support (research/monitoring/education).
+
+26. **Agasthyamalai** includes Neyyar, Peppara, Shendurney WLS and **Kalakad–Mundanthurai Tiger Reserve**.
+
+27. **Gulf of Mannar** is often the largest **UNESCO-certified** Indian BR by area; **Great Rann of Kutch** is the largest **national** BR.
+
+28. **Bundala** Biosphere Reserve is in **Sri Lanka**, not India.
+
+29. **Uttar Pradesh has no notified Biosphere Reserve.**
+
 
 ## 📊 Quick Reference Grid
 

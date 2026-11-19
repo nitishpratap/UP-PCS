@@ -19,59 +19,104 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: All-India Crop Production Rankings: Foodgrains, Cereals, Millets & Pulses
+
 1. Wheat producers: **Uttar Pradesh (#1)** > Madhya Pradesh > Punjab. Highest yield (kg/ha): **Punjab / Haryana**. UP grows over **32%** of India’s wheat.
-2. Rice producers: **West Bengal (#1)** > Uttar Pradesh > Punjab. Highest yield: **Punjab**. Rice is India’s principal kharif cereal by area.
-3. Total foodgrains: **Uttar Pradesh (#1)** > Madhya Pradesh > Punjab. UP is about **19%** of national foodgrain output.
-4. Sugarcane: **Uttar Pradesh (#1)** > Maharashtra > Karnataka. UP leads area, cane and mills; Maharashtra often competes in processed white sugar.
-5. Cotton (“White Gold”): **Gujarat (#1)** > Maharashtra > Telangana. Grown mainly on Deccan **regur** (black lava soil).
-6. Jute & mesta (“Golden Fibre”): **West Bengal (#1)** > Bihar > Assam. West Bengal holds more than **75%** of jute (Hooghly basin).
-7. Tea: **Assam (#1)** > West Bengal > Tamil Nadu. Assam alone is over **52%** of India’s tea. Nilgiri leads South India.
-8. Coffee: **Karnataka (#1)** > Kerala > Tamil Nadu. Karnataka is over **70%** (Kodagu, Chikmagalur, Hassan). Historic birthplace: **Baba Budan Giri**.
-9. Natural rubber: **Kerala (#1)** > Tripura > Karnataka. Kerala is over **72%** (Kottayam rubber capital tag).
-10. Total pulses: **Madhya Pradesh (#1)** > Maharashtra > Rajasthan. Gram leader **MP**; tur/arhar leader **Maharashtra**.
-11. Total oilseeds: **Rajasthan (#1)** > Madhya Pradesh > Gujarat. Mustard **Rajasthan**; groundnut **Gujarat**; soybean **MP/Maharashtra**.
-12. Spices (aggregate): **Madhya Pradesh (#1)** > Rajasthan > Gujarat. Black pepper: Kerala/Karnataka; cardamom: Kerala (Idukki).
-13. Total fruits: **Andhra Pradesh (#1)**. Total vegetables: **Uttar Pradesh (#1)**. Mango, guava, potato: **UP (#1)**. Banana: **Andhra Pradesh (#1)**.
-14. Milk: **India #1 globally**; within India **Uttar Pradesh (#1)** > Rajasthan > Madhya Pradesh. Total livestock population leader: **Uttar Pradesh**.
-15. Meat: **Uttar Pradesh (#1)**. Eggs: **Andhra Pradesh (#1)** (“Egg Bowl of Asia”) > Tamil Nadu.
-16. Inland fish: **Andhra Pradesh (#1)**. Marine fish: **Gujarat (#1)**. Total fish: **Andhra Pradesh (#1)**.
-17. Coal reserves: **Jharkhand (#1)** > Odisha > Chhattisgarh. Coal production: **Chhattisgarh (#1)** > Odisha > Madhya Pradesh > Jharkhand.
-18. Iron ore reserves and production leader: **Odisha** (production often **>52%**). Hematite belts in Odisha/Jharkhand/CG; magnetite in Karnataka (Kudremukh).
-19. Bauxite reserves and production leader: **Odisha** (Panchpatmali / Koraput–Kalahandi) — often **>50%** reserves and **>65%** output.
-20. Copper reserves: **Rajasthan (Khetri) #1**. Copper production: **Madhya Pradesh (Malanjkhand, Balaghat) #1**.
-21. Manganese reserves: **Odisha #1**. Manganese production: **Madhya Pradesh (Balaghat) #1**.
-22. Chromite: **Odisha** holds **>90%** reserves and nearly **100%** production (Sukinda, Jajpur).
-23. Lead and zinc: **Rajasthan** holds the overwhelming reserve and essentially **100%** production (Zawar, Rampura-Agucha).
-24. Gold: inferred resources leader often **Bihar (Jamui)**; operating mine production **Karnataka (~99%+)** (Hutti; historic Kolar).
-25. Diamond: reserves and active production **Madhya Pradesh (Panna / Majhgawan)**.
-26. Mica production leader: **Andhra Pradesh (Nellore belt)**. Historic mica capital tag: **Koderma (Jharkhand)**.
-27. Onshore crude oil: **Rajasthan (Barmer–Mangala) #1** > Gujarat > Assam (**Digboi** = Asia’s oldest operating oilfield). Offshore flagship: **Mumbai High**.
-28. Uranium: largest reserve tag **Andhra Pradesh (Tummalapalle)**; oldest operating mine **Jharkhand (Jaduguda)**. Thorium: Kerala–Tamil Nadu monazite beach sands.
-29. Global agri leaders: wheat & rice **China > India**; sugarcane **Brazil > India**; cotton **China > India**; tea **China > India**; coffee **Brazil > Vietnam**; milk **India #1**.
-30. Global mineral leaders: coal **China**; iron ore **Australia**; crude oil **USA**; copper **Chile**; bauxite **Australia**; gold **China**; uranium **Kazakhstan**.
-31. Horticulture reminder: potato/mango/guava → **UP**; banana/eggs/inland fish → **Andhra Pradesh**; marine fish → **Gujarat**.
-32. Reserves vs production traps to keep live: coal (Jharkhand vs Chhattisgarh) and copper (Rajasthan vs Madhya Pradesh).
-33. White Gold = cotton; Golden Fibre = jute — fibre nicknames are swapped in options constantly.
-34. Wheat production crown (**UP**) ≠ wheat productivity crown (**Punjab/Haryana**).
-35. Rice production crown (**West Bengal**) ≠ rice productivity crown (**Punjab**).
-36. Sugarcane cane/mills leadership (**UP**) can diverge from processed sugar leadership contests with **Maharashtra**.
-37. Odisha’s mineral sweep in teaching: iron ore, bauxite and chromite leadership often sit together — still keep copper/manganese production with MP where keyed.
-38. Rajasthan’s sweep: oilseeds/mustard, lead-zinc, and onshore crude — do not park chromite here.
-39. Karnataka coffee + gold production pairing is common; Bihar gold is the inferred-resource trap against Hutti output.
-40. Assam tea vs Karnataka coffee is the plantation-state swap pair.
-41. Gujarat leads cotton and marine fish; Andhra Pradesh leads eggs, inland fish and banana — west vs south coastal specialisation.
-42. MP leads pulses and often soybean; Rajasthan leads mustard/oilseeds — Central India vs dry-west oilseed logic.
-43. India’s global milk #1 does not automatically make it #1 in every livestock product; eggs still key to Andhra Pradesh domestically.
-44. Digboi (Assam) is heritage oil; Barmer–Mangala is the modern onshore volume leader tag.
-45. Thorium placer sands (Kerala–TN) are distinct from uranium mine/reserve tags (Jaduguda / Tummalapalle).
 
+2. Wheat production crown (**UP**) ≠ wheat productivity crown (**Punjab/Haryana**).
 
----
-46. **Crude Petroleum Production Rank**: **Rajasthan (Barmer / Mangala field)** is the leading onshore crude petroleum producer (~20–22%), followed by **Gujarat** and **Assam**; **Offshore fields (Mumbai High / Arabian Sea)** contribute ~50% of India's total domestic crude oil.
-47. **Natural Gas Production Rank**: **Assam** is the leading onshore producer of natural gas; **Eastern Offshore (KG-D6 basin / Bay of Bengal)** and **Western Offshore (Mumbai High / Bassein)** dominate offshore natural gas output.
-48. **Gold Production & Reserve**: **Karnataka** accounts for >99% of India's primary gold production (Hutti Gold Mines, Raichur district); **Bihar** holds the largest estimated in-situ gold ore resources (~44% in Jamui district), though non-operational.
-49. **Silver Production & Monopoly**: **Rajasthan** produces almost **100% of India's silver**, recovered as a by-product of lead-zinc smelting from the Zawar and Rampura-Agucha mines (operated by Hindustan Zinc Limited).
-50. **Diamond Monopoly**: **Madhya Pradesh** is the **sole producer of diamond** in India; primary diamond pipe mines located at **Majhgawan / Panna** (operated by NMDC in Vindhyan conglomerates).
+3. Rice producers: **West Bengal (#1)** > Uttar Pradesh > Punjab. Highest yield: **Punjab**. Rice is India’s principal kharif cereal by area.
+
+4. Rice production crown (**West Bengal**) ≠ rice productivity crown (**Punjab**).
+
+5. Total pulses: **Madhya Pradesh (#1)** > Maharashtra > Rajasthan. Gram leader **MP**; tur/arhar leader **Maharashtra**.
+
+6. MP leads pulses and often soybean; Rajasthan leads mustard/oilseeds — Central India vs dry-west oilseed logic.
+
+7. Global agri leaders: wheat & rice **China > India**; sugarcane **Brazil > India**; cotton **China > India**; tea **China > India**; coffee **Brazil > Vietnam**; milk **India #1**.
+
+### Part B: Commercial Cash Crops, Oilseeds, Plantation Crops, Horticulture & Livestock Ranks
+
+8. Sugarcane: **Uttar Pradesh (#1)** > Maharashtra > Karnataka. UP leads area, cane and mills; Maharashtra often competes in processed white sugar.
+
+9. Cotton (“White Gold”): **Gujarat (#1)** > Maharashtra > Telangana. Grown mainly on Deccan **regur** (black lava soil).
+
+10. White Gold = cotton; Golden Fibre = jute — fibre nicknames are swapped in options constantly.
+
+11. Jute & mesta (“Golden Fibre”): **West Bengal (#1)** > Bihar > Assam. West Bengal holds more than **75%** of jute (Hooghly basin).
+
+12. Total oilseeds: **Rajasthan (#1)** > Madhya Pradesh > Gujarat. Mustard **Rajasthan**; groundnut **Gujarat**; soybean **MP/Maharashtra**.
+
+13. Tea: **Assam (#1)** > West Bengal > Tamil Nadu. Assam alone is over **52%** of India’s tea. Nilgiri leads South India.
+
+14. Coffee: **Karnataka (#1)** > Kerala > Tamil Nadu. Karnataka is over **70%** (Kodagu, Chikmagalur, Hassan). Historic birthplace: **Baba Budan Giri**.
+
+15. Assam tea vs Karnataka coffee is the plantation-state swap pair.
+
+16. Natural rubber: **Kerala (#1)** > Tripura > Karnataka. Kerala is over **72%** (Kottayam rubber capital tag).
+
+17. Spices (aggregate): **Madhya Pradesh (#1)** > Rajasthan > Gujarat. Black pepper: Kerala/Karnataka; cardamom: Kerala (Idukki).
+
+### Part B: Commercial Crops, Oilseeds, Cash Crops & Horticulture Production Leaders
+
+18. Total fruits: **Andhra Pradesh (#1)**. Total vegetables: **Uttar Pradesh (#1)**. Mango, guava, potato: **UP (#1)**. Banana: **Andhra Pradesh (#1)**.
+
+19. Milk: **India #1 globally**; within India **Uttar Pradesh (#1)** > Rajasthan > Madhya Pradesh. Total livestock population leader: **Uttar Pradesh**.
+
+20. Meat: **Uttar Pradesh (#1)**. Eggs: **Andhra Pradesh (#1)** (“Egg Bowl of Asia”) > Tamil Nadu.
+
+21. Inland fish: **Andhra Pradesh (#1)**. Marine fish: **Gujarat (#1)**. Total fish: **Andhra Pradesh (#1)**.
+
+22. India’s global milk #1 does not automatically make it #1 in every livestock product; eggs still key to Andhra Pradesh domestically.
+
+### Part C: Metallic Mineral Production & Geological Reserve Rankings (Iron, Bauxite, Copper, Manganese, Zinc, Gold)
+
+23. Iron ore reserves and production leader: **Odisha** (production often **>52%**). Hematite belts in Odisha/Jharkhand/CG; magnetite in Karnataka (Kudremukh).
+
+24. Odisha's Mineral Leadership: Odisha is India's leading producer of **Iron Ore** (>50%, Badampahar, Gorumahisani), **Bauxite** (>60%, Panchpatmali, Koraput), and **Chromite** (>95%, Sukinda Valley); Madhya Pradesh leads in copper (Malanjkhand) and manganese (Balaghat) production.
+
+25. Copper reserves: **Rajasthan (Khetri) #1**. Copper production: **Madhya Pradesh (Malanjkhand, Balaghat) #1**.
+
+26. Manganese reserves: **Odisha #1**. Manganese production: **Madhya Pradesh (Balaghat) #1**.
+
+27. Lead and zinc: **Rajasthan** holds the overwhelming reserve and essentially **100%** production (Zawar, Rampura-Agucha).
+
+28. Rajasthan's Resource Leadership: Rajasthan is India's sole producer of lead-zinc ores (Zawar, Rajpura-Dariba), leading producer of gypsum and rock phosphate, top producer of mustard/oilseeds, and leading onshore crude oil producer (Mangala, Barmer).
+
+### Part D: Non-Metallic Minerals, Fossil Fuels & State Monopolies (Coal, Lignite, Petroleum, Diamond)
+
+29. **Silver Production & Monopoly**: **Rajasthan** produces almost **100% of India's silver**, recovered as a by-product of lead-zinc smelting from the Zawar and Rampura-Agucha mines (operated by Hindustan Zinc Limited).
+
+30. Gold: inferred resources leader often **Bihar (Jamui)**; operating mine production **Karnataka (~99%+)** (Hutti; historic Kolar).
+
+31. **Gold Production vs Inferred Resources**: **Karnataka** is India's leading producer of primary gold (Hutti Gold Mines, Raichur); Bihar possesses large inferred geological gold ore resources (Jamui district), but has no commercial primary gold production.
+
+32. **Gold Production & Reserve**: **Karnataka** accounts for >99% of India's primary gold production (Hutti Gold Mines, Raichur district); **Bihar** holds the largest estimated in-situ gold ore resources (~44% in Jamui district), though non-operational.
+
+33. Global mineral leaders: coal **China**; iron ore **Australia**; crude oil **USA**; copper **Chile**; bauxite **Australia**; gold **China**; uranium **Kazakhstan**.
+
+### Part D: Non-Metallic Minerals, Fossil Fuels & State Monopolies (Coal, Petroleum, Gas, Diamond, Uranium)
+
+34. Coal reserves: **Jharkhand (#1)** > Odisha > Chhattisgarh. Coal production: **Chhattisgarh (#1)** > Odisha > Madhya Pradesh > Jharkhand.
+
+35. Onshore crude oil: **Rajasthan (Barmer–Mangala) #1** > Gujarat > Assam (**Digboi** = Asia’s oldest operating oilfield). Offshore flagship: **Mumbai High**.
+
+36. Digboi (Assam) is heritage oil; Barmer–Mangala is the modern onshore volume leader tag.
+
+37. **Crude Petroleum Production Rank**: **Rajasthan (Barmer / Mangala field)** is the leading onshore crude petroleum producer (~20–22%), followed by **Gujarat** and **Assam**; **Offshore fields (Mumbai High / Arabian Sea)** contribute ~50% of India's total domestic crude oil.
+
+38. **Natural Gas Production Rank**: **Assam** is the leading onshore producer of natural gas; **Eastern Offshore (KG-D6 basin / Bay of Bengal)** and **Western Offshore (Mumbai High / Bassein)** dominate offshore natural gas output.
+
+39. Diamond: reserves and active production **Madhya Pradesh (Panna / Majhgawan)**.
+
+### Part C: Major Mineral Production & Reserve Rankings: Metallic Minerals (Iron, Bauxite, Manganese)
+
+40. **Diamond Monopoly**: **Madhya Pradesh** is the **sole producer of diamond** in India; primary diamond pipe mines located at **Majhgawan / Panna** (operated by NMDC in Vindhyan conglomerates).
+
+41. Mica production leader: **Andhra Pradesh (Nellore belt)**. Historic mica capital tag: **Koderma (Jharkhand)**.
+
+42. Uranium: largest reserve tag **Andhra Pradesh (Tummalapalle)**; oldest operating mine **Jharkhand (Jaduguda)**. Thorium: Kerala–Tamil Nadu monazite beach sands.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -137,7 +182,7 @@ hide:
 
 ### 2. All-India Mineral Production & Reserve Ranks Master Table
 
-| Mineral | Leading Producing State (Production #1) | Leading Reserve State (Reserves #1) | Famous Mining Centers | High-Yield Prelims Exam Trap |
+| Mineral | Leading Producing State (Production #1) | Leading Reserve State (Reserves #1) | Famous Mining Centers | High-Yield Prelims Distinction |
 |---|---|---|---|---|
 | **Iron Ore (लौह अयस्क)** | **Odisha (>50%)** | **Hematite: Odisha**<br>**Magnetite: Karnataka** | Bailadila (CG), Mayurbhanj (OD), Noamundi (JH), Sandur/Kudremukh (KT) | Odisha leads hematite extraction; Karnataka holds 70% of magnetite reserves |
 | **Bauxite (बॉक्साइट)** | **Odisha (>65%)** | **Odisha (>50%)** | Panchpatmali, Koraput, Rayagada (OD); Lohardaga (JH) | Odisha sweeps both production and reserves; laterite weathering product |
@@ -438,7 +483,7 @@ hide:
     <span class="pyq-num">Q15</span>
     <span class="pyq-badge">UP RO/ARO 2014</span>
   </div>
-  <div class="pyq-stem">Onshore crude oil leader in the usual recent teaching set is:</div>
+  <div class="pyq-stem">Which Indian state is the leading producer of onshore crude petroleum in India?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Assam</div><div class="pyq-opt"><span class="opt-letter">B</span> Gujarat</div><div class="pyq-opt"><span class="opt-letter">C</span> Rajasthan (Barmer–Mangala)</div><div class="pyq-opt"><span class="opt-letter">D</span> Mumbai High as an onshore field</div>
   </div>
@@ -497,7 +542,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Odisha / Sukinda ≈ all-India chromite.
 
-**Logic:** Do not park chromite with Rajasthan’s Pb–Zn sweep.</div>
+**Core Memory Fact:** Rajasthan dominates lead-zinc, gypsum, and onshore crude oil; **Odisha** accounts for over 95% of India's chromite output.</div>
   </div>
 </div>
 

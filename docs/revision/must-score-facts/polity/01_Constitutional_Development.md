@@ -23,75 +23,204 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. The **Regulating Act of 1773** marked the first step towards British parliamentary control over the East India Company; it designated the Governor of Bengal as the **Governor-General of Bengal** (**Warren Hastings** was the first) assisted by a Council of four members.
+
+
 2. The Regulating Act, 1773 provided for the establishment of a **Supreme Court at Fort William, Calcutta (1774)**, consisting of a Chief Justice (**Sir Elijah Impey**) and three other judges.
+
+
 3. The **Act of Settlement, 1781** (Declaratory Act) exempted the actions of the Governor-General in Council and Company public servants done in their official capacity from the jurisdiction of the Supreme Court at Calcutta.
+
+
 4. **Pitt’s India Act of 1784** established a system of **Double Government**: the **Court of Directors** managed commercial operations, while a new 6-member **Board of Control** managed political, military, and revenue affairs in India.
+
+
 5. Under the **Act of 1786**, **Lord Cornwallis** was granted the power to override his Council in extraordinary circumstances concerning peace or safety, and was simultaneously appointed both Governor-General and Commander-in-Chief.
+
+
 6. The **Charter Act of 1793** extended the East India Company’s commercial trade monopoly for another **20 years** and mandated that salaries of Board of Control members be paid out of Indian revenues ('Home Charges').
+
+
 7. The **Charter Act of 1813** abolished the commercial monopoly of the Company in India, opening Indian trade to all British merchants, with two exceptions: trade in **tea** and trade with **China** remained Company monopolies; it also set aside **₹1 lakh annually** for the promotion of education in India.
+
+
 8. The **Charter Act of 1833** made the Governor-General of Bengal the **Governor-General of India** (**Lord William Bentinck** became the first Governor-General of India), centralising all civil and military authority.
+
+
 9. The Charter Act of 1833 completely ended the commercial activities of the East India Company, converting it into a purely administrative body; it also added a **fourth member (Law Member — Lord Macaulay)** to the Governor-General’s Council.
+
+
 10. Under the **Charter Act of 1853**, the legislative and executive functions of the Governor-General’s Council were separated for the first time, establishing a 6-member **Indian (Central) Legislative Council**; it also introduced an **open competitive examination for the Indian Civil Services (ICS)** (Macaulay Committee on Civil Services appointed in 1854).
+
+
 11. The **Government of India Act, 1858** (Act for the Better Government of India) ended East India Company rule following the 1857 revolt, transferring sovereignty directly to the British Crown; it abolished the Board of Control and Court of Directors.
+
+
 12. The 1858 Act created the office of the **Secretary of State for India** (a member of the British Cabinet assisted by a 15-member Council of India) and redesignated the Governor-General as the **Viceroy of India** (**Lord Canning** became the first Viceroy).
+
+
 13. The **Indian Councils Act of 1861** initiated representative institutions by associating Indians with legislation (Lord Canning nominated the Raja of Benaras, Maharaja of Patiala, and Sir Dinkar Rao to his Council in 1862) and restored legislative decentralisation to Bombay and Madras Presidencies.
+
+
 14. The 1861 Act gave statutory recognition to the **Portfolio System** introduced by Lord Canning in 1859, and empowered the Viceroy to issue **Ordinances** with a validity of 6 months during emergencies without his Council’s concurrence.
+
+
 15. The **Indian Councils Act of 1892** increased the non-official membership in central and provincial councils, introduced the principle of **indirect election** through nominations on recommendations of local bodies, and allowed members to **discuss the budget** (without voting or asking supplementary questions).
+
+
 16. The **Indian Councils Act of 1909 (Morley-Minto Reforms)** introduced **separate electorates for Muslims**, legally institutionalising communalism (Lord Minto is known as the 'Father of Communal Electorate'); it also permitted members to move resolutions and ask **supplementary questions** on the budget.
+
+
 17. Under the 1909 Act, **Satyendra Prasad Sinha** became the first Indian appointed to the Viceroy’s Executive Council as the Law Member.
+
+
 18. The **Government of India Act, 1919 (Montagu-Chelmsford Reforms)** introduced **Dyarchy (द्वैध शासन)** in provincial governments, dividing provincial subjects into **Transferred Subjects** (administered by Governor with ministers responsible to legislative council) and **Reserved Subjects** (administered by Governor and his executive council without legislative accountability).
+
+
 19. The 1919 Act introduced for the first time **Bicameralism** at the Centre (Council of State and Legislative Assembly), direct elections, and extended separate electorates to **Sikhs, Indian Christians, Anglo-Indians, and Europeans**.
+
+
 20. The 1919 Act provided for the establishment of a **Public Service Commission** (the **Central Public Service Commission** was set up in **1926** on the recommendation of the Lee Commission of 1923–24) and created the **Chamber of Princes (Narendra Mandal)** in 1921.
+
+
 21. The **Simon Commission** was appointed in **November 1927** under Sir John Simon with **7 all-British members** (no Indian representation); its 1930 report recommended the abolition of dyarchy and establishment of provincial autonomy.
+
+
 22. The **Nehru Report (August 1928)**, drafted by a committee chaired by Motilal Nehru, was the first major Indian attempt to draft a complete constitutional framework; it demanded **Dominion Status**, Fundamental Rights, adult franchise, and rejected separate electorates in favor of joint electorates with reservation.
+
+
 23. The **Communal Award** announced by British Prime Minister Ramsay MacDonald on **16 August 1932** extended separate electorates to the **Depressed Classes**; Mahatma Gandhi protested via a fast unto death in Yerwada Jail, culminating in the **Poona Pact (24 September 1932)** between Dr. B.R. Ambedkar and Congress leaders, which retained joint electorates but increased reserved seats for Depressed Classes.
+
+
 24. The **Government of India Act, 1935** was the most voluminous pre-independence constitutional document; it proposed an **All-India Federation** (consisting of British Indian provinces and princely states) which **never came into effect** because princely states refused to join.
+
+
 25. The 1935 Act abolished provincial dyarchy and introduced **Provincial Autonomy**; it introduced dyarchy at the Centre (which never took operational effect) and introduced **bicameralism in 6 out of 11 provinces** (Bengal, Bombay, Madras, Bihar, Assam, and United Provinces).
+
+
 26. The 1935 Act divided legislative powers into three lists: **Federal List (59 items)**, **Provincial List (54 items)**, and **Concurrent List (36 items)**; **Residuary Powers** were vested exclusively in the **Governor-General (Viceroy)**.
+
+
 27. The 1935 Act established the **Federal Court of India** (inaugurated on **1 October 1937** with Sir Maurice Gwyer as first CJI) and provided for the establishment of the **Reserve Bank of India** (RBI Act passed in 1934, RBI began operations on 1 April 1935).
+
+
 28. The **August Offer of 8 August 1940** (by Viceroy Lord Linlithgow) proposed dominion status after the war and acknowledged for the first time that framing a new constitution would be 'primarily the responsibility of Indians themselves'.
+
+
 29. The **Cripps Mission (March 1942)** under Sir Stafford Cripps proposed an elected Constituent Assembly after World War II to frame an Indian Dominion constitution; it was rejected by Congress (Gandhi called it a 'post-dated cheque on a crashing bank') and by the Muslim League (which demanded a separate Pakistan).
+
+
 30. The **Wavell Plan** was presented at the **Shimla Conference (June–July 1945)** proposing an Executive Council with equal Hindu and Muslim representation (except Viceroy and Commander-in-Chief); it broke down due to the Muslim League’s insistence on nominating all Muslim members.
+
+
 31. The **Cabinet Mission** arrived in India in **March 1946** consisting of three British Cabinet ministers: **Lord Pethick-Lawrence** (Secretary of State), **Sir Stafford Cripps**, and **A.V. Alexander**; it rejected the demand for a sovereign Pakistan and proposed a 3-tier Union and the framework for electing the Constituent Assembly.
+
+
 32. The **Constituent Assembly** was constituted in **November 1946** under the Cabinet Mission Plan with an initial strength of **389 members** (292 from British provinces, 93 from Princely States, and 4 from Chief Commissioners’ Provinces: Delhi, Ajmer-Merwara, Coorg, British Baluchistan); after partition, membership was reduced to **299** (229 provinces + 70 princely states).
-33. Members of the Constituent Assembly were **indirectly elected** by the provincial legislative assemblies using Proportional Representation by Single Transferable Vote (**PR-STV**); princely state representatives were nominated by their rulers; the Assembly comprised roughly **15 women members**; **Mahatma Gandhi and M.A. Jinnah were NOT members**.
+
+
+33. **Composition & Election of the Constituent Assembly**:
+    - **Election Mode:** Indirectly elected by the provincial legislative assemblies using Proportional Representation by Single Transferable Vote (**PR-STV**)
+    - **Princely States Representation:** Representatives nominated by the heads of princely states (partly elected, partly nominated body)
+    - **Women Members:** Comprised roughly **15 women members** (including Sarojini Naidu, Vijayalakshmi Pandit, Rajkumari Amrit Kaur)
+    - **Key Non-Members:** **Mahatma Gandhi and M.A. Jinnah were NOT members** of the Constituent Assembly
+
+
 34. The Constituent Assembly held its first meeting on **9 December 1946**; **Dr. Sachchidananda Sinha** was elected as the temporary/interim President following the French practice of electing the oldest member.
+
+
 35. On **11 December 1946**, **Dr. Rajendra Prasad** was elected permanent President of the Assembly, with **H.C. Mukherjee** and **V.T. Krishnamachari** as Vice-Presidents; **Sir B.N. Rau** was appointed the **Constitutional Adviser** to the Assembly.
+
+
 36. On **13 December 1946**, Jawaharlal Nehru moved the historic **'Objectives Resolution'**, outlining the foundational philosophy of the Constitution; it was unanimously adopted on **22 January 1947** and later became the basis of the **Preamble**.
-37. The **Drafting Committee** was appointed on **29 August 1947** consisting of 7 members chaired by **Dr. B.R. Ambedkar**: N. Gopalaswami Ayyangar, Alladi Krishnaswamy Iyer, Dr. K.M. Munshi, Syed Mohammad Saadulla, N. Madhava Rau (replaced B.L. Mitter), and T.T. Krishnamachari (replaced D.P. Khaitan).
-38. Key Constituent Assembly Committees and Chairpersons: Union Powers & Union Constitution Committees = **Jawaharlal Nehru**; Provincial Constitution Committee & Advisory Committee on Fundamental Rights, Minorities and Tribal Areas = **Sardar Vallabhbhai Patel**; Steering Committee & Rules of Procedure = **Dr. Rajendra Prasad**; Minorities Sub-Committee = **H.C. Mukherjee**; Fundamental Rights Sub-Committee = **J.B. Kripalani**.
+
+
+37. The **Drafting Committee** was appointed on **29 August 1947** consisting of 7 members chaired by **Dr. B.R. Ambedkar**:
+    - **Dr. B.R. Ambedkar:** Chairman
+    - **N. Gopalaswami Ayyangar:** Member
+    - **Alladi Krishnaswamy Iyer:** Member
+    - **Dr. K.M. Munshi:** Member
+    - **Syed Mohammad Saadulla:** Member
+    - **N. Madhava Rau:** Member (replaced B.L. Mitter who resigned due to ill-health)
+    - **T.T. Krishnamachari:** Member (replaced D.P. Khaitan who died in 1948)
+
+
+38. **Key Constituent Assembly Committees & Chairpersons**:
+    - **Union Powers Committee & Union Constitution Committee:** Jawaharlal Nehru
+    - **Provincial Constitution Committee & Advisory Committee on Fundamental Rights, Minorities and Tribal Areas:** Sardar Vallabhbhai Patel
+    - **Steering Committee & Rules of Procedure Committee:** Dr. Rajendra Prasad
+    - **Drafting Committee:** Dr. B.R. Ambedkar
+    - **Ad-hoc Committee on the National Flag:** Dr. Rajendra Prasad
+    - **Minorities Sub-Committee:** H.C. Mukherjee
+    - **Fundamental Rights Sub-Committee:** J.B. Kripalani
+    - **North-East Frontier Tribal Areas Sub-Committee:** Gopinath Bardoloi
+    - **Excluded and Partially Excluded Areas Sub-Committee:** A.V. Thakkar
+
+
 39. The **Mountbatten Plan (3 June Plan, 1947)** laid down the partition scheme; the **Indian Independence Act, 1947** received royal assent on **18 July 1947** and created two sovereign Dominions (India and Pakistan) effective **15 August 1947**.
+
+
 40. The **National Flag** (designed by Pingali Venkayya with a 3:2 ratio and 24 spokes in the Ashoka Chakra) was adopted on **22 July 1947**; the **National Anthem (Jana Gana Mana)** and **National Song (Vande Mataram)** were adopted on **24 January 1950**.
+
+
 41. The Constitution was adopted, enacted, and signed by 284 members on **26 November 1949** (**Constitution Day / Samvidhan Diwas**); while provisions relating to citizenship, elections, provisional parliament, and temporary articles came into force immediately, the remaining provisions came into full force on **26 January 1950** (commemorating the 1930 Purna Swaraj declaration).
+
+
 42. The original Constitution was handwritten and calligraphed in English by **Prem Behari Narain Raizada** in flowing italic style and illuminated/decorated by artists from Shantiniketan led by **Nandalal Bose** and Beohar Rammanohar Sinha; the Hindi version was calligraphed by **Vasant Krishan Vaidya**; the seal of the Constituent Assembly was the **Elephant**.
+
+
 43. **H.V.R. Iyengar** was appointed as the Secretary to the Constituent Assembly; **S.N. Mukherjee** was the Chief Draftsman of the Constitution in the Constituent Assembly.
+
+
 44. The **Interim Government** was sworn in on **2 September 1946** (announced 24 August 1946) based on the Cabinet Mission Plan; **Jawaharlal Nehru** was Vice-President of the Viceroy's Executive Council; the Muslim League joined later on **26 October 1946** with Liaquat Ali Khan taking the Finance portfolio.
-45. Key Portfolios in the 1946 Interim Government: **Sardar Vallabhbhai Patel** (Home, Information & Broadcasting), **Dr. Rajendra Prasad** (Food & Agriculture), **Dr. John Matthai** (Industries & Supplies), **Sardar Baldev Singh** (Defence), **Jagjivan Ram** (Labour), and **C. Rajagopalachari** (Education & Arts).
+
+
+45. **Key Portfolios in the 1946 Interim Government (Sworn in 2 September 1946)**:
+    - **Jawaharlal Nehru:** Vice-President of Executive Council, External Affairs & Commonwealth Relations
+    - **Sardar Vallabhbhai Patel:** Home, Information & Broadcasting
+    - **Dr. Rajendra Prasad:** Food & Agriculture
+    - **Dr. John Matthai:** Industries & Supplies
+    - **Sardar Baldev Singh:** Defence
+    - **Jagjivan Ram:** Labour
+    - **C. Rajagopalachari:** Education & Arts
+    - **Liaquat Ali Khan (Muslim League, joined 26 Oct 1946):** Finance
+
+
 46. The Constituent Assembly functioned in two distinct roles: as a **Constitution-making body** (presided over by **Dr. Rajendra Prasad**) and as the **Provisional Parliament of India** (presided over by **G.V. Mavalankar** as Speaker) until the first general elections in 1951–52.
+
+
 47. The framing of the Constitution took exactly **2 years, 11 months, and 18 days**, spanning **11 sessions** and consideration of the draft across 114 days, with a total expenditure of approximately ₹64 lakh.
-48. Major Sources of the Indian Constitution — British & 1935 Legacy: The **Government of India Act, 1935** contributed ~60% of constitutional provisions (Federal Scheme, Office of Governor, Judiciary, Public Service Commissions, Emergency Provisions, Administrative details); the **UK Constitution** contributed Parliamentary government, Rule of Law, Single Citizenship, Cabinet system, Prerogative Writs, Bicameralism, and Parliamentary privileges.
-49. Major Sources of the Indian Constitution — American & Irish Legacy: The **US Constitution** provided Fundamental Rights, Independence of Judiciary, Judicial Review, Impeachment of the President, Removal of SC/HC Judges, and the post of Vice-President; the **Irish Constitution** provided Directive Principles of State Policy (DPSP), Nomination of 12 Rajya Sabha members, and the Method of Presidential Election.
-50. Major Sources of the Indian Constitution — Other Global Democracies: **Canada** provided a Federation with a strong Centre, Residuary powers to Centre, Appointment of State Governors by Centre, and Advisory jurisdiction of SC; **Australia** provided the Concurrent List, Joint Sitting of Parliament, and Freedom of trade/commerce; **Germany (Weimar)** provided suspension of FRs during Emergency; **USSR** provided Fundamental Duties and ideals of Justice; **France** provided the Republic and Liberty/Equality/Fraternity; **South Africa** provided Amendment procedure (Art. 368) and election of Rajya Sabha members.
-51. **Lord Cornwallis’s Judicial Code (1793):** Separated revenue administration from judicial administration; abolished revenue courts (Mal Adalat) and transferred trials to District Diwani Adalats headed by a civil servant as District Judge.
-52. **Charter Act of 1813 (Sovereignty & Church):** Explicitly asserted the Crown’s undeniable sovereignty over the East India Company’s territorial acquisitions in India; permitted Christian missionaries to enter India under license from the Court of Directors or Board of Control.
-53. **Charter Act of 1833 (First Law Commission):** Appointed the First Law Commission in 1834 under **Lord Macaulay**, which codified Indian laws leading to the Indian Penal Code (drafted 1837, enacted 1860); Section 87 enacted that no Indian should be barred from Company employment on grounds of religion, place of birth, descent, or color.
-54. **Charter Act of 1853 (Local Representation in Legislature):** Out of 6 new legislative members of the Governor-General’s Council, 4 were appointed by the provincial governments of **Madras, Bombay, Bengal, and Agra**, introducing provincial representation for the first time in Indian parliamentary history.
-55. **Queen Victoria’s Proclamation (1 November 1858):** Read by Viceroy Lord Canning at the **Grand Darbar in Allahabad**; disclaimed further territorial expansion, assured non-interference in religious beliefs, and promised equal protection under the law ('Magna Carta of the Indian People').
-56. **Indian Councils Act of 1861 (Decentralization & New Councils):** Commenced legislative devolution by restoring lawmaking powers to Madras and Bombay; enabled the creation of new legislative councils in **Bengal (1862)**, **North-Western Provinces (1866)**, and **Punjab (1897)**.
-57. **Indian Councils Act of 1892 (Budget Rules):** Permitted legislative council members to discuss the Annual Financial Statement for up to 6 days and submit written questions on public matters with 6 days' notice, though voting on the budget and asking supplementary questions were prohibited.
-58. **Morley-Minto Reforms of 1909 (Council Representation):** Two Indians—**K.G. Gupta** and **Syed Hussain Bilgrami**—were appointed to the Secretary of State for India’s Council in London; Satyendra Prasad Sinha was nominated as the first Indian Law Member in the Viceroy's Council.
-59. **Government of India Act of 1919 (Provincial Budget Autonomy):** Completely separated the **Provincial Budget** from the Central Budget for the first time, authorizing provincial legislatures to levy and vote their own taxes; also established the office of **High Commissioner for India in London**.
-60. **Muddiman Committee (1924):** Appointed by the British Government (Reforms Enquiry Committee) under Sir Alexander Muddiman to investigate the constitutional working of Dyarchy under the 1919 Act and evaluate demands for provincial autonomy.
-61. **Chamber of Princes (Narendra Mandal, 1921):** Inaugurated on 8 February 1921 by the Duke of Connaught under the Montagu-Chelmsford Report to facilitate consultation between princely rulers and the Viceroy; **Maharaja Ganga Singh of Bikaner** served as its first Chancellor.
-62. **Simon Commission (1927) Key Recommendations:** Recommended the total abolition of provincial dyarchy, introduction of responsible government in provinces, continuation of separate communal electorates until communal friction ceased, and outright rejection of central dyarchy.
-63. **Round Table Conferences (1930–1932):** The First RTC was boycotted by Congress; the Second RTC (Sep–Dec 1931) was attended by **Mahatma Gandhi as the sole Congress representative**, accompanied by Sarojini Naidu (representing Indian women) and Dr. B.R. Ambedkar; the Third RTC (Nov 1932) led directly to the British White Paper of 1933.
-64. **Poona Pact (24 September 1932) Seat Breakdown:** Provided **147 reserved seats** in provincial legislatures for Depressed Classes (replacing the 71 separate electorate seats under MacDonald's Communal Award) and **18% of general seats in the Central Legislature**, voting via joint electorates.
-65. **Government of India Act of 1935 (Federal Court & Privy Council):** The Federal Court began sitting on **1 October 1937** with original, appellate, and advisory jurisdictions; its decisions were appealable to the **Judicial Committee of the Privy Council in London** until abolished by the Abolition of Privy Council Jurisdiction Act, 1949.
-66. **Constituent Assembly Demand Lineage:** First conceived philosophically by **M.N. Roy** in 1934; formally adopted by the **Swaraj Party in Ranchi** (May 1934); officially demanded by INC at the **Faizpur Session (1936)**; and formally conceded in principle by the British in the **August Offer (1940)**.
-67. **Constituent Assembly Tribal & Excluded Sub-Committees:** **North-East Frontier Tribal Areas Sub-Committee** chaired by **Gopinath Bardoloi**; **Excluded and Partially Excluded Areas (Other than Assam) Sub-Committee** chaired by **A.V. Thakkar**.
-68. **Women Members in Constituent Assembly (Key Figures):** 15 women members served in the CA, including **Sarojini Naidu**, **Sucheta Kripalani**, **Vijayalakshmi Pandit**, **Begum Aizaz Rasul** (only Muslim woman member), **Dakshayani Velayudhan** (only Dalit woman member), and **Rajkumari Amrit Kaur** (first Health Minister).
-69. **Constituent Assembly Seal and Signing:** The official seal of the Constituent Assembly was the **Elephant**; the Constitution was signed by **284 members** present on 24 January 1950, when Dr. Rajendra Prasad was officially declared the first President of India.
-70. **Constituent Assembly Dual Capacity & Speaker:** When meeting as a constitution-drafting body, the Assembly was presided over by **Dr. Rajendra Prasad**; when enacting ordinary statutes as the Provisional Parliament, it was presided over by **G.V. Mavalankar** as Speaker.
+
+
+48. **Lord Cornwallis’s Judicial Code (1793):** Separated revenue administration from judicial administration; abolished revenue courts (Mal Adalat) and transferred trials to District Diwani Adalats headed by a civil servant as District Judge.
+
+
+49. **Queen Victoria’s Proclamation (1 November 1858):** Read by Viceroy Lord Canning at the **Grand Darbar in Allahabad**; disclaimed further territorial expansion, assured non-interference in religious beliefs, and promised equal protection under the law ('Magna Carta of the Indian People').
+
+
+50. **Government of India Act of 1919 (Provincial Budget Autonomy):** Completely separated the **Provincial Budget** from the Central Budget for the first time, authorizing provincial legislatures to levy and vote their own taxes; also established the office of **High Commissioner for India in London**.
+
+
+51. **Muddiman Committee (1924):** Appointed by the British Government (Reforms Enquiry Committee) under Sir Alexander Muddiman to investigate the constitutional working of Dyarchy under the 1919 Act and evaluate demands for provincial autonomy.
+
+
+52. **Chamber of Princes (Narendra Mandal, 1921):** Inaugurated on 8 February 1921 by the Duke of Connaught under the Montagu-Chelmsford Report to facilitate consultation between princely rulers and the Viceroy; **Maharaja Ganga Singh of Bikaner** served as its first Chancellor.
+
+
+53. **Round Table Conferences (1930–1932):** The First RTC was boycotted by Congress; the Second RTC (Sep–Dec 1931) was attended by **Mahatma Gandhi as the sole Congress representative**, accompanied by Sarojini Naidu (representing Indian women) and Dr. B.R. Ambedkar; the Third RTC (Nov 1932) led directly to the British White Paper of 1933.
+
+
+54. **Poona Pact (24 September 1932) Seat Breakdown:** Provided **147 reserved seats** in provincial legislatures for Depressed Classes (replacing the 71 separate electorate seats under MacDonald's Communal Award) and **18% of general seats in the Central Legislature**, voting via joint electorates.
+
+
+55. **Government of India Act of 1935 (Federal Court & Privy Council):** The Federal Court began sitting on **1 October 1937** with original, appellate, and advisory jurisdictions; its decisions were appealable to the **Judicial Committee of the Privy Council in London** until abolished by the Abolition of Privy Council Jurisdiction Act, 1949.
+
+
+56. **Constituent Assembly Tribal & Excluded Sub-Committees:** **North-East Frontier Tribal Areas Sub-Committee** chaired by **Gopinath Bardoloi**; **Excluded and Partially Excluded Areas (Other than Assam) Sub-Committee** chaired by **A.V. Thakkar**.
+
+
+57. **Constituent Assembly Dual Capacity & Speaker:** When meeting as a constitution-drafting body, the Assembly was presided over by **Dr. Rajendra Prasad**; when enacting ordinary statutes as the Provisional Parliament, it was presided over by **G.V. Mavalankar** as Speaker.
+
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -137,7 +266,7 @@ hide:
 
 ### 1. Key Constitutional Acts Comparison
 
-| Act / Milestone | Key Administrative Shift | Legislative / Judicial Innovation | Examiner Trap Lock |
+| Act / Milestone | Key Administrative Shift | Legislative / Judicial Innovation | Key Constitutional Milestone |
 |---|---|---|---|
 | **Regulating Act 1773** | GG of Bengal + 4 Council members | SC at Fort William (1774, CJ Elijah Impey) | GG of Bengal ≠ GG of India |
 | **Pitt's India Act 1784** | Double Government (Board vs Directors) | Board of Control = 6 political commissioners | Board = Politics, Directors = Commerce |

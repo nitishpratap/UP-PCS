@@ -28,61 +28,90 @@ hide:
 
 1. The **Economic Survey** is prepared under the guidance of the Chief Economic Adviser (CEA) in the Department of Economic Affairs and presented to Parliament by the Finance Minister, traditionally one day prior to the presentation of the Union Budget.
 
+
 2. The Economic Survey serves as an authoritative retrospective review of macroeconomic performance, sectoral trends, structural challenges, and policy trajectories.
+
 
 3. In response to global geopolitical supply shocks, the **Economic Survey 2022–23** highlighted that the central government provided supply-side relief by **reducing excise duties on fuel and import duties on key inputs**.
 
+
 4. The **Insolvency and Bankruptcy Code (IBC), 2016** established a consolidated, time-bound legal framework for the insolvency resolution of corporate debtors, partnerships, and individuals, administered by the **Insolvency and Bankruptcy Board of India (IBBI)**.
+
 
 5. Under the IBC, the **Committee of Creditors (CoC)**, comprising financial creditors, holds decision-making authority over the approval of corporate insolvency resolution plans.
 
+
 6. The **Real Estate (Regulation and Development) Act (RERA), 2016** established State-level Real Estate Regulatory Authorities to enforce project registration, mandate escrow accounts for homebuyer deposits (at least 70%), and protect consumer interests.
+
 
 7. The **Prevention of Money Laundering Act (PMLA), 2002** was enacted to prevent money laundering and confiscate property derived from proceeds of scheduled criminal offenses.
 
+
 8. Under the PMLA, the **Director of the Directorate of Enforcement (ED)** is legally empowered to call for records, audit trails, and financial statements maintained by reporting entities and financial institutions.
+
 
 9. Four comprehensive **Labour Codes** were enacted by Parliament in 2019–20 to rationalize 29 central labour laws: the **Code on Wages (2019)**, **Industrial Relations Code (2020)**, **Code on Social Security (2020)**, and **Occupational Safety, Health and Working Conditions Code (2020)**.
 
+
 10. The **Code on Wages, 2019** consolidated four legacy statutes: the Payment of Wages Act (1936), the Minimum Wages Act (1948), the Payment of Bonus Act (1965), and the Equal Remuneration Act (1976).
+
 
 11. Historical chronology of economic legislation: **Minimum Wages Act (1948) → Industries (Development and Regulation) Act (1951) → MRTP Act (1969) → FERA (1973) → SEBI Act (1992) → FEMA (1999) → Competition Act (2002) → Companies Act (2013) → IBC (2016)**.
 
+
 12. The **Labour Bureau**, an attached office of the Ministry of Labour and Employment, is responsible for compiling and publishing statistics on industrial disputes, strikes, lockouts, lay-offs, and retrenchments.
+
 
 13. The **Human Development Index (HDI)** is published annually by the United Nations Development Programme (UNDP) in its Human Development Report, initiated in **1990** under Mahbub ul Haq and Amartya Sen.
 
+
 14. In ranking metrics, an **increasing numerical rank** (e.g., from 130 to 132) indicates a relative **deterioration or slip** in international performance, not an improvement or upgrade.
+
 
 15. In the **Human Development Report 2021–22**, India's HDI score stood at 0.633, causing its global rank to slip to **132nd** among 191 nations.
 
+
 16. In the **Human Development Report 2020**, India was ranked **131st** globally (HDI value 0.645).
+
 
 17. The **Gender Inequality Index (GII)** was officially introduced in the **2010 Human Development Report**, measuring gender disparities across reproductive health, empowerment, and economic activity.
 
+
 18. The **Physical Quality of Life Index (PQLI)** was formulated by **Morris D. Morris** in 1979 as an unweighted average of three non-monetary indicators: basic literacy, infant mortality rate, and life expectancy at age one.
+
 
 19. The **Global Hunger Index (GHI)** is designed to comprehensively measure and track hunger globally, calculating composite scores across four indicators: undernourishment, child stunting, child wasting, and child mortality.
 
+
 20. In the **Global Hunger Index 2017**, India was placed at the **100th position** among 119 evaluated countries.
+
 
 21. The **World Happiness Report** is released annually by the UN Sustainable Development Solutions Network (SDSN), ranking national happiness based on subjective life evaluations from the Gallup World Poll.
 
+
 22. In the **World Happiness Report 2022**, India was ranked **136th** globally.
+
 
 23. The **Global Peace Index (GPI)** is produced annually by the **Institute for Economics and Peace (IEP)**, measuring the state of peace across 163 independent states and territories.
 
+
 24. In the **Global Peace Index 2018**, India was ranked **136th** worldwide.
+
 
 25. In the World Bank's historical **Ease of Doing Business** assessments, India achieved rapid regulatory improvements, leaping to **77th in Doing Business 2019** and **63rd in Doing Business 2020**.
 
+
 26. Following data irregularity investigations, the World Bank permanently **discontinued the Doing Business report** in September 2021, replacing it with the new Business Ready (B-READY) framework.
+
 
 27. The **Global Competitiveness Report (GCR)** is published annually by the **World Economic Forum (WEF)**, evaluating national productivity and competitiveness across institutions, infrastructure, and human capital.
 
+
 28. The **Global Innovation Index (GII)** is published by the **World Intellectual Property Organization (WIPO)** in partnership with Cornell University and INSEAD.
 
+
 29. **NITI Aayog** serves as the **nodal institutional body** responsible for coordinating, overseeing, and monitoring the localization of the Sustainable Development Goals (SDGs) across Indian States and Union Territories.
+
 
 30. The **SDG India Index**, developed by NITI Aayog, tracks progress across all States and UTs, classifying entities into four performance categories based on composite scores:
 
@@ -91,15 +120,17 @@ hide:
     * **Front-runner:** Score 65–99
     * **Achiever:** Score 100
 
+
 31. India's national composite SDG score has exhibited sustained progress: **57 in 2018 → 60 in 2019–20 → 66 in 2020–21 → 71 in 2023–24**.
 
-32. In the **SDG India Index 2023–24** (4th edition), **Kerala and Uttarakhand emerged as joint top-performing States** with a composite score of **79**, followed by Tamil Nadu (78); **Bihar** recorded the lowest composite score (57).
 
-33. **Uttar Pradesh** progressed from the **Performer** category (score 55 in 2019–20 and 60 in 2020–21) to the **Front-runner** category with a score of **67 in 2023–24**.
+32. **Uttar Pradesh** progressed from the **Performer** category (score 55 in 2019–20 and 60 in 2020–21) to the **Front-runner** category with a score of **67 in 2023–24**.
 
-34. In the global **Sustainable Development Report (SDSN)**, India's international ranking evolved over time: **110th in 2016, 116th in 2017, 112th in 2023, 109th in 2024, and 99th in 2025** (entering the top 100 for the first time).
 
-35. Mapping of high-yield Sustainable Development Goals:
+33. In the global **Sustainable Development Report (SDSN)**, India's international ranking evolved over time: **110th in 2016, 116th in 2017, 112th in 2023, 109th in 2024, and 99th in 2025** (entering the top 100 for the first time).
+
+
+34. Mapping of high-yield Sustainable Development Goals:
 
     * **SDG 1:** No Poverty
     * **SDG 2:** Zero Hunger
@@ -111,42 +142,48 @@ hide:
     * **SDG 14:** Life Below Water
     * **SDG 15:** Life on Land
 
-36. In the **SDG Urban Index 2021–22** released by NITI Aayog, the top three ranked urban areas were **Shimla (1st)**, **Coimbatore (2nd)**, and **Chandigarh (3rd)**.
 
-37. Because India accounts for approximately **one-sixth of the global population**, achieving the 2030 Agenda for Sustainable Development globally is structurally contingent upon India's domestic development outcomes.
+35. In the **SDG Urban Index 2021–22** released by NITI Aayog, the top three ranked urban areas were **Shimla (1st)**, **Coimbatore (2nd)**, and **Chandigarh (3rd)**.
 
-38. The UN Secretary-General submits an **Annual SDG Progress Report**, while the comprehensive **Global Sustainable Development Report (GSDR)** is produced by an independent panel of scientists **once every four years (quadrennial)**.
 
-39. Scottish philosopher **Adam Smith** is celebrated as the **"Father of Modern Economics"** for his foundational work *An Inquiry into the Nature and Causes of the Wealth of Nations* (1776).
+36. Because India accounts for approximately **one-sixth of the global population**, achieving the 2030 Agenda for Sustainable Development globally is structurally contingent upon India's domestic development outcomes.
 
-40. British economist **John Maynard Keynes** pioneered modern **macroeconomics** through his seminal treatise *The General Theory of Employment, Interest and Money* (1936), advocating government intervention during demand crises.
 
-41. **Frederick Winslow Taylor** is recognized as the "Father of Scientific Management" for introducing time-and-motion studies and standardized industrial labor processes.
+37. The UN Secretary-General submits an **Annual SDG Progress Report**, while the comprehensive **Global Sustainable Development Report (GSDR)** is produced by an independent panel of scientists **once every four years (quadrennial)**.
 
-42. Nobel laureate **Amartya Sen** coined the demographic concept of **"missing women"** (1990) to quantify the millions of females missing from the population in South and East Asia due to sex-selective abortion, female infanticide, and unequal healthcare access.
 
-43. Sociologist **Robert E. Park** introduced the concept of the **"Marginal Man"** (1928), analyzing individuals living on the cultural boundaries of two distinct social groups.
+38. Scottish philosopher **Adam Smith** is celebrated as the **"Father of Modern Economics"** for his foundational work *An Inquiry into the Nature and Causes of the Wealth of Nations* (1776).
 
-44. Canadian media theorist **Marshall McLuhan** coined the term **"Global Village"**, conceptualizing how electronic telecommunications contract the globe into a single interconnected community.
 
-45. Key economic treatises and their authors:
+39. British economist **John Maynard Keynes** pioneered modern **macroeconomics** through his seminal treatise *The General Theory of Employment, Interest and Money* (1936), advocating government intervention during demand crises.
 
-    * *Wealth of Nations* (1776) → **Adam Smith**
-    * *Principles of Political Economy and Taxation* (1817) → **David Ricardo**
-    * *Das Kapital* (1867) → **Karl Marx**
-    * *Poverty and Un-British Rule in India* (1901) → **Dadabhai Naoroji**
-    * *The General Theory* (1936) → **John Maynard Keynes**
-    * *Asian Drama: An Inquiry into the Poverty of Nations* (1968) → **Gunnar Myrdal**
 
-46. The **Perform, Achieve and Trade (PAT)** scheme, operationalized in **2012** under the National Mission for Enhanced Energy Efficiency (NMEEE) by the Bureau of Energy Efficiency (BEE), is a market-based mechanism to reduce specific energy consumption in energy-intensive designated industrial consumers.
+40. **Frederick Winslow Taylor** is recognized as the "Father of Scientific Management" for introducing time-and-motion studies and standardized industrial labor processes.
 
-47. The **MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes)** scheme was announced in the Union Budget 2023–24 and launched on World Environment Day (5 June 2023) to facilitate mangrove afforestation along India's coastline and salt-pan lands.
 
-48. **Mission LiFE (Lifestyle for Environment)** was unveiled by Prime Minister Narendra Modi at the **COP26 World Leaders' Summit in Glasgow (November 2021)** as an international mass movement promoting mindful and deliberate resource utilization.
+41. Nobel laureate **Amartya Sen** coined the demographic concept of **"missing women"** (1990) to quantify the millions of females missing from the population in South and East Asia due to sex-selective abortion, female infanticide, and unequal healthcare access.
 
-49. The **National Clean Air Programme (NCAP)** was launched by the Ministry of Environment, Forest and Climate Change in **January 2019** as a targeted national framework to reduce particulate matter (PM2.5 and PM10) concentrations by 20–30% across designated non-attainment cities.
 
-50. The **National Education Policy (NEP) 2020**, approved by the Union Cabinet on **29 July 2020**, was drafted by a committee chaired by former ISRO chief **Dr. K. Kasturirangan**, replacing the previous National Policy on Education of **1986** (after an interval of 34 years) and introducing a USD 5+3+3+4USD pedagogical structure with vocational education starting from **Grade 6**.
+42. Sociologist **Robert E. Park** introduced the concept of the **"Marginal Man"** (1928), analyzing individuals living on the cultural boundaries of two distinct social groups.
+
+
+43. Canadian media theorist **Marshall McLuhan** coined the term **"Global Village"**, conceptualizing how electronic telecommunications contract the globe into a single interconnected community.
+
+
+44. The **Perform, Achieve and Trade (PAT)** scheme, operationalized in **2012** under the National Mission for Enhanced Energy Efficiency (NMEEE) by the Bureau of Energy Efficiency (BEE), is a market-based mechanism to reduce specific energy consumption in energy-intensive designated industrial consumers.
+
+
+45. The **MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes)** scheme was announced in the Union Budget 2023–24 and launched on World Environment Day (5 June 2023) to facilitate mangrove afforestation along India's coastline and salt-pan lands.
+
+
+46. **Mission LiFE (Lifestyle for Environment)** was unveiled by Prime Minister Narendra Modi at the **COP26 World Leaders' Summit in Glasgow (November 2021)** as an international mass movement promoting mindful and deliberate resource utilization.
+
+
+47. The **National Clean Air Programme (NCAP)** was launched by the Ministry of Environment, Forest and Climate Change in **January 2019** as a targeted national framework to reduce particulate matter (PM2.5 and PM10) concentrations by 20–30% across designated non-attainment cities.
+
+
+48. The **National Education Policy (NEP) 2020**, approved by the Union Cabinet on **29 July 2020**, was drafted by a committee chaired by former ISRO chief **Dr. K. Kasturirangan**, replacing the previous National Policy on Education of **1986** (after an interval of 34 years) and introducing a USD 5+3+3+4USD pedagogical structure with vocational education starting from **Grade 6**.
+
 
 ## ⏱️ Timeline / Chronology
 

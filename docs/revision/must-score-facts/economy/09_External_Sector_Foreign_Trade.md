@@ -28,103 +28,135 @@ hide:
 
 1. **Foreign trade** comprises the cross-border exchange of goods, services, and capital resources; exports generate foreign exchange receipts, whereas imports represent foreign exchange expenditures.
 
+
 2. The **Balance of Trade (BoT)** measures the net difference between the monetary value of merchandise exports and merchandise imports, capturing physical goods exclusively.
+
 
 3. A **trade surplus** occurs when the value of visible goods exports exceeds visible imports; a **trade deficit** occurs when merchandise imports exceed exports.
 
+
 4. The **Balance of Payments (BoP)** is a comprehensive, double-entry statistical statement summarizing all economic transactions between residents of a country and the rest of the world over a designated accounting period.
+
 
 5. In economic accounting, the BoP is bifurcated into two primary accounts: the **Current Account** and the **Capital Account** (alongside errors, omissions, and foreign exchange reserve changes).
 
-6. The **Current Account** records transactions in physical goods (merchandise), invisible trade (commercial services), primary income (investment earnings, interest, and dividends), and secondary income (unrequited transfers such as remittances and grants).
 
-7. The **export and import of visible goods** is recorded strictly on the **Current Account** of the Balance of Payments.
+6. The **export and import of visible goods** is recorded strictly on the **Current Account** of the Balance of Payments.
 
-8. Capital transfers, **Foreign Direct Investment (FDI)**, **Foreign Portfolio Investment (FPI)**, **External Commercial Borrowings (ECBs)**, and **IMF loans** are recorded exclusively on the **Capital Account**.
 
-9. The **trade deficit** reflects only the shortfall in visible merchandise trade, whereas the **Current Account Deficit (CAD)** reflects the broader net balance across goods, services, income, and transfers combined.
+7. Capital transfers, **Foreign Direct Investment (FDI)**, **Foreign Portfolio Investment (FPI)**, **External Commercial Borrowings (ECBs)**, and **IMF loans** are recorded exclusively on the **Capital Account**.
 
-10. India consistently runs a structural **merchandise trade deficit**, which is partially counterbalanced by a structural surplus in **invisible services exports (IT/BPO)** and **private remittances**.
 
-11. **Invisible trade** encompasses non-merchandise external earnings, including computer software services, business consulting, international tourism, transportation, and intellectual property royalties.
+8. The **trade deficit** reflects only the shortfall in visible merchandise trade, whereas the **Current Account Deficit (CAD)** reflects the broader net balance across goods, services, income, and transfers combined.
 
-12. **Inward remittances** are private transfers sent by overseas non-resident workers to their home countries, classified as secondary income credits on the current account.
 
-13. India has consistently ranked as the **largest global recipient of remittances**, receiving over USD 110 billion annually according to World Bank Migration and Development Briefs.
+9. **Invisible trade** encompasses non-merchandise external earnings, including computer software services, business consulting, international tourism, transportation, and intellectual property royalties.
 
-14. The **Capital Account** records all international asset transactions that alter the external asset or liability status of a nation's residents or sovereign government.
 
-15. **Foreign Direct Investment (FDI)** represents a lasting foreign capital investment wherein the overseas investor acquires a significant degree of management influence or ownership control (conventionally defined as 10% or more of voting equity).
+10. **Inward remittances** are private transfers sent by overseas non-resident workers to their home countries, classified as secondary income credits on the current account.
 
-16. **Foreign Portfolio Investment (FPI)** represents passive investments in financial securities such as equities, corporate bonds, and government securities without acquiring active managerial control.
 
-17. FPI flows are highly liquid and sensitive to global risk sentiment and interest rate differentials, earning them the moniker "hot money."
+11. India has consistently ranked as the **largest global recipient of remittances**, receiving over USD 110 billion annually according to World Bank Migration and Development Briefs.
 
-18. **External Commercial Borrowings (ECBs)** are commercial loans in foreign currencies raised by Indian corporate entities from non-resident lenders, regulated under RBI guidelines.
 
-19. India's **external debt** comprises sovereign debt, commercial borrowings, NRI deposits, and short-term trade credits; the **US dollar** constitutes the largest denominating currency of India's external debt (over 50%).
+12. The **Capital Account** records all international asset transactions that alter the external asset or liability status of a nation's residents or sovereign government.
 
-20. **Foreign exchange reserves** held by the Reserve Bank of India comprise four distinct asset classes: **Foreign Currency Assets (FCA)**, **Gold**, **Special Drawing Rights (SDRs)**, and the **Reserve Tranche Position (RTP)** in the IMF.
 
-21. Foreign exchange reserves provide crucial **import cover** (the number of months of imports a nation's reserves can finance) and enable the central bank to mitigate excessive domestic currency volatility.
+13. **Foreign Portfolio Investment (FPI)** represents passive investments in financial securities such as equities, corporate bonds, and government securities without acquiring active managerial control.
 
-22. The **nominal exchange rate** denotes the price of one unit of domestic currency expressed in terms of a foreign currency (or vice versa).
 
-23. In a **flexible (floating) exchange rate regime**, the external market value of the national currency is determined organically by the interplay of market demand and supply of foreign exchange in international currency markets.
+14. FPI flows are highly liquid and sensitive to global risk sentiment and interest rate differentials, earning them the moniker "hot money."
 
-24. In a pure floating regime, market demand and supply arise from real trade flows, private capital transfers, portfolio investments, and commercial activities—they are **not determined by the central bank**.
 
-25. India adheres to a **managed float exchange rate regime** (also called a "dirty float"), wherein the market sets the currency trajectory, but the RBI intervenes through open market forex operations to prevent speculative shocks.
+15. **External Commercial Borrowings (ECBs)** are commercial loans in foreign currencies raised by Indian corporate entities from non-resident lenders, regulated under RBI guidelines.
 
-26. In a **fixed (pegged) exchange rate regime**, the government or central bank officially fixes the currency value against a single anchor currency or basket of currencies and intervenes to maintain that parity.
 
-27. **Currency depreciation** refers to a decrease in the market value of a domestic currency relative to foreign currencies under a floating exchange rate mechanism.
+16. India's **external debt** comprises sovereign debt, commercial borrowings, NRI deposits, and short-term trade credits; the **US dollar** constitutes the largest denominating currency of India's external debt (over 50%).
 
-28. **Currency appreciation** refers to an increase in the market value of a domestic currency relative to foreign currencies under a floating exchange rate mechanism.
 
-29. **Currency devaluation** represents a deliberate, official downward adjustment of a nation's currency value by monetary authorities under a fixed or pegged exchange rate system.
+17. **Foreign exchange reserves** held by the Reserve Bank of India comprise four distinct asset classes: **Foreign Currency Assets (FCA)**, **Gold**, **Special Drawing Rights (SDRs)**, and the **Reserve Tranche Position (RTP)** in the IMF.
 
-30. **Currency revaluation** represents a deliberate, official upward adjustment of a nation's currency value by monetary authorities under a fixed exchange rate system.
 
-31. Currency depreciation or devaluation makes domestic exports relatively **cheaper and more competitive** in foreign markets, while rendering imported foreign goods more **expensive** in domestic currency.
+18. Foreign exchange reserves provide crucial **import cover** (the number of months of imports a nation's reserves can finance) and enable the central bank to mitigate excessive domestic currency volatility.
 
-32. The **Marshall-Lerner Condition** establishes that currency devaluation or depreciation will improve a nation's trade balance only if the sum of price elasticities of demand for exports and imports exceeds unity (|e_x + e_m| > 1).
 
-33. The **J-Curve Effect** demonstrates that following a currency devaluation, the trade balance often deteriorates in the short run due to pre-existing import contracts before improving over the medium term.
+19. The **nominal exchange rate** denotes the price of one unit of domestic currency expressed in terms of a foreign currency (or vice versa).
 
-34. The **Nominal Effective Exchange Rate (NEER)** is an unadjusted weighted average value of a currency relative to an index of trading partner currencies.
 
-35. The **Real Effective Exchange Rate (REER)** is the NEER adjusted for inflation differentials between the domestic economy and its major trading partners; a rising REER signifies an erosion of trade competitiveness.
+20. In a **flexible (floating) exchange rate regime**, the external market value of the national currency is determined organically by the interplay of market demand and supply of foreign exchange in international currency markets.
 
-36. **Currency convertibility** denotes the legal freedom to convert domestic currency into foreign currencies (and vice versa) at market-determined rates without official rationing or administrative restrictions.
 
-37. India achieved **full current account convertibility** in **August 1994** by accepting the obligations of Article VIII of the IMF Articles of Agreement.
+21. In a pure floating regime, market demand and supply arise from real trade flows, private capital transfers, portfolio investments, and commercial activities—they are **not determined by the central bank**.
 
-38. **Capital Account Convertibility (CAC)** permits unrestricted conversion of local financial assets into foreign financial assets at market rates; India maintains a gradual, calibrated approach toward capital account liberalization.
 
-39. The **Tarapore Committees on Capital Account Convertibility (1997 and 2006)** outlined strict macroeconomic preconditions for full CAC, including fiscal consolidation, low inflation, gross NPA reduction, and adequate foreign exchange reserves.
+22. India adheres to a **managed float exchange rate regime** (also called a "dirty float"), wherein the market sets the currency trajectory, but the RBI intervenes through open market forex operations to prevent speculative shocks.
 
-40. The **Foreign Exchange Regulation Act (FERA, 1973)** was enacted during a period of acute foreign exchange shortages, treating foreign exchange contraventions with severe penal and criminal sanctions.
 
-41. The **Foreign Exchange Management Act (FEMA, 1999)** was enacted in **1999** to replace FERA, officially taking effect on **1 June 2000**; it transformed foreign exchange violations into civil offenses adjudicated through monetary penalties.
+23. In a **fixed (pegged) exchange rate regime**, the government or central bank officially fixes the currency value against a single anchor currency or basket of currencies and intervenes to maintain that parity.
 
-42. FEMA is administered primarily by the **Reserve Bank of India (RBI)**, while investigation of civil contraventions is handled by the **Directorate of Enforcement (ED)**.
 
-43. **Tariffs** are customs duties or taxes levied on physical goods when they cross international national frontiers, increasing the domestic price of imported products.
+24. **Currency depreciation** refers to a decrease in the market value of a domestic currency relative to foreign currencies under a floating exchange rate mechanism.
 
-44. **Non-Tariff Barriers (NTBs)** include regulatory trade restrictions such as import quotas, voluntary export restraints, licensing requirements, rules of origin, and stringent Sanitary and Phytosanitary (SPS) measures.
 
-45. The **World Trade Organization (WTO)** was established on **1 January 1995** under the Marrakesh Agreement, superseding the General Agreement on Tariffs and Trade (GATT, 1947).
+25. **Currency devaluation** represents a deliberate, official downward adjustment of a nation's currency value by monetary authorities under a fixed or pegged exchange rate system.
 
-46. The WTO is headquartered in **Geneva, Switzerland**; its current membership stands at **166 nations** (with Comoros and Timor-Leste joining in 2024), led by Director-General **Dr. Ngozi Okonjo-Iweala**; it operates a legally binding **Dispute Settlement Body (DSB)**.
 
-47. The WTO's supreme decision-making body is the **Ministerial Conference**, convening at least once every two years: landmark recent conferences include MC-12 in Geneva (2022), **MC-13 in Abu Dhabi, UAE (February 2024)**, and the upcoming **MC-14 in Yaoundé, Cameroon (2026)** — only the second WTO Ministerial Conference in history to be held on African soil (following Nairobi in 2015).
+26. Currency depreciation or devaluation makes domestic exports relatively **cheaper and more competitive** in foreign markets, while rendering imported foreign goods more **expensive** in domestic currency.
 
-48. India's **Foreign Trade Policy (FTP 2023)** replaced traditional incentive-driven export subsidy programs with remission-based frameworks (e.g., RoDTEP and RoSCTL), targeting **USD 2 trillion in total exports by 2030** (USD 1 trillion in merchandise and USD 1 trillion in services).
 
-49. The **Directorate General of Foreign Trade (DGFT)** under the Ministry of Commerce and Industry serves as the nodal statutory body responsible for formulating and administering India's Foreign Trade Policy.
+27. The **Marshall-Lerner Condition** establishes that currency devaluation or depreciation will improve a nation's trade balance only if the sum of price elasticities of demand for exports and imports exceeds unity (|e_x + e_m| > 1).
 
-50. **Special Economic Zones (SEZs)**, institutionalized under the SEZ Act of 2005, operate as duty-free enclaves treated as foreign territory for trade operations, duties, and tariffs to promote export-led manufacturing and services.
+
+28. The **J-Curve Effect** demonstrates that following a currency devaluation, the trade balance often deteriorates in the short run due to pre-existing import contracts before improving over the medium term.
+
+
+29. The **Nominal Effective Exchange Rate (NEER)** is an unadjusted weighted average value of a currency relative to an index of trading partner currencies.
+
+
+30. The **Real Effective Exchange Rate (REER)** is the NEER adjusted for inflation differentials between the domestic economy and its major trading partners; a rising REER signifies an erosion of trade competitiveness.
+
+
+31. **Currency convertibility** denotes the legal freedom to convert domestic currency into foreign currencies (and vice versa) at market-determined rates without official rationing or administrative restrictions.
+
+
+32. India achieved **full current account convertibility** in **August 1994** by accepting the obligations of Article VIII of the IMF Articles of Agreement.
+
+
+33. **Capital Account Convertibility (CAC)** permits unrestricted conversion of local financial assets into foreign financial assets at market rates; India maintains a gradual, calibrated approach toward capital account liberalization.
+
+
+34. The **Tarapore Committees on Capital Account Convertibility (1997 and 2006)** outlined strict macroeconomic preconditions for full CAC, including fiscal consolidation, low inflation, gross NPA reduction, and adequate foreign exchange reserves.
+
+
+35. The **Foreign Exchange Regulation Act (FERA, 1973)** was enacted during a period of acute foreign exchange shortages, treating foreign exchange contraventions with severe penal and criminal sanctions.
+
+
+36. The **Foreign Exchange Management Act (FEMA, 1999)** was enacted in **1999** to replace FERA, officially taking effect on **1 June 2000**; it transformed foreign exchange violations into civil offenses adjudicated through monetary penalties.
+
+
+37. FEMA is administered primarily by the **Reserve Bank of India (RBI)**, while investigation of civil contraventions is handled by the **Directorate of Enforcement (ED)**.
+
+
+38. **Tariffs** are customs duties or taxes levied on physical goods when they cross international national frontiers, increasing the domestic price of imported products.
+
+
+39. **Non-Tariff Barriers (NTBs)** include regulatory trade restrictions such as import quotas, voluntary export restraints, licensing requirements, rules of origin, and stringent Sanitary and Phytosanitary (SPS) measures.
+
+
+40. The **World Trade Organization (WTO)** was established on **1 January 1995** under the Marrakesh Agreement, superseding the General Agreement on Tariffs and Trade (GATT, 1947).
+
+
+41. The WTO is headquartered in **Geneva, Switzerland**; its current membership stands at **166 nations** (with Comoros and Timor-Leste joining in 2024), led by Director-General **Dr. Ngozi Okonjo-Iweala**; it operates a legally binding **Dispute Settlement Body (DSB)**.
+
+
+42. The WTO's supreme decision-making body is the **Ministerial Conference**, convening at least once every two years: landmark recent conferences include MC-12 in Geneva (2022), **MC-13 in Abu Dhabi, UAE (February 2024)**, and the upcoming **MC-14 in Yaoundé, Cameroon (2026)** — only the second WTO Ministerial Conference in history to be held on African soil (following Nairobi in 2015).
+
+
+43. The **Directorate General of Foreign Trade (DGFT)** under the Ministry of Commerce and Industry serves as the nodal statutory body responsible for formulating and administering India's Foreign Trade Policy.
+
+
+44. **Special Economic Zones (SEZs)**, institutionalized under the SEZ Act of 2005, operate as duty-free enclaves treated as foreign territory for trade operations, duties, and tariffs to promote export-led manufacturing and services.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -185,7 +217,7 @@ hide:
 - **FDI vs FPI Golden Rule (Mayaram Committee):**
   - Investment $\ge$ **10%** in listed company equity = **FDI** (Long-term, management control, physical plant/equipment).
   - Investment $<$ **10%** in listed company equity = **FPI** (Short-term, liquid, "hot money", portfolio yield).
-- **FERA vs FEMA Legal Trap:**
+- **FERA vs FEMA Legal Framework:**
   - **FERA (1973):** Presumption of guilt; criminal law; penal imprisonment.
   - **FEMA (1999):** Civil law; compoundable monetary penalties; imprisonment only for willful default of fines.
 
@@ -268,7 +300,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> A/R logic:** Decide from the stem options; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Current account vs Capital account components; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
 
 **Ans: C.** Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
   </div>
@@ -353,7 +385,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Abu Dhabi hosted MC-13; Geneva is HQ distractor — Abu Dhabi
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: Abu Dhabi hosted MC-13 (2024); permanent WTO headquarters is located in Geneva — Abu Dhabi
 
 **Ans: B.** Abu Dhabi</div>
   </div>

@@ -28,113 +28,168 @@ hide:
 
 1. India is classified as a **mixed economy**, where both the public and private sectors coexist, operate simultaneously, and complement each other under state regulation. Following the **1991 economic reforms**, market orientation expanded substantially while public enterprises retained strategic presence.
 
+
 2. Standard development economics categorizes India as a **developing or underdeveloped economy** on structural grounds (historically low per capita income, agrarian workforce concentration, disguised unemployment, and capital scarcity), despite possessing a large aggregate GDP.
+
 
 3. **Adam Smith** is universally acclaimed as the **"Father of Economics"** (author of *The Wealth of Nations*, 1776, outlining the market mechanism and division of labour). In contrast, **John Maynard Keynes (J.M. Keynes)** is recognized as the father of modern **macroeconomics** (*The General Theory of Employment, Interest and Money*, 1936), advocating government intervention during recessions.
 
+
 4. Structurally, India is defined as a **labour-surplus economy** (possessing an abundant workforce relative to capital availability at comparatively low wages), rather than a capital-surplus or trade-surplus nation.
+
 
 5. Primary structural indicators of an underdeveloped economy include **low per capita income**, **low rate of capital formation**, high dependence on primary agriculture, and technological dualism. Conversely, a **low dependency ratio** and a **tertiary-dominated employment structure** characterize advanced, developed economies.
 
+
 6. An economic activity involves production, exchange, or service delivery for monetary consideration (such as farming, industry, transport, or professional services). **Voluntary social service** is performed without profit or income motives and is categorized as a non-economic activity.
+
 
 7. **Economic growth** represents a quantitative, measurable expansion in an economy's real output of goods and services over time. The most dependable indicator of sustained economic growth is a continuous rise in **real per capita income**.
 
+
 8. **Economic development** is a broader, multi-dimensional qualitative concept that encompasses improvements in standard of living, reduction in poverty and inequality, access to healthcare and education, and overall enhancement in institutional welfare.
+
 
 9. An increase in **per capita income is necessary but not sufficient** for economic development. A rise in real national income fails to represent development if levels of poverty, unemployment, and socio-economic deprivation deteriorate simultaneously.
 
+
 10. The **"Hindu rate of growth"**, a concept formulated by renowned economist **Prof. Raj Krishna** in 1978, describes the stagnant annual growth rate of the Indian economy (averaging ~**3.5%** for GDP and ~1.3% for per capita income) between the 1950s and early 1980s, reflecting rigid bureaucratic controls rather than cultural characteristics.
+
 
 11. **Gross Domestic Product (GDP)** measures the total market value of all **final** goods and services produced within the geographic boundaries (domestic territory) of a country during a specified financial year.
 
+
 12. **Gross National Product (GNP / GNI)** incorporates cross-border earnings by residents, defined as GDP adjusted for **Net Factor Income from Abroad (NFIA)**: **GNP = GDP + NFIA**.
+
 
 13. **Net Domestic Product (NDP)** is calculated by deducting depreciation (consumption of fixed capital) from GDP: **NDP = GDP − Depreciation**. Similarly, **Net National Product (NNP)** equals **GNP − Depreciation**.
 
+
 14. In classical Indian national accounts methodology, **National Income (NI)** is formally defined as **Net National Product at factor cost (NNP_FC)**: **NNP_FC = NNP_MP − Indirect Taxes + Subsidies**.
+
 
 15. **Real GDP** evaluates output using constant (base-year) prices, thereby eliminating the distorting impact of inflation. In contrast, **Nominal GDP** is computed using **current prevailing market prices**.
 
+
 16. The **base year** designates the reference benchmark period whose prices are utilized to calculate constant-price real economic series. Effective **February 2026**, MoSPI revised the National Accounts base year to **2022–23** (replacing the former **2011–12** base year).
 
-17. The three standard macroeconomic methods for estimating national income are the **Production (Value Added) Method**, the **Income Method**, and the **Expenditure Method**. Methods such as the "diminishing-cost method" are fictitious distractors not recognized in national accounting.
+
+17. **Standard Macroeconomic Methods of National Income Estimation**: National Income in India is compiled by the National Statistical Office (NSO) using three mutually consistent macroeconomic approaches: (1) **Production (Value Added) Method**; (2) **Income Method**; and (3) **Expenditure Method** ($Y = C + I + G + (X - M)$).
+
 
 18. The value of intermediate consumption is excluded from GDP compilation to prevent the error of **double counting**; only final goods and services (or net value added at each productive stage) are included.
 
+
 19. In India, national income statistics are compiled and released by the **National Statistical Office (NSO)** under the Ministry of Statistics and Programme Implementation (MoSPI). The NSO was established in **2019** through the amalgamation of the Central Statistics Office (**CSO**) and the National Sample Survey Office (**NSSO**).
+
 
 20. The first historical estimate of India's national income was made by **Dadabhai Naoroji** in *Poverty and Un-British Rule in India* (for 1867–68, estimating per capita income at approximately **₹20**). The first **scientific** estimate was produced by **Dr. V.K.R.V. Rao** (1931–32). In 1949, the Government of India appointed the **National Income Committee** chaired by **Prof. P.C. Mahalanobis** (with D.R. Gadgil and V.K.R.V. Rao as members).
 
+
 21. A **high Capital–Output Ratio (COR)** or Incremental Capital–Output Ratio (ICOR) signifies capital inefficiency, explaining why an economy may experience sluggish GDP expansion despite sustaining high gross domestic savings. Rapid **population growth** additionally suppresses per capita income growth.
+
 
 22. The **household sector** constitutes the dominant contributor to India's gross domestic savings. Within household savings, **physical assets** (real estate, gold, durables) have historically accounted for a larger share than financial assets (bank deposits, currency, equities).
 
+
 23. In terms of aggregate State Domestic Product (GSDP), **Maharashtra** is the largest state economy in India. Conversely, **Bihar** records the lowest per capita income among major states, while **Goa** and **Sikkim** lead the country in per capita income.
+
 
 24. Under the Seventh Schedule of the Constitution of India, **"Economic and Social Planning"** is placed in the **Concurrent List (List III, Entry 20)**, establishing concurrent legislative and executive jurisdiction for both Union and State Governments.
 
+
 25. The **Planning Commission** was instituted on **15 March 1950** by a **Union Cabinet Resolution**. It was an **extra-constitutional, non-statutory**, advisory body that functioned as the central planner of resource allocation until its dissolution.
+
 
 26. **NITI Aayog** (National Institution for Transforming India) superseded the Planning Commission on **1 January 2015** via an executive resolution of the Union Cabinet. It operates as the premier policy think tank of the Government of India without executive allocation powers over plan funds.
 
+
 27. The **Prime Minister of India** serves as the ex-officio **Chairperson** of NITI Aayog. Day-to-day administrative and executive leadership is vested in a full-time **Vice-Chairperson** holding Cabinet Minister rank.
+
 
 28. The inaugural Vice-Chairperson of NITI Aayog was **Prof. Arvind Panagariya** (January 2015 – August 2017). The first Chief Executive Officer (CEO) was **Sindhushree Khullar**, subsequently followed by Amitabh Kant and **B.V.R. Subrahmanyam**.
 
+
 29. NITI Aayog is mandated to foster **cooperative federalism** (by providing structured institutional participation to States) and **competitive federalism** (by ranking State performances on developmental indices). Unlike the Planning Commission, it does **not allocate financial grants or plan funds**.
+
 
 30. The **Governing Council** of NITI Aayog comprises the Prime Minister, Chief Ministers of all States and Union Territories with legislative assemblies (Delhi, Puducherry, Jammu & Kashmir), and Lieutenant Governors of other Union Territories. **State Governors are not members** of the Governing Council.
 
-31. **NITI Aayog** functions as the designated **nodal institution** for coordinating, tracking, and implementing the United Nations **Sustainable Development Goals (SDGs)** across Indian States and Union Territories.
 
-32. The **Development Monitoring and Evaluation Office (DMEO)** was established on **18 September 2015** as an attached office of NITI Aayog, formed by merging the Programme Evaluation Organisation (**PEO**) and the Independent Evaluation Office (**IEO**).
+31. The **Development Monitoring and Evaluation Office (DMEO)** was established on **18 September 2015** as an attached office of NITI Aayog, formed by merging the Programme Evaluation Organisation (**PEO**) and the Independent Evaluation Office (**IEO**).
 
-33. The **National Development Council (NDC)** was formed on **6 August 1952** under the chairmanship of the Prime Minister to coordinate development policy between the Centre and States.
 
-34. The primary constitutional function of the NDC was the **formal approval and review of Five-Year Plans**. Although its functions have been largely subsumed by NITI Aayog's Governing Council, no official government notification has formally abolished the council.
+32. The **National Development Council (NDC)** was formed on **6 August 1952** under the chairmanship of the Prime Minister to coordinate development policy between the Centre and States.
 
-35. The **Finance Commission** is a **constitutional body (Article 280)** appointed by the President every five years to recommend statutory tax devolution and grants-in-aid. In contrast, the former Planning Commission was a non-constitutional body that determined discretionary capital and developmental plan assistance.
 
-36. India's Five-Year Plans spanned from the **First Plan (1951–56)** to the **Twelfth Plan (2012–17)**. The 12th Plan was the final formal Five-Year Plan in Indian history before the adoption of NITI Aayog's 15-year Vision, 7-year Strategy, and 3-year Action Agenda.
+33. The primary constitutional function of the NDC was the **formal approval and review of Five-Year Plans**. Although its functions have been largely subsumed by NITI Aayog's Governing Council, no official government notification has formally abolished the council.
 
-37. The **First Five-Year Plan (1951–56)** was built on the **Harrod–Domar growth model** and prioritized agriculture, river valley irrigation projects, and energy infrastructure to mitigate post-Independence food shortages. Planned economic development formally commenced on **1 April 1951**.
 
-38. The **Second Five-Year Plan (1956–61)** was formulated by **Prof. P.C. Mahalanobis** and prioritized heavy basic industries, public sector expansion, and the establishment of a **"Socialistic Pattern of Society"** under the Industrial Policy Resolution (IPR) of 1956.
+34. The **Finance Commission** is a **constitutional body (Article 280)** appointed by the President every five years to recommend statutory tax devolution and grants-in-aid. In contrast, the former Planning Commission was a non-constitutional body that determined discretionary capital and developmental plan assistance.
 
-39. The period from **1966 to 1969** witnessed a **Plan Holiday**, during which three consecutive Annual Plans were formulated due to macroeconomic dislocations caused by the Indo-Pak War (1965), consecutive monsoon droughts, and foreign exchange crises.
 
-40. The **Fifth Five-Year Plan (1974–79)** established the twin objectives of **poverty alleviation ("Garibi Hatao")** and the attainment of **economic self-reliance** (achieving zero net foreign concessional aid). The plan was terminated a year early in 1978 by the Janata Party administration.
+35. India's Five-Year Plans spanned from the **First Plan (1951–56)** to the **Twelfth Plan (2012–17)**. The 12th Plan was the final formal Five-Year Plan in Indian history before the adoption of NITI Aayog's 15-year Vision, 7-year Strategy, and 3-year Action Agenda.
 
-41. The **Eleventh Five-Year Plan (2007–12)** adopted the core theme **"Towards Faster and More Inclusive Growth"**, setting an aggregate GDP target of **9%**, an agricultural growth target of **4%**, and an industrial growth target of **10–10.5%**.
 
-42. The **Twelfth Five-Year Plan (2012–17)** carried the vision **"Faster, More Inclusive and Sustainable Growth"**. The National Development Council approved an average GDP growth target of **8%** and prioritized environmental sustainability and massive infrastructure investment estimated at **USD 1 trillion**.
+36. The **First Five-Year Plan (1951–56)** was built on the **Harrod–Domar growth model** and prioritized agriculture, river valley irrigation projects, and energy infrastructure to mitigate post-Independence food shortages. Planned economic development formally commenced on **1 April 1951**.
 
-43. **Imperative (Command) Planning** completely replaces market mechanisms with state central allocation and mandatory directives (as in the former USSR). In contrast, **Indicative Planning** guides, incentivizes, and supplements market forces—the framework adopted by India during its post-1991 mixed economy evolution.
 
-44. The landmark **LPG Reforms (1991)**—Liberalisation, Privatisation, and Globalisation—were introduced under Prime Minister **P.V. Narasimha Rao** and Finance Minister **Dr. Manmohan Singh** to resolve a severe Balance of Payments (BoP) foreign exchange crisis.
+37. The **Second Five-Year Plan (1956–61)** was formulated by **Prof. P.C. Mahalanobis** and prioritized heavy basic industries, public sector expansion, and the establishment of a **"Socialistic Pattern of Society"** under the Industrial Policy Resolution (IPR) of 1956.
 
-45. An initial **first phase of deregulation and industrial delicensing** was initiated earlier in the mid-1980s under Prime Minister **Rajiv Gandhi**. However, comprehensive, systemic macroeconomic structural adjustment dates from July 1991.
 
-46. The **Rolling Plan (1978–80)** was introduced by the Janata Party government under Morarji Desai, based on development concepts articulated by Swedish Nobel laureate **Gunnar Myrdal** in *Asian Drama*, wherein annual performance was reviewed and targets rolled forward continuously.
+38. The period from **1966 to 1969** witnessed a **Plan Holiday**, during which three consecutive Annual Plans were formulated due to macroeconomic dislocations caused by the Indo-Pak War (1965), consecutive monsoon droughts, and foreign exchange crises.
 
-47. The pre-Independence **National Planning Committee (1938)** was established by Indian National Congress President **Netaji Subhash Chandra Bose**, with **Jawaharlal Nehru** serving as its Chairman.
 
-48. The **Bombay Plan (1944)** (*A Plan of Economic Development for India*) was drafted by leading private industrialists, including **J.R.D. Tata, G.D. Birla, Lala Shri Ram, Kasturbhai Lalbhai, A.D. Shroff, Purshottamdas Thakurdas, and John Mathai**. Prominent later figures like Dhirubhai Ambani were **not** associated with this document.
+39. The **Fifth Five-Year Plan (1974–79)** established the twin objectives of **poverty alleviation ("Garibi Hatao")** and the attainment of **economic self-reliance** (achieving zero net foreign concessional aid). The plan was terminated a year early in 1978 by the Janata Party administration.
 
-49. The **Gandhian Plan (1944)**, authored by **Sriman Narayan Agarwal**, advocated economic decentralization, cottage crafts, rural self-sufficiency, and village swaraj. Mahatma Gandhi philosophically opposed centralized, top-down bureaucratic industrial planning.
 
-50. The official acronym **NITI** expands to the **National Institution for Transforming India**.
-51. **National Income Aggregates & Formulas:** (1) **GDP at Market Price:** Total monetary value of all final goods and services produced within domestic territory in a financial year; (2) **GNP = GDP + NFIA** (Net Factor Income from Abroad); (3) **NDP = GDP - Depreciation** (Consumption of Fixed Capital); (4) **NNP at Factor Cost (National Income):** NNP at Market Price - Net Indirect Taxes (Indirect Taxes - Subsidies); (5) **Per Capita Income:** National Income / Total Population.
-52. **Base Year for GDP & Inflation in India:** Current base year for GDP calculation is **2011–12** (changed from 2004–05 in January 2015 by Central Statistics Office [CSO], now NSO); uses Gross Value Added (GVA) at basic prices methodology aligned with UN System of National Accounts (SNA 2008).
-53. **Sectors of Indian Economy (Contribution & Employment):** (1) **Primary Sector** (Agriculture, Forestry, Fishing, Mining): ~18% of GDP, employs ~45% of workforce; (2) **Secondary Sector** (Manufacturing, Construction, Electricity, Water): ~28% of GDP; (3) **Tertiary Sector** (Services - Trade, Hotels, Transport, Banking, Real Estate, Public Admin): ~54% of GDP ('Engine of Growth').
-54. **Evolution of Planning in India (Pre-Independence Milestones):** (1) **M. Visvesvaraya (1934):** First proposed planned economy for India in book *Planned Economy for India* (10-year plan); (2) **National Planning Committee (1938):** Set up by INC President Subhas Chandra Bose, chaired by **Jawaharlal Nehru**; (3) **Bombay Plan (1944):** Formulated by 8 leading industrialists (J.R.D. Tata, G.D. Birla, Purushottamdas Thakurdas, etc.) proposing 15-year plan of ₹10,000 crore emphasizing basic industries; (4) **Gandhian Plan (1944):** Formulated by **Shriman Narayan Agarwal** focusing on agriculture and cottage industries; (5) **People's Plan (1945):** Drafted by **M.N. Roy** on behalf of Indian Federation of Labour; (6) **Sarvodaya Plan (1950):** Drafted by **Jayaprakash Narayan** inspired by Gandhian and Vinoba Bhave ideals.
-55. **Planning Commission vs NITI Aayog:** Planning Commission established on **15 March 1950** by executive resolution (extra-constitutional, non-statutory body) under Jawaharlal Nehru; dissolved in August 2014; replaced by **NITI Aayog (National Institution for Transforming India)** established on **1 January 2015**; Chairperson is the **Prime Minister**; Vice-Chairperson appointed by PM (rank of Cabinet Minister); Governing Council comprises PM, all State Chief Ministers, and UT Lt. Governors; emphasizes **'Cooperative Federalism'** and bottom-up planning ('Team India Hub' & 'Knowledge and Innovation Hub').
-56. **Key Five Year Plans Highlights (1st to 12th):** (1) **1st Plan (1951–56):** Based on **Harrod-Domar Model**; focus on agriculture, irrigation, and power (Bhakra Nangal, Hirakud, Damodar Valley projects); exceeded target (achieved 3.6% vs 2.1%); (2) **2nd Plan (1956–61):** Based on **P.C. Mahalanobis Model** (Four-sector model); focus on **Rapid Industrialization & Heavy Capital Goods**; set up three public steel plants: **Bhilai** (USSR), **Rourkela** (West Germany), and **Durgapur** (UK); Industrial Policy Resolution 1956 ('Economic Constitution of India'); (3) **3rd Plan (1961–66):** Gadgil Yojana; aims: self-reliant and self-generating economy; shattered by Sino-Indian War (1962), Indo-Pak War (1965), and severe famine (1965–66) - most tragic failure (achieved 2.8% vs 5.6%).
-57. **Plan Holidays & Later Plans Milestones:** (1) **Plan Holidays (1966–69):** Three Annual Plans; Green Revolution launched (1966–67), devaluation of Rupee (June 1966); (2) **4th Plan (1969–74):** Objective: 'Growth with stability and progressive achievement of self-reliance'; nationalization of 14 commercial banks (1969); Pokhran-I Nuclear Test (1974); (3) **5th Plan (1974–79):** Drafted by D.D. Dhar; famous slogan **'Garibi Hatao'** (Poverty Eradication) and self-reliance; terminated 1 year early in 1978 by Janata Party Government.
-58. **Rolling Plan & 6th to 12th Plans:** (1) **Rolling Plan (1978–80):** Introduced by Janata Party under Morarji Desai based on Gunnar Myrdal concept; (2) **6th Plan (1980–85):** Direct assault on poverty via IRDP, NREP, TRYSEM; establishment of **NABARD (1982)** and **EXIM Bank (1982)**; (3) **7th Plan (1985–90):** Pranab Mukherjee model; 'Food, Work and Productivity'; launch of Jawahar Rozgar Yojana (JRY, 1989); (4) **8th Plan (1992–97):** John W. Muller model; launched post-1991 LPG reforms (New Economic Policy of Rao-Manmohan); recorded stellar 6.8% growth; (5) **12th Plan (2012–17):** Last Five Year Plan; theme: **'Faster, More Inclusive and Sustainable Growth'** (target 8%).
-59. **LPG Reforms of 1991 (New Economic Policy):** Triggered by catastrophic Balance of Payments (BOP) crisis (forex reserves plummeted to barely 2 weeks of imports); India pledged gold to Bank of England; Rao-Manmohan government devalued rupee twice (July 1991); dismantled **'License-Permit-Quota Raj'** (Industrial Licensing abolished for all except 18 industries, later reduced to only 4: aerospace/defense, hazardous chemicals, industrial explosives, tobacco/cigars); opened FDI and automatic route; disinvestment initiated.
-60. **Inclusive Growth & Human Development Index (HDI):** Formulated in 1990 by Pakistani economist **Mahbub ul Haq** and Nobel laureate **Amartya Sen**; published by UNDP; composite index based on 3 dimensions and 4 indicators: (1) **Long and healthy life:** Life Expectancy at Birth; (2) **Knowledge / Education:** Mean Years of Schooling (for adults 25+) and Expected Years of Schooling (for children); (3) **Decent Standard of Living:** GNI per capita (PPP $).
+40. The **Eleventh Five-Year Plan (2007–12)** adopted the core theme **"Towards Faster and More Inclusive Growth"**, setting an aggregate GDP target of **9%**, an agricultural growth target of **4%**, and an industrial growth target of **10–10.5%**.
+
+
+41. The **Twelfth Five-Year Plan (2012–17)** carried the vision **"Faster, More Inclusive and Sustainable Growth"**. The National Development Council approved an average GDP growth target of **8%** and prioritized environmental sustainability and massive infrastructure investment estimated at **USD 1 trillion**.
+
+
+42. **Imperative (Command) Planning** completely replaces market mechanisms with state central allocation and mandatory directives (as in the former USSR). In contrast, **Indicative Planning** guides, incentivizes, and supplements market forces—the framework adopted by India during its post-1991 mixed economy evolution.
+
+
+43. The landmark **LPG Reforms (1991)**—Liberalisation, Privatisation, and Globalisation—were introduced under Prime Minister **P.V. Narasimha Rao** and Finance Minister **Dr. Manmohan Singh** to resolve a severe Balance of Payments (BoP) foreign exchange crisis.
+
+
+44. An initial **first phase of deregulation and industrial delicensing** was initiated earlier in the mid-1980s under Prime Minister **Rajiv Gandhi**. However, comprehensive, systemic macroeconomic structural adjustment dates from July 1991.
+
+
+45. The **Rolling Plan (1978–80)** was introduced by the Janata Party government under Morarji Desai, based on development concepts articulated by Swedish Nobel laureate **Gunnar Myrdal** in *Asian Drama*, wherein annual performance was reviewed and targets rolled forward continuously.
+
+
+46. The pre-Independence **National Planning Committee (1938)** was established by Indian National Congress President **Netaji Subhash Chandra Bose**, with **Jawaharlal Nehru** serving as its Chairman.
+
+
+47. The **Bombay Plan (1944)** (*A Plan of Economic Development for India*) was drafted by leading private industrialists, including **J.R.D. Tata, G.D. Birla, Lala Shri Ram, Kasturbhai Lalbhai, A.D. Shroff, Purshottamdas Thakurdas, and John Mathai**. Prominent later figures like Dhirubhai Ambani were **not** associated with this document.
+
+
+48. The **Gandhian Plan (1944)**, authored by **Sriman Narayan Agarwal**, advocated economic decentralization, cottage crafts, rural self-sufficiency, and village swaraj. Mahatma Gandhi philosophically opposed centralized, top-down bureaucratic industrial planning.
+
+
+49. The official acronym **NITI** expands to the **National Institution for Transforming India**.
+
+50. **National Income Aggregates & Formulas:** (1) **GDP at Market Price:** Total monetary value of all final goods and services produced within domestic territory in a financial year; (2) **GNP = GDP + NFIA** (Net Factor Income from Abroad); (3) **NDP = GDP - Depreciation** (Consumption of Fixed Capital); (4) **NNP at Factor Cost (National Income):** NNP at Market Price - Net Indirect Taxes (Indirect Taxes - Subsidies); (5) **Per Capita Income:** National Income / Total Population.
+
+51. **Base Year for GDP & Inflation in India:** Current base year for GDP calculation is **2011–12** (changed from 2004–05 in January 2015 by Central Statistics Office [CSO], now NSO); uses Gross Value Added (GVA) at basic prices methodology aligned with UN System of National Accounts (SNA 2008).
+
+52. **Sectors of Indian Economy (Contribution & Employment):** (1) **Primary Sector** (Agriculture, Forestry, Fishing, Mining): ~18% of GDP, employs ~45% of workforce; (2) **Secondary Sector** (Manufacturing, Construction, Electricity, Water): ~28% of GDP; (3) **Tertiary Sector** (Services - Trade, Hotels, Transport, Banking, Real Estate, Public Admin): ~54% of GDP ('Engine of Growth').
+
+53. **Evolution of Planning in India (Pre-Independence Milestones):** (1) **M. Visvesvaraya (1934):** First proposed planned economy for India in book *Planned Economy for India* (10-year plan); (2) **National Planning Committee (1938):** Set up by INC President Subhas Chandra Bose, chaired by **Jawaharlal Nehru**; (3) **Bombay Plan (1944):** Formulated by 8 leading industrialists (J.R.D. Tata, G.D. Birla, Purushottamdas Thakurdas, etc.) proposing 15-year plan of ₹10,000 crore emphasizing basic industries; (4) **Gandhian Plan (1944):** Formulated by **Shriman Narayan Agarwal** focusing on agriculture and cottage industries; (5) **People's Plan (1945):** Drafted by **M.N. Roy** on behalf of Indian Federation of Labour; (6) **Sarvodaya Plan (1950):** Drafted by **Jayaprakash Narayan** inspired by Gandhian and Vinoba Bhave ideals.
+
+54. **Key Five Year Plans Highlights (1st to 12th):** (1) **1st Plan (1951–56):** Based on **Harrod-Domar Model**; focus on agriculture, irrigation, and power (Bhakra Nangal, Hirakud, Damodar Valley projects); exceeded target (achieved 3.6% vs 2.1%); (2) **2nd Plan (1956–61):** Based on **P.C. Mahalanobis Model** (Four-sector model); focus on **Rapid Industrialization & Heavy Capital Goods**; set up three public steel plants: **Bhilai** (USSR), **Rourkela** (West Germany), and **Durgapur** (UK); Industrial Policy Resolution 1956 ('Economic Constitution of India'); (3) **3rd Plan (1961–66):** Gadgil Yojana; aims: self-reliant and self-generating economy; shattered by Sino-Indian War (1962), Indo-Pak War (1965), and severe famine (1965–66) - most tragic failure (achieved 2.8% vs 5.6%).
+
+55. **Plan Holidays & Later Plans Milestones:** (1) **Plan Holidays (1966–69):** Three Annual Plans; Green Revolution launched (1966–67), devaluation of Rupee (June 1966); (2) **4th Plan (1969–74):** Objective: 'Growth with stability and progressive achievement of self-reliance'; nationalization of 14 commercial banks (1969); Pokhran-I Nuclear Test (1974); (3) **5th Plan (1974–79):** Drafted by D.D. Dhar; famous slogan **'Garibi Hatao'** (Poverty Eradication) and self-reliance; terminated 1 year early in 1978 by Janata Party Government.
+
+56. **Rolling Plan & 6th to 12th Plans:** (1) **Rolling Plan (1978–80):** Introduced by Janata Party under Morarji Desai based on Gunnar Myrdal concept; (2) **6th Plan (1980–85):** Direct assault on poverty via IRDP, NREP, TRYSEM; establishment of **NABARD (1982)** and **EXIM Bank (1982)**; (3) **7th Plan (1985–90):** Pranab Mukherjee model; 'Food, Work and Productivity'; launch of Jawahar Rozgar Yojana (JRY, 1989); (4) **8th Plan (1992–97):** John W. Muller model; launched post-1991 LPG reforms (New Economic Policy of Rao-Manmohan); recorded stellar 6.8% growth; (5) **12th Plan (2012–17):** Last Five Year Plan; theme: **'Faster, More Inclusive and Sustainable Growth'** (target 8%).
+
+57. **LPG Reforms of 1991 (New Economic Policy):** Triggered by catastrophic Balance of Payments (BOP) crisis (forex reserves plummeted to barely 2 weeks of imports); India pledged gold to Bank of England; Rao-Manmohan government devalued rupee twice (July 1991); dismantled **'License-Permit-Quota Raj'** (Industrial Licensing abolished for all except 18 industries, later reduced to only 4: aerospace/defense, hazardous chemicals, industrial explosives, tobacco/cigars); opened FDI and automatic route; disinvestment initiated.
+
+58. **Inclusive Growth & Human Development Index (HDI):** Formulated in 1990 by Pakistani economist **Mahbub ul Haq** and Nobel laureate **Amartya Sen**; published by UNDP; composite index based on 3 dimensions and 4 indicators: (1) **Long and healthy life:** Life Expectancy at Birth; (2) **Knowledge / Education:** Mean Years of Schooling (for adults 25+) and Expected Years of Schooling (for children); (3) **Decent Standard of Living:** GNI per capita (PPP $).
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -242,7 +297,7 @@ hide:
 - **HD Model vs PC Model:**
   - **1st Plan = HD:** **H**arrod-**D**omar = **H**ydel / Dams (Bhakra Nangal, DVC, Hirakud) & Agriculture.
   - **2nd Plan = PC:** **P**ublic **C**apital / **P**.C. Mahalanobis = Heavy steel plants (Bhilai, Durgapur, Rourkela).
-- **11th vs 12th Plan Theme Trap:**
+- **11th vs 12th Plan Theme Distinction:**
   - **11th Plan:** Faster and More **Inclusive** Growth.
   - **12th Plan:** Faster, More Inclusive and **Sustainable** Growth (Adds the 'S' for Sustainability).
 - **Poverty Slogan vs Program:**
@@ -289,7 +344,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> A/R logic:** Decide from the stem options; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** National income estimation methods; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
 
 **Ans: A.** Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
   </div>

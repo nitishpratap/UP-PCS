@@ -14,37 +14,65 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. The climate ladder is **UNFCCC 1992 → Kyoto 1997 → Paris 2015**.
+
 2. **Kyoto** (क्योटो) set binding targets mainly for **Annex-I** parties. **Paris** uses universal **NDCs** for all parties.
+
 3. **Montreal** protects the ozone layer. **Kyoto / Paris / UNFCCC** are climate instruments. Never swap Montreal for climate mitigation (जलवायु शमन).
-4. **CBD (1992)** is the biodiversity convention. **Cartagena** is the biosafety protocol under CBD.
+
+4. **Kunming-Montreal Global Biodiversity Framework (GBF 2022):** Adopted at CBD COP15; establishes 4 global goals for 2050 and 23 target benchmarks for 2030, headlined by Target 3 ('30x30 Target') to protect at least 30% of terrestrial, inland water, and coastal/marine areas globally by 2030 through protected area systems and OECMs.
+
 5. **Ramsar (1971)** covers wetlands. **CITES (1973)** (साइट्स) covers wildlife **trade** (पण्याध्यक्ष). **CMS / Bonn (1979)** covers **migratory** species.
+
 6. **Basel (1989)** covers hazardous **waste**. **Rotterdam (1998)** covers hazardous **chemicals** through the PIC procedure (प्रक्रिया).
-7. **Stockholm Convention (2001)** (स्टॉकहोम संधि) covers **POPs** such as DDT and PCBs. It is **not** the Stockholm Conference of **1972**.
+
+7. **High Seas Treaty (BBNJ Agreement, 2023):** Historic legally binding instrument adopted under UNCLOS in June 2023; governs Biodiversity Beyond National Jurisdiction (covering nearly two-thirds of global oceans); provides for establishing marine protected areas on the high seas and sharing benefits from Marine Genetic Resources (MGRs).
+
 8. **Minamata (2013)** covers **mercury**.
+
 9. UNFCCC was opened at **Rio 1992**. Its secretariat sits in **Bonn**. Annual COP meetings drive negotiations.
+
 10. CITES is not the IUCN (आईयूसीएन) Red List. CMS is not CITES. Trade rules and migration treaties are different tools.
-11. Ramsar “wise use” allows sustainable human use of wetlands — it is not a total ban slogan.
+
+11. **Nagoya-Kuala Lumpur Supplementary Protocol (2010):** Supplementary protocol to the Cartagena Protocol on Biosafety; provides international rules and civil liability procedures for response measures and remediation in the event of damage resulting from the transboundary movement of living modified organisms (LMOs).
+
 12. Paris Agreement year fact is **2015**. Kyoto year fact is **1997**. Montreal year fact is **1987**.
-13. A stem that says Kyoto is about “saving water” is false. Kyoto is climate.
+
+13. **UNEP Global Plastics Treaty Mandate (INC Process):** Adopted pursuant to UNEA Resolution 5/14 in Nairobi (March 2022); mandates an Intergovernmental Negotiating Committee (INC) to draft an internationally legally binding treaty addressing the entire lifecycle of plastics, from chemical design and production to consumption and waste disposal.
+
 14. Stockholm **1972** created the UNEP (संयुक्त राष्ट्र पर्यावरण कार्यक्रम) moment. Stockholm **2001** is the POPs treaty. Keep the two Stockholms apart.
+
 15. Basel moves on waste shipment and disposal. Rotterdam’s PIC is prior informed consent for chemicals trade.
-16. CBD’s three objectives are conservation, sustainable use, and fair benefit-sharing from genetic resources.
-17. CMS protects migratory animals across borders. CITES controls international commercial trade in listed species.
-18. Minamata’s mercury focus includes artisanal gold mining and product phase-downs in teaching notes.
+
+16. **International Solar Alliance (ISA) Framework:** Intergovernmental treaty-based organization launched jointly by India and France at COP21 Paris (2015); open to all 193 UN member states; headquartered at Gwal Pahari in Gurugram, Haryana; operates flagship programs like 'One Sun One World One Grid' (OSOWOG).
+
+17. **Coalition for Disaster Resilient Infrastructure (CDRI):** Global multi-stakeholder partnership launched by the Prime Minister of India at the 2019 UN Climate Action Summit in New York; secretariat based in New Delhi; promotes the resilience of new and existing infrastructure systems to climate and disaster risks.
+
+18. **International Big Cat Alliance (IBCA):** Global mega-conservation coalition launched by India in April 2023 to commemorate 50 years of Project Tiger; headquartered in India; provides financial and technical assistance for the conservation of seven major big cats: Tiger, Lion, Leopard, Snow Leopard, Cheetah, Jaguar, and Puma.
+
 19. UNFCCC is the parent framework; Kyoto and Paris are protocols/agreements under that climate family.
-20. Do not put Ramsar, CITES, or CBD into the climate-mitigation answer slot when Kyoto is present.
-21. UP Ramsar geography traps belong beside Ramsar treaty facts but do not change the 1971 identity.
+
+20. **Basel Ban Amendment (In Force December 2019):** Crucial amendment to the Basel Convention prohibiting all exports of hazardous wastes (including electronic waste and obsolete ships) from Annex VII parties (OECD, EU, Liechtenstein) to non-Annex VII developing countries for disposal or recycling.
+
+21. **Rotterdam Convention Prior Informed Consent (PIC) Mechanics:** Covers hazardous pesticides and industrial chemicals that have been banned or severely restricted for health/environmental reasons; exporting parties cannot ship listed chemicals without the explicit Prior Informed Consent of the designated national authority of the importing country.
+
 22. Rotterdam is chemicals PIC, not mercury (Minamata) and not POPs listing (Stockholm 2001 (स्टॉकहोम संधि)).
-23. Paris NDCs are nationally determined. Kyoto Annex-I targets were top-down binding for listed developed parties.
-24. Bonn Convention means **CMS**, not the UNFCCC Bonn secretariat alone.
-25. **CBD** opened at **Rio 1992** with three objectives: **conservation**, **sustainable use**, and **fair benefit-sharing** of genetic resources.
-26. **Cartagena Protocol** = biosafety / LMOs.
-27. **Nagoya Protocol (2010)** = Access and Benefit Sharing (ABS).
-28. **World Wetlands Day (विश्व आर्द्रभूमि दिवस) = 2 February** (Ramsar adoption date).
-29. **Montreux Record** = Ramsar sites with adverse / likely adverse ecological change from human interference.
-30. **CITES** regulates **international trade** in endangered wild fauna (प्राणीजात) and flora (वनस्पति).
-31. **World Wildlife Day (विश्व वन्यजीव दिवस) = 3 March** (CITES adoption date).
-32. **Not** the same as the **Stockholm Conference 1972** that created UNEP.
+
+23. **Minamata Convention Mercury COP Decisions:** COP decisions have phased out the manufacture, import, and export of mercury-containing clinical thermometers, blood pressure monitors, and skin-lightening cosmetics (>1 ppm mercury); requires parties to phase down dental amalgam and regulate artisanal and small-scale gold mining (ASGM).
+
+24. **Cartagena Protocol** = biosafety / LMOs.
+
+25. **Nagoya Protocol (2010)** = Access and Benefit Sharing (ABS).
+
+26. **World Wetlands Day (विश्व आर्द्रभूमि दिवस) = 2 February** (Ramsar adoption date).
+
+27. **CITES Tripartite Appendices System:** Appendix I includes ~1,000 species threatened with extinction (commercial trade prohibited, non-commercial trade requires export and import permits); Appendix II includes ~38,000 species not necessarily threatened with extinction (trade strictly controlled via export permits); Appendix III includes species listed at request of a specific member state.
+
+28. **Global Environment Facility (GEF) Trust Architecture:** Established on the eve of the 1992 Rio Earth Summit; serves as the designated financial mechanism for five major multilateral environmental conventions: CBD, UNFCCC, UNCCD, Stockholm Convention on POPs, and Minamata Convention on Mercury; headquarters in Washington, D.C.
+
+29. **World Wildlife Day (विश्व वन्यजीव दिवस) = 3 March** (CITES adoption date).
+
+30. **Not** the same as the **Stockholm Conference 1972** that created UNEP.
+
 
 ## 📊 Quick Reference Grid
 

@@ -36,7 +36,7 @@ hide:
 10. **Satavahana Ship-Type Coins**: Satavahana rulers primarily struck coins in **lead, potin, copper, and bronze**; King **Yajna Sri Satakarni** issued distinctive coins featuring a **double-masted ship**, proving Satavahana maritime supremacy and Deccan overseas trade in the Bay of Bengal.
 11. **Gupta Imperial Gold Dinara**: Gupta gold coins were termed **Dinara** (दीनार, derived from Roman *denarius* via Kushana); they weighed between **120 and 144 grains** (Suvarna standard under Skandagupta) and represent the pinnacle of ancient Indian numismatic art.
 12. **Gupta Gold Types**: Chandragupta I introduced the **King-and-Queen type** (with Kumaradevi); Samudragupta minted the **Lyrist, Ashwamedha, Archer, Battle-Axe, and Tiger-Slayer types**; Chandragupta II issued the **Archer, Lion-Slayer, and Chhatra (Umbrella) types**; Kumaragupta I introduced the **Peacock (Karttikeya) type**.
-13. **Chandragupta II's Shaka-Victory Proof — Silver Rupaka**: The conclusive numismatic proof of Chandragupta II's conquest of the Western Shakas of Malwa/Gujarat is his introduction of **silver coins** (*Rupaka* / रूपक) weighing **about 33 grains**, mimicking Shaka hemidrachms. Gold dinara is a classic distractor!
+13. **Chandragupta II's Shaka-Victory Proof — Silver Rupaka**: The conclusive numismatic proof of Chandragupta II's conquest of the Western Shakas of Malwa/Gujarat is his introduction of **silver coins** (*Rupaka* / रूपक) weighing **about 33 grains**, closely modelled on Shaka silver drachms (whereas gold coins were called *Dinaras* weighing ~120–144 grains).
 14. **Decline of Coinage in Post-Gupta Era**: After Skandagupta, the gold content in imperial dinaras deteriorated, and after the Guptas, metallic coinage declined sharply across North India—a hallmark of growing feudal localism and demonetization described by historians as "Indian Feudalism".
 15. **Cowries in Daily Market Exchange**: Chinese pilgrims Faxian and Xuanzang noted that while high-value transactions utilized gold and silver, ordinary retail market purchases in Gupta and Post-Gupta India relied heavily on **cowrie shells** (*kavadi*).
 16. **Shreni (Guild) Definition & Structure**: A **Shreni** (श्रेणी) was an autonomous corporation of artisans, craftsmen, or merchants belonging to the **same trade/profession** (e.g., weavers, oil-pressers, potters); headed by a **Shreshthin** (or *Jyeshthaka*).
@@ -250,7 +250,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Both 1 and 2 are correct. Chandragupta II Vikramaditya issued silver coins (*rupaka*) closely modeled on the Western Shaka Kshatrapa silver drachms (~33 grains) to commemorate his conquest of Gujarat and Saurashtra. Gold dinaras (~120–144 grains) are the classic exam distractor.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Both 1 and 2 are correct. Chandragupta II Vikramaditya issued silver coins (*rupaka*) closely modeled on the Western Shaka Kshatrapa silver drachms (~33 grains) to commemorate his conquest of Gujarat and Saurashtra. Gold coins of the Guptas were called Dinaras (~120–144 grains).</div>
   </div>
 </div>
 
@@ -259,13 +259,13 @@ hide:
     <span class="pyq-num">Q3</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
   </div>
-  <div class="pyq-stem">From which archaeological site of the Indus Valley Civilization are figures or models of boats found?</div>
+  <div class="pyq-stem">With reference to ancient Indian guilds (Shrenis), which of the following statements is/are correct?<br><br>1. Shrenis functioned as financial banks where individuals could deposit money on interest.<br>2. Guilds possessed their own customary laws and exercised judicial authority over their members.</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Dholavira and Bhagatrav</div><div class="pyq-opt"><span class="opt-letter">B</span> Harappa and Kot Diji</div><div class="pyq-opt"><span class="opt-letter">C</span> Mohenjo-daro and Lothal</div><div class="pyq-opt"><span class="opt-letter">D</span> Kalibangan and Ropar</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> 1 only</div><div class="pyq-opt"><span class="opt-letter">B</span> 2 only</div><div class="pyq-opt"><span class="opt-letter">C</span> Both 1 and 2</div><div class="pyq-opt"><span class="opt-letter">D</span> Neither 1 nor 2</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Terracotta boat models and representations on seals have been excavated from **Mohenjo-daro** (seal with boat and mast) and **Lothal** (terracotta boat models with provision for oars and masts). Lothal also possesses the world's earliest artificial tidal dockyard.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> In ancient India, Shrenis (merchant and craft guilds) had organizational autonomy: they received deposits and paid interest (attested by Mandasor inscription and Dharmashastras) and settled disputes among members using guild laws (Shreni-dharma).</div>
   </div>
 </div>
 

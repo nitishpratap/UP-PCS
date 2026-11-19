@@ -14,55 +14,93 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Thomas Robert Malthus** published his seminal work *An Essay on the Principle of Population* in **1798**.
+
 2. Malthus postulated that population increases in **Geometric Progression** ($1, 2, 4, 8, 16...$) while food production increases in **Arithmetic Progression** ($1, 2, 3, 4, 5...$).
+
 3. According to Malthus, unchecked population has the biological tendency to **double every 25 years**.
+
 4. Malthusian checks are classified into two categories: **Preventive Checks** (man-made, moral restraint) and **Positive Checks** (nature-induced, famines/wars/diseases).
+
 5. The **Demographic Transition Theory (DTT)** was originally formulated by **Warren S. Thompson (1929)** and developed by **Frank W. Notestein (1945)**.
+
 6. The Demographic Transition Theory explains the transition from high birth and death rates to low birth and death rates as an economy modernizes.
+
 7. **Stage 1 (High Stationary)** of DTT is characterized by high birth rates, high death rates, and a stable, low population.
-8. **Stage 2 (Early Expanding)** of DTT is characterized by high birth rates and rapidly falling death rates, leading to a **Population Explosion**.
-9. **Stage 3 (Late Expanding)** of DTT is characterized by rapidly falling birth rates and low death rates, with population growth slowing down.
-10. **Stage 4 (Low Stationary)** of DTT is characterized by low birth rates, low death rates, and a stable, mature population.
-11. **India is currently in Stage 3 (Late Expanding Phase)** of the Demographic Transition.
-12. **India prior to 1921** was in **Stage 1 (High Stationary Phase)** of the Demographic Transition.
-13. The **Optimum Population Theory** was propounded by English economist **Edwin Cannan** in his 1924 book *Wealth*.
-14. Optimum population is defined as that population size which yields the **maximum output / real income per capita**.
-15. **Hugh Dalton** formulated the degree of maladjustment equation: **$M = (A - O) / O$**, where $A$ is Actual Population and $O$ is Optimum Population.
-16. If $M > 0$ in Dalton's formula, the country is suffering from **Overpopulation**; if $M < 0$, it is **Underpopulated**.
-17. **Karl Marx** rejected Malthusian population theory, arguing that overpopulation and poverty are products of **capitalist exploitation**, not natural laws.
-18. Marx introduced the concept of the **"Industrial Reserve Army of Labour"**, created by machinery displacing human workers.
-19. **Ester Boserup (1965)** propounded that population pressure acts as an engine of agricultural innovation and intensification.
-20. In Indian demographic history, **Phase I (1901–1921)** was the period of **stagnant / stationary population**.
-21. The **Year 1921** is universally termed **"The Year of the Great Divide"** because population registered a negative growth of **-0.31%**.
-22. The 1918 **Influenza (Spanish Flu) Pandemic** killed an estimated 14 million people (approx. 5% of India's population), causing negative growth in 1911–1921.
-23. **Phase II (1921–1951)** in India was characterized by **steady, moderate population growth**.
-24. **Phase III (1951–1981)** in India was characterized by **rapid high growth / Population Explosion**.
-25. India's decadal population growth rate peaked historically during the decade **1961–1971 at 24.80%**.
-26. **Phase IV (1981–2011+)** in India is characterized by **high growth with clear signs of slowing down**.
-27. India's decadal population growth rate dropped from **21.54%** (1991–2001) to **17.70%** (2001–2011).
-28. India's annual exponential population growth rate in Census 2011 was **1.64%** (down from 1.97% in 2001).
-29. **Natural Increase of Population** is calculated as: **Crude Birth Rate (CBR) minus Crude Death Rate (CDR)**.
-30. According to the **Rule of 70**, population doubling time is approximately **70 divided by the annual percentage growth rate**.
-31. At an annual growth rate of 1.64%, India's population doubling time is approximately **42.7 years**.
-32. The concept of **Demographic Dividend** refers to the economic growth advantage when the share of the working-age population (**15–59 years**) exceeds the dependent population.
-33. India entered its demographic dividend window around **2005–06**, which is expected to last until roughly **2055–56**.
-34. The **Dependency Ratio** is calculated as: $[(	ext{Population } 0-14 + 	ext{Population } 60+) / 	ext{Working-Age Population } 15-59] 	imes 100$.
-35. The **Total Fertility Rate (TFR)** required for population stabilization (Replacement Level) is **2.1 children per woman**.
-36. As per the **National Family Health Survey-5 (NFHS-5, 2019-21)**, India's national TFR declined to **2.0**, dropping below the replacement level of 2.1.
-37. **Henry George** in *Progress and Poverty* (1879) argued that poverty arises from land monopoly and landlord rent extraction, not overpopulation.
-38. **Paul R. Ehrlich** published the Neo-Malthusian bestseller *The Population Bomb* in **1968**.
-39. The **Club of Rome** published the influential environmental report *The Limits to Growth* in **1972**, warning of resource exhaustion from exponential growth.
-40. The **Simon-Ehrlich Wager (1980)** between Julian Simon (cornucopian economist) and Paul Ehrlich proved Ehrlich wrong when prices of 5 raw metals fell over 10 years.
-41. **Julian Simon** in *The Ultimate Resource* (1981) argued that human intellect and labour are the ultimate economic resource.
-42. A **Population Pyramid** with a broad base and sharply tapering top indicates a **young population with high birth and high mortality rates** (Stage 1 or 2).
-43. A **Stationary / Bell-shaped Population Pyramid** with nearly equal base and middle indicates **low birth and death rates** (Stage 3 or 4).
-44. An **Inverted / Urn-shaped Population Pyramid** with a narrow base and broad top indicates an **aging population with sub-replacement fertility** (Stage 5).
-45. In India, **Kerala and Tamil Nadu** were the first major States to achieve below-replacement level fertility (TFR $< 2.1$).
-46. Among large Indian States, **Bihar (TFR ~3.0)** and **Uttar Pradesh (TFR ~2.4 in NFHS-5)** still retain fertility above replacement level.
-47. India was the **first country in the world** to launch a National Family Planning Programme in **1952**.
-48. The **National Population Policy (NPP) 2000** aimed to achieve population stabilization in India by the year **2045** (subsequently revised to 2070).
-49. The **J-Curve of Population Growth** represents exponential / unrestricted population growth under ideal environmental conditions.
-50. The **S-Curve (Logistic Growth Curve)** represents population growth that stabilizes at the environment's **Carrying Capacity ($K$)**.
+
+8. **India is currently in Stage 3 (Late Expanding Phase)** of the Demographic Transition.
+
+9. **India prior to 1921** was in **Stage 1 (High Stationary Phase)** of the Demographic Transition.
+
+10. The **Optimum Population Theory** was propounded by English economist **Edwin Cannan** in his 1924 book *Wealth*.
+
+11. Optimum population is defined as that population size which yields the **maximum output / real income per capita**.
+
+12. **Hugh Dalton** formulated the degree of maladjustment equation: **$M = (A - O) / O$**, where $A$ is Actual Population and $O$ is Optimum Population.
+
+13. If $M > 0$ in Dalton's formula, the country is suffering from **Overpopulation**; if $M < 0$, it is **Underpopulated**.
+
+14. **Karl Marx** rejected Malthusian population theory, arguing that overpopulation and poverty are products of **capitalist exploitation**, not natural laws.
+
+15. Marx introduced the concept of the **"Industrial Reserve Army of Labour"**, created by machinery displacing human workers.
+
+16. **Ester Boserup (1965)** propounded that population pressure acts as an engine of agricultural innovation and intensification.
+
+17. In Indian demographic history, **Phase I (1901–1921)** was the period of **stagnant / stationary population**.
+
+18. The **Year 1921** is universally termed **"The Year of the Great Divide"** because population registered a negative growth of **-0.31%**.
+
+19. The 1918 **Influenza (Spanish Flu) Pandemic** killed an estimated 14 million people (approx. 5% of India's population), causing negative growth in 1911–1921.
+
+20. **Phase II (1921–1951)** in India was characterized by **steady, moderate population growth**.
+
+21. **Phase III (1951–1981)** in India was characterized by **rapid high growth / Population Explosion**.
+
+22. India's decadal population growth rate peaked historically during the decade **1961–1971 at 24.80%**.
+
+23. **Phase IV (1981–2011+)** in India is characterized by **high growth with clear signs of slowing down**.
+
+24. India's decadal population growth rate dropped from **21.54%** (1991–2001) to **17.70%** (2001–2011).
+
+25. India's annual exponential population growth rate in Census 2011 was **1.64%** (down from 1.97% in 2001).
+
+26. **Natural Increase of Population** is calculated as: **Crude Birth Rate (CBR) minus Crude Death Rate (CDR)**.
+
+27. According to the **Rule of 70**, population doubling time is approximately **70 divided by the annual percentage growth rate**.
+
+28. The concept of **Demographic Dividend** refers to the economic growth advantage when the share of the working-age population (**15–59 years**) exceeds the dependent population.
+
+29. India entered its demographic dividend window around **2005–06**, which is expected to last until roughly **2055–56**.
+
+30. The **Dependency Ratio** is calculated as: $[(	ext{Population } 0-14 + 	ext{Population } 60+) / 	ext{Working-Age Population } 15-59] 	imes 100$.
+
+31. The **Total Fertility Rate (TFR)** required for population stabilization (Replacement Level) is **2.1 children per woman**.
+
+32. **Demographic Window of Opportunity:** As India entered the late-expanding phase of demographic transition, the working-age population (15–59 years) expanded to over 63%, pushing the total dependency ratio down to ~57 per 100 workers and creating a demographic dividend projected to peak around 2040.
+
+33. **Henry George** in *Progress and Poverty* (1879) argued that poverty arises from land monopoly and landlord rent extraction, not overpopulation.
+
+34. **Paul R. Ehrlich** published the Neo-Malthusian bestseller *The Population Bomb* in **1968**.
+
+35. The **Club of Rome** published the influential environmental report *The Limits to Growth* in **1972**, warning of resource exhaustion from exponential growth.
+
+36. The **Simon-Ehrlich Wager (1980)** between Julian Simon (cornucopian economist) and Paul Ehrlich proved Ehrlich wrong when prices of 5 raw metals fell over 10 years.
+
+37. **Julian Simon** in *The Ultimate Resource* (1981) argued that human intellect and labour are the ultimate economic resource.
+
+38. A **Population Pyramid** with a broad base and sharply tapering top indicates a **young population with high birth and high mortality rates** (Stage 1 or 2).
+
+39. In India, **Kerala and Tamil Nadu** were the first major States to achieve below-replacement level fertility (TFR $< 2.1$).
+
+40. Among large Indian States, **Bihar (TFR ~3.0)** and **Uttar Pradesh (TFR ~2.4 in NFHS-5)** still retain fertility above replacement level.
+
+41. India was the **first country in the world** to launch a National Family Planning Programme in **1952**.
+
+42. The **National Population Policy (NPP) 2000** aimed to achieve population stabilization in India by the year **2045** (subsequently revised to 2070).
+
+43. The **J-Curve of Population Growth** represents exponential / unrestricted population growth under ideal environmental conditions.
+
+44. The **S-Curve (Logistic Growth Curve)** represents population growth that stabilizes at the environment's **Carrying Capacity ($K$)**.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -93,7 +131,7 @@ Post-2011 (Present)   ──► Declining Fertility toward Sub-Replacement (NFHS
 
 | Demographic Theory | Propounder / Key Scholars | Publication & Year | Central Hypothesis & Core Doctrine | Primary Mechanisms & Solutions |
 | :--- | :--- | :--- | :--- | :--- |
-| **Malthusian Theory of Population** | **Thomas Robert Malthus** (English Economist & Clergyman) | *An Essay on the Principle of Population* (**1798**) | • Population increases in **Geometric Progression** ($1, 2, 4, 8, 16, 32...$), doubling every 25 years.<br>• Food production increases in **Arithmetic Progression** ($1, 2, 3, 4, 5, 6...$) due to diminishing returns to land.<br>• Population growth inevitably outstrips food supply, causing widespread starvation (**Malthusian Trap**). | Two checks to restore balance:<br>1. **Preventive Checks** (Man-made): Moral restraint, celibacy, delayed marriage.<br>2. **Positive Checks** (Nature's cruel intervention): Famines, pestilence, epidemics, wars. |
+| **Malthusian Theory of Population** | **Thomas Robert Malthus** (English Economist & Clergyman) | *An Essay on the Principle of Population* (**1798**) | • Population increases in **Geometric Progression** ($1, 2, 4, 8, 16, 32...$), doubling every 25 years.<br>• Food production increases in **Arithmetic Progression** ($1, 2, 3, 4, 5, 6...$) due to diminishing returns to land.<br>• Population growth inevitably outstrips food supply, causing widespread starvation (**Malthusian Distinction:**). | Two checks to restore balance:<br>1. **Preventive Checks** (Man-made): Moral restraint, celibacy, delayed marriage.<br>2. **Positive Checks** (Nature's cruel intervention): Famines, pestilence, epidemics, wars. |
 | **Demographic Transition Theory (DTT)** | **Warren S. Thompson** (1929), **Frank W. Notestein** (1945), **C. P. Blacker** (1947) | *Plenty of People* (Notestein, 1945) | Population growth passes through sequential stages driven by economic development and industrialization:<br>• Stage 1: High Birth & Death Rates $\implies$ Low Growth.<br>• Stage 2: High Birth & Falling Death Rates $\implies$ Population Explosion.<br>• Stage 3: Falling Birth & Low Death Rates $\implies$ Slowing Growth.<br>• Stage 4: Low Birth & Low Death Rates $\implies$ Stationary Population. | Transition occurs naturally as agrarian traditional societies industrialise, urbanise, educate women, and adopt modern healthcare. |
 | **Optimum Population Theory** | **Edwin Cannan** (1924); refined by **Alexander Carr-Saunders**, **Hugh Dalton**, **Lionel Robbins** | *Wealth* (Edwin Cannan, 1924) | **Optimum Population** is that specific size of population which, given natural resources, capital stock, and state of technology, yields the **Maximum Per Capita Output / Maximum Real Income per Head**. | **Dalton's Maladjustment Formula**:<br>$$M = rac{A - O}{O}$$<br>• $M > 0$: Overpopulation.<br>• $M < 0$: Underpopulation.<br>• $M = 0$: Perfect Optimum. |
 | **Marxian Theory of Population** | **Karl Marx** (German Philosopher & Economist) | *Das Kapital* (**1867**) | Rejected Malthus completely. Held that **there is no universal, eternal law of population**. Overpopulation and poverty are inherent structural evils created by the **capitalist mode of production** and unequal distribution of wealth. | Capitalists accumulate machinery, displacing workers to create an **"Industrial Reserve Army of Labour"** to depress wages. Solution: Socialist restructuring and equitable distribution. |

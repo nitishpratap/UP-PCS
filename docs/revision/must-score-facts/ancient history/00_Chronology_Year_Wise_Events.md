@@ -26,7 +26,7 @@ hide:
 1. Culture ladder: **Palaeolithic → Mesolithic → Neolithic → Chalcolithic → Iron Age / NBPW**.
 2. Harappan: **Early c. 3300–2600 → Mature c. 2600–1900 → Late c. 1900–1300 BCE**.
 3. Vedic: **Early / Rigvedic c. 1500–1000 → Later Vedic c. 1000–600 BCE**.
-4. Religious founders (traditional coaching dates): **Mahavira c. 599–527 BCE**; **Buddha c. 563–483 BCE**.
+4. **Chronology of Great Religious Reformers:** **Vardhamana Mahavira (c. 599–527 BCE)**; **Gautama Buddha (c. 563–483 BCE)**.
 5. Magadha dynasties: **Haryanka → Shishunaga → Nanda → Maurya**.
 6. Magadha kings: **Bimbisara → Ajatashatru** (Haryanka peak) → **Udayin** (Pataliputra capital) → **Shishunaga** (takes Avanti) → **Mahapadma / Dhana Nanda**.
 7. **Alexander 326–325 BCE** (Hydaspes vs Porus; mutiny at Beas) → **Chandragupta Maurya c. 321 BCE**.
@@ -41,8 +41,8 @@ hide:
 16. Science tags: **Aryabhata** (born **476 CE**); **Varahamihira**; **Brahmagupta 628 CE**.
 17. **Harsha 606–647 CE**; defeated on the Narmada by **Pulakeshin II** (Aihole / Ravikirti).
 18. South spine: **Sangam → Satavahana → Pallava → Badami Chalukya → Rashtrakuta → Imperial Chola** (later = Medieval).
-19. Do not swap **Fa-Hien / Xuanzang** or **Chandragupta Maurya / Chandragupta I / Chandragupta II**.
-20. Do not swap **First Buddhist Council (Rajagriha)** with **Third (Pataliputra / Ashoka)** or **Fourth (Kanishka)**.
+19. **Chronological Sequence of Foreign Pilgrims:** **Fa-Hien (399–414 CE, Chandragupta II)** → **Xuanzang (630–645 CE, Harsha)** → **I-tsing (671–695 CE, Post-Harsha)**.
+20. **Buddhist Councils Chronological Spine:** 1st Council: **Rajagriha (483 BCE, Ajatashatru)** → 2nd Council: **Vaishali (383 BCE, Kalasoka)** → 3rd Council: **Pataliputra (250 BCE, Ashoka)** → 4th Council: **Kundalvana, Kashmir (72 CE, Kanishka)**.
 21. Pottery clock: **OCP → PGW → NBPW** sits beside the culture ladder for doab stems.
 22. Invader order into NW India: **Greeks → Sakas → Kushans** (Parthians bridge Shaka and Kushan).
 23. Seleucus–Chandragupta treaty **~305–303 BCE** (500 elephants; Megasthenes). Diadochi **Ipsus 301 BCE**.
@@ -154,7 +154,7 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron / PGW age; Kuru-Panchala real
 | **Gupta Era** | **319–320 CE** | Coronation of Chandragupta I | **CE year − 319** |
 | **Harsha Era** | **606 CE** | Accession of Harshavardhana to throne of Thanesar | **CE year − 606** |
 
-> **Crucial Formula Trap:** Difference between Vikrama Era (57 BCE) and Saka Era (78 CE) = **57 + 78 = 135 years**. To convert Vikrama year to Saka year: Subtract 135.
+> **Crucial Formula Distinction:** Difference between Vikrama Era (57 BCE) and Saka Era (78 CE) = **57 + 78 = 135 years**. To convert Vikrama year to Saka year: Subtract 135.
 
 ### 2. Ancient Indian Dynasties — Chronological Succession Spine
 

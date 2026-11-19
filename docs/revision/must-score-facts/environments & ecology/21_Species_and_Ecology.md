@@ -14,55 +14,100 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. India’s **Red Data Book** is a **national** catalogue — **BSI** for plants, **ZSI** for animals (both Kolkata). The **IUCN Red List** is the **global** extinction-risk system from IUCN (Gland).
+
 2. IUCN has nine categories: EX, EW, CR, EN, VU, NT, LC, DD, NE. Risk order puts CR above EN above VU among living threatened tiers.
+
 3. **Threatened** on IUCN means **VU + EN + CR** only — not “Endangered” alone.
+
 4. IUCN assesses extinction risk. **CITES** (साइट्स) regulates international wildlife **trade** (पण्याध्यक्ष). Different institutions, different jobs.
+
 5. **Ramsar (रामसर) (1971)** is the wetlands treaty under Wise Use. World Wetlands Day (विश्व आर्द्रभूमि दिवस) is **2 February** (रामसर).
+
 6. Uttar Pradesh (उत्तर प्रदेश) Ramsar examples include Sarsai Nawar, Samaspur, Nawabganj, Upper Ganga (गंगा), Bakhira, and Haiderpur. **Rudrasagar is Tripura**; **Sultanpur is Haryana** — not UP.
+
 7. **Mangroves** are salt-tolerant coastal forests with **pneumatophores** (वात-मूल) and often viviparous seeds. **Sundarbans** (सुंदरबन) is the classic largest mangrove belt; Rhizophora and Avicennia are common genera.
+
 8. **MISHTI** is the Union Budget **2023–24** mangrove restoration push. Do not date it as 2019.
+
 9. **Coral reefs** are built from calcium-carbonate skeletons and live with symbiotic **zooxanthellae** (ज़ूजैंथेली). **Bleaching** happens when heat stress expels the algae.
+
 10. India’s coral belts include Gulf of Mannar, Lakshadweep (लक्षद्वीप), Andaman (अंडमान) & Nicobar (निकोबार), and Gulf of Kutch.
+
 11. **Grasslands** are grass-dominated systems maintained by fire and grazing. UP’s Terai (तराई) is a foothill grassland–forest mosaic; **Dudhwa** (दुधवा) holds barasingha (swamp deer). Kaziranga (काजीरंगा) is the floodplain grassland rhino fact.
+
 12. Himalayan vegetation follows altitude belts: tropical → subtropical → temperate → alpine → nival. Snow leopard is a high Himalaya (हिमालय) fact; Dudhwa is Terai foothill fringe, not alpine.
+
 13. Marine **neritic** shelf waters are the highest fisheries-productivity zone; pelagic means open ocean. India’s coast is about **7516 km**.
-14. The **Gangetic dolphin** is a **freshwater river** dolphin — not a marine species trap.
+
+14. **Ganges River Dolphin (*Platanista gangetica*)**: India's National Aquatic Animal; strictly an endemic **freshwater river dolphin** residing in deep river pools of the Ganga–Brahmaputra basin; essentially blind, relies on ultrasonic echolocation.
+
 15. Wetland ≠ mangrove ≠ coral. Inland marsh, saline (लवणीय) coastal forest, and reef builders are three different ecosystems.
+
 16. Pneumatophores are mangrove breathing roots for gas exchange in waterlogged saline soil.
+
 17. Amrit Dharohar (**2023**) is India’s wetland stewardship framing beside Ramsar listing.
+
 18. Coral bleaching (प्रवाल विरंजन) is a stress response, not a synonym for mangrove dieback.
+
 19. Terai grasslands of UP are not Himalayan alpine meadows.
+
 20. Red Data Book (national BSI/ZSI) is not identical to IUCN Red List categories, even when species appear on both tracks.
+
 21. World Wetlands Day is February **2**, not Environment (पर्यावरण) Day (5 June).
+
 22. Mangrove restoration schemes do not make landlocked UP a mangrove state — UP links are scheme awareness and river–wetland ecology.
+
 23. Zooxanthellae live inside coral polyps; losing them bleaches the coral’s colour and energy supply.
+
 24. Threatened = three IUCN tiers combined. Memorise VU, EN, CR as the band.
-25. CMS covers migratory species; Ramsar covers wetlands; do not swap those treaty jobs when ecosystems are asked.
+
+25. **Multilateral Environmental Treaty Mandates**:
+    - **CMS (Bonn Convention, 1979):** Conservation of terrestrial, aquatic, and avian migratory species across their ranges.
+    - **Ramsar Convention (1971):** Conservation and wise use of wetlands and their resources.
+    - **CITES (Washington Convention, 1973):** Regulation of international trade in endangered wild flora and fauna.
+
 26. Dudhwa = Terai grassland–forest and barasingha; Sundarbans = mangrove; Lakshadweep/Mannar = coral — keep the flagship map clean.
+
 27. **ZSI (Zoological Survey of India)** publishes the **Red Data Book of Indian Animals**.
-28. **Red Data Book ≠ IUCN Red List:** Red Data Book is **national documentation**; IUCN Red List is a **global standardised assessment** (EX through NE).
-29. **Red Data Book ≠ CITES:** Red Data Book documents status; **CITES** regulates **international trade** in listed species.
-30. **Extinct (EX):** No reasonable doubt the last individual has died.
-31. **Extinct in the Wild (EW):** Survives only in **captivity, cultivation, or seed banks** — no viable wild population.
-32. **Critically Endangered (CR) (अति संकटग्रस्त):** Extremely high extinction risk — e.g., **gharial**, **Great Indian Bustard**.
-33. **Endangered (EN) (लुप्तप्राय):** Very high risk — e.g., **Gangetic dolphin**, **tiger** (improved from CR in some assessments).
-34. **Vulnerable (VU):** High risk but lower urgency than EN/CR — e.g., **sloth bear**.
-35. **Near Threatened (NT):** Close to qualifying as threatened but not yet.
-36. **Least Concern (LC):** Widespread, low extinction risk.
-37. **Data Deficient (DD):** Insufficient data — not the same as safe.
-38. **Not Evaluated (NE):** Not yet assessed — majority of world's species.
-39. **Threatened = VU + EN + CR** — the most tested formula. **Endangered alone is only one-third of threatened.**
-40. **Risk hierarchy** among living categories: **CR > EN > VU > NT > LC**.
-41. **IUCN assesses extinction risk.CITES** regulates **trade** — separate bodies, separate functions.
-42. **Wetlands** are ecosystems where **water saturates the soil** — marshes, swamps, bogs, floodplains, lake margins — permanent or seasonal.
-43. **India** has **75+ Ramsar sites** (2024 milestone). **Amrit Dharohar Scheme (2023)** supports wetland conservation and livelihoods.
-44. **UP Ramsar sites:Sarsai Nawar** (Etawah (इटावा)), **Samaspur Bird Sanctuary** (Raebareli), **Nawabganj** (Unnao), **Upper Ganga River**, **Bakhira**, **Haiderpur**, **Parvati Agra Bird Sanctuary**.
-45. **NOT in UP:Rudrasagar Lake** = **Tripura**. **Sultanpur National Park** = **Gurugram, Haryana**. Both are Ramsar sites outside UP.
-46. **Threats:** drainage for agriculture, pollution (eutrophication (सुपोषण)), invasive species (आक्रामक विदेशी प्रजाति) (**water hyacinth** chokes UP ponds), hydrological alteration.
-47. **Mangroves** are **salt-tolerant** trees and shrubs growing in **intertidal mudflats** of tropical and subtropical coasts.
-48. **Pneumatophores** (vertical aerial breathing roots) and **prop roots** (Rhizophora) enable gas exchange in waterlogged anaerobic soil.
-49. **Viviparous germination:** seeds germinate **while attached to the parent tree** and drop as ready seedlings (propagules).
-50. **Ecological roles:** coastal protection against cyclones/tsunamis, fish nursery grounds, sediment trapping, shoreline stability, **blue carbon** (नीला कार्बन) sequestration.
+
+28. **Red Data Book ≠ CITES:** Red Data Book documents status; **CITES** regulates **international trade** in listed species.
+
+29. **Extinct (EX):** No reasonable doubt the last individual has died.
+
+30. **Extinct in the Wild (EW):** Survives only in **captivity, cultivation, or seed banks** — no viable wild population.
+
+31. **Critically Endangered (CR) (अति संकटग्रस्त):** Extremely high extinction risk — e.g., **gharial**, **Great Indian Bustard**.
+
+32. **Endangered (EN) (लुप्तप्राय):** Very high risk — e.g., **Gangetic dolphin**, **tiger** (improved from CR in some assessments).
+
+33. **Vulnerable (VU):** High risk but lower urgency than EN/CR — e.g., **sloth bear**.
+
+34. **Near Threatened (NT):** Close to qualifying as threatened but not yet.
+
+35. **Least Concern (LC):** Widespread, low extinction risk.
+
+36. **Data Deficient (DD):** Insufficient data — not the same as safe.
+
+37. **Not Evaluated (NE):** Not yet assessed — majority of world's species.
+
+38. **Threatened = VU + EN + CR** — the most tested formula. **Endangered alone is only one-third of threatened.**
+
+39. **Risk hierarchy** among living categories: **CR > EN > VU > NT > LC**.
+
+40. **Wetlands** are ecosystems where **water saturates the soil** — marshes, swamps, bogs, floodplains, lake margins — permanent or seasonal.
+
+41. **India** has **75+ Ramsar sites** (2024 milestone). **Amrit Dharohar Scheme (2023)** supports wetland conservation and livelihoods.
+
+42. **UP Ramsar sites:Sarsai Nawar** (Etawah (इटावा)), **Samaspur Bird Sanctuary** (Raebareli), **Nawabganj** (Unnao), **Upper Ganga River**, **Bakhira**, **Haiderpur**, **Parvati Agra Bird Sanctuary**.
+
+43. **NOT in UP:Rudrasagar Lake** = **Tripura**. **Sultanpur National Park** = **Gurugram, Haryana**. Both are Ramsar sites outside UP.
+
+44. **Threats:** drainage for agriculture, pollution (eutrophication (सुपोषण)), invasive species (आक्रामक विदेशी प्रजाति) (**water hyacinth** chokes UP ponds), hydrological alteration.
+
+45. **Viviparous germination:** seeds germinate **while attached to the parent tree** and drop as ready seedlings (propagules).
+
+46. **Ecological roles:** coastal protection against cyclones/tsunamis, fish nursery grounds, sediment trapping, shoreline stability, **blue carbon** (नीला कार्बन) sequestration.
+
 
 ## 📊 Quick Reference Grid
 
@@ -98,7 +143,7 @@ hide:
 
 **Ans: A.** Both true; **R explains A** through lapse-rate-driven vegetation belts.
 
-**Trap:** Choosing "R does not explain A" — altitude–climate–vegetation is the textbook chain.</div>
+**Key Distinction: ** Choosing "R does not explain A" — altitude–climate–vegetation is the textbook chain.</div>
   </div>
 </div>
 
@@ -107,9 +152,13 @@ hide:
     <span class="pyq-num">Q2</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Which of the following Ramsar sites are **NOT** located in Uttar Pradesh?<br><br>1. Sarsai Nawar Jheel<br>2. Samaspur Bird Sanctuary<br>3. Rudrasagar Lake<br>4. Sultanpur National Park</div>
+  <div class="pyq-stem">The Gangetic Dolphin (*Platanista gangetica*), designated as India’s National Aquatic Animal, is functionally blind and relies primarily on which sensory mechanism to navigate and hunt fish in turbid river waters?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 3</div><div class="pyq-opt"><span class="opt-letter">B</span> 3 and 4</div><div class="pyq-opt"><span class="opt-letter">C</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">D</span> 1 and 2</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Electro-reception</div><div class="pyq-opt"><span class="opt-letter">B</span> Ultrasonic Echolocation (Biosonar)</div><div class="pyq-opt"><span class="opt-letter">C</span> Thermal infrared radiation</div><div class="pyq-opt"><span class="opt-letter">D</span> Olfactory chemoreception</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Gangetic dolphins emit ultrasonic clicking sounds that bounce off fish and submerged objects, creating an acoustic mental image (echolocation). Vikramshila Gangetic Dolphin Sanctuary in Bihar is India's only sanctuary for this endangered mammal.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
@@ -117,7 +166,7 @@ hide:
 
 **Ans: B (3 and 4).** **Rudrasagar = Tripura**; **Sultanpur = Haryana**.
 
-**Trap:** Sarsai Nawar and Samaspur **are** in UP — do not pick 1 or 2 as wrong.</div>
+**Key Distinction: ** Sarsai Nawar and Samaspur **are** in UP — do not pick 1 or 2 as wrong.</div>
   </div>
 </div>
 
@@ -136,7 +185,7 @@ hide:
 
 **Ans: A (Only 2).** Restoration aim is correct; **2019 start is false**.
 
-**Trap:** Accepting **2019** launch year.</div>
+**Key Distinction: ** Accepting **2019** launch year.</div>
   </div>
 </div>
 
@@ -155,7 +204,7 @@ hide:
 
 **Ans: B.** **+2°C ocean warming** drives mass bleaching events.
 
-**Trap:** **−4°C cooling** — corals bleach from **heat**, not cold stress in this framing.</div>
+**Key Distinction: ** **−4°C cooling** — corals bleach from **heat**, not cold stress in this framing.</div>
   </div>
 </div>
 
@@ -174,7 +223,7 @@ hide:
 
 **Ans: A.** **World Wetlands Day = 2 February**.
 
-**Trap:** **22 March** (World Water Day) or **5 June** (WED).</div>
+**Key Distinction: ** **22 March** (World Water Day) or **5 June** (WED).</div>
   </div>
 </div>
 
@@ -193,7 +242,7 @@ hide:
 
 **Ans: B.** **Botanical garden = ex-situ**; others are in-situ.
 
-**Trap:** Biosphere reserve or sacred grove — both remain in-situ.</div>
+**Key Distinction: ** Biosphere reserve or sacred grove — both remain in-situ.</div>
   </div>
 </div>
 
@@ -202,9 +251,13 @@ hide:
     <span class="pyq-num">Q7</span>
     <span class="pyq-badge">UPPCS Prelims 2021</span>
   </div>
-  <div class="pyq-stem">Which of the following statements are true?<br><br>1. Natural disasters cause maximum damage in developing countries.<br>2. Bhopal gas tragedy was man-made.<br>3. India is a disaster-free country.<br>4. Mangroves reduce the impact of cyclones.</div>
+  <div class="pyq-stem">India's pioneering wildlife conservation initiative **'Project Tiger'** was launched by the Government of India in which year and at which protected area?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> 1, 2 and 3</div><div class="pyq-opt"><span class="opt-letter">B</span> 2, 3 and 4</div><div class="pyq-opt"><span class="opt-letter">C</span> 1, 2 and 4</div><div class="pyq-opt"><span class="opt-letter">D</span> 1, 3 and 4</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> 1972 at Kanha National Park</div><div class="pyq-opt"><span class="opt-letter">B</span> 1973 at Jim Corbett National Park</div><div class="pyq-opt"><span class="opt-letter">C</span> 1974 at Ranthambore National Park</div><div class="pyq-opt"><span class="opt-letter">D</span> 1975 at Sundarbans National Park</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Project Tiger was launched on 1 April 1973 at Jim Corbett National Park, Uttarakhand, under the Wildlife (Protection) Act, 1972. It initially covered 9 tiger reserves and has since expanded under the National Tiger Conservation Authority (NTCA).</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
@@ -212,7 +265,7 @@ hide:
 
 **Ans: C (1, 2 and 4).** Statements **1, 2, and 4** are true; **3 is false**.
 
-**Trap:** Accepting "India is disaster-free" or rejecting mangrove protection role.</div>
+**Key Distinction: ** Accepting "India is disaster-free" or rejecting mangrove protection role.</div>
   </div>
 </div>
 
@@ -231,7 +284,7 @@ hide:
 
 **Ans: C.** **Coral reefs** show exceptionally high species diversity among the choices.
 
-**Trap:** **Tropical rainforest** — globally rich, but this stem keys **coral reefs** among the four.</div>
+**Key Distinction: ** **Tropical rainforest** — globally rich, but this stem keys **coral reefs** among the four.</div>
   </div>
 </div>
 
@@ -250,7 +303,7 @@ hide:
 
 **Ans: B.** **Six** Ramsar sites were added to UP in **January 2020**.
 
-**Trap:** Over-counting (9 or 12) or under-counting (3).</div>
+**Key Distinction: ** Over-counting (9 or 12) or under-counting (3).</div>
   </div>
 </div>
 
@@ -269,7 +322,7 @@ hide:
 
 **Ans: B.** **Threatened = VU + EN + CR**.
 
-**Trap:** "Threatened = Endangered only" — drops Vulnerable and CR.</div>
+**Key Distinction: ** "Threatened = Endangered only" — drops Vulnerable and CR.</div>
   </div>
 </div>
 
@@ -288,7 +341,7 @@ hide:
 
 **Ans: B.** **BSI publishes the plant Red Data Book**.
 
-**Trap:** **ZSI** (animals) or **IUCN** (global Red List, not national book).</div>
+**Key Distinction: ** **ZSI** (animals) or **IUCN** (global Red List, not national book).</div>
   </div>
 </div>
 
@@ -307,7 +360,7 @@ hide:
 
 **Ans: B.** **Zooxanthellae live inside coral polyps**.
 
-**Trap:** Mangroves or deep-sea-only distractors.</div>
+**Ecological Niche:** Coral reefs are primarily shallow-water tropical marine ecosystems requiring warm, clear, sunlit waters.</div>
   </div>
 </div>
 

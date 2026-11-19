@@ -20,7 +20,7 @@ hide:
     <input type="text" id="rev-subhub-filter" class="rev-filter-input" placeholder="🔍 Search Environment & Ecology topic or test...">
   </div>
   <div class="rev-toolbar-stats">
-    <span class="rev-stat-pill">📖 46 Chapters</span>
+    <span class="rev-stat-pill">📖 30 Chapters</span>
     <span class="rev-stat-pill rev-stat-gate">🛡️ 80% Mastery Gate</span>
   </div>
 </div>
@@ -30,600 +30,362 @@ hide:
     <ul class="rev-subhub-list">
 <li class="rev-subhub-row" data-title="daily read — high-yield revision facts (environment & ecology)">
   <div class="rev-row-main">
-    <a href="00_Daily_Revision_Facts/" class="rev-row-link">Daily Read — High-Yield Revision Facts (Environment & Ecology)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="00_Daily_Revision_Facts.md" class="rev-row-title">Daily Read — High-Yield Revision Facts & Trends</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Master environmental anchors, environmental days calendar, and PYQ trends.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/00_Daily_Revision_Facts/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="00_Daily_Revision_Facts/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="00_Daily_Revision_Facts.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 1 — environment (पर्यावरण) basics">
+<li class="rev-subhub-row" data-title="topic 1 — environment (पर्यावरण) basics & atmosphere">
   <div class="rev-row-main">
-    <a href="01_Environment_Basics/" class="rev-row-link">Topic 1 — Environment (पर्यावरण) Basics</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="01_Environment_Basics.md" class="rev-row-title">Topic 1 — Environment (पर्यावरण) Basics & Atmosphere</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Atmospheric layers, environmental components, and biogeochemical cycles.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/01_Environment_Basics/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="01_Environment_Basics/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="01_Environment_Basics.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 2 — ecology (पारिस्थितिकी) & ecosystem (पारिस्थितिकी तंत्र)">
   <div class="rev-row-main">
-    <a href="02_Ecology_and_Ecosystem/" class="rev-row-link">Topic 2 — Ecology (पारिस्थितिकी) & Ecosystem (पारिस्थितिकी तंत्र)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="02_Ecology_and_Ecosystem.md" class="rev-row-title">Topic 2 — Ecology (पारिस्थितिकी) & Ecosystem (पारिस्थितिकी तंत्र)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Ecosystem structure, biotic & abiotic factors, ecological niche.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/02_Ecology_and_Ecosystem/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="02_Ecology_and_Ecosystem/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="02_Ecology_and_Ecosystem.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 3 — food chain (खाद्य श्रृंखला) & energy flow">
   <div class="rev-row-main">
-    <a href="03_Food_Chain_and_Energy_Flow/" class="rev-row-link">Topic 3 — Food Chain (खाद्य श्रृंखला) & Energy Flow</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="03_Food_Chain_and_Energy_Flow.md" class="rev-row-title">Topic 3 — Food Chain (खाद्य श्रृंखला) & Energy Flow</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">10% Lindeman's law, trophic pyramids, ecological efficiency.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/03_Food_Chain_and_Energy_Flow/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="03_Food_Chain_and_Energy_Flow/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="03_Food_Chain_and_Energy_Flow.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 4 — biodiversity">
+<li class="rev-subhub-row" data-title="topic 4 — biodiversity & ecological hotspots">
   <div class="rev-row-main">
-    <a href="04_Biodiversity/" class="rev-row-link">Topic 4 — Biodiversity</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="04_Biodiversity.md" class="rev-row-title">Topic 4 — Biodiversity & Ecological Hotspots</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Alpha/Beta/Gamma diversity, 4 Indian biodiversity hotspots.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/04_Biodiversity/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="04_Biodiversity/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="04_Biodiversity.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 5 — habitat (वास स्थान), flora (वनस्पति) & fauna (प्राणीजात)">
   <div class="rev-row-main">
-    <a href="05_Habitat_Flora_and_Fauna/" class="rev-row-link">Topic 5 — Habitat (वास स्थान), Flora (वनस्पति) & Fauna (प्राणीजात)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="05_Habitat_Flora_and_Fauna.md" class="rev-row-title">Topic 5 — Habitat (वास स्थान), Flora (वनस्पति) & Fauna (प्राणीजात)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Ecoregions, biomes, and endemic floral and faunal species of India.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/05_Habitat_Flora_and_Fauna/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="05_Habitat_Flora_and_Fauna/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="05_Habitat_Flora_and_Fauna.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 6 — protected areas & conservation">
+<li class="rev-subhub-row" data-title="topic 6 — protected areas, national parks & biosphere reserves">
   <div class="rev-row-main">
-    <a href="06_Protected_Areas_and_Conservation/" class="rev-row-link">Topic 6 — Protected Areas & Conservation</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="06_Protected_Areas_and_Conservation.md" class="rev-row-title">Topic 6 — Protected Areas, National Parks & Biosphere Reserves</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">106 National Parks, 18 Biosphere Reserves, and UP protected areas.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/06_Protected_Areas_and_Conservation/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="06_Protected_Areas_and_Conservation/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="06_Protected_Areas_and_Conservation.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 7 — wildlife conservation (वन्यजीव संरक्षण)">
+<li class="rev-subhub-row" data-title="topic 7 — wildlife conservation (वन्यजीव संरक्षण) & project tiger">
   <div class="rev-row-main">
-    <a href="07_Wildlife_Conservation/" class="rev-row-link">Topic 7 — Wildlife Conservation (वन्यजीव संरक्षण)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="07_Wildlife_Conservation.md" class="rev-row-title">Topic 7 — Wildlife Conservation (वन्यजीव संरक्षण) & Project Tiger</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Project Tiger (1973), Project Elephant (1992), NTCA, and M-STrIPES.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/07_Wildlife_Conservation/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="07_Wildlife_Conservation/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="07_Wildlife_Conservation.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 8 — forests & forest management">
+<li class="rev-subhub-row" data-title="topic 8 — forests & forest management (isfr)">
   <div class="rev-row-main">
-    <a href="08_Forests_and_Forest_Management/" class="rev-row-link">Topic 8 — Forests & Forest Management</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="08_Forests_and_Forest_Management.md" class="rev-row-title">Topic 8 — Forests & Forest Management (ISFR)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Champion & Seth forest types, ISFR 2021 biennial assessment data.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/08_Forests_and_Forest_Management/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="08_Forests_and_Forest_Management/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="08_Forests_and_Forest_Management.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 9 — pollution & waste management">
+<li class="rev-subhub-row" data-title="topic 9 — pollution, waste management & air monitoring">
   <div class="rev-row-main">
-    <a href="09_Pollution_and_Waste_Management/" class="rev-row-link">Topic 9 — Pollution & Waste Management</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="09_Pollution_and_Waste_Management.md" class="rev-row-title">Topic 9 — Pollution, Waste Management & Air Monitoring</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">NAAQS 12 pollutants, CAQM, GRAP, SWM 2016, and Bio-medical waste rules.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/09_Pollution_and_Waste_Management/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="09_Pollution_and_Waste_Management/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="09_Pollution_and_Waste_Management.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 10 — climate change (जलवायु परिवर्तन)">
+<li class="rev-subhub-row" data-title="topic 10 — climate change (जलवायु परिवर्तन) & greenhouse gases">
   <div class="rev-row-main">
-    <a href="10_Climate_Change/" class="rev-row-link">Topic 10 — Climate Change (जलवायु परिवर्तन)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="10_Climate_Change.md" class="rev-row-title">Topic 10 — Climate Change (जलवायु परिवर्तन) & Greenhouse Gases</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">IPCC AR6 benchmarks, GWP values, methane, and LT-LEDS Net Zero 2070.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/10_Climate_Change/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="10_Climate_Change/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="10_Climate_Change.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 11 — ozone layer">
+<li class="rev-subhub-row" data-title="topic 11 — ozone layer & montreal protocol dynamics">
   <div class="rev-row-main">
-    <a href="11_Ozone_Layer/" class="rev-row-link">Topic 11 — Ozone Layer</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="11_Ozone_Layer.md" class="rev-row-title">Topic 11 — Ozone Layer & Montreal Protocol Dynamics</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Stratospheric ozone, Chapman cycle, Montreal Protocol, and Kigali Amendment.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/11_Ozone_Layer/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="11_Ozone_Layer/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="11_Ozone_Layer.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 12 — acid rain (अम्ल वर्षा)">
+<li class="rev-subhub-row" data-title="topic 12 — acid rain (अम्ल वर्षा) & ttz standards">
   <div class="rev-row-main">
-    <a href="12_Acid_Rain/" class="rev-row-link">Topic 12 — Acid Rain (अम्ल वर्षा)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="12_Acid_Rain.md" class="rev-row-title">Topic 12 — Acid Rain (अम्ल वर्षा) & TTZ Standards</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">SO₂/NOx pathways, marble cancer chemistry, and Taj Trapezium Zone.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/12_Acid_Rain/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="12_Acid_Rain/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="12_Acid_Rain.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 13 — desertification (मरुस्थलीकरण) & land degradation (भू-क्षरण)">
+<li class="rev-subhub-row" data-title="topic 13 — desertification (मरुस्थलीकरण) & land degradation">
   <div class="rev-row-main">
-    <a href="13_Desertification_and_Land_Degradation/" class="rev-row-link">Topic 13 — Desertification (मरुस्थलीकरण) & Land Degradation (भू-क्षरण)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="13_Desertification_and_Land_Degradation.md" class="rev-row-title">Topic 13 — Desertification (मरुस्थलीकरण) & Land Degradation</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">UNCCD, Land Degradation Neutrality (SDG 15.3), CAZRI Jodhpur.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/13_Desertification_and_Land_Degradation/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="13_Desertification_and_Land_Degradation/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="13_Desertification_and_Land_Degradation.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 14 — environmental impact assessment">
+<li class="rev-subhub-row" data-title="topic 14 — environmental impact assessment (eia)">
   <div class="rev-row-main">
-    <a href="14_Environmental_Impact_Assessment/" class="rev-row-link">Topic 14 — Environmental Impact Assessment</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="14_Environmental_Impact_Assessment.md" class="rev-row-title">Topic 14 — Environmental Impact Assessment (EIA)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">EIA Notification 2006, Category A vs B projects, 4 sequential stages.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/14_Environmental_Impact_Assessment/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="14_Environmental_Impact_Assessment/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="14_Environmental_Impact_Assessment.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 15 — sustainable development & environmental governance">
   <div class="rev-row-main">
-    <a href="15_Sustainable_Development_and_Environmental_Governance/" class="rev-row-link">Topic 15 — Sustainable Development & Environmental Governance</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="15_Sustainable_Development_and_Environmental_Governance.md" class="rev-row-title">Topic 15 — Sustainable Development & Environmental Governance</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Brundtland Commission, 17 SDGs & 169 targets, NITI Aayog SDG Index.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/15_Sustainable_Development_and_Environmental_Governance/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="15_Sustainable_Development_and_Environmental_Governance/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="15_Sustainable_Development_and_Environmental_Governance.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 16 — environmental organizations (india)">
   <div class="rev-row-main">
-    <a href="16_Environmental_Organizations_India/" class="rev-row-link">Topic 16 — Environmental Organizations (India)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="16_Environmental_Organizations_India.md" class="rev-row-title">Topic 16 — Environmental Organizations (India)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">CPCB (1974), NBA (2003), NTCA, WII Dehradun, BSI, and ZSI.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/16_Environmental_Organizations_India/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="16_Environmental_Organizations_India/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="16_Environmental_Organizations_India.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 17 — environmental laws & policies">
   <div class="rev-row-main">
-    <a href="17_Environmental_Laws_and_Policies/" class="rev-row-link">Topic 17 — Environmental Laws & Policies</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="17_Environmental_Laws_and_Policies.md" class="rev-row-title">Topic 17 — Environmental Laws & Policies</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">WLPA 1972, Water Act 1974, Forest Act 1980, Air Act 1981, EPA 1986, BDA 2002.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/17_Environmental_Laws_and_Policies/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="17_Environmental_Laws_and_Policies/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="17_Environmental_Laws_and_Policies.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 18 — international environmental agreements & conferences">
+<li class="rev-subhub-row" data-title="topic 18 — international environmental agreements & treaties">
   <div class="rev-row-main">
-    <a href="18_International_Environmental_Agreements_and_Conferences/" class="rev-row-link">Topic 18 — International Environmental Agreements & Conferences</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="18_International_Environmental_Agreements_and_Conferences.md" class="rev-row-title">Topic 18 — International Environmental Agreements & Treaties</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Stockholm 1972, Rio 1992, Kyoto 1997, Paris 2015, Kunming-Montreal 2022.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/18_International_Environmental_Agreements_and_Conferences/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="18_International_Environmental_Agreements_and_Conferences/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="18_International_Environmental_Agreements_and_Conferences.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 19 — climate & environmental institutions">
+<li class="rev-subhub-row" data-title="topic 19 — climate & global environmental institutions">
   <div class="rev-row-main">
-    <a href="19_Climate_and_Environmental_Institutions/" class="rev-row-link">Topic 19 — Climate & Environmental Institutions</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="19_Climate_and_Environmental_Institutions.md" class="rev-row-title">Topic 19 — Climate & Global Environmental Institutions</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">UNEP Nairobi, IUCN Gland, UNFCCC Bonn, IPCC Geneva, and GEF.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/19_Climate_and_Environmental_Institutions/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="19_Climate_and_Environmental_Institutions/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="19_Climate_and_Environmental_Institutions.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 20 — biodiversity conservation methods">
+<li class="rev-subhub-row" data-title="topic 20 — biodiversity conservation methods (in-situ vs ex-situ)">
   <div class="rev-row-main">
-    <a href="20_Biodiversity_Conservation_Methods/" class="rev-row-link">Topic 20 — Biodiversity Conservation Methods</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="20_Biodiversity_Conservation_Methods.md" class="rev-row-title">Topic 20 — Biodiversity Conservation Methods (In-Situ vs Ex-Situ)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">National Parks vs Seed banks, gene banks, and cryopreservation.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/20_Biodiversity_Conservation_Methods/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="20_Biodiversity_Conservation_Methods/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="20_Biodiversity_Conservation_Methods.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 21 — species & ecology (पारिस्थितिकी)">
   <div class="rev-row-main">
-    <a href="21_Species_and_Ecology/" class="rev-row-link">Topic 21 — Species & Ecology (पारिस्थितिकी)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="21_Species_and_Ecology.md" class="rev-row-title">Topic 21 — Species & Ecology (पारिस्थितिकी)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Keystone, indicator, umbrella, foundation, and invasive alien species.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/21_Species_and_Ecology/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="21_Species_and_Ecology/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="21_Species_and_Ecology.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 22 — renewable energy (नवीकरणीय ऊर्जा)">
+<li class="rev-subhub-row" data-title="topic 22 — energy resources: renewable & conventional">
   <div class="rev-row-main">
-    <a href="22_Renewable_Energy/" class="rev-row-link">Topic 22 — Renewable Energy (नवीकरणीय ऊर्जा)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="22_Renewable_Energy.md" class="rev-row-title">Topic 22 — Energy Resources: Renewable & Conventional</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Solar, wind, green hydrogen, 3-stage nuclear programme, and SPR.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/22_Renewable_Energy/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="22_Renewable_Energy/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="22_Renewable_Energy.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
 <li class="rev-subhub-row" data-title="topic 23 — disaster & environment (पर्यावरण)">
   <div class="rev-row-main">
-    <a href="23_Disaster_and_Environment/" class="rev-row-link">Topic 23 — Disaster & Environment (पर्यावरण)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="23_Disaster_and_Environment.md" class="rev-row-title">Topic 23 — Disaster & Environment (पर्यावरण)</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Disaster Management Act 2005, NDMA, SDMA, and Sendai Framework.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/23_Disaster_and_Environment/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="23_Disaster_and_Environment/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="23_Disaster_and_Environment.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 24 — current environmental issues">
+<li class="rev-subhub-row" data-title="topic 24 — current environmental issues & decarbonization">
   <div class="rev-row-main">
-    <a href="24_Current_Environmental_Issues/" class="rev-row-link">Topic 24 — Current Environmental Issues</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="24_Current_Environmental_Issues.md" class="rev-row-title">Topic 24 — Current Environmental Issues & Decarbonization</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">COP28 UAE Consensus, Loss & Damage Fund, Green Credit Programme, EU CBAM.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/24_Current_Environmental_Issues/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="24_Current_Environmental_Issues/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="24_Current_Environmental_Issues.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 25 — global environmental geography">
+<li class="rev-subhub-row" data-title="topic 25 — global environmental geography & biomes">
   <div class="rev-row-main">
-    <a href="25_Global_Environmental_Geography/" class="rev-row-link">Topic 25 — Global Environmental Geography</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="25_Global_Environmental_Geography.md" class="rev-row-title">Topic 25 — Global Environmental Geography & Biomes</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Tundra, Taiga, Savanna, Tropical Rainforest, and Marine Biomes.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/25_Global_Environmental_Geography/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="25_Global_Environmental_Geography/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="25_Global_Environmental_Geography.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 26 — water resources & water conservation">
+<li class="rev-subhub-row" data-title="topic 26 — water resources, wetlands & ramsar conservation">
   <div class="rev-row-main">
-    <a href="26_Water_Resources_and_Water_Conservation/" class="rev-row-link">Topic 26 — Water Resources & Water Conservation</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="26_Water_Resources_and_Water_Conservation.md" class="rev-row-title">Topic 26 — Water Resources, Wetlands & Ramsar Conservation</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">85 Ramsar sites of India, Montreux Record, Jal Jeevan Mission.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/26_Water_Resources_and_Water_Conservation/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="26_Water_Resources_and_Water_Conservation/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="26_Water_Resources_and_Water_Conservation.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 27 — renewable & non-renewable energy (अनवीकरणीय ऊर्जा)">
+<li class="rev-subhub-row" data-title="topic 27 — environmental research & institutions">
   <div class="rev-row-main">
-    <a href="27_Renewable_and_Non_Renewable_Energy/" class="rev-row-link">Topic 27 — Renewable & Non-Renewable Energy (अनवीकरणीय ऊर्जा)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="27_Environmental_Research_and_Institutions.md" class="rev-row-title">Topic 27 — Environmental Research & Institutions</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">NEERI Nagpur, FRI Dehradun, IIFM Bhopal, SACON Coimbatore.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/27_Renewable_and_Non_Renewable_Energy/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="27_Renewable_and_Non_Renewable_Energy/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="27_Environmental_Research_and_Institutions.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 28 — environmental research & institutions">
+<li class="rev-subhub-row" data-title="topic 28 — indian environmental movements">
   <div class="rev-row-main">
-    <a href="28_Environmental_Research_and_Institutions/" class="rev-row-link">Topic 28 — Environmental Research & Institutions</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="28_Indian_Environmental_Movements.md" class="rev-row-title">Topic 28 — Indian Environmental Movements</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Bishnoi movement, Chipko, Appiko, Silent Valley, Narmada Bachao Andolan.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/28_Environmental_Research_and_Institutions/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="28_Environmental_Research_and_Institutions/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="28_Indian_Environmental_Movements.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
-<li class="rev-subhub-row" data-title="topic 29 — indian environmental movements">
+<li class="rev-subhub-row" data-title="topic 29 — environmental literature & awareness">
   <div class="rev-row-main">
-    <a href="29_Indian_Environmental_Movements/" class="rev-row-link">Topic 29 — Indian Environmental Movements</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
+    <div class="rev-row-title-wrap">
+      <a href="29_Environmental_Literature_and_Awareness.md" class="rev-row-title">Topic 29 — Environmental Literature & Awareness</a>
+      <span class="rev-row-badge rev-badge-must">MUST-SCORE</span>
     </div>
+    <p class="rev-row-desc">Silent Spring, The Limits to Growth, Small is Beautiful, Earth Hour.</p>
   </div>
   <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/29_Indian_Environmental_Movements/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="29_Indian_Environmental_Movements/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 30 — environmental literature & awareness">
-  <div class="rev-row-main">
-    <a href="30_Environmental_Literature_and_Awareness/" class="rev-row-link">Topic 30 — Environmental Literature & Awareness</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/30_Environmental_Literature_and_Awareness/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="30_Environmental_Literature_and_Awareness/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 31 — environmental days">
-  <div class="rev-row-main">
-    <a href="31_Environmental_Days/" class="rev-row-link">Topic 31 — Environmental Days</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/31_Environmental_Days/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="31_Environmental_Days/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 32 — national parks & protected areas (advanced)">
-  <div class="rev-row-main">
-    <a href="32_National_Parks_and_Protected_Areas_Advanced/" class="rev-row-link">Topic 32 — National Parks & Protected Areas (Advanced)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/32_National_Parks_and_Protected_Areas_Advanced/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="32_National_Parks_and_Protected_Areas_Advanced/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 33 — biosphere reserves (जैवमंडल आरक्षित क्षेत्र)">
-  <div class="rev-row-main">
-    <a href="33_Biosphere_Reserves/" class="rev-row-link">Topic 33 — Biosphere Reserves (जैवमंडल आरक्षित क्षेत्र)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/33_Biosphere_Reserves/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="33_Biosphere_Reserves/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 34 — climate change (जलवायु परिवर्तन) (advanced)">
-  <div class="rev-row-main">
-    <a href="34_Climate_Change_Advanced/" class="rev-row-link">Topic 34 — Climate Change (जलवायु परिवर्तन) (Advanced)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/34_Climate_Change_Advanced/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="34_Climate_Change_Advanced/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 35 — atmosphere">
-  <div class="rev-row-main">
-    <a href="35_Atmosphere/" class="rev-row-link">Topic 35 — Atmosphere</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/35_Atmosphere/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="35_Atmosphere/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 36 — ozone layer">
-  <div class="rev-row-main">
-    <a href="36_Ozone_Layer/" class="rev-row-link">Topic 36 — Ozone Layer</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/36_Ozone_Layer/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="36_Ozone_Layer/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 37 — greenhouse gases">
-  <div class="rev-row-main">
-    <a href="37_Greenhouse_Gases/" class="rev-row-link">Topic 37 — Greenhouse Gases</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/37_Greenhouse_Gases/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="37_Greenhouse_Gases/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 38 — pollution (advanced)">
-  <div class="rev-row-main">
-    <a href="38_Pollution_Advanced/" class="rev-row-link">Topic 38 — Pollution (Advanced)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/38_Pollution_Advanced/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="38_Pollution_Advanced/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 39 — acid rain (अम्ल वर्षा)">
-  <div class="rev-row-main">
-    <a href="39_Acid_Rain/" class="rev-row-link">Topic 39 — Acid Rain (अम्ल वर्षा)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/39_Acid_Rain/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="39_Acid_Rain/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 40 — desertification (मरुस्थलीकरण)">
-  <div class="rev-row-main">
-    <a href="40_Desertification/" class="rev-row-link">Topic 40 — Desertification (मरुस्थलीकरण)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/40_Desertification/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="40_Desertification/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 41 — environmental monitoring (पर्यावरणीय निगरानी)">
-  <div class="rev-row-main">
-    <a href="41_Environmental_Monitoring/" class="rev-row-link">Topic 41 — Environmental Monitoring (पर्यावरणीय निगरानी)</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/41_Environmental_Monitoring/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="41_Environmental_Monitoring/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 42 — international environmental organizations">
-  <div class="rev-row-main">
-    <a href="42_International_Environmental_Organizations/" class="rev-row-link">Topic 42 — International Environmental Organizations</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/42_International_Environmental_Organizations/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="42_International_Environmental_Organizations/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 43 — international environmental agreements">
-  <div class="rev-row-main">
-    <a href="43_International_Environmental_Agreements/" class="rev-row-link">Topic 43 — International Environmental Agreements</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/43_International_Environmental_Agreements/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="43_International_Environmental_Agreements/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 44 — current environmental issues">
-  <div class="rev-row-main">
-    <a href="44_Current_Environmental_Issues/" class="rev-row-link">Topic 44 — Current Environmental Issues</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/44_Current_Environmental_Issues/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="44_Current_Environmental_Issues/" class="rev-open-btn">Open &amp; Test &rarr;</a>
-  </div>
-</li>
-<li class="rev-subhub-row" data-title="topic 45 — environment (पर्यावरण) pyq trend analysis">
-  <div class="rev-row-main">
-    <a href="45_Environment_PYQ_Trend_Analysis/" class="rev-row-link">Topic 45 — Environment (पर्यावरण) PYQ Trend Analysis</a>
-    <div class="rev-row-meta">
-      <span class="rev-pill rev-pill-qs">⚡ 15 MCQs</span>
-      <span class="rev-pill rev-pill-gate">80% Pass Gate</span>
-    </div>
-  </div>
-  <div class="rev-row-action">
-    <a href="../../../subjects/environments%20%26%20ecology/45_Environment_PYQ_Trend_Analysis/" class="rev-chapter-btn" title="Open Full Chapter Notes & Study Material">📖 Chapter</a>
-    <a href="45_Environment_PYQ_Trend_Analysis/" class="rev-open-btn">Open &amp; Test &rarr;</a>
+    <a href="29_Environmental_Literature_and_Awareness.md" class="rev-action-btn">Revise Facts →</a>
   </div>
 </li>
     </ul>

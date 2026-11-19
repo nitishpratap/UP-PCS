@@ -14,61 +14,115 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **8 of the 16 Mahajanapadas** of the 6th century BCE were located in present-day Uttar Pradesh.
+
 2. The **Sohgaura Copper Plate Inscription** in Gorakhpur is the earliest known record of state drought relief and famine storehouses in India.
+
 3. Lord Buddha delivered his first sermon (**Dharmachakrapravartana**) at **Sarnath (Varanasi)** in the presence of 5 ascetics.
+
 4. Lord Buddha spent the maximum number of rainy-season retreats (**25 Varshavas**) at **Shravasti (Sahet-Mahet)**.
+
 5. Lord Buddha attained **Mahaparinirvana** at **Kushinagar (Kasia)** in 483 BCE on the banks of the Hiranyavati River.
+
 6. The **Lion Capital of Ashoka at Sarnath** was officially adopted as the **National Emblem of India** on 26 January 1950.
+
 7. **Prayag Prashasti** (Allahabad Pillar) was composed in classical Sanskrit by court poet **Harishena** eulogizing Samudragupta.
+
 8. The **Bhitari Pillar Inscription** in Ghazipur district records Emperor **Skandagupta's** crushing defeat of the invading Hunas.
+
 9. **Dashavatara Temple at Deogarh (Lalitpur)** is one of the earliest surviving Gupta stone panchayatana temples.
+
 10. **Bhitargaon Temple in Kanpur** is the oldest surviving terraced brick temple with a shikhara and true arches in India.
+
 11. **Kannauj** was the imperial capital of Emperor **Harshavardhana** and the prize of the 8th–10th century **Tripartite Struggle**.
+
 12. **Agra** was founded by Sultan **Sikandar Lodi in 1504**, who shifted the Sultanate capital there in **1506**.
+
 13. **Jaunpur** was founded by **Feroz Shah Tughlaq in 1359** in memory of Muhammad bin Tughlaq (Jauna Khan) and nicknamed **"Shiraz-e-Hind"**.
+
 14. The magnificent **Atala Masjid** in Jaunpur was built in **1408** by **Ibrahim Shah Sharqi**.
+
 15. **Akbar** established his ceremonial capital at **Fatehpur Sikri** in honour of Sufi Saint **Sheikh Salim Chishti**.
+
 16. The **Buland Darwaza** at Fatehpur Sikri (54m high) was built by Akbar to celebrate his victory over **Gujarat**.
+
 17. **Itimad-ud-Daulah's Tomb in Agra**, built by Empress Nur Jahan, was the first Mughal building made completely of white marble with **Pietra Dura** inlay.
+
 18. **Taj Mahal** was designed by chief architect **Ustad Ahmad Lahori** and completed in 1648 on the banks of the Yamuna.
+
 19. The Nawabi dynasty of Awadh was established in **1722 by Saadat Khan (Burhan-ul-Mulk)**.
+
 20. Nawab **Asaf-ud-Daula shifted the capital of Awadh from Faizabad to Lucknow in 1775**.
+
 21. Nawab Asaf-ud-Daula constructed the **Bara Imambara** (with its famous Bhul-bhulaiya) and **Rumi Darwaza** in 1784 as famine relief projects.
+
 22. Awadh was annexed by Lord Dalhousie on **13 February 1856** on grounds of alleged **"misgovernance"** (James Outram Report).
+
 23. The **Revolt of 1857** erupted in Uttar Pradesh on **10 May 1857 at Meerut** when the 3rd Native Cavalry mutinied.
+
 24. **Begum Hazrat Mahal** led the 1857 resistance in Lucknow, crowning her minor son **Birjis Qadr** as Nawab.
+
 25. **Nana Sahib (Dhondu Pant)** and **Tantia Tope** led the 1857 rebellion at **Kanpur (Bithoor)**.
+
 26. **Rani Lakshmibai (Manikarnika)** was martyred fighting British forces under General Hugh Rose at Gwalior in June 1858.
+
 27. **Maulvi Ahmadullah Shah**, who spearheaded the resistance in Faizabad, was hailed as the "Lighthouse of Rebellion".
+
 28. **Khan Bahadur Khan** established a parallel administration during the 1857 Revolt in **Bareilly (Rohilkhand)**.
+
 29. **Maulvi Liaquat Ali** led the 1857 uprising in **Prayagraj (Allahabad)** from Khusro Bagh.
+
 30. Queen Victoria's **Proclamation of 1858** was read out by Lord Canning on **1 November 1858 at Minto Park, Allahabad**.
+
 31. A total of **9 Annual Sessions** of the Indian National Congress were hosted in Uttar Pradesh prior to 1947.
+
 32. **Sarojini Naidu** became the **First Indian Woman President** of the Indian National Congress at the **Kanpur Session (1925)**.
+
 33. The historic **Lucknow Session of INC (1916)** presided by **A.C. Mazumdar** saw the signing of the **Lucknow Pact**.
+
 34. The **UP Kisan Sabha** was founded in **February 1918** by Gauri Shankar Mishra, Indra Narain Dwivedi, and Madan Mohan Malaviya.
+
 35. The **Oudh Kisan Sabha** was established in **October 1920 at Pratapgarh** under the leadership of **Baba Ramchandra**.
+
 36. The **Eka Movement (1921–22)** was a radical peasant uprising in Hardoi, Bahraich, and Sitapur led by **Madari Pasi**.
+
 37. The **Chauri Chaura incident** occurred on **4 February 1922** in Gorakhpur, leading Mahatma Gandhi to withdraw the Non-Cooperation Movement on **12 February 1922**.
+
 38. The **Kakori Train Action** was carried out on **9 August 1925** near Lucknow by revolutionaries of the HRA.
+
 39. **Ram Prasad Bismil** was martyred at **Gorakhpur Jail**, **Ashfaqulla Khan** at **Faizabad Jail**, **Roshan Singh** at **Naini (Prayagraj) Jail**, and **Rajendra Lahiri** at **Gonda Jail** in Dec 1927.
+
 40. **Chandrashekhar Azad** attained martyrdom fighting British police at **Alfred Park, Prayagraj on 27 February 1931**.
+
 41. **Chittu Pandey ("Sher-e-Ballia")** established the first **Parallel Government** (*Swaraj Sarkar*) at Ballia during the Quit India Movement in August 1942.
+
 42. **Charkula Dance** is a traditional folk dance of the **Braj (Mathura) region** where women balance a wooden pyramid with **108 lit lamps**.
+
 43. **Rai Dance** is a peacock folk dance performed by the Beriya community of **Bundelkhand**.
+
 44. **Karma Dance** is a sacred tribal folk dance performed in **Sonbhadra and Mirzapur** districts.
+
 45. **Alha** is the famous heroic ballad of Bundelkhand recounting the battles of **Alha and Udal** in Banaffari dialect.
+
 46. **Kajri** is the semi-classical monsoon folk song originating from **Mirzapur and Varanasi**.
+
 47. **Birha** is the narrative folk singing tradition popular among the Yadav/Ahir community of **Purvanchal (Eastern UP)**.
+
 48. **Bateshwar Fair (Agra)** is the largest livestock and camel fair in Western UP, held on the banks of Yamuna.
+
 49. **Dadri Fair (Ballia)**, held on Kartik Purnima in honour of Maharishi Bhrigu, is the 2nd largest cattle fair in India.
+
 50. **Kumbh Mela (Prayagraj)** was inscribed on the **UNESCO Intangible Cultural Heritage List in 2017**, and **Ramnagar Ramlila** in **2008**.
+
 51. **Ancient Mahajanapadas in Uttar Pradesh (8 out of 16):** (1) **Kashi:** Capital **Varanasi** (between Varuna and Assi rivers); (2) **Kosala:** Capital **Shravasti / Ayodhya** (ruled by Prasenjit); (3) **Vatsa:** Capital **Kaushambi** on Yamuna (ruled by Udayana); (4) **Malla:** Republic with dual capitals at **Kushinagar** (Mahaparinirvana of Buddha) and **Pavapuri / Pawa** (Nirvana of Mahavira); (5) **Panchala:** Dual capitals: Northern Panchala at **Ahichchhatra** (Bareilly) and Southern Panchala at **Kampilya** (Farrukhabad); (6) **Surasena:** Capital **Mathura** on Yamuna (ruled by Avantiputra); (7) **Kuru:** Capital **Indraprastha / Hastinapur** (Meerut-Hastinapur region); (8) **Chedi:** Capital **Shuktimati / Sotthivati** in Bundelkhand (ruled by Shishupala).
+
 52. **Buddha's Deep Connection with UP ('Cradle of Buddhism'):** Spent greatest number of rainy-season retreats (**Vassavasa - 25 years**) and preached majority of sermons at **Jetavana Monastery in Shravasti**; delivered first sermon at **Sarnath**; attained Mahaparinirvana at **Kushinagar**; **Sankissa (Farrukhabad):** Buddhist legend where Buddha descended from Trayastrimsha heaven.
+
 53. **Archaeological Landmarks of UP:** (1) **Damdama, Mahadaha & Sarai Nahar Rai (Pratapgarh):** Mesolithic hunter-gatherer sites yielding microliths, bone ornaments, and hearth burials; (2) **Koldihwa & Belan Valley (Prayagraj):** Earliest evidence of **rice cultivation** in the subcontinent (~6500 BCE); (3) **Lahuradewa (Sant Kabir Nagar):** Revolutionary excavations pushing domesticated rice origins back to **8000–9000 BCE**; (4) **Atranjikhera (Etah):** Earliest evidence of **iron smelting and implements (~1000 BCE)** associated with Painted Grey Ware (PGW).
-54. **Jaunpur - 'Shiraz-i-Hind':** Founded in 1359 by Firoz Shah Tughlaq in memory of Muhammad bin Tughlaq (Jauna Khan); became capital of the independent **Sharqi Dynasty (1394–1479)** founded by Malik Sarwar (Khwaja-i-Jahan); flourished under Ibrahim Shah Sharqi as prime center of Islamic learning, Persian literature, and architecture, earning title **'Shiraz of the East'**; built **Atala Masjid (1408)** and Jhanjhari Masjid in unique Sharqi architectural style with grand sloping pylon facades.
-55. **Bhatkhande Sanskriti Vishwavidyalaya (Lucknow):** Established in 1926 by **Pandit Vishnu Narayan Bhatkhande** as Marris College of Music; renamed Bhatkhande Music Institute in 1960; elevated to Cultural State University in 2022; premier institution for Hindustani classical music.
-56. **Kathak Dance & Lucknow Gharana:** Classical dance indigenous to Uttar Pradesh; originated from temple storytellers (*Kathakars*); nurtured to its artistic zenith in the 19th-century royal Awadh court under **Nawab Wajid Ali Shah** ('Akhtarpiya'); Lucknow Gharana developed subtle facial expressions (*Bhava*), graceful *Gat-nikas*, and intricate footwork (*Tatkar*); stalwarts: **Thakur Prasad, Kalka Prasad, Bindadin Maharaj, Achhan Maharaj, Shambhu Maharaj, Lachhu Maharaj**, and **Pandit Birju Maharaj**.
+
+54. **Bhatkhande Sanskriti Vishwavidyalaya (Lucknow):** Established in 1926 by **Pandit Vishnu Narayan Bhatkhande** as Marris College of Music; renamed Bhatkhande Music Institute in 1960; elevated to Cultural State University in 2022; premier institution for Hindustani classical music.
+
+55. **Kathak Dance & Lucknow Gharana:** Classical dance indigenous to Uttar Pradesh; originated from temple storytellers (*Kathakars*); nurtured to its artistic zenith in the 19th-century royal Awadh court under **Nawab Wajid Ali Shah** ('Akhtarpiya'); Lucknow Gharana developed subtle facial expressions (*Bhava*), graceful *Gat-nikas*, and intricate footwork (*Tatkar*); stalwarts: **Thakur Prasad, Kalka Prasad, Bindadin Maharaj, Achhan Maharaj, Shambhu Maharaj, Lachhu Maharaj**, and **Pandit Birju Maharaj**.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -179,7 +233,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Lothal/Dholavira are Gujarat — classic distractors.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: Lothal and Dholavira are situated in Gujarat; Alamgirpur and Mandi are in Uttar Pradesh.
 
 **Ans: A.** Alamgirpur (Meerut) is the easternmost Harappan site in UP.</div>
   </div>

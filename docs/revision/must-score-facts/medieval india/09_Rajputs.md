@@ -24,55 +24,99 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Sisodia** ruled **Mewar** (Chittor (चित्तौड़) → Udaipur (उदयपुर)); **Rathore** ruled **Marwar** (मारवाड़) (Jodhpur); **Kachhwaha** ruled **Amber/Jaipur**.
+
 2. Title fact: **Maharana/Rana** for Mewar; **Rao** for Marwar and Bikaner.
+
 3. At **Khanwa (खानवा) on 16 March 1527**, Babur (बाबर) defeated **Rana Sanga**'s confederacy; never pair **Pratap** with Khanwa.
+
 4. **Maharana Pratap**, son of Udai Singh II, refused Akbar (अकबर)'s mansab (मनसब) and held out from Aravalli (अरावली) bases such as **Kumbhalgarh** and **Gogunda**.
+
 5. At **Haldighati on 18 June 1576**, Pratap faced **Raja (राजा) Man Singh** (राजा मान सिंह) of Amber; **Akbar was not** present in the pass.
+
 6. Haldighati was tactically indecisive; Pratap escaped, fought a guerrilla war, and died in **1597**.
+
 7. Pratap's son **Amar Singh** made peace with **Jahangir (जहाँगीर) in 1615**, keeping Mewar honour without personal court attendance.
+
 8. **Alauddin** sacked **Chittor in 1303**; **Akbar** (अकबर) took it in **1567–68** after Jaimal–Patta (पट्टा) resistance and jauhar (जौहर).
+
 9. Alauddin conquest order: **Gujarat 1299 → Ranthambore (रणथंभौर) 1301 → Chittor 1303 → Warangal (वारंगल) ~1310**.
+
 10. **Udaipur** became Mewar capital from **1559**, while **Chittor** remained the prestige fort.
+
 11. **Rana Hamir (हमीर)** belongs to **Mewar**; **Rana Chunda** (राणा चुंडा) is also Mewar, while **Rao Chunda** (राव चुंडा) is the **Marwar** line.
+
 12. **Rana Hammir (मेवाड़ हमीर) (c. 1326)** restored Mewar after the Khalji (खिलजी) sack; he is **not Hamir Deva (रणथम्भौर हमीर)** of Ranthambore (died 1301).
+
 13. **Vijay Stambha** (विजय स्तम्भ) is **Kumbha** (कुम्भा)'s victory tower; **Kirti Stambha** (कीर्ति स्तम्भ) is the older Jain tower — both stand at Chittor.
+
 14. **Jayata and Kumpa** fought for **Marwar** against Sher Shah (शेरशाह) at Sammel in **1544**.
+
 15. **Jauhar** is women's immolation at a falling fort; **saka** (साका) is the warriors' last charge.
+
 16. Pratap's allies included **Bhils under Punja** and Afghan commander **Hakim Khan Sur**.
+
 17. Other states: **Bhati–Jaisalmer**, **Hada–Bundi–Kota**, and **Bikaner** as a Rathore branch.
+
 18. **Rao Jodha** founded **Jodhpur in 1459**.
+
 19. After Akbar, most Rajput houses took mansabs; **Man Singh** (मान सिंह) of Amber held about **7000** zat (जात) and fought at Haldighati.
-20. **Malik Sarwar** founded **Jaunpur** (जौनपुर), not Malwa — a common distractor beside ruler–state match lists.
+
+20. **Regional Sultanates & Founders**: **Malik Sarwar (Sultanu-s-Sharq)** founded the independent **Sharqi Dynasty of Jaunpur** in 1394; **Dilawar Khan Ghuri** founded the independent **Malwa Sultanate** in 1401 with capital at Dhar.
+
 21. Khanwa sits near the **Agra–Fatehpur Sikri (फतेहपुर सीकरी)** belt; Haldighati is a narrow **Aravalli** (अरावली) pass near Gogunda.
+
 22. Cause–course–result for Khanwa: Sanga built a post-Panipat confederacy, Babur used Araba and Tulughma, and the Rajput challenge to early Mughal (मुग़ल) power broke.
+
 23. Cause–course–result for Haldighati: Pratap refused submission, Man Singh led the imperial wing, and Pratap withdrew to continue guerrilla resistance.
+
 24. **Tansen** (तानसेन) served Rewa/Bhata before Akbar; do not treat **Udai Singh of Mewar** as his pre-Akbar patron fact.
+
 25. **Agnikula Myth of Rajput Origin:** First articulated in Chand Bardai's ***Prithviraj Raso***; relates that sage Vashistha performed a great yajna on **Mount Abu** to rid the world of demons, from whose sacrificial fire-altar (*Agnikunda*) sprang the four clans: **Pratiharas, Chauhans, Paramaras, and Chaulukyas (Solankis)**.
+
 26. **Vigraharaja IV (Visaladeva):** The Chauhan monarch who captured **Delhi (Dhillika)** from the Tomara Rajputs around 1152 CE, transforming the Chauhans into an imperial power; authored the celebrated Sanskrit drama ***Harakeli Nataka*** (inscribed on slabs at Adhai Din Ka Jhonpra, Ajmer).
+
 27. **Prithviraj Chauhan's Courts and Titles:** Styled **Rai Pithora**; ruled from Ajmer and Delhi; built the fortified city of **Qila Rai Pithora** in Delhi; patronized poet Chand Bardai (*Prithviraj Raso*) and Kashmiri court poet Jayanaka (*Prithviraja Vijaya*).
+
 28. **Rana Kumbha's Musical Polymathy:** Celebrated sovereign of Mewar (1433–1468 CE) who authored monumental musical treatises including ***Sangeeta Raja***, ***Sangeeta Mimamsa***, and a learned commentary on Jayadeva's *Gita Govinda* titled ***Rasika Priya***.
-29. **Vijay Stambha (Chittorgarh):** A 9-storeyed, 122-foot monumental 'Tower of Victory' erected by **Rana Kumbha in 1448 CE** to commemorate his crushing victory over Sultan Mahmud Khalji of Malwa; chief architects were **Jaita** and his sons Napa, Poma, and Punja.
-30. **Rana Sanga's Martial Valor:** Sovereign of Mewar who bore the scars of **80 battlefield wounds**, having lost an eye, an arm, and a leg in combat; defeated Ibrahim Lodi at the **Battle of Khatoli (1517)** and **Battle of Dholpur (1519)** before confronting Babur at Khanwa.
-31. **Battle of Khanwa (16 March 1527):** Rana Sanga assembled an unprecedented Rajput confederacy (including Prithviraj of Amber, Hasan Khan Mewati, and Mahmud Lodi); betrayed by Silhadi of Raisen, leading to Babur's decisive victory via firearms and *Tulughma*.
-32. **First Rajput Matrimonial Alliance with Akbar (1562 CE):** **Raja Bharmal (Bihari Mal) of Amber (Kachhwaha)** was the first Rajput sovereign to voluntarily submit to Akbar, marrying his eldest daughter Harkha Bai (Mariam-uz-Zamani) to Akbar at **Sambhar** in 1562 CE.
-33. **Battle of Haldighati (18 June 1576):** Fought between Mughal army under **Raja Man Singh of Amber and Asaf Khan** against **Maharana Pratap of Mewar**; Pratap's vanguard was led by Afghan general **Hakim Khan Sur** and Bhil chieftain **Rana Punja**; horse Chetak perished after saving the Rana.
-34. **Maharana Pratap's Recapture of Mewar:** Following Haldighati, Pratap adopted scorched-earth guerrilla warfare from the Aravalli hills, winning the **Battle of Dewair (1582)** and reclaiming nearly all of Mewar (except Chittor and Mandalgarh), establishing his new capital at **Chavand**.
-35. **Mewar-Mughal Peace Treaty (1615 CE):** Concluded between **Rana Amar Singh** (son of Pratap) and Prince Khurram (Shah Jahan) under Jahangir; the Rana was exempt from personal attendance at the Mughal court, and Chittorgarh fort was returned with the condition that its ramparts never be repaired.
-36. **Founding of Jodhpur by Rao Jodha (1459 CE):** Built the imposing cliff-top **Mehrangarh Fort** on the hill known as *Bhakurcheeria* (Mountain of Birds), shifting the Rathore capital from ancient Mandore.
-37. **Battle of Giri-Sumel (Sammel, 1544 CE):** Rathore generals **Jaita and Kumpa** led a ferocious surprise night attack on Sher Shah Suri's 80,000-strong army with barely 12,000 warriors, nearly routing the Afghan sultan before dying heroically.
-38. **Maharaja Jaswant Singh I of Marwar:** Commander of royalist forces against Aurangzeb at the **Battle of Dharmat (1658 CE)**; eminent scholar who authored the Hindi rhetorical masterpiece ***Bhasha Bhushan***.
-39. **Durgadas Rathore's 30-Year Epic Struggle:** Celebrated as the 'Ulysses of the Rathores'; single-handedly organized the heroic Rathore resistance against Aurangzeb's armies from 1679 to 1707 CE, successfully safeguarding child prince **Ajit Singh** and restoring him to the throne of Jodhpur.
-40. **Mirza Raja Jai Singh I (Amber):** Veteran general under Jahangir, Shah Jahan, and Aurangzeb; surrounded Shivaji at Purandar Fort and negotiated the **Treaty of Purandar (11 June 1665)**, compelling Shivaji to surrender 23 forts and visit the Mughal court at Agra.
-41. **Sawai Jai Singh II (1688–1743 CE):** Astronomical polymath and statesman; founded the planned city of **Jaipur in 1727 CE** with Bengali town-planner **Vidyadhar Bhattacharya** according to principles of Shilpa Shastra.
-42. **The Five Jantar Mantar Observatories:** Sawai Jai Singh II constructed massive stone astronomical observatories (**Jantar Mantar**) across North India at exactly **five cities: Delhi, Jaipur, Ujjain, Varanasi, and Mathura** (Jaipur observatory houses the world's largest stone sundial, the *Samrat Yantra*).
-43. ***Zij-i-Muhammad Shahi*:*** A set of astronomical calculation tables compiled in Persian by **Sawai Jai Singh II** in 1733 CE, dedicated to the Mughal Emperor Muhammad Shah to correct calendar discrepancies and planetary orbits.
-44. **Ashvamedha Yajna Revival:** Sawai Jai Singh II was the **last Hindu sovereign** to perform the ancient Vedic sacrifices **Ashvamedha (horse sacrifice)** and **Vajapeya** in 1716 and 1734 CE in Jaipur.
-45. **Three Famous Historical Jauhars of Chittorgarh:** First in **1303 CE** against Alauddin Khalji (led by Rani Padmini); second in **1535 CE** against Bahadur Shah of Gujarat (led by Rani Karnavati); third in **1568 CE** against Akbar (following the defense of Jaimal and Patta).
-46. **Jaimal and Patta Statues:** Akbar was so profoundly impressed by the superhuman valor of Rajput commanders **Jaimal of Merta** and **Patta of Kelwa** during the 1568 siege of Chittor that he erected life-sized stone statues of both heroes mounted on elephants at the gates of **Agra Fort**.
-47. **Dilwara Jain Temples (Mount Abu):** The **Vimal Vasahi Temple** was built in **1031 CE** by Vimal Shah (minister to Solanki King Bhima I), and the **Luna Vasahi Temple** was built in **1230 CE** by brothers Tejapala and Vastupala; famed for exquisite, translucent marble filigree carving.
-48. **Ranthambore Siege (1301 CE):** Defended heroically by Chauhan king **Hammiradeva** (celebrated in *Hammira Mahakavya* by Nayachandra Suri and *Hammir Raso* by Jodharaj/Sharangadeva); witnessed the first Persian-recorded Jauhar described by Amir Khusrau.
-49. **Bhoja Paramara's Polymath Works:** Raja Bhoja (1010–1055 CE) of Dhara authored 84 scholarly treatises including ***Samarangana Sutradhara*** (classical architecture and mechanical automata) and ***Saraswati Kanthabharana*** (rhetoric and Sanskrit grammar).
-50. **Hawa Mahal (Palace of Winds):** Built in **1799 CE** in Jaipur by **Sawai Pratap Singh**, designed by architect Lal Chand Ustad; features 953 ornate honeycomb casements (*jharokhas*) enabling royal women to observe street processions without being seen.
+
+29. **Rana Sanga's Martial Valor:** Sovereign of Mewar who bore the scars of **80 battlefield wounds**, having lost an eye, an arm, and a leg in combat; defeated Ibrahim Lodi at the **Battle of Khatoli (1517)** and **Battle of Dholpur (1519)** before confronting Babur at Khanwa.
+
+30. **Battle of Khanwa (16 March 1527):** Rana Sanga assembled an unprecedented Rajput confederacy (including Prithviraj of Amber, Hasan Khan Mewati, and Mahmud Lodi); betrayed by Silhadi of Raisen, leading to Babur's decisive victory via firearms and *Tulughma*.
+
+31. **First Rajput Matrimonial Alliance with Akbar (1562 CE):** **Raja Bharmal (Bihari Mal) of Amber (Kachhwaha)** was the first Rajput sovereign to voluntarily submit to Akbar, marrying his eldest daughter Harkha Bai (Mariam-uz-Zamani) to Akbar at **Sambhar** in 1562 CE.
+
+32. **Battle of Haldighati (18 June 1576):** Fought between Mughal army under **Raja Man Singh of Amber and Asaf Khan** against **Maharana Pratap of Mewar**; Pratap's vanguard was led by Afghan general **Hakim Khan Sur** and Bhil chieftain **Rana Punja**; horse Chetak perished after saving the Rana.
+
+33. **Founding of Jodhpur by Rao Jodha (1459 CE):** Built the imposing cliff-top **Mehrangarh Fort** on the hill known as *Bhakurcheeria* (Mountain of Birds), shifting the Rathore capital from ancient Mandore.
+
+34. **Battle of Giri-Sumel (Sammel, 1544 CE):** Rathore generals **Jaita and Kumpa** led a ferocious surprise night attack on Sher Shah Suri's 80,000-strong army with barely 12,000 warriors, nearly routing the Afghan sultan before dying heroically.
+
+35. **Maharaja Jaswant Singh I of Marwar:** Commander of royalist forces against Aurangzeb at the **Battle of Dharmat (1658 CE)**; eminent scholar who authored the Hindi rhetorical masterpiece ***Bhasha Bhushan***.
+
+36. **Durgadas Rathore's 30-Year Epic Struggle:** Celebrated as the 'Ulysses of the Rathores'; single-handedly organized the heroic Rathore resistance against Aurangzeb's armies from 1679 to 1707 CE, successfully safeguarding child prince **Ajit Singh** and restoring him to the throne of Jodhpur.
+
+37. **Mirza Raja Jai Singh I (Amber):** Veteran general under Jahangir, Shah Jahan, and Aurangzeb; surrounded Shivaji at Purandar Fort and negotiated the **Treaty of Purandar (11 June 1665)**, compelling Shivaji to surrender 23 forts and visit the Mughal court at Agra.
+
+38. **Sawai Jai Singh II (1688–1743 CE):** Astronomical polymath and statesman; founded the planned city of **Jaipur in 1727 CE** with Bengali town-planner **Vidyadhar Bhattacharya** according to principles of Shilpa Shastra.
+
+39. **The Five Jantar Mantar Observatories:** Sawai Jai Singh II constructed massive stone astronomical observatories (**Jantar Mantar**) across North India at exactly **five cities: Delhi, Jaipur, Ujjain, Varanasi, and Mathura** (Jaipur observatory houses the world's largest stone sundial, the *Samrat Yantra*).
+
+40. ***Zij-i-Muhammad Shahi*:*** A set of astronomical calculation tables compiled in Persian by **Sawai Jai Singh II** in 1733 CE, dedicated to the Mughal Emperor Muhammad Shah to correct calendar discrepancies and planetary orbits.
+
+41. **Ashvamedha Yajna Revival:** Sawai Jai Singh II was the **last Hindu sovereign** to perform the ancient Vedic sacrifices **Ashvamedha (horse sacrifice)** and **Vajapeya** in 1716 and 1734 CE in Jaipur.
+
+42. **Three Famous Historical Jauhars of Chittorgarh:** First in **1303 CE** against Alauddin Khalji (led by Rani Padmini); second in **1535 CE** against Bahadur Shah of Gujarat (led by Rani Karnavati); third in **1568 CE** against Akbar (following the defense of Jaimal and Patta).
+
+43. **Jaimal and Patta Statues:** Akbar was so profoundly impressed by the superhuman valor of Rajput commanders **Jaimal of Merta** and **Patta of Kelwa** during the 1568 siege of Chittor that he erected life-sized stone statues of both heroes mounted on elephants at the gates of **Agra Fort**.
+
+44. **Dilwara Jain Temples (Mount Abu):** The **Vimal Vasahi Temple** was built in **1031 CE** by Vimal Shah (minister to Solanki King Bhima I), and the **Luna Vasahi Temple** was built in **1230 CE** by brothers Tejapala and Vastupala; famed for exquisite, translucent marble filigree carving.
+
+45. **Ranthambore Siege (1301 CE):** Defended heroically by Chauhan king **Hammiradeva** (celebrated in *Hammira Mahakavya* by Nayachandra Suri and *Hammir Raso* by Jodharaj/Sharangadeva); witnessed the first Persian-recorded Jauhar described by Amir Khusrau.
+
+46. **Bhoja Paramara's Polymath Works:** Raja Bhoja (1010–1055 CE) of Dhara authored 84 scholarly treatises including ***Samarangana Sutradhara*** (classical architecture and mechanical automata) and ***Saraswati Kanthabharana*** (rhetoric and Sanskrit grammar).
+
+47. **Hawa Mahal (Palace of Winds):** Built in **1799 CE** in Jaipur by **Sawai Pratap Singh**, designed by architect Lal Chand Ustad; features 953 ornate honeycomb casements (*jharokhas*) enabling royal women to observe street processions without being seen.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -209,9 +253,9 @@ hide:
 - **Option B is incorrectly matched (Correct Answer):** **Rana Chunda** (Rawat Chunda) was a prince of **Mewar** (Sisodia clan), the eldest son of Rana Lakha, famous for relinquishing his right to the throne of Mewar. The Rathore ruler of **Marwar** was **Rao Chunda** (reigned 1383–1424 CE), grandfather of Rao Jodha who founded Jodhpur.
 - **Option A is correctly matched:** **Rana Hammir** (1326–1364 CE) liberated and restored **Mewar** following the Khalji destruction of Chittor.
 - **Option C is correctly matched:** **Malik Raja Farooqi** founded the independent Sultanate of **Khandesh** in 1382 CE.
-- **Option D context:** Malik Sarwar founded Jaunpur; however, in the official UPPCS key, the intended Rajput distractor was **Option B**.
+- **Option D context:** Malik Sarwar (Sultanu-s-Sharq) founded the independent Sharqi dynasty of Jaunpur in 1394.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Title Distinction:* **Rana** = Mewar (Sisodia/Guhila); **Rao** = Marwar & Bikaner (Rathore).</div>
   </div>
 </div>
@@ -234,7 +278,7 @@ hide:
 - **3. Warangal (1309–1310 CE):** Malik Kafur's Deccan expedition against Kakatiya King Prataparudra.
 - **Chronological Sequence:** 2 → 1 → 4 → 3 = **2-1-4-3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Deccan Timing:* All northern Rajput conquests (Gujarat 1299, Ranthambor 1301, Chittor 1303) preceded the southern expeditions under Malik Kafur.</div>
   </div>
 </div>
@@ -257,7 +301,7 @@ hide:
 - **3. Warangal (1309–1310 CE):** Kakatiya kingdom in Telangana subjugated by Malik Kafur.
 - **Chronological Sequence:** 2 → 1 → 4 → 3 = **2-1-4-3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Jaisalmer Position:* Jaisalmer (1299 CE) precedes Ranthambore (1301 CE).</div>
   </div>
 </div>
@@ -279,7 +323,7 @@ hide:
 - **Option C is correct:** **Jayata** and **Kumpa** were Rathore military commanders of **Marwar** (Jodhpur) under Rao Maldeo Rathore. In the **Battle of Sammel (Giri-Sumel, 1544 CE)**, they launched an audacious assault with 12,000 Rathores against Sher Shah's 80,000 troops, inflicting tremendous casualties before dying in battle, prompting Sher Shah's famous words: *"I had nearly lost the empire of Hindustan for a handful of millet (bajra)!"*
 - **Options A, B, and D are incorrect:** Jayata and Kumpa were Rathores of Marwar, having no connection with Mewar (Sisodia), Malwa, or Bundelkhand.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Clan Association:* Jayata and Kumpa = **Rathores of Marwar**.</div>
   </div>
 </div>
@@ -299,9 +343,9 @@ hide:
 
 **Detailed Explanation:**
 - **Option A is correct:** Prior to joining Akbar's court in 1562 CE, Miyan Tansen was the revered court musician of **Raja Ramchandra Singh Baghela** of Bhata (Rewa, MP). Akbar sent Jalal Khan Qurchi to bring Tansen to Agra, where he was made a Navratna.
-- **Option C distractor:** Rana Udai Singh II of Mewar (father of Maharana Pratap) was a contemporary ruler, but he never patronized Tansen.
+- **Historical Synchronism:** Rana Udai Singh II of Mewar (father of Maharana Pratap) was a contemporary ruler, but he never patronized Tansen.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Tansen Patron:* Pre-Akbar royal patron = **Raja Ramchandra Singh of Bhata (Rewa)**.</div>
   </div>
 </div>
@@ -324,7 +368,7 @@ hide:
 - **Statement 2 is correct:** The **Rathore** clan ruled **Marwar** (capital at Mandore, later Jodhpur founded by Rao Jodha in 1459 CE). In 1488 CE, Rao Jodha's son Rao Bika established the branch kingdom of **Bikaner**.
 - **Statement 3 is correct:** The **Kachhwaha** clan ruled the state of **Dhundhar/Amber** (later Jaipur, founded by Sawai Jai Singh II in 1727 CE). Under Raja Bharmal and Raja Man Singh, they were the earliest major Rajput house to form matrimonial and administrative alliances with Akbar.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Core Clan Matrix:* **Mewar** = Sisodia; **Marwar & Bikaner** = Rathore; **Amber/Jaipur** = Kachhwaha; **Jaisalmer** = Bhati; **Bundi & Kota** = Hada (Chauhan).</div>
   </div>
 </div>
@@ -347,7 +391,7 @@ hide:
 - **Pair 2 is correctly matched:** **Maharana Pratap** fought the Mughal imperial forces commanded by Raja Man Singh of Amber and Asaf Khan at the **Battle of Haldighati** on 18 June 1576 CE.
 - **Pair 3 is NOT correctly matched (Correct Answer):** Maharana Pratap had nothing to do with Khanwa; he was born in 1540 CE, thirteen years *after* the Battle of Khanwa was fought.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Generational Anchor:* Rana Sanga (grandfather, fought Babur in 1527) → Rana Udai Singh II (father, fought Akbar at Chittor in 1567–68) → Maharana Pratap (son, fought Akbar at Haldighati in 1576).</div>
   </div>
 </div>
@@ -369,7 +413,7 @@ hide:
 - **Assertion (A) is correct:** In the Battle of Haldighati (18 June 1576 CE), Maharana Pratap faced the Mughal imperial army led on the field by **Kunwar Man Singh of Amber** (Kachhwaha) and Sayyid Hashim Barha, with Asaf Khan serving as joint commander.
 - **Reason (R) is incorrect:** Emperor Akbar was **not** present in the Haldighati pass during the battle. Akbar remained stationed at his base camp in Ajmer, directing imperial logistics and strategy, entrusting the direct tactical field command of the Mughal forces to Man Singh.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Akbar's Absence:* Akbar did not fight in person at Haldighati; the imperial vanguard and center were commanded by **Raja Man Singh of Amber**.</div>
   </div>
 </div>
@@ -394,7 +438,7 @@ hide:
 - **4. Battle of Haldighati (1576 CE):** Maharana Pratap clashed with Raja Man Singh in the Aravallis.
 - **Chronological Sequence:** 2 (1303) → 3 (1527) → 1 (1568) → 4 (1576) = **2-3-1-4**.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Chittor Sieges:* Chittor I = **1303 CE** (Alauddin Khalji); Chittor II = **1535 CE** (Bahadur Shah of Gujarat, Rani Karnavati's Jauhar); Chittor III = **1567–68 CE** (Akbar).</div>
   </div>
 </div>
@@ -428,7 +472,7 @@ hide:
 - **C. Rao Jodha → 1. Founded Jodhpur (1459 CE):** Built the mighty Mehrangarh Fort and founded Jodhpur as the new Rathore capital.
 - **D. Raja Man Singh → 4. Amber; ~7000 zat:** Foremost Kachhwaha general of Akbar, governor of Bengal and Bihar, holding the supreme mansab of 7000 zat.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Matching Code:* A-2, B-3, C-1, D-4 (**Option A**).</div>
   </div>
 </div>
@@ -451,7 +495,7 @@ hide:
 - **Statement 2 is correct (Course):** On 18 June 1576, the armies clashed at Haldighati pass. Despite heavy casualties and the wounding of Pratap's loyal horse Chetak, the imperial forces failed to capture or kill Pratap.
 - **Statement 3 is correct (Result):** Pratap retreated into the rugged Aravalli hills, established new guerrilla centers at Chavand and Kumbhalgarh, liberated nearly all of Mewar (except Chittor and Mandalgarh) by 1585 CE, and died peacefully at Chavand in January 1597 CE.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Haldighati Significance:* Haldighati was a fierce tactical clash that failed to achieve Akbar's strategic objective (the capture or submission of Maharana Pratap).</div>
   </div>
 </div>
@@ -474,7 +518,7 @@ hide:
 - **Statement 2 is correct:** The Rathore rulers of **Marwar** (Jodhpur) and **Bikaner** used the title **Rao** (e.g., Rao Chunda, Rao Jodha, Rao Maldeo, Rao Bika).
 - **Statement 3 is incorrect:** **Rana Chunda** (Rawat Chunda) was the Sisodia prince of **Mewar** (son of Rana Lakha), whereas **Rao Chunda** was the 14th-century Rathore ruler of **Marwar**. They were two different people from two different clans and regions.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Title Rules:* **Rana / Maharana** = Mewar; **Rao / Raja / Maharaja** = Marwar, Bikaner; **Rawal / Maharawal** = Jaisalmer (Bhati); **Mirza Raja / Sawai** = Amber (Kachhwaha).</div>
   </div>
 </div>
@@ -497,7 +541,7 @@ hide:
 - **Reason (R) is correct:** Under the terms negotiated by Prince Khurram, exceptional concessions were granted to Mewar: the Maharana was exempted from personal attendance at the Mughal imperial court (his son, Prince Karan Singh, attended instead as a 5000 mansabdar), no matrimonial alliance was demanded, and Chittor fort was restored to Mewar on the condition that its fortifications would not be repaired.
 - **Why (R) explains (A):** The extraordinarily respectful and unprecedented concessions preserving Mewar's dynastic dignity were the direct reason why Maharana Amar Singh agreed to conclude the peace treaty after over four decades of conflict.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *1615 Treaty Terms:* Negotiator: **Prince Khurram**; Emperor: **Jahangir**; Maharana: **Amar Singh I**; Key Term: Maharana exempted from personal court attendance; no royal marriage alliance.</div>
   </div>
 </div>
@@ -520,7 +564,7 @@ hide:
 - **Pair 2 is correctly matched:** **Kirti Stambha** ("Tower of Fame") is a 7-storey, 22-meter-high 12th-century tower at Chittor dedicated to the first Jain Tirthankara Adinatha (Rishabhanatha), built by a Digambara Jain merchant named Jeeja Bhagerwala.
 - **Pair 3 is NOT correctly matched (Correct Answer):** Vijay Stambha was built by Rana Kumbha, **never** by Alauddin Khalji. Alauddin despoiled Chittor in 1303 CE; he built the Alai Darwaza and Alai Minar in Delhi, not Vijay Stambha.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Two Chittor Towers:* **Vijay Stambha** = 9 storeys, Rana Kumbha (1448 CE, Hindu iconography); **Kirti Stambha** = 7 storeys, Jain merchant Jeeja (12th century, Jain iconography).</div>
   </div>
 </div>
@@ -543,7 +587,7 @@ hide:
 - **Statement 2 is correct:** Akbar besieged Chittor from October 1567 to February 1568 CE. When Rana Udai Singh retreated to the Girwa hills, commanders **Jaimal Rathore** of Merta and **Patta Sisodia** of Kelwa defended the fort heroically until Jaimal was shot by Akbar's musket *Sangram*. The Rajput women performed *Jauhar*, and Akbar entered the fort on 23 February 1568.
 - **Statement 3 is correct:** Rana Udai Singh II founded **Udaipur** in the Aravalli valley around Lake Pichola in **1559 CE**, which became the administrative capital of Mewar while Chittorgarh remained the ancient ceremonial citadel.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - *Jaimal and Patta Statues:* Akbar was so impressed by the bravery of Jaimal and Patta that he erected life-size stone statues of both heroes mounted on elephants at the Delhi Gate of Agra Fort.</div>
   </div>
 </div>

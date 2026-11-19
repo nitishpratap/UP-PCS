@@ -23,33 +23,54 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. The **Early / Rigvedic** age is about **1500–1000 BCE** in the **Sapta Sindhu** (Land of 7 Rivers: Indus, Saraswati, Jhelum, Chenab, Ravi, Beas, Sutlej). The **Later Vedic** age is about **1000–600 BCE** centered in the **Kuru-Panchala** Ganga–Yamuna doab.
+
 2. The Rigvedic economy was predominantly **pastoral / semi-nomadic**; cattle (*Gau*) was the chief measure of wealth (*Gomat*). Agriculture was secondary. The Later Vedic economy became predominantly **settled agriculture** with iron technology (*Shyama-ayas*).
+
 3. The **Rigveda** contains **10 Mandalas** and **1,028 Suktas** (1,017 main + 11 *Valakhilya* hymns) with 10,580 verses.
+
 4. Mandalas **II to VII** (composed by families of rishis: Gritsamada, Vishvamitra, Vamadeva, Atri, Bharadvaja, Vasishtha) are the **oldest core** (*Family Books*). Mandalas **I and X** are the **latest additions**.
+
 5. The **Gayatri Mantra** is contained in the **3rd Mandala** of the Rigveda, composed by **Vishvamitra** and dedicated to the solar deity **Savitr**.
+
 6. The **Dasrajan Yudha (Battle of 10 Kings)** is described in the **7th Mandala** of the Rigveda. King **Sudas** of the **Bharata / Tritsu** clan (guided by sage **Vasishtha**) decisively defeated a confederacy of 10 tribes (5 Aryan + 5 non-Aryan, guided by **Vishvamitra**) on the banks of the **Parushni (Ravi) river**.
+
 7. The **9th Mandala** of the Rigveda is dedicated entirely to **Soma** (the sacred hallucinogenic plant and deity of Munjavat mountain).
+
 8. The **Purusha Sukta** in the **10th Mandala** contains the **first explicit mention of the four Varnas** (Brahmana, Kshatriya, Vaishya, Shudra) originating from the mouth, arms, thighs, and feet of the Cosmic Being (*Purusha*).
+
 9. **Samaveda** is the Veda of melodies and chants (*Saman*), comprising 1,875 verses set to musical notes (*Ragas*); chanted by **Udgatri** priests; represents the origin of Indian classical music.
+
 10. **Yajurveda** contains ritual formulas and sacrificial procedures, recited by **Adhvaryu** priests. It is divided into:
     - **Shukla Yajurveda** (White) — purely poetic hymns; preserved in *Vajasaneyi Samhita*.
     - **Krishna Yajurveda** (Black) — hymns combined with prose commentaries.
+
 11. **Atharvaveda** (attributed to rishis Atharvan and Angiras) deals with charms, magic spells for curing diseases, warding off evil spirits, and everyday household rituals. It was recited by the **Brahma** priest (overseer of sacrifices).
+
 12. **Brahmanas** are prose liturgical treatises explaining the symbolism and application of Vedic sacrificial rituals.
     - Rigveda: **Aitareya** and **Kaushitaki** (Sankhayana).
     - Samaveda: **Panchavimsha** (Tandya Mahabrahmana) and **Jaiminiya**.
     - Shukla Yajurveda: **Shatapatha Brahmana** (largest and most detailed Brahmana).
     - Krishna Yajurveda: **Taittiriya Brahmana**.
     - Atharvaveda: **Gopatha Brahmana** (only Brahmana attached to Atharvaveda).
+
 13. **Shatapatha Brahmana** contains the celebrated legend of **Videgha Mathava** (king of Videha) carrying the sacrificial fire (*Agni Vaishvanara*) eastward from the Saraswati across the **Sadaneera (Gandak) river** into Bihar, marking the eastward spread of Aryan Vedic culture.
+
 14. **Upanishads** (*Vedanta* — end of the Vedas) are philosophical treatises centered on the unity of the individual soul (**Atman**) and the Ultimate Cosmic Reality (**Brahman**). There are **108 Upanishads** (*Muktika canon*), of which 10–12 are principal (*Mukhya*).
+
 15. **Mundaka Upanishad** (attached to Atharvaveda) contains the national motto of India: **"Satyam Eva Jayate"** (*Truth Alone Triumphs*). It also describes formal sacrifices as *"frail boats"* (*plava hyete adridha yajnarupah*).
+
 16. **Katha Upanishad** contains the profound philosophical dialogue between the young seeker **Nachiketa and Yama (God of Death)** on the immortality of the soul and the secret of life after death.
+
 17. **Brihadaranyaka Upanishad** (largest Upanishad) contains the celebrated debate at king Janaka's court between sage **Yajnavalkya and scholarly woman Gargi Vachaknavi**, the prayer *"Asato Ma Sadgamaya, Tamaso Ma Jyotirgamaya"*, and the doctrine of *Neti Neti* ("Not this, not this").
+
 18. **Chhandogya Upanishad** contains the story of **Satyakama Jabala** (admitted to Vedic study by sage Gautama for speaking truth about his parentage) and the famous mahavakya **"Tat Tvam Asi"** (*That Thou Art*) spoken by Uddalaka Aruni to his son Svetaketu.
+
 19. **Jabala Upanishad** provides the **earliest explicit mention of all Four Ashramas** (Brahmacharya, Grihastha, Vanaprastha, Sanyasa).
+
 20. The **Six Vedangas** (limbs of the Veda): **Shiksha** (Phonetics), **Kalpa** (Rituals), **Vyakarana** (Grammar), **Nirukta** (Etymology), **Chhanda** (Metrics), **Jyotisha** (Astronomy).
+
 21. **Sulba Sutras** (part of Kalpa Vedanga) contain the earliest manual of **Indian geometry and fire-altar measurement**, formulating the theorem later attributed to Pythagoras.
+
 22. **Shad-Darshana (Six Schools of Orthodox Philosophy)**:
     - **Samkhya** — **Kapila Muni** (dualism of Purusha & Prakriti; oldest).
     - **Yoga** — **Patanjali** (*Yoga Sutras*; Ashtanga Yoga).
@@ -57,22 +78,26 @@ hide:
     - **Vaisheshika** — **Kanada / Uluka** (atomic theory / *Paramanu*).
     - **Purva Mimamsa** — **Jaimini** (*Mimamsa Sutras*; Vedic ritualism).
     - **Uttara Mimamsa (Vedanta)** — **Badarayana** (*Brahma Sutras*; Brahman monism).
+
 23. **Vedic Assemblies**:
     - **Vidatha**: Oldest tribal assembly (122 mentions in Rigveda); engaged in economic distribution of war spoils and rituals; **women actively participated** (*Vidathya*); completely disappeared in Later Vedic.
     - **Sabha**: Smaller aristocratic council of village elders and Brahmanas; performed **judicial functions**; women attended in Early Vedic (*Sabhavati*), excluded in Later Vedic.
     - **Samiti**: Broad general assembly of the entire clan (*Vis*); exercised **electoral powers** to elect and depose the King (*Rajan*).
+
 24. **Atharvaveda (7.12.1)** explicitly calls **Sabha and Samiti the two twin daughters of Prajapati** (*Prajapateh duhitarau*).
+
 25. **The 12 Ratnins (Taittiriya Samhita / Shatapatha Brahmana)**:
     - **Purohita** (Chief Priest) & **Senani** (Army Chief).
     - **Gramani** (Village Headman) & **Mahishi** (Chief Queen).
     - **Suta** (Charioteer/Bard).
     - **Sangrahitri** (Treasurer / Storehouse keeper).
     - **Bhagadugha** (Collector of the King's share of taxes / revenue).
-    - **Akshavapa** (Superintendent of gambling & royal dice accountant — *UPPCS Trap: NOT a tax collector!*).
+    - **Akshavapa** (Superintendent of gambling & royal dice accountant — *Key Exam Distinction: NOT a tax collector!*).
     - **Govikartana** (Companion in the royal hunt / keeper of forests).
     - **Palagala** (Courier / messenger).
     - **Kshattri** (Palace chamberlain / gatekeeper).
     - **Takshan / Rathakara** (Master chariot-builder).
+
 26. **Rigvedic Deities**:
     - **Indra** (*Purandara* — breaker of forts): Most popular deity (**250 hymns**); god of thunder, storm, and war.
     - **Agni**: 2nd most important (**200 hymns**); intermediary between humans and gods; fire of the domestic hearth and sacrifice.
@@ -80,7 +105,9 @@ hide:
     - **Soma**: God of the intoxicating sacred ritual plant (all 114 hymns of 9th Mandala).
     - **Yama**: God of death and lord of ancestors (*Pitris*).
     - Female deities: **Usha** (Dawn), **Aditi** (Mother of gods), **Prithvi** (Earth), **Saraswati** (River goddess / learning), **Aranyani** (Goddess of forests). No prominent female warrior deity existed.
+
 27. In the **Later Vedic Period**, Indra and Agni lost supreme prominence; the triad of **Prajapati** (the Creator), **Rudra** (the Destroyer), and **Vishnu** (the Preserver) rose to supreme importance. **Pushan**, who protected cattle in the Rigveda, became the god of the Shudras.
+
 28. **Vedic Key Vocabulary**:
     - **Aghanya** (अघन्या) = **Cow** ("not to be killed / slain"); highest penalty for harming.
     - **Gavishti / Gaveshana** = **War / cattle raid** ("search for cows").
@@ -94,28 +121,35 @@ hide:
     - **Pani** = Wealthy non-Aryan traders / cattle-stealers.
     - **Bekhanata** = Moneylender charging usurious interest rates.
     - **Nishka / Satamana** = Gold ornament/weight in Early Vedic; evolved into currency unit in Later Vedic.
+
 29. **Vedic Grains & Agriculture**:
     - **Yava** = **Barley** (the principal staple of Rigvedic Aryans).
     - **Godhuma** = **Wheat** (widely cultivated in Later Vedic).
     - **Vrihi** = **Rice** (extensively mentioned in Later Vedic texts, e.g. *Shatapatha Brahmana*).
     - **Sira / Langala** = Plough; **Sita** = furrow made by plough; **Kinasha** = ploughman/cultivator; **Urvara / Kshetra** = fertile field.
+
 30. **Metals (Ayas)**:
     - In Rigveda: **Ayas** refers to **copper or bronze** (not iron).
     - In Later Vedic texts: **Krishna-ayas** or **Shyama-ayas** refers to **iron**; **Lohita-ayas** refers to **copper**.
+
 31. **Pottery Associated with Vedic Periods**:
     - Early Vedic is loosely associated with **Ochre Coloured Pottery (OCP)**.
     - Later Vedic is firmly associated with **Painted Grey Ware (PGW)**.
     - NBPW (Northern Black Polished Ware) marks the subsequent Mahajanapada second urbanisation phase.
+
 32. **Three Great Royal Sacrifices (Yajnas)**:
     - **Rajasuya Yajna**: Consecration ceremony conferring supreme royal status; involved the *Ratnahavimshi* (king visiting 12 Ratnins) and a chariot race / dice game.
     - **Ashvamedha Yajna**: Horse sacrifice to assert undisputed imperial sovereignty over all territories traversed by the royal horse for one year.
     - **Vajapeya Yajna**: "Drink of strength"; chariot race in which the royal chariot was staged to win, rejuvenating the king's physical and spiritual prowess.
+
 33. **Social Hierarchy Evolution**:
     - Early Vedic: Social division based on **occupation / karma**, flexible and egalitarian; a poet in 9th Mandala says: *"I am a poet, my father is a physician, my mother grinds corn on stone."*
     - Later Vedic: Division hardened into **hereditary Varna by birth** (*Janma*); emergence of untouchability markers; exclusion of Shudras and women from Upanayana (sacred thread) ceremony.
+
 34. **Status of Women**:
     - Rigvedic: Women enjoyed high status; underwent *Upanayana*; composed Vedic hymns (e.g., **Ghosha, Lopamudra, Apala, Vishvavara, Sikata**); married at mature age; *Niyoga* (levirate) permitted; no child marriage; no purdah; no Sati.
     - Later Vedic: Severe decline in status; denied Upanayana; excluded from assemblies (Sabha); daughters viewed as source of sorrow (*Aitareya Brahmana*: *"daughter is misery, son is light of family"*); Maitrayani Samhita lists woman as one of the three evils along with liquor and dice.
+
 35. **Rigvedic Rivers (Ancient ↔ Modern)**:
     - **Vitasta** = **Jhelum**
     - **Asikni** = **Chenab**
@@ -127,42 +161,54 @@ hide:
     - **Sadaneera** = **Gandak**
     - **Drishadvati** = **Chautang / Rakshi**
     - Afghan rivers: **Kubha** (Kabul), **Suvastu** (Swat), **Krumu** (Kurram), **Gomati** (Gomal).
+
 36. **Ganga and Yamuna in Rigveda**:
     - **Ganga** is mentioned **only ONCE** (in the *Nadistuti Sukta* of 10th Mandala).
     - **Yamuna** is mentioned **three times**.
     - This proves Rigvedic Aryans had not yet established their civilizational core in the Gangetic plains.
+
 37. **Boghaz-Koi (Mitanni) Inscription (1380 BCE, Turkey)**:
     - Mentions four Rigvedic deities as divine witnesses to a treaty between Hittite king Suppiluliuma and Mitanni king Mattiwaza: **Indra, Mitra, Varuna, and Nasatya (Ashvins)**.
     - Confirms the Central Asian / Indo-Iranian migration route of Vedic Aryans.
+
 38. **Brahmarshi-desha vs Aryavarta**:
     - **Brahmavarta**: Land between the sacred Saraswati and Drishadvati rivers (holiest tract).
     - **Brahmarshi-desha**: Region of Kuru, Panchala, Matsya, and Surasena.
     - **Madhyadesha**: Land between the Himalayas and the Vindhyas, from Vinasana (disappearance of Saraswati) to Prayag.
     - **Aryavarta**: Whole of northern India between the Himalayas and the Vindhyas extending from the western to the eastern sea.
+
 39. **Gotra System**:
     - The word *Gotra* literally meant "cow-pen" or common enclosure where cattle of an entire clan were kept.
     - In Later Vedic times, it evolved into an exogamous kinship unit tracing lineage to **seven legendary rishis** (*Saptarshi*: Kashyapa, Atri, Bharadvaja, Vishvamitra, Gautama, Jamadagni, Vasishtha; Agastya added as 8th).
     - Marriage within the same Gotra (*Sagotra*) was strictly prohibited.
+
 40. **Taxation in Vedic Times**:
     - Rigvedic: **Bali** was purely a **voluntary offering / gift** made by clan members to the *Rajan*.
     - Later Vedic: **Bali** became a **compulsory, regular tax** collected by royal officer **Bhagadugha**; traditionally fixed at **1/6th** (*Shadbhaga*) of agricultural produce.
+
 41. **Panchajana (Five Primary Rigvedic Clans)**:
     - **Anu, Druhyu, Yadu, Turvasha, and Puru**.
     - Purus and Bharatas later merged to form the **Kuru** people of the Later Vedic era.
+
 42. **Kuru-Panchala Realm**:
     - The Kurus occupied the region of Kurukshetra, Delhi, and Upper Doab (capital: **Asandivat**, later **Hastinapur**).
     - King **Parikshit** and his son **Janamejaya** were famous Kuru rulers.
     - The Panchalas occupied Bareilly, Badaun, and Farrukhabad (capital: **Ahichchhatra** and **Kampilya**).
     - King **Pravahana Jaivali** was a renowned patron of Upanishadic philosophy in Panchala.
+
 43. **Types of Land**:
     - In Later Vedic agrarian society, private family possession of cultivable land (*Kshetra*) crystallized, while pastures (*Gavyuti*) and forests remained common clan property.
+
 44. **Vedic Types of Marriage**:
     - **Anuloma**: Marriage of a man of higher varna with a woman of lower varna (sanctioned).
     - **Pratiloma**: Marriage of a woman of higher varna with a man of lower varna (severely condemned; deemed producer of mixed and degraded jatis).
+
 45. **Vedic Funeral Practices**:
     - Both cremation (*Agni-dagdha*) and burial (*Anagni-dagdha*) were practiced; cremation became the standard rite for adults.
+
 46. **Vedic Cosmology & Rta**:
     - **Rta** represented the inviolable cosmic rhythm, seasonal cycle, and moral order governing nature and human conduct, guarded by **Varuna** (*Rtasyagopa*).
+
 47. **Upavedas (Auxiliary Vedas)**:
     - Rigveda $
 ightarrow$ **Ayurveda** (Medicine).
@@ -172,25 +218,21 @@ ightarrow$ **Gandharvaveda** (Music, dance, fine arts).
 ightarrow$ **Dhanurveda** (Archery and warfare).
     - Atharvaveda $
 ightarrow$ **Shilpaveda / Arthashastra** (Architecture, mechanics, statecraft).
+
 48. **Aranyakas (Forest Texts)**:
     - Transitional esoteric texts between ritualistic Brahmanas and philosophical Upanishads; intended for hermits and students meditating in forests; emphasize mental interpretation of sacrifices (*Prana-vidya*).
+
 49. **Mahavakyas (The 4 Great Upanishadic Truths)**:
     - **Prajnanam Brahma** ("Consciousness is Brahman") — *Aitareya Upanishad* (Rigveda).
     - **Aham Brahmasmi** ("I am Brahman") — *Brihadaranyaka Upanishad* (Yajurveda).
     - **Tat Tvam Asi** ("That Thou Art") — *Chhandogya Upanishad* (Samaveda).
     - **Ayam Atma Brahma** ("This Self is Brahman") — *Mandukya Upanishad* (Atharvaveda).
-50. **Mandukya Upanishad**:
+
+50. **Mandukya Upanishad:** Belongs to the Atharvaveda; the shortest of all major classical Upanishads consisting of exactly 12 concise prose mantras; expounds the sacred mystical syllable **AUM (Om)** and delineates the **Four States of Consciousness**: (1) *Jagrat* (waking consciousness, outward-moving), (2) *Svapna* (dreaming state, subtle inner world), (3) *Susupti* (deep dreamless sleep, unified consciousness), and (4) *Turiya* (the fourth, transcendental state of pure non-dual consciousness / ultimate reality). *(Critical Distinction: The national motto 'Satyameva Jayate' is taken from Mundaka Upanishad, NOT Mandukya)*.
+
 51. **Vedic Geographical Horizons (Sapta Sindhu):** Rigvedic territory comprised Eastern Afghanistan, Punjab, Haryana, and Western UP; 7 sacred rivers: Indus (Sindhu), Saraswati (most sacred, termed *Naditama*, *Devitama*, *Ambitama*), Vitasta (Jhelum), Asikni (Chenab), Parushni (Ravi), Vipasha (Beas), and Shutudri (Sutlej); Ganga mentioned only **once**; Yamuna mentioned **three times**; Vindhyas and oceans (*Samudra*) barely referenced.
-52. **Rigvedic Tribal Battle - Battle of the Ten Kings (Dasarajna Yudha):** Fought on the banks of **River Parushni (Ravi)**; King **Sudas** of the **Bharata Tritsu clan** (advised by sage **Vasishtha**) decisively defeated a confederacy of 10 tribes (5 Aryans: Puru, Yadu, Turvasa, Anu, Druhyu; 5 non-Aryans: Alina, Pakhta, Bhalanas, Shiva, Vishanin) advised by sage **Vishwamitra**.
-53. **Rigvedic Political Institutions & Assemblies:** (1) **Sabha:** Council of tribal elders and elites; judicial functions; women attended in early Vedic period; (2) **Samiti:** General assembly of the entire tribe (*Vis*); elected and deposed the king (*Rajan*); presided over by *Ishan*; (3) **Vidatha:** Oldest folk assembly for military, secular, and religious deliberations; attended by men and women; (4) **Gana:** Troop assembly headed by *Ganapati*.
-54. **Rigvedic Deities Hierarchy:** **Indra** (Purandara - 'Breaker of Forts', god of thunder and rain; 250 hymns dedicated) -> **Agni** (god of fire, intermediary between gods and mortals; 200 hymns) -> **Varuna** (upholder of cosmic and moral order - *Ritasya Gopa*) -> **Soma** (god of plants and intoxicating drink; entire 9th Mandala dedicated) -> **Maruts** (storm gods) -> **Ushas** (goddess of dawn) and **Aditi** (mother of gods).
-55. **Four Vedas Taxonomy:** (1) **Rigveda:** Collection of 1,028 hymns (*Suktas*) divided into 10 Mandalas; Mandalas 2 to 7 are the oldest ('Family Books' by Gritsamada, Vishwamitra, Vamadeva, Atri, Bharadvaja, Vasishtha); 3rd Mandala contains **Gayatri Mantra** (composed by Vishwamitra dedicated to solar deity Savitr); 10th Mandala contains **Purusha Sukta** (first explicit mention of 4 varnas: Brahmana, Kshatriya, Vaishya, Shudra born from cosmic Purusha).
-56. **Samaveda, Yajurveda & Atharvaveda:** (2) **Samaveda:** Veda of melodies and chants; 1,810 verses set to musical notation (root of Indian classical music); chanted by *Udgatri* priests; (3) **Yajurveda:** Book of sacrificial formulas and rituals; chanted by *Adhvaryu* priests; divided into **Shukla Yajurveda** (White - only mantras, Vajasaneyi Samhita) and **Krishna Yajurveda** (Black - mantras mixed with prose commentaries); (4) **Atharvaveda:** Attributed to sages Atharvan and Angiras; collection of charms, magic spells, healing herbs, and curses against diseases and demons; recited by *Brahma* priest (overseer of sacrifice).
-57. **Brahmanas, Aranyakas & Upanishads:** **Brahmanas:** Prose commentaries explaining Vedic sacrificial rituals (Rigveda: Aitareya & Kaushitaki; Samaveda: Panchavimsha & Jaiminiya; Shukla Yajurveda: **Shatapatha Brahmana** - largest and most informative, mentions ploughing rituals of King Janaka and Videha Madhava story; Krishna Yajurveda: Taittiriya; Atharvaveda: **Gopatha Brahmana**); **Aranyakas:** 'Forest Texts' dealing with mysticism and philosophical symbolism; **Upanishads (Vedanta):** 108 philosophical texts marking transition from ritualism to spiritual monism (Brahman & Atman).
-58. **Famous Upanishadic Maxims & Dialogues:** (1) **Mundaka Upanishad:** Source of India's national motto **'Satyameva Jayate'** ('Truth Alone Triumphs'); (2) **Katha Upanishad:** Famous philosophical dialogue on death and immortality between **Nachiketa and Yama**; (3) **Brihadaranyaka Upanishad:** Dialogue between sage **Yajnavalkya and Gargi** (erudite female philosopher at King Janaka's court); contains prayer *'Asato Ma Sadgamaya, Tamaso Ma Jyotirgamaya'*; (4) **Chandogya Upanishad:** Contains doctrine of *Tat Tvam Asi* ('That Thou Art') and dialogue between Uddalaka Aruni and his son Shvetaketu; earliest reference to three ashramas; (5) **Jabala Upanishad:** First text to mention all **four Ashramas** (Brahmacharya, Grihastha, Vanaprastha, Sanyasa).
-59. **Six Vedangas (Auxiliary Sciences):** (1) **Shiksha** (Phonetics/Pronunciation - *Pratishakhya*); (2) **Kalpa** (Ritual rules: *Shrauta Sutras*, *Grihya Sutras*, and *Sulba Sutras* - earliest Indian geometry/altar measurements); (3) **Vyakarana** (Grammar - Panini's *Ashtadhyayi*, 5th century BCE); (4) **Nirukta** (Etymology - Yaska); (5) **Chhanda** (Metrics - Pingala); (6) **Jyotisha** (Astronomy - Lagadha).
-60. **Six Schools of Indian Classical Philosophy (Shad-Darshana):** (1) **Samkhya:** Founded by **Kapila** (oldest, dualism of *Purusha* [consciousness] and *Prakriti* [matter]); (2) **Yoga:** Founded by **Patanjali** (*Yoga Sutras* - 8-limbed Ashtanga Yoga); (3) **Nyaya:** Founded by **Gautama / Akshapada** (school of logic and epistemology); (4) **Vaisheshika:** Founded by **Kanada / Uluka** (atomic theory of matter - *Paramanu*); (5) **Mimamsa (Purva-Mimamsa):** Founded by **Jaimini** (orthodoxy of Vedic ritualism); (6) **Vedanta (Uttara-Mimamsa):** Founded by **Badarayana** (*Brahma Sutras*), commented upon by Adi Shankara (Advaita), Ramanuja (Vishishtadvaita), and Madhva (Dvaita).
-    - The shortest Upanishad (only 12 verses), yet celebrated as the most philosophically condensed; analyzes the sacred syllable **AUM (OM)** and the **four states of consciousness**: *Jagrat* (waking), *Svapna* (dreaming), *Sushupti* (deep sleep), and *Turiya* (pure transcendental consciousness).
+
+52. **Rigvedic Political Institutions & Assemblies:** (1) **Sabha:** Council of tribal elders and elites; judicial functions; women attended in early Vedic period; (2) **Samiti:** General assembly of the entire tribe (*Vis*); elected and deposed the king (*Rajan*); presided over by *Ishan*; (3) **Vidatha:** Oldest folk assembly for military, secular, and religious deliberations; attended by men and women; (4) **Gana:** Troop assembly headed by *Ganapati*.
 
 ## ⏱️ Timeline / Chronology
 
@@ -251,8 +293,8 @@ c. 700–500 BCE   ── Upanishadic Age / Philosophical Awakening
 | 4 | **Mahishi** | Chief Queen (first wedded wife) | Mandatory partner in Rajasuya |
 | 5 | **Suta** | Royal Charioteer, minstrel, court herald | Keeper of royal traditions |
 | 6 | **Sangrahitri** | **Treasurer / Keeper of the royal purse** | Stores imperial revenue |
-| 7 | **Bhagadugha** | **Collector of royal revenue / taxes (*Bhaga*)** | **UPPCS Trap:** Collects taxes |
-| 8 | **Akshavapa** | **Superintendent of gambling & dice accountant** | **UPPCS Trap (2023):** Dice officer (≠ tax!) |
+| 7 | **Bhagadugha** | **Collector of royal revenue / taxes (*Bhaga*)** | **Key Exam Distinction:** Collects taxes |
+| 8 | **Akshavapa** | **Superintendent of gambling & dice accountant** | **Key Exam Distinction (2023):** Dice officer (≠ tax!) |
 | 9 | **Govikartana** | Companion in hunt & master of forests | Head of royal game reserves |
 | 10 | **Palagala** | Royal messenger, courier, diplomatic envoy | Confidential royal companion |
 | 11 | **Kshattri** | Chamberlain / master of the royal gate | Manages palace entrance |
@@ -339,7 +381,7 @@ ightarrow$ Bhagadugha collects the tax share!
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Same Krishna/Shukla split as UPPCS 2018, but the stem asks for the **Veda**, not the Samhita name.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic: The Yajurveda is uniquely divided into Krishna (Black) and Shukla (White) Yajurveda.
 
 **Ans: C (Series B provisional key).** Only the Yajurveda has Krishna (Black) and Shukla (White) branches. Krishna mixes mantra with prose; Shukla keeps them apart.</div>
   </div>
@@ -487,7 +529,7 @@ ightarrow$ Bhagadugha collects the tax share!
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Krishna here means Black Yajurveda, not the god Krishna.
 
-**Logic:** Classic trap: Krishna Yajurveda ≠ Krishna-bhakti text.</div>
+**Logic:** Key Exam Distinction: Krishna Yajurveda ≠ Krishna-bhakti text.</div>
   </div>
 </div>
 

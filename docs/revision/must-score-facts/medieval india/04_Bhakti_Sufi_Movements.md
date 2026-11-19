@@ -24,65 +24,118 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Southern Bhakti began with **Nayanars (नायनार) (Shiva)** and **Alvars (आलवार) (Vishnu)** in **7th–12th** century Tamil land, before the north Indian sant wave.
+
 2. The north chain runs roughly **Namdev → Ramananda → Kabir → Nanak → Chaitanya → Surdas → Tulsidas**.
+
 3. **Saguna** (सगुण) bhakti worships a formed deity such as Rama or Krishna (कृष्ण); **Nirguna** (निर्गुण) worships the formless One (Kabir, Nanak).
+
 4. Guru–disciple facts: **Kabir** (कबीर) and **Ravidas** under **Ramananda**; **Surdas** under **Vallabhacharya** (शुद्धाद्वैत); **Amir Khusrau** (अमीर खुसरो) under **Nizamuddin Auliya**; **Mardana** (मरदाना) under **Guru Nanak** (गुरु नानक).
+
 5. Saint chronology: **Namdev** (नामदेव) (~1270–1350) → **Kabir** (15th c.) → **Nanak** (1469–1539) → **Chaitanya** (चैतन्य) (1486–1533).
+
 6. Later saints: **Surdas** (1478–1581) → **Tulsidas** (तुलसीदास) (1532–1623) → **Dadu Dayal** (1544–1603).
+
 7. The **Chishti** line runs **Moinuddin → Qutbuddin Bakhtiyar Kaki → Baba Farid → Nizamuddin → Nasiruddin Chiragh**, stressing poverty, **sama** (समा), and ziyarat.
+
 8. Great Chishti shrines include **Ajmer** (अजमेर), **Delhi (Nizamuddin)**, **Ajodhan (Farid)**, **Nagaur**, and **Pakpattan**.
+
 9. **Suhrawardi** saints of Multan accepted state wealth; **Naqshbandi** reformers under **Ahmad Sirhindi** opposed syncretism.
+
 10. **Qadiri** order entered India later (famous Multan–Uch and Deccan links); do not merge it with Chishti poverty or Suhrawardi office-holding.
+
 11. **Ramcharitmanas** (रामचरितमानस) is Tulsidas in **Awadhi** (अवधी); **Sursagar** (सूरसागर) is Surdas in **Braj** (ब्रज).
+
 12. **Fawaid-ul-Fuad** records **Nizamuddin** conversations compiled by **Amir Hasan Sijzi**, not by Amir Khusrau.
+
 13. Vedanta schools: **Shankara (शंकराचार्य)–Advaita (अद्वैत)**; **Ramanuja (रामानुजाचार्य)–Vishishtadvaita (विशिष्टाद्वैत)**; **Madhva–Dvaita (द्वैत)**; **Nimbarka (द्वैताद्वैत)–Dvaitadvaita (द्वैताद्वैत)**; **Vallabhacharya–Shuddhadvaita (शुद्धाद्वैत)**.
-14. **Ramananda** (born **Prayag** (प्रयाग), ~1299) taught Rama bhakti in **Hindi** first among north sants; do not confuse with south **Ramanuja** (Vishishtadvaita).
+
+14. **Bhakti Pioneers (Ramanuja vs Ramananda)**:
+    - **Ramanuja (1017–1137 CE):** South Indian philosopher-theologian who propounded the doctrine of **Vishishtadvaita (Qualified Monism)** in Sanskrit.
+    - **Ramananda (14th century):** Born at Prayag (Prayagraj); brought Vaishnava Bhakti to Northern India and pioneered preaching in **vernacular Hindi**; his 12 disciples included Kabir, Ravidas, and Sena.
+
 15. **Basavanna** led Lingayat / Virashaiva reform in Karnataka with **Ishtalinga**, Kayaka, and Anubhava Mantapa.
+
 16. The **Varkari** tradition centres on **Pandharpur / Vithoba** through **Jnaneshwar** (ज्ञानेश्वरी), Namdev, and Tukaram (तुकाराम).
+
 17. **Jayadeva** wrote **Gita Govinda** (गीत गोविंद) in Odisha; **Shankaradeva** led Assam Vaishnavism (वैष्णव) with **satra** and **kirtana-ghosha**.
+
 18. UP Kabir facts: **Bijak** (बीजक) (Ramaini/Sabda/Sakhi); dialogues with **Dharamdas** = *Amarmul* (अमरमूल); death at **Maghar** (Sant Kabir Nagar).
+
 19. **Tulsidas** belongs to Awadhi **UP**; **Surdas** to the **Braj** belt (Mathura (मथुरा)–Vrindavan (वृंदावन)); **Gorakhnath** to **Gorakhpur** (गोरखपुर).
+
 20. **Nath / Nathpanthi** yogis under **Gorakhnath** stress Hatha yoga and guru lineage; they are distinct from north nirguna sants and from Chishti Sufis.
-21. **Mirabai** (मीराबाई) is the Rajasthan Krishna devotee; **Andal** (आंडाल) is the Tamil Alvar (आलवार) woman saint — do not swap them.
+
+21. **Vaishnava Female Mystic Saints**:
+    - **Mirabai (1498–1547):** Rajput princess (Merta, Rajasthan) and Krishna devotee who composed bhajans in Rajasthani and Braj Bhasha.
+    - **Andal (Kodhai):** 8th–9th century Tamil Alvar woman saint devoted to Lord Ranganatha; authored the sacred Tamil hymns *Tiruppavai* and *Nachiyar Tirumozhi*.
+
 22. **Chaitanya** of Bengal taught **Gaudiya Vaishnavism** with **sankirtan** and ecstatic Krishna bhakti; do not merge him with Kabir’s nirguna line.
+
 23. **Guru Nanak** taught **Ik Onkar**, the householder path, **langar**, and **sangat**; he founded Sikhism, not a Kabirpanth offshoot.
+
 24. **Baba Farid** was the Chishti saint of Ajodhan with verses in the **Adi Granth** (आदि ग्रंथ); he is not Kabir.
+
 25. **Chishti** orders rejected state wealth; **Suhrawardi** accepted patronage and office.
+
 26. A **pir** (पीर) is the Sufi spiritual master; a **guru** is the Bhakti preceptor.
+
 27. **Narsi Mehta** belongs to Gujarat; **Namdev** is an early Vithoba / Varkari saint.
+
 28. Bhakti was mainly **intra-Hindu** reform against empty ritual (कर्मकांड), not a movement “against Islam,” though it shared social space with Sufism.
+
 29. **Moinuddin** (disciple of **Usman Haruni**) settled **Ajmer**; order name from **Chisht (Afghanistan)** (चिश्ती), not a village in Ajmer. **Bahauddin Zakariya** = **Multan** (Suhrawardi).
+
 30. **Ravidas** is the Banaras Dalit (दलित) saint in Ramananda’s circle.
+
 31. Composite culture does not mean every saint mixed doctrines — **Ahmad Sirhindi** and **Kabir** rejected syncretic ritual.
-32. Regional map: **Jayadeva** (Odisha), **Shankaradeva** / Ekasarana (**Kamarupa–Assam**), **Basavanna** (Karnataka). **Prem Vatika** (प्रेम वाटिका) = **Raskhan**; **Barahmasa** = **Malik Muhammad Jayasi** (मलिक मुहम्मद जायसी); **Dewa Sharif** (देवा शरीफ) (Barabanki) = Haji Waris Ali Shah (हाजी वारिस अली शाह).
-33. **Ulema** are sharia scholars; a **Shaikh** is the authorised Sufi guide — do not treat every ulema as a silsilah pir.
-34. **Firdausi / Firdausi order** memory in Bihar (Yahya Maneri line) is separate from the Delhi–Ajmer **Chishti** core.
-35. **Dadu Dayal** of Rajasthan taught nirguna devotion after Kabir’s generation; keep him after Surdas–Tulsidas in the later sant list.
-36. **Akka Mahadevi** (Kannada Virashaiva woman saint) pairs with Basavanna’s Karnataka reform, not with Mirabai’s Rajasthan Krishna bhakti.
-37. **Nayanar Canon (तिरुमुराई / Tirumurai):** The 63 Shaivite Nayanars' devotional hymns were compiled into the 12-volume *Tirumurai* by **Nambiyandar Nambi**; the first seven volumes are celebrated as the **Tevaram** (hymns of Appar, Sambandar, and Sundarar).
-38. **Alvar Canon (नालयिर दिव्य प्रबंधम):** The 12 Vaishnavite Alvars' 4,000 Tamil verses were compiled by **Nathamuni** into the ***Nalayira Divya Prabandham***, often revered as the 'Tamil Veda'.
-39. **Andal (आंडाल):** The only female Alvar saint, renowned as the 'Mirabai of the South', composed the devotional Tamil masterpieces ***Tiruppavai*** and ***Nachiyar Tirumozhi*** in ecstatic devotion to Lord Ranganatha.
-40. **Shankaracharya's Four Cardinal Mathas (चार धाम पीठ):** Established in four corners of India to preserve Advaita Vedanta: **Sringeri Sharada Peetham** (South/Karnataka), **Govardhana Matha at Puri** (East/Odisha), **Kalika Matha at Dwarka** (West/Gujarat), and **Jyotirmath at Badrinath** (North/Uttarakhand).
-41. **Statue of Equality (Hyderabad):** A 216-foot metallic statue inaugurated in 2022 to commemorate the 1,000th birth anniversary of **Ramanujacharya (1017–1137 CE)**, the propounder of **Vishishtadvaita (qualified non-dualism)**.
-42. **Ramananda's Vernacular Revolution:** Ramananda was the first religious reformer in northern India to abandon Sanskrit and use **vernacular Hindi** for preaching, democratizing Bhakti across caste and gender divides.
-43. **Kabir's Death at Maghar (मघहर):** Defying the orthodox Hindu superstition that dying in Kashi ensures heaven while dying in Maghar leads to rebirth as a donkey, Kabir intentionally traveled to **Maghar (Sant Kabir Nagar, UP)** to breathe his last.
-44. **Guru Nanak's Institutions:** Founded **Sangat (संगत / holy congregation)** and **Pangat / Langar (पंगत / लंगर / free community kitchen)**, establishing radical social equality where princes and peasants ate identical food side by side.
-45. **Chaitanya Mahaprabhu (चैतन्य महाप्रभु):** Popularized **Sankirtana (सामूहिक संकीर्तन / congregational singing of God's names with cymbals and mridanga)** and propounded the theological doctrine of ***Achintya Bhedabheda*** (inconceivable simultaneous oneness and difference).
-46. **Shankardev (श्रीमंत शंकरदेव):** Founded the **Ekasarana Dharma** in 15th-century Assam, establishing prayer halls called **Namghars**, monastic institutions called **Sattras**, and inventing the classical dance form **Sattriya** and theatrical form **Ankiya Nat**.
-47. **Varkari vs Dharakari Sampradaya:** The **Varkari** sect in Maharashtra focuses on peaceful pilgrimage to Lord Vithoba of Pandharpur (**Dnyaneshwar, Namdev, Tukaram**); the **Dharakari** sect emphasizes active, militant protection of dharma (**Samarth Ramdas**, spiritual mentor of Chhatrapati Shivaji).
-48. **Sheikh Nizamuddin Auliya's Famous Retort:** When Sultan Ghiyasuddin Tughlaq threatened him while marching back to Delhi from Bengal, Nizamuddin calmly remarked: ***'Hunuz Dilli Dur Ast' (हनूज़ दिल्ली दूर अस्त / Delhi is still far away)***; the Sultan died at Afghanpur before entering Delhi.
-49. **Sheikh Ahmad Sirhindi (Mujaddid Alif Sani):** Leader of the Naqshbandi order who spearheaded the orthodox Islamic reaction against Akbar's liberal religious policies and *Din-i-Ilahi*, advocating the doctrine of ***Wahdat-ul-Shuhud*** (unity of witness) against Ibn Arabi's ***Wahdat-ul-Wujud*** (unity of being).
-50. **Dara Shikoh's Syncretic Masterpieces:** Patron of the Qadiri Sufi order; translated 52 Upanishads into Persian under the title ***Sirr-i-Akbar*** (The Great Secret) and authored ***Majma-ul-Bahrain*** (The Mingling of the Two Oceans), asserting the fundamental metaphysical identity of Vedanta and Sufism.
-51. **Alvars and Nayanars (Tamil Bhakti Pioneers, 6th–9th Century):** (1) **Alvars:** 12 Vaishnavite poet-saints wandering from shrine to shrine singing ecstatic hymns; songs compiled by Nathamuni into the **Nalayira Divya Prabandham** ('Four Thousand Divine Verses' / Tamil Veda); only female Alvar saint was **Andal** (regarded as incarnation of Bhudevi, authored *Tiruppavai*); prominent Alvars: Nammalvar, Tirumangai Alvar, Kulasekhara Alvar (King of Travancore); (2) **Nayanars:** 63 Shaivite poet-saints; hymns compiled by Nambiyandar Nambi into the **Tevaram** and **Tirumurai**; 3 female saints: **Karaikkal Ammaiyar**, Isaignaniyar, Mangayarkkarasiyar; prominent saints: Appar, Sambandar, Sundarar, and Manikkavacakar (*Tiruvacakam*).
-52. **Adi Shankaracharya (788–820 CE) - Advaita Vedanta:** Born at **Kaladi (Kerala)** on banks of River Periyar; studied under Govinda Bhagavatpada; propounded **Advaita (Monism / Non-Dualism)**: *'Brahma Satyam Jagan Mithya, Jivo Brahmaiva Naaparah'* (Brahman alone is real, the universe is illusory [*Maya*], and the individual soul is identical to Brahman); wrote bhashyas (commentaries) on *Brahma Sutras*, *Upanishads*, and *Bhagavad Gita*; established four cardinal monastic seats (**Mathas**): (1) **Sringeri** (Karnataka - South, Yajurveda), (2) **Dwarka / Sharada Peetha** (Gujarat - West, Samaveda), (3) **Puri / Govardhana** (Odisha - East, Rigveda), (4) **Joshimath / Jyotirmath** (Badrinath, Uttarakhand - North, Atharvaveda).
-53. **Ramanujacharya (1017–1137 CE) - Vishishtadvaita:** Born at Sriperumbudur (Tamil Nadu); chief exponent of **Vishishtadvaita (Qualified Monism)**; taught that individual soul and material world are real attributes or body of the Supreme Brahman (Narayana); path to salvation is fervent loving devotion (**Bhakti and Prapatti** / surrender); 216-foot **Statue of Equality** dedicated to Ramanuja inaugurated at Hyderabad in 2022.
-54. **Madhvacharya (1199–1278 CE) - Dvaita Vedanta:** Born at Pajaka near Udupi (Karnataka); propounded **Dvaita (Dualism)**; asserted strict and eternal distinction between God (Vishnu), individual souls (*Jiva*), and inert matter (*Jada*); five eternal differences (*Pancha-bheda*).
-55. **Ramananda (14th Century) - Bridge to North India:** Born at Prayagraj (Allahabad); disciple of Raghavananda (Ramanuja tradition); first medieval saint to use **Hindi vernacular** for preaching Bhakti; opened the doors of Bhakti to all castes and women; his 12 direct disciples (*Dwadash Mahabhagavata*) crossed all social strata: **Kabir** (weaver), **Ravidas / Raidas** (leatherworker / tanner), **Sena** (barber), **Dhanna** (Jat peasant), **Sadhana** (butcher), **Pipa** (Rajput prince), Narahari (goldsmith), and two women: **Padmavati** and **Surasari**.
-56. **Sant Kabir (1398–1518) - Nirguna Bhakti:** Weaver of Varanasi; preached radical **Nirguna Bhakti** (formless God beyond sectarian rituals); denounced both orthodox Brahminical ritualism (idolatry, caste, sacred thread) and Islamic orthodoxy (namaz, circumcision, hajj); emphasized that Ram and Rahim are manifestations of one divine consciousness; poetic compositions: **Dohas, Sakhis, and Shabads** compiled in the **Bijak** (preserved by Kabir Panth) and incorporated into the Sikh holy book **Guru Granth Sahib**; passed away at **Maghar (Sant Kabir Nagar, UP)** to demolish the superstitious myth that dying in Maghar leads to hell.
-57. **Guru Nanak Dev (1469–1539) - Sikh Faith Founder:** Born on Kartik Purnima at **Talwandi (Nankana Sahib, Pakistan)**; proclaimed: *'Na koi Hindu, na koi Musalman'*; preached Nirguna formless God (**Akal Purakh / Satnam**); instituted the egalitarian socio-religious institutions of **Sangat** (holy congregation) and **Pangar / Langar** (free community kitchen where all sit and eat together regardless of caste/creed); travelled extensively on preaching missions called **Udasis**; compositions compiled in *Japji Sahib*; passed away at **Kartarpur (Pakistan)** after nominating disciple Lehna (**Guru Angad**) as successor.
-58. **Mirabai (1498–1546) - Prem-Bhakti:** Rajput princess born at Kudki (Pali, Rajasthan); married to Bhoj Raj (crown prince of Mewar and son of Rana Sanga); considered **Lord Krishna (Girdhar Gopal)** as her eternal divine husband; renounced royal palace after husband's death and became wandering saint; adopted Sant Ravidas as her spiritual guru; composed impassioned devotional lyrics in Rajasthani Brajbhasha called **Padas**; merged with Krishna idol at Dwarka.
-59. **Chaitanya Mahaprabhu (1486–1534) - Gaudiya Vaishnavism:** Born Vishwambhara at Navadvipa (Nadia, Bengal); popularized ecstatic congregational chanting of Krishna's name with dance and musical instruments (**Sankirtana / Harinaam Kirtan**); preached doctrine of **Achintya Bhedabheda** (inconceivable simultaneous oneness and difference between God and soul); spent final 24 years at Jagannath Puri; worshipped as an incarnation of Radha and Krishna combined.
-60. **Four Major Sufi Silsilas in India:** (1) **Chishti Order:** Founded in India by **Khwaja Moinuddin Chishti (Gharib Nawaz)** at **Ajmer (1192)**; embraced poverty, austerity, pacifism, and musical assemblies (**Sama**); kept aloof from royal court; prominent saints: Qutb-ud-din Bakhtiyar Kaki, Baba Farid (Farid-ud-din Ganj-i-Shakar - verses in Guru Granth Sahib), **Nizamuddin Auliya (Mehboob-i-Ilahi)** of Delhi, and Amir Khusrau; (2) **Suhrawardi Order:** Founded in India by **Baha-ud-din Zakariya** at Multan; accepted rich state endowments and royal administrative posts; (3) **Qadiri Order:** Founded by Sheikh Abdul Qadir Gilani of Baghdad; brought to India by Shah Niamatullah; patronized by Mughal Prince **Dara Shikoh**; (4) **Naqshbandi Order:** Introduced to India by **Khwaja Baqi Billah**; orthodox, orthodox Islamic revivalist opposed to music (*sama*) and liberal syncretism; prominent saint: **Sheikh Ahmad Sirhindi (Mujaddid Alf-i-Sani)** who vehemently opposed Akbar's Din-i-Ilahi.
+
+32. **Ulema** are sharia scholars; a **Shaikh** is the authorised Sufi guide — do not treat every ulema as a silsilah pir.
+
+33. **Firdausi / Firdausi order** memory in Bihar (Yahya Maneri line) is separate from the Delhi–Ajmer **Chishti** core.
+
+34. **Dadu Dayal** of Rajasthan taught nirguna devotion after Kabir’s generation; keep him after Surdas–Tulsidas in the later sant list.
+
+35. **Akka Mahadevi** (Kannada Virashaiva woman saint) pairs with Basavanna’s Karnataka reform, not with Mirabai’s Rajasthan Krishna bhakti.
+
+36. **Nayanar Canon (तिरुमुराई / Tirumurai):** The 63 Shaivite Nayanars' devotional hymns were compiled into the 12-volume *Tirumurai* by **Nambiyandar Nambi**; the first seven volumes are celebrated as the **Tevaram** (hymns of Appar, Sambandar, and Sundarar).
+
+37. **Alvar Canon (नालयिर दिव्य प्रबंधम):** The 12 Vaishnavite Alvars' 4,000 Tamil verses were compiled by **Nathamuni** into the ***Nalayira Divya Prabandham***, often revered as the 'Tamil Veda'.
+
+38. **Andal (आंडाल):** The only female Alvar saint, renowned as the 'Mirabai of the South', composed the devotional Tamil masterpieces ***Tiruppavai*** and ***Nachiyar Tirumozhi*** in ecstatic devotion to Lord Ranganatha.
+
+39. **Shankaracharya's Four Cardinal Mathas (चार धाम पीठ):** Established in four corners of India to preserve Advaita Vedanta: **Sringeri Sharada Peetham** (South/Karnataka), **Govardhana Matha at Puri** (East/Odisha), **Kalika Matha at Dwarka** (West/Gujarat), and **Jyotirmath at Badrinath** (North/Uttarakhand).
+
+40. **Statue of Equality (Hyderabad):** A 216-foot metallic statue inaugurated in 2022 to commemorate the 1,000th birth anniversary of **Ramanujacharya (1017–1137 CE)**, the propounder of **Vishishtadvaita (qualified non-dualism)**.
+
+41. **Ramananda's Vernacular Revolution:** Ramananda was the first religious reformer in northern India to abandon Sanskrit and use **vernacular Hindi** for preaching, democratizing Bhakti across caste and gender divides.
+
+42. **Kabir's Death at Maghar (मघहर):** Defying the orthodox Hindu superstition that dying in Kashi ensures heaven while dying in Maghar leads to rebirth as a donkey, Kabir intentionally traveled to **Maghar (Sant Kabir Nagar, UP)** to breathe his last.
+
+43. **Guru Nanak's Institutions:** Founded **Sangat (संगत / holy congregation)** and **Pangat / Langar (पंगत / लंगर / free community kitchen)**, establishing radical social equality where princes and peasants ate identical food side by side.
+
+44. **Chaitanya Mahaprabhu (चैतन्य महाप्रभु):** Popularized **Sankirtana (सामूहिक संकीर्तन / congregational singing of God's names with cymbals and mridanga)** and propounded the theological doctrine of ***Achintya Bhedabheda*** (inconceivable simultaneous oneness and difference).
+
+45. **Shankardev (श्रीमंत शंकरदेव):** Founded the **Ekasarana Dharma** in 15th-century Assam, establishing prayer halls called **Namghars**, monastic institutions called **Sattras**, and inventing the classical dance form **Sattriya** and theatrical form **Ankiya Nat**.
+
+46. **Varkari vs Dharakari Sampradaya:** The **Varkari** sect in Maharashtra focuses on peaceful pilgrimage to Lord Vithoba of Pandharpur (**Dnyaneshwar, Namdev, Tukaram**); the **Dharakari** sect emphasizes active, militant protection of dharma (**Samarth Ramdas**, spiritual mentor of Chhatrapati Shivaji).
+
+47. **Sheikh Nizamuddin Auliya's Famous Retort:** When Sultan Ghiyasuddin Tughlaq threatened him while marching back to Delhi from Bengal, Nizamuddin calmly remarked: ***'Hunuz Dilli Dur Ast' (हनूज़ दिल्ली दूर अस्त / Delhi is still far away)***; the Sultan died at Afghanpur before entering Delhi.
+
+48. **Sheikh Ahmad Sirhindi (Mujaddid Alif Sani):** Leader of the Naqshbandi order who spearheaded the orthodox Islamic reaction against Akbar's liberal religious policies and *Din-i-Ilahi*, advocating the doctrine of ***Wahdat-ul-Shuhud*** (unity of witness) against Ibn Arabi's ***Wahdat-ul-Wujud*** (unity of being).
+
+49. **Dara Shikoh's Syncretic Masterpieces:** Patron of the Qadiri Sufi order; translated 52 Upanishads into Persian under the title ***Sirr-i-Akbar*** (The Great Secret) and authored ***Majma-ul-Bahrain*** (The Mingling of the Two Oceans), asserting the fundamental metaphysical identity of Vedanta and Sufism.
+
+50. **Ramanujacharya (1017–1137 CE) - Vishishtadvaita:** Born at Sriperumbudur (Tamil Nadu); chief exponent of **Vishishtadvaita (Qualified Monism)**; taught that individual soul and material world are real attributes or body of the Supreme Brahman (Narayana); path to salvation is fervent loving devotion (**Bhakti and Prapatti** / surrender); 216-foot **Statue of Equality** dedicated to Ramanuja inaugurated at Hyderabad in 2022.
+
+51. **Madhvacharya (1199–1278 CE) - Dvaita Vedanta:** Born at Pajaka near Udupi (Karnataka); propounded **Dvaita (Dualism)**; asserted strict and eternal distinction between God (Vishnu), individual souls (*Jiva*), and inert matter (*Jada*); five eternal differences (*Pancha-bheda*).
+
+52. **Ramananda (14th Century) - Bridge to North India:** Born at Prayagraj (Allahabad); disciple of Raghavananda (Ramanuja tradition); first medieval saint to use **Hindi vernacular** for preaching Bhakti; opened the doors of Bhakti to all castes and women; his 12 direct disciples (*Dwadash Mahabhagavata*) crossed all social strata: **Kabir** (weaver), **Ravidas / Raidas** (leatherworker / tanner), **Sena** (barber), **Dhanna** (Jat peasant), **Sadhana** (butcher), **Pipa** (Rajput prince), Narahari (goldsmith), and two women: **Padmavati** and **Surasari**.
+
+53. **Sant Kabir (1398–1518) - Nirguna Bhakti:** Weaver of Varanasi; preached radical **Nirguna Bhakti** (formless God beyond sectarian rituals); denounced both orthodox Brahminical ritualism (idolatry, caste, sacred thread) and Islamic orthodoxy (namaz, circumcision, hajj); emphasized that Ram and Rahim are manifestations of one divine consciousness; poetic compositions: **Dohas, Sakhis, and Shabads** compiled in the **Bijak** (preserved by Kabir Panth) and incorporated into the Sikh holy book **Guru Granth Sahib**; passed away at **Maghar (Sant Kabir Nagar, UP)** to demolish the superstitious myth that dying in Maghar leads to hell.
+
+54. **Guru Nanak Dev (1469–1539) - Sikh Faith Founder:** Born on Kartik Purnima at **Talwandi (Nankana Sahib, Pakistan)**; proclaimed: *'Na koi Hindu, na koi Musalman'*; preached Nirguna formless God (**Akal Purakh / Satnam**); instituted the egalitarian socio-religious institutions of **Sangat** (holy congregation) and **Pangar / Langar** (free community kitchen where all sit and eat together regardless of caste/creed); travelled extensively on preaching missions called **Udasis**; compositions compiled in *Japji Sahib*; passed away at **Kartarpur (Pakistan)** after nominating disciple Lehna (**Guru Angad**) as successor.
+
+55. **Mirabai (1498–1546) - Prem-Bhakti:** Rajput princess born at Kudki (Pali, Rajasthan); married to Bhoj Raj (crown prince of Mewar and son of Rana Sanga); considered **Lord Krishna (Girdhar Gopal)** as her eternal divine husband; renounced royal palace after husband's death and became wandering saint; adopted Sant Ravidas as her spiritual guru; composed impassioned devotional lyrics in Rajasthani Brajbhasha called **Padas**; merged with Krishna idol at Dwarka.
 
 ## ⏱️ Timeline / Chronology
 
@@ -235,7 +288,7 @@ hide:
 - **Statement 2 is correct:** The Alvars were 12 Tamil poet-saints of the 6th–9th centuries devoted to Lord Vishnu and his avatars (especially Krishna and Rama). Their passionate devotional hymns were compiled by Nathamuni into the celebrated anthology *Nalayira Divya Prabandham* ("4000 Divine Hymns"), revered as the "Tamil Veda". Notable Alvars include Nammalvar, Periyalvar, and the famous female mystic Andal.
 - **Statement 3 is correct:** Both the Alvar and Nayanar devotional traditions originated and flourished between the 7th and 10th centuries CE (continuing through the 12th century under Imperial Chola patronage) in the Tamil country, laying the philosophical and emotional groundwork for bhakti centuries before the 14th–16th century north Indian sant movement (Ramananda, Kabir, Nanak, Surdas).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Mnemonic Anchor:* **Al-Vi** (Alvars = Vishnu) vs **Nay-Shi** (Nayanars = Shiva / 3 eyes of Shiva / Netra).</div>
   </div>
 </div>
@@ -269,8 +322,8 @@ hide:
 - **C. Kabir → 3. Nirguna; Bijak; Maghar:** Sant Kabir was the prominent exponent of Nirguna Rama devotion; his sayings were compiled in the *Bijak*, and he deliberately chose to pass away at Maghar (Sant Kabir Nagar) to challenge orthodox superstitions regarding salvation in Kashi.
 - **D. Mirabai → 4. Rajasthan Krishna devotee:** Mirabai was a Rajput princess of Merta (married into the royal house of Mewar) whose impassioned lyrical songs (*Padas*) dedicated to *Giridhar Gopal* became central to Rajasthani devotional literature.
 
-**Key Exam Takeaway / Trap:**
-- *Dialect Trap:* Tulsidas wrote *Ramcharitmanas* in **Awadhi**, whereas Surdas composed *Sursagar* in **Brajbhasha**.</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Dialect Distinction:* Tulsidas wrote *Ramcharitmanas* in **Awadhi**, whereas Surdas composed *Sursagar* in **Brajbhasha**.</div>
   </div>
 </div>
 
@@ -292,7 +345,7 @@ hide:
 - **Reason (R) is correct:** Nirguna bhakti (*nir-guna* = without anthropomorphic attributes) conceives the Divine as the formless, unmanifest, omnipresent, and transcendent Absolute (*Nirakara Parabrahma*), rejecting idol worship and ritualism, as taught by Sant Kabir (*Rama* as universal consciousness) and Guru Nanak (*Ik Onkar*).
 - **Why (R) does NOT explain (A):** Both statements are independently accurate definitions describing the two parallel philosophical wings of the medieval Bhakti movement. Reason (R) defines the contrasting tradition of Nirguna theology; it does not provide the causal reason or historical mechanism for why Saguna worshippers venerate physical forms.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *A/R Diagnostic:* When Assertion defines Term A and Reason defines its contrasting counterpart Term B, both statements are true, but Reason is a conceptual contrast rather than a causal explanation → Select **Option A**.</div>
   </div>
 </div>
@@ -317,7 +370,7 @@ hide:
 - **4. Chaitanya Mahaprabhu (1486–1533 CE):** Born in Navadvipa (Bengal) in 1486 CE; younger contemporary of Guru Nanak.
 - **Chronological Sequence:** Namdev (2) → Kabir (3) → Nanak (1) → Chaitanya (4) = **2–3–1–4**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Birth Year Anchor:* Nanak (1469) is older than Chaitanya (1486) by 17 years. In north India's saintly spine, the broad chronological order is: **Namdev → Ramananda → Kabir → Guru Nanak → Chaitanya → Surdas → Tulsidas → Dadu Dayal**.</div>
   </div>
 </div>
@@ -340,7 +393,7 @@ hide:
 - **Pair 2 is correctly matched:** Sri Ramanujacharya (1017–1137 CE) was the classical south Indian philosopher who established the *Vishishtadvaita* (Qualified Non-Dualism) school of Vedanta and revitalized the Sri Vaishnava sampradaya.
 - **Pair 3 is NOT correctly matched (Correct Answer):** Ramananda and Ramanuja were two entirely different personalities separated by centuries and geography. Ramanuja lived in Tamil Nadu in the 11th–12th century writing in Sanskrit, whereas Ramananda lived in North India (Varanasi/Prayag) in the 14th–15th century preaching in Hindi.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Name Distinction:* Ramanuja = South India, 11th–12th c., Sanskrit theological treatise, Vishishtadvaita. Ramananda = North India, 14th–15th c., Hindi vernacular hymns, caste-free Rama bhakti.</div>
   </div>
 </div>
@@ -363,7 +416,7 @@ hide:
 - **Statement 2 is incorrect:** Chishti saints strictly rejected royal patronage, state grants (*in'am / madad-i-ma'ash*), and government positions, upholding voluntary poverty (*faqr*) and reliance on unsolicited gifts (*futuh*). In sharp contrast, the Suhrawardi saints of Multan willingly accepted royal endowments, wealth, and state appointments such as *Shaikh-ul-Islam*.
 - **Statement 3 is correct:** Core tenets of the Chishti order included ascetic poverty, mutual tolerance, spiritual musical auditions (*Sama*), hospitality to all visitors regardless of faith, and pilgrimage to saints' tombs (*Ziyarat*).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Chishti Succession Mnemonic:* **M**-oinuddin → **Q**-utbuddin → **F**-arid → **N**-izamuddin → **C**-hiragh (**M-Q-F-N-C**).</div>
   </div>
 </div>
@@ -386,8 +439,8 @@ hide:
 - **Pair 2 is correctly matched:** Mahaprabhu Vallabhacharya initiated Sant Surdas into the *Pushtimarg* at Gaughat, designating him as the foremost hymn-singer (*Kirtankar*) among the *Ashtachhap* poets.
 - **Pair 3 is correctly matched:** Hazrat Nizamuddin Auliya was the spiritual preceptor (*pir*) of the celebrated poet and scholar Amir Khusrau (*murid*); both lie buried in the same complex in Delhi.
 
-**Key Exam Takeaway / Trap:**
-- *Distractor Alert:* Bhai Mardana was the musical disciple/companion of Guru Nanak, not Kabir or Surdas.</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Historical Synchronism:* Bhai Mardana was the musical disciple/companion of Guru Nanak (playing the rabab), not associated with Kabir or Surdas.</div>
   </div>
 </div>
 
@@ -409,8 +462,8 @@ hide:
 - **Reason (R) is correct:** The text was compiled by Amir Hasan Sijzi (Hasan Dehlavi), who recorded the master's words and presented each volume to Nizamuddin Auliya for personal authentication, distinguishing it from the works of Amir Khusrau.
 - **Why (R) does NOT explain (A): Attribution/excavator detail asserted as explanation of content. Both statements are true facts, but Reason (R) is not the cause of Assertion (A).** Sijzi's dedicated compilation process is the exact reason why Nizamuddin's oral table-talks survived as a permanent historical record rather than remaining oral traditions.
 
-**Key Exam Takeaway / Trap:**
-- *Compiler Trap:* The compilation of *Fawaid-ul-Fuad* is often falsely attributed to Amir Khusrau in exam options because of Khusrau's prominent profile. The real author is **Amir Hasan Sijzi**.</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Compiler Distinction:* The compilation of *Fawaid-ul-Fuad* is often falsely attributed to Amir Khusrau in exam options because of Khusrau's prominent profile. The real author is **Amir Hasan Sijzi**.</div>
   </div>
 </div>
 
@@ -443,7 +496,7 @@ hide:
 - **C. Dvaita (Dualism) → 3. Madhvacharya (13th c.):** Absolute dualism; God, individual souls, and material objects are eternally distinct entities (*Pancha Bheda*).
 - **D. Shuddhadvaita (Pure Non-Dualism) → 4. Vallabhacharya (15th–16th c.):** Monism without Maya; the cosmos is a pure, real manifestation of Krishna, accessed through divine grace (*Pushti*).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *The Fifth School:* Remember that **Nimbarkacharya** founded **Dvaitadvaita** (Dualistic Non-Dualism / Bhedabheda), while **Chaitanya Mahaprabhu** inspired **Achintya Bhedabheda**.</div>
   </div>
 </div>
@@ -466,7 +519,7 @@ hide:
 - **Statement 2 is correct:** The Varkari (*vari* = regular pilgrimage) tradition of Maharashtra is centered upon the temple of Lord Vithoba (Vitthala / Krishna) and Rakhumai at Pandharpur along the Chandrabhaga (Bhima) river.
 - **Statement 3 is correct:** The poet Jayadeva (12th century), court poet of King Lakshmana Sena of Bengal/Odisha, composed the Sanskrit lyrical epic *Gita Govinda* celebrating the divine love of Radha and Krishna, which profoundly influenced eastern Vaishnava devotionalism and the Jagannath cult of Puri.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Regional Anchors:* Karnataka = Basavanna (Virashaiva); Maharashtra = Jnaneshwar, Namdev, Tukaram (Varkari / Pandharpur); Assam = Shankaradeva (Satra / Namghar); Bengal/Odisha = Jayadeva & Chaitanya.</div>
   </div>
 </div>
@@ -490,7 +543,7 @@ hide:
 - **Option C is correctly matched:** Baba Farid's hymns in Punjabi were so spiritually profound that Guru Arjan Dev incorporated 134 of his hymns (*saloks*) into the Sikh holy book, the *Guru Granth Sahib* (Adi Granth).
 - **Option D is correctly matched:** Mirabai (16th century) was the royal mystic of Rajasthan whose life and poetry were entirely surrendered to Lord Krishna (*Giridhar Gopal*).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Cross-Religious Scripture Link:* Baba Farid is the foremost Sufi master whose verses are preserved in the Sikh *Guru Granth Sahib*.</div>
   </div>
 </div>
@@ -513,7 +566,7 @@ hide:
 - **Statement 2 is correct:** Goswami Tulsidas was born in Rajapur (Banda/Chitrakoot district, UP) and authored the *Ramcharitmanas* in Awadhi; Sant Surdas was born at Runkata (Agra-Mathura belt, UP) and composed *Sursagar* in Brajbhasha.
 - **Statement 3 is correct:** Guru Gorakhnath, the legendary 11th–12th century master of the Nath tradition, established his primary seat (*dhuni*) at Gorakhpur (eastern UP), which became the monastic center of the Gorakhnath Math.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *UP Geographic Triad:* Maghar = Kabir's samadhi/mazar; Rajapur/Varanasi/Ayodhya = Tulsidas; Gorakhpur = Gorakhnath.</div>
   </div>
 </div>
@@ -536,7 +589,7 @@ hide:
 - **Statement 2 is correct:** The Naqshbandi order in India, led by Shaikh Ahmad Sirhindi (*Mujaddid Alf-i-Sani*, 1564–1624 CE), strongly resisted Akbar's liberal syncretism (*Sulh-i-Kul*), countered the pantheistic concept of *Wahdat-ul-Wujud* with *Wahdat-ush-Shuhud*, and advocated rigid compliance with Islamic *Sharia*.
 - **Statement 3 is correct:** The Chishti order derives its name from **Chisht**, a village near Herat in western Afghanistan, where it was founded in the 10th century by Abu Ishaq Shami. Khwaja Moinuddin Chishti brought the lineage from Chisht to Ajmer in 1192 CE.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Silsilah Characteristics:* Chishti = Poverty, rejection of state courts, Sama music, universal tolerance; Suhrawardi = Accepted royal gifts, state titles, anti-Sama; Naqshbandi = Strict Sharia orthodoxy, anti-syncretism, silent dhikr.</div>
   </div>
 </div>
@@ -558,8 +611,8 @@ hide:
 - **Assertion (A) is incorrect:** The medieval devotional movements never coalesced into a single syncretic religion. While saints like Kabir and Guru Nanak preached a shared spiritual path transcending sectarian identities, other Bhakti figures (like Tulsidas, Ramanuja, and Vallabhacharya) remained firmly rooted within classical Vedic/Vaishnava traditions. Similarly, orthodox Sufis (such as Shaikh Ahmad Sirhindi of the Naqshbandi silsilah) actively combated syncretism and insisted on uncompromised Sunni orthodoxy.
 - **Reason (R) is correct:** The Bhakti movement fundamentally emerged as an internal socio-spiritual revitalization within Hinduism, opposing excessive priestly ritualism, animal sacrifices, and caste discrimination by championing direct, loving, personal devotion to God in the common vernacular.
 
-**Key Exam Takeaway / Trap:**
-- *Extreme Words Trap:* Beware of absolute qualifiers like "Every", "All", and "Always" in historical questions. Medieval India fostered a plural composite culture, not a homogenized single religion.</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Extreme Words Distinction:* Beware of absolute qualifiers like "Every", "All", and "Always" in historical questions. Medieval India fostered a plural composite culture, not a homogenized single religion.</div>
   </div>
 </div>
 
@@ -583,7 +636,7 @@ hide:
 - **4. Hazrat Nizamuddin Auliya (1238–1325 CE):** Premier disciple of Baba Farid; made Delhi the preeminent center of Indian Sufism.
 - **Correct Succession Order:** 2 (Moinuddin) → 4 (Qutbuddin Kaki) → 3 (Baba Farid) → 1 (Nizamuddin) = **2–4–3–1**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Chishti Lineage Chain:* Moinuddin (Ajmer) → Qutbuddin Kaki (Delhi) → Baba Farid (Ajodhan) → Nizamuddin Auliya (Delhi) → Nasiruddin Chiragh-i-Dehli (Delhi).</div>
   </div>
 </div>

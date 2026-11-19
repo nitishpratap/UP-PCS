@@ -14,45 +14,74 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Desertification** is land degradation in **arid, semi-arid, and dry sub-humid (ASDM)** drylands. It is not merely “the desert expanding.”
-2. Drivers combine climate variation with human pressures such as overgrazing, deforestation, and bad irrigation.
+
+2. **UNCCD COP14 New Delhi Declaration (2019):** India hosted the 14th Conference of Parties to UNCCD in Greater Noida; Prime Minister announced India's enhanced target to restore **26 million hectares** of degraded land by 2030 (upgraded from the earlier 21M ha target pledged under the Bonn Challenge), focusing on wasteland revival and community agroforestry.
+
 3. **Land degradation** is the broader productivity decline and can occur in any climate zone.
+
 4. India’s degraded land share is often taught near **29–30%** (ISRO Atlas **2016**, about **96.4 million ha**). **Rajasthan** (थार) is the worst state hotspot.
-5. Drought types run **meteorological → hydrological → agricultural**. Meteorological drought (मौसमी (मौसम विज्ञान) सूखा) is often linked to rainfall below about **75%** of long-period average.
-6. **DPAP** began in **1973**. Drought and desertification reinforce each other in a feedback loop.
+
+5. **ISRO Desertification and Land Degradation Atlas of India (2021):** Published by Space Applications Centre (SAC), Ahmedabad; revealed that **97.85 million hectares** (equivalent to **29.7%** of India's Total Geographical Area) is undergoing land degradation/desertification; Rajasthan, Maharashtra, and Gujarat account for the highest absolute acreage of degraded land.
+
+6. **Desert Development Programme (DDP):** Centrally sponsored scheme launched in 1977–78 specifically targeting hot arid regions (Rajasthan, Gujarat, Haryana) and cold arid desert zones (Ladakh, Lahaul-Spiti); integrated into the Watershed Development Component of PMKSY to control desert spread and improve livestock carrying capacity.
+
 7. Bundelkhand’s **seven** Uttar Pradesh (उत्तर प्रदेश) districts are a classic UP drought–degradation hotspot.
+
 8. Water erosion stages run **sheet → rill → gully → ravine**. The **Chambal** (चंबल) ravines are the textbook deep badlands.
+
 9. Wind erosion works through **deflation** and **abrasion**, especially in the Thar (थार).
+
 10. **Overgrazing** is the top dryland cause in many coaching facts. Afforestation helps prevent further degradation.
+
 11. The **UNCCD** was adopted (अंगीकृत) in **1994**. **17 June** is Desertification and Drought Day.
+
 12. **Land Degradation Neutrality (LDN)** (भूमि क्षरण तटस्थता) targets **no net loss** of healthy land by **2030** (SDG **15.3**).
+
 13. UNCCD is the desertification convention. **UNFCCC** (यूएनएफसीसीसी) is the climate convention — different treaties.
-14. Salinity from poor irrigation is a human-made degradation path even where rainfall is not zero.
+
+14. **Central Arid Zone Research Institute (CAZRI, Jodhpur):** Premier Indian Council of Agricultural Research (ICAR) institute established in 1959 at Jodhpur, Rajasthan; specializes in sand dune stabilization, shelterbelt plantation techniques, arid agroforestry systems, and propagation of high-value drought-tolerant desert trees like *Prosopis cineraria* (Khejri).
+
 15. Accelerated erosion from human misuse is the focus, not only slow geological erosion.
-16. Desertification can reverse with sustainable land management; it is not an irreversible death sentence in every plot.
-17. Do not define desertification as any bare land in a humid forest belt.
+
+16. **Mechanical & Biological Sand Dune Stabilization:** Biological technique involving micro-windbreaks erected in checkerboard or parallel patterns using dry brushwood (*Calligonum polygonoides*), followed by planting deep-rooted native perennial grasses (*Lasiurus scindicus* / Sewan grass) and drought-hardy shrubs (*Acacia tortilis*) on windward dune slopes.
+
+17. **Great Green Wall of India Proposal:** Conceived along the lines of the African Great Green Wall; envisions a **1,400 km long and 5 km wide** green ecological belt spanning from Porbandar in Gujarat to Panipat in Haryana along the Aravalli mountain range to serve as a biological barrier against eastward desert expansion.
+
 18. Sheet erosion (परत (चादर) अपरदन) removes a thin film; gullies cut channels; ravines are deep, dense badland networks.
-19. IMD drought monitoring and DPAP geography often appear beside desertification stems.
-20. SDG 15.3 LDN is the policy end-state; UNCCD is the global legal home.
-21. Thar wind processes and Chambal water ravines are twin Indian landform facts.
-22. Deforestation removes cover and raises runoff and erosion risk in drylands and beyond.
+
+19. **Great Green Wall for the Sahara and the Sahel Initiative (GGWSSI):** Ambitious African Union initiative launched in 2007; spans **8,000 km across 11 countries** from Senegal in the west to Djibouti in the east; aims to restore 100 million hectares of degraded drylands, sequester 250 million tonnes of carbon, and create 10 million green jobs by 2030.
+
+20. **Miyawaki Method of Afforestation in Degraded Lands:** Urban afforestation technique developed by Japanese botanist Akira Miyawaki; plants dense, multi-layered native forest species (3 to 5 saplings per square meter) in high-density pockets; saplings compete for sunlight, growing up to 10 times faster and creating self-sustaining miniature native forests within 2 to 3 years.
+
+21. **Reclamation of Chambal Ravines (Badlands):** Deep gully erosion along the Chambal, Yamuna, and Betwa river basins across Madhya Pradesh, Rajasthan, and Uttar Pradesh (Agra, Etawah, Jalaun); reclaimed using earthen check dams, gully plugs, terracing, and afforestation under the World Bank-assisted Integrated Watershed Management Programme.
+
+22. **WDC-PMKSY (Watershed Development Component):** Administered by the Department of Land Resources (Ministry of Rural Development); implements ridge-to-valley soil moisture conservation, percolation tanks, and rainwater harvesting structures across rainfed dryland districts to replenish depleted water tables and prevent soil loss.
+
 23. **Overgrazing** is the leading human cause in drylands; deforestation and unsustainable cropping follow.
+
 24. **Wind erosion** dominates true arid zones such as the **Thar** (थार).
-25. **UNCCD** adopted **17 June 1994** (Paris); force **1996**.
-26. **17 June** = World Desertification and Drought Day.
-27. **SDG 15.3** targets **Land Degradation Neutrality (LDN) by 2030**.
-28. **Land degradation** is any lasting decline in the land’s productive capacity.
-29. **Desertification** is the ASDM subset; erosion, salinity, waterlogging, mining, and pollution are processes under the broader term.
-30. **Afforestation reduces** degradation — it is not a cause.
-31. **Drought** is a prolonged water deficit relative (सापेक्ष) to normal supply — not the same as desertification, though the two reinforce each other.
-32. **Meteorological drought:** rainfall well below normal (IMD often uses **< 75% of Long Period Average** as a severe marker).
-33. **Hydrological drought (जल-वैज्ञानिक सूखा):** rivers, reservoirs, and groundwater fall.
-34. **Agricultural drought (कृषि सूखा):** soil moisture fails crops even if some rain fell.
-35. **Drought Prone Areas Programme (DPAP)** launched **1973–74** for dryland watershed-type works.
-36. **Normal (geological) erosion** is slow and roughly balances soil formation.
-37. **Accelerated erosion** is human-driven and faster than formation — the focus.
-38. **Water erosion ladder:sheet → rill → gully → ravine**.
-39. **Chambal ravines** (चंबल) (MP–UP–Rajasthan, including Etawah (इटावा)–Agra belt) are the classic Indian ravine badlands.
-40. **Wind erosion:deflation** (lifting fine particles) and **abrasion** (sandblasting) — strong in the Thar.
+
+25. **17 June** = World Desertification and Drought Day.
+
+26. **Land Degradation Neutrality (LDN) Scientific Framework:** Adopted under UNCCD SDG Target 15.3; defined as a state whereby the amount and quality of land resources necessary to support ecosystem functions and food security remains stable or increases within specified temporal and spatial scales, balancing unavoidable losses with proactive restoration gains.
+
+27. **Afforestation reduces** degradation — it is not a cause.
+
+28. **Drought** is a prolonged water deficit relative (सापेक्ष) to normal supply — not the same as desertification, though the two reinforce each other.
+
+29. **Meteorological drought:** rainfall well below normal (IMD often uses **< 75% of Long Period Average** as a severe marker).
+
+30. **Socio-Economic Drought Dimensions:** Occurs when the physical demand for economic goods (potable water, food grains, forage, hydroelectricity) exceeds supply due to weather-induced water shortages, leading to livestock distress sales, agrarian debt, and seasonal distress migration from drought-prone arid tracts.
+
+31. **UNEP Aridity Index (AI) Quantitative Thresholds:** Aridity Index is defined as the ratio of annual precipitation (P) to potential evapotranspiration (PET); delineates drylands: Hyper-arid (AI < 0.05), Arid (0.05 &le; AI < 0.20), Semi-arid (0.20 &le; AI < 0.50), and Dry sub-humid (0.50 &le; AI < 0.65); desertification applies exclusively to these four arid zones.
+
+32. **Banni Grasslands Ecological Crisis:** Spanning ~2,617 sq km in Kachchh district of Gujarat, Banni is one of Asia's finest natural tropical grasslands; heavily degraded by the rapid colonization of invasive *Prosopis juliflora* (locally called Gando Baval), which depletes groundwater and suppresses native palatable perennial grasses (*Cenchrus ciliaris*).
+
+33. **Normal (geological) erosion** is slow and roughly balances soil formation.
+
+34. **Accelerated erosion** is human-driven and faster than formation — the focus.
+
+35. **Chambal ravines** (चंबल) (MP–UP–Rajasthan, including Etawah (इटावा)–Agra belt) are the classic Indian ravine badlands.
 
 ## 📊 Quick Reference Grid
 

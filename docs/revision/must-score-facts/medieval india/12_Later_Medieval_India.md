@@ -24,55 +24,92 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Sea-power arrival order: **Portuguese 1498 → Dutch ~1605 → English Surat factory (फैक्टरी) 1613 (सूरत) → Danish Tranquebar (ट्रैंकेबार) 1620 → French Pondicherry (पांडिचेरी) 1674**.
+
 2. Charter fact: **EIC 1600** (ईआईसी), **VOC 1602** (वीओसी), **Danish 1616**, **French 1664** — the English charter comes **before** the Dutch.
+
 3. **Vasco da Gama (गामा)** reached **Calicut in 1498**; **Afonso de Albuquerque (अल्बुकर्क)** captured **Goa (गोवा) in 1510** and made it Portuguese India's capital.
+
 4. Portuguese **cartaze** (कार्टाज़) was an ocean pass-fee; **Shah Jahan** (शाहजहाँ) expelled the Portuguese from **Hooghly (हुगली) in 1632**.
+
 5. The Dutch **VOC** used **Pulicat** as its South Indian headquarters and **Chinsurah** (चिन्सुरा) as its Bengal factory.
-6. **William Hawkins (हॉकिन्स)** reached India in **1608** on the *Hector*, spoke **Turkish**, and met Jahangir (जहाँगीर); the trap year **1611** is false for arrival.
+
+6. **Captain William Hawkins (1608)**: Reached Surat in August 1608 on the English ship *Hector*; visited Jahangir's court in Agra in 1609; conversed with the Emperor in Turkish and received a mansab of 400.
+
 7. **Sir Thomas Roe (रो)** was ambassador at Jahangir's court from **1615 to 1619**.
+
 8. English factory spine: temporary **Masulipatnam 1611** (मसूलिपत्तनम), permanent **Surat 1613** (सूरत), **Madras/Fort St George 1640**, Bombay leased **1668** (Portuguese dowry to Charles II, **1662**), **Calcutta** via **Job Charnock** at **Sutanuti**. **Levant (लेवेंट) Company (1592)** got a land-route charter before the sea EIC (**1600**, under **Akbar** (अकबर)).
+
 9. **Colbert** founded the French company (**1664**) under **Louis XIV**; earliest French factory **Surat 1668** (**François Caron**); HQ **Pondicherry (1674)**; Bengal factory **Chandernagore** (चंद्रनगर). **Dupleix** (डुप्ले) first used European troops in Indian succession (उत्तराधिकार क्रम) quarrels.
+
 10. **First Carnatic (कर्नाटक) War (1746–48)**: immediate spark = English capture of French ships (नावाध्यक्ष) (**Captain Bernett**); French won **St. Thome** (सेंट थॉम) on the Adyar vs Anwaruddin’s force; **Aix-la-Chapelle (1748)** (एक्स-ला-शापेल) returned **Madras**. **Second Carnatic** opens with **Ambur (1749)**; **Wandiwash (वांडिवाश) (1760)** = British (**Eyre Coote**) defeat French (**Count de Lally**); **Paris 1763** ends the Third.
-11. Danish facts are **Tranquebar (1620)** and **Serampore** (श्रीरामपुर) in Bengal; Denmark sold its Indian settlements in **1845**.
-12. Traveller chronology: **Ralph Fitch (फिच) 1585 → Hawkins 1608 (हॉकिन्स) → Nicholas Downton 1614 → Roe 1615**.
-13. **Bernier** (बर्नियर) was a **French** traveller at Aurangzeb (औरंगजेब)'s court, not an English EIC envoy.
-14. **Saadat Khan (सादात खान) Burhan-ul-Mulk** founded the **Awadh** (अवध) Nawabi in **1722**; he is not Bengal's Murshid (पीर) Quli (मुर्शिद क़ुली) Khan (मुर्शिद कुली खान).
-15. **Shuja-ud-Daula** (शुजाउद्दौला) stood with Abdali (अब्दाली) at **Panipat (पानीपत) III (1761)**; after Buxar (बक्सर) came the **Treaty of Allahabad (इलाहाबाद की संधि) (1765)**.
-16. **Asaf-ud-Daula** (आसफउद्दौला) made **Lucknow** (लखनऊ) the capital and built the **Bara Imambara**.
-17. The British annexed **Awadh in 1856**; **Wajid Ali Shah** (वाजिद अली शाह) was the last Nawab.
-18. Later chronology bridge: **Awadh annexation 1856 → Indigo (नील) Revolt 1859 → Second Afghan War 1878 → Ilbert Bill 1883 (इल्बर्ट)**.
-19. An early European **factory** was a trading post with godowns and guards, not yet a full colony (उपनिवेश); trade (पण्याध्यक्ष) needed Mughal **farmans**.
-20. Under **Dupleix**, the French took **Madras in 1746** during the First Carnatic War before Aix-la-Chapelle restored it.
-21. Do not confuse **Aix-la-Chapelle 1748** with the later **Treaty of Paris 1763** ending the Seven Years' War.
-22. **Ralph Fitch** saw **Agra** (आगरा) and **Banaras** in Akbar's time, before any lasting EIC factory.
-23. **Begum Hazrat Mahal** (बेगम हज़रत महल) led Lucknow resistance after 1856 annexation fed the **1857** rising.
-24. **Safdar Jung** also served as Mughal **Wazir** (वज़ीर); **Serampore** is Danish, not French.
-25. Cause–course–result for Portuguese arrival: they sought a sea spice route, Gama reached Calicut, and Albuquerque's Goa made them a coastal maritime power.
-26. Cause–course–result for Awadh's end: Nawabi autonomy from 1722 weakened after Buxar, Dalhousie (डलहौज़ी) annexed the state in 1856, and Lucknow became a major **1857** centre.
-27. After **Aurangzeb (1707)**, **Bahadur Shah I (बहादुर शाह I) (Muazzam / Shah Alam)** ruled **1707–1712**; Khafi Khan called him **Shahe Bekhabar**.
-28. **Jahandar Shah** rose with **Zulfiqar Khan** (ज़ुल्फ़िक़ार) and was defeated and killed by nephew **Farrukh Siyar** (फ़र्रुख़) in **1713**.
-29. **Farrukh Siyar’s 1717 farman (फ़रमान)** gave the English **duty-free trade in Bengal** for an annual lump sum of about **Rs 3,000**.
-30. **Sayyid (सैयद) brothers** (सैय्यद) (**Abdullah** and **Hussain Ali**) were the later-Mughal **king-makers** (**1713–1720**).
-31. **Muhammad Shah Rangeela (रंगीला) (1719–1748)** was the last emperor to sit on the **Peacock Throne**; **Nadir Shah** (नादिर शाह) defeated him at **Karnal (1739)** and took the throne and **Kohinoor**.
-32. **Chin Qilich Khan (Nizam-ul-Mulk (निजाम-उल-मुल्क) Asaf Jah)** founded independent **Hyderabad** after defeating **Mubariz Khan** at **Shakar Kheda (खेड़ा) (1724)**.
-33. **Sawai Jai Singh II** built **Jantar Mantar** observatories at **Delhi, Jaipur, Ujjain (उज्जैन), Mathura (मथुरा), and Varanasi (वाराणसी)** (not Allahabad) and prepared **Zij Muhammad Shahi**.
-34. Last Mughal **Bahadur Shah Zafar** (बहादुर शाह ज़फ़र) (son of **Akbar II**) was an emperor without an empire; teachers include **Zauq** and **Ghalib**; spiritual guide **Hasan Askari**.
-35. Arrival order of European traders: **Portuguese → Dutch → English → Danes → French**. Portuguese were **first to arrive (1498)** and **last to leave (1961)**.
-36. First Portuguese fort in India: **Cochin 1503** (Albuquerque, before he was Viceroy (वायसराय)). First Portuguese factory: **Calicut 1500**. **Nuno da Cunha** shifted HQ **Cochin → Goa**.
-37. Portuguese used **Hooghly** as a Bay of Bengal piracy base; **Shah Jahan** crushed them there in **1632**. Dutch Bengal hub **Chinsurah** had **Fort Gustavus (गुस्तावस) (1653)**; Dutch took Kochi and built **Fort Williams (1663)**.
-38. **Thomas Best** broke Portuguese naval monopoly at **Swally** near Surat. **Sir John Child** was expelled by **Aurangzeb** (औरंगजेब) after attacking Mughal ports (**1688**).
-39. First modern **Municipal Corporation** in India: **Madras, 1688**. Europeans prized **Bihar** for high-grade **opium** and **saltpetre**.
-40. **Bahadur Shah I's Accession (Battle of Jajau 1707):** Prince Muazzam defeated his brother Prince Azam Shah at the **Battle of Jajau** (near Samugarh/Agra) in June 1707, ascending the throne at age 63 as **Bahadur Shah I**; pursued a conciliatory policy toward Rajputs, Marathas (released Shahu), and Sikhs.
-41. **Jahandar Shah and the Izara System:** First puppet emperor in Mughal history; dominated by prime minister Zulfiqar Khan; institutionalized **Izara (revenue farming)**, auctioning the right to collect land revenue to the highest bidder, ruining the peasantry and bankrupting the imperial exchequer.
-42. **Sayyid Brothers (King Makers):** **Abdullah Khan** (Wazir / *Qutb-ul-Mulk*) and **Husain Ali Khan** (Mir Bakhshi / *Amir-ul-Umara*), Barha Sayyids of Muzaffarnagar (UP), enthroned and deposed four successive emperors: Farrukhsiyar, Rafi-ud-Darajat, Rafi-ud-Daula, and Muhammad Shah.
-43. **Farrukhsiyar's Golden Farman (1717 CE):** Issued to the British East India Company delegation led by **John Surman** (cured of illness by surgeon William Hamilton), granting duty-free trade in Bengal, Bihar, and Orissa for a nominal annual payment of ₹3,000, termed by historian Orme the ***'Magna Carta of the Company's Trade'***.
-44. **Nadir Shah's Invasion & Battle of Karnal (24 February 1739):** Nadir Shah routed the disorganized imperial army of Muhammad Shah in barely three hours; treacherously invited by Saadat Khan Burhan-ul-Mulk of Awadh; plundered Delhi for 57 days, massacring 30,000 citizens and seizing the **Peacock Throne (Takht-i-Taus)** and **Koh-i-Noor diamond**.
-45. **Foundation of Independent Hyderabad (1724 CE):** Disgusted by court debauchery, Wazir **Nizam-ul-Mulk (Chin Qilich Khan)** marched south, slew imperial viceroy Mubariz Khan at the **Battle of Shakar Kheda (October 1724)**, and established the sovereign Asaf Jahi dynasty.
-46. **Murshid Quli Khan's Reforms in Bengal:** Elevated to hereditary Nawab-Nazim of Bengal in 1717; transferred capital from Dacca to **Murshidabad**; introduced the ***Mal-zamini*** system of rigorous revenue collection; maintained absolute peace and regularly remitted imperial tribute to Delhi.
-47. **Alivardi Khan's European Doctrine:** Usurped Bengal in 1740; astutely compared European merchants to **bees**: *'If left in peace, they produce sweet honey, but if provoked, they sting you to death'*; strictly prevented British and French traders from fortifying their factories at Calcutta and Chandernagore.
-48. **Saadat Khan Burhan-ul-Mulk (Founder of Awadh):** Appointed Subahdar of Awadh in **1722 CE**; suppressed recalcitrant local zamindars; established capital at **Faizabad**; committed suicide by poison during Nadir Shah's occupation of Delhi when unable to produce the promised ₹2 crore ransom.
-49. **Nawab Asaf-ud-Daulah's Lucknow Architecture:** Shifted the capital of Awadh from Faizabad to **Lucknow in 1775 CE**; constructed the world-renowned **Bara Imambara (1784 CE)** as a massive famine-relief project without a single wooden or iron beam, along with the monumental **Rumi Darwaza** styled on Constantinople's Sublime Porte.
-50. **Annexation of Awadh (February 1856):** Lord Dalhousie annexed the Kingdom of Awadh on the pretext of chronic 'misgovernance' (*Ku-prashasan*), utilizing a biassed inquiry report by British Resident **Major-General James Outram**; deposed the cultural monarch **Nawab Wajid Ali Shah** (*Akhtarpiya*) and exiled him to Metiabruz (Kolkata), directly provoking the outbreak of the **1857 Uprising**.
+
+11. Traveller chronology: **Ralph Fitch (फिच) 1585 → Hawkins 1608 (हॉकिन्स) → Nicholas Downton 1614 → Roe 1615**.
+
+12. **Bernier** (बर्नियर) was a **French** traveller at Aurangzeb (औरंगजेब)'s court, not an English EIC envoy.
+
+13. **Saadat Khan (सादात खान) Burhan-ul-Mulk** founded the **Awadh** (अवध) Nawabi in **1722**; he is not Bengal's Murshid (पीर) Quli (मुर्शिद क़ुली) Khan (मुर्शिद कुली खान).
+
+14. **Shuja-ud-Daula** (शुजाउद्दौला) stood with Abdali (अब्दाली) at **Panipat (पानीपत) III (1761)**; after Buxar (बक्सर) came the **Treaty of Allahabad (इलाहाबाद की संधि) (1765)**.
+
+15. **Asaf-ud-Daula** (आसफउद्दौला) made **Lucknow** (लखनऊ) the capital and built the **Bara Imambara**.
+
+16. The British annexed **Awadh in 1856**; **Wajid Ali Shah** (वाजिद अली शाह) was the last Nawab.
+
+17. Later chronology bridge: **Awadh annexation 1856 → Indigo (नील) Revolt 1859 → Second Afghan War 1878 → Ilbert Bill 1883 (इल्बर्ट)**.
+
+18. An early European **factory** was a trading post with godowns and guards, not yet a full colony (उपनिवेश); trade (पण्याध्यक्ष) needed Mughal **farmans**.
+
+19. Under **Dupleix**, the French took **Madras in 1746** during the First Carnatic War before Aix-la-Chapelle restored it.
+
+20. **European Treaties Impacting India**:
+    - **Treaty of Aix-la-Chapelle (1748):** Concluded the War of Austrian Succession in Europe and the First Carnatic War in India (Madras restored to the English in exchange for Louisbourg in North America).
+    - **Treaty of Paris (1763):** Concluded the global Seven Years' War and the Third Carnatic War in India (restored French trade factories, but prohibited French fortification or military garrisons).
+
+21. **Ralph Fitch** saw **Agra** (आगरा) and **Banaras** in Akbar's time, before any lasting EIC factory.
+
+22. **Begum Hazrat Mahal** (बेगम हज़रत महल) led Lucknow resistance after 1856 annexation fed the **1857** rising.
+
+23. **Safdar Jung** also served as Mughal **Wazir** (वज़ीर); **Serampore** is Danish, not French.
+
+24. Cause–course–result for Portuguese arrival: they sought a sea spice route, Gama reached Calicut, and Albuquerque's Goa made them a coastal maritime power.
+
+25. Cause–course–result for Awadh's end: Nawabi autonomy from 1722 weakened after Buxar, Dalhousie (डलहौज़ी) annexed the state in 1856, and Lucknow became a major **1857** centre.
+
+26. After **Aurangzeb (1707)**, **Bahadur Shah I (बहादुर शाह I) (Muazzam / Shah Alam)** ruled **1707–1712**; Khafi Khan called him **Shahe Bekhabar**.
+
+27. **Jahandar Shah** rose with **Zulfiqar Khan** (ज़ुल्फ़िक़ार) and was defeated and killed by nephew **Farrukh Siyar** (फ़र्रुख़) in **1713**.
+
+28. **Farrukh Siyar’s 1717 farman (फ़रमान)** gave the English **duty-free trade in Bengal** for an annual lump sum of about **Rs 3,000**.
+
+29. **Sayyid (सैयद) brothers** (सैय्यद) (**Abdullah** and **Hussain Ali**) were the later-Mughal **king-makers** (**1713–1720**).
+
+30. **Muhammad Shah Rangeela (रंगीला) (1719–1748)** was the last emperor to sit on the **Peacock Throne**; **Nadir Shah** (नादिर शाह) defeated him at **Karnal (1739)** and took the throne and **Kohinoor**.
+
+31. **Chin Qilich Khan (Nizam-ul-Mulk (निजाम-उल-मुल्क) Asaf Jah)** founded independent **Hyderabad** after defeating **Mubariz Khan** at **Shakar Kheda (खेड़ा) (1724)**.
+
+32. **Sawai Jai Singh II** built **Jantar Mantar** observatories at **Delhi, Jaipur, Ujjain (उज्जैन), Mathura (मथुरा), and Varanasi (वाराणसी)** (not Allahabad) and prepared **Zij Muhammad Shahi**.
+
+33. Last Mughal **Bahadur Shah Zafar** (बहादुर शाह ज़फ़र) (son of **Akbar II**) was an emperor without an empire; teachers include **Zauq** and **Ghalib**; spiritual guide **Hasan Askari**.
+
+34. Arrival order of European traders: **Portuguese → Dutch → English → Danes → French**. Portuguese were **first to arrive (1498)** and **last to leave (1961)**.
+
+35. First Portuguese fort in India: **Cochin 1503** (Albuquerque, before he was Viceroy (वायसराय)). First Portuguese factory: **Calicut 1500**. **Nuno da Cunha** shifted HQ **Cochin → Goa**.
+
+36. Portuguese used **Hooghly** as a Bay of Bengal piracy base; **Shah Jahan** crushed them there in **1632**. Dutch Bengal hub **Chinsurah** had **Fort Gustavus (गुस्तावस) (1653)**; Dutch took Kochi and built **Fort Williams (1663)**.
+
+37. **Thomas Best** broke Portuguese naval monopoly at **Swally** near Surat. **Sir John Child** was expelled by **Aurangzeb** (औरंगजेब) after attacking Mughal ports (**1688**).
+
+38. First modern **Municipal Corporation** in India: **Madras, 1688**. Europeans prized **Bihar** for high-grade **opium** and **saltpetre**.
+
+39. **Bahadur Shah I's Accession (Battle of Jajau 1707):** Prince Muazzam defeated his brother Prince Azam Shah at the **Battle of Jajau** (near Samugarh/Agra) in June 1707, ascending the throne at age 63 as **Bahadur Shah I**; pursued a conciliatory policy toward Rajputs, Marathas (released Shahu), and Sikhs.
+
+40. **Farrukhsiyar's Golden Farman (1717 CE):** Issued to the British East India Company delegation led by **John Surman** (cured of illness by surgeon William Hamilton), granting duty-free trade in Bengal, Bihar, and Orissa for a nominal annual payment of ₹3,000, termed by historian Orme the ***'Magna Carta of the Company's Trade'***.
+
+41. **Nadir Shah's Invasion & Battle of Karnal (24 February 1739):** Nadir Shah routed the disorganized imperial army of Muhammad Shah in barely three hours; treacherously invited by Saadat Khan Burhan-ul-Mulk of Awadh; plundered Delhi for 57 days, massacring 30,000 citizens and seizing the **Peacock Throne (Takht-i-Taus)** and **Koh-i-Noor diamond**.
+
+42. **Murshid Quli Khan's Reforms in Bengal:** Elevated to hereditary Nawab-Nazim of Bengal in 1717; transferred capital from Dacca to **Murshidabad**; introduced the ***Mal-zamini*** system of rigorous revenue collection; maintained absolute peace and regularly remitted imperial tribute to Delhi.
+
+43. **Alivardi Khan's European Doctrine:** Usurped Bengal in 1740; astutely compared European merchants to **bees**: *'If left in peace, they produce sweet honey, but if provoked, they sting you to death'*; strictly prevented British and French traders from fortifying their factories at Calcutta and Chandernagore.
 
 ## ⏱️ Timeline / Chronology
 
@@ -202,7 +239,7 @@ hide:
 - **IV. Nicholas Downton (1614):** Commanded the English fleet that arrived in 1614 and shattered Portuguese naval dominance at Swally in 1615.
 - **III. Sir Thomas Roe (1615):** Accredited ambassador of James I who resided at Jahangir's court from 1615 to 1619, securing foundational commercial privileges.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Sir Thomas Roe is frequently assumed to be the earliest English envoy because of his famous diplomatic diary; however, Ralph Fitch arrived 30 years earlier, Hawkins arrived 7 years earlier, and Downton arrived 1 year earlier.</div>
   </div>
 </div>
@@ -224,8 +261,8 @@ hide:
 - **Statement 1 is incorrect:** Captain William Hawkins arrived at the port of Surat in August **1608** (not 1611) commanding the vessel *Hector*. He reached Jahangir's imperial court at Agra in April **1609** and stayed until November **1611**, when he departed after Portuguese intrigues hindered his mission.
 - **Statement 2 is correct:** Hawkins was fluent in **Turkish**, a language in which Emperor Jahangir was also proficient (the Mughals being of Chagatai Turkic ancestry). Because of this linguistic skill, Hawkins conversed directly with Jahangir without an interpreter, which earned him royal favor, a mansab of 400, and the title *English Khan*.
 
-**Key Exam Takeaway / Trap:**
-- UPPCS created a specific chronological trap: **1611** was the year Hawkins **left** Jahangir's court, not the year he arrived. He arrived in **1608**.</div>
+**Key Exam Takeaway / Key Distinction: **
+- UPPCS created a specific chronological Distinction:**1611** was the year Hawkins **left** Jahangir's court, not the year he arrived. He arrived in **1608**.</div>
   </div>
 </div>
 
@@ -246,7 +283,7 @@ hide:
 - **Statement 1 is correct:** The Treaty of Aix-la-Chapelle brought an end to the War of the Austrian Succession in Europe, which directly concluded the **First Carnatic War (1746–1748)** in India.
 - **Statement 2 is correct:** Under the terms of mutual restitution of captured territories, **Madras** (which had been captured by the French under Dupleix and La Bourdonnais in 1746 following the Battle of St. Thome / Adyar River) was handed back to the British East India Company. In return, the British restored Louisbourg in North America to France.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Always remember that the First Carnatic War did not conclude because of an Indian military outcome, but due to a European peace treaty (**Aix-la-Chapelle, 1748**).</div>
   </div>
 </div>
@@ -268,7 +305,7 @@ hide:
 - **Statement 1 is correct:** The First Carnatic War was the Indian theatre of the Austrian War of Succession. The European peace pact—the **Treaty of Aix-la-Chapelle (1748)**—formally concluded hostilities between England and France in India.
 - **Statement 2 is correct:** The treaty mandated the status quo ante bellum: the French surrendered **Madras** back to the English East India Company in exchange for French repossession of Louisbourg in Canada.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - This exact question was repeated across multiple UPPCS cycles (2020 Q18 and 2025 Q67). Both statements are indisputably correct.</div>
   </div>
 </div>
@@ -292,7 +329,7 @@ hide:
 - **4. First Anglo-Afghan War (1839–1842):** British invasion of Afghanistan under Lord Auckland to replace Dost Mohammad with Shah Shuja; ended in total British military disaster.
 - **3. First Anglo-Sikh War (1845–1846):** Fought following the death of Maharaja Ranjit Singh; concluded with British victory at Sobraon and the Treaty of Lahore (1846) under Lord Hardinge.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronology anchor: **Second Carnatic (1749–54) $\rightarrow$ First Anglo-Mysore (1767–69) $\rightarrow$ First Anglo-Afghan (1839–42) $\rightarrow$ First Anglo-Sikh (1845–46)**.</div>
   </div>
 </div>
@@ -316,7 +353,7 @@ hide:
 - **4. Second Anglo-Afghan War (1878–1880):** Initiated under Viceroy Lord Lytton's forward policy against Sher Ali; concluded with the Treaty of Gandamak (1879) and recognition of Abdur Rahman.
 - **2. Ilbert Bill Controversy (1883–1884):** Legislative storm during Lord Ripon's viceroyalty over Sir Courtenay Ilbert's bill seeking to empower Indian district magistrates and sessions judges to try European British subjects in criminal cases.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Chronology anchor: **Awadh Annexation (1856) $\rightarrow$ Indigo Revolt (1859) $\rightarrow$ Second Afghan War (1878) $\rightarrow$ Ilbert Bill (1883)**.</div>
   </div>
 </div>
@@ -341,7 +378,7 @@ hide:
 - **1492:** Christopher Columbus reached the Americas for Spain.
 - **1510:** Afonso de Albuquerque conquered Goa from the Sultan of Bijapur during the reign of Vijayanagara emperor Krishnadevaraya.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Anchor date and host: **20 May 1498** at **Calicut**, received by the **Zamorin**.</div>
   </div>
 </div>
@@ -365,7 +402,7 @@ hide:
 - **Afonso de Albuquerque (1509–1515):** The second governor, who shifted policy from pure maritime dominance to territorial fortification, capturing Goa (1510), Malacca (1511), and Ormuz (1515).
 - **Nino da Cunha (1529–1538):** Transferred the Portuguese administrative capital from Cochin to Goa in 1530.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - **Blue Water Policy** = **Francisco de Almeida** (1st Viceroy). **Territorial empire & conquest of Goa** = **Afonso de Albuquerque** (2nd Viceroy).</div>
   </div>
 </div>
@@ -414,7 +451,7 @@ hide:
 - **C. Captain James Cook:** Celebrated explorer and navigator representing **Great Britain** (List II: 4); mapped New Zealand and discovered the east coast of Australia in 1770.
 - **D. Abel Tasman:** Seafarer and merchant in the service of the Dutch East India Company (**Holland / United Provinces**) (List II: 1); first European to sight Tasmania and New Zealand in 1642.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - A standard geographical discovery match in state civil services: Vasco (Portugal), Columbus (Spain), Cook (Britain), Tasman (Holland).</div>
 </div>
 
@@ -437,7 +474,7 @@ hide:
 - **Statement B is true:** Albuquerque conquered Goa in **1510** with the local assistance of the Hindu corsair Timoja.
 - **Statement C is true:** Nino da Cunha formally relocated the capital from Cochin to Goa in **1530**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Two distinct milestones often confused: **Conquest of Goa** = **1510 (Albuquerque)**; **Capital shifted to Goa** = **1530 (Nino da Cunha)**.</div>
   </div>
 </div>
@@ -460,7 +497,7 @@ hide:
 - However, Portuguese renegades and corsairs gradually turned Hooghly into a fortified base for illicit **piracy**, slave trading, forced conversions, and predatory raids across the Bay of Bengal and deltaic Bengal waterways, frequently kidnapping local inhabitants and disrupting imperial shipping.
 - In **1632**, Mughal Emperor Shah Jahan ordered his Subahdar of Bengal, **Qasim Khan Juvayni**, to lay siege to Hooghly. The Mughals stormed the settlement, destroyed Portuguese shipping, killed over a thousand Portuguese defenders, and took thousands captive to Agra.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - **Base for piracy in Bay of Bengal = Portuguese at Hooghly**. Expelled by **Shah Jahan (1632)** under Bengal Subahdar **Qasim Khan**.</div>
   </div>
 </div>
@@ -484,7 +521,7 @@ hide:
 - **Sriramapur (Serampore):** Established as a colony by the **Danish East India Company (Danes)** in 1755 (known as *Frederiksnagore*), later celebrated for the Baptist Missionary Press of William Carey.
 - **Chandernagore (Chandannagar):** Established by the **French** in 1673.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Bengal European settlements cheat-sheet:
   - Portuguese $
 ightarrow$ **Hooghly & Bandel**
@@ -518,7 +555,7 @@ ightarrow$ **Calcutta (Sutanuti)</div>
 - **Gerald Aungier:** The visionary second Governor of Bombay (1669–1677) who laid the foundations of the city of Bombay (*"the city which by God's assistance is intended to be built"*).
 - **Francis Day:** Founded Madras (Fort St. George) in 1639.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - City founders: Calcutta = **Job Charnock (1690)**; Bombay = **Gerald Aungier (1669)**; Madras = **Francis Day (1639)**.</div>
   </div>
 </div>
@@ -541,7 +578,7 @@ ightarrow$ **Calcutta (Sutanuti)</div>
 - The corporation was constituted with a Mayor, 12 Aldermen, and 60 Burgesses, empowered to levy local taxes for conservancy, roads, and civic amenities.
 - Municipal corporations for Bombay and Calcutta were established much later under the Charter Act of 1726 (effective 1727).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - Earliest Municipal Corporation in India = **Madras (1688)**. Do not be misled into choosing Calcutta or Bombay.</div>
   </div>
 </div>
@@ -564,7 +601,7 @@ ightarrow$ **Calcutta (Sutanuti)</div>
 - In contrast, the Portuguese trade was an authoritarian state-run crown monopoly (*Estado da Índia*), not a public joint-stock enterprise.
 - The English East India Company was chartered in December 1600 as a private joint-stock syndicate of London merchants; however, when the English company is omitted from the options, the Dutch VOC (1602) is the definitive correct answer.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - If English EIC is absent, the answer for the earliest joint-stock commercial trading enterprise in Asia is the **Dutch East India Company (VOC, 1602)**.</div>
   </div>
 </div>

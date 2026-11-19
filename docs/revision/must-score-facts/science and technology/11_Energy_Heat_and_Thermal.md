@@ -20,55 +20,106 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Work Formula & Sign:** Work done $W = \vec{F} \cdot \vec{d} = F d \cos\theta$. If force and displacement are perpendicular ($\theta = 90^\circ$, such as a porter carrying a load horizontally or centripetal force on a satellite), work done by that force is **identically zero**.
+
 2. **Kinetic Energy & Momentum Relation:** $KE = \frac{p^2}{2m}$. If the momentum $p$ of a body is doubled, its kinetic energy becomes **4 times**. If $p$ increases by $100\%$, $KE$ increases by $300\%$. If $p$ increases by $50\%$, $KE$ increases by $125\%$.
+
 3. **Calorific Value Leader:** **Hydrogen** has the highest calorific value ($\approx 150\text{ kJ/g}$), followed by LPG ($\approx 50\text{ kJ/g}$), CNG/Methane ($\approx 50\text{ kJ/g}$), Petrol/Diesel ($\approx 45\text{ kJ/g}$), Coal ($25\text{--}33\text{ kJ/g}$), Dry wood ($17\text{ kJ/g}$), and Cow-dung cake ($6\text{--}8\text{ kJ/g}$).
+
 4. **Mechanical Equivalent of Heat ($J$):** First determined by James Prescott Joule: $W = J \cdot Q$, where $J = 4.184\text{ J/cal} \approx 4.2\text{ J/cal}$. $1\text{ calorie}$ is the heat required to raise the temperature of $1\text{ g}$ of pure water from $14.5^\circ\text{C}$ to $15.5^\circ\text{C}$ at standard atmospheric pressure.
+
 5. **Commercial Unit of Electrical Energy:** $1\text{ Board of Trade Unit (B.O.T.U.)} = 1\text{ kilowatt-hour (kWh)} = 1000\text{ W} \times 3600\text{ s} = 3.6 \times 10^6\text{ J} = 3.6\text{ MJ}$.
+
 6. **Zeroth Law of Thermodynamics:** Formulated by Ralph H. Fowler (1931). States that if bodies A and B are each in thermal equilibrium with body C, then A and B are in thermal equilibrium with each other. This law introduces and **defines the concept of Temperature**.
+
 7. **First Law of Thermodynamics:** $\Delta Q = \Delta U + \Delta W$. It is a direct manifestation of the universal **Law of Conservation of Energy**. It states that heat added to a system goes into increasing internal energy plus doing external work.
+
 8. **Second Law of Thermodynamics:** Imposes direction on heat flow. **Clausius Statement:** Heat cannot spontaneously flow from a colder body to a hotter body without external work. **Kelvin-Planck Statement:** No engine can completely convert heat absorbed from a single reservoir into mechanical work in a cyclic process without rejecting heat.
+
 9. **Concept of Entropy:** Clausius introduced Entropy ($S$, where $dS = dQ_{\text{rev}}/T$). In any irreversible natural process, the total entropy of the universe **always increases** ($\Delta S_{\text{univ}} > 0$).
+
 10. **Absolute Zero Temperature:** The theoretical lowest possible temperature where molecular kinetic motion ceases and volume of an ideal gas drops to zero: $0\text{ K} = -273.15^\circ\text{C} = -459.67^\circ\text{F}$. Negative temperatures on the Kelvin scale are physically impossible.
+
 11. **Triple Point of Water:** The unique thermodynamic point where solid ice, liquid water, and water vapor coexist in stable dynamic equilibrium: $T = 273.16\text{ K} = 0.01^\circ\text{C}$ at a vapor pressure of $611.65\text{ Pa}$ ($4.58\text{ mm of Hg}$).
+
 12. **Anomalous Expansion of Water:** Pure water contracts upon heating from $0^\circ\text{C}$ to $4^\circ\text{C}$, reaching its **maximum density ($1.000\text{ g/cm}^3 = 1000\text{ kg/m}^3$)** and **minimum volume** at **$4^\circ\text{C}$ ($3.98^\circ\text{C}$)**. Above $4^\circ\text{C}$, it expands normally.
+
 13. **Aquatic Survival in Frozen Lakes:** During severe winters, surface water cools to $4^\circ\text{C}$, becomes densest, and sinks to the lake bed. Once the entire lake reaches $4^\circ\text{C}$, surface water cools to $0^\circ\text{C}$, expands, becomes lighter, and freezes into floating surface ice. Because ice is a poor conductor of heat, the bottom water remains liquid at **$+4^\circ\text{C}$**, allowing aquatic fauna and flora to survive.
+
 14. **Bursting of Water Pipes in Freezing Weather:** When liquid water freezes into ice at $0^\circ\text{C}$, its volume expands by approximately **$9\%$**. In rigid metal or PVC pipes, the immense hydrostatic expansion pressure ruptures the pipes.
+
 15. **Specific Heat Capacity of Water:** Exceptionally high: $c_{\text{water}} = 1\text{ cal/g}\cdot^\circ\text{C} = 4184\text{ J/kg}\cdot\text{K} \approx 4200\text{ J/kg}\cdot\text{K}$. It absorbs or releases large amounts of heat with minimal change in temperature.
+
 16. **Why Water is Used as an Engine Coolant & in Radiators:** Because of water's high specific heat capacity, circulating water extracts massive heat energy from engine blocks without boiling rapidly.
+
 17. **Why Water is Used in Hot Water Fermentation Bags:** Water holds thermal energy longer than any other common liquid due to its high specific heat capacity, providing prolonged, steady warmth.
+
 18. **Maritime Climate Moderation:** Coastal areas (Mumbai, Chennai) experience mild winters and moderate summers because the adjoining sea acts as a giant thermal buffer due to water's high specific heat capacity. Conversely, continental interiors (Delhi, Nagpur) have extreme climates.
+
 19. **Desert Temperature Extremes:** Dry silica sand has a very low specific heat capacity ($\approx 800\text{ J/kg}\cdot\text{K}$) and high solar absorptivity. It heats up rapidly under daytime sun and radiates heat away rapidly at night, producing dramatic diurnal temperature swings ($45^\circ\text{C}$ day down to $10^\circ\text{C}$ night).
+
 20. **Latent Heat of Fusion of Ice:** $L_f = 80\text{ cal/g} = 3.34 \times 10^5\text{ J/kg} = 334\text{ kJ/kg}$. Heat absorbed to convert $1\text{ g}$ of ice at $0^\circ\text{C}$ to $1\text{ g}$ of water at $0^\circ\text{C}$ without any temperature change.
-21. **Latent Heat of Vaporization of Steam:** $L_v = 540\text{ cal/g} = 2.26 \times 10^6\text{ J/kg} = 2260\text{ kJ/kg}$. Heat absorbed to convert $1\text{ g}$ of water at $100^\circ\text{C}$ into steam at $100^\circ\text{C}$.
-22. **Why Steam Burns are More Severe Than Boiling Water Burns:** Both are at $100^\circ\text{C}$, but each gram of steam carries an extra **$540\text{ calories}$ ($2260\text{ J}$)** of hidden latent heat of vaporization, which is released directly onto the skin tissues during condensation.
-23. **Cooling Sensation from Ice at $0^\circ\text{C}$ vs Water at $0^\circ\text{C}$:** Ice at $0^\circ\text{C}$ produces significantly more effective cooling because it absorbs an additional $80\text{ cal/g}$ of latent heat of fusion from the surrounding drink to melt.
-24. **Pressure Cooker Physics:** Boiling point of a liquid **increases with increasing external pressure**. Inside a sealed pressure cooker, steam pressure rises to $\approx 2\text{ atmospheres}$ ($200\text{ kPa}$), elevating the boiling point of water from $100^\circ\text{C}$ to **$120^\circ\text{C}\text{--}125^\circ\text{C}$**. Food cooks at this higher temperature, cutting cooking time by over $60\%$.
-25. **Cooking at High Altitudes (Hill Stations):** Atmospheric pressure at high altitudes (Shimla, Leh) is substantially lower than $1\text{ atm}$. Consequently, water boils at a lower temperature ($85^\circ\text{C}\text{--}90^\circ\text{C}$). Food takes much longer to cook or remains uncooked in open pots, making pressure cookers essential on mountains.
-26. **Regelation of Ice:** For substances that contract upon melting (like ice), **increasing pressure lowers the melting point**. When wire weighted by heavy loads passes through an ice block, the high pressure under the wire melts the ice below $0^\circ\text{C}$. As the wire sinks, pressure above is relieved and the water refreezes immediately without splitting the block.
-27. **Ice Skating Mechanism:** The sharp blade of the skate concentrates body weight over a tiny area, generating immense pressure that lowers the melting point of ice. A thin layer of liquid water forms under the blade, acting as a frictionless lubricant.
-28. **Evaporative Cooling Principle:** Evaporation is an endothermic surface phenomenon where energetic molecules escape into the vapor phase, lowering the average kinetic energy (and temperature) of remaining liquid.
-29. **Earthen Pitcher (Matka / Surahi) Cooling:** Porous clay walls contain millions of microscopic capillary pores. Water seeps through these pores to the outer surface and evaporates into dry ambient air, continuously extracting its latent heat of vaporization ($540\text{ cal/g}$) from the internal water reservoir.
-30. **Desert Cooler Efficiency:** Desert coolers function via evaporative cooling. They work with **maximum cooling efficiency on hot, dry summer days** because dry air has low relative humidity, enabling rapid water evaporation. On humid monsoon days, evaporation ceases and coolers only produce muggy discomfort.
-31. **Thermal Expansion Coefficients Ratio:** Linear ($\alpha$), Superficial/Areal ($\beta$), and Volumetric/Cubical ($\gamma$) expansion coefficients for an isotropic solid satisfy the exact ratio: $\alpha : \beta : \gamma = 1 : 2 : 3$.
-32. **Thermal Expansion in Railway Tracks:** Small expansion gaps are deliberately left between consecutive steel rail sections, connected by fishplates with slotted bolt holes. In hot summers, rails expand linearly ($\Delta L = L_0 \alpha \Delta T$); without gaps, thermal stress causes catastrophic track buckling.
-33. **Bimetallic Strip Working Principle:** Consists of two dissimilar metal strips (e.g., brass and invar/iron) riveted together. Because brass has a higher coefficient of thermal expansion ($\alpha_{\text{brass}} > \alpha_{\text{iron}}$), the strip bends into a curve with the brass on the convex outer side when heated, opening or closing electrical contacts in thermostats and fire alarms.
-34. **Pendulum Clock Summer Drift:** Period of a simple pendulum is $T = 2\pi\sqrt{L/g}$. In summer, the metal rod expands ($\Delta L > 0$), lengthening $T$ (pendulum swings slower), causing the clock to **lose time (run slow)**. In winter, contraction makes it **gain time (run fast)**.
-35. **Thermal Shock in Thick Glass Tumblers:** Pouring boiling water into a thick-walled ordinary glass tumbler causes it to crack because glass is a poor thermal conductor. The inner surface expands immediately upon contact with boiling water, while the outer surface remains cold and unexpanded, creating destructive internal shearing stress. Thin glass or borosilicate (Pyrex) glass has a very low thermal expansion coefficient and withstands this.
-36. **Conduction in Solids:** Heat transfers via transfer of kinetic energy between colliding adjacent atoms/molecules and through migration of free conduction electrons, without any net bulk movement of matter. Metals are excellent conductors due to abundant free electrons (Silver is the best, followed by Copper, Gold, and Aluminum).
-37. **Davy's Safety Lamp:** Invented by Sir Humphry Davy for coal miners. A fine wire gauze of copper surrounds the flame. The metal gauze rapidly conducts heat away into the surrounding atmosphere, keeping the temperature outside the gauze below the ignition point of explosive methane gas (firedamp).
-38. **Two Thin Blankets vs One Thick Blanket:** Two thin blankets provide significantly better thermal insulation than a single blanket of double thickness because an insulating layer of still air is trapped between the two blankets. Air is one of the worst thermal conductors ($k_{\text{air}} \approx 0.026\text{ W/m}\cdot\text{K}$).
-39. **Why Birds Fluff Feathers in Winter:** Fluffing feathers traps a thick layer of dead air around their bodies, preventing body heat from escaping by conduction and convection.
-40. **Convection in Fluids:** Heat transfer accompanied by the actual **macroscopic bulk movement of heated fluid matter** driven by density gradients under gravity. Warm fluid expands, becomes less dense, and ascends; cooler, denser fluid descends to replace it, establishing **convection currents**.
-41. **Convection Fails in Weightlessness:** In an orbiting satellite or the International Space Station (microgravity), gravity is effectively zero ($g \approx 0$). Without buoyancy forces, convection currents cannot form. Heat can only transfer by conduction and radiation. A candle flame in space burns as a faint, spherical, blue flame and suffocates in its own $CO_2$.
-42. **Sea Breeze vs Land Breeze:**
-43. **Ventilation in Architecture:** Ventilators and exhaust windows are always placed near the ceiling because warm, exhaled air containing $CO_2$ is less dense and ascends to exit near the top, while fresh, cooler air enters through doors and windows below.
-44. **Thermal Radiation:** Heat transfer in the form of **electromagnetic waves (primarily Infrared, $\lambda \approx 700\text{ nm to } 1\text{ mm}$)**. It requires **no material medium**, travels through vacuum at the speed of light ($c = 3 \times 10^8\text{ m/s}$), and obeys the inverse-square law.
-45. **Thermos Flask (Dewar Flask) Tripartite Defense:**
-46. **Kirchhoff's Law of Thermal Radiation:** At thermal equilibrium, the ratio of emissive power to absorptive power is equal for all bodies and matches the emissive power of a black body ($e/a = E_{\text{black}}$). Colloquial rule: **Good absorbers are good emitters; poor absorbers are poor emitters.** A black pot absorbs radiant heat fastest and cools fastest.
-47. **Stefan-Boltzmann Law:** The total radiant energy emitted per second per unit surface area of a black body is directly proportional to the fourth power of its absolute thermodynamic temperature: $E = \sigma T^4$, where $\sigma = 5.670 \times 10^{-8}\text{ W/m}^2\cdot\text{K}^4$. If a body's absolute temperature is doubled, its radiant emission increases by $2^4 = 16\text{ times}$.
-48. **Wien's Displacement Law:** The wavelength ($\lambda_{\max}$) corresponding to the peak emission of black-body radiation is inversely proportional to absolute temperature: $\lambda_{\max} \cdot T = b$, where $b = 2.898 \times 10^{-3}\text{ m}\cdot\text{K}$. Hotter stars radiate at shorter wavelengths (blue/white), whereas cooler stars peak at longer wavelengths (red).
-49. **Why Cloudy Nights are Warmer than Clear Nights:** Clouds consist of liquid water droplets and water vapor, which are strong absorbers and reflectors of terrestrial infrared radiation emitted by the Earth's surface. On a clear starry night, infrared heat escapes unobstructed into space, causing rapid radiational cooling; on cloudy nights, the cloud layer reflects this heat back, trapping warmth.
-50. **Open Refrigerator Door in a Closed Room:** Leaving the door of a running refrigerator open inside a closed, insulated room **warms the room up**. A refrigerator is a heat pump that transfers heat from its interior to the exterior condenser coils while consuming electrical work: $Q_{\text{released}} = Q_{\text{absorbed}} + W_{\text{electric}}$. The heat discharged into the room exceeds the cooling effect, elevating room temperature.
+
+21. **Why Steam Burns are More Severe Than Boiling Water Burns:** Both are at $100^\circ\text{C}$, but each gram of steam carries an extra **$540\text{ calories}$ ($2260\text{ J}$)** of hidden latent heat of vaporization, which is released directly onto the skin tissues during condensation.
+
+22. **Cooling Sensation from Ice at $0^\circ\text{C}$ vs Water at $0^\circ\text{C}$:** Ice at $0^\circ\text{C}$ produces significantly more effective cooling because it absorbs an additional $80\text{ cal/g}$ of latent heat of fusion from the surrounding drink to melt.
+
+23. **Pressure Cooker Physics:** Boiling point of a liquid **increases with increasing external pressure**. Inside a sealed pressure cooker, steam pressure rises to $\approx 2\text{ atmospheres}$ ($200\text{ kPa}$), elevating the boiling point of water from $100^\circ\text{C}$ to **$120^\circ\text{C}\text{--}125^\circ\text{C}$**. Food cooks at this higher temperature, cutting cooking time by over $60\%$.
+
+24. **Cooking at High Altitudes (Hill Stations):** Atmospheric pressure at high altitudes (Shimla, Leh) is substantially lower than $1\text{ atm}$. Consequently, water boils at a lower temperature ($85^\circ\text{C}\text{--}90^\circ\text{C}$). Food takes much longer to cook or remains uncooked in open pots, making pressure cookers essential on mountains.
+
+25. **Regelation of Ice:** For substances that contract upon melting (like ice), **increasing pressure lowers the melting point**. When wire weighted by heavy loads passes through an ice block, the high pressure under the wire melts the ice below $0^\circ\text{C}$. As the wire sinks, pressure above is relieved and the water refreezes immediately without splitting the block.
+
+26. **Ice Skating Mechanism:** The sharp blade of the skate concentrates body weight over a tiny area, generating immense pressure that lowers the melting point of ice. A thin layer of liquid water forms under the blade, acting as a frictionless lubricant.
+
+27. **Evaporative Cooling Principle:** Evaporation is an endothermic surface phenomenon where energetic molecules escape into the vapor phase, lowering the average kinetic energy (and temperature) of remaining liquid.
+
+28. **Earthen Pitcher (Matka / Surahi) Cooling:** Porous clay walls contain millions of microscopic capillary pores. Water seeps through these pores to the outer surface and evaporates into dry ambient air, continuously extracting its latent heat of vaporization ($540\text{ cal/g}$) from the internal water reservoir.
+
+29. **Desert Cooler Efficiency:** Desert coolers function via evaporative cooling. They work with **maximum cooling efficiency on hot, dry summer days** because dry air has low relative humidity, enabling rapid water evaporation. On humid monsoon days, evaporation ceases and coolers only produce muggy discomfort.
+
+30. **Thermal Expansion Coefficients Ratio:** Linear ($\alpha$), Superficial/Areal ($\beta$), and Volumetric/Cubical ($\gamma$) expansion coefficients for an isotropic solid satisfy the exact ratio: $\alpha : \beta : \gamma = 1 : 2 : 3$.
+
+31. **Thermal Expansion in Railway Tracks:** Small expansion gaps are deliberately left between consecutive steel rail sections, connected by fishplates with slotted bolt holes. In hot summers, rails expand linearly ($\Delta L = L_0 \alpha \Delta T$); without gaps, thermal stress causes catastrophic track buckling.
+
+32. **Bimetallic Strip Working Principle:** Consists of two dissimilar metal strips (e.g., brass and invar/iron) riveted together. Because brass has a higher coefficient of thermal expansion ($\alpha_{\text{brass}} > \alpha_{\text{iron}}$), the strip bends into a curve with the brass on the convex outer side when heated, opening or closing electrical contacts in thermostats and fire alarms.
+
+33. **Pendulum Clock Summer Drift:** Period of a simple pendulum is $T = 2\pi\sqrt{L/g}$. In summer, the metal rod expands ($\Delta L > 0$), lengthening $T$ (pendulum swings slower), causing the clock to **lose time (run slow)**. In winter, contraction makes it **gain time (run fast)**.
+
+34. **Thermal Shock in Thick Glass Tumblers:** Pouring boiling water into a thick-walled ordinary glass tumbler causes it to crack because glass is a poor thermal conductor. The inner surface expands immediately upon contact with boiling water, while the outer surface remains cold and unexpanded, creating destructive internal shearing stress. Thin glass or borosilicate (Pyrex) glass has a very low thermal expansion coefficient and withstands this.
+
+35. **Conduction in Solids:** Heat transfers via transfer of kinetic energy between colliding adjacent atoms/molecules and through migration of free conduction electrons, without any net bulk movement of matter. Metals are excellent conductors due to abundant free electrons (Silver is the best, followed by Copper, Gold, and Aluminum).
+
+36. **Davy's Safety Lamp:** Invented by Sir Humphry Davy for coal miners. A fine wire gauze of copper surrounds the flame. The metal gauze rapidly conducts heat away into the surrounding atmosphere, keeping the temperature outside the gauze below the ignition point of explosive methane gas (firedamp).
+
+37. **Two Thin Blankets vs One Thick Blanket:** Two thin blankets provide significantly better thermal insulation than a single blanket of double thickness because an insulating layer of still air is trapped between the two blankets. Air is one of the worst thermal conductors ($k_{\text{air}} \approx 0.026\text{ W/m}\cdot\text{K}$).
+
+38. **Why Birds Fluff Feathers in Winter:** Fluffing feathers traps a thick layer of dead air around their bodies, preventing body heat from escaping by conduction and convection.
+
+39. **Convection in Fluids:** Heat transfer accompanied by the actual **macroscopic bulk movement of heated fluid matter** driven by density gradients under gravity. Warm fluid expands, becomes less dense, and ascends; cooler, denser fluid descends to replace it, establishing **convection currents**.
+
+40. **Convection Fails in Weightlessness:** In an orbiting satellite or the International Space Station (microgravity), gravity is effectively zero ($g \approx 0$). Without buoyancy forces, convection currents cannot form. Heat can only transfer by conduction and radiation. A candle flame in space burns as a faint, spherical, blue flame and suffocates in its own $CO_2$.
+
+41. **Sea Breeze vs Land Breeze:**
+    - **Sea Breeze (Daytime)**: Land heats up faster than the adjacent sea due to land's much lower specific heat capacity; warm air over land expands and ascends, creating a localized low pressure; cooler, denser air from the sea rushes inland to replace it.
+    - **Land Breeze (Nighttime)**: Land cools down much faster than the sea after sunset; air above the relatively warmer water remains buoyant and ascends; cooler, denser high-pressure air from the land blows out towards the sea.
+
+42. **Ventilation in Architecture:** Ventilators and exhaust windows are always placed near the ceiling because warm, exhaled air containing $CO_2$ is less dense and ascends to exit near the top, while fresh, cooler air enters through doors and windows below.
+
+43. **Thermal Radiation:** Heat transfer in the form of **electromagnetic waves (primarily Infrared, $\lambda \approx 700\text{ nm to } 1\text{ mm}$)**. It requires **no material medium**, travels through vacuum at the speed of light ($c = 3 \times 10^8\text{ m/s}$), and obeys the inverse-square law.
+
+44. **Thermos Flask (Dewar Flask) Tripartite Defense:**
+    - **Conduction & Convection Arrested**: The flask consists of double-walled glass or stainless steel with a high **vacuum evacuated between the walls**, eliminating material particles necessary for conduction and convection.
+    - **Radiation Minimized**: The facing surfaces of the inner and outer glass walls are coated with a **thin reflective silver mirror layer** that reflects radiant infrared heat back into the liquid or keeps external radiant heat out.
+    - **Evaporation Arrested**: Sealed at the neck with an insulating rubber or plastic cork to block convective and evaporative heat transfer.
+
+45. **Stefan-Boltzmann Law:** The total radiant energy emitted per second per unit surface area of a black body is directly proportional to the fourth power of its absolute thermodynamic temperature: $E = \sigma T^4$, where $\sigma = 5.670 \times 10^{-8}\text{ W/m}^2\cdot\text{K}^4$. If a body's absolute temperature is doubled, its radiant emission increases by $2^4 = 16\text{ times}$.
+
+46. **Wien's Displacement Law:** The wavelength ($\lambda_{\max}$) corresponding to the peak emission of black-body radiation is inversely proportional to absolute temperature: $\lambda_{\max} \cdot T = b$, where $b = 2.898 \times 10^{-3}\text{ m}\cdot\text{K}$. Hotter stars radiate at shorter wavelengths (blue/white), whereas cooler stars peak at longer wavelengths (red).
+
+47. **Why Cloudy Nights are Warmer than Clear Nights:** Clouds consist of liquid water droplets and water vapor, which are strong absorbers and reflectors of terrestrial infrared radiation emitted by the Earth's surface. On a clear starry night, infrared heat escapes unobstructed into space, causing rapid radiational cooling; on cloudy nights, the cloud layer reflects this heat back, trapping warmth.
+
+48. **Open Refrigerator Door in a Closed Room:** Leaving the door of a running refrigerator open inside a closed, insulated room **warms the room up**. A refrigerator is a heat pump that transfers heat from its interior to the exterior condenser coils while consuming electrical work: $Q_{\text{released}} = Q_{\text{absorbed}} + W_{\text{electric}}$. The heat discharged into the room exceeds the cooling effect, elevating room temperature.
+
 
 ## ⏱️ Timeline / Chronology
 

@@ -87,7 +87,7 @@ hide:
 
 26. The **Eight Core Industries** represent foundational infrastructure sectors comprising **40.27% of the total weight of the IIP**.
 
-27. The Eight Core Industries and their approximate weights are:
+27. **The Eight Core Industries Hierarchy & Weights (40.27% of IIP):**
 
    1. **Refinery Products** (28.04% - highest weight)
    2. **Electricity** (19.85%)

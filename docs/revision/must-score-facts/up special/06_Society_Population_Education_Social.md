@@ -14,55 +14,101 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. As per Census 2011, the total population of Uttar Pradesh is **199,812,341** (~**19.98 Crore**).
+
 2. Uttar Pradesh accounts for **16.51% of the total population of India**.
+
 3. If UP were an independent nation, it would be the **5th most populous country in the world**.
+
 4. The **decadal population growth rate** of UP during 2001–2011 was **20.22%** (India: 17.70%).
+
 5. **Gautam Buddha Nagar (49.1%)** recorded the highest decadal growth rate in UP, while **Kanpur Nagar (9.9%)** recorded the lowest.
+
 6. The **population density** of Uttar Pradesh is **829 persons per square kilometer** (India: 382).
+
 7. **Ghaziabad (3,971 persons/km²)** has the highest population density, while **Lalitpur (242 persons/km²)** has the lowest.
+
 8. The **sex ratio** of Uttar Pradesh is **912 females per 1000 males** (India: 943).
+
 9. **Jaunpur (1,024)** has the highest sex ratio in UP, followed by Azamgarh (1,019) and Deoria (1,017).
+
 10. **Gautam Buddha Nagar (851)** has the lowest sex ratio in UP.
+
 11. The **child sex ratio (0–6 years)** in UP is **902** (India: 919).
+
 12. **Balrampur (950)** has the highest child sex ratio, while **Baghpat (841)** has the lowest.
+
 13. The **overall literacy rate** of Uttar Pradesh is **67.68%** (Male: 77.28%, Female: 57.18%).
+
 14. The gender gap in literacy in UP is **20.10%**.
-15. **Gautam Buddha Nagar (80.12%)** has the highest overall literacy rate in UP.
-16. **Kanpur Nagar (75.05%)** has the highest **female literacy rate** in UP.
-17. **Shravasti (46.74%)** has the lowest literacy rate in UP across all three metrics (Overall 46.74%, Male 57.16%, Female 34.78%).
-18. **77.73%** of UP's population resides in rural areas, while **22.27%** resides in urban areas.
-19. **Ghaziabad (67.6%)** has the highest percentage of urban population in UP.
-20. **Shravasti (96.54%)** has the highest percentage of rural population (and lowest urban percentage at 3.46%).
-21. **Prayagraj (59.54 Lakh)** is the most populous district in UP, while **Mahoba (8.75 Lakh)** is the least populous.
-22. The **Scheduled Caste (SC)** population of UP is **4.14 Crore**, constituting **20.69%** of the state's population.
-23. Uttar Pradesh has the **largest absolute SC population in India**.
-24. **Kaushambi (34.72%)** has the highest percentage of SC population in UP.
-25. **Sitapur (14.46 Lakh)** has the highest absolute number of Scheduled Castes in UP.
-26. **Baghpat** has both the lowest SC percentage (11.44%) and lowest SC count (1.49 Lakh) in UP.
-27. The **Scheduled Tribe (ST)** population of UP is **11.34 Lakh**, constituting only **0.57%** of the state's population.
-28. **Sonbhadra** has the highest tribal population in UP, both in absolute terms (3.85 Lakh) and percentage (**20.67%**).
-29. The **Tharu tribe** is the most populous scheduled tribe in Uttar Pradesh.
-30. The Tharu tribe inhabits the **Terai region** (Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Maharajganj).
-31. The Tharu tribe traditionally commemorates **Diwali as a day of mourning / sorrow (*Shoka Parva*)**.
-32. The **Bajhar festival** is celebrated by the **Tharu tribe**.
-33. The traditional wedding feast of the Tharu community is called **Lathmarva Bhoj**.
-34. The **Buxa (Bhoksa) tribe** is primarily concentrated in **Bijnor district**.
-35. The Buxa tribe reveres **Chamunda Devi** as their supreme deity.
-36. The **Sahariya tribe** is found exclusively in **Lalitpur district** in UP.
-37. The **Agariya tribe** (traditional iron smelters) is concentrated in **Sonbhadra district**.
-38. The **Kharwar tribe** performs the traditional **Karma dance** and is found in Sonbhadra, Mirzapur, and Chandauli.
-39. The **University of Allahabad**, established on **23 September 1887**, was historically renowned as the **"Oxford of the East"**.
-40. **Banaras Hindu University (BHU)** was founded in **1916** by **Pandit Madan Mohan Malaviya**.
-41. **Aligarh Muslim University (AMU)** evolved from the **MAO College**, founded in **1875** by **Sir Syed Ahmad Khan**.
-42. **Babasaheb Bhimrao Ambedkar University (BBAU)** is a Central University situated at **Lucknow** (est. 1996).
-43. **Indian Institute of Technology (IIT) Kanpur** was established in **1959** under the Kanpur Indo-American Program.
-44. The **Indian Institute of Management (IIM) Lucknow** was founded in **1984**.
-45. The **Central Drug Research Institute (CDRI)** is located at **Lucknow** (developed the contraceptive pill 'Saheli').
-46. The **Birbal Sahni Institute of Palaeosciences (BSIP)** is situated at **Lucknow**.
-47. The **Harish-Chandra Research Institute (HRI)**, dedicated to Mathematics and Theoretical Physics, is located at **Jhunsi, Prayagraj**.
-48. The **V.V. Giri National Labour Institute** is located at **Noida (Gautam Buddha Nagar)**.
-49. **King George's Medical University (KGMU)** and **SGPGIMS** are located at **Lucknow**.
-50. **Sampurnanand Sanskrit University** (Varanasi) traces its origin to the **Sanskrit College** established by **Jonathan Duncan in 1791**.
+
+15. **Kanpur Nagar (75.05%)** has the highest **female literacy rate** in UP.
+
+16. **77.73%** of UP's population resides in rural areas, while **22.27%** resides in urban areas.
+
+17. **Ghaziabad (67.6%)** has the highest percentage of urban population in UP.
+
+18. **Shravasti (96.54%)** has the highest percentage of rural population (and lowest urban percentage at 3.46%).
+
+19. **Prayagraj (59.54 Lakh)** is the most populous district in UP, while **Mahoba (8.75 Lakh)** is the least populous.
+
+20. The **Scheduled Caste (SC)** population of UP is **4.14 Crore**, constituting **20.69%** of the state's population.
+
+21. Uttar Pradesh has the **largest absolute SC population in India**.
+
+22. **Kaushambi (34.72%)** has the highest percentage of SC population in UP.
+
+23. **Sitapur (14.46 Lakh)** has the highest absolute number of Scheduled Castes in UP.
+
+24. **Baghpat** has both the lowest SC percentage (11.44%) and lowest SC count (1.49 Lakh) in UP.
+
+25. The **Scheduled Tribe (ST)** population of UP is **11.34 Lakh**, constituting only **0.57%** of the state's population.
+
+26. **Sonbhadra** has the highest tribal population in UP, both in absolute terms (3.85 Lakh) and percentage (**20.67%**).
+
+27. The **Tharu tribe** is the most populous scheduled tribe in Uttar Pradesh.
+
+28. The Tharu tribe inhabits the **Terai region** (Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Maharajganj).
+
+29. The Tharu tribe traditionally commemorates **Diwali as a day of mourning / sorrow (*Shoka Parva*)**.
+
+30. The **Bajhar festival** is celebrated by the **Tharu tribe**.
+
+31. The traditional wedding feast of the Tharu community is called **Lathmarva Bhoj**.
+
+32. The **Buxa (Bhoksa) tribe** is primarily concentrated in **Bijnor district**.
+
+33. The Buxa tribe reveres **Chamunda Devi** as their supreme deity.
+
+34. The **Sahariya tribe** is found exclusively in **Lalitpur district** in UP.
+
+35. The **Agariya tribe** (traditional iron smelters) is concentrated in **Sonbhadra district**.
+
+36. The **Kharwar tribe** performs the traditional **Karma dance** and is found in Sonbhadra, Mirzapur, and Chandauli.
+
+37. The **University of Allahabad**, established on **23 September 1887**, was historically renowned as the **"Oxford of the East"**.
+
+38. **Banaras Hindu University (BHU)** was founded in **1916** by **Pandit Madan Mohan Malaviya**.
+
+39. **Aligarh Muslim University (AMU)** evolved from the **MAO College**, founded in **1875** by **Sir Syed Ahmad Khan**.
+
+40. **Babasaheb Bhimrao Ambedkar University (BBAU)** is a Central University situated at **Lucknow** (est. 1996).
+
+41. **Indian Institute of Technology (IIT) Kanpur** was established in **1959** under the Kanpur Indo-American Program.
+
+42. The **Indian Institute of Management (IIM) Lucknow** was founded in **1984**.
+
+43. The **Central Drug Research Institute (CDRI)** is located at **Lucknow** (developed the contraceptive pill 'Saheli').
+
+44. The **Birbal Sahni Institute of Palaeosciences (BSIP)** is situated at **Lucknow**.
+
+45. The **Harish-Chandra Research Institute (HRI)**, dedicated to Mathematics and Theoretical Physics, is located at **Jhunsi, Prayagraj**.
+
+46. The **V.V. Giri National Labour Institute** is located at **Noida (Gautam Buddha Nagar)**.
+
+47. **King George's Medical University (KGMU)** and **SGPGIMS** are located at **Lucknow**.
+
+48. **Sampurnanand Sanskrit University** (Varanasi) traces its origin to the **Sanskrit College** established by **Jonathan Duncan in 1791**.
+
 
 ## ⏱️ Timeline / Chronology
 

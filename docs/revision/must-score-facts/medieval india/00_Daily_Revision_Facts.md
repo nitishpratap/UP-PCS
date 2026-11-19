@@ -203,7 +203,7 @@ hide:
 
 **Detailed Explanation:**
 - **Diwan-i-Arz:** The central military ministry created by **Ghiyasuddin Balban** to reorganize and inspect the army to defend against recurring Mongol invasions and suppress domestic revolts. It was headed by the *Ariz-i-Mamalik*.
-- **Distractor Analysis:**
+- **Comparative Analysis:**
   - **Diwan-i-Kohi:** Agricultural ministry created by **Muhammad bin Tughlaq**.
   - **Diwan-i-Mustakhraj:** Revenue arrears recovery department created by **Alauddin Khalji**.
   - **Diwan-i-Insha:** Royal correspondence secretariat existing since early Sultanate times.</div>
@@ -263,7 +263,7 @@ hide:
 
 **Detailed Explanation:**
 - **Mir Bakhshi:** The supreme military administrative official under the Mughals. He personally reviewed troops, maintained the muster-rolls and descriptive registers of Mansabdars, introduced candidates to the Emperor for appointment, and endorsed pay vouchers (**Sarkhat**) without which the Diwan could not disburse salaries.
-- **Distractors:**
+- **Related Rulers:**
   - Royal household/karkhanas was headed by **Mir Saman**.
   - Justice was headed by **Qazi-ul-Quzat**.
   - Treasury was headed by **Diwan-i-Ala (Wazir)**.</div>

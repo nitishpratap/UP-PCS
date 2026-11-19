@@ -38,7 +38,7 @@ hide:
 | Roopkund vs Renuka | Roopkund = UK mystery/skeleton; Renuka = HP Ramsar | Roopkund in HP | रूपकुंड = उत्तराखंड |
 | Kayal vs inland lake | Kayal = Kerala coastal lagoon/backwater | Call Wular a kayal | कायल = केरल |
 | Dudhsagar state | **Goa** (Mandovi) | Karnataka-only | दूधसागर = गोवा |
-| Chachai–Bihad | **Wrong** pair | Treat as correct | चाचई ≠ बिहद |
+| Chachai Falls River | **Bihad (Beehar) River** (Rewa, MP) | Narmada / Tons main stem | चाचई = बिहद नदी |
 | Bhakra vs Pandoh | Bhakra = Sutlej; Pandoh = **Beas** | Pandoh on Ravi/Sutlej | भाखड़ा = सतलुज |
 | SSP vs Indira Sagar | SSP = Narmada **Gujarat**; Indira Sagar/Omkareshwar = Narmada **MP** | Swap states | सरदार सरोवर = गुजरात |
 | Ban Sagar vs Narmada set | Ban Sagar = **Son** | Put Ban Sagar with Bargi/Omkareshwar | बन सागर = सोन |
@@ -284,7 +284,7 @@ hide:
 | Kapildhara | — | **Narmada** | MP (Anuppur / Amarkantak) | **Not** Godavari (UPSC 2008) |
 | Dugdhdhara / Bheraghat belt | — | **Narmada** | MP | Narmada falls set |
 | Bhalkund (Rahatgarh) | — | **Bina** | MP | **Not** on Narmada |
-| Chachai | ~130 m | Bihad / Beehar (Tamsa (तमसा)) | MP (Rewa) | 2021 Q9 unmatched pair |
+| Chachai | ~130 m | Bihad / Beehar (Tamsa (तमसा)) | MP (Rewa) | Rejuvenation waterfall |
 | Chulia | — | **Chambal** (चंबल) | Rajasthan / MP belt | Jog ≠ Krishna; Chulia ≠ wrong river |
 | Joranda | ~150 m | Budhabalanga | Odisha (Simlipal) | Near Barehipani |
 | Duduma | — | **Machhkund** | Odisha (Koraput) | With Gokak / Jog match lists |
@@ -755,7 +755,7 @@ D. 1 only
 
 **Ans: D.** Pair 1 is a wrong association treated as if correct.
 
-**Logic:** Chachai–Bihad is a wrong pair in teaching traps.
+**Logic:** Chachai Waterfall is situated on the Bihad (Beehar) River in Rewa, MP.
 
 </details>
 

@@ -19,59 +19,106 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. Transport moves people and goods; communication moves information. About **95%** of India’s trade by **volume** moves by sea.
-2. India’s first passenger train ran **Mumbai–Thane in 1853**. Indian Railways is organised into about **18 zones** (older books still say 16), including South Coast Railway at Visakhapatnam.
-3. Zone–HQ pairs: **Northern Railway — New Delhi**; **North Eastern Railway — Gorakhpur**; **South Eastern Railway — Garden Reach, Kolkata** (not Cuttack); **East Central Railway — Hajipur**; **North Central Railway — Prayagraj**; **South Western Railway — Hubballi**; **East Coast Railway — Bhubaneswar**.
-4. The **Western Dedicated Freight Corridor** runs **Dadri–JNPT**. The **Eastern Dedicated Freight Corridor** runs **Ludhiana–Dankuni**.
-5. **Amrit Bharat** is a **station modernisation** programme, not a new-lines scheme. About **1,275** stations were identified all-India; in **February 2023**, **149 Uttar Pradesh stations** were listed.
-6. The new **Pamban** bridge is an **RVNL** project and India’s first **vertical-lift** railway sea bridge. Hubballi holds both the **South Western Railway HQ** and the **August 2020** railway museum.
-7. National Highways are only about **2%** of road length but carry about **40%** of traffic. Rural roads are most of the length (~**80%**) and are linked to **PMGSY**.
-8. The **Golden Quadrilateral** joins Delhi–Mumbai–Chennai–Kolkata (about **5,846 km**; NHDP **2001**). North–South is Srinagar–Kanyakumari; East–West is Porbandar–**Silchar**. They meet at **Jhansi**.
-9. **Bharatmala** is a **highway** programme. **Sagarmala** is **port-led**. Do not swap the two. **PMGSY (25 Dec 2000)** = rural all-weather roads; **PMBJP** = highway BOT corridors.
-10. The **Atal Tunnel** runs under **Rohtang** in the **Pir Panjal** (Himachal / BRO). A bare claim that it is the “world’s longest highway tunnel” is not the safe line.
-11. The built **Purvanchal Expressway** alignment is Lucknow–Azamgarh–Mau–Ghazipur–Ballia. It **passes Mau**; Basti is off the main spine.
-12. India has **12 major ports** plus many non-major ports. **IWAI** dates from **1986**. The National Waterways Act **2016** notified **111 National Waterways**.
-13. National Waterway pairs: **NW-1** = Ganga, Haldia–Prayagraj; **NW-2** = Brahmaputra, Dhubri–Sadiya; **NW-3** = Kerala West Coast Canal; **NW-4** = Godavari–Krishna / Kakinada–Puducherry; **NW-5** = Brahmani–Mahanadi–East Coast Canal.
-14. A July 2020 containership link from Kolkata toward Agartala used the **Chattogram** route.
-15. Port–state pairs: **Paradip (Odisha)**, **Tuticorin / VOC (Tamil Nadu)**, **Kakinada (Andhra Pradesh)**, **Alappuzha (Kerala)**. **JNPT** is the container flagship; **Kolkata–Haldia** is riverine.
-16. A **harbour** is sheltered water; a **port** is harbour plus cargo facilities. **Igarka** is in **Russia**, not China.
-17. **Kushinagar** became an international airport on **24 June 2020**. **Cochin** was India’s first solar-powered airport. **Jewar** is Noida International Airport.
-18. FLY91’s inaugural flight (18 March 2024) was from **Manohar International Airport** (Goa Mopa).
-19. The Motihari–**Amlekhganj** (Nepal) petroleum pipeline was inaugurated in **September 2019**.
-20. **PM Gati Shakti** was launched on **13 October 2021** with the “seven engines” model. The **National Logistics Policy** (September 2022) complements it. The **Blue Economy** means ocean-based growth.
-21. Optical-fibre communication uses **total internal reflection (TIR)**, not simple refraction.
-22. Uttar Pradesh has **no major seaport**. Its rail HQ fact is **NER Gorakhpur**; its waterway fact is **NW-1** on the Ganga.
-23. NHAI was set up in **1995**. Expressways are access-controlled highways, distinct from ordinary National Highways.
-24. West-coast major ports: Kandla (Deendayal), Mumbai, JNPT, Mormugao, New Mangalore, Cochin. East-coast majors: Kolkata–Haldia, Paradip, Vizag, Chennai, Ennore (Kamarajar), Tuticorin.
-25. **Incredible India** is the MoT tourism brand; **ITDC** dates from **1966**. Match hill stations carefully: Chakrata–UK, Haflong–Assam, Kalimpong–WB, Kufri–HP.
-26. **City of Lakes = Udaipur** (not Jaisalmer). **Pink City = Jaipur**. **Sabarimala = Kerala**. UNESCO tourist set includes Champaner–Pavagarh, CST Mumbai, Mamallapuram and Konark.
-27. **Srisailam = Nallamala**; Omkareshwar and Pushkar are **not** on Satmala / Mahadeo in the classic trap. **Biligiriranga** holds the standing Ranganatha note in Karnataka.
-28. Railway track gauges: **broad (1676 mm / 1.676 m)**, metre (**1 m**), and narrow (**762 / 610 mm**). Most Indian main-line traffic is now broad gauge.
-29. **Konkan Railway** main line runs **Roha (Maharashtra)–Mangaluru (Karnataka)** through Maharashtra–Goa–Karnataka — it does **not** enter Kerala as the Konkan Railway corporation main line.
-30. **Deendayal (Kandla)** is a tidal / gulf port on the west; **Ennore / Kamarajar** is a major east-coast port near Chennai (first major port registered as a company). **Mundra** is the largest privately owned port.
-31. **HBJ / HVJ** (Hazira–Bijaipur–Jagdishpur) is the classic gas-pipeline spine in coaching notes.
-32. Bharatmala Phase-I progress (MoRTH, 31 Oct 2024): about **18,714 km** constructed; **Rajasthan** led constructed length (~**2,241 km**).
-33. LNG terminals teaching set: Dahej, Hazira, Kochi, Dabhol, Ennore — **not Kandla**.
-34. Metro Railway Kolkata entered the zone list as a separate unit in older zone-count stories; always read whether the stem wants **16** or **18** zones.
-35. Road hierarchy: National Highways (NHAI / MoRTH) → State Highways → District / rural roads (PMGSY). Do not claim NH are most of India’s road **length**.
-36. Communication basics: postal / telecom move information; transport moves goods and people — never treat the two words as synonyms.
-37. Natural harbours need sheltered deep water; artificial harbours need breakwaters and dredging. Diamond Harbour is also a tidal-harbour teaching name.
-38. Sagarmala is port-led coastal economic development; Bharatmala is road-corridor development — year-of-launch stems still test the **name swap** first.
-39. Pilgrimage geography: Sabarimala (Kerala), Srisailam (Nallamala), Omkareshwar (Narmada / Madhya Pradesh framing), Pushkar (Rajasthan) — keep range matches tight.
-40. Among density traps, some UKPCS keys pick **USA** for highest railway density among Canada / USA / Russia / India options — India is the common distractor.
-41. Nhava Sheva (**JNPT**) is western; Visakhapatnam, Chennai and Tuticorin are eastern — coast-side stems settle on one western port.
-42. Inland waterways need draft, terminals and navigable stretches; NW-1 on the Ganga is the UP waterway fact even though UP has no major seaport.
-43. Jewar (Noida International) is UP’s new greenfield international hub; Kushinagar’s 2020 upgrade is the Buddhist-circuit international airport fact.
-44. Amrit Bharat’s **149** figure is UP **stations** for modernisation (Feb 2023), not 149 new railway lines.
-45. Gati Shakti year is **2021**; NLP is **2022** — do not park both in 2022.
-46. First passenger railway fact stays **1853 Mumbai–Thane**; do not swap it with later freight or metro inaugurations.
-47. Tourism brand **Incredible India** is Ministry of Tourism; ITDC (1966) is the public hospitality / tourism corporation — different tags.
-48. Optical fibre = **TIR**; microwave / radio links are not explained by TIR — keep the physics tag with fibre only.
+### Part A: Indian Railways: Network Zones, Dedicated Freight Corridors & Density Patterns
 
+1. India’s first passenger train ran **Mumbai–Thane in 1853**. Indian Railways is organised into about **18 zones** (older books still say 16), including South Coast Railway at Visakhapatnam.
 
----
-49. **National Highway 44 (NH-44)**: India's **longest National Highway (3,745 km)**; runs North–South from **Srinagar (Jammu & Kashmir) to Kanyakumari (Tamil Nadu)**; formed by merging former NH-1A, NH-1, NH-2, NH-3, NH-7, and NH-75.
-50. **North-South & East-West Corridor Intersection**: The North–South Corridor (Srinagar to Kanyakumari) and the East–West Corridor (Silchar, Assam to Porbandar, Gujarat) intersect at **Jhansi in Uttar Pradesh**.
+2. **First Passenger Railway in India**: The first commercial passenger train in India ran on **16 April 1853** between Bori Bunder (Mumbai) and Thane (distance of 34 km, operated by the Great Indian Peninsula Railway with three locomotives: Sahib, Sindh, and Sultan).
+
+3. Railway track gauges: **broad (1676 mm / 1.676 m)**, metre (**1 m**), and narrow (**762 / 610 mm**). Most Indian main-line traffic is now broad gauge.
+
+4. **Railway Zones of India**: Indian Railways is administratively divided into **18 Railway Zones** (plus Metro Railway, Kolkata, which was established as an independent zone in December 2010); the 18th and newest operational zone is the **South Coast Railway (SCoR)**, headquartered at Visakhapatnam (Andhra Pradesh).
+
+### Part B: Road Infrastructure: National Highway Grid (NH-44), Corridors & Bharatmala
+
+5. Zone–HQ pairs: **Northern Railway — New Delhi**; **North Eastern Railway — Gorakhpur**; **South Eastern Railway — Garden Reach, Kolkata** (not Cuttack); **East Central Railway — Hajipur**; **North Central Railway — Prayagraj**; **South Western Railway — Hubballi**; **East Coast Railway — Bhubaneswar**.
+
+6. **Konkan Railway** main line runs **Roha (Maharashtra)–Mangaluru (Karnataka)** through Maharashtra–Goa–Karnataka — it does **not** enter Kerala as the Konkan Railway corporation main line.
+
+7. The **Western Dedicated Freight Corridor** runs **Dadri–JNPT**. The **Eastern Dedicated Freight Corridor** runs **Ludhiana–Dankuni**.
+
+8. **Amrit Bharat** is a **station modernisation** programme, not a new-lines scheme. About **1,275** stations were identified all-India; in **February 2023**, **149 Uttar Pradesh stations** were listed.
+
+9. The new **Pamban** bridge is an **RVNL** project and India’s first **vertical-lift** railway sea bridge. Hubballi holds both the **South Western Railway HQ** and the **August 2020** railway museum.
+
+10. The **United States** operates the largest total rail network length in the world (~250,000 km), followed by China, Russia, and India (~68,000 km route length).
+
+11. Uttar Pradesh has **no major seaport**. Its rail HQ fact is **NER Gorakhpur**; its waterway fact is **NW-1** on the Ganga.
+
+### Part B: Road Infrastructure: National Highway Grid (NH-44), Corridors & Bharatmala
+
+12. National Highways are only about **2%** of road length but carry about **40%** of traffic. Rural roads are most of the length (~**80%**) and are linked to **PMGSY**.
+
+13. Road hierarchy: National Highways (NHAI / MoRTH) → State Highways → District / rural roads (PMGSY). Do not claim NH are most of India’s road **length**.
+
+### Part C: Major Seaports, Shipping Logistics & Sagarmala Coastal Programme
+
+14. NHAI was set up in **1995**. Expressways are access-controlled highways, distinct from ordinary National Highways.
+
+### Part D: Inland Waterways (NW-1 to NW-5), Civil Aviation & Pipeline Infrastructure (HVJ)
+
+15. **National Highway 44 (NH-44)**: India's **longest National Highway (3,745 km)**; runs North–South from **Srinagar (Jammu & Kashmir) to Kanyakumari (Tamil Nadu)**; formed by merging former NH-1A, NH-1, NH-2, NH-3, NH-7, and NH-75.
+
+16. The **Golden Quadrilateral** joins Delhi–Mumbai–Chennai–Kolkata (about **5,846 km**; NHDP **2001**). North–South is Srinagar–Kanyakumari; East–West is Porbandar–**Silchar**. They meet at **Jhansi**.
+
+17. **North-South & East-West Corridor Intersection**: The North–South Corridor (Srinagar to Kanyakumari) and the East–West Corridor (Silchar, Assam to Porbandar, Gujarat) intersect at **Jhansi in Uttar Pradesh**.
+
+18. **National Infrastructure Programs**: **Bharatmala Pariyojana** is an umbrella highway development program; **Sagarmala** is a dedicated port-led logistics and modernization initiative; **PMGSY (launched 25 Dec 2000)** provides all-weather road connectivity to unconnected rural habitations.
+
+19. Bharatmala Phase-I progress (MoRTH, 31 Oct 2024): about **18,714 km** constructed; **Rajasthan** led constructed length (~**2,241 km**).
+
+20. The **Atal Tunnel** runs under **Rohtang** in the **Pir Panjal** (Himachal / BRO). A bare claim that it is the “world’s longest highway tunnel” is not the safe line.
+
+21. The built **Purvanchal Expressway** alignment is Lucknow–Azamgarh–Mau–Ghazipur–Ballia. It **passes Mau**; Basti is off the main spine.
+
+### Part C: Major Seaports, Shipping Logistics & Sagarmala Coastal Programme
+
+22. Transport moves people and goods; communication moves information. About **95%** of India’s trade by **volume** moves by sea.
+
+23. India has **12 major ports** plus many non-major ports. **IWAI** dates from **1986**. The National Waterways Act **2016** notified **111 National Waterways**.
+
+24. A **harbour** is sheltered water; a **port** is harbour plus cargo facilities. **Igarka** is in **Russia**, not China.
+
+25. **Natural harbours** require sheltered deep water basins (e.g. Mumbai, Visakhapatnam, Kochi), whereas **artificial harbours** require engineered breakwaters and dredging (e.g. Chennai). **Diamond Harbour** on the Hooghly River is a major tidal anchorage and outport for Kolkata.
+
+26. West-coast major ports: Kandla (Deendayal), Mumbai, JNPT, Mormugao, New Mangalore, Cochin. East-coast majors: Kolkata–Haldia, Paradip, Vizag, Chennai, Ennore (Kamarajar), Tuticorin.
+
+27. **Jawaharlal Nehru Port (JNPT / Nhava Sheva)** is situated on the west coast in Maharashtra, whereas **Visakhapatnam**, **Chennai**, and **V.O. Chidambaranar (Tuticorin)** are premier major ports on India's east coast.
+
+28. **Deendayal (Kandla)** is a tidal / gulf port on the west; **Ennore / Kamarajar** is a major east-coast port near Chennai (first major port registered as a company). **Mundra** is the largest privately owned port.
+
+29. Port–state pairs: **Paradip (Odisha)**, **Tuticorin / VOC (Tamil Nadu)**, **Kakinada (Andhra Pradesh)**, **Alappuzha (Kerala)**. **JNPT** is the container flagship; **Kolkata–Haldia** is riverine.
+
+30. **Sagarmala** focuses on port-led development and coastal logistics modernisation, whereas **Bharatmala Pariyojana** focuses on developing national road and economic corridor networks.
+
+31. A July 2020 containership link from Kolkata toward Agartala used the **Chattogram** route.
+
+### Part D: Inland Waterways (NW-1 to NW-5), Civil Aviation, Pipelines & PM Gati Shakti
+
+32. National Waterway pairs: **NW-1** = Ganga, Haldia–Prayagraj; **NW-2** = Brahmaputra, Dhubri–Sadiya; **NW-3** = Kerala West Coast Canal; **NW-4** = Godavari–Krishna / Kakinada–Puducherry; **NW-5** = Brahmani–Mahanadi–East Coast Canal.
+
+33. Inland waterways need draft, terminals and navigable stretches; NW-1 on the Ganga is the UP waterway fact even though UP has no major seaport.
+
+34. Jewar (Noida International) is UP’s new greenfield international hub; Kushinagar’s 2020 upgrade is the Buddhist-circuit international airport fact.
+
+35. **Kushinagar** became an international airport on **24 June 2020**. **Cochin** was India’s first solar-powered airport. **Jewar** is Noida International Airport.
+
+36. FLY91’s inaugural flight (18 March 2024) was from **Manohar International Airport** (Goa Mopa).
+
+37. The **Hazira–Vijaipur–Jagdishpur (HVJ / HBJ)** pipeline was India's first cross-country natural gas pipeline, commissioned by GAIL in 1987 to transport gas from Gujarat offshore fields to fertiliser plants across MP and UP.
+
+38. The Motihari–**Amlekhganj** (Nepal) petroleum pipeline was inaugurated in **September 2019**.
+
+39. Major operational liquefied natural gas (LNG) regasification terminals in India are located at **Dahej** and **Hazira** (Gujarat), **Dabhol** (Maharashtra), **Kochi** (Kerala), and **Ennore** (Tamil Nadu).
+
+40. **PM Gati Shakti** was launched on **13 October 2021** with the “seven engines” model. The **National Logistics Policy** (September 2022) complements it. The **Blue Economy** means ocean-based growth.
+
+41. PM Gati Shakti & National Logistics Policy: The **PM Gati Shakti National Master Plan** was officially launched in **October 2021** to institutionalize multi-modal infrastructure planning; the **National Logistics Policy (NLP)** was launched in **September 2022** to lower logistics costs.
+
+42. Optical fibre = **TIR**; microwave / radio links are not explained by TIR — keep the physics tag with fibre only.
+
+43. Optical-fibre communication uses **total internal reflection (TIR)**, not simple refraction.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -243,7 +290,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> (A) is false; (R) is true.
 
-**A/R logic:** Bharatmala = **highways**; Sagarmala = **port-led**. Name-swap is the stem.</div>
+**A/R logic:** Bharatmala Pariyojana is an umbrella highways program focused on economic corridors and expressways, whereas Sagarmala is a dedicated port-led development initiative.</div>
   </div>
 </div>
 
@@ -372,7 +419,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> They meet at **Jhansi**.
 
-**Logic:** Nagpur is a distractor from other corridor / zero-mile stories.</div>
+**Logic:** Jhansi (Uttar Pradesh) is the intersection point of the North-South Corridor (Srinagar–Kanyakumari) and East-West Corridor (Porbandar–Silchar), while Nagpur hosts the Zero Mile Stone.</div>
   </div>
 </div>
 
@@ -433,7 +480,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Paradip–OD; Tuticorin–TN; Kandla–GJ; Ennore–TN east.
 
-**Logic:** Row order is not the answer code. Do not park Kandla on the east coast.</div>
+**Core Memory Fact:** **Kandla (Deendayal Port)** is situated on the Gulf of Kutch in Gujarat on the western coast of India.</div>
   </div>
 </div>
 
@@ -501,7 +548,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Motihari–**Amlekhganj** (Sept 2019).
 
-**Logic:** Kathmandu is the political-capital distractor.</div>
+**Logic:** Tribhuvan International Airport is located at Kathmandu, Nepal.</div>
   </div>
 </div>
 

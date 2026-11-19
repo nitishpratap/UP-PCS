@@ -19,59 +19,212 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. In plantation MCQs the classic plantation crop is **tea**, not wheat, rice, or maize. Plantation means estate, capital, monoculture, hired labour, and export. **Fazenda** = Brazil plantation; it is **not** jhum.
-2. Coffee producer order often taught for **2016** is **Brazil > Vietnam > Colombia > Indonesia**. Brazil is mainly **arabica** on Terra Roxa; Vietnam is bulk **robusta**. **Mocha** = Yemen; **Kona** = Hawaii. Ethiopia is the arabica **origin** story, not that tonnage king.
-3. Major cocoa producers are **Côte d’Ivoire, Ghana, and Cameroon**. **Latvia** is not a cocoa producer. Cocoa originated in the Amazon; chocolate manufacturing centres (Switzerland, Belgium) are not the same as growers.
-4. India’s rubber fact is **Kerala**. Rubber (*Hevea*) originated in the Amazon; **Henry Wickham** moved seed stock to Ceylon / Malaya. Malaysia’s **Kinta Valley** is **tin**, not rubber. Tree tapping starts after about **6–7 years**. Recent world rubber volume often tags **Thailand**.
-5. Shifting-cultivation names: **Jhum** (NE India), **Podu** (Andhra/Odisha), **Ladang** (Malaysia), **Milpa** (Mexico), **Roca** (Brazil), **Chena** (Sri Lanka), **Caingin** (Philippines), **Taungya** (Myanmar). It needs low density, short crop years and long fallow — not estate tea.
-6. The world **citrus** / vine / olive belt is **Mediterranean** on five **west coasts** near **30–45°** (Med basin, California, C Chile, Cape, SW Australia), not equatorial. **Olive** majors = Spain, Italy, Greece.
-7. Philippines cane and coconut history fact: **Spanish and Americans**. Dutch = Indonesia estates; British = Malaya rubber / Ceylon tea. Wrong Indian crop–state dumps include Gujarat–tea, UP–jute and Assam–wheat. Right pairs: **Kerala–rubber**; **Assam–tea** volume.
-8. **Oil palm** majors are **Indonesia and Malaysia**. World **sugarcane** leader is **Brazil**; **sugar beet** belongs to temperate **Europe** (France / Russia / Ukraine belt).
-9. For rice and wheat, **China and India** lead in **volume**, but classic **exporters** are often other countries (Thailand / Vietnam / India / Pakistan / USA for rice; Russia / USA / Canada / France / Australia for wheat). **Golden rice** carries **Vitamin A**.
-10. Rice types: **Indica** (long-grain South / SE Asia), **Japonica** (stickier East Asia), **Javanica** (Indonesia). **IRRI** sits at **Los Baños, Philippines**; classic HYV rice = **IR-8**. Rice climate ≈ **20–27°C** and **100–200 cm** rain or irrigation.
-11. Wheat needs cool growth and bright ripening (~**50–75 cm** rain). **Winter wheat** = autumn sow in mild-winter belts; **spring wheat** = spring sow in harsh-winter Prairie / Siberia; **durum** = pasta wheat of the Mediterranean.
-12. **Intensive subsistence** = monsoon wet rice. **Extensive commercial grain** = Prairie / Pampas / Downs / steppe wheat. **Mixed farming** = crops plus livestock (West Europe / US Midwest). Ranching belts = Pampas, Prairie, Veld, Downs.
-13. **Black tea** is fermented; **green tea** is not; **oolong** is semi-fermented. The pluck fact is **two leaves and a bud**. Tea likes **20–30°C**, **150–300 cm** rain, slope and acid soil. China leads tea volume; Assam leads Indian volume; Kenya is a classic African export name.
-14. **Von Thünen** = market rings around a city (distance rent: dairy/veg → forestry → intensive crops → grain → ranching). **Whittlesey** = about **thirteen** world agricultural region types. Do not merge the two models.
-15. Cotton: long staple = **Egypt / Sudan** (and Sea Island); medium = USA Upland; short staple = India–Pakistan–China belt. Maize volume order often **USA > China > Brazil**; **US Corn Belt** is the classic tag.
-16. Banana: India produces heavily; **Ecuador** is a classic shipper. Silk and wool volume often centre on **China**; Australia is famous for **Merino** wool. **Shahtoosh** = Chiru wool. Pig numbers often tag **China**.
-17. Soy export triangle = **USA–Brazil–Argentina**. India leads world **milk volume**; New Zealand and the Netherlands dominate the dairy-**export** story. World Food Day = **16 October**.
-18. **IRRI** (Philippines) drove HYV rice; **CIMMYT (Mexico)** and **Norman Borlaug** drove HYV wheat — Nobel for **Peace** (**1970**), not “agriculture.” **FAO** HQ = **Rome**. Green Revolution package = HYV + water + fertiliser + pesticide.
-19. Term cards: **apiculture** = bees; **viticulture** = grapes; **sericulture** = silk (**China** leads volume); **floriculture** hub = Netherlands; **olericulture** = vegetables; **pisciculture** = fish rearing; **horticulture** = fruit / veg / flowers.
-20. India often leads milk + banana + castor; China leads tea / tobacco / silk volume stories; Brazil leads cane + coffee #1; Thailand is a rubber story. **Golden Crescent** = Afghanistan–Iran–Pakistan opium.
-21. Jute (“golden fibre”) world is almost entirely **India and Bangladesh** on Ganga–Brahmaputra alluvium — do not treat UP as a jute state.
-22. Plantation vs shifting: plantation = capital estate monoculture for export; shifting = humid-tropics slash-and-burn subsistence. They are not the same system.
-23. Subsistence farming feeds the family with little surplus; **commercial** farming grows for market / export. **Sedentary** stays on fixed fields; nomadic herding and shifting plots **move**.
-24. Mediterranean agriculture grows citrus, vine, olive, winter wheat and vegetables under **winter rain** and dry bright summers — not under equatorial cloud.
-25. Dairy farming classics = NW Europe, Great Lakes, New Zealand, Denmark and the Netherlands. Truck / market gardening sits on **urban fringes** for perishable vegetables, fruit and flowers.
-26. Commercial wheat belts: **Prairies** (Canada–USA), **Pampas** (Argentina), **Downs** (Australia), Ukrainian–Russian **steppe**, and N European plain (France export story).
-27. Millets / coarse grains belong to **drought** belts of Africa and India — low rain, not 200 cm tea slopes.
-28. Coffee climate wants **15–28°C**, **150–250 cm** rain, shade and no frost. Coffee rust (*Hemileia*) is a famous plantation disease linked to Ceylon’s historic tea shift.
-29. Cocoa wants equatorial heat, shade and high rain; pods grow on the trunk (**cauliflory**). Growers ≠ chocolate manufacturers.
-30. Oilseeds map: groundnut tropics; rapeseed / canola cool temperate (Canada–EU–China–India); sunflower temperate (Russia–Ukraine–Argentina). Oil palm ≠ olive; oil palm ≠ rubber.
-31. India coffee belt = Karnataka (Kodagu / Chikmagalur / Hassan) ahead of Kerala and Tamil Nadu — not Assam as coffee king.
-32. Nomadic herding = Sahara–Arabia–Central Asia–tundra subsistence with camel, sheep, yak or reindeer. Livestock **ranching** on Pampas / Downs / Veld is commercial — do not merge the two.
-33. Spice Islands / Maluku story = Indonesia cloves and nutmeg. Vietnam / India / Indonesia share the pepper trade map; cardamom classics = Guatemala and India’s Kerala–Karnataka hills.
-34. Collective / cooperative teaching examples include former USSR kolkhoz, Israel kibbutz and Denmark dairy co-ops — secondary to the main Whittlesey systems.
-35. Producer ≠ exporter remains the chapter rule for rice, wheat, tea, banana and milk: China / India volume leaders often do **not** own the classic export nickname.
-36. Rubber climate wants **25–35°C**, evenly high rain (**>200 cm**), humidity and no frost. Natural rubber ≠ synthetic neoprene chemistry fact.
-37. Tea processing ladder: black = fully fermented; green = not fermented; oolong = semi-fermented; CTC = crush–tear–curl bulk; orthodox = whole-leaf quality.
-38. Whittlesey’s rice-dominant intensive subsistence belts = East / Southeast / South Asia deltas and coasts; intensive without paddy = North China, interior India wheat–millet and Nile-type belts.
-39. Commercial plantation belts in the Whittlesey map include Caribbean estates, NE India–Sri Lanka tea, Malaysia–Indonesia rubber/palm, Brazil coffee and West Africa cocoa.
-40. India cattle inventory is often #1, but beef-export leaders are usually Brazil / Australia / USA — do not equate herd size with beef-ship leadership.
-41. Groundnut and tobacco volume stories often put **China** high; castor oilseed leadership often tags **India** in coaching frames.
-42. Philippines coconut + cane credit is Spanish–American; do not dump Dutch (Indonesia) or British (Malaya) onto that pair.
-43. Von Thünen’s outer ring is livestock ranching; forestry sits near the city because wood is bulky — climate-region names belong to Whittlesey, not Thünen rings.
-44. Hybrid-rice volume association often tags **China**; India’s harvested rice **area** is often the largest even when China leads rice **output**.
-45. World Food Day is **16 October**; FAO HQ is **Rome**; Borlaug’s Nobel is **Peace (1970)** — three separate identity facts that papers still mix.
+### Part A: Global Agricultural Typologies: Shifting, Subsistence, Intensive & Mixed Farming
 
+1. **Agricultural Systems: Subsistence vs. Commercial Farming**:
+    - **Subsistence Agriculture:** Production aimed primarily at family or local consumption with small fragmented landholdings, traditional tools, and minimal surplus for market sale.
+    - **Commercial Agriculture:** Capital-intensive production on large mechanized holdings utilizing modern inputs (HYV seeds, fertilizers, pesticides), specialized monoculture, and direct integration with processing industries and global export markets.
+    - **Sedentary vs. Nomadic:** Sedentary agriculture is practiced on permanently cleared plots; nomadic herding and shifting cultivation involve periodic spatial relocation.
 
----
-46. **Santos — Coffee Port**: **Santos** (São Paulo state, Brazil) is the world's premier coffee exporting port; **São Paulo** is the financial and processing capital of the Brazilian coffee industry.
-47. **Fazendas**: Large commercial coffee plantations in **Brazil** are locally called *Fazendas*; they were historically established on the fertile volcanic red soils (*Terra Roxa*) of the São Paulo plateau.
-48. **Truck Farming**: Intensive commercial vegetable and fruit farming situated near large urban consumption centers, where products are transported overnight to city markets by trucks; prevalent in the Atlantic coastal plain of the USA.
-49. **Kolkhoz & Sovkhoz**: Historical agricultural systems of the Soviet Union; *Kolkhoz* were collective cooperative farms, while *Sovkhoz* were fully state-owned and state-operated industrial farms.
-50. **Von Thünen's Agricultural Location Model**: Proposed by Johann Heinrich von Thünen (1826); predicts concentric rings of land use around an isolated central market based on **land rent and perishable/bulky transport costs** (Ring 1: Market gardening & dairy; Ring 2: Firewood/timber; Ring 3: Crop farming; Ring 4: Extensive grain/field crops; Ring 5: Ranching).
+2. **Shifting Cultivation (Slash-and-Burn / Swidden Agriculture)**:
+    - Primitive subsistence practice where forested land is cleared by slash-and-burn, farmed for 2–3 seasons until soil fertility declines, and then abandoned for a long fallow period.
+    - **Regional Nomenclature Across the World**:
+        * **Jhum:** Northeast India (Assam, Meghalaya, Nagaland, Mizoram)
+        * **Podu / Dabi:** Odisha and Andhra Pradesh
+        * **Ladang:** Malaysia and Indonesia
+        * **Milpa:** Mexico and Central America
+        * **Roca:** Brazil
+        * **Chena:** Sri Lanka
+        * **Caingin:** Philippines
+        * **Taungya:** Myanmar
+        * **Conuco:** Venezuela
+        * **Ray:** Vietnam
+
+3. **Intensive Subsistence Agriculture**:
+    - **Wet Paddy Dominant:** Practiced in densely populated alluvial lowlands of monsoon Asia (Ganges-Brahmaputra plains, Yangtze basin, Irrawaddy, Mekong deltas); characterized by high labor intensity per unit area, high land productivity, low output per agricultural worker, and frequent multi-cropping.
+    - **Non-Paddy Dominant:** Practiced where lower rainfall or rougher relief precludes paddy: North China Plain, interior Deccan Plateau, and Indus basin; crops include wheat, barley, pulses, sorghum, and millets.
+
+4. **Nomadic Pastoralism (Transhumance)**:
+    - Subsistence pastoral economy where herders depend entirely on domesticated herds (camels in Sahara/Arabia, sheep/goats in SW Asia, yaks in Tibet, reindeer in Arctic tundra) and migrate along established seasonal routes (*transhumance*) between highland summer pastures and lowland winter valleys.
+
+5. **Commercial Livestock Ranching**:
+    - Highly organized, capital-intensive commercial rearing of grazing livestock (beef cattle, sheep) on permanent fenced ranches; practiced in semi-arid temperate grasslands:
+        * **Pampas:** Argentina and Uruguay (beef cattle)
+        * **Prairies:** Western United States and Canada
+        * **Downs:** Southeastern Australia (sheep for wool and mutton)
+        * **Veld:** South Africa
+
+6. **Mixed Farming**:
+    - Farming system characterized by the equal coexistence of crop cultivation and animal husbandry on the same agricultural enterprise; crops grown include cereal grains (wheat, barley, oats) alongside fodder crops (alfalfa, clover, turnips) to feed dairy cows, beef cattle, and pigs; widespread across Western Europe, eastern North America, and parts of European Russia.
+
+7. **Commercial Dairy Farming & Truck Farming**:
+    - **Dairy Farming:** Most advanced and capital-intensive livestock enterprise; heavily reliant on proximity to urban consuming markets, cold storage, and specialized transportation; premier belts include Northwestern Europe (Denmark, Netherlands, UK), Great Lakes and Northeast USA, and New Zealand.
+    - **Truck Farming (Market Gardening):** Intensive cultivation of perishable vegetables, salad crops, fruits, and flowers located near urban metropolitan markets; named because produce is transported overnight by trucks to city markets; prominent along the US Atlantic Seaboard and in the Netherlands.
+
+8. **Historical Collectivization & Cooperatives**:
+    - **Soviet Agricultural Systems:** *Kolkhoz* were collective cooperative farms where land and equipment were held in common; *Sovkhoz* were state-owned and state-operated industrial mega-farms where agricultural laborers received fixed state wages.
+    - **Kibbutz & Moshav:** Agrarian communal and cooperative farming settlements developed in Israel.
+
+9. **Specialized Branches of Agricultural Science**:
+    - **Apiculture:** Commercial rearing of honey bees for honey and beeswax production.
+    - **Sericulture:** Commercial rearing of silkworms for natural silk production (China is the world's leading producer).
+    - **Viticulture:** Cultivation of grapevines for table grapes, raisins, and winemaking.
+    - **Pisciculture:** Controlled breeding and rearing of fish in artificial ponds or tanks.
+    - **Olericulture:** Science of vegetable growing, dealing with non-woody herbaceous plants for food.
+    - **Floriculture:** Cultivation of flowering and ornamental plants for commercial floristry.
+    - **Arboriculture:** Cultivation, management, and study of individual trees, shrubs, and perennial woody plants.
+
+10. **Whittlesey's Classification of Agricultural Regions**:
+    - Proposed by American geographer Derwent Whittlesey in 1936; classified world agricultural systems into **13 distinct regions** using five operational criteria: crop-livestock associations, methods used to produce crops, intensity of labor and capital, disposal of agricultural products, and farm structures.
+
+### Part B: Commercial Plantation Belts & Mediterranean Horticulture (Citrus, Viticulture)
+
+11. **Commercial Plantation Agriculture**:
+    - Large-scale commercial agricultural estate system introduced by European colonial powers in tropical and subtropical regions; characterized by large landholdings (*fazendas*, estates), foreign capital, specialized single-crop monoculture, heavy hired labor, scientific management, and processing units located adjacent to the plantations.
+
+12. **World Coffee Cultivation**:
+    - **Agro-Climatic Requirements:** Requires 15°–28°C temperatures, 150–250 cm rainfall, well-drained fertile volcanic soils on hillside slopes, protection from direct midday sun (shade trees), and absolute freedom from frost.
+    - **Varieties:** *Coffea arabica* (superior aroma and flavor, accounts for ~60% of world production, grown at higher altitudes); *Coffea robusta* (hardier, disease-resistant, higher caffeine, grown at lower elevations).
+    - **Leading Producers:** **Brazil** is the world's undisputed leading producer; large estates are called ***Fazendas*** established on rich basaltic ***Terra Roxa*** soils; **Santos** is the world's premier coffee port, and **São Paulo** is the financial and processing coffee capital. Vietnam ranks #2 (leading robusta producer), followed by Colombia and Indonesia.
+    - **Historic Highlights:** Mocha variety originates in Yemen; Kona coffee is grown in Hawaii; the historic 1870s coffee leaf rust epidemic (*Hemileia vastatrix*) in Ceylon (Sri Lanka) forced British planters to convert coffee estates into tea plantations.
+
+13. **World Tea Cultivation**:
+    - **Agro-Climatic Requirements:** Requires 20°–30°C temperature, 150–300 cm abundant annual rainfall, absence of frost, and deep, well-drained acidic highland soils on mountain slopes to avoid water stagnation; harvested by hand-plucking "two leaves and a bud".
+    - **Processing Categories:**
+        * **Black Tea:** Leaves undergo full fermentation / oxidation before drying; accounts for bulk of international trade.
+        * **Green Tea:** Unfermented; leaves are steamed or pan-fired immediately after plucking to prevent enzyme oxidation (China, Japan).
+        * **Oolong Tea:** Semi-fermented tea; traditional specialty of Taiwan and southeastern China (Fujian).
+    - **Leading Producers & Exporters:** **China** is the world's largest producer of tea; **India** is the second-largest producer (Assam valley is the largest contiguous tea-growing region, followed by West Bengal/Darjeeling and Nilgiris); **Kenya** is the world's leading tea exporter.
+
+14. **World Cocoa (Cacao) Cultivation**:
+    - **Agro-Climatic Requirements:** Strictly tropical tree (*Theobroma cacao*) native to the Amazon rainforest; thrives within 10°–20° N/S of the Equator in hot, humid climates with heavy rainfall (>150–200 cm) and shade; flowers and seed pods develop directly from the trunk and older branches (**cauliflory**).
+    - **Geographic Production Concentration:** West Africa dominates global cocoa bean supply; **Côte d'Ivoire (Ivory Coast)** is the world's #1 producer, followed by **Ghana**; together they account for ~60% of world cocoa harvest.
+
+15. **World Natural Rubber Cultivation**:
+    - **Origin & Domestication:** Para rubber tree (*Hevea brasiliensis*) originated in the Amazon Basin; British botanist Sir Henry Wickham collected seeds from the Brazilian jungle in 1876, which were germinated at Kew Gardens (London) and shipped to Ceylon and British Malaya.
+    - **Agro-Climatic Requirements:** Hot equatorial climate (25°–35°C), evenly distributed heavy rainfall (>200 cm), high relative humidity, and deep alluvial or loamy soils; latex tapping commences after 6–7 years.
+    - **Top Producers:** **Thailand** is the world's leading producer and exporter of natural rubber, followed by **Indonesia**, Vietnam, and India; in India, **Kerala** accounts for >85% of total domestic production.
+
+16. **World Sugarcane & Sugar Beet**:
+    - **Sugarcane (Tropical/Subtropical):** Requires 21°–27°C and 75–100 cm rainfall; **Brazil** is the world's undisputed leading sugarcane producer, followed by **India** and China; Cuba was historically designated the "Sugar Bowl of the World".
+    - **Sugar Beet (Temperate):** Grown in temperate mid-latitudes as a biennial root crop; **France, Germany, Russia, and Ukraine** are leading global producers; accounts for ~20% of world sugar supply.
+
+17. **World Palm Oil & Coconut**:
+    - **Oil Palm (*Elaeis guineensis*):** Native to West Africa; commercially developed into vast plantation monocultures in Southeast Asia; **Indonesia** and **Malaysia** collectively produce over 85% of the world's commercial palm oil.
+    - **Coconut:** Coastal tropical littoral tree; leading producers include Indonesia, the Philippines, and India.
+
+18. **Mediterranean Horticulture (Viticulture & Citrus Belts)**:
+    - **Agro-Climatic Signature:** Winter rainfall regime (Cs climate) with long, hot, dry, cloudless summers; located on the western margins of continents between 30° and 45° latitude.
+    - **Viticulture & Wine Production:** The Mediterranean Basin is the world's premier viticultural belt; **Italy, France, and Spain** produce over half of all global wine; other notable Mediterranean viticultural regions include California (Napa and Sonoma Valleys), Central Chile, the Cape region of South Africa, and South Australia.
+    - **Olive Cultivation:** The olive tree (*Olea europaea*) is the quintessential Mediterranean tree; **Spain** is the world's leading producer and exporter of olive oil, followed by Italy and Greece.
+    - **Citrus Fruits:** Oranges, lemons, tangerines, and grapefruits thrive in the Mediterranean climate, supplemented by irrigation in California, Florida, and Brazil.
+
+19. **Banana Cultivation & International Trade**:
+    - **India** is the world's largest producer of bananas; however, **Ecuador** is the world's leading exporter of fresh bananas (commanding ~30% of global export trade), followed by the Philippines, Costa Rica, and Colombia.
+
+20. **World Cotton Classification & Production**:
+    - **Long-Staple Cotton (>28 mm):** Superior fine cotton; includes Egyptian cotton (Giza varieties), Sudanese cotton, and American Pima / Sea Island cotton.
+    - **Medium-Staple Cotton (25–28 mm):** Accounts for bulk of global textile manufacturing; represented by American Upland cotton.
+    - **Short-Staple Cotton (<25 mm):** Coarse traditional cotton (*desi* varieties) grown in India and Pakistan.
+    - **Leading Producers:** **China, India, and the United States** lead global cotton output.
+
+### Part C: World Temperate Grasslands (Prairies, Pampas, Steppes, Veld, Downs) & Grain Belts
+
+21. **Temperate Grasslands as World Breadbaskets**:
+    - The mid-latitude temperate grasslands feature deep, humus-rich, crumbly **Chernozem (Black Earth)** and Prairie soils; these regions operate as the world's extensive, highly mechanized commercial grain-farming belts.
+
+22. **World Wheat Cultivation & Botanical Classes**:
+    - **Agro-Climatic Requirements:** Cool growing season (15°–20°C), bright dry sunshine during grain ripening, moderate rainfall (50–75 cm), and well-drained loamy soils.
+    - **Winter Wheat vs. Spring Wheat:**
+        * **Winter Wheat:** Sown in autumn, germinates, remains dormant under winter snow cover, resumes growth in spring, and is harvested in early summer; grown in milder winter climates (US Central Plains / Kansas, Western Europe, Ukraine).
+        * **Spring Wheat:** Sown in spring after the ground thaws and harvested in late summer; grown in harsh, freezing winter climates (Canadian Prairies, US Northern Plains / North Dakota, Russian Siberia).
+    - **Durum Wheat:** Hard, high-protein amber wheat adapted to dry Mediterranean climates, used primarily for manufacturing semolina, pasta, and macaroni.
+    - **Global Leaders:** **China** and **India** lead world wheat production tonnage; **Russia, Canada, the United States, and Australia** are the premier global wheat exporters.
+
+23. **The North American Prairies**:
+    - Extensive interior temperate grassland plains of the USA and Canada; **Winnipeg (Manitoba, Canada)** is known as the "Granary of the World" and functions as one of the world's largest wheat export grain exchanges; the US Prairie states (North Dakota, South Dakota, Kansas) form the American wheat heartland.
+
+24. **The Eurasian Steppes**:
+    - Vast belt of fertile chernozem soils stretching from **Ukraine** across southern Russia into northern Kazakhstan; historically celebrated as the **"Breadbasket of Europe"** due to vast mechanized wheat, barley, and sunflower output.
+
+25. **The Argentine Pampas**:
+    - Flat, fertile alluvial temperate grassland plains surrounding the Río de la Plata in central **Argentina**; divided into the humid eastern Pampa and dry western Pampa; supports a massive dual commercial economy of grain farming (wheat, maize, soybeans) and extensive cattle ranching (*estancias*).
+
+26. **The Australian Downs**:
+    - Rolling temperate grasslands situated within the Murray-Darling drainage basin of southeastern **Australia**; renowned as Australia's primary commercial wheat-growing belt and premier pastoral zone for **Merino sheep** (leading producer of fine apparel wool).
+
+27. **The South African Veld (Highveld)**:
+    - High-altitude temperate grassland plateau of southern Africa (interior South Africa and Lesotho); the "Maize Triangle" on the Highveld represents the agricultural heartland of South Africa, alongside extensive sheep and cattle grazing.
+
+28. **The Hungarian Puszta**:
+    - Fertile temperate steppe plains within the Pannonian Basin of **Hungary**, drained by the Danube and Tisza rivers; noted for intensive mechanized cultivation of wheat, maize, sugar beet, and livestock breeding.
+
+29. **World Maize (Corn) & The US Corn Belt**:
+    - **Origin & Growth:** Maize originated in Mesoamerica (Mexico); thrives in warm, humid summers with abundant sunshine and rainfall (>60–100 cm).
+    - **The US Corn Belt:** Centered across Iowa, Illinois, Indiana, Ohio, and Nebraska; the United States is the world's leading producer and exporter of corn; unlike Asian subsistence corn, American corn is overwhelmingly used as livestock feed for beef cattle and hogs, and for industrial bioethanol production.
+
+30. **World Rice Production & Major Ecosystems**:
+    - **Agro-Climatic Requirements:** Requires 20°–27°C temperature, 100–200 cm rainfall or assured irrigation, and clayey alluvial soils that retain standing water during early vegetative stages.
+    - **Ecological Subspecies:**
+        * ***Indica:*** Long, slender, non-sticky grains; adapted to tropical monsoon Asia (India, Bangladesh, SE Asia).
+        * ***Japonica:*** Short, round, sticky grains; adapted to subtropical and temperate regions (Japan, Korea, Northern China, California).
+        * ***Javanica:*** Broad, coarse grains; traditional landraces of Indonesia.
+    - **Leading Producers & Exporters:** **China** is the #1 producer worldwide, followed by **India**; **India** is the undisputed world leader in rice exports (accounting for ~40% of global rice trade), followed by Thailand, Vietnam, and Pakistan.
+
+### Part D: World Agricultural Location Models (Von Thünen) & Global Crop Trade Flows
+
+31. **Von Thünen's Agricultural Location Model (1826)**:
+    - Formulated by German economist **Johann Heinrich von Thünen** in his classic treatise *Der isolierte Staat* (*The Isolated State*).
+    - **Core Concept:** Agricultural land use around an isolated central market is determined by **Locational Rent (Economic Rent)**: $Locational\ Rent = Yield \times (Price - Production\ Cost) - Yield \times Transport\ Cost \times Distance$.
+    - **Concentric Land-Use Rings around the Central City**:
+        * **Ring 1: Intensive Market Gardening & Dairying** (Perishable milk and vegetables requiring rapid delivery, commanding highest locational rent near city).
+        * **Ring 2: Firewood & Timber Production** (Heavy, bulky forest products required for heating and building; high freight costs require proximity to market).
+        * **Ring 3: Intensive Crop Farming (No Fallow)** (Six-field crop rotation of grains, root crops, and fodder without fallow).
+        * **Ring 4: Less Intensive Crop Farming** (Seven-field system with pasture and fallow).
+        * **Ring 5: Three-Field Agricultural System** (One-third grain, one-third pasture, one-third fallow).
+        * **Ring 6: Extensive Livestock Grazing / Ranching** (Animals can be walked to the central market, minimizing transportation costs).
+
+32. **Global Soybean Triangle**:
+    - The **United States, Brazil, and Argentina** collectively account for over 80% of global soybean production and export trade; soybean is an oilseed legume prized for edible vegetable oil and high-protein defatted meal for livestock feed.
+
+33. **Groundnut, Castor & Jute Geography**:
+    - **Groundnut (Peanut):** China and India are the world's leading producers.
+    - **Castor Seed & Oil:** **India** is the undisputed global monopoly, producing over 80% of the world's castor seed crop and dominating global castor oil exports.
+    - **Jute ('Golden Fibre'):** Commercial production is restricted almost entirely to the Ganges-Brahmaputra alluvial delta across **India (West Bengal)** and **Bangladesh**.
+
+34. **World Livestock & Dairy Trade Patterns**:
+    - **Milk Production vs. Export:** **India** is the world's largest milk producer (producing ~24% of global milk), followed by the USA; however, **New Zealand** and the **European Union (Netherlands, Germany, Denmark)** dominate global commercial dairy export trade.
+    - **Cattle & Beef Trade:** India possesses the largest cattle/bovine inventory in the world; however, the commercial beef export market is dominated by **Brazil, Australia, the USA, and India** (carabeef / water buffalo meat).
+    - **Swine (Pigs) & Sheep:** **China** holds nearly 50% of the world's domestic pig inventory; **Australia** and **New Zealand** dominate global fine wool (Merino) and sheep meat exports.
+
+35. **International Agricultural Research Centers**:
+    - **FAO (Food and Agriculture Organization):** Specialized agency of the United Nations headquartered in **Rome, Italy**; established on 16 October 1945; **16 October** is observed annually as **World Food Day**.
+    - **IRRI (International Rice Research Institute):** Autonomous research institute located at **Los Baños, Philippines**; developed the legendary semi-dwarf, high-yielding rice variety **IR-8** ('Miracle Rice') in 1966.
+    - **CIMMYT (International Maize and Wheat Improvement Center):** World-renowned non-profit research institute based in **Texcoco, Mexico**; developed semi-dwarf disease-resistant wheat varieties that catalyzed the Green Revolution.
+
+36. **Dr. Norman Borlaug & The Green Revolution**:
+    - American agronomist Dr. Norman Borlaug is recognized globally as the **'Father of the Green Revolution'**; bred semi-dwarf, high-yielding, photoperiod-insensitive, rust-resistant wheat varieties at CIMMYT in Mexico; awarded the **Nobel Peace Prize in 1970** for his humanitarian contributions to averting catastrophic global famine.
+
+37. **Golden Rice (Biofortified Rice)**:
+    - Genetically modified variety of Asian rice (*Oryza sativa*) engineered to biosynthesize **beta-carotene** (provitamin A) in the edible starchy endosperm; developed by Ingo Potrykus and Peter Beyer to alleviate dietary Vitamin A deficiency and childhood blindness in developing nations.
+
+38. **Producer vs. Exporter Dynamics (Examination Distinctions)**:
+    - In major agricultural commodities, high domestic consumption frequently causes the leading global producer not to be the leading exporter:
+        * **Rice:** China leads production; **India** leads global exports.
+        * **Wheat:** China leads production; **Russia** leads global exports.
+        * **Milk:** India leads production; **New Zealand** leads global exports.
+        * **Bananas:** India leads production; **Ecuador** leads global exports.
+        * **Castor Oil:** India leads both production and exports.
+
+39. **World Spice Centers & Historic Trade**:
+    - **Maluku Islands (The Spice Islands, Indonesia):** Historic botanical source of native cloves (*Syzygium aromaticum*) and nutmeg/mace (*Myristica fragrans*).
+    - **Black Pepper (*Piper nigrum*):** Leading global producers and exporters include **Vietnam, Indonesia, and India** (Malabar coast).
+    - **Cardamom (*Elettaria cardamomum*):** Premier world producers are **Guatemala** and **India** (Cardamom Hills of Kerala and Tamil Nadu).
+
+40. **Truck Farming vs. Market Gardening Typology**:
+    - **Market Gardening:** Characterized by intensive cultivation of a diverse range of fresh fruits, salad vegetables, and flowers on small holdings located immediately adjacent to urban consumer centers.
+    - **Truck Farming:** Characterized by large-scale, mechanized monoculture of one or two specialized vegetable crops situated at greater geographical distances from urban markets where favorable climate and low land costs prevail, relying on overnight refrigerated road transport (*trucks*) to reach metropolitan markets.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -200,7 +353,7 @@ hide:
     <span class="pyq-num">Q2</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Arrange the following coffee-producing countries in descending order of production for the 2016 teaching frame:<br><br>Brazil, Vietnam, Colombia, Indonesia</div>
+  <div class="pyq-stem">Arrange the following coffee-producing countries in descending order of production for the 2016 curriculum:<br><br>Brazil, Vietnam, Colombia, Indonesia</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Vietnam > Brazil > Colombia > Indonesia</div><div class="pyq-opt"><span class="opt-letter">B</span> Brazil > Vietnam > Colombia > Indonesia</div><div class="pyq-opt"><span class="opt-letter">C</span> Brazil > Colombia > Vietnam > Indonesia</div><div class="pyq-opt"><span class="opt-letter">D</span> Colombia > Brazil > Vietnam > Indonesia</div>
   </div>
@@ -286,7 +439,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Mediterranean winter-rain west coasts are the citrus / vine / olive belt.
 
-**Logic:** Equatorial is too wet/cloudy; Himalayan distractors are not the world citrus answer.</div>
+**Logic:** Mediterranean climates, characterised by warm dry summers and mild wet winters, provide optimal conditions for commercial citrus and viticulture orchards.</div>
   </div>
 </div>
 
@@ -312,7 +465,7 @@ hide:
     <span class="pyq-num">Q8</span>
     <span class="pyq-badge">UPPCS Prelims 2020</span>
   </div>
-  <div class="pyq-stem">With reference to rice, which of the following statements is/are correct?<br><br>1. IRRI is located at Los Baños in the Philippines.<br>2. Golden rice is genetically enriched with Vitamin A.<br>3. China is the classic rice-export king in coaching frames.</div>
+  <div class="pyq-stem">With reference to rice, which of the following statements is/are correct?<br><br>1. IRRI is located at Los Baños in the Philippines.<br>2. Golden rice is genetically enriched with Vitamin A.<br>3. China is the world's largest rice exporter by volume.</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Only 3</div><div class="pyq-opt"><span class="opt-letter">C</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">D</span> 1, 2 and 3</div>
   </div>
@@ -482,7 +635,7 @@ hide:
     <span class="pyq-num">Q18</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
   </div>
-  <div class="pyq-stem">The soy export triangle in the usual coaching map is:</div>
+  <div class="pyq-stem">Which group of countries constitutes the leading global soybean exporters?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> India–China–Japan</div><div class="pyq-opt"><span class="opt-letter">B</span> USA–Brazil–Argentina</div><div class="pyq-opt"><span class="opt-letter">C</span> Russia–Ukraine–Kazakhstan</div><div class="pyq-opt"><span class="opt-letter">D</span> Nigeria–Ghana–Cameroon</div>
   </div>

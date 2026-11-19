@@ -35,7 +35,7 @@ hide:
    - Cause: Extinction of the traditional rent-free hereditary land tenures (*paikan*) of the peasant-militia (*Paikas*), currency disruptions (introduction of rupee replacing cowrie), and salt monopoly.
    - Captured Puri and Khurda; suppressed by the British; considered by many historians as the precursor to 1857.
 4. **Early North-Eastern Tribal Uprisings:**
-   - **Ahom Revolt (~1828, Assam):** Led by **Gomdhar Konwar** against the British failure to evacuate Assam after the First Burmese War (1826); *Examiner Trap: 1828 is correct; 1815 is a standard paper trap.*
+   - **Ahom Revolt (~1828, Assam):** Led by **Gomdhar Konwar** against the British failure to evacuate Assam after the First Burmese War (1826).
    - **Khasi Revolt (1829–1833, Meghalaya):** Led by **Tirut Singh (U Tirot Sing)**, Syiem (chief) of Nongkhlaw; fought against British construction of a military road linking Brahmaputra and Surma valleys through the Khasi hills.
 5. **Chotanagpur Tribal Resistance:**
    - **Kol Rebellion (1831–1832):** Inhabitants of Chotanagpur (Ranchi, Singhbhum, Hazaribagh, Palamau); led by **Buddhu Bhagat**, Jhindrai Manki, and Madara Mahato; triggered by the transfer of tribal lands to outsider Sikh and Muslim revenue farmers (*thikadars*); suppressed with heavy artillery.
@@ -80,7 +80,7 @@ hide:
     - Led by **Mahatma Gandhi** and **Sardar Vallabhbhai Patel** (supported by Indulal Yagnik and Mohanlal Pandya); peasants refused to pay revenue; government secretly ordered recovery only from those who could pay.
 14. **UP Kisan Sabha (February 1918, Lucknow):**
     - Founded in **February 1918** by **Indra Narayan Dwivedi**, **Gauri Shankar Mishra**, and **Madan Mohan Malaviya**.
-    - *Examiner Trap: Neither Baba Ramchandra nor Swami Sahajanand nor Jawaharlal Nehru founded the UP Kisan Sabha in 1918!*
+    - *(Key Historical Clarification: Neither Baba Ramchandra nor Swami Sahajanand founded the UP Kisan Sabha in 1918; Baba Ramchandra organized the Oudh Kisan Sabha later in October 1920 at Pratapgarh).*
 15. **Oudh Kisan Sabha (October 1920, Pratapgarh):**
     - Mobilized by **Baba Ramchandra** (a Maharashtrian Brahman ascetic who recited Tulsidas's *Ramcharitmanas* to organize peasants) alongside **Jawaharlal Nehru**, Gauri Shankar Mishra, and Mata Badal Pande.
     - Formed on **17 October 1920 at Pratapgarh (UP)**; led mass peasant protests against arbitrary evictions (*bedakhli*), high rents, and Nazrana; led to the enactment of the **Oudh Rent (Amendment) Act, 1921**.

@@ -15,7 +15,7 @@ hide:
 | **2025–2026** | **Nano Urea & Nano DAP Expansion** | IFFCO commercialization of **Nano Urea** ($4\%\text{ N}$ w/v liquid nanoparticles, $20–50\text{ nm}$) and **Nano DAP**: Provides $>80\%$ nutrient uptake efficiency via foliar stomatal absorption, eliminating massive nitrogen leaching into groundwater and cutting conventional bagged urea consumption. |
 | **2024** | **UPPCS Prelims 2024** | Question on **Photography Salt vs Artificial Rain**: Highlighted the recurring pair: **Silver Bromide ($AgBr$)** is the light-sensitive photographic emulsion salt, whereas **Silver Iodide ($AgI$)** is the cloud-seeding agent for artificial rain. |
 | **2023** | **UPPCS / UKPCS Trends** | Persistent testing of **DDT (Dichlorodiphenyltrichloroethane)**: Identified strictly as a **non-biodegradable organochlorine pollutant** that undergoes severe trophic biomagnification in food chains (thinning avian eggshells). |
-| **2022** | **UPPCS Prelims 2022** | Re-tested **Crookes Glass**: Keyed as the specialty glass containing Cerium oxide ($CeO_2$) that sharply cuts off and **absorbs ultraviolet (UV) radiation** in sunglasses. Pyrex/Borosilicate was an incorrect distractor. |
+| **2022** | **UPPCS Prelims 2022** | Re-tested **Crookes Glass**: Keyed as the specialty glass containing Cerium oxide ($CeO_2$) that sharply cuts off and **absorbs ultraviolet (UV) radiation** in sunglasses. Crookes glass contains Cerium oxide ($CeO_2$) and absorbs UV rays. |
 | **2021** | **UPPCS Prelims 2021** | Agricultural Herbicide: Keyed **Sodium Chlorate ($NaClO_3$)** and **2,4-D** as non-selective and selective weedicides/herbicides, respectively. |
 
 ## 🎯 Consolidated Must-Score Facts

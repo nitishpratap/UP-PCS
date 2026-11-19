@@ -23,73 +23,105 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Non-Constitutional bodies are divided into two distinct legal classes: (1) **Statutory Bodies** (established by an Act of Parliament or State Legislature, e.g., NHRC, CVC, CIC, Lokpal, NGT); (2) **Non-Statutory / Extra-Constitutional Bodies** (established by an Executive Resolution of the Government, e.g., NITI Aayog).
+
 2. **NITI Aayog (National Institution for Transforming India):** Established on **1 January 2015** replacing the Planning Commission; non-constitutional, non-statutory body; operates as the apex public policy think tank; promotes **Cooperative and Competitive Federalism**.
+
 3. **NITI Aayog Composition:** Chairperson is the **Prime Minister**; Vice-Chairperson appointed by PM (rank of Cabinet Minister); CEO appointed by PM for fixed tenure (rank of Secretary to GoI); Governing Council comprises **Chief Ministers of all States and UTs with legislatures**, and Lt. Governors of other UTs.
+
 4. **National Development Council (NDC):** Established in **August 1952** by an executive resolution; non-constitutional, non-statutory body; chaired by PM; included all Union Cabinet ministers, CMs of all States, and Planning Commission members; served as the apex approval body for Five-Year Plans.
+
 5. **National Human Rights Commission (NHRC):** Established on **12 October 1993** under the **Protection of Human Rights Act (PHRA), 1993**; statutory body; conforms to the Paris Principles.
+
 6. **NHRC Composition (Post-2019 Amendment):** Consists of a Chairperson (who has been a **Chief Justice of India or a Judge of the Supreme Court**) and 5 members (1 sitting/retired SC judge, 1 sitting/retired HC Chief Justice, and 3 persons having knowledge of human rights, of whom at least 1 must be a woman).
+
 7. Ex-officio members of NHRC: Chairpersons of National Commission for Minorities, NCSC, NCST, NCBC, National Commission for Women, NCPCR, and Chief Commissioner for Persons with Disabilities.
+
 8. **Tenure of NHRC:** Chairperson and members hold office for **3 years or until the age of 70 years**, whichever is earlier (reduced from 5 years by 2019 Amendment); eligible for **reappointment**.
+
 9. **NHRC Selection Committee (6 Members):** (1) **Prime Minister** (Chairperson); (2) **Speaker of Lok Sabha**; (3) **Deputy Chairman of Rajya Sabha**; (4) **Leader of Opposition in Lok Sabha**; (5) **Leader of Opposition in Rajya Sabha**; (6) **Union Home Minister**. (Sitting SC judge or HC CJ can be appointed only after consultation with CJI).
+
 10. **Limitations of NHRC:** Recommendations are **purely advisory** and not binding on the government; cannot investigate any complaint made **after the expiry of ONE YEAR** from the date on which human rights violation occurred (Art. 36 limitation); has limited powers regarding human rights violations by Armed Forces (can only seek a report from the Central Government).
+
 11. **State Human Rights Commission (SHRC):** Created under PHRA 1993; Chairperson (retired Chief Justice or Judge of High Court) and 2 members appointed by **Governor** on recommendation of a Committee (CM, Speaker, State Home Minister, LoP in Assembly); can be removed **ONLY BY THE PRESIDENT** (Governor CANNOT remove SHRC members).
+
 12. **Central Vigilance Commission (CVC):** Established in **1964** on the recommendation of the **K. Santhanam Committee on Prevention of Corruption**; accorded statutory status by the **CVC Act, 2003**; apex vigilance institution free from executive control.
+
 13. **CVC Composition:** Consists of a **Central Vigilance Commissioner** (Chairperson) and not more than **two Vigilance Commissioners**; appointed by the **President** on recommendation of a 3-member committee: (1) **Prime Minister** (Chairperson); (2) **Union Minister of Home Affairs**; (3) **Leader of Opposition in Lok Sabha**.
+
 14. **Tenure of CVC:** Unique tenure of **4 YEARS or until the age of 65 years**, whichever is earlier; **INELIGIBLE for further employment** under Government of India or State government after retirement.
+
 15. **Central Information Commission (CIC):** Constituted in **2005** under the **Right to Information (RTI) Act, 2005**; statutory body; consists of Chief Information Commissioner and not more than 10 Information Commissioners.
-16. **Appointment of CIC:** Appointed by the **President** on recommendation of a 3-member committee: (1) **Prime Minister** (Chairperson); (2) **Leader of Opposition in Lok Sabha**; (3) A **Union Cabinet Minister** nominated by the PM.
-17. **Tenure of CIC (Post-2019 Amendment):** Term of office and allowances are **prescribed by the Central Government** (currently 3 years, or up to 65 years of age); **NOT eligible for reappointment**.
-18. **Lokpal and Lokayuktas Act, 2013:** Received Presidential assent on 1 January 2014; provides for establishment of **Lokpal at the Centre** and **Lokayuktas in States** to inquire into allegations of corruption against public functionaries.
-19. **Lokpal Composition:** Consists of a Chairperson (former CJI or former SC Judge or eminent person) and **not more than 8 members**; **50% shall be Judicial Members**; not less than **50% of members shall be from SCs, STs, OBCs, Minorities, and Women**.
-20. **Tenure of Lokpal:** Chairperson and members hold office for **5 years or until the age of 70 years**, whichever is earlier; appointed by President on recommendation of a 5-member Selection Committee.
-21. **Lokpal Selection Committee (5 Members):** (1) **Prime Minister** (Chairperson); (2) **Speaker of Lok Sabha**; (3) **Leader of Opposition in Lok Sabha**; (4) **Chief Justice of India** (or SC judge nominated by CJI); (5) An **Eminent Jurist** nominated by the President on recommendations of the first four members.
-22. **Jurisdiction of Lokpal:** Covers the **Prime Minister**, Union Ministers, Members of Parliament, and Groups A, B, C, D officials of the Central Government; covers entities receiving foreign donations under FCRA in excess of ₹10 lakh/year.
-23. **Lokpal Jurisdiction over Prime Minister (Safeguards):** Lokpal CANNOT inquire into allegations against PM relating to **international relations, external and internal security, public order, atomic energy, and space**; inquiry against PM must be held **in-camera** and approved by a **two-thirds majority of the full bench of Lokpal**.
-24. **Lokayukta Institution in States:** **Maharashtra** was the first State to establish Lokayukta in **1971**; followed by Rajasthan, Bihar, and UP (**UP Lokayukta and Up-Lokayuktas Act, 1975**); Lokayukta is appointed by the Governor in consultation with the Chief Justice of High Court and Leader of Opposition in Assembly.
-25. **Central Bureau of Investigation (CBI):** Set up in **1963** by a resolution of the Ministry of Home Affairs on recommendation of the **Santhanam Committee**; derives police powers from the **Delhi Special Police Establishment (DSPE) Act, 1946**; works under the Ministry of Personnel, Public Grievances and Pensions.
-26. **Appointment of CBI Director:** Appointed on recommendation of a 3-member committee under CVC Act / Lokpal Act: (1) **Prime Minister** (Chairperson); (2) **Leader of Opposition in Lok Sabha**; (3) **Chief Justice of India** (or SC judge nominated by CJI); statutory minimum tenure of **2 years** (can be extended up to 5 years, one year at a time via 2021 ordinance).
-27. **National Green Tribunal (NGT):** Established on **18 October 2010** under the **National Green Tribunal Act, 2010**; specialized environmental judicial body; India is the **3rd country in the world** (after Australia and New Zealand) to establish a dedicated green tribunal.
-28. **NGT Composition & Principles:** Chairperson (retired SC judge or HC CJ) appointed by Central Government in consultation with CJI; full-time judicial and expert members (min 10, max 20 each); tenure **5 years**, not eligible for reappointment; not bound by Code of Civil Procedure (CPC) or Indian Evidence Act; guided by **Principles of Natural Justice**, **Sustainable Development**, **Precautionary Principle**, and **Polluter Pays Principle**; mandated to dispose of cases within **6 months**.
-29. **National Commission for Women (NCW):** Statutory body set up in **January 1992** under the **National Commission for Women Act, 1990**; reviews constitutional and legal safeguards for women; consists of a Chairperson and 5 members; first Chairperson was **Jayanti Patnaik**.
-30. **National Commission for Minorities (NCM):** Set up as an executive body in 1978; given statutory status by the **National Commission for Minorities Act, 1992**; 6 notified religious minorities in India: **Muslims, Christians, Sikhs, Buddhists, Parsis (Zoroastrians)**, and **Jains** (notified in 2014).
-31. **National Disaster Management Authority (NDMA):** Created under the **Disaster Management Act, 2005**; apex body for disaster management; chaired ex-officio by the **Prime Minister**; State Disaster Management Authority (SDMA) chaired by **Chief Minister**.
-32. **Unique Identification Authority of India (UIDAI):** Created in 2009 under Planning Commission; given statutory status by the **Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016**; functions under Ministry of Electronics and IT (MeitY).
-33. **Law Commission of India:** Non-statutory, executive advisory body constituted by the Ministry of Law and Justice every 3 years; first Law Commission in independent India established in **1955** under Attorney-General **M.C. Setalvad**; advises government on legal reforms and codification.
-34. **Staff Selection Commission (SSC):** Non-statutory body created in 1975 (originally Subordinate Services Commission); attached office of Department of Personnel and Training (DoPT); conducts Group B and C recruitments.
-35. **Competition Commission of India (CCI):** Quasi-judicial statutory body established in **2003** under the **Competition Act, 2002**; replaced the MRTP Commission (Monopolies and Restrictive Trade Practices Commission, 1969); eliminates anti-competitive agreements and abuses of dominant position.
-36. **Classification Summary Grid:**
+
+16. **Tenure of CIC (Post-2019 Amendment):** Term of office and allowances are **prescribed by the Central Government** (currently 3 years, or up to 65 years of age); **NOT eligible for reappointment**.
+
+17. **Lokpal and Lokayuktas Act, 2013:** Received Presidential assent on 1 January 2014; provides for establishment of **Lokpal at the Centre** and **Lokayuktas in States** to inquire into allegations of corruption against public functionaries.
+
+18. **Lokpal Composition:** Consists of a Chairperson (former CJI or former SC Judge or eminent person) and **not more than 8 members**; **50% shall be Judicial Members**; not less than **50% of members shall be from SCs, STs, OBCs, Minorities, and Women**.
+
+19. **Lokpal Selection Committee (5 Members):** (1) **Prime Minister** (Chairperson); (2) **Speaker of Lok Sabha**; (3) **Leader of Opposition in Lok Sabha**; (4) **Chief Justice of India** (or SC judge nominated by CJI); (5) An **Eminent Jurist** nominated by the President on recommendations of the first four members.
+
+20. **Jurisdiction of Lokpal:** Covers the **Prime Minister**, Union Ministers, Members of Parliament, and Groups A, B, C, D officials of the Central Government; covers entities receiving foreign donations under FCRA in excess of ₹10 lakh/year.
+
+21. **Lokpal Jurisdiction over Prime Minister (Safeguards):** Lokpal CANNOT inquire into allegations against PM relating to **international relations, external and internal security, public order, atomic energy, and space**; inquiry against PM must be held **in-camera** and approved by a **two-thirds majority of the full bench of Lokpal**.
+
+22. **Lokayukta Institution in States:** **Maharashtra** was the first State to establish Lokayukta in **1971**; followed by Rajasthan, Bihar, and UP (**UP Lokayukta and Up-Lokayuktas Act, 1975**); Lokayukta is appointed by the Governor in consultation with the Chief Justice of High Court and Leader of Opposition in Assembly.
+
+23. **Central Bureau of Investigation (CBI):** Set up in **1963** by a resolution of the Ministry of Home Affairs on recommendation of the **Santhanam Committee**; derives police powers from the **Delhi Special Police Establishment (DSPE) Act, 1946**; works under the Ministry of Personnel, Public Grievances and Pensions.
+
+24. **Appointment of CBI Director:** Appointed on recommendation of a 3-member committee under CVC Act / Lokpal Act: (1) **Prime Minister** (Chairperson); (2) **Leader of Opposition in Lok Sabha**; (3) **Chief Justice of India** (or SC judge nominated by CJI); statutory minimum tenure of **2 years** (can be extended up to 5 years, one year at a time via 2021 ordinance).
+
+25. **National Green Tribunal (NGT):** Established on **18 October 2010** under the **National Green Tribunal Act, 2010**; specialized environmental judicial body; India is the **3rd country in the world** (after Australia and New Zealand) to establish a dedicated green tribunal.
+
+26. **NGT Composition & Principles:** Chairperson (retired SC judge or HC CJ) appointed by Central Government in consultation with CJI; full-time judicial and expert members (min 10, max 20 each); tenure **5 years**, not eligible for reappointment; not bound by Code of Civil Procedure (CPC) or Indian Evidence Act; guided by **Principles of Natural Justice**, **Sustainable Development**, **Precautionary Principle**, and **Polluter Pays Principle**; mandated to dispose of cases within **6 months**.
+
+27. **National Commission for Women (NCW):** Statutory body set up in **January 1992** under the **National Commission for Women Act, 1990**; reviews constitutional and legal safeguards for women; consists of a Chairperson and 5 members; first Chairperson was **Jayanti Patnaik**.
+
+28. **National Commission for Minorities (NCM):** Set up as an executive body in 1978; given statutory status by the **National Commission for Minorities Act, 1992**; 6 notified religious minorities in India: **Muslims, Christians, Sikhs, Buddhists, Parsis (Zoroastrians)**, and **Jains** (notified in 2014).
+
+29. **National Disaster Management Authority (NDMA):** Created under the **Disaster Management Act, 2005**; apex body for disaster management; chaired ex-officio by the **Prime Minister**; State Disaster Management Authority (SDMA) chaired by **Chief Minister**.
+
+30. **Unique Identification Authority of India (UIDAI):** Created in 2009 under Planning Commission; given statutory status by the **Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016**; functions under Ministry of Electronics and IT (MeitY).
+
+31. **Law Commission of India:** Non-statutory, executive advisory body constituted by the Ministry of Law and Justice every 3 years; first Law Commission in independent India established in **1955** under Attorney-General **M.C. Setalvad**; advises government on legal reforms and codification.
+
+32. **Staff Selection Commission (SSC):** Non-statutory body created in 1975 (originally Subordinate Services Commission); attached office of Department of Personnel and Training (DoPT); conducts Group B and C recruitments.
+
+33. **Competition Commission of India (CCI):** Quasi-judicial statutory body established in **2003** under the **Competition Act, 2002**; replaced the MRTP Commission (Monopolies and Restrictive Trade Practices Commission, 1969); eliminates anti-competitive agreements and abuses of dominant position.
+
+34. **Classification Summary Grid:**
     - **Constitutional:** ECI, UPSC, SPSC, FC, CAG, AG, Advocate-General, NCSC, NCST, NCBC, GST Council, Special Officer Linguistic Minorities.
     - **Statutory:** NHRC, SHRC, CVC, CIC, SIC, Lokpal, Lokayukta, NGT, NCW, NCM, NCPCR, NDMA, UIDAI, CCI.
     - **Executive / Non-Statutory:** NITI Aayog, Law Commission, NDC.
-37. **Governing Council of NITI Aayog:** The institutional engine of cooperative federalism; includes all 28 State CMs, 3 UT CMs (Delhi, Puducherry, J&K), and Lt. Governors of other UTs; replaced the old NDC format.
-38. **First Lokpal in History:** Concept of Ombudsman originated in **Sweden in 1809**; in India, the term 'Lokpal' was coined by **Dr. L.M. Singhvi in 1963** during a parliamentary debate.
-39. **First Anti-Corruption Bill in India:** First Administrative Reforms Commission (ARC, 1966) headed by Morarji Desai recommended a two-tier ombudsman (Lokpal and Lokayukta); first Lokpal Bill introduced in Lok Sabha in **1968** by the Indira Gandhi government (lapsed on dissolution).
-40. **First State to Pass Lokayukta Act:** **Odisha** passed the Lokayukta Act first in **1970**, but **Maharashtra was the first to implement/establish** the office in **1971**.
-41. **CVC Unique Advisory Standing:** CVC is not an investigating agency; it conducts inquiries through the **Chief Vigilance Officers (CVOs)** in ministries or refers criminal corruption cases to the **CBI**.
-42. **Superintendence of CBI on Corruption Cases:** Under the CVC Act 2003, the **CVC exercises superintendence over the CBI** in so far as it relates to investigation of offences under the **Prevention of Corruption Act, 1988**.
-43. **NHRC Courts of Record Powers:** When inquiring into human rights violations, NHRC has all the powers of a **Civil Court** trying a suit under the Code of Civil Procedure (CPC), 1908.
-44. **NHRC Investigation Staff Independence:** NHRC has its own investigating staff headed by a Director General of Police; can also utilize services of central or state government officers with their consent.
-45. **SHRC Removal Presidential Prerogative:** Even though appointed by the Governor, a member of an SHRC can be removed **ONLY by the President of India** on grounds of misbehaviour or incapacity after an inquiry by the Supreme Court (identical to SPSC members under Art. 317).
-46. **RTI Section 4 Suo-Motu Disclosure:** Mandates every public authority to proactively publish details of its organization, functions, duties, decision-making norms, and public documents within 120 days of enactment.
-47. **RTI Section 8 Exemptions:** 10 categories of information exempt from disclosure: sovereignty/security of India, contempt of court, commercial confidence/trade secrets, fiduciary relationships, cabinet papers, and personal information with no public interest.
-48. **NGT Principal Bench and Zonal Benches:** Principal Bench at **New Delhi**; 4 regional zonal benches at **Bhopal, Pune, Kolkata, and Chennai**.
-49. **National Commission for Protection of Child Rights (NCPCR):** Statutory body established in **March 2007** under the **Commissions for Protection of Child Rights (CPCR) Act, 2005**; monitors implementation of the **POCSO Act, 2012** and **RTE Act, 2009**.
-50. **Central Pollution Control Board (CPCB):** Statutory organization constituted in **September 1974** under the **Water (Prevention and Control of Pollution) Act, 1974**; later entrusted with functions under the Air (Prevention and Control of Pollution) Act, 1981.
-51. **NITI Aayog Structure & Governing Council:** Replaced Planning Commission on **1 January 2015**; acts as think-tank embodying 'Cooperative Federalism'; Prime Minister is **Chairperson**; Governing Council comprises **Chief Ministers of all States and Lt. Governors of UTs**; Vice-Chairperson appointed by PM (rank of Cabinet Minister); Chief Executive Officer (CEO) appointed by PM for fixed tenure (rank of Secretary to GoI); Full-time members, Part-time members (max 2 from universities), and Ex-officio members (max 4 Union Ministers).
-52. **National Development Council (NDC):** Established on **6 August 1952** by executive resolution to coordinate policies and approve Five-Year Plans; comprised PM, Union Cabinet Ministers, Chief Ministers of all States, and Planning Commission members; rendered defunct following establishment of NITI Aayog Governing Council.
-53. **National Human Rights Commission - NHRC (Protection of Human Rights Act, 1993):** Statutory body constituted on **12 October 1993**; amended in 2006 and 2019; Composition: Chairperson (person who has been **Chief Justice of India OR a Judge of the Supreme Court**); 5 full-time members (1 SC judge, 1 HC Chief Justice, 3 persons with HR expertise of which at least 1 must be a woman) + 7 ex-officio chairpersons of national commissions (NCSC, NCST, NCBC, NCW, NCPCR, NCM, Chief Commissioner for PwDs).
-54. **NHRC Appointment & Tenure (2019 Amendment):** Appointed by President on recommendation of a **6-member Committee**: (1) Prime Minister (Chairperson), (2) Speaker of Lok Sabha, (3) Deputy Chairman of Rajya Sabha, (4) Leaders of Opposition in Lok Sabha, (5) Leader of Opposition in Rajya Sabha, and (6) Union Home Minister; Tenure reduced in 2019 from 5 years to **3 years or until age of 70 years**, whichever is earlier; eligible for reappointment.
-55. **Powers and Limitations of NHRC:** Vested with all powers of a **Civil Court**; can intervene in judicial proceedings relating to HR violations; inspects jails; **Recommendations are purely recommendatory** (not binding on government); has no power to punish violators or award monetary relief directly; Armed Forces violations can only be inquired via report sought from Central Govt; complaints older than **1 year** cannot be investigated (statute of limitations).
-56. **Central Information Commission - CIC (Right to Information Act, 2005):** Statutory body constituted on **12 October 2005**; consists of **Chief Information Commissioner and not more than 10 Information Commissioners**; Appointed by President on recommendation of 3-member committee: (1) PM (Chairperson), (2) Leader of Opposition in Lok Sabha, and (3) a Union Cabinet Minister nominated by PM.
-57. **RTI Amendment Act, 2019 (CIC Tenure & Salaries):** Removed original fixed 5-year tenure/salary parity with CEC; amended provisions so that tenure, salaries, allowances, and terms of service of Chief Information Commissioner and ICs are **prescribed by the Central Government by rules**; currently fixed at **3 years** or 65 years of age.
-58. **Central Vigilance Commission - CVC (CVC Act, 2003):** Apex vigilance institution set up in **February 1964** on recommendations of **K. Santhanam Committee on Prevention of Corruption**; given statutory status by the Central Vigilance Commission Act, 2003; consists of a **Central Vigilance Commissioner (Chairperson) and not more than 2 Vigilance Commissioners**.
-59. **CVC Appointment and Unique 4-Year Tenure:** Appointed by President on recommendation of a 3-member committee: (1) PM (Chairperson), (2) Union Home Minister, and (3) Leader of Opposition in Lok Sabha; Tenure is uniquely **4 years or until age of 65 years**, whichever is earlier (only major body with 4-year tenure); ineligible for further employment under Central or State Government.
-60. **Lokpal and Lokayuktas Act, 2013 (Key Statutory Markers):** Passed following Anna Hazare’s Jan Lokpal movement; came into force on **16 January 2014**; Lokpal is an anti-corruption ombudsman for Union consisting of a **Chairperson (former CJI or SC Judge or eminent person) and up to 8 Members** (50% judicial members; 50% from SC/ST/OBC/Minorities/Women); **Pinaki Chandra Ghose** appointed first Lokpal of India in March 2019.
-61. **Lokpal Selection Committee (5 Members):** (1) Prime Minister (Chairperson), (2) Speaker of Lok Sabha, (3) Leader of Opposition in Lok Sabha, (4) Chief Justice of India (or SC Judge nominated by CJI), and (5) an eminent jurist nominated by President based on recommendations of first 4 members.
-62. **Jurisdiction of Lokpal:** Covers **Prime Minister** (with exceptions: allegations relating to international relations, external/internal security, public order, atomic energy, space, or unless full bench approves inquiry and 2/3rd members assent), Union Ministers, MPs (except votes cast or speeches made in Parliament under Art. 105), and Group A, B, C, and D public servants.
-63. **Lokayukta Institution in States (Historical Evolution):** Recommended by First Administrative Reforms Commission (ARC) in 1966; **Odisha passed the first Lokayukta Act in 1970**, but **Maharashtra was the first state to actually establish and operationalize the office of Lokayukta in 1971**; Rajasthan established in 1973; Uttar Pradesh established Lokayukta under UP Lokayukta and Up-Lokayuktas Act, **1975** (first UP Lokayukta was Justice **Vishwambhar Dayal**).
-64. **Central Bureau of Investigation - CBI (Genesis & Nature):** Set up in **1963** by a resolution of the Ministry of Home Affairs on Santhanam Committee recommendations; derives its statutory police investigating powers from the **Delhi Special Police Establishment (DSPE) Act, 1946**; not a statutory body per se (functions under Ministry of Personnel, Public Grievances and Pensions); Director appointed on recommendation of 3-member committee: (1) PM, (2) CJI or nominee, and (3) Leader of Opposition in LS; statutory minimum tenure of 2 years (can be extended up to 5 years via annual extensions under DSPE Amendment Act 2021).
-65. **National Disaster Management Authority - NDMA (Disaster Management Act, 2005):** Apex statutory body for disaster management; constituted on 27 September 2006; **headed ex-officio by the Prime Minister of India**; consists of Vice-Chairperson and up to 8 members; State Disaster Management Authorities (SDMAs) are headed ex-officio by the respective **Chief Ministers**; District DMAs headed by District Magistrate.
+
+35. **Governing Council of NITI Aayog:** The institutional engine of cooperative federalism; includes all 28 State CMs, 3 UT CMs (Delhi, Puducherry, J&K), and Lt. Governors of other UTs; replaced the old NDC format.
+
+36. **First Lokpal in History:** Concept of Ombudsman originated in **Sweden in 1809**; in India, the term 'Lokpal' was coined by **Dr. L.M. Singhvi in 1963** during a parliamentary debate.
+
+37. **First Anti-Corruption Bill in India:** First Administrative Reforms Commission (ARC, 1966) headed by Morarji Desai recommended a two-tier ombudsman (Lokpal and Lokayukta); first Lokpal Bill introduced in Lok Sabha in **1968** by the Indira Gandhi government (lapsed on dissolution).
+
+38. **First State to Pass Lokayukta Act:** **Odisha** passed the Lokayukta Act first in **1970**, but **Maharashtra was the first to implement/establish** the office in **1971**.
+
+39. **CVC Unique Advisory Standing:** CVC is not an investigating agency; it conducts inquiries through the **Chief Vigilance Officers (CVOs)** in ministries or refers criminal corruption cases to the **CBI**.
+
+40. **Superintendence of CBI on Corruption Cases:** Under the CVC Act 2003, the **CVC exercises superintendence over the CBI** in so far as it relates to investigation of offences under the **Prevention of Corruption Act, 1988**.
+
+41. **NHRC Courts of Record Powers:** When inquiring into human rights violations, NHRC has all the powers of a **Civil Court** trying a suit under the Code of Civil Procedure (CPC), 1908.
+
+42. **NHRC Investigation Staff Independence:** NHRC has its own investigating staff headed by a Director General of Police; can also utilize services of central or state government officers with their consent.
+
+43. **SHRC Removal Presidential Prerogative:** Even though appointed by the Governor, a member of an SHRC can be removed **ONLY by the President of India** on grounds of misbehaviour or incapacity after an inquiry by the Supreme Court (identical to SPSC members under Art. 317).
+
+44. **RTI Section 4 Suo-Motu Disclosure:** Mandates every public authority to proactively publish details of its organization, functions, duties, decision-making norms, and public documents within 120 days of enactment.
+
+45. **RTI Section 8 Exemptions:** 10 categories of information exempt from disclosure: sovereignty/security of India, contempt of court, commercial confidence/trade secrets, fiduciary relationships, cabinet papers, and personal information with no public interest.
+
+46. **NGT Principal Bench and Zonal Benches:** Principal Bench at **New Delhi**; 4 regional zonal benches at **Bhopal, Pune, Kolkata, and Chennai**.
+
+47. **National Commission for Protection of Child Rights (NCPCR):** Statutory body established in **March 2007** under the **Commissions for Protection of Child Rights (CPCR) Act, 2005**; monitors implementation of the **POCSO Act, 2012** and **RTE Act, 2009**.
+
+48. **Central Pollution Control Board (CPCB):** Statutory organization constituted in **September 1974** under the **Water (Prevention and Control of Pollution) Act, 1974**; later entrusted with functions under the Air (Prevention and Control of Pollution) Act, 1981.
+
+49. **RTI Amendment Act, 2019 (CIC Tenure & Salaries):** Removed original fixed 5-year tenure/salary parity with CEC; amended provisions so that tenure, salaries, allowances, and terms of service of Chief Information Commissioner and ICs are **prescribed by the Central Government by rules**; currently fixed at **3 years** or 65 years of age.
 
 ## ⏱️ Timeline / Chronology
 
@@ -234,9 +266,13 @@ hide:
     <span class="pyq-num">Q5</span>
     <span class="pyq-badge">UPPCS Prelims 2022</span>
   </div>
-  <div class="pyq-stem">Which of the following pairs is/are NOT correctly matched?<br>1. National Voters' Day (India) — 25 January<br>2. Constitution Day (India) — 27 January<br>3. Human Rights Day (World) — 29 January</div>
+  <div class="pyq-stem">In which year was the Central Vigilance Commission (CVC) conferred statutory status by an Act of Parliament?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">B</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">C</span> Only 3</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> 1964</div><div class="pyq-opt"><span class="opt-letter">B</span> 1998</div><div class="pyq-opt"><span class="opt-letter">C</span> 2003</div><div class="pyq-opt"><span class="opt-letter">D</span> 2005</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The Central Vigilance Commission was originally created by an executive resolution in 1964 on the recommendation of the K. Santhanam Committee on Prevention of Corruption, and was accorded statutory status by the Central Vigilance Commission Act, 2003.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
@@ -249,9 +285,13 @@ hide:
     <span class="pyq-num">Q6</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2021</span>
   </div>
-  <div class="pyq-stem">With reference to the Union Finance Commission, which of the following statement(s) is/are correct?<br>1. Finance Commission has a Chairman and six members.<br>2. It submits its report to the NITI Aayog.</div>
+  <div class="pyq-stem">Under the Protection of Human Rights Act, 1993, who is the Chairperson of the high-powered Committee that recommends the appointment of the Chairperson and Members of the National Human Rights Commission (NHRC)?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Both 1 and 2</div><div class="pyq-opt"><span class="opt-letter">C</span> Only 1</div><div class="pyq-opt"><span class="opt-letter">D</span> Neither 1 nor 2</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> The Chief Justice of India</div><div class="pyq-opt"><span class="opt-letter">B</span> The President of India</div><div class="pyq-opt"><span class="opt-letter">C</span> The Prime Minister of India</div><div class="pyq-opt"><span class="opt-letter">D</span> The Union Home Minister</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Under Section 4 of the PHRA 1993, the NHRC selection committee is chaired by the Prime Minister and includes the Speaker of Lok Sabha, Deputy Chairman of Rajya Sabha, Leaders of the Opposition in both Houses, and the Union Home Minister.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (D)</span>

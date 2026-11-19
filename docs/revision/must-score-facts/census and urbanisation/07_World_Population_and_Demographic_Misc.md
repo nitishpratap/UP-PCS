@@ -14,55 +14,97 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Global human population officially surpassed **8 Billion** on **15 November 2022** (designated by the UN as the "Day of 8 Billion").
+
 2. **India** officially surpassed China to become the **most populous country in the world** in **April 2023** according to UN DESA estimates.
-3. The top 5 most populous countries in the world are: (1) **India**, (2) **China**, (3) **USA**, (4) **Indonesia**, and (5) **Pakistan**.
-4. **Asia** is the most populous continent, containing approximately **60% of the total world population**.
-5. **Africa** is the second most populous continent (**~18%**) and possesses the highest population growth rate and highest fertility rate (TFR ~4.2).
-6. **World Population Day** is observed globally every year on **11 July**.
-7. World Population Day was instituted by the Governing Council of UNDP in **1989** to commemorate the "Day of Five Billion" (**11 July 1987**).
-8. **Monaco** is the most densely populated sovereign nation in the world (approx. **26,000 persons / sq km**).
-9. **Bangladesh** is the most densely populated major country (population $> 10	ext{ Million}$) in the world (approx. **1,160 persons / sq km**).
-10. **Mongolia** is the least densely populated sovereign country in the world (approx. **2.1 persons / sq km**).
-11. World population reached its first **1 Billion** milestone in the year **1804**.
-12. It took **123 years** for the world population to double from 1 Billion to **2 Billion (1927)**.
-13. It took only **11 years** for the world population to grow from 7 Billion (2011) to **8 Billion (2022)**.
-14. According to UN *World Population Prospects 2024*, the global human population is projected to peak in the **2080s at approximately 10.3 Billion** and then stabilize/decline.
-15. The famous phrase **"Development is the best contraceptive"** was coined by Indian Health Minister **Dr. Karan Singh** at the **1974 Bucharest World Population Conference**.
-16. The **International Conference on Population and Development (ICPD)** held in **Cairo in September 1994** marked a historic paradigm shift to human rights, reproductive health, and women's empowerment.
-17. The **State of World Population** report is published annually by the **United Nations Population Fund (UNFPA)**.
-18. The **World Population Prospects (WPP)** is published biennially by the **UN Population Division (UN DESA)**.
-19. The **International Institute for Population Sciences (IIPS)** is located in **Deonar, Mumbai** (established 1956).
-20. IIPS Mumbai functions as the national nodal agency for executing the **National Family Health Surveys (NFHS)**.
-21. **International Women's Day** is celebrated annually on **8 March**.
-22. **World Health Day** is observed globally on **7 April** (commemorating the founding of the World Health Organization in 1948).
-23. **World Habitat Day** is celebrated every year on the **First Monday of October** (designated by the UN General Assembly).
-24. **World Cities Day** is celebrated annually on **31 October**.
-25. **International Youth Day** is observed on **12 August** (National Youth Day in India is on **12 January**, Swami Vivekananda's birthday).
-26. **International Day of Older Persons** is celebrated globally on **1 October**.
-27. **Universal Health Coverage (UHC) Day** is commemorated annually on **12 December**.
-28. **National Consumer Rights Day** is celebrated in India on **24 December**, while **World Consumer Rights Day** is on **15 March**.
-29. The **Global Gender Gap Report** is published annually by the **World Economic Forum (WEF)**.
-30. The **Human Development Report (HDR)** containing the Human Development Index (HDI) is published annually by the **UNDP**.
-31. The world's lowest national Total Fertility Rate (TFR) is recorded in **South Korea** (TFR approx. **0.72** in 2023).
-32. The world's highest national Total Fertility Rate (TFR) is recorded in **Niger** (TFR approx. **6.7** children per woman).
-33. **Japan** has the highest proportion of elderly citizens (aged 65+) in the world (> 29% of its population).
-34. The **Tokyo Metropolitan Area (Japan)** is the world's most populous urban agglomeration with approximately **37 Million inhabitants**.
-35. The **Delhi National Capital Region (India)** is the second most populous metropolitan area in the world (~33 Million), followed by Shanghai (~29 Million).
-36. **Zero Population Growth (ZPG)** is achieved when the Crude Birth Rate equals the Crude Death Rate in the absence of net migration.
-37. The **Demographic Winter** refers to the long-term socio-economic crisis resulting from sustained below-replacement fertility, leading to a shrinking, aging workforce.
-38. **Sex Ratio at Birth (SRB)** biologically averages approximately **105 male births per 100 female births** globally (or ~952 females per 1000 males).
-39. The **United Nations Population Fund (UNFPA)** was established in **1969** and is headquartered in **New York, USA**.
-40. The term **"Ecumene"** refers to the permanently inhabited and settled portion of the Earth's surface.
-41. The term **"Non-Ecumene"** refers to uninhabited or very sparsely settled areas of the Earth (polar ice caps, hyper-arid deserts, extreme high altitudes).
-42. More than **90% of the world's population** lives in the **Northern Hemisphere**.
-43. Approximately **80% of the world's population** lives at elevations **below 500 meters above sea level**.
-44. Approximately **60% of the world's population** lives within **400 kilometers of a sea coast**.
-45. The **Equator-to-Pole population gradient** shows that the temperate mid-latitude zone (20°N to 40°N) contains the highest concentration of human population on Earth.
-46. The **World Health Organization (WHO)** was established on **7 April 1948** and is headquartered in **Geneva, Switzerland**.
-47. The **United Nations Human Settlements Programme (UN-Habitat)** is headquartered in **Nairobi, Kenya**.
-48. The **United Nations Children's Fund (UNICEF)** is headquartered in **New York, USA** (founded 1946).
-49. The **United Nations Development Programme (UNDP)** was formed in **1965** and is headquartered in **New York, USA**.
-50. **Sustainable Development Goal 3 (SDG 3)** is dedicated to ensuring **"Good Health and Well-Being for All at All Ages"** by 2030.
+
+3. **Asia** is the most populous continent, containing approximately **60% of the total world population**.
+
+4. **Africa** is the second most populous continent (**~18%**) and possesses the highest population growth rate and highest fertility rate (TFR ~4.2).
+
+5. **World Population Day** is observed globally every year on **11 July**.
+
+6. World Population Day was instituted by the Governing Council of UNDP in **1989** to commemorate the "Day of Five Billion" (**11 July 1987**).
+
+7. **Monaco** is the most densely populated sovereign nation in the world (approx. **26,000 persons / sq km**).
+
+8. World population reached its first **1 Billion** milestone in the year **1804**.
+
+9. It took **123 years** for the world population to double from 1 Billion to **2 Billion (1927)**.
+
+10. According to UN *World Population Prospects 2024*, the global human population is projected to peak in the **2080s at approximately 10.3 Billion** and then stabilize/decline.
+
+11. The famous phrase **"Development is the best contraceptive"** was coined by Indian Health Minister **Dr. Karan Singh** at the **1974 Bucharest World Population Conference**.
+
+12. The **International Conference on Population and Development (ICPD)** held in **Cairo in September 1994** marked a historic paradigm shift to human rights, reproductive health, and women's empowerment.
+
+13. The **State of World Population** report is published annually by the **United Nations Population Fund (UNFPA)**.
+
+14. The **World Population Prospects (WPP)** is published biennially by the **UN Population Division (UN DESA)**.
+
+15. The **International Institute for Population Sciences (IIPS)** is located in **Deonar, Mumbai** (established 1956).
+
+16. IIPS Mumbai functions as the national nodal agency for executing the **National Family Health Surveys (NFHS)**.
+
+17. **International Women's Day** is celebrated annually on **8 March**.
+
+18. **World Health Day** is observed globally on **7 April** (commemorating the founding of the World Health Organization in 1948).
+
+19. **World Habitat Day** is celebrated every year on the **First Monday of October** (designated by the UN General Assembly).
+
+20. **World Cities Day** is celebrated annually on **31 October**.
+
+21. **International Youth Day** is observed on **12 August** (National Youth Day in India is on **12 January**, Swami Vivekananda's birthday).
+
+22. **International Day of Older Persons** is celebrated globally on **1 October**.
+
+23. **Universal Health Coverage (UHC) Day** is commemorated annually on **12 December**.
+
+24. **National Consumer Rights Day** is celebrated in India on **24 December**, while **World Consumer Rights Day** is on **15 March**.
+
+25. The **Global Gender Gap Report** is published annually by the **World Economic Forum (WEF)**.
+
+26. The **Human Development Report (HDR)** containing the Human Development Index (HDI) is published annually by the **UNDP**.
+
+27. The world's lowest national Total Fertility Rate (TFR) is recorded in **South Korea** (TFR approx. **0.72** in 2023).
+
+28. The world's highest national Total Fertility Rate (TFR) is recorded in **Niger** (TFR approx. **6.7** children per woman).
+
+29. **Japan** has the highest proportion of elderly citizens (aged 65+) in the world (> 29% of its population).
+
+30. The **Tokyo Metropolitan Area (Japan)** is the world's most populous urban agglomeration with approximately **37 Million inhabitants**.
+
+31. The **Delhi National Capital Region (India)** is the second most populous metropolitan area in the world (~33 Million), followed by Shanghai (~29 Million).
+
+32. **Zero Population Growth (ZPG)** is achieved when the Crude Birth Rate equals the Crude Death Rate in the absence of net migration.
+
+33. The **Demographic Winter** refers to the long-term socio-economic crisis resulting from sustained below-replacement fertility, leading to a shrinking, aging workforce.
+
+34. **Sex Ratio at Birth (SRB)** biologically averages approximately **105 male births per 100 female births** globally (or ~952 females per 1000 males).
+
+35. The **United Nations Population Fund (UNFPA)** was established in **1969** and is headquartered in **New York, USA**.
+
+36. The term **"Ecumene"** refers to the permanently inhabited and settled portion of the Earth's surface.
+
+37. The term **"Non-Ecumene"** refers to uninhabited or very sparsely settled areas of the Earth (polar ice caps, hyper-arid deserts, extreme high altitudes).
+
+38. More than **90% of the world's population** lives in the **Northern Hemisphere**.
+
+39. Approximately **80% of the world's population** lives at elevations **below 500 meters above sea level**.
+
+40. Approximately **60% of the world's population** lives within **400 kilometers of a sea coast**.
+
+41. The **Equator-to-Pole population gradient** shows that the temperate mid-latitude zone (20°N to 40°N) contains the highest concentration of human population on Earth.
+
+42. The **World Health Organization (WHO)** was established on **7 April 1948** and is headquartered in **Geneva, Switzerland**.
+
+43. The **United Nations Human Settlements Programme (UN-Habitat)** is headquartered in **Nairobi, Kenya**.
+
+44. The **United Nations Children's Fund (UNICEF)** is headquartered in **New York, USA** (founded 1946).
+
+45. The **United Nations Development Programme (UNDP)** was formed in **1965** and is headquartered in **New York, USA**.
+
+46. **Sustainable Development Goal 3 (SDG 3)** is dedicated to ensuring **"Good Health and Well-Being for All at All Ages"** by 2030.
+
 
 ## ⏱️ Timeline / Chronology
 

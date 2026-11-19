@@ -29,103 +29,147 @@ hide:
 
 1. **Poverty** is defined as the inability of an individual or household to secure a socially acceptable minimum standard of living, measured through consumption expenditure lines or multidimensional deprivations.
 
+
 2. Official poverty estimation in India has historically relied on **household consumer expenditure surveys (CES)** conducted by the NSSO/NSO, rather than reported per capita income.
+
 
 3. The **Alagh Committee (Task Force, 1979)** established India's first official nutritional poverty line based strictly on minimum daily calorie requirements.
 
+
 4. The calorie benchmarks established by the Alagh Task Force were **2,400 kcal per person per day in rural areas** and **2,100 kcal per person per day in urban areas**.
+
 
 5. Subsequent official committees on poverty estimation include the **Lakdawala Committee (1993)**, **Tendulkar Committee (2009)**, and **Rangarajan Committee (2014)**.
 
+
 6. The **Head Count Ratio (HCR)** measures the proportion or percentage of the total population living below the designated poverty line.
+
 
 7. **Dadabhai Naoroji** computed the first historical poverty line in India by calculating the **jail cost of living** for prisoners and adjusting for children and women.
 
+
 8. Core social indicators of poverty include **illiteracy, infant malnutrition, lack of access to safe drinking water, poor sanitation, and absence of gainful employment**.
+
 
 9. **Size of house (floor area)** is not a recognized social indicator of poverty; poverty assessments evaluate structural housing quality and roofing/flooring materials rather than square footage.
 
+
 10. The **Multidimensional Poverty Index (MPI)** was launched in the **2010 Human Development Report** by UNDP and OPHI, superseding the **Human Poverty Index (HPI)** introduced in 1997.
+
 
 11. The global MPI evaluates deprivations across three equally weighted dimensions: **Health**, **Education**, and **Standard of Living**, assessed through ten indicators.
 
+
 12. The MPI is a **non-monetary** deprivation metric; it does not measure monetary poverty such as the World Bank's international extreme poverty line (USD 2.15/day).
+
 
 13. **NITI Aayog** publishes the **National Multidimensional Poverty Index (National MPI)** using National Family Health Survey (NFHS) data, adding antenatal care and bank accounts as Indian indicators.
 
+
 14. **MGNREGA (2005)** provides a statutory legal guarantee of **100 days of wage employment per financial year to every rural household** whose adult members volunteer for unskilled manual work.
+
 
 15. **Unemployment** occurs when individuals who are able and willing to work at the prevailing wage rate are unable to find gainful employment.
 
+
 16. **Disguised unemployment** refers to a situation where more workers are engaged in an activity than necessary, such that the marginal productivity of surplus labor is zero or near zero (prevalent in Indian agriculture).
 
-17. **Seasonal unemployment** occurs when workers remain unemployed during specific periods of the year when agricultural or tourism activity ceases.
 
-18. **Structural unemployment** arises from a fundamental mismatch between the skills possessed by available workers and the skills demanded by emerging economic sectors.
+17. **Structural unemployment** arises from a fundamental mismatch between the skills possessed by available workers and the skills demanded by emerging economic sectors.
 
-19. **Frictional unemployment** is temporary, transitional unemployment occurring while workers search for or transition between jobs.
 
-20. **Cyclical unemployment** results from general economic downturns and inadequate aggregate demand in the business cycle.
+18. **Frictional unemployment** is temporary, transitional unemployment occurring while workers search for or transition between jobs.
 
-21. The **Labour Force Participation Rate (LFPR)** measures the percentage of the working-age population that is either employed or actively seeking employment.
 
-22. The **informal sector** accounts for over 80% of total employment in India, characterized by lack of social security benefits, written contracts, and job security.
+19. **Cyclical unemployment** results from general economic downturns and inadequate aggregate demand in the business cycle.
 
-23. **Human capital** represents the aggregate stock of knowledge, skills, competencies, and physical health embodied in an economy's workforce.
 
-24. Investments in education, vocational training, and public healthcare generate compounding economic returns by raising labor productivity and driving technological adoption.
+20. The **Labour Force Participation Rate (LFPR)** measures the percentage of the working-age population that is either employed or actively seeking employment.
 
-25. The **Human Development Index (HDI)**, published annually by the UNDP since **1990**, evaluates human progress across three fundamental dimensions: a long and healthy life, knowledge, and a decent standard of living.
 
-26. The specific indicators utilized in computing the HDI are **life expectancy at birth**, **mean years of schooling**, **expected years of schooling**, and **Gross National Income (GNI) per capita (in PPP USD)**.
+21. The **informal sector** accounts for over 80% of total employment in India, characterized by lack of social security benefits, written contracts, and job security.
 
-27. **Mahbub ul Haq** pioneered the design and publication of the Human Development Index, with intellectual foundation drawn from **Amartya Sen's Capability Approach**.
 
-28. The **demographic dividend** refers to the economic growth potential created when the proportion of the working-age population (**15–59 years** in Indian demographic classification) exceeds the dependent population (children and elderly).
+22. **Human capital** represents the aggregate stock of knowledge, skills, competencies, and physical health embodied in an economy's workforce.
 
-29. **Inclusive growth** ensures that economic expansion generates broad-based opportunities and equitable sharing of wealth across regions, social strata, and genders.
 
-30. The UNDP publishes complementary indices alongside HDI, including the **Inequality-adjusted HDI (IHDI)**, **Gender Development Index (GDI)**, and **Gender Inequality Index (GII)** (introduced in HDR 2010).
+23. Investments in education, vocational training, and public healthcare generate compounding economic returns by raising labor productivity and driving technological adoption.
 
-31. The **Brundtland Commission Report (*Our Common Future*, 1987)** defined sustainable development as development that meets the needs of the present without compromising the ability of future generations to meet their own needs.
 
-32. The concept of sustainable development first received international policy mention in the **IUCN World Conservation Strategy (1980)** and was formalized at the Rio Earth Summit via **Agenda 21 (1992)**.
+24. The **Human Development Index (HDI)**, published annually by the UNDP since **1990**, evaluates human progress across three fundamental dimensions: a long and healthy life, knowledge, and a decent standard of living.
 
-33. **Social capital** refers to mutual trust, civic networks, and shared norms that facilitate social cooperation; it is distinct from human capital (individual skills and health) and physical capital (machinery and infrastructure).
 
-34. Investments in irrigation, power grids, or roads create physical infrastructure, whereas investments in schools, universities, and hospitals directly form human capital.
+25. The specific indicators utilized in computing the HDI are **life expectancy at birth**, **mean years of schooling**, **expected years of schooling**, and **Gross National Income (GNI) per capita (in PPP USD)**.
 
-35. French sociologist **Auguste Comte** formulated the **Law of Three Stages** of social evolution: the theological stage, metaphysical stage, and positive or scientific stage.
 
-36. The historical evolution of development indicators progressed chronologically from **Per Capita Income (PCI) → Physical Quality of Life Index (PQLI, 1970s) → Human Development Index (HDI, 1990)**.
+26. **Mahbub ul Haq** pioneered the design and publication of the Human Development Index, with intellectual foundation drawn from **Amartya Sen's Capability Approach**.
 
-37. The **Physical Quality of Life Index (PQLI)** was devised by **Morris D. Morris** in the mid-1970s, averaging three non-monetary indicators: basic literacy, infant mortality rate, and life expectancy at age one.
 
-38. **Amartya Sen's Capability Approach** conceptualizes poverty as the deprivation of basic capabilities and freedoms, viewing economic development as the expansion of human substantive choices.
+27. The **demographic dividend** refers to the economic growth potential created when the proportion of the working-age population (**15–59 years** in Indian demographic classification) exceeds the dependent population (children and elderly).
 
-39. In the post-2010 HDI calculation methodology, the fixed goalposts for the Life Expectancy Index are set between a minimum of **20 years** and a maximum of **85 years**.
 
-40. In the pre-2010 HDI methodology, standard of living was measured by **GDP per capita (PPP USD)**; since 2010, the UNDP utilizes **GNI per capita (PPP USD)** to better capture cross-border income flows.
+28. **Inclusive growth** ensures that economic expansion generates broad-based opportunities and equitable sharing of wealth across regions, social strata, and genders.
 
-41. The **Gender Inequality Index (GII)**, introduced in HDR 2010, evaluates gender disparities across three dimensions: reproductive health (MMR and adolescent birth rate), empowerment (parliamentary share and secondary education), and labor market participation.
 
-42. **Bhutan** introduced the concept of **Gross National Happiness (GNH)** in 1972, grounded in four pillars: sustainable socio-economic development, environmental conservation, preservation of culture, and good governance.
+29. The UNDP publishes complementary indices alongside HDI, including the **Inequality-adjusted HDI (IHDI)**, **Gender Development Index (GDI)**, and **Gender Inequality Index (GII)** (introduced in HDR 2010).
 
-43. The **World Happiness Report**, released by the UN Sustainable Development Solutions Network (SDSN), measures subjective life evaluations based on Gallup World Poll data, separate from the composite capability framework of the HDI.
 
-44. **Madhya Pradesh** was the first State in India to publish a State Human Development Report in **1995**.
+30. The **Brundtland Commission Report (*Our Common Future*, 1987)** defined sustainable development as development that meets the needs of the present without compromising the ability of future generations to meet their own needs.
 
-45. In national Human Development rankings, **Kerala** consistently ranks highest among Indian States, while **Bihar** and **Uttar Pradesh** have historically occupied lower tiers due to educational and health deficits.
 
-46. The **Bare Necessities Index (BNI)**, presented in the Economic Survey 2020–21, tracks basic living amenities across **26 indicators** grouped into **five dimensions**: water, sanitation, housing, micro-environment, and other facilities (for 2012 and 2018).
+31. The concept of sustainable development first received international policy mention in the **IUCN World Conservation Strategy (1980)** and was formalized at the Rio Earth Summit via **Agenda 21 (1992)**.
 
-47. Empirical correlation shows that States performing high on the NITI Aayog SDG India Index also achieve superior HDI scores, driven by improvements in public healthcare and schooling infrastructure.
 
-48. Sustainable development principles are rooted in environmental **carrying capacity**, requiring that economic resource extraction not exceed regeneration rates and waste discharge not exceed assimilative capacity.
+32. **Social capital** refers to mutual trust, civic networks, and shared norms that facilitate social cooperation; it is distinct from human capital (individual skills and health) and physical capital (machinery and infrastructure).
 
-49. Structural causes of persistent poverty in India include low agricultural productivity, underemployment, unequal asset distribution, social stratification, and catastrophic out-of-pocket health expenditures.
 
-50. Effective poverty eradication requires a synergistic strategy combining sustained labor-intensive economic growth, targeted social protection nets, direct welfare transfers, and universal human capital development.
+33. Investments in irrigation, power grids, or roads create physical infrastructure, whereas investments in schools, universities, and hospitals directly form human capital.
+
+
+34. French sociologist **Auguste Comte** formulated the **Law of Three Stages** of social evolution: the theological stage, metaphysical stage, and positive or scientific stage.
+
+
+35. The **Physical Quality of Life Index (PQLI)** was devised by **Morris D. Morris** in the mid-1970s, averaging three non-monetary indicators: basic literacy, infant mortality rate, and life expectancy at age one.
+
+
+36. **Amartya Sen's Capability Approach** conceptualizes poverty as the deprivation of basic capabilities and freedoms, viewing economic development as the expansion of human substantive choices.
+
+
+37. In the post-2010 HDI calculation methodology, the fixed goalposts for the Life Expectancy Index are set between a minimum of **20 years** and a maximum of **85 years**.
+
+
+38. In the pre-2010 HDI methodology, standard of living was measured by **GDP per capita (PPP USD)**; since 2010, the UNDP utilizes **GNI per capita (PPP USD)** to better capture cross-border income flows.
+
+
+39. The **Gender Inequality Index (GII)**, introduced in HDR 2010, evaluates gender disparities across three dimensions: reproductive health (MMR and adolescent birth rate), empowerment (parliamentary share and secondary education), and labor market participation.
+
+
+40. **Bhutan** introduced the concept of **Gross National Happiness (GNH)** in 1972, grounded in four pillars: sustainable socio-economic development, environmental conservation, preservation of culture, and good governance.
+
+
+41. The **World Happiness Report**, released by the UN Sustainable Development Solutions Network (SDSN), measures subjective life evaluations based on Gallup World Poll data, separate from the composite capability framework of the HDI.
+
+
+42. **Madhya Pradesh** was the first State in India to publish a State Human Development Report in **1995**.
+
+
+43. In national Human Development rankings, **Kerala** consistently ranks highest among Indian States, while **Bihar** and **Uttar Pradesh** have historically occupied lower tiers due to educational and health deficits.
+
+
+44. The **Bare Necessities Index (BNI)**, presented in the Economic Survey 2020–21, tracks basic living amenities across **26 indicators** grouped into **five dimensions**: water, sanitation, housing, micro-environment, and other facilities (for 2012 and 2018).
+
+
+45. Empirical correlation shows that States performing high on the NITI Aayog SDG India Index also achieve superior HDI scores, driven by improvements in public healthcare and schooling infrastructure.
+
+
+46. Sustainable development principles are rooted in environmental **carrying capacity**, requiring that economic resource extraction not exceed regeneration rates and waste discharge not exceed assimilative capacity.
+
+
+47. Structural causes of persistent poverty in India include low agricultural productivity, underemployment, unequal asset distribution, social stratification, and catastrophic out-of-pocket health expenditures.
+
+
+48. Effective poverty eradication requires a synergistic strategy combining sustained labor-intensive economic growth, targeted social protection nets, direct welfare transfers, and universal human capital development.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -336,16 +380,14 @@ hide:
     <span class="pyq-num">Q7</span>
     <span class="pyq-badge">UPPCS Prelims 2021</span>
   </div>
-  <div class="pyq-stem">With reference to the Multidimensional Poverty Index (MPI), which of the following statements is/are correct?<br><br>1. It was developed and introduced in 2010.<br>2. It measures extreme poverty and includes people living on less than one dollar per day.<br><br>Select the correct answer from the code given below:</div>
+  <div class="pyq-stem">The Human Development Index (HDI) was first formulated and published in the UNDP Human Development Report (1990) by which economist alongside Amartya Sen?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Neither</div><div class="pyq-opt"><span class="opt-letter">C</span> Both</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Jagdish Bhagwati</div><div class="pyq-opt"><span class="opt-letter">B</span> Mahbub ul Haq</div><div class="pyq-opt"><span class="opt-letter">C</span> Sukhamoy Chakravarty</div><div class="pyq-opt"><span class="opt-letter">D</span> Montek Singh Ahluwalia</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Only the 1990 HDR/HDI statement stands — Only 1
-
-**Ans: D.** Only 1</div>
-  </div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The Human Development Index (HDI) was created by Pakistani economist Dr. Mahbub ul Haq in collaboration with Nobel Laureate Amartya Sen, and was first published by the UNDP in 1990 to measure development beyond GDP.</div>
+  </div></div>
 </div>
 
 <div class="pyq-card">

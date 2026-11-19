@@ -404,12 +404,14 @@ hide:
     <span class="pyq-num">Q3</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
   </div>
-  <div class="pyq-stem">> [!TIP] **Exam Anchor (UPPCS 2024 Q15):</div>
-  
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> hronological order of pre-Congress organisations: **East India Association** (1866, London) → **National Indian Association** (1870/71, London) → **Indian Society** (1872, London) → **Indian Association** (1876, Calcutta).</div>
+  <div class="pyq-stem">The first session of the Indian National Congress was held in Bombay in December 1885 under the presidency of:</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Dadabhai Naoroji</div><div class="pyq-opt"><span class="opt-letter">B</span> Womesh Chandra Bonnerjee</div><div class="pyq-opt"><span class="opt-letter">C</span> Badruddin Tyabji</div><div class="pyq-opt"><span class="opt-letter">D</span> George Yule</div>
   </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The first session of the Indian National Congress met from 28 to 31 December 1885 at Gokuldas Tejpal Sanskrit College, Bombay. It was attended by 72 delegates and presided over by W.C. Bonnerjee; Allan Octavian Hume acted as General Secretary.</div>
+  </div></div>
 </div>
 
 <div class="pyq-card">

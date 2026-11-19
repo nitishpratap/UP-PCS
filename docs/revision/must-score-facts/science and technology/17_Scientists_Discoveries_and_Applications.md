@@ -24,50 +24,159 @@ hide:
 
 1. **DRDO Genesis & Motto:** Established in **1958** by amalgamating Technical Development Establishment (TDEs), DTDP, and Defence Science Organisation (DSO). Motto: ***"Balasya Mulam Vigyanam"*** ("The source of strength is science").
 2. **Integrated Guided Missile Development Programme (IGMDP):** Conceived by **Dr. A.P.J. Abdul Kalam** in 1983 and sanctioned on 26 July 1983; completed in March 2012. Developed five indigenous missile systems: **P-A-T-A-N** (Prithvi, Agni, Trishul, Akash, Nag).
-3. **Prithvi Missile Family:** Surface-to-surface, single-stage liquid-propellant ballistic missiles.
-4. **Agni Missile Hierarchy:** Surface-to-surface ballistic missile family:
+3. **Prithvi Missile Family:** Surface-to-surface, single-stage liquid-propellant short-range ballistic missiles (SRBM):
+    - **Prithvi-I (Army version)**: Range **150 km**, payload 1,000 kg.
+    - **Prithvi-II (Air Force version)**: Range **250–350 km**, payload 500–1,000 kg; highly accurate inertial navigation system.
+    - **Dhanush (Naval variant)**: Sea-based surface-to-surface ballistic missile with **350 km range**, launched from surface warships.
+
+4. **Agni Missile Hierarchy:** Surface-to-surface, nuclear-capable ballistic missile family developed under IGMDP:
+    - **Agni-I**: Single-stage solid fuel, Short-Range Ballistic Missile (SRBM), range **700–900 km**.
+    - **Agni-II**: Two-stage solid fuel, Medium-Range Ballistic Missile (MRBM), range **2,000–3,000 km**.
+    - **Agni-III**: Two-stage solid fuel, Intermediate-Range Ballistic Missile (IRBM), range **3,000–3,500 km**.
+    - **Agni-IV**: Two-stage solid fuel with composite rocket motor, IRBM, range **3,500–4,000 km**.
+    - **Agni-V**: Three-stage solid fuel, Intercontinental Ballistic Missile (ICBM), range **> 5,000 km**; tested with **MIRV technology (Mission Divyastra, 11 March 2024)**.
+    - **Agni-P (Prime)**: Two-stage canisterised solid-propellant missile, range **1,000–2,000 km**, featuring dual redundant navigation and guidance.
+
 5. **Trishul:** Short-range (9 km), quick-reaction, supersonic surface-to-air missile developed under IGMDP; officially closed in 2008 due to guidance limitations.
+
 6. **Akash:** Medium-range (25–30 km) mobile surface-to-air missile (SAM) system using an air-breathing **ramjet rocket** propulsion system; guided by indigenous **Rajendra 3D phased array radar**.
+
 7. **Nag & HELINA / Dhruvastra:** Third-generation, 'fire-and-forget' anti-tank guided missile (ATGM). Employs Imaging Infrared (IIR) passive seeker. Land range: **500 m to 4 km**. Air-launched helicopter version: **HELINA / Dhruvastra** (range **7–8 km**).
+
 8. **Amogha ATGM Series:** Developed by Bharat Dynamics Limited (BDL), Hyderabad. Amogha-III is a 3rd-gen man-portable fire-and-forget ATGM with a tandem HEAT warhead (range 200 m to 2.5 km).
-9. **BrahMos Supersonic Cruise Missile:** Joint venture between India (DRDO) and Russia (NPO Mashinostroyeniya), named after **Brahmaputra and Moskva** rivers.
+
+9. **BrahMos Supersonic Cruise Missile:** Joint venture between India (DRDO) and Russia (NPO Mashinostroyeniya), named after **Brahmaputra and Moskva** rivers. Operates on 'fire and forget' principle at Mach 2.8–3.0; conventional range 290 km (extended to 450–500 km post India joining MTCR).
+
 10. **Nirbhay Cruise Missile:** Indigenously designed long-range, all-weather, **subsonic cruise missile** (Mach 0.7, range **1,000 km**); uses a solid booster and a small turbofan engine.
+
 11. **Pralay Missile:** Battlefield quasi-ballistic solid-propellant missile (range **150–500 km**) capable of performing evasive maneuvers mid-course to defeat anti-ballistic missile systems.
-12. **K-Missile Family (Submarine Launched Ballistic Missiles - SLBMs):** Named in honor of Dr. A.P.J. Abdul Kalam.
-13. **Indian Ballistic Missile Defence (BMD) Program:** Double-tiered shield:
+
+12. **K-Missile Family (Submarine Launched Ballistic Missiles - SLBMs):** Named in honor of Dr. A.P.J. Abdul Kalam, providing India's sea-based nuclear deterrence:
+    - **K-15 (Sagarika / B-05)**: Range **750 km**, solid-fuel SLBM deployed on INS Arihant.
+    - **K-4**: Intermediate-range SLBM with range of **3,500 km**, deployed on INS Arihant and INS Arighaat.
+    - **K-5**: Under development with target range of **5,000 km**.
+
+13. **Indian Ballistic Missile Defence (BMD) Program:** Double-tiered shield developed by DRDO to protect against hostile ballistic missiles:
+    - **Phase-I Endo-Atmospheric (AAD - Ashwin)**: Intercepts incoming warheads within the atmosphere at altitudes of **15–30 km** (Mach 4.5).
+    - **Phase-I Exo-Atmospheric (PAD - Prithvi Air Defence / Pradyumna)**: Intercepts ballistic missiles outside the atmosphere at altitudes of **50–80 km** (Mach 5+).
+    - **Phase-II BMD (AD-1 & AD-2)**: Advanced interceptors designed to neutralize 5,000 km-class intermediate and intercontinental ballistic missiles.
+
 14. **Astra Missile:** India's first indigenous Beyond-Visual-Range Air-to-Air Missile (**BVRAAM**), developed by DRDO. Range: 80–110 km (Astra Mk-1); integrated on Su-30 MKI and LCA Tejas.
-15. **RudraM Anti-Radiation Missiles:**
+
+15. **RudraM Anti-Radiation Missiles:** Indigenously developed by DRDO for the Indian Air Force:
+    - **RudraM-1**: India's first indigenous New Generation Anti-Radiation Missile (NGARM), launched from Su-30MKI fighters; range **100–250 km**; homes in on hostile enemy surveillance radars, tracking systems, and communication bunkers.
+    - **RudraM-2 & RudraM-3**: Advanced hypersonic/supersonic variants under active testing for standoff deep-strike roles.
+
 16. **LCA Tejas:** Indigenous 4.5th generation, single-engine, compound delta-wing tailless multirole supersonic light combat aircraft; designed by Aeronautical Development Agency (ADA) and manufactured by HAL.
+
 17. **Fighter Jet Generations:**
-18. **Nuclear Submarine Fleet:**
-19. **Scorpene-Class Conventional Submarines (Project-75):** Built by Mazagon Dock Shipbuilders Limited (MDL) under technology transfer from Naval Group, France:
-20. **Aircraft Carriers of Indian Navy:**
-21. **Main Battle Tanks (MBT):**
-22. **Unmanned Aerial Vehicles (UAVs):**
-23. **Radars & Surveillance Systems:**
+    - **4th Generation**: Multirole fighters with pulse-doppler radars and fly-by-wire controls: Mirage-2000, MiG-29, Su-30MKI, F-16.
+    - **4.5 Generation**: Active Electronically Scanned Array (AESA) radar, high network-centricity, supercruise capability, reduced radar cross-section (RCS): **LCA Tejas Mk-1A, Dassault Rafale, Eurofighter Typhoon**.
+    - **5th Generation**: All-aspect stealth (VLO), internal weapon bays, sensor fusion, thrust-vectoring: **F-22 Raptor, F-35 Lightning II, Su-57, J-20** (India's upcoming **AMCA** - Advanced Medium Combat Aircraft is 5th-gen).
+
+18. **Nuclear Submarine Fleet:** India is the 6th nation to deploy nuclear-powered ballistic missile submarines (SSBNs), completing the nuclear triad:
+    - **INS Arihant (SSBN 80)**: Commissioned in 2016 (6,000 tonnes); powered by an 83 MW pressurized light-water reactor (LWR); armed with K-15 and K-4 SLBMs.
+    - **INS Arighaat (SSBN 81)**: Second indigenous SSBN, commissioned in **August 2024**; enhances continuous at-sea deterrence.
+    - **INS Chakra**: Nuclear-powered attack submarine (SSN) leased from Russia (Akula-II class).
+
+19. **Scorpene-Class Conventional Submarines (Project-75):** Built by Mazagon Dock Shipbuilders Limited (MDL), Mumbai under technology transfer from Naval Group, France; diesel-electric attack submarines featuring stealth and Exocet SM39 anti-ship missiles:
+    - **INS Kalvari** (Commissioned Dec 2017)
+    - **INS Khanderi** (Commissioned Sep 2019)
+    - **INS Karanj** (Commissioned Mar 2021)
+    - **INS Vela** (Commissioned Nov 2021)
+    - **INS Vagir** (Commissioned Jan 2023)
+    - **INS Vagsheer** (Commissioned 2024, completing Project-75).
+
+20. **Aircraft Carriers of Indian Navy:** Floating sovereign airfields providing sea control and power projection:
+    - **INS Vikramaditya**: 45,400 tonnes, STOBAR (Short Take-Off But Arrested Recovery) carrier, former Soviet *Admiral Gorshkov*, commissioned into Indian Navy in **November 2013** at Severodvinsk; operates MiG-29K fighters.
+    - **INS Vikrant (IAC-1)**: 45,000 tonnes, India's **first indigenously designed and constructed aircraft carrier**; built by Cochin Shipyard Limited (CSL) and commissioned on **2 September 2022**; motto: *"Jayema Sam Yudhi Spradhah"* ("I defeat those who fight against me").
+
+21. **Main Battle Tanks (MBT):** Armoured combat vehicles of the Indian Army:
+    - **Arjun MBT (Mk-1 & Mk-1A)**: Indigenously designed by Combat Vehicles Research and Development Establishment (CVRDE/DRDO); features 120 mm rifled gun, indigenous **Kanchan composite armour**, and advanced fire control system.
+    - **T-90S 'Bhishma'**: Third-generation Russian tank assembled at Heavy Vehicles Factory (HVF), Avadi; 125 mm smoothbore gun, reactive armour (Kontakt-5).
+    - **T-72M1 'Ajeya'**: Modernized workhorse battle tank with thermal imaging and active protection systems.
+
+22. **Unmanned Aerial Vehicles (UAVs):** Remote and autonomous aerial surveillance platforms:
+    - **Indigenous Systems**: **Tapas-BH 201 (Rustom-II)** MALE (Medium-Altitude Long-Endurance) UAV; **Nishant** (tactical battlefield surveillance); **Lakshya** (pilotless target aircraft); **Ghatak** (autonomous stealth unmanned combat air vehicle - UCAV).
+    - **Imported / Joint Systems**: **Heron & Searcher** (Israel); **MQ-9B SeaGuardian / SkyGuardian** (High-Altitude Long-Endurance Predator drones procured from General Atomics, USA).
+
+23. **Radars & Surveillance Systems:** Critical electronic eyes engineered by DRDO (LRDE):
+    - **Rajendra Radar**: 3D phased-array passive radar providing multifunction surveillance and guidance for Akash surface-to-air missiles.
+    - **Swathi Weapon Locating Radar (WLR)**: Mobile radar detecting trajectory of hostile artillery shells, mortars, and rockets to pinpoint launcher coordinates.
+    - **Netra AEW&C**: Airborne Early Warning and Control system integrated onto Embraer ERJ-145 aircraft platform.
+    - **Phalcon AWACS**: EL/W-2090 active phased-array radar mounted on Russian Ilyushin Il-76 transport aircraft.
+
 24. **Foreign Air Defence Systems:**
-25. **Multilateral Export Regimes:**
+    - **S-400 Triumf (Designated 'Sudarshan Chakra' in India)**: Long-range mobile surface-to-air missile system acquired from Russia; employs 4 distinct missile types with engagement ranges from **40 km to 400 km** against aircraft, cruise missiles, and ballistic missiles.
+    - **Barak-8 (MRSAM / LRSAM)**: Joint development by DRDO and Israel Aerospace Industries (IAI); vertically launched naval and land-based air defence system with active radar seeker (range 70–100 km).
+
+25. **Multilateral Export Regimes:** India is a full member of **3 out of the 4 premier global non-proliferation export cartels**:
+    - **MTCR (Missile Technology Control Regime)**: Joined in **June 2016** as the 35th member (enabling BrahMos range extension beyond 300 km).
+    - **Wassenaar Arrangement**: Joined in **December 2017** as the 42nd participating state (conventional arms and dual-use goods).
+    - **Australia Group**: Joined in **January 2018** as the 43rd member (chemical and biological weapon non-proliferation).
+    - *(Note: India is **NOT** a member of the **NSG (Nuclear Suppliers Group)** due to lack of consensus)*.
+
 26. **Disarmament & Non-Proliferation Treaties:**
+    - **NPT (Non-Proliferation Treaty, 1968)**: India refused to sign, viewing it as discriminatory by dividing the world into nuclear 'haves' and 'have-nots'.
+    - **CTBT (Comprehensive Nuclear-Test-Ban Treaty, 1996)**: India has not signed or ratified, asserting that it fails to mandate a time-bound commitment to universal disarmament.
+    - **Chemical Weapons Convention (CWC, 1993)** & **Biological Weapons Convention (BWC, 1972)**: India is an original signatory and has declared full compliance with zero stockpiles.
+
 27. **New START Treaty:** Signed in Prague (2010) between USA and Russia; limited deployed strategic warheads to 1,550 and launchers to 700. Expired on **5 February 2026**.
+
 28. **NATO (North Atlantic Treaty Organization):** Formed on 4 April 1949 (Washington Treaty). Collective defence enshrined in **Article 5**. Headquartered in **Brussels, Belgium**. 32 members (Finland joined 2023, Sweden joined March 2024).
+
 29. **Father & Son Nobel Physics Prize:** Sir **William Henry Bragg and William Lawrence Bragg** shared the 1915 Nobel Prize in Physics for crystal analysis using X-ray spectrometry.
+
 30. **Einstein's Miraculous Year (Annus Mirabilis, 1905):** Published 4 papers: Photoelectric Effect (light quanta), Brownian Motion (atomic proof), Special Relativity (speed of light constancy), and Mass-Energy Equivalence ($E = mc^2$).
+
 31. **Einstein's Nobel Prize (1921):** Awarded specifically for the **Law of the Photoelectric Effect**, *not* for Relativity.
+
 32. **Sir C.V. Raman:** Discovered the **Raman Effect on 28 February 1928** (inelastic scattering of light by molecules); 1930 Nobel Prize in Physics; Bharat Ratna in 1954.
+
 33. **National Days in Science & Technology:**
+    - **28 February — National Science Day**: Commemorates Sir C.V. Raman's discovery of the Raman Effect in 1928.
+    - **11 May — National Technology Day**: Commemorates India's successful **Pokhran-II nuclear tests (Operation Shakti)** on 11 May 1998, as well as the flight of indigenous aircraft Hansa-3 and Trishul missile.
+    - **23 August — National Space Day**: Commemorates the historic soft landing of **Chandrayaan-3's Vikram Lander** near the South Pole of the Moon (2023).
+    - **22 December — National Mathematics Day**: Commemorates the birth anniversary of mathematical genius **Srinivasa Ramanujan**.
+
 34. **Acharya J.C. Bose:** Generated millimeter microwaves ($60\text{ GHz}$) in 1895; invented the **Crescograph** measuring plant physiological responses to stimuli.
+
 35. **Satyendra Nath Bose:** Formulated **Bose-Einstein Statistics** (1924) for integer-spin particles (**Bosons**, named by Dirac); predicted the **Bose-Einstein Condensate (BEC)**.
+
 36. **Meghnad Saha:** Formulated the **Saha Ionization Equation** (1920) linking stellar spectra to temperature and pressure; chaired Calendar Reform Committee (1952) establishing the Saka National Calendar.
+
 37. **Subrahmanyan Chandrasekhar:** Formulated the **Chandrasekhar Limit ($1.44 M_\odot$)** in 1930; white dwarf stars exceeding $1.44 M_\odot$ collapse into neutron stars or black holes. 1983 Nobel Prize in Physics.
+
 38. **Dr. Homi J. Bhabha:** Father of Indian Nuclear Program; founded TIFR (1945) and BARC (1954); formulated India's 3-stage nuclear power strategy.
+
 39. **Dr. Vikram Sarabhai:** Father of Indian Space Program; founded PRL (1947), TERLS (1963), and ISRO (1969).
+
 40. **Dr. Raja Ramanna:** Nuclear physicist who directed India's first nuclear test ('Smiling Buddha', 18 May 1974) at Pokhran.
+
 41. **John Bardeen:** Only person to win **two Nobel Prizes in Physics**: 1956 for the **Transistor** (with Brattain and Shockley) and 1972 for the **BCS Theory of Superconductivity**.
+
 42. **Landmark Inventions & Pioneers:**
+    - **Dynamite**: Invented by **Alfred Nobel** (1867) using nitroglycerin absorbed in kieselguhr.
+    - **Telephone**: Patented by **Alexander Graham Bell** (1876).
+    - **X-Rays**: Discovered by **Wilhelm Conrad Röntgen** (1895), who was awarded the first-ever Nobel Prize in Physics in 1901.
+    - **Radio / Wireless Telegraphy**: Developed by **Guglielmo Marconi** (1896), demonstrating transmission across the Atlantic.
+    - **Television (Electronic)**: Invented by **Philo Farnsworth** and **Vladimir Zworykin** (mechanical TV by John Logie Baird in 1926).
+    - **Penicillin**: Discovered accidentally by **Sir Alexander Fleming** (1928) from *Penicillium notatum* mould.
+    - **Laser (Light Amplification by Stimulated Emission of Radiation)**: Built by **Theodore Maiman** (1960) using a synthetic ruby crystal.
+
 43. **Black Hole Physics:** Celestial body with escape velocity exceeding light ($v_{\text{esc}} > c$). Boundary is the **Event Horizon**; central density is the **Singularity**.
+
 44. **Gravitational Waves:** Spacetime ripples predicted by Einstein (1916); first directly observed by **LIGO on 14 September 2015** from a binary black hole merger.
+
 45. **Rocket Propulsion Dynamics:** Governed by **Newton's Third Law** and the **Law of Conservation of Linear Momentum** ($m \Delta v = -v_e \Delta m$).
-46. **Indian Launch Vehicle Fleet:**
+
+46. **Indian Launch Vehicle Fleet:** ISRO's operational and developmental space transportation stable:
+    - **SLV-3 (1980)**: India's first launch vehicle; 4-stage solid; put 40 kg Rohini into LEO; Project Director was Dr. A.P.J. Abdul Kalam.
+    - **ASLV (Augmented SLV)**: 5-stage solid vehicle; 150 kg payload to LEO.
+    - **PSLV (Polar Satellite Launch Vehicle)**: Known as the **'Workhorse of ISRO'**; **4 stages alternating Solid-Liquid-Solid-Liquid ($S-L-S-L$)**; uses indigenous Vikas liquid engine in Stage 2; places up to 1,750 kg into Sun-Synchronous Polar Orbit (SSPO); launched Chandrayaan-1 and Mars Orbiter Mission (Mangalyaan).
+    - **GSLV Mk-II**: 3-stage heavy vehicle: Solid core with 4 liquid strap-ons, liquid 2nd stage, and **indigenous Cryogenic Upper Stage (CE-7.5)**; places 2,500 kg into Geosynchronous Transfer Orbit (GTO).
+    - **LVM3 (GSLV Mk-III - 'Fat Boy / Bahubali')**: Premier heavy-lift vehicle: Two S200 solid strap-ons, L110 core liquid stage, and high-thrust CE-20 cryogenic upper stage; lifts **4,000 kg to GTO** or **8,000 kg to LEO**; launched Chandrayaan-2, Chandrayaan-3, and designated carrier for Gaganyaan.
+    - **SSLV (Small Satellite Launch Vehicle)**: 3 solid stages + liquid Velocity Trimming Module (VTM); quick launch turnaround for 500 kg satellites into 500 km planar orbit.
 47. **Cryogenics Chemistry:** Involves temperatures below **$-150^\circ\text{C}$ ($120\text{ K}$)**. Rocket propellant combination: **Liquid Hydrogen ($LH_2$, fuel, boiling point $-252.9^\circ\text{C}$)** and **Liquid Oxygen ($LOX$, oxidizer, boiling point $-183.0^\circ\text{C}$)**.
 48. **Ramjet vs Scramjet:** Ramjet slows airflow to **subsonic** speeds inside the burner (Mach 2–5). Scramjet maintains **supersonic** airflow throughout the combustor (velocities **> Mach 6**).
 49. **Geostationary vs Geosynchronous Orbits:** Both have a 24-hour orbital period at **$35,786\text{ km}$ ($22,236\text{ miles}$)**. Geostationary is circular and strictly on the equatorial plane (stationary relative to Earth). Geosynchronous is inclined (figure-8 path).

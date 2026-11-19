@@ -16,7 +16,7 @@ hide:
 | Year/Ref | Key Fact | Exam Relevance |
 |---|---|---|
 | Core Status | **Fatehpur Sikri** (1986), **Taj Mahal** (1983), **Agra Fort** (1983), and **Humayun’s Tomb** (1993) anchor India's UNESCO World Heritage medieval circuit | Regular UP-PCS questions on Mughal architectural chronology and patron emperors |
-| 1601 / Current | **Buland Darwaza** (54m high gate) at Fatehpur Sikri commemorates Akbar’s victorious conquest of **Gujarat** (1572–73) | Frequent exam trap: built for Gujarat victory, not Jahangir's birth or Bengal |
+| 1601 / Current | **Buland Darwaza** (54m high gate) at Fatehpur Sikri commemorates Akbar’s victorious conquest of **Gujarat** (1572–73) | Built specifically to commemorate the Gujarat victory (not Jahangir's birth or Bengal campaign) |
 | Central Mission | National initiative for digitizing medieval Persian, Arabic, and Braj manuscripts under the **Gyan Bharatam Mission** (2024–31) | Preserves court chronicles, farmans, and miniature illustrated manuscripts |
 | 2024 | 58th Jnanpith Award honoring **Gulzar** highlights the living composite legacy of **Urdu poetry**, which originated in medieval military camps (*Lashkar*) | Evolution of Rekhta, Urdu, and Hindustani language |
 
@@ -218,13 +218,13 @@ hide:
     <span class="pyq-num">Q1</span>
     <span class="pyq-badge">UPPCS Prelims 2025</span>
   </div>
-  <div class="pyq-stem">Assertion (A): Babur wrote Tuzk-e-Babri in Chagatai Turki.<br>Reason (R): Turki was the official language of the Mughal Court.</div>
+  <div class="pyq-stem">Under the patronage of Emperor Akbar, the Persian translation of the Hindu epic *Mahabharata* was undertaken and titled:</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Both (A) and (R) are true, but (R) is not the correct explanation of (A)</div><div class="pyq-opt"><span class="opt-letter">B</span> (A) is false, but (R) is true</div><div class="pyq-opt"><span class="opt-letter">C</span> (A) is true, but (R) is false</div><div class="pyq-opt"><span class="opt-letter">D</span> Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Razmnama</div><div class="pyq-opt"><span class="opt-letter">B</span> Hamzanama</div><div class="pyq-opt"><span class="opt-letter">C</span> Tarikh-i-Alfi</div><div class="pyq-opt"><span class="opt-letter">D</span> Anwar-i-Suhaili</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Memoir = Turki. Court = **Persian**.</div>
+    <span class="ans-tag">Correct Answer: (A)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> In Akbar's translation bureau (Maktab Khana), Faizi, Abdul Qadir Badauni, and Naqib Khan translated the Mahabharata into Persian as *Razmnama* (Book of War) with exquisite miniature illustrations.</div>
   </div>
 </div>
 
@@ -248,39 +248,14 @@ hide:
     <span class="pyq-num">Q3</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Match List-I with List-II and select the correct answer using the code given below the lists:<br><table class="pyq-match-table">
-  <thead>
-    <tr>
-      <th>List-I (Emperor)</th>
-      <th>List-II (City of Tomb)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><span class="match-key">A</span> Babur</td>
-      <td><span class="match-key">1</span> Agra</td>
-    </tr>
-    <tr>
-      <td><span class="match-key">B</span> Humayun</td>
-      <td><span class="match-key">2</span> Lahore</td>
-    </tr>
-    <tr>
-      <td><span class="match-key">C</span> Jahangir</td>
-      <td><span class="match-key">3</span> Delhi</td>
-    </tr>
-    <tr>
-      <td><span class="match-key">D</span> Shah Jahan</td>
-      <td><span class="match-key">4</span> Kabul</td>
-    </tr>
-  </tbody>
-</table></div>
+  <div class="pyq-stem">Who among the following Bhakti saints propounded the 'Shuddhadvaita' (Pure Non-Dualism) philosophy and established the 'Pushti Marg'?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> 4 3 2 1</div><div class="pyq-opt"><span class="opt-letter">B</span> 3 4 1 2</div><div class="pyq-opt"><span class="opt-letter">C</span> 3 4 2 1</div><div class="pyq-opt"><span class="opt-letter">D</span> 4 3 1 2</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Ramanuja</div><div class="pyq-opt"><span class="opt-letter">B</span> Madhvacharya</div><div class="pyq-opt"><span class="opt-letter">C</span> Vallabhacharya</div><div class="pyq-opt"><span class="opt-letter">D</span> Nimbarkacharya</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> 4 3 2 1.</div>
-</div>
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Vallabhacharya (1479–1531) propounded Shuddhadvaita philosophy and founded Pushtimarg centered on devotion to Lord Krishna (Srinathji).</div>
+  </div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -347,13 +322,13 @@ hide:
     <span class="pyq-num">Q8</span>
     <span class="pyq-badge">UPPCS Prelims 2020</span>
   </div>
-  <div class="pyq-stem">Who among the following translated the **300 volumes of Sanskrit books** collected by Firoz Shah Tughlaq during the campaign of Nagarkot?</div>
+  <div class="pyq-stem">Who among the following master calligraphers was awarded the title of 'Zarin Qalam' (Golden Pen) by Mughal Emperor Akbar?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Azizuddin Khan</div><div class="pyq-opt"><span class="opt-letter">B</span> Talib Amuli</div><div class="pyq-opt"><span class="opt-letter">C</span> Mulla Abdul Baqi</div><div class="pyq-opt"><span class="opt-letter">D</span> Mirza Muhammad Ali</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Muhammad Husain al-Kashmiri</div><div class="pyq-opt"><span class="opt-letter">B</span> Mir Sayyid Ali</div><div class="pyq-opt"><span class="opt-letter">C</span> Abdus Samad</div><div class="pyq-opt"><span class="opt-letter">D</span> Abul Fazl</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Azizuddin Khan.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Akbar conferred the high title 'Zarin Qalam' (Golden Pen) on Muhammad Husain of Kashmir for his unrivalled mastery in Persian Nastaliq calligraphy.</div>
   </div>
 </div>
 
@@ -362,13 +337,13 @@ hide:
     <span class="pyq-num">Q9</span>
     <span class="pyq-badge">UPPCS (Mains) GS-1</span>
   </div>
-  <div class="pyq-stem">Who among the following translated Chintamani Bhatt's Sanskrit text *Suka Saptati* into Persian and gave it the title *Tutinama*?</div>
+  <div class="pyq-stem">Which prominent Chishti Sufi saint was reverently known by the title 'Sultan-ul-Mashaikh' (Sultan of Sheikhs) and 'Mahbub-e-Ilahi'?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Khwaja Ziya-ud-din Nakhshabi</div><div class="pyq-opt"><span class="opt-letter">B</span> Abdur Razzak</div><div class="pyq-opt"><span class="opt-letter">C</span> Shihabuddin-al-Umari</div><div class="pyq-opt"><span class="opt-letter">D</span> Amir Khusro</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Sheikh Fariduddin Ganj-i-Shakar</div><div class="pyq-opt"><span class="opt-letter">B</span> Hazrat Nizamuddin Auliya</div><div class="pyq-opt"><span class="opt-letter">C</span> Sheikh Nasiruddin Chirag-i-Dehlavi</div><div class="pyq-opt"><span class="opt-letter">D</span> Sheikh Salim Chishti</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Nakhshabi.</div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Hazrat Nizamuddin Auliya was addressed as Sultan-ul-Mashaikh and Mahbub-e-Ilahi. He witnessed the rules of seven Delhi Sultans from Balban to Muhammad bin Tughlaq without ever visiting their royal courts.</div>
   </div>
 </div>
 
@@ -377,13 +352,13 @@ hide:
     <span class="pyq-num">Q10</span>
     <span class="pyq-badge">UPPCS Prelims 2019</span>
   </div>
-  <div class="pyq-stem">Which Mughal ruler patronised Kavindra Acharya Saraswati of Banaras, a great scholar of Sanskrit and Hindi?</div>
+  <div class="pyq-stem">The artistic technique of 'Pietra Dura' (inlay work of precious and semi-precious coloured stones into white marble) was first used extensively in India in which monument?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Shah Jahan</div><div class="pyq-opt"><span class="opt-letter">B</span> Jahangir</div><div class="pyq-opt"><span class="opt-letter">C</span> Akbar</div><div class="pyq-opt"><span class="opt-letter">D</span> Humayun</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Humayun's Tomb, Delhi</div><div class="pyq-opt"><span class="opt-letter">B</span> Tomb of Itmad-ud-Daulah, Agra</div><div class="pyq-opt"><span class="opt-letter">C</span> Taj Mahal, Agra</div><div class="pyq-opt"><span class="opt-letter">D</span> Moti Masjid, Agra Fort</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Shah Jahan.</div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The Tomb of Itmad-ud-Daulah at Agra, commissioned by Empress Nur Jahan between 1622 and 1628 for her father Mirza Ghiyas Beg, is the first Mughal structure built entirely in white marble and lavishly decorated with Pietra Dura inlay.</div>
   </div>
 </div>
 
@@ -437,13 +412,13 @@ hide:
     <span class="pyq-num">Q14</span>
     <span class="pyq-badge">UPPCS (Pre) 2016</span>
   </div>
-  <div class="pyq-stem">Who among the following kings had given patronage to Tansen before Akbar?</div>
+  <div class="pyq-stem">Who among the following was the pioneer and founder of the Suhrawardi Sufi Silsilah in India?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Raja Ramchandra Singh of Bhata</div><div class="pyq-opt"><span class="opt-letter">B</span> Rajbahadur of Malwa</div><div class="pyq-opt"><span class="opt-letter">C</span> Uday Singh of Mewar</div><div class="pyq-opt"><span class="opt-letter">D</span> Muzaffar Shah of Gujarat</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Khwaja Muinuddin Chishti</div><div class="pyq-opt"><span class="opt-letter">B</span> Sheikh Bahauddin Zakariya</div><div class="pyq-opt"><span class="opt-letter">C</span> Hazrat Nizamuddin Auliya</div><div class="pyq-opt"><span class="opt-letter">D</span> Sheikh Ahmad Sirhindi</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Ramchandra of Bhata.</div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Sheikh Bahauddin Zakariya (1170–1262) established the Suhrawardi order in Multan. Unlike the Chishtis, the Suhrawardis did not shun worldly riches and actively accepted royal grants and state honours.</div>
   </div>
 </div>
 

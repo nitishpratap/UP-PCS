@@ -3,60 +3,100 @@ hide:
   - toc
 ---
 
-# Topic 28 — Environmental Research & Institutions — Must-Score Facts
+# Topic 27 — Environmental Research & Institutions — Must-Score Facts
 
 <div class="rev-hero-banner rev-facts-hero" markdown="0">
   <div class="rev-hero-badge">🎯 MUST-SCORE RATTA LAYER</div>
   <div class="rev-hero-meta">🌿 Environment & Ecology • Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">High-density prelims revision facts, examiner traps, confused pairs, and memory anchors for <strong>Topic 28 — Environmental Research & Institutions</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
+  <p class="rev-hero-lead">High-density prelims revision facts, examiner traps, confused pairs, and memory anchors for <strong>Topic 27 — Environmental Research & Institutions</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
 </div>
 
 ## 🎯 Consolidated Must-Score Facts
 
 1. Headquarters map: **Kolkata** — BSI and ZSI; **Dehradun** (देहरादून) — FSI, FRI, and WII; **New Delhi** — NBPGR; **Chennai** — NBA.
+
 2. **BSI (1890, Kolkata)** surveys **plants** (*Flora* (वनस्पति), plant Red Data Book (रेड डेटा बुक)). **ZSI (1916, Kolkata)** surveys **animals** (*Fauna* (प्राणीजात), animal Red Data Book).
+
 3. **FSI (1981, Dehradun)** maps forest cover (वन आवरण) and publishes **ISFR every two years**. **FRI (1906, Dehradun)** does forestry **research** under the ICFRE world — it does **not** publish ISFR.
+
 4. **WII (1982, Dehradun)** does wildlife research, IFS/officer training, and tiger-census protocols.
+
 5. **NBA** under the Biological Diversity Act sits in **Chennai**, not Delhi. It handles foreign access and ABS at the national level.
+
 6. Biodiversity pyramid (पिरामिड): **NBA (national) → SBB (state) → BMC (local)**. BMCs prepare the **People’s Biodiversity Register (PBR)**.
+
 7. **NBPGR (1978, New Delhi, ICAR)** is the plant gene bank. It is **not** Kolkata BSI and **not** Karnal **NBAGR** (animals).
+
 8. ISFR **2023** class figures often cited: India about **21.76%** forest cover; Uttar Pradesh (उत्तर प्रदेश) about **6.24%**. UP districts with **>20%** forest cover in that reading (रीडिंग) were **Chandauli and Shravasti only** — **Bahraich** was not in that pair.
+
 9. BSI ≠ animals; ZSI ≠ plants; FRI ≠ ISFR; NBA ≠ Delhi; PBR ≠ NBA headquarters function.
+
 10. SBB is the state biodiversity board — not the State Pollution Control Board.
-11. NBPGR ≠ Kolkata. Gene bank is Delhi; plant survey is Kolkata.
-12. ISFR is biennial, not annual.
-13. UPSBB sits in the Lucknow (लखनऊ) state-biodiversity lane; WII supports Terai (तराई) wildlife science links.
-14. BMC is local and owns PBR documentation of local biodiversity knowledge.
-15. SBB supervises state-level commercial access and BMC work under BDA — domestic track beside NBA’s foreign-access focus.
-16. FRI research ≠ FSI satellite forest-cover accounting, even though both are Dehradun forestry institutions.
-17. WII is wildlife science/training — not the ISFR publisher and not the plant gene bank.
-18. Red Data Books from BSI/ZSI are national catalogues; IUCN (आईयूसीएन) Red List remains the global risk ladder (different chapter neighbour).
-19. NBA year fact rides on BDA **2002** institutionalisation — headquarters city remains Chennai.
-20. Gene-bank NBPGR serves crop genetic resources for all states, including UP, from New Delhi.
-21. Forest-cover percentage traps for UP hinge on Chandauli + Shravasti, not a long distractor list of Terai districts.
-22. PBR is prepared locally by BMCs; it is not an NBA HQ publication series.
-23. Match institution → city before matching function. Wrong city is enough to kill a match list.
-24. Dehradun trio: FSI (cover/ISFR), FRI (research), WII (wildlife). Keep the three jobs separate.
-25. **BSI** is the national organisation for survey, taxonomy, and documentation of **Indian plant diversity**.
-26. **Does not** survey animals (ZSI), map forest cover (FSI), or store crop gene banks (NBPGR).
-27. **ZSI** documents **Indian animal (faunal) diversity** — taxonomy and inventories.
-28. **ZSI ≠ WII:** ZSI = species inventory/taxonomy; WII = applied wildlife ecology (पारिस्थितिकी) and training.
-29. **FSI** monitors India's **forest and tree cover (वृक्ष आवरण)** using satellite imagery and ground verification.
-30. **ISFR 2023:** India forest cover **21.76%**; UP **6.24%**.
-31. **FRI** is India's premier **forestry research** institute — silviculture, pathology, entomology, wood science, NTFPs.
-32. **FRI ≠ FSI:** both in Dehradun — FRI = **how to grow/manage forests**; FSI = **how much forest exists on the map**.
-33. **WII** is MoEFCC's autonomous institute for **wildlife research, training, and conservation science**.
-34. **Does not** do national plant/animal taxonomy (BSI/ZSI) or publish ISFR (FSI).
-35. **NBA** is the national statutory body under the **Biological Diversity Act, 2002**.
-36. **Does not** prepare People's Biodiversity Registers — that is **BMC**.
-37. **Uttar Pradesh State Biodiversity Board (UPSBB)** sits at **Lucknow** (लखनऊ).
-38. **SBB ≠ SPCB:** SBB = biodiversity (BDA); SPCB = pollution (Water/Air Acts).
-39. **BMC** is the **local** committee under BDA 2002 — at panchayat, municipality, or cantonment level.
-40. **PBR is not prepared by NBA or BSI**.
-41. **NBPGR** conserves **plant genetic resources** — seeds, tissue, DNA — for food and agriculture.
-42. **Ex-situ** (स्थानांतरित) conservation — complementary to in-situ (स्थान पर) protected areas.
-43. **NBPGR ≠ BSI:** BSI surveys/taxonomy (Kolkata); NBPGR stores germplasm (Delhi).
-44. **NBPGR ≠ NBAGR:** animals/livestock gene bank is **NBAGR, Karnal**.
+
+11. ISFR is biennial, not annual.
+
+12. UPSBB sits in the Lucknow (लखनऊ) state-biodiversity lane; WII supports Terai (तराई) wildlife science links.
+
+13. BMC is local and owns PBR documentation of local biodiversity knowledge.
+
+14. SBB supervises state-level commercial access and BMC work under BDA — domestic track beside NBA’s foreign-access focus.
+
+15. FRI research ≠ FSI satellite forest-cover accounting, even though both are Dehradun forestry institutions.
+
+16. WII is wildlife science/training — not the ISFR publisher and not the plant gene bank.
+
+17. Red Data Books from BSI/ZSI are national catalogues; IUCN (आईयूसीएन) Red List remains the global risk ladder (different chapter neighbour).
+
+18. NBA year fact rides on BDA **2002** institutionalisation — headquarters city remains Chennai.
+
+19. Gene-bank NBPGR serves crop genetic resources for all states, including UP, from New Delhi.
+
+20. **Uttar Pradesh Forest Cover Extremes (ISFR 2021)**:
+    - **Highest Forest Cover by Area:** Sonbhadra (2,436.75 sq km) > Lakhimpur Kheri (1,272.56 sq km) > Mirzapur (803.73 sq km).
+    - **Highest Forest Cover by Percentage:** Sonbhadra (35.29%) > Chandauli (21.78%) > Chitrakoot (19.64%).
+    - **Lowest Forest Cover by Area & Percentage:** Bhadohi / Sant Ravidas Nagar (0.37% / 3.71 sq km).
+
+21. PBR is prepared locally by BMCs; it is not an NBA HQ publication series.
+
+22. Match institution → city before matching function. Wrong city is enough to kill a match list.
+
+23. Dehradun trio: FSI (cover/ISFR), FRI (research), WII (wildlife). Keep the three jobs separate.
+
+24. **BSI** is the national organisation for survey, taxonomy, and documentation of **Indian plant diversity**.
+
+25. **Does not** survey animals (ZSI), map forest cover (FSI), or store crop gene banks (NBPGR).
+
+26. **ZSI** documents **Indian animal (faunal) diversity** — taxonomy and inventories.
+
+27. **ZSI ≠ WII:** ZSI = species inventory/taxonomy; WII = applied wildlife ecology (पारिस्थितिकी) and training.
+
+28. **FSI** monitors India's **forest and tree cover (वृक्ष आवरण)** using satellite imagery and ground verification.
+
+29. **ISFR 2023:** India forest cover **21.76%**; UP **6.24%**.
+
+30. **FRI** is India's premier **forestry research** institute — silviculture, pathology, entomology, wood science, NTFPs.
+
+31. **FRI ≠ FSI:** both in Dehradun — FRI = **how to grow/manage forests**; FSI = **how much forest exists on the map**.
+
+32. **WII** is MoEFCC's autonomous institute for **wildlife research, training, and conservation science**.
+
+33. **Does not** do national plant/animal taxonomy (BSI/ZSI) or publish ISFR (FSI).
+
+34. **Does not** prepare People's Biodiversity Registers — that is **BMC**.
+
+35. **Uttar Pradesh State Biodiversity Board (UPSBB)** sits at **Lucknow** (लखनऊ).
+
+36. **SBB ≠ SPCB:** SBB = biodiversity (BDA); SPCB = pollution (Water/Air Acts).
+
+37. **BMC** is the **local** committee under BDA 2002 — at panchayat, municipality, or cantonment level.
+
+38. **PBR is not prepared by NBA or BSI**.
+
+39. **NBPGR** conserves **plant genetic resources** — seeds, tissue, DNA — for food and agriculture.
+
+40. **Ex-situ** (स्थानांतरित) conservation — complementary to in-situ (स्थान पर) protected areas.
+
+41. **NBPGR ≠ BSI:** BSI surveys/taxonomy (Kolkata); NBPGR stores germplasm (Delhi).
 
 ## 📊 Quick Reference Grid
 
@@ -89,7 +129,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** ISFR 2023 UP district trap — Terai Bahraich is not automatically above 20% cover.
 
-**Ans: C.** Chandauli and Shravasti crossed 20%; Bahraich stays near ~10% despite Terai location. **Trap:** Listing every Terai border district as high-cover.</div>
+**Ans: C.** Chandauli and Shravasti crossed 20%; Bahraich stays near ~10% despite Terai location. **Key Distinction: ** Listing every Terai border district as high-cover.</div>
   </div>
 </div>
 
@@ -106,7 +146,7 @@ hide:
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** ISFR 2021 absolute gain leader among the four options — Andhra Pradesh, not percentage-leader Mizoram.
 
-**Ans: D.** Andhra Pradesh led absolute gain in that ISFR cycle (~647 km² class), with Telangana and Odisha also high. **Trap:** Picking Mizoram or Madhya Pradesh because they lead on percentage or total area respectively.</div>
+**Ans: D.** Andhra Pradesh led absolute gain in that ISFR cycle (~647 km² class), with Telangana and Odisha also high. **Key Distinction: ** Picking Mizoram or Madhya Pradesh because they lead on percentage or total area respectively.</div>
   </div>
 </div>
 
@@ -123,7 +163,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** BSI/ZSI split — plants vs animals; both Kolkata, not Dehradun.
 
-**Ans: C.** BSI (1890) documents plants; ZSI (1916) documents animals — both HQ Kolkata. **Trap:** Swapping plant/animal mandates or placing survey institutes in Dehradun with FSI/FRI/WII.</div>
+**Ans: C.** BSI (1890) documents plants; ZSI (1916) documents animals — both HQ Kolkata. **Key Distinction: ** Swapping plant/animal mandates or placing survey institutes in Dehradun with FSI/FRI/WII.</div>
   </div>
 </div>
 
@@ -140,7 +180,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** ISFR publisher, city, and frequency — FSI Dehradun, every two years.
 
-**Ans: A.** FSI (1981, Dehradun) maps forest and tree cover and releases ISFR biennially. **Trap:** FRI publishes ISFR, or ISFR is annual/CPCB product.</div>
+**Ans: A.** FSI (1981, Dehradun) maps forest and tree cover and releases ISFR biennially. **Key Distinction: ** FRI publishes ISFR, or ISFR is annual/CPCB product.</div>
   </div>
 </div>
 
@@ -159,7 +199,7 @@ hide:
 
 **A/R logic:** A tests ISFR publisher; R tests shared Dehradun HQ — same city does not mean same mandate.
 
-**Ans: C.** A is false — **FSI** publishes ISFR; FRI (1906) does silviculture/forestry research under ICFRE. R is true. **Trap:** “Both in Dehradun → same body.”</div>
+**Ans: C.** A is false — **FSI** publishes ISFR; FRI (1906) does silviculture/forestry research under ICFRE. R is true. **Key Distinction: ** “Both in Dehradun → same body.”</div>
   </div>
 </div>
 
@@ -176,7 +216,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** WII founding year and wildlife-science role.
 
-**Ans: A.** WII (1982, Dehradun) trains IFS officers and designs tiger-estimation protocols — not BSI/ZSI taxonomy or ISFR mapping. **Trap:** Confusing WII with ZSI (1916) or NBA (BDA 2002).</div>
+**Ans: A.** WII (1982, Dehradun) trains IFS officers and designs tiger-estimation protocols — not BSI/ZSI taxonomy or ISFR mapping. **Key Distinction: ** Confusing WII with ZSI (1916) or NBA (BDA 2002).</div>
   </div>
 </div>
 
@@ -193,7 +233,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** NBA seat under Biological Diversity Act 2002 — Chennai, not Delhi.
 
-**Ans: B.** NBA regulates foreign access and ABS from **Chennai**. **Trap:** Placing NBA in Delhi with MoEFCC, or in Kolkata with BSI/ZSI.</div>
+**Ans: B.** NBA regulates foreign access and ABS from **Chennai**. **Key Distinction: ** Placing NBA in Delhi with MoEFCC, or in Kolkata with BSI/ZSI.</div>
   </div>
 </div>
 
@@ -210,7 +250,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** PBR is a local BMC duty under BDA — not NBA headquarters work.
 
-**Ans: A.** BMCs at panchayat/municipality level document local species and traditional knowledge in the PBR. **Trap:** “Biodiversity authority → national register.”</div>
+**Ans: A.** BMCs at panchayat/municipality level document local species and traditional knowledge in the PBR. **Key Distinction: ** “Biodiversity authority → national register.”</div>
   </div>
 </div>
 
@@ -227,7 +267,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** NBPGR = ICAR plant gene bank, New Delhi (Pusa) — ex-situ germplasm.
 
-**Ans: A.** NBPGR (1978, ICAR) conserves crop genetic resources ex-situ. **Trap:** Kolkata because BSI is there, or Karnal because that is the animal gene bank.</div>
+**Ans: A.** NBPGR (1978, ICAR) conserves crop genetic resources ex-situ. **Key Distinction: ** Kolkata because BSI is there, or Karnal because that is the animal gene bank.</div>
   </div>
 </div>
 
@@ -244,7 +284,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Plant gene bank (NBPGR Delhi) vs livestock gene bank (NBAGR Karnal).
 
-**Ans: A.** NBPGR = plants, Delhi; NBAGR = animals/livestock, Karnal — do not interchange. **Trap:** Treating any “gene bank” as one Kolkata institute.</div>
+**Ans: A.** NBPGR = plants, Delhi; NBAGR = animals/livestock, Karnal — do not interchange. **Key Distinction: ** Treating any “gene bank” as one Kolkata institute.</div>
   </div>
 </div>
 

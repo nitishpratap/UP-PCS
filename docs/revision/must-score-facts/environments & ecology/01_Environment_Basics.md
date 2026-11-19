@@ -22,55 +22,172 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Environment means the sum of **biotic and abiotic** factors that affect living organisms. Notes do not treat “only physical” or “only living” as the full definition.
+
 2. The four (चातुर्याम) spheres are **lithosphere, hydrosphere, atmosphere, and biosphere**. Biosphere roughly spans from about **200 m below soil** to about **6 km** above sea level.
+
 3. **Ecology** (पारिस्थितिकी) is the **study** of organism–environment links. An **ecosystem** (पारिस्थितिकी तंत्र) is the **functional unit**. A **habitat** (वास स्थान) is the **place**. A **niche** is the **role**.
+
 4. Abiotic factors include light, temperature, water, soil, gases, pH, and salinity. **Edaphic** means soil; **climatic** means weather; **topographic** means slope and altitude.
+
 5. Biotic structure runs **producers → consumers → decomposers**. **Rhizobium** fixes nitrogen in legumes.
+
 6. **Liebig’s law** says growth is limited by the **scarcest** essential resource. **Shelford’s law** says a species survives only inside a **min–max tolerance** range.
+
 7. Land is about **29%** of Earth’s surface and water about **71%**. **Lentic** means standing water; **lotic** means flowing water. Mangroves and wetlands are **transitional**.
+
 8. Human–environment thought moves **environmental determinism (Ratzel) → possibilism (Vidal de la Blache) → neo-determinism (Griffith Taylor)**.
+
 9. **IPAT** is Impact = Population (जनसंख्या) × Affluence × Technology. Hardin’s **Tragedy of the Commons** dates to **1968**.
+
 10. Sustainable development is defined in the **Brundtland Report (1987)** (ब्रंटलैंड रिपोर्ट). **Rio 1992** produced **Agenda 21**, **UNFCCC** (यूएनएफसीसीसी), and **CBD**.
+
 11. India’s **LiFE** Mission launched in **2022**; the idea was floated at **COP26 in 2021**, not COP25.
+
 12. **Chipko** (चिपको) began in **1973** at **Reni, Uttarakhand (उत्तराखंड)**. **JFM** guidance is **1990**. **FRA** is **2006**.
+
 13. **Article 48A** is the State DPSP (राज्य के नीति निदेशक तत्व) on environment. **Article 51A(g)** is the citizen’s Fundamental Duty. **Article 48** is about agriculture and cows — not environment.
+
 14. **Article 21** (अनुच्छेद 21) has been read to include a **healthy environment**. The **42nd (42वां) Amendment (1976)** added 48A and 51A(g).
+
 15. The **Environment (Protection) Act, 1986** is India’s post-**Bhopal (1984)** umbrella law.
+
 16. **MoEF** began in **1985** and became **MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) in 2014**. Headquarters is New Delhi.
+
 17. **Stockholm 1972** (स्टॉकहोम सम्मेलन) was the first UN human-environment conference and led to **UNEP** (संयुक्त राष्ट्र पर्यावरण कार्यक्रम) at **Nairobi**.
+
 18. World Environment Day (विश्व पर्यावरण दिवस) is **5 June**. Earth Day (पृथ्वी दिवस) is **22 April**. World Wildlife Day (विश्व वन्यजीव दिवस) is **3 March**, not 22 March.
+
 19. World Wetlands Day (विश्व आर्द्रभूमि दिवस) is **2 February**. International Ozone Day is **16 September**. Desertification (मरुस्थलीकरण) and Drought (सूखा) Day is **17 June**. International Day for Biological Diversity is **22 May**.
+
 20. UNEP headquarters is **Nairobi, Kenya**. CPCB (केंद्रीय प्रदूषण नियंत्रण बोर्ड) and MoEFCC sit in **New Delhi**.
+
 21. The **Brundtland Commission (WCED)** worked **1983–1987** and defined sustainable development in *Our Common Future*.
+
 22. Uttar Pradesh (उत्तर प्रदेश) mainly falls in the **Gangetic Plain** biogeographic zone (**Zone 7**).
+
 23. Classic UP river–city facts include Ganga (गंगा) at Varanasi (वाराणसी) and Kanpur (कानपुर), Yamuna (यमुना) at Agra, and Gomti at Lucknow (लखनऊ).
+
 24. Pollution hotspots often tested for UP include **Kanpur tanneries**, NCR air (Ghaziabad/Noida), and Ganga ghats at **Varanasi** (वाराणसी).
+
 25. **Ganga Action Plan** (गंगा एक्शन प्लान) began in **1985**. **Namami Gange** (नमामि गंगे) launched in **2014**.
+
 26. A standard triad classifies environment as **physical**, **biological**, and **cultural**. **Operational environment** is **not** part of that triad.
+
 27. Natural versus anthropogenic, terrestrial versus aquatic, and internal versus external are further common classification axes.
+
 28. Micro-, meso-, and macro-scales describe environment size from a pond edge to a region or the globe. Competitive papers usually default to the **natural/physical** sense of environment.
-29. Agenda 21 belongs to **Rio 1992**, not 1995. Mixing Brundtland 1987 with Agenda 21’s year is a common trap.
+
+29. Agenda 21 belongs to **Rio 1992**, not 1995. Brundtland Report was published in 1987, while Agenda 21 was adopted at the Rio Summit in 1992.
+
 30. **Carrying capacity** is the maximum load an environment can sustain indefinitely. Resource extraction must stay **below** regeneration, and waste must stay **within** absorption capacity — not the reverse.
+
 31. **Ecological footprint** (पारिस्थितिक पदचिह्न) measures the land/water area needed to support consumption, in **global hectares (gha)**.
+
 32. **Pedosphere** (soil) is usually grouped with the lithosphere or with edaphic abiotic factors. It is not counted as a fifth sphere.
+
 33. **Micro-scale** environment covers immediate surroundings such as a room or a pond edge.
+
 34. **Meso-scale** covers a village or city.
+
 35. **Macro-scale** covers regional or global systems.
-36. **Total environment** can be natural, social, economic, or cultural. Competitive papers usually default to **natural/physical** environment.
-37. **UNEP** (United Nations Environment Programme) was created at Stockholm. Its headquarters is in **Nairobi, Kenya**.
-38. **World Environment Day (WED)** is observed every year on **5 June**. The date marks the opening day of the Stockholm Conference in 1972.
-39. **MoEF** was established in **1985**. It was renamed **MoEFCC in 2014** when climate change (जलवायु परिवर्तन) was added to its mandate.
-40. **Article 48A** is a Directive Principle. The State shall protect the environment and safeguard forests and wildlife. The **42nd Amendment (1976)** added it.
-41. **Article 51A(g)** is a Fundamental Duty. Every citizen shall protect and improve the natural environment. The same amendment added it.
-42. **Article 21** guarantees the Right to Life. The Supreme Court expanded it to include the **right to a wholesome and healthy environment** in cases such as *M.C. Mehta* and *Subhash Kumar*.
-43. **Liebig's Law of Minimum** states that growth is controlled by the **scarcest essential resource**. That resource is the limiting factor.
-44. **Shelford's Law of Tolerance** (शेलफोर्ड का सहनशीलता नियम) states that each species survives only within a **minimum–maximum range** for each factor. Beyond that range, stress or death follows even if other factors are abundant.
-45. **N₂** makes up about **78%** of air, but most life cannot use it directly. Organisms need **nitrogen fixation** first.
-46. **Rhizobium** bacteria live in legume root nodules and fix atmospheric N₂. Pulses, gram, and soybean are common legume examples.
-47. **Azotobacter** is a free-living soil bacterium that fixes nitrogen.
-48. **Cyanobacteria** (blue-green algae) also fix nitrogen in soil and water.
-49. **Humus** is organic matter in soil. It comes from decomposed plant and animal material, so it is **not** an abiotic component.
-50. **Dissolved Oxygen (DO)** is a key aquatic abiotic indicator. Fish die in polluted rivers when DO falls too low.
+
+36. **UNEP** (United Nations Environment Programme) was created at Stockholm. Its headquarters is in **Nairobi, Kenya**.
+
+37. **World Environment Day (WED)** is observed every year on **5 June**. The date marks the opening day of the Stockholm Conference in 1972.
+
+38. **Article 48A** is a Directive Principle. The State shall protect the environment and safeguard forests and wildlife. The **42nd Amendment (1976)** added it.
+
+39. **Article 51A(g)** is a Fundamental Duty. Every citizen shall protect and improve the natural environment. The same amendment added it.
+
+40. **Liebig's Law of Minimum** states that growth is controlled by the **scarcest essential resource**. That resource is the limiting factor.
+
+41. **Shelford's Law of Tolerance** (शेलफोर्ड का सहनशीलता नियम) states that each species survives only within a **minimum–maximum range** for each factor. Beyond that range, stress or death follows even if other factors are abundant.
+
+42. **N₂** makes up about **78%** of air, but most life cannot use it directly. Organisms need **nitrogen fixation** first.
+
+43. **Rhizobium** bacteria live in legume root nodules and fix atmospheric N₂. Pulses, gram, and soybean are common legume examples.
+
+44. **Azotobacter** is a free-living soil bacterium that fixes nitrogen.
+
+45. **Cyanobacteria** (blue-green algae) also fix nitrogen in soil and water.
+
+46. **Humus** is organic matter in soil. It comes from decomposed plant and animal material, so it is **not** an abiotic component.
+
+47. **Dissolved Oxygen (DO)** is a key aquatic abiotic indicator. Fish die in polluted rivers when DO falls too low.
+
+48. From bottom to top the layers run **Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere**.
+
+49. The **troposphere** (क्षोभमंडल) holds weather. Temperature **falls** with height in this layer.
+
+50. The **stratosphere** (समतापमंडल) holds the **ozone layer**. Temperature **rises** with height here.
+
+51. The **mesosphere** is the **coldest** layer and is where most meteors burn.
+
+52. The **thermosphere** is very hot but thin. Auroras, the ISS path, and much of the ionosphere sit here.
+
+53. The **exosphere** is the outermost fringe and merges into space.
+
+54. Dry air composition is about **N₂ 78%**, **O₂ 21%**, **argon ~0.93%**, and **CO₂ ~0.04%**.
+
+55. **Greenhouse Gases vs Diatomic Atmospheric Gases**: Diatomic nitrogen gas ($N_2$) and oxygen ($O_2$) are transparent to infrared radiation and are NOT greenhouse gases; in contrast, **Nitrous oxide ($N_2O$)** is a potent long-lived greenhouse gas (GWP ~265).
+
+56. **Argon is not a greenhouse gas.** Oxygen and helium are also not greenhouse gases.
+
+57. Earth’s air is heated mainly by **long-wave terrestrial radiation (भौमिक विकिरण)** from the warmed surface, not by direct shortwave alone.
+
+58. The Sun sends **shortwave** insolation (सूर्यताप). The surface emits **longwave** radiation that warms the air.
+
+59. The **homosphere** (सममंडल) is well mixed to about **80 km**. Above that the **heterosphere** (विषममंडल) separates gases by mass.
+
+60. Tropospheric ozone (क्षोभमंडलीय ओजोन) is a pollutant and greenhouse gas. Stratospheric ozone (समतापमंडलीय ओजोन) is the UV shield.
+
+61. Temperature inversion and weather systems live in the troposphere. Commercial jets often cruise near the tropopause.
+
+62. Do not place the ozone layer in the troposphere on a match list.
+
+63. Mesosphere cold and thermosphere hot can both be true because density differs — thin hot air is not the same as surface heat.
+
+64. Exosphere atoms can escape to space. It is not a weather layer.
+
+65. Composition percentages are for **dry air**. Water vapour varies strongly by place and season.
+
+66. Atmospheric studies for climate start from this layer ladder plus greenhouse-gas composition facts.
+
+67. Ionosphere radio reflection is mainly a thermosphere–upper-atmosphere feature, not a troposphere fact.
+
+68. Stratospheric heating with height comes largely from ozone absorbing ultraviolet radiation.
+
+69. Never reverse the order of troposphere and stratosphere in a bottom-to-top ladder.
+
+70. Long-wave terrestrial radiation is the standard answer for how the lower atmosphere is heated after surface warming.
+
+71. **Dry air near the surface: Nitrogen ~78.08%**, **Oxygen ~20.95%**, **Argon ~0.93%**, **CO₂ ~0.04%**.
+
+72. **Permanent gases** (N₂, O₂, Ar) stay roughly constant in the homosphere.
+
+73. **Variable gases** include water vapour (0–4%), CO₂, CH₄, O₃, and aerosols.
+
+74. **Argon is not a GHG** (also covered in Topic 34 greenhouse-gas questions).
+
+75. **Water vapour** is the strongest natural tropospheric greenhouse gas by volume, but mainly a climate **feedback**.
+
+76. Assertion (A): Dry air is about N₂ 78%, O₂ 21%, argon ~0.93%, CO₂ ~0.04%.
+
+77. Reason (R): Argon is a major greenhouse gas.
+
+78. Assertion (A): Stratospheric temperature rises with height largely because ozone absorbs UV.
+
+79. Reason (R): The ozone layer’s maximum concentration is in the stratosphere.
+
+80. Reason (R): The tropopause sits atop the troposphere neighbourhood.
+
+81. Assertion (A): Temperature falls with height in the troposphere.
+
+82. Reason (R): Temperature rises with height in the stratosphere.
+
+83. Assertion (A): Oxygen and helium are not greenhouse gases.
+
+84. Reason (R): Only CO₂ among all atmospheric gases can ever affect radiation.
 
 ## 📊 Quick Reference Grid
 
@@ -112,6 +229,7 @@ hide:
 ![Earth's Four Interconnected Spheres & Biosphere Envelope](images/env_ch01_01_earth_four_spheres_atmosphere_biosphere.png)
 ## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)
 
+
 > **Exam Drill Rule:** High-yield authentic UPPCS & UP RO/ARO questions. Attempt actively; verify against the prominent Memory Lock box below each question.
 
 <div class="pyq-card">
@@ -123,11 +241,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Neither 1 nor 2</div><div class="pyq-opt"><span class="opt-letter">C</span> Both 1 and 2</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Only 2. Extraction must stay **below** regeneration.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -138,11 +251,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Both true; R not explanation</div><div class="pyq-opt"><span class="opt-letter">B</span> A false, R true</div><div class="pyq-opt"><span class="opt-letter">C</span> A true, R false</div><div class="pyq-opt"><span class="opt-letter">D</span> Both true; R explains A</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Agenda 21 = Rio **1992**.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -153,11 +261,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Only 3</div><div class="pyq-opt"><span class="opt-letter">C</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Wildlife Day = **3 March**.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -168,11 +271,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Neither</div><div class="pyq-opt"><span class="opt-letter">C</span> Both</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Idea at COP26 Glasgow 2021.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -183,11 +281,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Both true; R not explanation</div><div class="pyq-opt"><span class="opt-letter">B</span> A false, R true</div><div class="pyq-opt"><span class="opt-letter">C</span> Both true; R explains A</div><div class="pyq-opt"><span class="opt-letter">D</span> A true, R false</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Limits to Growth* = Club of Rome.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -198,11 +291,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Abiotic</div><div class="pyq-opt"><span class="opt-letter">B</span> Aquatic habitants</div><div class="pyq-opt"><span class="opt-letter">C</span> Terrestrial habitants</div><div class="pyq-opt"><span class="opt-letter">D</span> Biotic</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -213,11 +301,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Guardians—education to children</div><div class="pyq-opt"><span class="opt-letter">B</span> Protection of environment</div><div class="pyq-opt"><span class="opt-letter">C</span> Workers in management</div><div class="pyq-opt"><span class="opt-letter">D</span> UCC</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Art 48A + Art 51A(g).</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -228,11 +311,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Swamps</div><div class="pyq-opt"><span class="opt-letter">B</span> Ponds</div><div class="pyq-opt"><span class="opt-letter">C</span> Rivers</div><div class="pyq-opt"><span class="opt-letter">D</span> Marshy areas</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -243,11 +321,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Resource Conservation</div><div class="pyq-opt"><span class="opt-letter">B</span> Sustainable Development</div><div class="pyq-opt"><span class="opt-letter">C</span> Future Resources</div><div class="pyq-opt"><span class="opt-letter">D</span> Reducing Consumption</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -258,11 +331,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Both true; R explains A</div><div class="pyq-opt"><span class="opt-letter">B</span> Both true; R not explanation</div><div class="pyq-opt"><span class="opt-letter">C</span> A true, R false</div><div class="pyq-opt"><span class="opt-letter">D</span> A false, R true</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Rapid growth **disrupts** balance.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -273,11 +341,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Sustainable Development</div><div class="pyq-opt"><span class="opt-letter">B</span> Polluter Pays</div><div class="pyq-opt"><span class="opt-letter">C</span> Environmental Education</div><div class="pyq-opt"><span class="opt-letter">D</span> Ozone preservation</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -288,11 +351,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> 1971</div><div class="pyq-opt"><span class="opt-letter">B</span> 1974</div><div class="pyq-opt"><span class="opt-letter">C</span> 1981</div><div class="pyq-opt"><span class="opt-letter">D</span> 1986</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -303,11 +361,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Protect monuments</div><div class="pyq-opt"><span class="opt-letter">B</span> Protect & improve natural environment</div><div class="pyq-opt"><span class="opt-letter">C</span> Safeguard public property</div><div class="pyq-opt"><span class="opt-letter">D</span> Respect National Anthem</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Monument protection is not a listed FD.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -318,11 +371,6 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> 1982</div><div class="pyq-opt"><span class="opt-letter">B</span> 1986</div><div class="pyq-opt"><span class="opt-letter">C</span> 1990</div><div class="pyq-opt"><span class="opt-letter">D</span> 1992</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
-  </div>
-</div>
 
 <div class="pyq-card">
   <div class="pyq-header">
@@ -333,8 +381,166 @@ hide:
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> 25 Dec</div><div class="pyq-opt"><span class="opt-letter">B</span> 21 Apr</div><div class="pyq-opt"><span class="opt-letter">C</span> 16 Sep</div><div class="pyq-opt"><span class="opt-letter">D</span> 30 Jan</div>
   </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Standard UPPCS High-Yield Principle.</div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q16</span>
+    <span class="pyq-badge">UPPCS Prelims 2025</span>
   </div>
-</div>
+  <div class="pyq-stem">The ozone layer, which absorbs ultraviolet radiation, exists in which layer of the atmosphere?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Troposphere</div><div class="pyq-opt"><span class="opt-letter">B</span> Mesosphere</div><div class="pyq-opt"><span class="opt-letter">C</span> Stratosphere</div><div class="pyq-opt"><span class="opt-letter">D</span> Thermosphere</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q17</span>
+    <span class="pyq-badge">UPPCS Prelims 2024</span>
+  </div>
+  <div class="pyq-stem">The Earth's atmosphere is mainly heated by which one of the following?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Long-wave terrestrial radiation</div><div class="pyq-opt"><span class="opt-letter">B</span> Scattered solar radiation</div><div class="pyq-opt"><span class="opt-letter">C</span> Reflected solar radiation</div><div class="pyq-opt"><span class="opt-letter">D</span> Short-wave solar radiation</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q18</span>
+    <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
+  </div>
+  <div class="pyq-stem">The maximum concentration of Ozone is found in which of the following?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Troposphere</div><div class="pyq-opt"><span class="opt-letter">B</span> Mesosphere</div><div class="pyq-opt"><span class="opt-letter">C</span> Stratosphere</div><div class="pyq-opt"><span class="opt-letter">D</span> Exosphere</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q19</span>
+    <span class="pyq-badge">UPPCS Prelims 2023</span>
+  </div>
+  <div class="pyq-stem">Which of the following pairs is **NOT** correctly matched?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Renneting — Cheese</div><div class="pyq-opt"><span class="opt-letter">B</span> Genetic Engineering — Plasmids</div><div class="pyq-opt"><span class="opt-letter">C</span> Golden rice — Vitamin A</div><div class="pyq-opt"><span class="opt-letter">D</span> Ozone layer — Troposphere</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q20</span>
+    <span class="pyq-badge">UPPCS Prelims 2022</span>
+  </div>
+  <div class="pyq-stem">The concept of 'Sustainable Development' was formally defined as "development that meets the needs of the present without compromising the ability of future generations to meet their own needs" in 1987 by which famous report?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Limits to Growth</div><div class="pyq-opt"><span class="opt-letter">B</span> Our Common Future (Brundtland Report)</div><div class="pyq-opt"><span class="opt-letter">C</span> Agenda 21</div><div class="pyq-opt"><span class="opt-letter">D</span> Silent Spring</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The World Commission on Environment and Development (WCED), headed by Gro Harlem Brundtland, released the landmark report *Our Common Future* in 1987, enshrining the universal definition of sustainable development.</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q21</span>
+    <span class="pyq-badge">UP RO/ARO Prelims 2021</span>
+  </div>
+  <div class="pyq-stem">Diffusion of light in the atmosphere takes place due to</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Carbon dioxide</div><div class="pyq-opt"><span class="opt-letter">B</span> Dust particles</div><div class="pyq-opt"><span class="opt-letter">C</span> Helium</div><div class="pyq-opt"><span class="opt-letter">D</span> Water vapours</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q22</span>
+    <span class="pyq-badge">UPPCS Prelims 2021</span>
+  </div>
+  <div class="pyq-stem">Which is **NOT** a greenhouse gas found naturally in the atmosphere?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Nitrogen oxide</div><div class="pyq-opt"><span class="opt-letter">B</span> Carbon dioxide</div><div class="pyq-opt"><span class="opt-letter">C</span> Methane</div><div class="pyq-opt"><span class="opt-letter">D</span> Ozone</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q23</span>
+    <span class="pyq-badge">UPPCS Prelims 2020</span>
+  </div>
+  <div class="pyq-stem">Weather (clouds, storms, rainfall) occurs mainly in the:</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Troposphere</div><div class="pyq-opt"><span class="opt-letter">B</span> Stratosphere</div><div class="pyq-opt"><span class="opt-letter">C</span> Mesosphere</div><div class="pyq-opt"><span class="opt-letter">D</span> Thermosphere</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q24</span>
+    <span class="pyq-badge">UPPCS (Mains) GS-1</span>
+  </div>
+  <div class="pyq-stem">Which pair is correctly matched?</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Meteors burning up — Mesosphere</div><div class="pyq-opt"><span class="opt-letter">B</span> Meteors burning up — Troposphere</div><div class="pyq-opt"><span class="opt-letter">C</span> Aurora borealis — Troposphere only</div><div class="pyq-opt"><span class="opt-letter">D</span> International Space Station orbit — Exosphere only</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q25</span>
+    <span class="pyq-badge">UPPCS Prelims 2019</span>
+  </div>
+  <div class="pyq-stem">Near-surface dry air composition includes:</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Nitrogen ~78%, Oxygen ~21%, Argon ~0.93%</div><div class="pyq-opt"><span class="opt-letter">B</span> Oxygen ~78%, Nitrogen ~21%, CO2 ~21%</div><div class="pyq-opt"><span class="opt-letter">C</span> Argon ~21%, Nitrogen ~0.04%, CO2 ~78%</div><div class="pyq-opt"><span class="opt-letter">D</span> Nitrogen and oxygen both major greenhouse gases</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q26</span>
+    <span class="pyq-badge">UP RO/ARO 2016</span>
+  </div>
+  <div class="pyq-stem">With reference to atmospheric layers (bottom to top), which of the following statements is/are correct?<br><br>1. Troposphere → Stratosphere → Mesosphere → Thermosphere → Exosphere.<br>2. Weather lives in the stratosphere.<br>3. Ozone layer maximum is in the troposphere.</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Only 3</div><div class="pyq-opt"><span class="opt-letter">C</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q27</span>
+    <span class="pyq-badge">UPPCS Prelims 2018</span>
+  </div>
+  <div class="pyq-stem">Match List-I with List-II:<br><table class="pyq-match-table">
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+      <tr><td><span class="match-key">A</span> Troposphere</td><td><span class="match-key">1</span> Ozone layer; T rises with height</td></tr>
+      <tr><td><span class="match-key">B</span> Stratosphere</td><td><span class="match-key">2</span> Weather; T falls with height</td></tr>
+      <tr><td><span class="match-key">C</span> Mesosphere</td><td><span class="match-key">3</span> Coldest; most meteors burn</td></tr>
+  </tbody>
+</table><br>Code:</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> A-2, B-3, C-1</div><div class="pyq-opt"><span class="opt-letter">B</span> A-1, B-2, C-3</div><div class="pyq-opt"><span class="opt-letter">C</span> A-2, B-1, C-3</div><div class="pyq-opt"><span class="opt-letter">D</span> A-3, B-1, C-2</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q28</span>
+    <span class="pyq-badge">UPPCS (Pre) 2017</span>
+  </div>
+  <div class="pyq-stem">Which of the following pairs is/are correctly matched?<br><br>1. Thermosphere is a cold dense weather layer with no link to auroras or the ionosphere.<br>2. Exosphere — outermost fringe merges into space<br>3. Exosphere — main weather layer</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Only 1</div><div class="pyq-opt"><span class="opt-letter">B</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">C</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">D</span> 2 and 3</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q29</span>
+    <span class="pyq-badge">UPPCS (Pre) 2016</span>
+  </div>
+  <div class="pyq-stem">Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).<br><br>Assertion (A): Dry air is about N₂ 78%, O₂ 21%, argon ~0.93%, CO₂ ~0.04%.<br><br>Reason (R): Argon is a major greenhouse gas.</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> Both (A) and (R) are true, but (R) is not the correct explanation of (A)</div><div class="pyq-opt"><span class="opt-letter">B</span> (A) is false, but (R) is true</div><div class="pyq-opt"><span class="opt-letter">C</span> (A) is true, but (R) is false</div><div class="pyq-opt"><span class="opt-letter">D</span> Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
+  </div>
+
+<div class="pyq-card">
+  <div class="pyq-header">
+    <span class="pyq-num">Q30</span>
+    <span class="pyq-badge">UP RO/ARO 2014</span>
+  </div>
+  <div class="pyq-stem">With reference to N₂ vs N₂O, which of the following statements is/are correct?<br><br>1. Nitrogen gas (N₂) is not a greenhouse gas.<br>2. Nitrous oxide (N₂O) is a greenhouse gas.<br>3. N₂ and N₂O are identical greenhouse gases.</div>
+  <div class="pyq-options">
+    <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 2 only</div><div class="pyq-opt"><span class="opt-letter">B</span> 2 and 3 only</div><div class="pyq-opt"><span class="opt-letter">C</span> 1 and 3 only</div><div class="pyq-opt"><span class="opt-letter">D</span> 1, 2 and 3</div>
+  </div>

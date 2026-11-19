@@ -16,7 +16,7 @@ hide:
 | Year/Ref | Key Fact / Heritage Update | Exam Relevance |
 |---|---|---|
 | **Ramappa (Rudreshwara) Temple (UNESCO 2021)** | The 13th-century Kakatiya temple at Palampet (Telangana), built in 1213 CE under Ganapati Deva by general Recharla Rudra, was inscribed as India's 39th UNESCO World Heritage Site | Focus on Kakatiya architectural innovations: **sandbox foundation technology**, **floating lightweight bricks**, and granite bracket carvings |
-| **Puranic Critical Editions & Research (2024)** | Critical edition projects by All-India Kashiraj Trust (Varanasi) and Bhandarkar Oriental Research Institute (Pune) corroborating Puranic dynastic chronologies with epigraphic synchronisms | Elimination of Puranic distractor questions (Vishnu Purana = Mauryas vs Matsya = Satavahanas vs Vayu = Guptas) |
+| **Puranic Critical Editions & Research (2024)** | Critical edition projects by All-India Kashiraj Trust (Varanasi) and Bhandarkar Oriental Research Institute (Pune) corroborating Puranic dynastic chronologies with epigraphic synchronisms | Puranic dynastic chronicles: Vishnu Purana for Mauryas, Matsya Purana for Satavahanas, and Vayu Purana for Imperial Guptas |
 | **Indus-Meluhha Maritime Discoveries** | Recent excavations at Ras al-Jinz and Salut in Oman confirming Harappan copper trade and chlorite/soapstone vessels stamped with Indus signs | Corroborates Mesopotamian cuneiform references to trade with **Meluhha**, **Magan**, and **Dilmun** |
 | **Ayurveda Heritage & Classical Manuscripts** | National AYUSH Mission digital documentation of *Charaka Samhita* (*Agnivesha Tantra* redaction) and *Sushruta Samhita* (*Dhanvantari* school) manuscripts | Questions testing classical scientific treatises, structural divisions (120 chapters / 8 sthanas), and medical pioneers |
 
@@ -25,80 +25,122 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Four Old World Bronze Age Urban Cores**: The four primary riverine urban civilizations of the Old World Bronze Age were: **Mesopotamia** (Tigris–Euphrates), **Egypt** (Nile), **Indus / Harappan** (Indus–Ghaggar), and **Shang China** (Yellow River / Huang He). Iron-Age Greece, Rome, and Achaemenid Persia belong to a much later cultural epoch.
+
 2. **Mesopotamian Civilization Features**: Developed in southern Iraq (Sumer, Akkad, Babylonia); organized into autonomous, warring **city-states** (Ur, Uruk, Lagash); invented the world's earliest writing system, **Cuneiform** (wedge-shaped signs pressed on soft wet clay tablets); erected monumental stepped temple-towers called **Ziggurats** (shrines to patron gods, NOT royal tombs).
+
 3. **Egyptian Civilization Features**: Focused along the narrow floodplain of the **Nile River**; organized as a centralized divine monarchy headed by a living god-king, the **Pharaoh**; utilized **Hieroglyphic** script inscribed on **papyrus** scrolls; constructed monumental stone **Pyramids** as royal funerary tombs to preserve mummified pharaohs for the afterlife.
+
 4. **Indus Civilization Defining Hallmarks**: Mature urban phase flourished c. **2600–1900 BCE**; characterized by orthogonal grid city planning, baked brick masonry, subterranean covered drainage, and standardized chert weights; its logo-syllabic script remains **undeciphered**; built neither towering ziggurats nor colossal pyramid tombs; left no statues of named deified monarchs.
+
 5. **Mesopotamian Toponym for Indus — Meluhha**: Cuneiform inscriptions of King Sargon of Akkad (c. 2334–2279 BCE) and his successors record maritime trade with three overseas lands: **Dilmun** (Bahrain, the Persian Gulf entrepôt), **Magan** (Oman, source of copper), and **Meluhha** (identified universally with the Indus Valley Civilization).
+
 6. **Shang Dynasty China**: The first historically recorded Chinese dynasty (c. 1600–1046 BCE) centered along the **Yellow River** (Anyang); wrote on turtle plastrons and cattle shoulder blades using **oracle-bone script** (*Jiaguwen*, which **is deciphered**); manufactured exquisite cast-bronze ceremonial vessels (**Ding**) used in royal ancestor worship.
+
 7. **Puranas — Structure & Count**: The Puranas are post-Vedic Sanskrit encyclopedic compilations finalized predominantly between the Gupta age and the early medieval period (4th–10th century CE); codified into **18 Mahapuranas** (Major Puranas) and **18 Upapuranas** (Minor Puranas).
+
 8. **Panchalakshana — Five Classical Characteristics**: A classical Mahapurana must encompass five diagnostic themes (*Panchalakshana*): **Sarga** (Primary creation of the cosmos), **Pratisarga** (Secondary recreation after dissolution), **Vamsha** (Genealogies of gods, sages, and kings), **Manvantara** (Cosmic epochs ruled by successive Manus), and **Vamshanucharita** (Dynastic histories of Solar and Lunar royal lines).
+
 9. **Vishnu Purana & Mauryan Dynasty**: The **Vishnu Purana** (विष्णु पुराण) preserves the most reliable and complete dynastic genealogy of the **Mauryan dynasty** (commencing with Chandragupta Maurya and ending with Brihadratha).
+
 10. **Matsya Purana & Andhra/Satavahanas**: The **Matsya Purana** (मत्स्य पुराण) contains the most comprehensive and detailed dynastic king-list of the **Andhra / Satavahana dynasty**, naming approximately 30 kings spanning ~460 years.
+
 11. **Vayu Purana & The Gupta Line**: The **Vayu Purana** (वायु पुराण) catalogues early Gupta royal names and geographic domains (*"Kings of the Gupta line will enjoy all these territories along the Ganga: Prayaga, Saketa, and Magadha"*); it does **NOT** describe the Gupta administrative or fiscal machinery.
+
 12. **Puranic Shriparvatiya — The Ikshvakus**: The Puranic epithet **Shriparvatiya** (श्रीपर्वतीय) refers explicitly to the **Ikshvaku dynasty** of Andhra, who ruled Vijayapuri in the Nagarjunakonda valley (adjacent to the sacred hill of Sriparvata) during the 3rd–4th centuries CE after the fall of the Satavahanas.
+
 13. **Charvaka / Lokayata Materialism**: **Charvaka** (चार्वाक), also termed **Lokayata** (लोकायत) or *Brihaspatya*, was ancient India's radical materialist philosophical school; attributed to the mythical sage **Brihaspati**; its doctrines survive solely as refutations preserved in rival Buddhist, Jaina, and Vedantic treatises.
+
 14. **Epistemology of Charvaka**: Charvaka recognizes **direct perception (*Pratyaksha*) as the ONLY valid means of true knowledge (*Pramana*)**; categorically rejects inference (*Anumana*) and scriptural testimony (*Shabda*) for establishing transcendental realities.
+
 15. **Metaphysics of Charvaka**: Charvaka asserts that reality consists solely of four physical elements: **earth, water, fire, and air** (rejecting ether/*akasha*); consciousness emerges mechanically from their combination (like intoxication from fermented yeast); firmly **denies the existence of an eternal soul (*Atman*), life after death, heaven/hell, karmic retribution, and rebirth**.
+
 16. **Ethical Hedonism of Charvaka**: Rejecting Vedic rituals, sacrificial offerings, and priestly authority as deceptive inventions of greedy Brahmins, Charvaka advocated living joyfully in the present (*"While life remains, let a man live happily, let him eat ghee even if he has to borrow money, for once the body is reduced to ash, how can it ever return?"*).
+
 17. **Ajita Kesakambalin — Proto-Materialist**: Contemporary with the Buddha and Mahavira, **Ajita Kesakambalin** was an ascetic teacher who preached radical annihilationism (*Ucchedavada*): human beings are made of four elements that dissolve upon death into the environment; good and evil deeds bear no karmic fruit.
+
 18. **Buddhism vs Charvaka Distinction**: While Charvaka rejects karma, rebirth, and moral causality entirely, **Buddhism firmly upholds the law of Karma and cyclic rebirth (*Samsara*)** while simultaneously denying an eternal, unchanging soul (*Anatta* / अनात्मवाद)—a critical examiner distinction!
-19. **Orthodox Darshana Founders (Classic Pairs)**:
-    * **Nyaya**: Founded by Akshapada Gautama
-    * **Vaisheshika**: Founded by Uluka Kanada (atomic theory)
-    * **Samkhya**: Founded by Kapila Muni (dualism of Purusha & Prakriti)
-    * **Yoga**: Founded by Patanjali
-    * **Purva Mimamsa**: Founded by Jaimini (Vedic ritual exegesis)
-    * **Uttara Mimamsa (Vedanta)**: Founded by Badarayana (Brahma Sutras)
-20. **Charaka vs Charvaka Trap**: **Charaka** (चरक) was the celebrated physician and court medical authority (often linked to Kanishka) who compiled the foundational Ayurvedic medical compendium *Charaka Samhita*; **Charvaka** (चार्वाक) is the materialist philosophical school. Do not confuse them!
-21. **Charaka Samhita Structure**: The *Charaka Samhita* is the premier classical treatise on **Kayachikitsa** (internal medicine); organized into **120 chapters (*adhyayas*) across 8 sections (*sthanas*)**: Sutra, Nidana, Vimana, Sharira, Indriya, Chikitsa, Kalpa, and Siddhi Sthana.
-22. **Sushruta Samhita & Surgery**: **Sushruta** (सुश्रुत), belonging to the surgical school of Kashi (associated with Divodasa Dhanvantari), authored the *Sushruta Samhita*, the world's oldest comprehensive manual on **Shalya-tantra** (surgery), describing over 120 surgical instruments, cataract surgery, and plastic surgery (**rhinoplasty**).
-23. **Aryabhata & Astronomy**: In 499 CE at Pataliputra, **Aryabhata** authored the *Aryabhatiya* and *Arya-siddhanta*; propounded that the earth is spherical and rotates on its own axis; provided accurate scientific explanations for solar and lunar eclipses; calculated the value of $\pi$ (3.1416) and solar year length.
-24. **Varahamihira's Treatises**: 6th-century astronomer-astrologer of Ujjain who composed: **Pancha-siddhantika** (compendium of 5 ancient astronomical schools: Surya, Romaka, Paulisa, Vasishtha, Paitamaha), **Brihat Samhita** (encyclopedia of astronomy, weather, architecture, gemstones), and **Brihat Jataka** (standard text on astrology).
-25. **Brahmagupta & Gravitation**: 7th-century mathematician-astronomer of Bhinmal (Rajasthan); author of **Brahmasphutasiddhanta** (628 CE) and *Khandakhadyaka*; established rules for arithmetic with **zero** and negative numbers; recognized that all heavy bodies are drawn towards the earth by a natural attractive force (*Gurutvakarshan*).
-26. **Kakatiya Dynasty Origin & Territory**: The Kakatiyas emerged as subordinate feudatories of the Western Chalukyas of Kalyani; established independent sovereignty in the 12th century; core domain was **Telangana** and coastal Andhra; early capital was **Hanamkonda**, later transferred to the monumental stone citadel of **Warangal (Orugallu)**.
-27. **Kakatiya Sovereign Succession**: The linear sequence of prominent Kakatiya rulers runs: **Prola II** (secured de facto independence) → **Rudradeva / Prataparudra I** (1158–1195) → **Mahadeva** (1195–1199) → **Ganapati Deva** (1199–1262, greatest expander) → **Rudrama Devi** (1262–1289) → **Prataparudra II** (1296–1323, last ruler).
-28. **Ganapati Deva (1199–1262)**: The greatest Kakatiya conqueror; ruled for over six decades; unified the Telugu-speaking plains from the Godavari to the Krishna; shifted the imperial capital permanently to Warangal fort; promoted overseas commerce by issuing the landmark **Motupalli charter**.
-29. **The Motupalli Abhaya-Shasana (1244 CE)**: King Ganapati Deva erected a famous pillar inscription at the sea-port of **Motupalli** (modern Prakasam district, AP), guaranteeing safety of life and property to foreign maritime merchants and strictly prohibiting the confiscation of cargo from shipwrecked vessels.
-30. **Queen Rudrama Devi (1262–1289 CE)**: Daughter and designated heir of Ganapati Deva; one of the extremely rare **sovereign reigning queens** in medieval Indian history; assumed the male title **Rudradeva Maharaja** in public epigraphs and led armies in battle clad in male warrior attire.
-31. **Marco Polo's Account of Kakatiyas**: The Venetian traveler **Marco Polo** visited the Andhra coast (Motupalli / Warangal, which he recorded as *Mutfili*) around 1292 CE during Rudrama Devi's reign, praising her just rule, peace, and the exquisite fine muslins and famous diamonds of the region.
-32. **Prataparudra II & Delhi Sultanate Invasions**: Grandson and successor of Rudrama Devi; faced repeated Khalji and Tughluq invasions: in **1310**, Alauddin Khalji's general **Malik Kafur** besieged Warangal and extracted massive tribute (including 100 elephants, 7,000 horses, and precious gems); in **1323**, **Ulugh Khan** (later Sultan Muhammad bin Tughluq) annexed Warangal, ending Kakatiya rule.
-33. **Warangal vs Devagiri Ruler Trap**: **Warangal** was ruled by **Prataparudra II Kakatiya**; **Devagiri** was ruled by the Yadava king **Ramachandra Deva** and his son Shankaradeva. Never confuse Ramachandra Deva with Warangal!
-34. **Thousand Pillar Temple (Hanamkonda)**: Constructed by King **Rudradeva** in **1163 CE** at Hanamkonda; dedicated to Trikuta deities (Rudra/Shiva, Vasudeva/Vishnu, Surya); famous for richly carved monolithic star-shaped dolerite pillars, a polished Nandi pavilion, and perforated screen panels.
-35. **Ramappa (Rudreshwara) Temple (Palampet)**: Constructed in **1213 CE** during Ganapati Deva's reign by his general **Recharla Rudra**; named uniquely after its chief sculptor **Ramappa**; built on a 6-foot star-shaped platform with a **sandbox foundation**; superstructures made of **floating porous bricks**; inscribed as a **UNESCO World Heritage Site in 2021**.
-36. **Kakatiya Engineering — Tank Cascades**: Kakatiya monarchs engineered an interconnected network of rainwater harvesting reservoirs across the dry Telangana plateau by bunding streams between hillocks; famous surviving lakes include **Ramappa Lake**, **Pakhal Lake**, and **Lakhnavaram Lake**.
-37. **Kakatiya Thoranas**: The iconic four monumental free-standing archways (*Kirti Thoranas*) marking the cardinal entrances to the Swayambhusiva temple inside Warangal Fort; adopted as the official **emblem of the State of Telangana**.
-38. **Nayankara Military System**: The Kakatiyas organized their military-administrative state by assigning territorial tracts to warrior chiefs called **Nayakas**, who collected revenue, maintained designated contingents of infantry and cavalry for the crown, and served as the direct precursor to the Vijayanagara *Amaranayaka* system.
-39. **Medieval Deccan Capital Matches (UPPCS Favourite)**:
+
+19. **Charaka vs Charvaka Distinction**: **Charaka** was the celebrated royal physician who compiled the foundational Ayurvedic medical compendium *Charaka Samhita*; **Charvaka** (*Lokayata*) is the ancient school of materialistic Indian philosophy.
+
+20. **Charaka Samhita Structure**: The *Charaka Samhita* is the premier classical treatise on **Kayachikitsa** (internal medicine); organized into **120 chapters (*adhyayas*) across 8 sections (*sthanas*)**: Sutra, Nidana, Vimana, Sharira, Indriya, Chikitsa, Kalpa, and Siddhi Sthana.
+
+21. **Sushruta Samhita & Surgery**: **Sushruta** (सुश्रुत), belonging to the surgical school of Kashi (associated with Divodasa Dhanvantari), authored the *Sushruta Samhita*, the world's oldest comprehensive manual on **Shalya-tantra** (surgery), describing over 120 surgical instruments, cataract surgery, and plastic surgery (**rhinoplasty**).
+
+22. **Aryabhata & Astronomy**: In 499 CE at Pataliputra, **Aryabhata** authored the *Aryabhatiya* and *Arya-siddhanta*; propounded that the earth is spherical and rotates on its own axis; provided accurate scientific explanations for solar and lunar eclipses; calculated the value of $\pi$ (3.1416) and solar year length.
+
+23. **Varahamihira's Treatises**: 6th-century astronomer-astrologer of Ujjain who composed: **Pancha-siddhantika** (compendium of 5 ancient astronomical schools: Surya, Romaka, Paulisa, Vasishtha, Paitamaha), **Brihat Samhita** (encyclopedia of astronomy, weather, architecture, gemstones), and **Brihat Jataka** (standard text on astrology).
+
+24. **Brahmagupta & Gravitation**: 7th-century mathematician-astronomer of Bhinmal (Rajasthan); author of **Brahmasphutasiddhanta** (628 CE) and *Khandakhadyaka*; established rules for arithmetic with **zero** and negative numbers; recognized that all heavy bodies are drawn towards the earth by a natural attractive force (*Gurutvakarshan*).
+
+25. **Kakatiya Dynasty Origin & Territory**: The Kakatiyas emerged as subordinate feudatories of the Western Chalukyas of Kalyani; established independent sovereignty in the 12th century; core domain was **Telangana** and coastal Andhra; early capital was **Hanamkonda**, later transferred to the monumental stone citadel of **Warangal (Orugallu)**.
+
+26. **Kakatiya Sovereign Succession**: The linear sequence of prominent Kakatiya rulers runs: **Prola II** (secured de facto independence) → **Rudradeva / Prataparudra I** (1158–1195) → **Mahadeva** (1195–1199) → **Ganapati Deva** (1199–1262, greatest expander) → **Rudrama Devi** (1262–1289) → **Prataparudra II** (1296–1323, last ruler).
+
+27. **Ganapati Deva (1199–1262)**: The greatest Kakatiya conqueror; ruled for over six decades; unified the Telugu-speaking plains from the Godavari to the Krishna; shifted the imperial capital permanently to Warangal fort; promoted overseas commerce by issuing the landmark **Motupalli charter**.
+
+28. **The Motupalli Abhaya-Shasana (1244 CE)**: King Ganapati Deva erected a famous pillar inscription at the sea-port of **Motupalli** (modern Prakasam district, AP), guaranteeing safety of life and property to foreign maritime merchants and strictly prohibiting the confiscation of cargo from shipwrecked vessels.
+
+29. **Queen Rudrama Devi (1262–1289 CE)**: Daughter and designated heir of Ganapati Deva; one of the extremely rare **sovereign reigning queens** in medieval Indian history; assumed the male title **Rudradeva Maharaja** in public epigraphs and led armies in battle clad in male warrior attire.
+
+30. **Marco Polo's Account of Kakatiyas**: The Venetian traveler **Marco Polo** visited the Andhra coast (Motupalli / Warangal, which he recorded as *Mutfili*) around 1292 CE during Rudrama Devi's reign, praising her just rule, peace, and the exquisite fine muslins and famous diamonds of the region.
+
+31. **Prataparudra II & Delhi Sultanate Invasions**: Grandson and successor of Rudrama Devi; faced repeated Khalji and Tughluq invasions: in **1310**, Alauddin Khalji's general **Malik Kafur** besieged Warangal and extracted massive tribute (including 100 elephants, 7,000 horses, and precious gems); in **1323**, **Ulugh Khan** (later Sultan Muhammad bin Tughluq) annexed Warangal, ending Kakatiya rule.
+
+32. **Warangal vs Devagiri Ruler Distinction:**: **Warangal** was ruled by **Prataparudra II Kakatiya**; **Devagiri** was ruled by the Yadava king **Ramachandra Deva** and his son Shankaradeva. Never confuse Ramachandra Deva with Warangal!
+
+33. **Thousand Pillar Temple (Hanamkonda)**: Constructed by King **Rudradeva** in **1163 CE** at Hanamkonda; dedicated to Trikuta deities (Rudra/Shiva, Vasudeva/Vishnu, Surya); famous for richly carved monolithic star-shaped dolerite pillars, a polished Nandi pavilion, and perforated screen panels.
+
+34. **Ramappa (Rudreshwara) Temple (Palampet)**: Constructed in **1213 CE** during Ganapati Deva's reign by his general **Recharla Rudra**; named uniquely after its chief sculptor **Ramappa**; built on a 6-foot star-shaped platform with a **sandbox foundation**; superstructures made of **floating porous bricks**; inscribed as a **UNESCO World Heritage Site in 2021**.
+
+35. **Kakatiya Engineering — Tank Cascades**: Kakatiya monarchs engineered an interconnected network of rainwater harvesting reservoirs across the dry Telangana plateau by bunding streams between hillocks; famous surviving lakes include **Ramappa Lake**, **Pakhal Lake**, and **Lakhnavaram Lake**.
+
+36. **Kakatiya Thoranas**: The iconic four monumental free-standing archways (*Kirti Thoranas*) marking the cardinal entrances to the Swayambhusiva temple inside Warangal Fort; adopted as the official **emblem of the State of Telangana**.
+
+37. **Nayankara Military System**: The Kakatiyas organized their military-administrative state by assigning territorial tracts to warrior chiefs called **Nayakas**, who collected revenue, maintained designated contingents of infantry and cavalry for the crown, and served as the direct precursor to the Vijayanagara *Amaranayaka* system.
+
+38. **Medieval Deccan Capital Matches (UPPCS Favourite)**:
     * **Pallavas**: Kanchi (Kanchipuram, Tamil Nadu)
     * **Pandyas**: Madurai (Tamil Nadu)
     * **Yadavas (Seunas)**: Devagiri (Daulatabad, Maharashtra)
     * **Kakatiyas**: Warangal / Orugallu (Telangana)
     * **Hoysalas**: Dvarasamudra (Halebidu, Karnataka)
-40. **Modern Historiography — Landmark Four**:
+
+39. **Modern Historiography — Landmark Four**:
     * **K.P. Jayaswal**: *Hindu Polity* (1924) — Nationalist interpretation demonstrating democratic assemblies (*Sabha/Samiti*) and non-monarchical republics (*Ganas*) in ancient India.
     * **A.L. Basham**: *The Wonder That Was India* (1954) — Masterly cultural survey of Indian civilization, religion, art, and society.
     * **D.D. Kosambi**: *An Introduction to the Study of Indian History* (1956) — Pioneering Marxist and dialectical materialist approach analyzing dynamics of material production, tribes, and state formation.
     * **Vincent Arthur Smith**: *The Early History of India* (1904) — The first comprehensive colonial narrative history of ancient India emphasizing foreign invasions and dynastic chronology.
-41. **Upapuranas — Characteristics**: The **18 Upapuranas** are secondary puranic works (e.g., *Sanatkumara, Narasimha, Brihadnaradiya, Shiva, Durvasa, Kapila, Vamana, Varuna, Kalika, Samba*); focus on local pilgrimage centers (*sthalapuranas*), specific sectarian deities, and rituals with less adherence to the classical *panchalakshana* model.
-42. **Ajivika Doctrine & Patronage**: Founded by **Makkhali Gosala**; centered on strict fatalism (**Niyati** — the cosmic law that destiny governs all existence and human effort is powerless); received royal cave hermitages excavated into the **Barabar Hills** (Bihar) by Ashoka Maurya and his grandson Dasharatha.
-43. **Bhavabhuti's Dramatic Masterpieces**: Celebrated 8th-century classical Sanskrit playwright patronized by King Yashovarman of Kannauj; authored three immortal dramas: **Malatimadhava**, **Mahaviracharita**, and **Uttararamacharita**.
-44. **Kalidasa's Seven Canonical Works**: Court poet of Chandragupta II Vikramaditya; composed: two epics (**Raghuvamsham**, **Kumarasambhavam**), two lyric poems (**Meghadutam**, **Ritusamharam**), and three dramas (**Abhijnanashakuntalam**, **Malavikagnimitram**, **Vikramorvashiyam**).
-45. **Classical Sanskrit Dramatists & Plays**:
+
+40. **Upapuranas — Characteristics**: The **18 Upapuranas** are secondary puranic works (e.g., *Sanatkumara, Narasimha, Brihadnaradiya, Shiva, Durvasa, Kapila, Vamana, Varuna, Kalika, Samba*); focus on local pilgrimage centers (*sthalapuranas*), specific sectarian deities, and rituals with less adherence to the classical *panchalakshana* model.
+
+41. **Ajivika Doctrine & Patronage**: Founded by **Makkhali Gosala**; centered on strict fatalism (**Niyati** — the cosmic law that destiny governs all existence and human effort is powerless); received royal cave hermitages excavated into the **Barabar Hills** (Bihar) by Ashoka Maurya and his grandson Dasharatha.
+
+42. **Bhavabhuti's Dramatic Masterpieces**: Celebrated 8th-century classical Sanskrit playwright patronized by King Yashovarman of Kannauj; authored three immortal dramas: **Malatimadhava**, **Mahaviracharita**, and **Uttararamacharita**.
+
+43. **Kalidasa's Seven Canonical Works**: Court poet of Chandragupta II Vikramaditya; composed: two epics (**Raghuvamsham**, **Kumarasambhavam**), two lyric poems (**Meghadutam**, **Ritusamharam**), and three dramas (**Abhijnanashakuntalam**, **Malavikagnimitram**, **Vikramorvashiyam**).
+
+44. **Classical Sanskrit Dramatists & Plays**:
     * **Shudraka**: *Mrichchhakatika* ("The Little Clay Cart")
     * **Vishakhadatta**: *Mudrarakshasa* (political thriller on Chanakya/Chandragupta) & *Devichandraguptam*
     * **Bhasa**: *Svapnavasavadattam* & *Pratijnayaugandharayana*
     * **Harshavardhana**: *Ratnavali*, *Priyadarsika*, and *Nagananda*
     * **Bhattanarayana**: *Venisamhara*
-46. **Ancient Legal Smriti Texts**:
+
+45. **Ancient Legal Smriti Texts**:
     * **Manusmriti**: Compiled c. 2nd c. BCE to 2nd c. CE; foremost orthodox legal code.
     * **Yajnavalkya Smriti**: Gupta-age legal text; celebrated commentary *Mitakshara* written by Vijnaneshwara (11th c., governing Hindu inheritance in most of India except Bengal).
     * **Narada Smriti**: 5th c. CE code dealing systematically with judicial procedure, contracts, and dynamic civil law.
-47. **Dayabhaga vs Mitakshara**: **Mitakshara** (by Vijnaneshwara, under Western Chalukya Vikramaditya VI) grants birthright in ancestral coparcenary property; **Dayabhaga** (by Jimutavahana, 12th c. Bengal) recognizes ownership only upon the death of the father.
-48. **Old World Bronze Metallurgy**: Bronze is an alloy of copper and tin (typically ~90% Cu + 10% Sn); its scarcity necessitated extensive inter-regional trade networks (Indus imported tin from Afghanistan/Central Asia; Mesopotamia from Zagros/Anatolia).
-49. **Dilmun, Magan & Meluhha Circuit**: Archaeological excavations at Failaka (Kuwait), Barbar (Bahrain), and Umm an-Nar (UAE) confirm intermediate maritime trading stations where Indus merchant colonies handled carnelian beads, shell bangles, ivory, and lapis lazuli destined for Mesopotamian city-states.
-50. **Ancient Scientific Lexicography**: **Amarasimha** (one of the Navaratnas in Chandragupta II's court) authored the **Amarakosha** (*Namalinganushasana*), the supreme classical Sanskrit thesaurus and vocabulary authority arranged by subject.
+
+46. **Dayabhaga vs Mitakshara**: **Mitakshara** (by Vijnaneshwara, under Western Chalukya Vikramaditya VI) grants birthright in ancestral coparcenary property; **Dayabhaga** (by Jimutavahana, 12th c. Bengal) recognizes ownership only upon the death of the father.
+
+47. **Old World Bronze Metallurgy**: Bronze is an alloy of copper and tin (typically ~90% Cu + 10% Sn); its scarcity necessitated extensive inter-regional trade networks (Indus imported tin from Afghanistan/Central Asia; Mesopotamia from Zagros/Anatolia).
+
+48. **Dilmun, Magan & Meluhha Circuit**: Archaeological excavations at Failaka (Kuwait), Barbar (Bahrain), and Umm an-Nar (UAE) confirm intermediate maritime trading stations where Indus merchant colonies handled carnelian beads, shell bangles, ivory, and lapis lazuli destined for Mesopotamian city-states.
+
+49. **Ancient Scientific Lexicography**: **Amarasimha** (one of the Navaratnas in Chandragupta II's court) authored the **Amarakosha** (*Namalinganushasana*), the supreme classical Sanskrit thesaurus and vocabulary authority arranged by subject.
 
 ---
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -155,7 +197,7 @@ hide:
 
 ### 2. High-Yield Puranas ↔ Dynastic Genealogies & Content
 
-| Purana | Primary Puranic Focus | Key Dynastic & Historical Content | Major Examiner Trap |
+| Purana | Primary Puranic Focus | Key Dynastic & Historical Content | Key Dynastic Distinction |
 |---|---|---|---|
 | **Vishnu Purana** | Vaishnavism | Detailed, accurate genealogy of the **Mauryan dynasty** | Frequently confused with Vayu or Matsya Purana |
 | **Matsya Purana** | Vaishnavism (Matsya avatar) | Longest list of **Andhra / Satavahana** kings (~30 kings, ~460 yrs) | Does NOT contain the Mauryan dynastic list |

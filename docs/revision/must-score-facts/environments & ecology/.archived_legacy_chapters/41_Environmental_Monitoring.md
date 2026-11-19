@@ -14,41 +14,58 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. The **PSR** model runs **Pressure → State → Response** for environmental indicators.
+
 2. Air indicators include **PM2.5, PM10, SO₂, NOx, and AQI**. Water indicators include **BOD, COD, DO, pH, and coliform**.
+
 3. Noise is measured in **decibels**. Smoke opacity uses the **Ringelmann** scale **0–5**.
+
 4. **Lichens** are classic bio-indicators for sulphur dioxide stress.
+
 5. **Monitoring** means systematic repeated measurement against standards. It is not the same as an audit.
+
 6. **CPCB** (केंद्रीय प्रदूषण नियंत्रण बोर्ड) runs **NAMP** (manual air), **CAAQMS** (real-time air), and **NWMP** (surface water).
+
 7. **CGWB** monitors groundwater quality and levels and publishes the annual groundwater quality report.
+
 8. **SAFAR** (सफर) is the IITM air-quality and weather forecast system associated with Harsh Vardhan’s launch messaging in **July 2018**.
+
 9. **NCAP (राष्ट्रीय स्वच्छ वायु कार्यक्रम) (2019)** expands city monitoring and action. **SAMEER** is an AQI public app.
+
 10. An **environmental audit** verifies compliance with law or clearance conditions — it is more than raw (रॉ) data logging.
+
 11. **Form V** Environmental Statement under EPA Rule **14** goes to the SPCB yearly.
+
 12. **ISO 14001** is the Environmental Management System standard.
+
 13. Consent to Operate links industry permission to both monitoring data and audit compliance.
+
 14. **BOD** is microbial oxygen demand. **COD** is chemical oxygen demand. COD is usually ≥ BOD.
+
 15. NAMP shows long trend with manual stations. CAAQMS gives continuous real-time feeds.
+
 16. CPCB is the air–surface-water regulator home. CGWB is the groundwater home. Do not swap them.
+
 17. Green audits and EC compliance reports sit in the audit family, not in casual one-off sampling.
+
 18. Indicators turn raw numbers into decision signals for policy and public warning.
+
 19. Bio-indicators supplement instruments when living organisms reveal chronic pollution stress.
+
 20. Ringelmann is about visible smoke shade, not a water-quality number.
+
 21. Do not call an audit “just another AQI reading (रीडिंग).” Audit checks legal conformity.
+
 22. Surface-water networks (NWMP) do not replace groundwater networks (CGWB).
-23. **Environmental indicators** turn raw data into decision signals for policy and public warning.
-24. **PSR model:Pressure** (emissions, resource use) → **State** (ambient quality) → **Response** (treatment capacity, action plans).
-25. **Ringelmann scale (रिंगेलमैन पैमाना) (0–5)** measures **smoke plume density/opacity**, not water, fog, or noise.
-26. **Environmental monitoring** is systematic, repeated measurement of air, water, soil, noise, and related parameters against standards.
-27. **CPCB** runs national **air** and **surface-water** programmes and sets ambient/effluent standards with SPCBs.
-28. **NAMP** = manual air stations for long-term trends; **CAAQMS** = continuous real-time ambient air (feeds AQI boards).
-29. **NWMP** = National Water Quality Monitoring Programme for rivers/lakes.
-30. **CGWB** monitors **groundwater** levels and quality; publishes the **Annual Groundwater Quality Report** — not CPCB.
-31. **SAFAR** (IITM) combines air-quality monitoring with weather forecasting; inaugurated by **Dr. Harsh Vardhan** (July 2018).
-32. **NCAP (2019)** expands monitoring and action in non-attainment cities (including multiple UP cities).
-33. **SAMEER** app disseminates CPCB AQI; **PARIVESH** tracks EC compliance reporting.
-34. **UPPCB** issues Consent to Establish/Operate and inspects industries in Uttar Pradesh (उत्तर प्रदेश).
-35. **Environmental audit** is a systematic, documented check of whether an organisation meets environmental laws, consent conditions, and internal EMS goals.
-36. **ISO 14001** is the voluntary international standard for an **Environmental Management System (EMS)**.
+
+23. **PSR model:Pressure** (emissions, resource use) → **State** (ambient quality) → **Response** (treatment capacity, action plans).
+
+24. **Ringelmann scale (रिंगेलमैन पैमाना) (0–5)** measures **smoke plume density/opacity**, not water, fog, or noise.
+
+25. **NWMP** = National Water Quality Monitoring Programme for rivers/lakes.
+
+26. **SAMEER** app disseminates CPCB AQI; **PARIVESH** tracks EC compliance reporting.
+
+27. **UPPCB** issues Consent to Establish/Operate and inspects industries in Uttar Pradesh (उत्तर प्रदेश).
 
 ## 📊 Quick Reference Grid
 

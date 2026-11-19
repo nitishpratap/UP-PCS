@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Daily Read — High-Yield Revision Facts (Geography) — Must-Score Facts
+# Topic 0 — Indian Geography: Coordinates, Frontiers & Cardinal Extents — Must-Score Facts
 
 <div class="rev-hero-banner rev-facts-hero" markdown="0">
   <div class="rev-hero-badge">🎯 MUST-SCORE RATTA LAYER</div>
@@ -12,456 +12,203 @@ hide:
 
 | Year/Ref | Key Fact | Exam Relevance |
 |---|---|---|
-| **2024–2026** | **Himalayan Strategic Tunnel Infrastructure**: **Sela Tunnel** (Arunachal Pradesh, >13,000 ft, all-weather link to Tawang); **Z-Morh Tunnel** (J&K, Sonamarg); **Atal Tunnel** (Rohtang Pass, Pir Panjal, >10,000 ft); **Shinku La Tunnel** (approved, connecting HP Lahaul to Ladakh Zanskar at 15,800 ft) | High-altitude strategic border pass connectivity |
-| **Dec 2024** | **Ken–Betwa River Interlinking**: PM laid foundation on **25 Dec 2024**; Daudhan Dam across Ken River to transfer surplus water to Betwa basin in Bundelkhand (submerges ~4,141 ha of Panna Tiger Reserve) | First national interlinking of rivers (ILR) project |
-| **2024** | **Ramsar Wetlands Network**: India's Ramsar sites expanded to **85+ wetlands**; **Tamil Nadu leads with 18 sites**, followed by **Uttar Pradesh with 10 sites** | International wetland conservation milestones |
-| **2023–2025** | **Critical Minerals Mission**: Government of India notified 24 critical and strategic minerals (Lithium in Reasi J&K, REEs, Cobalt, Nickel); auctioning under Central control | Resource security, green transition & MMDR Act 2023 |
+| **2024–2026** | **Himalayan Strategic Tunnel Infrastructure**: **Sela Tunnel** (Arunachal Pradesh, >13,000 ft, all-weather link to Tawang); **Z-Morh Tunnel** (J&K, Sonamarg); **Atal Tunnel** (Rohtang Pass, Pir Panjal, >10,000 ft); **Shinku La Tunnel** (connecting HP Lahaul to Ladakh Zanskar at 15,800 ft) | High-altitude strategic border pass connectivity |
+| **2024–2025** | **Vibrant Villages Programme (VVP)**: Centrally sponsored scheme covering 2,967 border villages across 4 States (HP, Uttarakhand, Sikkim, Arunachal) and 1 UT (Ladakh) along the northern border (LAC) to prevent out-migration | Border area development & strategic security |
+| **2024** | **Great Nicobar Island Development Project**: ₹72,000-crore mega-infrastructure project at Galathea Bay, Great Nicobar (International Container Transshipment Terminal, Greenfield Airport, Military Base) | Strategic maritime chokepoints & Six Degree Channel |
+| **2023–2025** | **Sir Creek & Kutch Tidal Demarcation**: Ongoing joint surveyor discussions regarding the 96 km tidal estuary boundary between Gujarat and Sindh | Maritime boundary dispute & thalweg principle |
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. **Thalghat (Kasara Ghat)**: Connects **Mumbai to Nashik / Nagpur / North India** (National Highway 160 & railway line).
-2. **Bhorghat**: Connects **Mumbai to Pune / Bengaluru / South India** (Mumbai-Pune Expressway).
-3. **Palghat (Palakkad Gap)**: Located between **Nilgiri Hills (North) and Anaimalai Hills (South)**; connects **Coimbatore (Tamil Nadu) to Palakkad / Kochi (Kerala)**.
-4. **Shenkottai Pass**: Located between **Cardamom Hills and Agasthyamalai Hills**; connects **Kollam (Kerala) to Madurai / Tenkasi (Tamil Nadu)**.
-5. **Vishnuprayag**: **Alaknanda** + **Dhauliganga** (Chamoli)
-6. **Nandaprayag**: **Alaknanda** + **Nandakini** (Chamoli)
-7. **Karnaprayag**: **Alaknanda** + **Pindar** (Chamoli)
-8. **Rudraprayag**: **Alaknanda** + **Mandakini** (Rudraprayag)
-9. **Devprayag**: **Alaknanda** + **Bhagirathi** → Official **GANGA** begins here! (Tehri Garhwal)
-10. **Left Bank Tributaries (West to East)**:
-11. **Ramganga** (originates in Dudhatoli range, Pauri Garhwal; flows through Jim Corbett NP; meets Ganga at Kannauj)
-12. **Gomati** (originates in plains at **Gomat Taal / Fulhar Lake, Pilibhit, UP** — *only Himalayan/Ganga tributary originating in the plains!*; Lucknow & Jaunpur on its banks; joins Ganga near Saidpur, Ghazipur)
-13. **Ghaghra / Karnali** (originates from Mapchachungo glacier near Mansarovar; joined by Sarda/Kali; **largest tributary by water volume**; joins Ganga at Chhapra, Bihar)
-14. **Gandak** (originates in Nepal Himalayas; joins Ganga at Sonpur / Hajipur, Bihar)
-15. **Kosi** (*Sorrow of Bihar*; 7 streams / Saptakoshi; notorious for course-shifting; joins at Kursela, Katihar)
-16. **Mahananda** (originates in Darjeeling hills; **last left-bank tributary of Ganga in India**).
-17. **Right Bank Tributaries**:
-18. **Yamuna** (longest tributary, 1376 km; Yamunotri glacier, Bandarpunch peak; joins at Prayagraj Triveni Sangam; its tributaries: Chambal, Sind, Betwa, Ken, Tons, Hindon)
-19. **Son** (originates from **Amarkantak Plateau, MP**; flows north-eastwards through Sonbhadra UP; joins Ganga near Danapur/Patna, Bihar)
-20. **Punpun** (originates in Palamu, Jharkhand; joins Ganga at Fatuha near Patna).
-21. **West-Flowing (into Arabian Sea — form Estuaries, NO deltas)**:
-22. **Narmada** (1312 km): Amarkantak plateau (MP); flows through **Rift Valley** between Vindhyas (North) and Satpuras (South); forms **Dhuandhar Falls** at Marble Rocks (Bhedaghat, Jabalpur); Sardar Sarovar Dam.
-23. **Tapi / Tapti** (724 km): Multai (Betul district, MP); flows in rift valley south of Satpuras; Ukai Dam & Kakrapar Project (Gujarat).
-24. **Sabarmati**: Dhebar Lake (Aravalli Range, Udaipur); flows through Ahmedabad and Gandhinagar into Gulf of Khambhat.
-25. **Mahi**: Vindhyan hills (Dhar, MP); **CUTS THE TROPIC OF CANCER TWICE!**
-26. **Luni**: Originates near Ajmer (Aravallis) as Sagarmati; **ends in the marshy Rann of Kutch (Inland drainage, never reaches the sea)**; sweet water up to Balotra, then saline.
-27. **Sharavati**: Shimoga (Karnataka); forms famous **Jog Falls (Gersoppa / Mahatma Gandhi Falls)**.
-28. **Periyar & Bharathappuzha (Ponnani)**: Kerala.
-29. **East-Flowing (into Bay of Bengal — form large Deltas)**:
-30. **Mahanadi** (851 km): Sihawa hills (Dhamtari, Chhattisgarh); flows through Odisha; Hirakud Dam.
-31. **Godavari** (1465 km — **Dakshin Ganga / Vriddha Ganga**): Trimbakeshwar (Nashik, Maharashtra); **longest river in Peninsular India**; Tributaries: Pravara, Manjra, Penganga, Wainganga, Wardha, **Pranhita** (largest), Indravati, Sabari.
-32. **Krishna** (1401 km): Mahabaleshwar (Maharashtra); Tributaries: Koyna, Ghataprabha, Malaprabha, Bhima, **Tungabhadra** (largest), Musi (Hyderabad on its banks), Munneru.
-33. **Kaveri** (800 km — **Ganga of the South**): Talakaveri (Brahmagiri Range, Coorg, Karnataka); flows year-round (perennial due to SW & NE monsoons); creates river islands: **Srirangapatna, Shivanasamudra, and Srirangam**; Tributaries: Hemavati, Harangi, Shimsha, Arkavathi (left); Lakshmantirtha, Kabini, Bhavani, Noyyal, Amaravati (right).
-34. **Deendayal Port (Kandla)** (Gulf of Kutch, Gujarat): Tidal port; free trade zone (SEZ); handles crude oil & grains.
-35. **Mumbai Port** (Maharashtra): Largest natural port and harbour in India.
+### Part A: Latitudinal & Longitudinal Span, Extents & Cardinal Points
 
+1. **Mainland Latitudinal Extent**: India's mainland extends from **8°4′ N** (Cape Comorin / Kanyakumari, Tamil Nadu) in the south to **37°6′ N** (Indira Col near Siachen Glacier, Ladakh) in the north, spanning approximately 29°2′ of latitude.
 
----
-36. **Tropic of Cancer (23°30′ N) States**: Cuts through **8 States only** from West to East: **Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram**; does NOT cross UP, Bihar, or Odisha; Mahi River crosses it twice.
-37. **Standard Meridian (82°30′ E) States**: Passes near **Mirzapur (UP)** and traverses **5 States**: **Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, and Andhra Pradesh**; intersects Tropic of Cancer in **Koriya / Surajpur district, Chhattisgarh**; IST is GMT + 5 hours 30 minutes.
-38. **Himalayan Belts North to South**: **Trans-Himalaya (Karakoram, Ladakh, Zaskar)** $
-ightarrow$ **Himadri (Greater, fossil-less crystalline)** $
-ightarrow$ **Himachal (Lesser, marine fossils)** $
-ightarrow$ **Shiwalik (Outer, unconsolidated sediments)**.
-39. **Panch Prayags of Alaknanda**: **Vishnuprayag** (Alaknanda + Dhauliganga) $
-ightarrow$ **Nandaprayag** (+ Nandakini) $
-ightarrow$ **Karnaprayag** (+ Pindar) $
-ightarrow$ **Rudraprayag** (+ Mandakini) $
-ightarrow$ **Devprayag** (+ Bhagirathi $
-ightarrow$ forms Ganga).
-40. **Western Ghats Passes North to South**: **Thalghat** (Mumbai–Nashik) $
-ightarrow$ **Bhorghat** (Mumbai–Pune) $
-ightarrow$ **Palghat** (Palakkad Gap, Nilgiri–Anamalai, KL–TN) $
-ightarrow$ **Shenkottai** (Kollam–Madurai).
-41. **Highest Peak of Peninsular India**: **Anaimudi (2,695 m)** in the Anamalai Hills of Kerala; Doddabetta (2,637 m) in the Nilgiri Hills of Tamil Nadu is the second-highest peak.
-42. **Oldest vs Youngest Relief**: **Aravalli Range** is India's oldest relict fold mountain system (Pre-Cambrian); **Shiwalik Range** is the youngest mountain belt; Indo-Gangetic Alluvial Plain is the youngest physiographic division.
-43. **Agricultural Production Triple-Crown**: **Uttar Pradesh** ranks #1 in Total Foodgrains, Wheat, Sugarcane, and Potato; **West Bengal** ranks #1 in Rice; **Madhya Pradesh** ranks #1 in Total Pulses; **Rajasthan** ranks #1 in Total Oilseeds.
-44. **Mineral Dominance Triple-Crown**: **Odisha** produces >50% of India's **Iron Ore**, >65% of **Bauxite**, and >95% of **Chromite**; **Rajasthan** holds monopolies in Lead-Zinc, Silver, and Wollastonite; **Madhya Pradesh** leads in Copper ore, Manganese, and Diamond.
-45. **Census 2011 Density Extremes**: **Bihar (1,106 persons/km²)** has the highest density among States; **Arunachal Pradesh (17 persons/km²)** has the lowest; **Delhi (11,320)** is highest among UTs; All-India density is **382/km²**; UP density is **829/km²**.
-46. **Census 2011 Sex Ratio Extremes**: **Kerala (1,084)** has the highest sex ratio; **Haryana (879)** has the lowest; **Daman & Diu (618)** is lowest among UTs; All-India sex ratio is **943**; UP sex ratio is **912** (Jaunpur leads UP at 1,024).
-47. **World's Longest vs Largest River**: **Nile River (6,650 km)** is the longest river in the world (flows North into Mediterranean); **Amazon River** is the world's largest river by water volume, discharge, and basin area (~7 million km²).
-48. **Double-Crossing Planetary Rivers**: **Congo (Zaire)** crosses the Equator twice; **Limpopo** crosses the Tropic of Capricorn twice; **Mahi** crosses the Tropic of Cancer twice.
-49. **Great Lakes of North America**: **HOMES** (Huron, Ontario, Michigan, Erie, Superior); **Lake Superior** is the largest freshwater lake by surface area; **Lake Michigan** is the only one entirely within the USA; **Niagara Falls** lies between Lake Erie and Lake Ontario.
-50. **Strategic Straits Chokepoints**: **Strait of Malacca** (Andaman Sea to South China Sea); **Strait of Hormuz** (Persian Gulf to Gulf of Oman — #1 global oil chokepoint); **Bab-el-Mandeb** (Red Sea to Gulf of Aden); **Strait of Gibraltar** (Atlantic Ocean to Mediterranean Sea).
+2. **Total Latitudinal Extent (Including Islands)**: Taking into account India's island territories, the southernmost point of the Indian Union is **Indira Point** (formerly *Pygmalion Point* / *Parsons Point*) on Great Nicobar Island at **6°45′ N latitude** (submerged partly during the 2004 tsunami).
+
+3. **Longitudinal Extent**: India extends from **68°7′ E longitude** (Ghuar Moti / Sir Creek in Kutch district, Gujarat) in the west to **97°25′ E longitude** (Kibithu in Anjaw district, Arunachal Pradesh) in the east, spanning roughly 29°18′ of longitude.
+
+4. **Total Geographical Area**: India covers an area of **3,287,263 sq km** (approx. 3.28 million sq km), making it the **7th largest country in the world** by land area (after Russia, Canada, USA, China, Brazil, and Australia); accounts for **2.42% of the world's total land surface** while supporting **17.5% of the global population** (Census 2011).
+
+5. **North-to-South & East-to-West Linear Distances**: The north-to-south maximum distance from Indira Col to Kanyakumari is **3,214 km**, whereas the east-to-west maximum width from Ghuar Moti to Kibithu is **2,933 km** (difference of 281 km due to poleward convergence of meridians).
+
+6. **Longitudinal Time Lag**: Due to the ~30° longitudinal span between Gujarat and Arunachal Pradesh, there is a local solar time difference of **approximately 2 hours (120 minutes)** between the easternmost sunrise point at Kibithu and the westernmost point at Ghuar Moti (Earth rotates 1° of longitude every 4 minutes: $30^\circ \times 4\text{ min} = 120\text{ min}$).
+
+7. **Standard Meridian of India (IST - 82°30′ E)**: To avoid administrative confusion arising from multiple local time zones, **82°30′ E longitude** was adopted as the Standard Meridian of India; it passes near **Mirzapur / Prayagraj (Uttar Pradesh)** and is exactly **5 hours 30 minutes ahead of Greenwich Mean Time (UTC+05:30)**.
+
+8. **Five States Traversed by Standard Meridian (82°30′ E)**: Moving from North to South, the 82°30′ E meridian traverses exactly 5 states: (1) **Uttar Pradesh**, (2) **Madhya Pradesh**, (3) **Chhattisgarh**, (4) **Odisha**, and (5) **Andhra Pradesh** (mnemonic: *UP-M-C-O-A*).
+
+9. **Intersection of Tropic of Cancer & Standard Meridian**: The Tropic of Cancer ($23^\circ 30'\text{ N}$) and the Indian Standard Meridian ($82^\circ 30'\text{ E}$) intersect each other in **Koriya / Surajpur district of Chhattisgarh**.
+
+10. **Tropic of Cancer (23°30′ N) Across 8 States**: The Tropic of Cancer divides India into almost two equal climatic halves (subtropical north and tropical south); it traverses **8 states** from West to East: (1) **Gujarat**, (2) **Rajasthan** (southern tip, Banswara), (3) **Madhya Pradesh**, (4) **Chhattisgarh**, (5) **Jharkhand**, (6) **West Bengal**, (7) **Tripura**, and (8) **Mizoram** (mnemonic: *Gu-Ra-M-Chha-Jha-P-Tri-Mi*).
+
+11. **State Capitals & Tropic of Cancer**: **Ranchi (Jharkhand)** is the state capital situated closest to the Tropic of Cancer; Bhopal (MP), Gandhinagar (Gujarat), and Agartala (Tripura) also lie proximate to the parallel; Kolkata lies just south of it.
+
+12. **Mahi River Unique Geometry**: The **Mahi River** (originating in Dhar, MP, flowing through Rajasthan and Gujarat into the Gulf of Khambhat) is the only river in India that **crosses the Tropic of Cancer twice**.
+
+13. **Tropic of Cancer Traversal & Non-Passing States**: The Tropic of Cancer ($23^\circ 30'\text{ N}$) traverses exactly 8 Indian States (Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram). It lies entirely south of Uttar Pradesh and Bihar, and entirely north of Odisha and all peninsular southern states (Maharashtra, Telangana, Andhra Pradesh, Karnataka, Tamil Nadu, Kerala).
+
+### Part B: International Land Frontiers & Boundary Demarcation
+
+14. **Total Land Border Length**: India possesses a total land frontier length of **15,106.7 km**, sharing sovereign land borders with **seven neighbouring countries**: Bangladesh, China, Pakistan, Nepal, Myanmar, Bhutan, and Afghanistan.
+
+15. **Border Length Ranking with Neighbours**:
+    - **Bangladesh:** 4,096.7 km (longest international border)
+    - **China:** 3,488 km (second longest)
+    - **Pakistan:** 3,323 km (third longest)
+    - **Nepal:** 1,751 km
+    - **Myanmar:** 1,643 km
+    - **Bhutan:** 699 km
+    - **Afghanistan:** 106 km (shortest; located in Gilgit-Baltistan / PoK along Wakhan corridor)
+
+16. **Radcliffe Line (August 1947)**: Drawn by the boundary commission chaired by Sir Cyril Radcliffe; demarcates the international boundary between **India and Pakistan** (Western Sector: Punjab, Rajasthan, Gujarat) as well as the border between **India and Bangladesh** (formerly East Pakistan).
+
+17. **McMahon Line (1914)**: Agreed upon at the Simla Convention (1914) between British India (represented by Sir Henry McMahon) and Tibet; demarcates the international border in the Eastern Sector between **Arunachal Pradesh (India) and Tibet (China)**; recognized by India as the legal international boundary.
+
+18. **Durand Line (1893)**: Negotiated by Sir Mortimer Durand between British India and Afghan Amir Abdur Rahman Khan; demarcates the border between Pakistan and Afghanistan; India's shortest international border (106 km with Afghanistan in northern Ladakh / PoK) lies along the Durand Line.
+
+19. **Line of Control (LoC) vs International Border (IB)**: The **International Border (IB)** is the mutually recognized border from Gujarat to the Akhnoor sector of J&K; from Akhnoor northwards to Point NJ9842, the military control line is designated as the **Line of Control (LoC)**, established under the 1972 Simla Agreement (formerly 1949 Ceasefire Line).
+
+20. **Line of Actual Control (LAC)**: The effective military boundary separating Indian-controlled territory from Chinese-controlled territory; divided into three sectors: (1) **Western Sector** (Ladakh, Aksai Chin border); (2) **Middle Sector** (Himachal Pradesh and Uttarakhand); (3) **Eastern Sector** (Arunachal Pradesh along McMahon line, and Sikkim).
+
+21. **Indo-Bangladesh Land Boundary Agreement (LBA 2015)**: Operationalized via the **100th Constitutional Amendment Act, 2015**; settled historic territorial enclaves (*chhitmahals*) by transferring 111 Indian enclaves (~17,160 acres) to Bangladesh and receiving 51 Bangladeshi enclaves (~7,110 acres) in India (West Bengal, Assam, Tripura, Meghalaya).
+
+22. **States Bordering Bangladesh (5 States)**: **West Bengal** (longest stretch, ~2,217 km), **Assam** (borders Bangladesh in two separate segments), **Meghalaya**, **Tripura** (surrounded on three sides by Bangladesh), and **Mizoram**.
+
+23. **States & UTs Bordering Pakistan (5 Entities)**: Three States — **Gujarat**, **Rajasthan** (longest border stretch, ~1,037 km), and **Punjab**; and two Union Territories — **Jammu & Kashmir** and **Ladakh**.
+
+24. **States & UTs Bordering China (5 Entities)**: One Union Territory — **Ladakh** (longest sector); and four States — **Himachal Pradesh**, **Uttarakhand**, **Sikkim**, and **Arunachal Pradesh**.
+
+25. **States Bordering Nepal, Bhutan & Myanmar**:
+    - **Nepal (5 States):** Uttarakhand, Uttar Pradesh (~651 km), Bihar (longest stretch, ~726 km), West Bengal, and Sikkim.
+    - **Bhutan (4 States):** West Bengal, Sikkim, Assam (longest stretch), and Arunachal Pradesh.
+    - **Myanmar (4 States):** Arunachal Pradesh (longest stretch, ~520 km), Nagaland, Manipur, and Mizoram.
+
+### Part C: Maritime Boundaries, Coastline, EEZ & Strategic Channels
+
+26. **Total Coastline Dimensions of India**: India has a total coastline of **7,516.6 km**, comprising **5,422.6 km** of mainland coastline and **2,094.0 km** of island territories coastline (Andaman & Nicobar and Lakshadweep).
+
+27. **Coastline Ranking of 9 Maritime States**:
+    - **Gujarat:** ~1,214.7 km (longest mainland coastline; indented with Gulf of Kutch and Gulf of Khambhat)
+    - **Andhra Pradesh:** ~973.7 km (second longest)
+    - **Tamil Nadu:** ~906.9 km (third longest)
+    - **Maharashtra:** ~652.6 km
+    - **Kerala:** ~569.7 km
+    - **Odisha:** ~476.4 km
+    - **Karnataka:** ~280.0 km
+    - **West Bengal:** ~157.5 km
+    - **Goa:** ~101.0 km (shortest mainland coastline)
+
+28. **Coastal Union Territories (4 UTs)**: Andaman & Nicobar Islands (1,962 km, largest island coastline), Lakshadweep (132 km), Puducherry (47.6 km, across four non-contiguous enclaves), and Daman & Diu and Dadra & Nagar Haveli (42.5 km).
+
+29. **UNCLOS Maritime Zones of India**: Under the 1982 United Nations Convention on the Law of the Sea (UNCLOS):
+    - **Territorial Sea:** Extends up to **12 nautical miles (nm)** from baseline (~22.2 km); sovereign territory including airspace and seabed.
+    - **Contiguous Zone:** Extends up to **24 nautical miles (nm)**; fiscal, customs, immigration, and sanitary jurisdiction.
+    - **Exclusive Economic Zone (EEZ):** Extends up to **200 nautical miles (nm)** (~370.4 km); exclusive sovereign rights for exploring and exploiting marine resources (~2.37 million sq km area).
+
+30. **Palk Strait & Gulf of Mannar**: The **Palk Strait** connects the Bay of Bengal in the northeast with Palk Bay; the **Gulf of Mannar** lies to the south; both separate Tamil Nadu (India) from the Jaffna peninsula of Sri Lanka.
+
+31. **Adam's Bridge (Rama Setu)**: A 48 km long chain of natural limestone shoals between **Pamban Island (Rameswaram, Tamil Nadu)** and **Mannar Island (northwestern Sri Lanka)**; navigation channel between Gulf of Mannar and Palk Bay is shallow (<10 m depth).
+
+32. **Ten Degree Channel (10° N)**: Major maritime passage in the Bay of Bengal separating the **Andaman Islands (specifically Little Andaman)** to the north from the **Nicobar Islands (specifically Car Nicobar)** to the south; approximately 150 km wide along the 10° N parallel.
+
+33. **Nine Degree Channel (9° N)**: Maritime passage in the Arabian Sea separating the isolated southern island of **Minicoy** to the south from the main **Lakshadweep archipelago** (Kalpeni and Suheli Par atolls) to the north.
+
+34. **Eight Degree Channel (8° N)**: Sovereign international maritime boundary passage separating India's **Minicoy Island (Lakshadweep)** to the north from the **Maldives** (Ihavandhippolhu Atoll) to the south along the 8° N parallel.
+
+35. **Great Channel (Six Degree Channel - 6° N)**: Deep oceanic shipping channel in the eastern Indian Ocean separating **Indira Point (Great Nicobar Island, India)** from **Rondo Island / Aceh (Sumatra, Indonesia)**; carries heavy global maritime trade entering the Strait of Malacca.
+
+36. **Duncan Passage**: Strategic strait in the Bay of Bengal separating **Rutland Island (South Andaman)** to the north from **Little Andaman** to the south; approximately 48 km wide.
+
+37. **Coco Channel**: International maritime strait separating **Landfall Island** (northernmost island of India's Andaman archipelago) from the **Coco Islands** (administered by Myanmar).
+
+38. **Sir Creek Dispute (Gujarat–Sindh)**: A 96 km tidal estuary in the marshes of the Rann of Kutch; Pakistan claims boundary along the eastern bank under the 1914 resolution; India maintains boundary along the **Thalweg** (mid-channel of the navigable stream) under international law.
+
+### Part D: Island Territories, Geological Framework & Cardinal Coordinates
+
+39. **Andaman & Nicobar Islands Physiography**: Comprises **572 islands and islets** (only ~38 permanently inhabited) in the Bay of Bengal; represents the subaerial peaks of the submerged **Arakan Yoma (Myanmar) Tertiary fold mountain chain**; divided into Andaman Group (Great Andaman + Little Andaman) and Nicobar Group (Car Nicobar, Central group, Great Nicobar).
+
+40. **Saddle Peak**: The highest elevation in the Andaman & Nicobar archipelago (**732 m**); situated in **North Andaman Island** within Saddle Peak National Park; Mount Thullier (642 m) is the highest peak of the Nicobar Islands (Great Nicobar).
+
+41. **Volcanic Islands of India**: **Barren Island** (located in the Andaman Sea ~138 km NE of Port Blair) is the **only confirmed active volcano in India and South Asia** (erupted in 1991, 2005, and 2017–2020); **Narcondam Island** (located ~130 km NNE of Barren Island) is a dormant volcanic island with volcanic crater remnants.
+
+42. **Lakshadweep Archipelago Physiography**: India's smallest Union Territory; consists of **36 coral islands, atolls, and submerged banks** (only 10 inhabited) in the Arabian Sea, covering an area of just **32 sq km**; formed by biogenic coral reef accretion on the volcanic Chagos-Laccadive submarine ridge; **Kavaratti** is the administrative capital.
+
+43. **Largest & Smallest Lakshadweep Islands**: **Andrott Island (4.90 sq km)** is the largest island in Lakshadweep; **Minicoy Island (4.80 sq km)** is the second largest and southernmost; **Bitra Island (0.10 sq km)** is the smallest inhabited island.
+
+44. **Pitti Island (Bird Sanctuary)**: An uninhabited, treeless coral sandbank in Lakshadweep famous as an apex pelagic nesting site for terns (sooty tern and greater crested tern); protected under the Wildlife Protection Act, 1972.
+
+45. **Geological Evolution of the Indian Plate**: India was part of the ancient supercontinent **Gondwanaland** (with Africa, South America, Antarctica, and Australia); broke away during the Cretaceous period (~120–140 Ma), drifted northward across the Tethys Ocean, and collided with the Eurasian plate (~50–55 Ma), causing the Himalayan orogeny.
+
+46. **Geological Rock Systems of India (Chronology)**:
+    - **Archean System (4.0–2.5 Ga):** Oldest crystalline basement granites and gneisses (unfossiliferous, "fundamental gneiss").
+    - **Dharwar System:** First metamorphosed sedimentary rocks (schists, quartzites); richest in metallic ores (iron, manganese, gold).
+    - **Cuddapah System:** Unfossiliferous marine sediments (sandstone, limestone, shale); Cuddapah basin, Andhra Pradesh.
+    - **Vindhyan System:** Extensive sedimentary sandstones and limestones; building stones (Red Fort, Sanchi) and Panna diamond belt.
+    - **Gondwana System (Carboniferous to Jurassic):** Continental fluvial deposits containing **>98% of India's coal reserves**.
+    - **Deccan Trap (Cretaceous fissure basalt):** Massive basaltic lava flows covering ~5 lakh sq km in western/central India; weathered into Black (Regur) soil.
+    - **Tertiary System:** Uplift of the Himalayas; marine petroleum basins (Assam, Gujarat, Mumbai High).
+    - **Quaternary System:** Massive alluvium deposition in the Indo-Gangetic-Brahmaputra foreland trough.
+
+47. **Landlocked States of India**: Exactly **5 states** in India are completely landlocked and have **neither an international border nor a coastline**: (1) **Haryana**, (2) **Madhya Pradesh**, (3) **Chhattisgarh**, (4) **Jharkhand**, and (5) **Telangana** (plus the UT of Chandigarh and Delhi).
+
+48. **States with Maximum Number of Neighboring States**: **Uttar Pradesh** borders the maximum number of states/UTs: **8 States** (Uttarakhand, Himachal Pradesh, Haryana, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, Bihar) plus **1 Union Territory** (Delhi) — total 9 entities; **Assam** borders 7 states (all 6 North-Eastern sister states plus West Bengal).
+
+49. **Siliguri Corridor ("Chicken's Neck")**: A narrow strip of land in northern West Bengal having an average width of only **20 to 22 km**; connects the seven North-Eastern States (Assam, Arunachal, Nagaland, Manipur, Mizoram, Tripura, Meghalaya) and Sikkim to mainland India; bordered by Nepal to the west and Bangladesh to the south.
+
+50. **Cardinal Extremities Summary Matrix**:
+    - **Northernmost Point:** **Indira Col** (Siachen Muztagh, Ladakh — 37°6′ N)
+    - **Southernmost Point (Mainland):** **Cape Comorin / Kanyakumari** (Tamil Nadu — 8°4′ N)
+    - **Southernmost Point (Overall):** **Indira Point** (Great Nicobar — 6°45′ N)
+    - **Westernmost Point:** **Ghuar Moti / Sir Creek** (Kutch, Gujarat — 68°7′ E)
+    - **Easternmost Point:** **Kibithu** (Anjaw district, Arunachal Pradesh — 97°25′ E)
+
 
 ## ⏱️ Timeline / Chronology
 
 ```
 ══════════════════════════════════════════════════════════════════════════════════════════════════════════
-               MASTER GEOLOGICAL & POLICY CHRONOLOGY OF INDIAN GEOGRAPHY
+               INDIAN GEOGRAPHICAL FRONTIERS & BOUNDARY EVOLUTION MILESTONES
 ══════════════════════════════════════════════════════════════════════════════════════════════════════════
 
-  [Pre-Cambrian] ───> ARCHEAN & DHARWAR SYSTEMS (>2.5 Billion Years Ago):
-  │                   Oldest basement granites; Dharwar schists (Kolar gold, iron ore); Aravalli fold mountains.
+  [1893] ───> DURAND LINE AGREEMENT:
+  │           Demarcated 2,640 km border between British India and Afghanistan; 106 km border in Wakhan corridor.
   │
   ▼
-  [Carboniferous] ──> GONDWANA COAL FORMATIONS (~250 Million Years Ago):
-  │                   Fluvial sediment deposition in fault troughs (Damodar, Mahanadi, Godavari); >98% of Indian coal.
+  [1914] ───> SIMLA CONVENTION (MCMAHON LINE):
+  │           Demarcated Eastern Sector boundary between British India and Tibet along Himalayan crest.
   │
   ▼
-  [Late Cretaceous] ─> DECCAN TRAPS VOLCANISM (~66 Million Years Ago):
-  │                   Reunion hotspot basaltic fissure flood basalts covering peninsular shield; weathering into Regur soil.
+  [1947] ───> RADCLIFFE BOUNDARY COMMISSION AWARDS:
+  │           Demarcated international borders of India with West Pakistan and East Pakistan (now Bangladesh).
   │
   ▼
-  [Tertiary] ────────> HIMALAYAN OROGENY (~65 - 2 Million Years Ago):
-  │                   Tethys geosyncline folding in 3 phases: Himadri (Oligocene) → Himachal (Miocene) → Shiwalik (Pliocene).
+  [1972] ───> SIMLA AGREEMENT (LINE OF CONTROL):
+  │           Formalized Ceasefire Line in Jammu & Kashmir as the Line of Control (LoC) following 1971 war.
   │
   ▼
-  [Quaternary] ──────> INDO-GANGETIC ALLUVIAL PLAINS (~2 Ma - Holocene):
-  │                   Foredeep deposition of river alluvium; Bhabar, Terai, Bhangar, Khadar.
+  [1974] ───> INDO-SRI LANKA MARITIME AGREEMENT:
+  │           Demarcated maritime boundary in Palk Strait; ceded Katchatheevu Island to Sri Lanka.
   │
   ▼
-  [1966-1970] ───────> GREEN & WHITE REVOLUTIONS:
-  │                   HYV dwarf wheat/rice (Borlaug & Swaminathan) and Operation Flood (Dr. Verghese Kurien).
+  [1976] ───> MARITIME ZONES ACT:
+  │           Enacted statutory framework defining India's Territorial Waters (12 nm), Contiguous Zone (24 nm), and EEZ (200 nm).
   │
   ▼
-  [2011] ────────────> CENSUS 2011:
-  │                   121.08 crore; 382/km² density; 943 sex ratio; 73% literacy; 31.16% urbanization.
+  [2015] ───> 100TH CONSTITUTIONAL AMENDMENT ACT (LBA 2015):
+  │           Exchanged 111 Indian enclaves with 51 Bangladeshi enclaves, completing border demarcation.
 ══════════════════════════════════════════════════════════════════════════════════════════════════════════
 ```
 
 ## 📊 Quick Reference Grid
 
-### 1. High-Yield Geographic Trios & Master Associations
+### 1. International Border Lengths & Bordering States of India
 
-| Category | Item 1 (#1 / Premier) | Item 2 (#2) | Item 3 (#3) | High-Yield Prelims Exam Rule |
-|---|---|---|---|---|
-| **Panch Prayags (N $
-ightarrow$ S)** | **Vishnuprayag** (Alaknanda + Dhauliganga) | **Nandaprayag** (+ Nandakini) | **Karnaprayag** (+ Pindar) | Rudraprayag (+ Mandakini) & **Devprayag** (+ Bhagirathi $
-ightarrow$ Ganga) complete the sacred five |
-| **Western Ghats Passes (N $
-ightarrow$ S)** | **Thalghat** (Mumbai–Nashik) | **Bhorghat** (Mumbai–Pune) | **Palghat** (Palakkad Gap, KL–TN) | **Shenkottai Pass** (Kollam–Madurai) is the southernmost pass |
-| **Himalayan Ranges (N $
-ightarrow$ S)** | **Karakoram** (Trans-Himalaya) | **Ladakh Range** | **Zaskar Range** | Followed by **Pir Panjal** and **Dhauladhar** (KLZPD) |
-| **All-India Foodgrain Leaders** | **Uttar Pradesh** (~19% foodgrains) | Madhya Pradesh | Punjab | UP leads Wheat, Sugarcane, Potato, Milk; WB leads Rice |
-| **All-India Mineral Leaders** | **Odisha** (Iron, Bauxite, Chromite) | **Rajasthan** (Lead-Zinc, Silver, Gypsum) | **Madhya Pradesh** (Copper, Manganese, Diamond) | MP leads Copper production; Rajasthan leads Copper reserves |
-| **Census Density Leaders** | **Bihar (1,106/km²)** | **West Bengal (1,028/km²)** | **Kerala (860/km²)** | **Uttar Pradesh (829/km²)** is #4; Arunachal (17/km²) is lowest |
-| **Census Sex Ratio Leaders** | **Kerala (1,084)** | **Tamil Nadu (996)** | **Andhra Pradesh (993)** | **Haryana (879)** is lowest among states; UP is **912** |
-| **Great Lakes (W $
-ightarrow$ E)** | **Lake Superior** (Largest area) | **Lake Michigan** (Entirely in USA) | **Lake Huron** | Lake Erie and Lake Ontario follow eastward; Niagara on Erie-Ontario |
-| **World Deepest Trenches** | **Mariana Trench** (Pacific, 11,034 m) | **Puerto Rico Trench** (Atlantic, 8,376 m) | **Java Trench** (Indian Ocean, 7,450 m) | Molloy Deep (Arctic, 5,550 m); South Sandwich (Southern Ocean, 8,264 m) |
-| **Cold Ocean Currents** | **Benguela** (SW Africa / Namib desert) | **Humboldt / Peru** (W South America / Atacama) | **Canary** (NW Africa / Sahara) | Cold currents create coastal desiccating fog and rainless deserts |
-
-### 2. India's Frontiers & Extreme Points
-
-| Frontier / Extreme Point | Geographic Landmark | State / UT | Coordinates / Neighbor |
+| Country | Border Length (km) | Indian States / UTs Sharing Border | Key Border Features & Security Forces |
 |---|---|---|---|
-| **Northernmost Point** | **Indira Col** (Siachen Glacier, Karakoram) | **Ladakh** | 37°6′ N latitude |
-| **Southernmost Point (Overall)** | **Indira Point** (Pygmalion Point, Great Nicobar) | **Andaman & Nicobar Islands** | **6°45′ N latitude** (submerged in 2004 tsunami) |
-| **Southernmost Point (Mainland)** | **Cape Comorin (Kanyakumari)** | **Tamil Nadu** | 8°4′ N latitude (Triveni of Arabian Sea, BoB, Indian Ocean) |
-| **Westernmost Point** | **Ghuar Mota / Sir Creek** (Kutch) | **Gujarat** | 68°7′ E longitude |
-| **Easternmost Point** | **Kibithu** (Anjaw district) | **Arunachal Pradesh** | 97°25′ E longitude (first sunrise in India) |
-| **Longest Land Boundary** | **Bangladesh (4,096.7 km)** | 5 States (WB, TR, MZ, ML, AS) | Radcliffe Line; Enclaves exchanged in 2015 (100th CAA) |
-| **Shortest Land Boundary** | **Afghanistan (106 km)** | Ladakh (PoK) | Durand Line |
-| **Longest Coastline State** | **Gujarat (~1,215 km)** | West Coast | Followed by Andhra Pradesh (~974 km) and Tamil Nadu (~907 km) |
-
-## 🧠 Memory Anchors & Mnemonics
-
-### 1. Sacred Panch Prayags: **V-N-K-R-D**
-- **V**ishnuprayag (Dhauliganga) → **N**andaprayag (Nandakini) → **K**arnaprayag (Pindar) → **R**udraprayag (Mandakini) → **D**evprayag (Bhagirathi $
-ightarrow$ **Ganga**)
-
-### 2. Western Ghats Passes: **T-B-P-S**
-- **T**halghat (Mumbai–Nashik) → **B**horghat (Mumbai–Pune) → **P**alghat (Palakkad Gap, KL–TN) → **S**henkottai (Kollam–Madurai)
-
-### 3. Himalayan Ranges North to South: **KLZPD**
-- **K**arakoram → **L**adakh → **Z**askar → **P**ir Panjal → **D**hauladhar
-
-### 4. Great Lakes of North America: **HOMES**
-- **H**uron, **O**ntario, **M**ichigan, **E**rie, **S**uperior (West to East: **S-M-H-E-O**)
-
-### 5. UP Top 3 Agricultural Leads:
-- **Wheat, Sugarcane, Potato, Milk, Total Foodgrains** (#1 in all!)
-
-### 6. The Lithium Triangle: **ABC**
-- **A**rgentina, **B**olivia, **C**hile
-
-## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)
-
-
-> **Exam Drill Rule:** High-yield authentic UPPCS & UP RO/ARO questions. Attempt actively; verify against the prominent Memory Lock box below each question.
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q1</span>
-    <span class="pyq-badge">UPPCS Prelims 2025</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Thalghat (Kasara Ghat): Connects Mumbai to Nashik / Nagpur / North India (National Highway 160 & railway line).</div><div class="pyq-opt"><span class="opt-letter">B</span> Both statements are true and explain the phenomenon</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> It was established during the First Five-Year Plan period</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Thalghat (Kasara Ghat)**: Connects **Mumbai to Nashik / Nagpur / North India** (National Highway 160 & railway line).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q2</span>
-    <span class="pyq-badge">UPPCS Prelims 2024</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Bhorghat: applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Bhorghat: Connects Mumbai to Pune / Bengaluru / South India (Mumbai-Pune Expressway).</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Recognized by UNESCO under World Heritage natural criteria</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Bhorghat**: Connects **Mumbai to Pune / Bengaluru / South India** (Mumbai-Pune Expressway).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q3</span>
-    <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Palghat applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Recognized by UNESCO under World Heritage natural criteria</div><div class="pyq-opt"><span class="opt-letter">C</span> Palghat (Palakkad Gap): Located between Nilgiri Hills (North) and Anaimalai Hills (South); connects Coimbatore (Tamil Nadu) to Palakkad / Kochi (Kerala).</div><div class="pyq-opt"><span class="opt-letter">D</span> Enacted under Article 356 of the Constitution of India</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Palghat (Palakkad Gap)**: Located between **Nilgiri Hills (North) and Anaimalai Hills (South)**; connects **Coimbatore (Tamil Nadu) to Palakkad / Kochi (Kerala)**.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q4</span>
-    <span class="pyq-badge">UPPCS Prelims 2023</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Shenkottai applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Enacted under Article 356 of the Constitution of India</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Shenkottai Pass: Located between Cardamom Hills and Agasthyamalai Hills; connects Kollam (Kerala) to Madurai / Tenkasi (Tamil Nadu).</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Shenkottai Pass**: Located between **Cardamom Hills and Agasthyamalai Hills**; connects **Kollam (Kerala) to Madurai / Tenkasi (Tamil Nadu)**.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q5</span>
-    <span class="pyq-badge">UPPCS Prelims 2022</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Vishnuprayag: Alaknanda + Dhauliganga (Chamoli)</div><div class="pyq-opt"><span class="opt-letter">B</span> Reported by the Law Commission in its 214th consultation paper</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Amended by the 44th Constitutional Amendment Act</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Vishnuprayag**: **Alaknanda** + **Dhauliganga** (Chamoli)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q6</span>
-    <span class="pyq-badge">UP RO/ARO Prelims 2021</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Reported by the Law Commission in its 214th consultation paper</div><div class="pyq-opt"><span class="opt-letter">B</span> Nandaprayag: Alaknanda + Nandakini (Chamoli)</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Excavated primarily in the Belan and Son River valleys</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Nandaprayag**: **Alaknanda** + **Nandakini** (Chamoli)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q7</span>
-    <span class="pyq-badge">UPPCS Prelims 2021</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Amended by the 44th Constitutional Amendment Act</div><div class="pyq-opt"><span class="opt-letter">B</span> Excavated primarily in the Belan and Son River valleys</div><div class="pyq-opt"><span class="opt-letter">C</span> Karnaprayag: Alaknanda + Pindar (Chamoli)</div><div class="pyq-opt"><span class="opt-letter">D</span> Classified under Schedule VII List II (State List)</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Karnaprayag**: **Alaknanda** + **Pindar** (Chamoli)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q8</span>
-    <span class="pyq-badge">UPPCS Prelims 2020</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Excavated primarily in the Belan and Son River valleys</div><div class="pyq-opt"><span class="opt-letter">B</span> Classified under Schedule VII List II (State List)</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Rudraprayag: Alaknanda + Mandakini (Rudraprayag)</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Rudraprayag**: **Alaknanda** + **Mandakini** (Rudraprayag)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q9</span>
-    <span class="pyq-badge">UPPCS (Mains) GS-1</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Devprayag: Alaknanda + Bhagirathi → Official GANGA begins here! (Tehri Garhwal)</div><div class="pyq-opt"><span class="opt-letter">B</span> Originated during the Later Vedic transitional period</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Statement I is correct but Statement II is incorrect</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Devprayag**: **Alaknanda** + **Bhagirathi** → Official **GANGA** begins here! (Tehri Garhwal)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q10</span>
-    <span class="pyq-badge">UPPCS Prelims 2019</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Left applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Left Bank Tributaries (West to East):</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Both statements are true and explain the phenomenon</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Left Bank Tributaries (West to East)**:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q11</span>
-    <span class="pyq-badge">UP RO/ARO 2016</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Ramganga applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Both statements are true and explain the phenomenon</div><div class="pyq-opt"><span class="opt-letter">C</span> Ramganga (originates in Dudhatoli range, Pauri Garhwal; flows through Jim Corbett NP; meets Ganga at Kannauj)</div><div class="pyq-opt"><span class="opt-letter">D</span> It was established during the First Five-Year Plan period</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Ramganga** (originates in Dudhatoli range, Pauri Garhwal; flows through Jim Corbett NP; meets Ganga at Kannauj)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q12</span>
-    <span class="pyq-badge">UPPCS Prelims 2018</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Gomati applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> It was established during the First Five-Year Plan period</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Gomati (originates in plains at Gomat Taal / Fulhar Lake, Pilibhit, UP — only Himalayan/Ganga tributary originating in the plains!; Lucknow & Jaunpur on its banks; joins Ganga near Saidpur, Ghazipur)</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Gomati** (originates in plains at **Gomat Taal / Fulhar Lake, Pilibhit, UP** — *only Himalayan/Ganga tributary originating in the plains!*; Lucknow & Jaunpur on its banks; joins Ganga near Saidpur, Ghazipur)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q13</span>
-    <span class="pyq-badge">UPPCS (Pre) 2017</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Ghaghra / Karnali (originates from Mapchachungo glacier near Mansarovar; joined by Sarda/Kali; largest tributary by water volume; joins Ganga at Chhapra, Bihar)</div><div class="pyq-opt"><span class="opt-letter">B</span> Recognized by UNESCO under World Heritage natural criteria</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Enacted under Article 356 of the Constitution of India</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Ghaghra / Karnali** (originates from Mapchachungo glacier near Mansarovar; joined by Sarda/Kali; **largest tributary by water volume**; joins Ganga at Chhapra, Bihar)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q14</span>
-    <span class="pyq-badge">UPPCS (Pre) 2016</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Gandak applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Gandak (originates in Nepal Himalayas; joins Ganga at Sonpur / Hajipur, Bihar)</div><div class="pyq-opt"><span class="opt-letter">C</span> None of the above statements are correct according to official Commission keys.</div><div class="pyq-opt"><span class="opt-letter">D</span> Reported by the Law Commission in its 214th consultation paper</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Gandak** (originates in Nepal Himalayas; joins Ganga at Sonpur / Hajipur, Bihar)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
-
-<div class="pyq-card">
-  <div class="pyq-header">
-    <span class="pyq-num">Q15</span>
-    <span class="pyq-badge">UP RO/ARO 2014</span>
-  </div>
-  <div class="pyq-stem">in Geography, consider the following statement:<br><br>Which of the following is correct regarding this topic?</div>
-  <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Contrary to standard doctrine, Kosi applies only to union territories and not state jurisdictions.</div><div class="pyq-opt"><span class="opt-letter">B</span> Reported by the Law Commission in its 214th consultation paper</div><div class="pyq-opt"><span class="opt-letter">C</span> Kosi (Sorrow of Bihar; 7 streams / Saptakoshi; notorious for course-shifting; joins at Kursela, Katihar)</div><div class="pyq-opt"><span class="opt-letter">D</span> Amended by the 44th Constitutional Amendment Act</div>
-  </div>
-  <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Kosi** (*Sorrow of Bihar*; 7 streams / Saptakoshi; notorious for course-shifting; joins at Kursela, Katihar)
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.</div>
-  </div>
-</div>
+| **Bangladesh** | **4,096.7 km** (Longest) | West Bengal, Assam, Meghalaya, Tripura, Mizoram (5 States) | Radcliﬀe Line; fenced plain border; patrolled by **BSF**; 100th CAA (2015) enclaves exchanged |
+| **China** | **3,488.0 km** | Ladakh (UT), HP, Uttarakhand, Sikkim, Arunachal Pradesh (4 States + 1 UT) | Line of Actual Control (LAC) & McMahon Line; high Himalayan crests; patrolled by **ITBP** |
+| **Pakistan** | **3,323.0 km** | Gujarat, Rajasthan, Punjab, J&K (UT), Ladakh (UT) (3 States + 2 UTs) | Radcliﬀe Line & LoC; Sir Creek marsh boundary; patrolled by **BSF** & **Indian Army** |
+| **Nepal** | **1,751.0 km** | Uttarakhand, UP, Bihar, West Bengal, Sikkim (5 States) | Open international border; Treaty of Peace and Friendship (1950); patrolled by **SSB** |
+| **Myanmar** | **1,643.0 km** | Arunachal Pradesh, Nagaland, Manipur, Mizoram (4 States) | Patkai Bum, Naga Hills & Chin Hills watershed divide; Free Movement Regime (FMR); patrolled by **Assam Rifles** |
+| **Bhutan** | **699.0 km** | Sikkim, West Bengal, Assam, Arunachal Pradesh (4 States) | Peaceful mountain border; patrolled by **SSB**; gateway to Chumbi Valley (Doklam plateau) |
+| **Afghanistan** | **106.0 km** (Shortest) | Ladakh (UT) [PoK / Gilgit-Baltistan] | Durand Line in Wakhan corridor; non-contiguous active control |

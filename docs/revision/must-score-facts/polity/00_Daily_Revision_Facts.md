@@ -25,10 +25,14 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. The **Constitution of India** is the lengthiest written constitution in the world; originally adopted on **26 November 1949** with **395 Articles, 22 Parts, and 8 Schedules**, it currently comprises **25 Parts and 12 Schedules** (with about 470 Articles in numerical continuity).
+1. **Adoption & Commencement Milestones:** The Constituent Assembly adopted, enacted, and gave to the people the Constitution on **26 November 1949** (celebrated as *Constitution Day / Samvidhan Divas*), with selective provisions (citizenship, elections, provisional parliament) coming into immediate force; the entire Constitution came into full operation on **26 January 1950** (*Republic Day*).
 2. Under **Article 1**, India is described as a **'Union of States'** rather than a federation, signifying that the Indian federation is not the result of an agreement among States and that no State has the right to secede from the Union.
 3. The **Preamble** declares India to be a **'Sovereign Socialist Secular Democratic Republic'**; the terms **'Socialist'**, **'Secular'**, and **'Integrity'** were added by the **42nd Constitutional Amendment Act, 1976** on the recommendation of the Swaran Singh Committee.
-4. The Preamble secures to all citizens: **Justice** (Social, Economic, and Political — 3 types); **Liberty** (Thought, Expression, Belief, Faith, and Worship — 5 types); **Equality** (Status and Opportunity — 2 types); and promotes **Fraternity** assuring individual dignity and national unity/integrity.
+4. **The Preamble Fourfold Commitments to Citizens**:
+   - **Justice (3 Types):** Social, Economic, and Political (drawn from Russian Revolution 1917)
+   - **Liberty (5 Types):** Thought, Expression, Belief, Faith, and Worship (drawn from French Revolution 1789)
+   - **Equality (2 Types):** Status and Opportunity (civic, political, and economic)
+   - **Fraternity:** Assuring the dignity of the individual and the unity and integrity of the Nation
 5. In ***Kesavananda Bharati v. State of Kerala (1973)***, a 13-judge bench ruled (7:6) that the Preamble is an integral **part of the Constitution** (overruling the 1960 *Berubari Union* opinion) and formulated the **Basic Structure Doctrine**.
 6. Major Constitutional Borrowings: **UK** provided Parliamentary Government, Rule of Law (Art. 14), Single Citizenship, Cabinet system, Prerogative Writs, Bicameralism, and the office of the Speaker.
 7. **USA** provided **Fundamental Rights** (Part III), Independence of Judiciary, **Judicial Review** (Art. 13), **Impeachment of the President** (Art. 61), Removal of SC/HC Judges, and the office of the Vice-President.
@@ -38,19 +42,50 @@ hide:
 11. **Germany (Weimar Constitution)** provided the provision for **suspension of Fundamental Rights during National Emergency** (Art. 359). Note: The emergency framework itself is largely drawn from the **Government of India Act, 1935**.
 12. **USSR (Russia)** provided **Fundamental Duties** (Art. 51A, Part IVA) and the ideals of Social, Economic, and Political Justice in the Preamble; **France** provided the Republic and the ideals of Liberty, Equality, and Fraternity.
 13. **South Africa** provided the procedure for **Amendment of the Constitution** (Art. 368) and the election of members of the Rajya Sabha by elected MLAs.
-14. **Schedules Master Summary (TEARS OF OLD PM):** 1st (28 States & 8 UTs); 2nd (Salaries of President, Governors, Judges, CAG — *Ministers are NOT in 2nd Sch*); 3rd (Forms of Oaths — *President, VP, and Governors take oath under Arts. 60, 69, 159, NOT 3rd Sch*); 4th (Rajya Sabha seats: UP leads with 31 seats).
+14. **Schedules Master Summary (Part 1: Schedules 1 to 6 - TEARS)**:
+   - **1st Schedule (T - Territory):** Names and territorial jurisdiction of 28 States and 8 Union Territories
+   - **2nd Schedule (E - Emoluments):** Salaries, allowances, and privileges of President, Governors, Judges, CAG, Speakers (*Ministers are NOT in 2nd Sch*)
+   - **3rd Schedule (A - Affirmations/Oaths):** Forms of Oaths & Affirmations for MPs, Ministers, Judges (*President, VP, and Governors take oath under Arts. 60, 69, 159, NOT 3rd Sch*)
+   - **4th Schedule (R - Rajya Sabha):** Allocation of seats in Rajya Sabha to States and UTs (UP leads with 31 seats)
+   - **5th Schedule (S - Scheduled Areas):** Administration and control of Scheduled Areas and Scheduled Tribes in 10 States
+   - **6th Schedule (O - Other Tribal Areas):** Administration of tribal areas in 4 North-Eastern States: **AMTM** (Assam, Meghalaya, Tripura, Mizoram; *Manipur is NOT included*)
 15. **Schedules 5 & 6:** The **5th Schedule** governs Scheduled Areas in 10 States; the **6th Schedule** provides Autonomous District Councils in **4 North-Eastern States: AMTM** (Assam, Meghalaya, Tripura, Mizoram; *Manipur is NOT included*).
-16. **Schedules 7 to 12:** 7th (Union, State, Concurrent Lists); 8th (22 Languages: English and Bhojpuri are *excluded*); 9th (Validation of Acts / Land Reforms — added by 1st CAA 1951); 10th (Anti-Defection Law — added by 52nd CAA 1985); 11th (Panchayats: 29 subjects — added by 73rd CAA 1992); 12th (Municipalities: 18 subjects — added by 74th CAA 1992).
+16. **Schedules Master Summary (Part 2: Schedules 7 to 12 - OF OLD PM)**:
+   - **7th Schedule (F - Federal Lists):** Three legislative lists — Union List (100 items), State List (61 items), Concurrent List (52 items)
+   - **8th Schedule (O - Official Languages):** 22 constitutionally recognized languages (English and Bhojpuri are *excluded*)
+   - **9th Schedule (L - Land Reforms):** Validation of Acts and Regulations (added by 1st CAA 1951; subject to judicial review post-24 April 1973 per *I.R. Coelho*)
+   - **10th Schedule (D - Defection):** Anti-Defection provisions for disqualification of legislators (added by 52nd CAA 1985; amended by 91st CAA 2003)
+   - **11th Schedule (P - Panchayats):** 29 functional subjects specified for Panchayati Raj bodies (added by 73rd CAA 1992)
+   - **12th Schedule (M - Municipalities):** 18 functional subjects specified for Urban Local Bodies (added by 74th CAA 1992)
 17. **Fundamental Rights (Part III, Arts. 12–35):** Described as the *Magna Carta of India*; enforceable against the State (Art. 12); laws inconsistent with FRs are void (Art. 13).
 18. **Fundamental Rights Available ONLY to Citizens:** **Articles 15, 16, 19, 29, and 30** are available exclusively to citizens of India; all other Fundamental Rights are available to all persons (citizens + foreigners).
-19. **The Six Fundamental Rights Categories:** (1) Right to Equality (Arts. 14–18); (2) Right to Freedom (Arts. 19–22); (3) Right against Exploitation (Arts. 23–24); (4) Right to Freedom of Religion (Arts. 25–28); (5) Cultural & Educational Rights (Arts. 29–30); (6) Right to Constitutional Remedies (Art. 32).
+19. **The Six Fundamental Rights Categories (Part III, Articles 12–35)**:
+   - **Right to Equality (Articles 14–18):** Equality before law, non-discrimination, equality of opportunity, abolition of untouchability, abolition of titles
+   - **Right to Freedom (Articles 19–22):** Six basic freedoms, protection against conviction, protection of life & personal liberty, right to education, protection against arbitrary arrest
+   - **Right against Exploitation (Articles 23–24):** Prohibition of human trafficking & forced labour (Art. 23), prohibition of employment of children in factories/mines below 14 (Art. 24)
+   - **Right to Freedom of Religion (Articles 25–28):** Conscience and free profession, practice and propagation of religion, management of religious affairs, freedom from taxation
+   - **Cultural & Educational Rights (Articles 29–30):** Protection of language, script and culture of minorities, right of minorities to establish educational institutions
+   - **Right to Constitutional Remedies (Article 32):** Right to move the Supreme Court for enforcement of Fundamental Rights via prerogative writs
 20. **Right to Property (Historical Shift):** Omitted from Fundamental Rights by the **44th Constitutional Amendment Act, 1978**; re-inserted as a legal/constitutional right in **Article 300A (Part XII)**.
 21. **Article 17 (Untouchability):** Abolishes untouchability and forbids its practice in any form; an **absolute right** without exceptions; penalized under the **Protection of Civil Rights Act, 1955**.
 22. **Article 21 (Life & Personal Liberty):** Interpreted by the Supreme Court in *Maneka Gandhi (1978)* to mean life with human dignity, requiring procedure to be "just, fair, and reasonable"; includes Right to Privacy (*Puttaswamy 2017*), Right to Clean Environment, Right to Livelihood, and Right to Speedy Trial.
 23. **Article 21A (Right to Education):** Added by the **86th CAA, 2002**; free and compulsory education for all children between **6 and 14 years** of age; operationalized by RTE Act, 2009 (in force 1 April 2010).
 24. **Article 32 vs Article 226:** Article 32 (Supreme Court) is itself a Fundamental Right, but can be invoked **ONLY for Fundamental Rights**; Article 226 (High Court) is a constitutional right with a **wider scope**, covering Fundamental Rights as well as ordinary legal rights ("for any other purpose").
-25. **The Five Types of Writs:** (1) **Habeas Corpus** (against illegal detention; lies against public and private); (2) **Mandamus** (commands public official to perform statutory duty; does not lie against President/Governor); (3) **Prohibition** (preventive writ to stop lower court from exceeding jurisdiction); (4) **Certiorari** (curative and preventive writ to quash order of lower tribunal); (5) **Quo-Warranto** (inquires into legality of claim to public office).
-26. **Directive Principles of State Policy (Part IV, Arts. 36–51):** Non-justiciable (Art. 37) guidelines for socio-economic democracy; key articles: Art. 39(b) & (c) (wealth distribution); Art. 39A (Free Legal Aid); Art. 40 (Village Panchayats); Art. 44 (Uniform Civil Code); Art. 45 (Early childhood education <6 yrs); Art. 48A (Environment); Art. 50 (Separation of Judiciary from Executive); Art. 51 (International Peace).
+25. **The Five Prerogative Writs (Articles 32 & 226)**:
+   - **Habeas Corpus ("To have the body of"):** Protects against illegal detention; lies against both public authorities and private individuals; secures immediate release
+   - **Mandamus ("We command"):** Commands an inferior court, tribunal, or public authority to perform a mandatory statutory duty; does *not* lie against the President or Governor
+   - **Prohibition ("To forbid"):** Issued by a higher court to a lower court or quasi-judicial body to prevent it from exceeding its jurisdiction (purely preventive)
+   - **Certiorari ("To be certified"):** Issued to an inferior court or tribunal to quash an order passed without jurisdiction or in violation of natural justice (both preventive and curative)
+   - **Quo-Warranto ("By what authority"):** Inquires into the legality of a person's claim to a public office; prevents illegal usurpation of public offices
+26. **Directive Principles of State Policy Key Articles (Part IV, Arts. 36–51)**:
+   - **Art. 39(b) & (c):** Equitable distribution of material resources and prevention of wealth concentration
+   - **Art. 39A:** Equal justice and free legal aid to the poor (added by 42nd CAA, 1976)
+   - **Art. 40:** Organisation of Village Panchayats as units of local self-government
+   - **Art. 44:** Uniform Civil Code (UCC) for citizens throughout the territory of India
+   - **Art. 45:** Provision for early childhood care and education for children below six years
+   - **Art. 48A:** Protection and improvement of environment and safeguarding forests/wildlife (added by 42nd CAA, 1976)
+   - **Art. 50:** Separation of Judiciary from Executive in the public services of the State
+   - **Art. 51:** Promotion of international peace and security and respect for international law
 27. **Fundamental Duties (Part IVA, Art. 51A):** Added by **42nd CAA, 1976** on Swaran Singh Committee's recommendations; originally 10 duties; the **11th duty** (education for children 6–14 yrs) was added by **86th CAA, 2002**; non-justiciable.
 28. **President of India (Articles 52–62):** Elected by an Electoral College consisting of: **elected members of both Houses of Parliament AND elected members of Legislative Assemblies of States, Delhi, and Puducherry** (Nominated members and MLCs do NOT vote).
 29. **Impeachment of the President (Article 61):** Ground: **"Violation of the Constitution"**; notice requires 14 days and 1/4th members' signatures; must be passed by a **special majority of two-thirds of the TOTAL membership** of each House; nominated members of Parliament participate; MLAs DO NOT participate.
@@ -59,21 +94,56 @@ hide:
 32. **Ordinance-Making Power:** **Article 123** for President; **Article 213** for Governor; valid only when Parliament/Assembly is not in session; must be approved within **6 weeks of reassembly**; maximum life is **6 months and 6 weeks**.
 33. **Pardoning Power Comparison:** **Article 72** (President) covers court-martial sentences, union law offenses, and **all death sentences**; **Article 161** (Governor) covers state law offenses, but Governor **CANNOT pardon a death sentence** (can only suspend, remit, or commute).
 34. **Parliament Structure (Article 79):** Consists of the **President, the Council of States (Rajya Sabha), and the House of the People (Lok Sabha)**.
-35. **Parliamentary Financial Committees:** (1) **Public Accounts Committee (PAC)**: 22 members (15 LS + 7 RS), chaired by Opposition member; (2) **Estimates Committee**: 30 members (**ALL from Lok Sabha**), largest committee; (3) **Committee on Public Undertakings (COPU)**: 22 members (15 LS + 7 RS). Ministers cannot be elected to these committees.
+35. **Parliamentary Financial Committees Matrix**:
+   - **Public Accounts Committee (PAC):** 22 members (15 LS + 7 RS); 1-year tenure; PR-STV election; chaired by an Opposition member by convention; examines CAG audit reports
+   - **Estimates Committee:** 30 members (**ALL from Lok Sabha, ZERO from Rajya Sabha**; largest parliamentary committee); examines budget estimates and suggests administrative economies
+   - **Committee on Public Undertakings (COPU):** 22 members (15 LS + 7 RS); created in 1964 on Krishna Menon Committee recommendation; examines reports of PSU undertakings
+   - **Key Ineligibility Rule:** Ministers cannot be elected as members of any of these three financial committees
 36. **Joint Sitting of Parliament (Article 108):** Summoned by the **President**; presided over by the **Speaker of Lok Sabha** (or Deputy Speaker, or Deputy Chairman of RS; Chairman of RS never presides); decided by simple majority; applicable only to Ordinary Bills and Financial Bills; **CANNOT be summoned for Money Bills or Constitutional Amendment Bills**.
 37. **Money Bill (Article 110):** Introduced only in Lok Sabha with prior presidential recommendation; Speaker's certification is final; Rajya Sabha must return within **14 days** with or without recommendations; LS can accept or reject RS recommendations; no joint sitting possible.
 38. **Comptroller and Auditor General (CAG, Article 148):** Appointed by the President; tenure is **6 years or 65 years of age**; removed like an SC Judge; **strictly ineligible for any further government employment** under Union or States (Art. 148(4)); reports examined by PAC.
 39. **Finance Commission (Article 280):** Quasi-judicial body constituted by the President every 5th year; consists of Chairman and 4 members; recommends distribution of net tax proceeds between Centre and States.
 40. **Election Commission of India (Article 324):** Consists of Chief Election Commissioner (CEC) and Election Commissioners; tenure **6 years or 65 years of age**; CEC removed like an SC Judge; other ECs removed on CEC's recommendation; under the 2023 Act, appointed by President on advice of PM, LoP, and a Union Cabinet Minister.
 41. **All-India Services (Article 312):** The **Rajya Sabha** has the exclusive constitutional power to create one or more new All-India Services by passing a resolution supported by a **two-thirds majority of members present and voting**.
-42. **Emergency Provisions (Part XVIII):** **Art. 352** (National Emergency: War, External Aggression, Armed Rebellion — approved within 1 month by special majority); **Art. 356** (President's Rule: failure of constitutional machinery — approved within 2 months by simple majority); **Art. 360** (Financial Emergency: **never declared in India**). Under Art. 359, **Articles 20 and 21 CAN NEVER BE SUSPENDED**.
+42. **Emergency Provisions Framework (Part XVIII, Articles 352–360)**:
+   - **Article 352 (National Emergency):** Grounds: War, External Aggression, or Armed Rebellion (44th CAA replaced 'internal disturbance'); approved within 1 month by special majority
+   - **Article 356 (President's Rule / State Emergency):** Failure of constitutional machinery in States; approved within 2 months by simple majority; maximum 3 years
+   - **Article 360 (Financial Emergency):** Threat to financial stability or credit of India; approved within 2 months by simple majority; **never declared in India**
+   - **Article 359 Safeguard:** Under the 44th CAA 1978, **Articles 20 and 21 CAN NEVER BE SUSPENDED** even during a National Emergency
 43. **Constitutional Amendment (Article 368, Part XX):** Requires Special Majority (majority of total membership + 2/3rd present and voting) in each House; amendments affecting federal provisions require additional **ratification by at least half of State Legislatures**; President must give assent; no joint sitting possible.
-44. **Warrant of Precedence (1979 Notification):** 1. President &rarr; 2. Vice-President &rarr; 3. Prime Minister &rarr; 4. Governors of States (within respective states) &rarr; 5. Former Presidents & Deputy PM (5A) &rarr; 6. Chief Justice of India & Speaker of Lok Sabha &rarr; 7. Union Cabinet Ministers, Chief Ministers (within states), Deputy Chairman NITI Aayog, Leaders of Opposition in RS & LS &rarr; 7A. Bharat Ratna recipients &rarr; 8. Ambassadors & CMs (outside states) &rarr; 9. Supreme Court Judges, CEC, CAG (9A).
+44. **Table of Precedence of India (Official Protocol Hierarchy)**:
+   - **Rank 1:** President of India (First Citizen)
+   - **Rank 2:** Vice-President of India
+   - **Rank 3:** Prime Minister of India
+   - **Rank 4:** Governors of States (within their respective States)
+   - **Rank 5 & 5A:** Former Presidents of India (5) & Deputy Prime Minister (5A)
+   - **Rank 6:** Chief Justice of India (CJI) and Speaker of the Lok Sabha
+   - **Rank 7 & 7A:** Union Cabinet Ministers, Chief Ministers within States, Deputy Chairman NITI Aayog, Leaders of Opposition in RS & LS (7); Bharat Ratna recipients (7A)
+   - **Rank 8:** Ambassadors Extraordinary & Plenipotentiary, Chief Ministers outside States, Governors outside States
+   - **Rank 9 & 9A:** Judges of the Supreme Court of India (9); Chief Election Commissioner (CEC) and CAG (9A)
 45. **Uttar Pradesh Political Structure:** Vidhan Sabha has **403 seats** (84 reserved for SC, 2 for ST); Vidhan Parishad has **100 seats**; UP sends **80 members to Lok Sabha** (17 SC, 0 ST) and **31 members to Rajya Sabha**; Allahabad High Court has the highest sanctioned strength (**160 judges**); Lucknow Bench created on 26 July 1948.
-46. **Constitutional vs Statutory Bodies Master Distinction:** Constitutional bodies derive direct mandate from constitutional articles (ECI Art. 324, UPSC/SPSC Art. 315, Finance Commission Art. 280, NCSC Art. 338, NCST Art. 338A, NCBC Art. 338B, CAG Art. 148, AG Art. 76, AdvG Art. 165); Statutory bodies are established by Acts of Parliament (NHRC, SHRC, CVC, CIC, Lokpal, NCW, NGT, UIDAI, NDMA); Executive bodies are set up by Cabinet resolutions (NITI Aayog, Law Commission).
-47. **Panchayati Raj Committees Chronological Ladder (B-A-G-S-T-G):** Balwant Rai Mehta (1957, 3-tier) &rarr; Ashok Mehta (1977, 2-tier) &rarr; G.V.K. Rao (1985, "grass without roots") &rarr; L.M. Singhvi (1986, constitutional status) &rarr; P.K. Thungon (1988, 5-yr term) &rarr; V.N. Gadgil (1988, 73rd CAA blueprint); Bhuria Committee (1994, PESA Act 1996 for Fifth Schedule areas).
+46. **Classification of Executive, Statutory & Constitutional Bodies**:
+   - **Constitutional Bodies (Direct Constitutional Mandate):** ECI (Art. 324), UPSC/SPSC (Art. 315), Finance Commission (Art. 280), NCSC (Art. 338), NCST (Art. 338A), NCBC (Art. 338B), CAG (Art. 148), Attorney General (Art. 76), Advocate General (Art. 165)
+   - **Statutory Bodies (Established by Parliamentary/State Acts):** NHRC (Human Rights Act 1993), CIC (RTI Act 2005), CVC (CVC Act 2003), Lokpal (Lokpal Act 2013), NCW (NCW Act 1990), NGT (NGT Act 2010), UIDAI (Aadhaar Act 2016), NDMA (Disaster Management Act 2005)
+   - **Extra-Constitutional / Non-Statutory Bodies (Executive Resolutions):** NITI Aayog (Cabinet Resolution 1 Jan 2015), Law Commission of India, National Development Council (NDC)
+47. **Panchayati Raj Evolution Committees (Chronological Ladder: B-A-G-S-T-G)**:
+   - **Balwant Rai Mehta Committee (1957):** Recommended 3-tier Panchayati Raj system (Gram, Panchayat Samiti, Zila Parishad) and democratic decentralization; 1st adopted in Nagaur, Rajasthan (2 Oct 1959)
+   - **Ashok Mehta Committee (1977):** Recommended 2-tier system (Mandal Panchayat & Zila Parishad) and official participation of political parties
+   - **G.V.K. Rao Committee (1985):** Highlighted bureaucratization of development ("grass without roots"); recommended assigning pivotal role to Zila Parishad
+   - **L.M. Singhvi Committee (1986):** Recommended constitutional recognition, protection, and preservation for Panchayati Raj institutions
+   - **P.K. Thungon Committee (1988):** Recommended constitutional status and fixed 5-year tenure for local bodies
+   - **V.N. Gadgil Committee (1988):** Blueprint for the 73rd Constitutional Amendment Act, 1992
+   - **Bhuria Committee (1994):** Recommended extending Panchayati Raj to Scheduled Areas, resulting in the **PESA Act, 1996** (Provisions of the Panchayats - Extension to Scheduled Areas)
 48. **Center-State Inter-State River Water Disputes (Article 262):** Parliament may by law provide for the adjudication of any dispute with respect to use, distribution, or control of waters of an inter-state river; enacted the **Inter-State River Water Disputes (ISRWD) Act, 1956**; key tribunals: Krishna (1969 & 2004), Godavari (1969), Narmada (1969), Cauvery (1990), Ravi & Beas (1986), Vansadhara (2010), Mahadayi (2010), Mahanadi (2018).
-49. **Constituent Assembly Key Committees and Chairs:** Drafting Committee (**Dr. B.R. Ambedkar**); Union Powers Committee & Union Constitution Committee (**Jawaharlal Nehru**); Provincial Constitution Committee & Advisory Committee on Fundamental Rights, Minorities and Tribal Areas (**Vallabhbhai Patel**); Rules of Procedure Committee & Steering Committee (**Dr. Rajendra Prasad**); Fundamental Rights Sub-Committee (**J.B. Kripalani**); Minorities Sub-Committee (**H.C. Mukherjee**); Flag Committee (**Dr. Rajendra Prasad**).
+49. **Constituent Assembly Key Committees and Chairpersons**:
+   - **Drafting Committee:** Dr. B.R. Ambedkar (7 members)
+   - **Union Powers Committee & Union Constitution Committee:** Jawaharlal Nehru
+   - **Provincial Constitution Committee & Advisory Committee on Fundamental Rights, Minorities and Tribal Areas:** Sardar Vallabhbhai Patel
+   - **Steering Committee & Rules of Procedure Committee:** Dr. Rajendra Prasad
+   - **Ad-hoc Committee on the National Flag:** Dr. Rajendra Prasad
+   - **Fundamental Rights Sub-Committee:** J.B. Kripalani
+   - **Minorities Sub-Committee:** H.C. Mukherjee
+   - **Order of Business Committee:** Dr. K.M. Munshi
 50. **Recent Landmark Constitutional Amendments (101st to 106th):**
    - **101st CAA, 2016:** Goods and Services Tax (GST); Article 279A creates GST Council.
    - **102nd CAA, 2018:** Accorded constitutional status to National Commission for Backward Classes (NCBC) under Article 338B.

@@ -7,7 +7,7 @@ hide:
 
 <div class="rev-hero-banner" markdown="0">
   <div class="rev-hero-badge">🎯 MUST-SCORE REVISION DESK</div>
-  <p class="rev-hero-lead">High-density prelims revision facts, examiner traps, confused pairs, and memory anchors for <strong>Geography</strong>. Score at least <strong>80%</strong> in the live test to officially qualify each topic.</p>
+  <p class="rev-hero-lead">High-density prelims revision facts, critical distinctions, conceptual anchors, and exam-tested keys for <strong>Geography</strong>. Score at least <strong>80%</strong> in the live test to officially qualify each topic.</p>
   <div class="rev-hero-actions">
     <a href="../../../subjects/geography/" class="rev-hero-btn rev-hero-btn-primary">📖 Full Geography Notes Desk →</a>
     <a href="../../high-yield-tables/geography/" class="rev-hero-btn rev-hero-btn-ghost">Switch to High-Yield Tables 📊</a>

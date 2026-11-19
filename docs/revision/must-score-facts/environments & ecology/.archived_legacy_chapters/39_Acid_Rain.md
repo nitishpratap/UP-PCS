@@ -14,43 +14,70 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Acid rain** means acidic deposition with **pH below 5.6**.
+
 2. Normal rain (सामान्य वर्षा) is already slightly acidic near **pH 5.6** because CO₂ forms weak carbonic acid. It is **not** pH 7.
+
 3. **Wet deposition** arrives with rain, snow, or fog. **Dry deposition** settles as acidic gases or particles without rain.
-4. The main strong acid pathway is **SO₂ → H₂SO₄**. **NOx → HNO₃** is the other major path.
+
+4. **Critical Load Concept in Acid Deposition:** Defined by UNECE as the quantitative exposure threshold to acidifying deposition below which significant harmful ecological effects on sensitive ecosystems do not occur according to current scientific knowledge; forms the empirical basis for national emission reduction protocols under LRTAP.
+
 5. **CO₂ → H₂CO₃** sets the weak baseline. Carbon dioxide alone is **not** the main culprit of severe acid rain.
+
 6. On the pH scale, acidic is below **7**, basic is above **7**, and neutral is **7**.
-7. Reversed statements that call normal rain alkaline or acid rain alkaline are both false.
+
+7. **Soil Base Cation Depletion & Aluminum Solubilization:** Prolonged acid precipitation leaches crucial exchangeable nutrient base cations (Ca²⁺, Mg²⁺, K⁺) from forest topsoils into deep groundwater; at soil pH below 4.5, insoluble minerals release toxic trivalent aluminum (Al³⁺) ions into solution, directly poisoning plant fine feeder roots.
+
 8. Lake waters below about **pH 5** can kill fish. Acid soils release toxic **Al³⁺**.
-9. Acid deposition harms conifers and weathers marble and limestone. The Taj marble → **gypsum** story is the classic Indian fact.
+
+9. **Taj Trapezium Zone (TTZ) Statutory Framework:** Notified under the Environment (Protection) Act, 1986 following the landmark Supreme Court ruling in *M.C. Mehta v. Union of India (1996)*; encompasses an area of **10,400 sq km** across Agra, Firozabad, Mathura, Hathras, and Bharatpur, mandating closure or conversion of coal-based foundries to natural gas.
+
 10. **Lichens** die in high SO₂ and act as pollution bio-indicators — they indicate pollution but do **not** thrive in polluted air.
+
 11. Prevention tools include **FGD**, catalytic converters, cleaner fuel norms such as **BS-VI**, and regional protocols.
+
 12. The **Gothenburg Protocol (1999)** under **CLRTAP (1979)** targets acidifying air pollutants. **Montreal** targets ozone ODS — different problem.
+
 13. The **Taj Trapezium Zone** covers about **10,400 km²** around the Taj Mahal (ताज महल), with Supreme Court-driven controls from **1996**.
-14. **Mathura (मथुरा) refinery** is a classic SO₂ source in the Taj Trapezium narrative.
-15. The **Singrauli** thermal belt and industrial NCR/Kanpur (कानपुर) airsheds are Indian acidifying-emission hotspots.
-16. SO₂ is denser than air and can travel long distances before deposition.
+
+14. **Flue-Gas Desulfurization (FGD) Technology:** Wet limestone-gypsum scrubbing process installed in thermal power plant exhaust stacks; gaseous sulfur dioxide reacts with limestone slurry: SO₂ + CaCO₃ + ½H₂O &rarr; CaSO₃·½H₂O + CO₂, which is further oxidized to produce commercial-grade gypsum (CaSO₄·2H₂O), removing >90% of SO₂ emissions.
+
+15. **Selective Catalytic Reduction (SCR) for NOx Abatement:** Post-combustion flue gas treatment where ammonia (NH₃) vapor is injected over a titanium/vanadium oxide catalyst bed at 300–400°C; converts toxic nitrogen oxides into harmless molecular nitrogen and water: 4NO + 4NH₃ + O₂ &rarr; 4N₂ + 6H₂O.
+
+16. **Atmospheric Residence Time & Long-Range Transboundary Transport:** Gaseous SO₂ has a typical atmospheric residence time of 2 to 4 days, whereas aerosol sulfate (SO₄²⁻) persists for up to a week; prevailing tropospheric winds transport these acid precursors across **1,000 to 3,000 kilometers**, causing transnational acid deposition in Scandinavia from UK/German industrial smoke.
+
 17. Acid rain is a **secondary-pollutant** story built from primary SO₂ and NOx emissions.
-18. Coal power and some industries are major SO₂ sources. Vehicles and combustion add NOx.
-19. Liming lakes is an emergency response, not a substitute for cutting emissions at source.
-20. Do not blame acid rain mainly on CO₂ just because normal rain is weakly acidic.
-21. Dry deposition can damage materials even on rainless days.
-22. Acid mist and acid fog are wet forms even when they are not classic rainfall.
-23. Cultural-heritage damage and forest dieback are both valid effect facts alongside aquatic harm.
-24. India’s focus pairs chemistry (SO₂/NOx) with Taj protection geography.
+
+18. **Freshwater Acidification & Aluminum Fish Asphyxiation:** In acidified lakes (pH < 5.0), solubilized Al³⁺ precipitates as aluminum hydroxide complexes on fish gills, triggering intense mucus hypersecretion and membrane damage; prevents gas exchange and osmoregulation, leading to severe asphyxiation and mass fish mortality.
+
+19. **Liming of Acidified Scandinavian Waters:** Addition of powdered limestone (calcium carbonate - CaCO₃) or slaked lime directly into lakes and rivers to temporarily neutralize acidity and restore pH to 6.0–6.5; widespread in Sweden and Norway since the 1970s, though recognized as an emergency symptom-management palliative rather than a root-cause solution.
+
+20. **Gothenburg Protocol (1999) under LRTAP:** Multi-pollutant, multi-effect international agreement under the UNECE Convention on Long-Range Transboundary Air Pollution; established legally binding national emission ceilings for sulfur dioxide, nitrogen oxides, volatile organic compounds, and ammonia to simultaneously combat acidification, eutrophication, and ground-level ozone.
+
+21. **Marble Cancer Chemical Expansion Mechanism:** Pure marble or limestone (calcium carbonate) reacts with atmospheric sulfuric acid: CaCO₃ + H₂SO₄ + H₂O &rarr; CaSO₄·2H₂O + CO₂; the resulting hydrated gypsum crystal occupies **approximately 30% greater volume** than the original calcite matrix, exerting internal crystal pressure that causes flaking, pitting, and yellowing.
+
+22. **Acid-Neutralizing Capacity of Indian Calcareous Soils:** Unlike northern Europe and eastern North America where granitic bedrock and podzolic soils are highly vulnerable to acidification, the vast majority of Indian soils (alluvial Gangetic plains and black regur soils) are rich in calcium carbonate and basic cations, providing high buffering capacity that neutralizes acid deposition.
+
+23. **Acid Rain Damage to Ectomycorrhizae:** Soil acidification damages beneficial ectomycorrhizal fungal hyphae living in symbiotic association with forest tree roots; severely impairs the host tree's ability to absorb soil phosphorus, nitrogen, and moisture, leading to crown thinning and dieback in temperate and boreal forests.
+
+24. **RAINS-Asia / GAINS Integrated Assessment Modeling:** Regional Air Pollution Information and Simulation model developed by IIASA (International Institute for Applied Systems Analysis); evaluates transboundary sulfur and nitrogen deposition trajectories across Asia, guiding cost-effective air quality regulations for energy and industrial sectors.
+
 25. Calling Montreal the acid-rain treaty is a standard distractor.
+
 26. FGD is flue-gas desulphurisation at power-plant chimneys — mitigation hardware, not a treaty name.
-27. Secondary pollutants H₂SO₄ and HNO₃ form in the atmosphere from primary SO₂ and NOx.
-28. Acid rain is **not** “rain only”; dry deposition counts too.
-29. **Acid rain** means precipitation or atmospheric deposition with **pH below 5.6**, mainly from **sulphuric acid (H₂SO₄)** and **nitric acid (HNO₃)** (नाइट्रिक अम्ल).
-30. **Normal unpolluted rain** is already slightly acidic (~**pH 5.6**) because **CO₂** forms weak **carbonic acid (H₂CO₃)** — it is **not** pH 7.
-31. **SO₂** from burning sulphur-rich **coal/oil** in thermal plants, refineries, smelters, brick kilns, and generators forms **H₂SO₄**.
-32. **NOx** from vehicles, power plants, and high-temperature combustion forms **HNO₃**.
-33. **CO₂** only sets the weak baseline (~5.6); it is **not** the main cause of damaging acid rain.
-34. **SO₂ is heavier than air** and can linger near ground-level sources.
-35. **Conifers** (pine, spruce) are especially sensitive to acid fog and soil change.
-36. **Lichens** die in high-SO₂ air and act as pollution bio-indicators (Topic 38 crossover).
-37. **Flue Gas Desulphurisation (FGD)** scrubbers use lime/limestone to cut SO₂ from power-plant stacks.
-38. **Taj Trapezium Zone (~10,400 km²)** — Supreme Court-driven controls (1996 onward) forced gas switch/relocation of polluting units around Agra.
+
+27. **Foliar Epicuticular Wax Degradation by Acid Fog:** Highly concentrated acidic droplets in mountain fog (pH often 2.0 to 3.0) dissolve and corrode the protective hydrophobic epicuticular wax coating on conifer needles and broadleaf canopies; leads to uncontrolled cuticular water loss, nutrient leaching (Ca²⁺ and Mg²⁺), necrotic spots, and increased susceptibility to frost damage.
+
+28. **Nitrification-Induced Soil Acidification:** Atmospheric deposition of ammonium (NH₄⁺) from agricultural fertilizers contributes to soil acidification through microbial nitrification: NH₄⁺ + 2O₂ &rarr; NO₃⁻ + 2H⁺ + H₂O; each molecule of oxidized ammonium releases two hydrogen ions into the soil pore water.
+
+29. **SO₂** from burning sulphur-rich **coal/oil** in thermal plants, refineries, smelters, brick kilns, and generators forms **H₂SO₄**.
+
+30. **NOx** from vehicles, power plants, and high-temperature combustion forms **HNO₃**.
+
+31. **SO₂ is heavier than air** and can linger near ground-level sources.
+
+32. **Epiphytic Lichens as Bioindicators of Acid Pollution:** Epiphytic foliose and fruticose lichens (such as *Usnea* and *Parmelia*) lack roots, waxy cuticles, and stomata, absorbing moisture and dissolved gases directly from the atmosphere; their cellular structure is highly sensitive to sulfur dioxide and acidic precipitation, making their community presence/absence a reliable bioindicator of air quality.
+
+33. **Flue Gas Desulphurisation (FGD)** scrubbers use lime/limestone to cut SO₂ from power-plant stacks.
 
 ## 📊 Quick Reference Grid
 

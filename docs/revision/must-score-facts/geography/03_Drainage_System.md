@@ -13,78 +13,190 @@ hide:
 | Year/Ref | Key Fact | Exam Relevance |
 |---|---|---|
 | **Dec 2021 / Dec 2024** | **Ken–Betwa Link Project (KBLP)**: Cabinet approved ₹44,605 cr; PM laid foundation on **25 Dec 2024**; Daudhan Dam across Ken river | First Interlinking of Rivers (ILR) project under National Perspective Plan |
-| **2025–2026** | **Only priority NPP link** in active implementation (out of 30 identified: 16 Peninsular + 14 Himalayan); NWDA nodal agency | Trap: "How many river links are operational?" (Only 1 under implementation) |
+| **2025–2026** | **Only priority NPP link** in active implementation (out of 30 identified: 16 Peninsular + 14 Himalayan); NWDA nodal agency | Key Exam Distinction: "How many river links are operational?" (Only 1 under implementation) |
 | **2026** | Cumulative spend ~₹12,382 cr to Jun 2026; completion target ~Mar 2030; benefits drought-prone Bundelkhand (UP–MP); submerges part of **Panna Tiger Reserve** | Environmental & regional development questions (पन्ना टाइगर रिजर्व) |
 | **Ongoing** | **Polavaram Project** on Godavari includes Godavari–Krishna (Pattiseema / Vijayawada) link component | Southern Peninsular grid inter-basin water transfer |
 | **2016 / 2025** | **National Waterways Act 2016** declared 111 NWs (106 new + 5 existing); core operational waterways remain **NW-1 (Ganga: Prayagraj–Haldia, 1620 km)**, NW-2 (Brahmaputra), NW-3 (West Coast Canal), NW-4 (Krishna-Godavari), NW-5 (Brahmani) | Waterways length, terminals & nodal inland ports (IWAI HQ: Noida) |
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Indian Drainage Architecture, Watershed Divides & Drainage Patterns
+
 1. About **77%** of India’s drainage **area** faces the **Bay of Bengal** and about **23%** faces the **Arabian Sea**; inland basins cover ~**8%** of area. Over **90% of river water** still goes to the Bay of Bengal.
+
 2. Water-share ladder: **Brahmaputra ~40%**, **Ganga ~25%**, **Godavari ~6%**. Brahmaputra leads volume; **Ganga** leads basin area **inside India**.
+
 3. Western Ghats are the main peninsular divide. From **Amarkantak**, drainage is radial — **Narmada** west and **Son** toward the Ganga.
-4. **Ganga** = largest basin in India; **Godavari** = largest **peninsular** basin. Among Tapi / Narmada / Mahanadi / Cauvery alone, **Mahanadi** is the largest basin.
-5. Himalayan rivers are mostly **perennial** (melt + rain) and often **antecedent**. Peninsular rivers are mostly **rain-fed**, older and graded.
+
+4. **Himalayan vs Peninsular River Systems (Key Distinctions):** Himalayan rivers are antecedent, perennial (snow and rain-fed), youth-stage with deep V-shaped valleys and gorges, long courses with extensive meanders and braided channels, and form massive deltas; Peninsular rivers are superimposed/consequent, seasonal/rain-fed, mature-stage with graded shallow U-shaped valleys, fixed courses with little meander, and flow along rift valleys (forming estuaries) or into shallow deltas.
+
+5. **Luni** is inland drainage: upper course fresh, lower course **saline**. Classic fault-valley tag = **Damodar**; Narmada and Tapi are also rift valleys.
+
 6. Drainage types: **consequent** follows original slope; **subsequent** follows weak belts later; **antecedent** (Indus, Sutlej, Brahmaputra) cuts rising Himalaya; **superimposed** (Chambal) inherits an older course.
-7. **Trans-Himalayan** rivers rise north of the Great Himalaya in Tibet and cut through — Indus, **Sutlej** and Brahmaputra (Tsangpo). Among Jhelum / Sutlej / Ganga / Ravi, the trans-Himalayan pick is **Sutlej**.
-8. Indus reaches the Arabian Sea in Pakistan. Punjab rivers E→W: **Sutlej–Beas–Ravi–Chenab–Jhelum**. Indus Treaty: India gets Ravi, Beas, Sutlej; Pakistan gets Indus, Jhelum, Chenab.
-9. Dam–river pairs: **Baglihar = Chenab**, **Pandoh = Beas** (≠ Ravi), **Srisailam = Krishna** (≠ Tungabhadra), **Tulbul = Jhelum / Wular**.
-10. The river is named **Ganga** only at **Devprayag** (Alaknanda + Bhagirathi). Length ~**2525 km**. In Bangladesh it is the **Padma**; Brahmaputra is the **Jamuna**; both join the Meghna system to the Bay.
-11. Ganga joins: Yamuna at **Prayagraj**, Ramganga at **Kannauj**, Ghaghara at **Chhapra**, Gandak at **Sonpur**, Son at **Patna**, Kosi at **Kursela**.
-12. Left-bank Himalayan Ganga tributes include Ramganga, Ghaghara, Gandak, Kosi and Mahananda; **Gomti** is a **plains-origin** left-bank river. Right-bank facts: Yamuna, Son, Damodar.
-13. Yamuna right-bank tributes W→E: **Chambal–Sind–Betwa–Ken**. Chambal joins near Etawah; Betwa at **Hamirpur**; Ken at **Banda**. Betwa does **not** meet at Prayagraj.
-14. **Jonk** joins the **Mahanadi**, not the Ganga. **Gandak** does **not** flow through Uttar Pradesh in the usual state list. **Punpun** meets near Fatuha. Chambal ravines start near **Mhow**.
-15. Panch Prayag upstream → downstream: **Vishnu** (Dhauli) → **Nanda** (Nandakini) → **Karn** (Pindar) → **Rudra** (Mandakini) → **Dev** (Bhagirathi) = Ganga. Badrinath is on the **Alaknanda**; Kedarnath is on the **Mandakini**.
-16. The eastern **Dhauliganga** joins the **Kali**, not the Alaknanda — do not confuse it with Vishnuprayag’s Dhauli.
-17. Brahmaputra rises as Angsi / Tsangpo, makes a **U-turn near Namcha Barwa**, and enters India as Siang / Dihang. **Majuli** is the classic river island. North/right tributes include Subansiri, Manas, Sankosh, Teesta; south/left include Burhi Dihing and Dhansiri.
-18. **Teesta** was captured from the Ganga system into the Brahmaputra. **Barak** becomes Meghna and reaches the Bay — it is **not** inland drainage.
-19. Peninsular length ladder: **Godavari (~1465 km) > Krishna (~1400) > Narmada (~1312) > Mahanadi (~851) > Tapi (~724)**. Godavari (Dakshin / Vriddha Ganga) rises near **Trimbak**.
-20. Origins: Yamuna–Yamunotri; Krishna–Mahabaleshwar; Godavari–Nashik / Trimbak; Mahanadi–Sihawa; Narmada–Amarkantak; Tapi–**Multai (Satpura)** not Western Ghats; Kaveri–Brahmagiri.
-21. **Pranhita** → Godavari; **Hemavati** → Kaveri; **Malaprabha** → Krishna. Hyderabad stands on the **Musi**, not the Krishna stem. Ludhiana is on the **Sutlej**, not the Ravi.
-22. West-flowing set: Narmada, Tapi, Mahi, Sabarmati, **Periyar**. Narmada and Tapi form **estuaries** in rift valleys; most east-flowing peninsular rivers build **deltas**.
-23. **Luni** is inland drainage: upper course fresh, lower course **saline**. Classic fault-valley tag = **Damodar**; Narmada and Tapi are also rift valleys.
-24. Delta types: **arcuate** = Sundarbans; **bird’s-foot** = Mississippi (not Ganga). **Trellis** = folded structure (e.g. Singhbhum); **radial** = Amarkantak; **dendritic** = homogeneous slope (Ganga / Godavari / Krishna / Kaveri class).
-25. National Waterways: **NW-1** Ganga–Hooghly; **NW-2** Brahmaputra; **NW-3** Kerala; **NW-4** Krishna–Godavari; **NW-5** Brahmani–Mahanadi. National Waterways Act (2016) lists **106** NWs.
-26. **Ken–Betwa** is the **only** National Perspective Plan link under implementation (Bundelkhand MP–UP; Panna TR forest link).
-27. UP anchors: Sangam at **Prayagraj**; **Gomti** = Lucknow’s river; **Ghaghara** = Ayodhya’s river; core plain = Ganga–Yamuna **Doab**.
-28. National Chambal Sanctuary spans **UP + MP + Rajasthan** — not Haryana.
-29. Kaveri island sequence: **Srirangapatna → Shivasamudram → Srirangam**. Bhubaneswar is **not** a Mahanadi-bank city in the usual trap set.
-30. East-flowing peninsular rivers N→S often run **Subarnarekha → Mahanadi → Godavari → Krishna → Pennar → Cauvery → Vaigai**.
-31. Indus is longest among the four Himalayan systems overall, but most of its course lies in Pakistan. **Ganga** is the longest river **in India**.
-32. Concordant drainage follows structure; **discordant** drainage cuts across it — Himalayan antecedents are the classic discordant case.
-33. **Kosi** = Sorrow of Bihar; **Damodar** = Sorrow of Bengal. Do not swap the titles.
-34. Indian **trellis** ground = folded **Singhbhum** (Chotanagpur). **Rectangular** streams follow joints on **Vindhyan** rocks. **Sharavati** shows a **parallel** Western Ghats pattern.
-35. **Centripetal** streams drain into **Loktak** and into **Sambhar** (Mendha, Rupangarh).
-36. Gangetic alluvium depth teaching: Oldham ~**4000–6000 m**; Glennie ~**2000 m**.
-37. **Son** rises from the Amarkantak belt and has the **largest catchment among major Ganga tributes** in the usual comparison set; it joins the Ganga near Patna.
-38. The **Kaimur Range** divides the Son system (south) from the Tons / Yamuna system (north).
-39. In Nepal, Gandak = **Gandaki / Narayani**. **Triveni Canal** draws Gandak water in West Champaran (Bihar). Gandak joins Ganga at Sonpur and does **not** traverse UP.
-40. In Bihar the Ganga passes through **12 districts**; longest district stretches are often tagged **Patna** then **Bhagalpur**. Punpun joins at **Fatuha**.
-41. Kosi is formed by seven Himalayan streams (**Arun** principal) and is **not** a simple glacier-origin stem. **Kanwar Lake** (Begusarai) is an oxbow of the **Burhi Gandak**, not the Gandak.
-42. **Nagavali** and **Vamsadhara** rise from the Eastern Ghats; **Brahmani** and **Subarnarekha** rise from the Chotanagpur / Ranchi plateau.
-43. **Chandra** and **Bhaga** unite at **Tandi** (Lahaul) to form the **Chenab (Chandrabhaga)**. Punjab doabs: **Bist** (Beas–Sutlej), **Bari** (Beas–Ravi), **Rechna** (Ravi–Chenab), **Chaj** (Chenab–Jhelum).
-44. **Gandikota canyon** (Kadapa, AP) was carved by the **Pennar**. In S.P. Chatterjee’s division, the Mahanadi Basin sits under the **Northern Deccan Plateau**.
-45. City–river anchors: **Kanpur** largest city on the Ganga; **Uttarkashi** on Bhagirathi; **Leh** on the **right bank** of the Indus; **Pahalgam** on the **Lidder**; **Hampi** on the **Tungabhadra**; **Pandharpur** on the Bhima / Chandrabhaga; **Govindghat** on Alaknanda / Lakshman Ganga (≠ Mandakini).
-46. Rectangular / joint-controlled streams on Vindhyan rocks differ from dendritic plains patterns — pattern stems often park both traps together.
-47. **Periyar** is a major west-flowing Kerala river; do not list it with east-coast delta builders like Godavari / Krishna.
-48. River rejuvenation / knickpoints matter for waterfall chapters, but drainage stems still ask rejuvenated Himalayan / peninsular course evidence via gorges and terraces.
-49. Inland drainage classic = **Luni** (Thar) plus centripetal playa catchments such as **Sambhar** — not Barak / Meghna.
-50. Namami Gange / GAP are **cleaning programmes**, not river-origin facts; do not use them to answer confluence or source stems.
-51. **Himalayan vs Peninsular River Systems (Key Distinctions):** Himalayan rivers are antecedent, perennial (snow and rain-fed), youth-stage with deep V-shaped valleys and gorges, long courses with extensive meanders and braided channels, and form massive deltas; Peninsular rivers are superimposed/consequent, seasonal/rain-fed, mature-stage with graded shallow U-shaped valleys, fixed courses with little meander, and flow along rift valleys (forming estuaries) or into shallow deltas.
-52. **Panch Prayag Confluences of Alaknanda (North to South Order):** (1) **Vishnuprayag:** Alaknanda meets **Dhauliganga**; (2) **Nandaprayag:** Alaknanda meets **Nandakini**; (3) **Karnaprayag:** Alaknanda meets **Pindar**; (4) **Rudraprayag:** Alaknanda meets **Mandakini (Kali Ganga)**; (5) **Devprayag:** Alaknanda meets **Bhagirathi** to formally form the **Ganga**.
-53. **Sources of Major Himalayan Rivers:** Ganga: Gangotri Glacier (Gaumukh) as Bhagirathi; Yamuna: Yamunotri Glacier (Bandarpunch range); Indus: Bokhar Chu glacier near Lake Mansarovar (Tibet); Brahmaputra: Chemayungdung / Angsi Glacier (Tibet); Sutlej: Rakas Lake (Raksas Tal) near Mansarovar; Kosi: Mount Everest region (confluence of Sun Kosi, Arun, and Tamur); Gandak: Dhaulagiri and Annapurna; Ghaghara: Mapchachungo Glacier near Mansarovar.
-54. **Indus River & Key Tributaries:** Enters India in Ladakh, flows between Ladakh and Zanskar ranges; joined by Shyok, Gilgit, Zanskar, Hunza, and Kabul; left-bank tributaries (Panjnad): (1) **Jhelum:** Originates at Verinag spring (Kashmir), flows through Wular Lake, forms boundary between India and Pakistan; (2) **Chenab (Asikni):** Formed by confluence of Chandra and Bhaga at Tandi (Himachal Pradesh); largest tributary of Indus; (3) **Ravi (Parushni):** Originates near Rohtang Pass, flows between Pir Panjal and Dhauladhar; (4) **Beas (Vipasha):** Originates near Beas Kund (Rohtang Pass), meets Sutlej at **Harike (Punjab)**; entirely within India; (5) **Sutlej (Shutudri):** Enters India through Shipki La, feeds Bhakra Dam.
-55. **Indus Waters Treaty (1960):** Brokered by the World Bank; signed by Jawaharlal Nehru and Ayub Khan; allocated three **Eastern Rivers (Ravi, Beas, Sutlej)** exclusively to India; allocated three **Western Rivers (Indus, Jhelum, Chenab)** to Pakistan, with India permitted specified run-of-the-river hydroelectric generation and non-consumptive agricultural use.
-56. **Ganga Left-Bank Tributaries (West to East Sequence):** **Ramganga** (originates in Garhwal, flows through Jim Corbett NP, meets Ganga near Kannauj) -> **Gomti** (originates from Fulhar / Gomat Taal in Pilibhit, UP; Lucknow and Jaunpur on banks; meets Ganga near Saidpur, Ghazipur) -> **Ghaghara / Saryu** (largest tributary by water volume, meets Ganga at Chhapra, Bihar) -> **Gandak** (meets Ganga at Sonpur / Hajipur, Bihar) -> **Burhi Gandak** -> **Kosi** ('Sorrow of Bihar' due to frequent course shifts, meets Ganga at Kursela, Katihar) -> **Mahananda** (easternmost left-bank tributary, originates in Darjeeling hills).
-57. **Ganga Right-Bank Tributaries:** (1) **Yamuna:** Longest right-bank tributary (1,376 km); joins Ganga at Prayagraj (Triveni Sangam); right-bank tributaries of Yamuna: **Chambal** (originates in Janapao Hills, Singar Chouri peak near Mhow, MP; famous for badland topography/ravines), **Sindh**, **Betwa** (originates in Vindhyan range near Raisen, MP; meets Yamuna near Hamirpur), **Ken** (originates in Kaimur range, meets Yamuna at Chilla, Banda); (2) **Tons (Tamas):** Originates in Kaimur Hills, joins Ganga at Sirsa, Prayagraj; (3) **Son:** Originates at Amarkantak plateau, flows north through Kaimur escarpment, joins Ganga near Patna; right-bank tributary is Rihand (Govind Ballabh Pant Sagar).
-58. **Brahmaputra Course & Key Features:** Known as **Tsangpo** ('Purifier') in Tibet; cuts deep gorge at **Namcha Barwa** and enters Arunachal Pradesh as **Siang / Dihang**; joined by Dibang and Lohit at Sadiya (Assam) to become **Brahmaputra**; forms world's largest inhabited riverine island, **Majuli**; right-bank tributaries: Subansiri, Kameng (Jia Bhoreli), Manas, Sankosh, Teesta; left-bank tributaries: Burhi Dihing, Dhansiri, Kalang; enters Bangladesh as **Jamuna**, joins Padma (Ganga), and finally empties as **Meghna** into Bay of Bengal.
-59. **Teesta River Dynamics:** Originates from Tso Lhamo Lake / Pahunri Glacier in Sikkim; previously a tributary of Ganga, shifted eastward in 1787 megaflood to join Brahmaputra (Jamuna) in Bangladesh; river dispute subject between India and Bangladesh.
-60. **Godavari Basin ('Dakshin Ganga' / 'Vridha Ganga'):** Longest peninsular river (1,465 km); originates at **Trimbakeshwar (Nashik, Maharashtra)**; left-bank tributaries: **Penganga, Wardha, Wainganga** (confluence forms **Pranhita**), **Indravati** (Chitrakote Falls, Bastar), and **Sabari**; right-bank tributaries: **Manjra / Manjira** (Nizam Sagar); empties into Bay of Bengal forming lobate delta with Rajahmundry as apex.
-61. **Krishna River Basin:** Second largest east-flowing peninsular river (1,401 km); originates at **Mahabaleshwar (Maharashtra)**; right-bank tributaries: **Koyna** (Shivajisagar), **Ghataprabha, Malaprabha, Tungabhadra** (formed by Tunga and Bhadra, passes Hampi); left-bank tributaries: **Bhima, Musi** (Hyderabad on banks), **Munneru**; major dams: Nagarjuna Sagar, Srisailam, Almatti.
-62. **Kaveri River ('Ganga of the South'):** Originates at **Talakaveri in Brahmagiri Hills (Kodagu / Coorg, Karnataka)**; unique peninsular river with perennial flow because upper catchment receives South-West Monsoon and lower catchment receives North-East Monsoon; forms riverine islands of **Srirangapatna and Shivanasamudra** (second oldest hydroelectric plant in India, 1902); left-bank tributaries: Harangi, Hemavati, Shimsha, Arkavathi; right-bank tributaries: Lakshmantirtha, Kabini, Bhavani, Noyyal, Amaravati; major dams: Krishnarajasagara (KRS, Mysuru), Mettur Dam (Stanley Reservoir, TN).
-63. **Mahanadi River Basin:** Originates near **Sihawa in Dhamtari district, Chhattisgarh (Dandakaranya)**; flows through Odisha; major tributaries: Seonath, Hasdeo, Mand, Ib (left bank); Ong, Tel, Jonk (right bank); hosts **Hirakud Dam** (longest earthen dam in the world).
-64. **West-Flowing Peninsular Rivers (Rift Valley Rivers):** (1) **Narmada (1,312 km):** Originates at **Amarkantak Plateau (MP)**; flows westward in a rift valley between Vindhyas (north) and Satpuras (south); famous marble rocks and **Dhuandhar Falls** at Bhedaghat (Jabalpur); major project: Sardar Sarovar Dam; (2) **Tapi / Tapti (724 km):** Originates at **Multai in Betul district (MP)**; flows westward between Satpura range and Ajanta hills; major projects: Ukai Dam and Kakrapar; (3) **Mahi:** Originates in Vindhyan hills (MP), cuts across the **Tropic of Cancer twice**, and empties into Gulf of Khambhat; (4) **Sabarmati:** Originates in Aravalli hills (Udaipur, Rajasthan), Ahmedabad and Gandhinagar on banks; (5) **Luni:** Only major river in western arid Rajasthan; originates near Ajmer (Govindgarh) as Sabarmati and Saraswati; inland drainage river, loses itself into the marshy **Rann of Kutch**.
-65. **West-Flowing Coastal Rivers of Goa, Karnataka & Kerala:** Goa: **Mandovi** (Dudh Sagar Falls) and **Zuari**; Karnataka: **Sharavathi** (creates **Jog Falls / Gersoppa Falls**, 253 m high), **Kalinadi**, **Netravati**; Kerala: **Periyar** (longest river of Kerala, Idukki Arch Dam), **Bharatpuzha / Ponnani** (second longest), **Pamba** (sacred river of Sabarimala).
+
+7. **Trans-Himalayan Antecedent Rivers of India**:
+    - Three major rivers are older than the Himalayas (**antecedent rivers**) and cut deep transverse gorges across the Great Himalaya as the mountains rose: (1) **Indus** (Bunji gorge, 5,200 m deep), (2) **Sutlej** (Shipki La gorge), and (3) **Brahmaputra / Tsangpo** (Namcha Barwa gorge).
+
+8. **Delta Morphology & Drainage Patterns**:
+    - **Arcuate Delta:** Fan-shaped delta with convex arc toward the sea, formed by abundant coarse alluvium; classic example: **Ganga–Brahmaputra Delta (Sundarbans)** and Nile Delta.
+    - **Bird\'s-Foot Delta:** Elongated distributaries branching like bird claws, formed by fine sediment in quiet water; classic example: **Mississippi River**.
+    - **Estuarine Delta:** Submerged river mouth without deltaic fan where tides scour sediment; classic examples: **Narmada, Tapi, Mandovi, and Zuari**.
+    - **Dendritic Pattern:** Tree-branch-like pattern developing on uniform lithology (Ganga, Godavari, Krishna).
+    - **Radial Pattern:** Streams radiate outward in all directions from a central elevated highland (e.g., **Amarkantak Plateau** shedding Narmada, Son, and Johilla).
+    - **Trellis Pattern:** Primary streams flow parallel while tributaries join at right angles along structural folds (e.g., Chotanagpur / Singhbhum).
+    - **Centripetal Pattern:** Streams converge from all directions into a central lake or inland depression (e.g., **Loktak Lake** in Manipur, **Sambhar Lake** in Rajasthan).
+
+### Part C: The Peninsular River Systems (East-Flowing & West-Flowing Rivers)
+
+9. Indian **trellis** ground = folded **Singhbhum** (Chotanagpur). **Rectangular** streams follow joints on **Vindhyan** rocks. **Sharavati** shows a **parallel** Western Ghats pattern.
+
+10. The **Kaimur Range** divides the Son system (south) from the Tons / Yamuna system (north).
+
+### Part B: The Himalayan River Systems (Indus, Ganga & Brahmaputra Networks)
+
+11. **Indus River System (Sindhu & Panjnad Networks)**:
+    - **Main Course & Origin:** Originates near Lake Mansarovar from the **Bokhar Chu (Sengge Zangbo / 'Lion\'s Mouth') glacier** in southwestern Tibet at ~5,180 m; enters India in Ladakh, flowing between Ladakh and Zanskar ranges; flows past **Leh on its right bank**; cuts a deep gorge at Bunji (Gilgit) and enters Pakistan.
+    - **Major Left-Bank Tributaries (Panjnad):**
+      - **Jhelum (Vitasta):** Rises at **Verinag spring** in Pir Panjal foothills (Kashmir Valley); flows through **Wular Lake**; Srinagar on its banks; forms India-Pakistan border for 170 km before joining Chenab at Jhang; hosts **Tulbul Navigation Project** and **Uri Dam**.
+      - **Chenab (Asikni / Chandrabhaga):** Largest tributary of Indus; formed at **Tandi (Lahaul, HP)** by confluence of **Chandra** and **Bhaga** streams; cuts through Pangi valley; major hydroelectric projects: **Salal, Baglihar, Dulhasti, Ratle, and Pakal Dul**.
+      - **Ravi (Iravati / Purushni):** Originates near **Rohtang Pass (Kullu hills, HP)**; flows through Chamba valley between Pir Panjal and Dhauladhar ranges; joins Chenab; hosts **Thein / Ranjit Sagar Dam** and **Chamera Dam**.
+      - **Beas (Vipasha):** Originates at **Beas Kund near Rohtang Pass (HP)**; entirely situated **within India**; joins Sutlej at **Harike (Punjab)**; hosts **Pong Dam** and **Pandoh Dam**.
+      - **Sutlej (Satadru):** Trans-Himalayan river originating from **Rakas Lake (Raksas Tal)** near Mount Kailash / Mansarovar in Tibet (known as *Langqen Zangbo*); enters India through **Shipki La Pass (HP)**; cuts deep antecedent gorges; feeds **Bhakra Dam (Gobind Sagar Reservoir)** and **Nathpa Jhakri Project**.
+    - **Punjab Doabs (Between Rivers):**
+      - **Bist Doab:** Between Beas and Sutlej
+      - **Bari Doab:** Between Beas and Ravi
+      - **Rechna Doab:** Between Ravi and Chenab
+      - **Chaj Doab:** Between Chenab and Jhelum
+      - **Sindh Sagar Doab:** Between Jhelum/Chenab and Indus.
+
+12. Indus reaches the Arabian Sea in Pakistan. Punjab rivers E→W: **Sutlej–Beas–Ravi–Chenab–Jhelum**. Indus Treaty: India gets Ravi, Beas, Sutlej; Pakistan gets Indus, Jhelum, Chenab.
+
+13. **Ganga River System — Comprehensive Drainage Architecture**:
+    - **Main Stem & Course:** Formed at Devprayag by the union of Bhagirathi and Alaknanda; total length is **2,525 km** (**longest river entirely within India**); emerges from the Shivalik foothills onto the northern plains at **Haridwar**; traverses Uttarakhand, Uttar Pradesh (~1,140 km, longest stretch), Bihar, and West Bengal; bifurcates at Farakka into the **Bhagirathi–Hooghly** (distributary in WB) and the **Padma** (main distributary entering Bangladesh); unites with Jamuna (Brahmaputra) and Meghna to form the world\'s largest delta, the **Sundarbans**.
+    - **Left-Bank Tributaries (West-to-East Sequential Order)**:
+      - **Ramganga:** Originates in Dudhatoli range (Pauri Garhwal, Uttarakhand); flows through Jim Corbett National Park; emerges at Kalagarh; meets Ganga near **Kannauj (UP)**.
+      - **Gomati:** Originates in the plains at **Gomat Taal / Fulhar Lake (Pilibhit, UP)** — the *only Ganga tributary originating in the northern plains*; Lucknow, Sultanpur, and Jaunpur on its banks; joins Ganga near Saidpur (Ghazipur, UP).
+      - **Ghaghara / Karnali:** Originates from Mapchachungo Glacier near Lake Mansarovar in Tibet; joined in plains by Sarda (Kali / Mahakali) and Sarju (Ayodhya on its bank); **largest tributary of Ganga by water volume**; joins Ganga at **Chhapra (Bihar)**.
+      - **Gandak (Narayani / Saligrami):** Formed by Kali Gandak and Trishulganga in Nepal Himalayas between Dhaulagiri and Mount Everest; enters India in West Champaran (Valmiki Tiger Reserve); joins Ganga at **Sonpur / Hajipur (Bihar)**.
+      - **Burhi Gandak:** Originates from West Champaran hills; flows parallel to Gandak; forms the oxbow **Kanwar Lake (Begusarai Ramsar Site)**; meets Ganga near Khagaria (Bihar).
+      - **Kosi (\'Saptakoshi\' / \'Sorrow of Bihar\'):** Formed by seven Himalayan streams with **Arun** as its trans-Himalayan main stem; carries massive coarse silt loads, causing frequent catastrophic avulsions (shifted course ~120 km westward over 250 years); meets Ganga at **Kursela (Katihar, Bihar)**.
+      - **Mahananda:** Originates in Darjeeling hills (West Bengal); **easternmost and final left-bank tributary of the Ganga in India**; joins near Godagiri on the Bangladesh border.
+    - **Right-Bank Tributaries**:
+      - **Yamuna (1,376 km):** Largest and longest tributary; originates at **Yamunotri Glacier on Bandarpunch Peak (Uttarakhand)**; flows parallel to Ganga; meets Ganga at **Triveni Sangam (Prayagraj, UP)**; major right-bank tributaries: Chambal, Sind, Betwa, Ken; major left-bank tributary: Tons (originates above Yamunotri, carries more water than Yamuna at confluence) and Hindon.
+      - **Son (784 km):** Originates from the **Amarkantak Plateau (Anuppur, MP)**; flows north-east through MP and Sonbhadra (UP); cuts through Kaimur range; joins Ganga near **Danapur / Patna (Bihar)**; major tributaries: Rihand (Govind Ballabh Pant Sagar) and North Koel.
+      - **Punpun:** Originates in Palamu plateau (Jharkhand); flows north-east and joins Ganga at **Fatuha (Patna district, Bihar)**.
+      - **Damodar (\'Sorrow of Bengal\'):** Originates in Chotanagpur Plateau (Palamu, Jharkhand); flows through a structural rift valley rich in Gondwana coal; joins the **Hooghly River** below Kolkata.
+
+14. **Son** rises from the Amarkantak belt and has the **largest catchment among major Ganga tributes** in the usual comparison set; it joins the Ganga near Patna.
+
+15. In Nepal, Gandak = **Gandaki / Narayani**. **Triveni Canal** draws Gandak water in West Champaran (Bihar). Gandak joins Ganga at Sonpur and does **not** traverse UP.
+
+16. In Bihar the Ganga passes through **12 districts**; longest district stretches are often tagged **Patna** then **Bhagalpur**. Punpun joins at **Fatuha**.
+
+17. **Regional River Titles**: **Kosi River** is historically known as the **'Sorrow of Bihar'** due to devastating course-shifting and seasonal inundation; **Damodar River** was historically known as the **'Sorrow of Bengal'** prior to the construction of the Damodar Valley Corporation (DVC) flood control dams.
+
+18. **Brahmaputra River System (Tsangpo–Siang–Jamuna)**:
+    - **Course & Gorges:** Originates at **Chemayungdung / Angsi Glacier** near Lake Mansarovar in southern Tibet (known as **Yarlung Tsangpo** / \'Purifier\'); flows eastward for 1,100 km parallel to the Himalayas; carves the world\'s deepest gorge around **Namcha Barwa peak (7,756 m)** in a dramatic hairpin bend (syntaxis bend); enters Arunachal Pradesh as **Siang / Dihang**; joined by Dibang and Lohit near Sadiya (Assam) to become **Brahmaputra**.
+    - **River Island:** Forms **Majuli Island (Assam)**, the world\'s largest inhabited riverine island (first island district of India).
+    - **Right-Bank Tributaries (North Bank):** Subansiri (largest tributary, gold-bearing sands), Kameng (Jia Bhoreli), Manas (flows through Manas National Park), Sankosh (border between WB and Assam), and Teesta.
+    - **Left-Bank Tributaries (South Bank):** Dibang, Lohit, Burhi Dihing, Dhansiri, and Kalang.
+    - **Delta Course:** Enters Bangladesh near Dhubri as the **Jamuna**; joins the Padma (Ganga); united stream joins Meghna and empties into Bay of Bengal.
+
+19. **Teesta River Dynamics & Historical Course Shifting**:
+    - Originates from **Tso Lhamo Lake / Pahunri Glacier** in North Sikkim; flows through gorges in Sikkim and Darjeeling hills; historically a tributary of the Ganga, but shifted eastward after the catastrophic **1787 megaflood** to join the Brahmaputra (Jamuna) in Rangpur, Bangladesh.
+
+### Part C: The Peninsular River Systems (East-Flowing & West-Flowing Networks)
+
+20. **Ganga** = largest basin in India; **Godavari** = largest **peninsular** basin. Among Tapi / Narmada / Mahanadi / Cauvery alone, **Mahanadi** is the largest basin.
+
+21. **Peninsular Drainage Architecture & Length Hierarchy**:
+    - Peninsular rivers are geologically older than Himalayan rivers, flow through graded, shallow valleys with low gradients, and are predominantly rain-fed and seasonal.
+    - **Length Hierarchy of Major Peninsular Rivers**:
+      1. **Godavari:** ~1,465 km (longest peninsular river)
+      2. **Krishna:** ~1,401 km (second longest)
+      3. **Narmada:** ~1,312 km (longest west-flowing peninsular river)
+      4. **Mahanadi:** ~851 km
+      5. **Kaveri:** ~800 km
+      6. **Tapi:** ~724 km.
+
+22. **Godavari River Basin (\'Dakshin Ganga\' / \'Vridha Ganga\')**:
+    - **Origin & Basin Extent:** Largest river basin in Peninsular India (covers ~3.12 lakh sq km, ~10% of India\'s area); originates at **Trimbakeshwar near Nashik (Maharashtra)** in the Western Ghats at ~1,067 m; drains Maharashtra (49%), Andhra Pradesh/Telangana (44%), and Chhattisgarh/Odisha.
+    - **Left-Bank Tributaries:** Penganga, Wardha, and Wainganga (unite to form the **Pranhita**, largest tributary by volume), **Indravati** (originates in Dandakaranya, Odisha; carves Chitrakote Falls in Bastar), and **Sabari**.
+    - **Right-Bank Tributaries:** **Manjira / Manjra** (originates in Balaghat range; Nizam Sagar and Singur reservoirs).
+    - **Delta:** Forms a vast lobate delta with Rajahmundry as apex before dividing into Gautami Godavari and Vasishta Godavari to enter the Bay of Bengal.
+
+23. **Krishna River Basin (Second Largest East-Flowing River)**:
+    - **Origin & Basin Extent:** Covers ~2.59 lakh sq km; originates at **Mahabaleshwar (Maharashtra)** in the Western Ghats at ~1,337 m; drains Maharashtra, Karnataka, Telangana, and Andhra Pradesh.
+    - **Right-Bank Tributaries:** **Koyna** (Shivajisagar Dam, reservoir-induced seismicity in 1967), **Ghataprabha**, **Malaprabha**, and **Tungabhadra** (formed by union of Tunga and Bhadra at Kudli; passes historic ruins of Hampi; joins Krishna near Alampur).
+    - **Left-Bank Tributaries:** **Bhima** (originates at Bhimashankar; Pandharpur on banks; largest tributary by catchment), **Musi** (originates in Ananthagiri hills; **Hyderabad stands on its banks**; joins at Wadapally), and **Munneru**.
+    - **Major Dams:** Almatti Dam (Karnataka), Srisailam Dam (AP/Telangana border), Nagarjuna Sagar Dam (masonry king), and Prakasam Barrage (Vijayawada).
+
+24. **Kaveri River Basin (\'Ganga of the South\')**:
+    - **Origin & Perennial Regime:** Originates at **Talakaveri in Brahmagiri Range (Kodagu / Coorg, Karnataka)** at ~1,341 m; total length is **800 km**; unique peninsular river with **perennial flow** because upper basin receives rain from the South-West Monsoon (summer) and lower basin receives rain from the North-East Monsoon (winter).
+    - **Riverine Islands:** Splits into two branches forming three sacred riverine islands downstream: **Srirangapatna (Karnataka) → Shivanasamudra (Karnataka) → Srirangam (Tamil Nadu)**.
+    - **Waterfalls:** Forms **Shivanasamudra Falls** (twin cascades: Bharachukki and Gaganachukki; site of India\'s second oldest hydroelectric station, 1902) and **Hogenakkal Falls** (Dharmapuri, TN).
+    - **Left-Bank Tributaries:** Harangi, **Hemavati**, Shimsha, and Arkavathi.
+    - **Right-Bank Tributaries:** Lakshmantirtha, **Kabini**, **Bhavani**, Noyyal (flows through Coimbatore), and **Amaravati**.
+    - **Major Reservoirs:** Krishnarajasagara (KRS Dam at Mysuru confluence with Hemavati/Lakshmantirtha) and **Mettur Dam (Stanley Reservoir, Salem district, TN)**.
+
+25. **Mahanadi River Basin**:
+    - **Origin & Course:** Originates in the highlands of **Sihawa in Dhamtari district, Chhattisgarh (Dandakaranya)**; flows through Chhattisgarh and Odisha for **851 km**; empties into the Bay of Bengal near False Point.
+    - **Tributaries**:
+      - **Left-Bank:** Seonath (longest tributary), Hasdeo, Mand, and Ib.
+      - **Right-Bank:** Ong, Tel, and Jonk.
+    - **Hirakud Dam:** Major multipurpose project located near Sambalpur, Odisha; **longest earthen dam in the world** (main dam length: 4.8 km; total composite length including dykes: 25.8 km).
+    - **Apex City:** Cuttack sits at the deltaic head of the Mahanadi where it bifurcates into the Kathajodi and Birupa distributaries.
+
+26. **Gandikota canyon** (Kadapa, AP) was carved by the **Pennar**. In S.P. Chatterjee’s division, the Mahanadi Basin sits under the **Northern Deccan Plateau**.
+
+27. **Nagavali** and **Vamsadhara** rise from the Eastern Ghats; **Brahmani** and **Subarnarekha** rise from the Chotanagpur / Ranchi plateau.
+
+28. **Sequential North-to-South Order of East-Flowing Rivers**:
+    - **Subarnarekha → Baitarani → Brahmani → Mahanadi → Rushikulya → Godavari → Krishna → Pennar → Palar → Ponnaiyar → Kaveri → Vaigai → Tamraparni**.
+
+29. **West-Flowing Peninsular Rivers (Rift Valley Rivers into Arabian Sea)**:
+    - **Narmada (1,312 km):** Originates from the **Amarkantak Plateau (Anuppur, MP)** at ~1,057 m; flows westward in a structural **rift valley** between the Vindhya Range to the north and the Satpura Range to the south; cuts through white marble rocks at Bhedaghat creating **Dhuandhar Falls (30 m)**; forms a wide 27-km estuary at Bharuch; major dams: **Indira Sagar** (MP, largest storage volume), **Omkareshwar**, **Maheshwar**, and **Sardar Sarovar Dam** (Kevadia, Gujarat).
+    - **Tapi / Tapti (724 km):** Originates near **Multai in Betul district, MP** in the Satpura Range; flows westward in a rift valley between the Satpura Range and Ajanta Range across MP, Maharashtra (Khandesh), and Gujarat; empties into Gulf of Khambhat near Surat; major projects: **Ukai Dam** and **Kakrapar Atomic Power Station**.
+    - **Mahi (583 km):** Originates in the Vindhyan hills (Dhar, MP); flows through MP, Rajasthan (Banswara), and Gujarat; **cuts across the Tropic of Cancer twice**; empties into Gulf of Khambhat; major project: Mahi Bajaj Sagar Dam.
+    - **Sabarmati (371 km):** Originates in the **Aravalli Range (Tepur, Udaipur, Rajasthan)**; flows south-southwest through Gujarat; Gandhinagar (capital) and Ahmedabad on its banks; meets Gulf of Khambhat.
+    - **Luni (Salt River / Lavanavari, 495 km):** Originates in the Aravallis near Ajmer in two branches (Saraswati and Sabarmati) uniting at Govindgarh; water is fresh up to Balotra (Barmer) and becomes saline downstream due to salt-rich desert sands; **inland drainage river** that terminates in the marshy **Rann of Kutch**.
+    - **West Coast Ghat Streams:** Short, swift torrents with steep gradients: **Sharavathi** (Jog Falls, 253 m, Linganamakki Dam, Karnataka); **Mandovi & Zuari** (Goa, Dudhsagar Falls on Mandovi); **Kalindi / Kali** (Karwar, Karnataka); **Periyar & Bharathappuzha (Ponnani)** in Kerala.
+
+30. **West-Flowing Coastal Rivers of Goa, Karnataka & Kerala:** Goa: **Mandovi** (Dudh Sagar Falls) and **Zuari**; Karnataka: **Sharavathi** (creates **Jog Falls / Gersoppa Falls**, 253 m high), **Kalinadi**, **Netravati**; Kerala: **Periyar** (longest river of Kerala, Idukki Arch Dam), **Bharatpuzha / Ponnani** (second longest), **Pamba** (sacred river of Sabarimala).
+
+31. West-flowing set: Narmada, Tapi, Mahi, Sabarmati, **Periyar**. Narmada and Tapi form **estuaries** in rift valleys; most east-flowing peninsular rivers build **deltas**.
+
+### Part D: River Confluences (Panch Prayag), Riverfront Cities & Strategic Basins
+
+32. **Panch Prayag Confluences of Alaknanda (North to South Order)**:
+    - **Vishnuprayag:** Alaknanda meets **Dhauliganga** (Western Dhauliganga originating near Niti Pass)
+    - **Nandaprayag:** Alaknanda meets **Nandakini**
+    - **Karnaprayag:** Alaknanda meets **Pindar River** (from Pindari Glacier)
+    - **Rudraprayag:** Alaknanda meets **Mandakini / Kali Ganga** (from Chorabari Glacier near Kedarnath)
+    - **Devprayag:** Alaknanda meets **Bhagirathi** (from Gangotri Glacier / Gaumukh) to formally form the **Ganga**.
+
+33. **Strategic River-Bank Cities & Historical Confluences**:
+    - **Kanpur, Varanasi, Prayagraj, Patna:** Ganga
+    - **Delhi, Agra, Mathura:** Yamuna
+    - **Ayodhya:** Saryu (Ghaghara)
+    - **Lucknow, Jaunpur:** Gomati
+    - **Ujjain:** Shipra (tributary of Chambal)
+    - **Ahmedabad:** Sabarmati
+    - **Surat:** Tapi
+    - **Jabalpur:** Narmada (Bhedaghat)
+    - **Kota:** Chambal
+    - **Hyderabad:** Musi (tributary of Krishna)
+    - **Vijayawada:** Krishna
+    - **Hampi:** Tungabhadra
+    - **Tiruchirappalli, Thanjavur:** Kaveri delta
+    - **Cuttack:** Mahanadi
+    - **Guwahati, Dibrugarh:** Brahmaputra
+    - **Leh:** Indus (right bank)
+    - **Srinagar:** Jhelum
+    - **Ludhiana:** Sutlej.
+
+### Part D: River Confluences (Panch Prayag), Riverfront Cities & Inter-State River Basins
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -229,7 +341,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> About **77%** of drainage **area** faces the Bay of Bengal.
 
-**Logic:** Arabian Sea ≈ 23% area; water volume to the Bay is still >90%. Do not confuse area share with water share.</div>
+**Logic:** Arabian Sea ≈ 23% area; water volume to the Bay is still >90%. Drainage basin area (Bay of Bengal 77%, Arabian Sea 23%) vs runoff volume: over 90% of total Indian surface runoff discharges into the Bay of Bengal.</div>
   </div>
 </div>
 
@@ -297,7 +409,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Vishnu → Nanda → Karn → Rudra → Dev (= Ganga).
 
-**Logic:** Upstream–downstream order is heavily tested; reverse order is the trap.</div>
+**Logic:** North-to-south sequence of confluences: Vishnuprayag (Dhauliganga) → Nandaprayag (Nandakini) → Karnaprayag (Pindar) → Rudraprayag (Mandakini) → Devprayag (Bhagirathi).</div>
   </div>
 </div>
 
@@ -545,7 +657,7 @@ hide:
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Pairs 1–3 are correct; Leh is on the **right bank** of the Indus.
 
-**Logic:** Hyderabad ≠ Krishna stem; Ludhiana ≠ Ravi.</div>
+**Logic:** Hyderabad is situated on the Musi River (Krishna tributary); Ludhiana is on the Sutlej River.</div>
   </div>
 </div>
 

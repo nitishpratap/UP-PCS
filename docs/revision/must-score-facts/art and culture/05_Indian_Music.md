@@ -25,77 +25,122 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. The origin of Indian classical music is traced back to the **Samaveda** (सामवेद), where the hymns of the Rigveda were set to musical melodies (*Saman*) using seven fundamental notes (*Saptak*).
+
 2. The ancient classification of Indian musical notes consists of the **Seven Swaras**: **Shadja** (Sa), **Rishabha** (Re), **Gandhara** (Ga), **Madhyama** (Ma), **Panchama** (Pa), **Dhaivata** (Dha), and **Nishada** (Ni).
+
 3. The **Natyashastra** (नाट्यशास्त्र) of **Bharata Muni** (~200 BCE–200 CE) is the earliest surviving musicological treatise, defining **22 Shrutis** (microtonal intervals) within an octave, Gramas (basic scales), and the fourfold classification of musical instruments.
+
 4. **Matanga Muni’s Brihaddesi** (बृहद्देशी, 8th–9th c. CE) is the monumental historical text that first explicitly defined and named the concept of **Raga** (राग / 'that which colours the mind').
+
 5. The **Sangita Ratnakara** (संगीत रत्नाकर), authored in the 13th century by **Sarangadeva** at the Yadava court of Devagiri, is the most authoritative medieval synthesis of Indian music before its divergence into the Northern (Hindustani) and Southern (Carnatic) traditions.
+
 6. The formal divergence into **Hindustani** and **Carnatic** music crystallized during the 13th–14th century, accelerated by Persian and Islamic court influences in North India under the Delhi Sultanate.
+
 7. **Amir Khusrau** (1253–1325), the 'Parrot of India' (*Tuti-e-Hind*) and disciple of Hazrat Nizamuddin Auliya, enriched Hindustani music by introducing the **Qawwali**, **Khayal**, **Tarana**, and inventing musical instruments like the **Sitar** (derived from the Persian Sehtar and Indian Veena) and the **Tabla** (by splitting the Pakhawaj/Mridangam into two).
+
 8. **Dhrupad** (ध्रुपद) is the oldest surviving classical vocal genre of Hindustani music, characterized by a solemn, spiritual, masculine demeanor, rigorous adherence to tala, and absence of light ornamentations.
+
 9. A Dhrupad performance is structured into an unmetered, improvised melodic exploration (**Alap-Jor-Jhala**) using sacred syllables (*Nom-Tom*), followed by the fixed verse composition (*Pada*) set to classical talas like **Chautala** (12 beats), **Dhamar** (14 beats), and **Sultala** (10 beats), accompanied by the **Pakhawaj** (never the Tabla).
+
 10. Dhrupad reached its glorious imperial zenith under Mughal Emperor **Akbar**, who patronized legendary masters at his court, foremost among them being **Mian Tansen**.
+
 11. Before entering Akbar's court in 1562, **Tansen** (original name: Ramtanu Pandey) served as the court musician of **Raja Ramchandra Singh of Bhata / Rewa** in Madhya Pradesh.
+
 12. Tansen was the disciple of the Vaishnavite ascetic saint-musician **Swami Haridas** of Vrindavan; Tansen composed foundational classical ragas including **Mian ki Malhar**, **Mian ki Todi**, **Mian ki Sarang**, and **Darbari Kanada**.
+
 13. Dhrupad comprises **Four Traditional Banis (Styles)**: **Gauhar Bani** (associated with Tansen; slow, broad melodic curves), **Khandar Bani** (associated with Raja Samokhan Singh; fast, sword-like rhythmic flourishes), **Nauhar Bani** (associated with Sri Chand; leaps and jumps), and **Dagar Bani** (associated with Brijchand; delicate, nuanced microtonal alap preserved by the modern Dagar family).
+
 14. **Raja Man Singh Tomar of Gwalior** (1486–1516) was a monumental patron of Dhrupad, compiling the landmark musical work **Man Kautuhal** and pioneering the use of regional Hindi/Braj dialects in place of Sanskrit in Dhrupad.
+
 15. **Khayal** (ख्याल, derived from the Arabic word for 'imagination' or 'thought') emerged as a more flexible, lyrical, and emotionally expressive alternative to Dhrupad, characterized by elaborate ornamental flourishes like **Taans**, **Murkis**, and **Bol-banav**.
+
 16. Khayal was formalized and popularized during the 18th century under Mughal Emperor **Muhammad Shah 'Rangila'** by his court maestros **Niyamat Khan (pen-name: Sadarang)** and his nephew **Feroz Khan (Adarang)**.
+
 17. A standard Khayal recital consists of two continuous movements: **Bada Khayal** (slow tempo / *Vilambit laya*, exploring the raga with deep structural alap) followed by **Chhota Khayal** (medium-to-fast tempo / *Drut laya*, featuring lightning-fast taans and rhythmic climax).
+
 18. Khayal singing is accompanied by the **Tabla** (for rhythm) and the **Harmonium** or **Sarangi** (for melodic accompaniment), with the drone provided by the **Tanpura**.
+
 19. **Thumri** (ठुमरी) is the foremost semi-classical vocal genre of Hindustani music, originating in Eastern Uttar Pradesh (Lucknow and Banaras); it is deeply rooted in romantic, erotic, and devotional Radha-Krishna themes sung in **Braj Bhasha** and Awadhi.
+
 20. Thumri was lavishly patronised by the last Nawab of Awadh, **Wajid Ali Shah** (who composed thumris under the pen-name **Akhtarpiya**, including the poignant farewell song *Babul Mora Naihar Chhooto Hi Jaaye*).
+
 21. The two primary stylistic branches of Thumri: **Lucknow Thumri** (marked by delicate *Bol-banav*, subtle facial expressions, and intimate linkage with Kathak dance) and **Banaras Thumri** (marked by robust *Bol-banao*, deep expressive passion, and folk *Kajari/Chaiti* integration).
+
 22. Renowned queens of Thumri include **Begum Akhtar** (Mallika-e-Ghazal / Akhtari Bai Faizabadi), **Girija Devi** ('Queen of Thumri', Banaras gharana), **Siddheshwari Devi**, and **Rasoolan Bai**.
+
 23. **Tappa** (टप्पा) is a distinct semi-classical genre developed from the rustic folk songs of camel drivers in North-West Punjab, revolutionized and brought into royal courts by **Mian Ghulam Nabi Shori (Shori Mian)**; it is celebrated for dizzying, breathless vocal acrobatics and rapid cascading taans.
+
 24. **Dadra** (दादरा) is a light semi-classical vocal genre closely allied to Thumri, composed in playful folk rhythms set strictly to the six-beat **Dadra Tala** or eight-beat **Keharwa Tala**.
+
 25. **Tarana** (तराना) is a fast-paced Hindustani rhythmic vocal form created by Amir Khusrau, using seemingly meaningless Persian and Arabic syllables (*Nom, Tom, Dere, Na, Ta, Dani*) sung at breakneck tempos.
+
 26. **Carnatic Music** (कर्नाटक संगीत) of South India is an intensely structured, intellectually rigorous, and devotion-centric (*Bhakti*) classical system, predominantly centered around fixed compositions called **Kritis** (कृति).
+
 27. Unlike Hindustani music which places equal emphasis on instrumental improvisation, Carnatic music is fundamentally **vocal-oriented** (*Gayaki*), with instruments faithfully replicating vocal nuances.
+
 28. **Purandara Dasa** (1484–1564), the Haridasa saint-philosopher of Karnataka, is universally venerated as the **'Sangita Pitamaha' (Grandfather / Father of Carnatic Music)**; he standardized the foundational pedagogical curriculum (beginning with raga *Mayamalavagowla*) and composed thousands of devotional *Devaranamas*.
-29. The **Trinity of Carnatic Music (Trimurti)** refers to three towering 18th-century composer-geniuses born in the sacred temple town of **Thiruvarur** (Tamil Nadu):
-    - **Tyagaraja** (1767–1847): Ardent devotee of Lord Rama, composed predominantly in **Telugu**; celebrated for the immortal **Pancharatna Kritis** (Five Gems); celebrated annually at the *Thiruvaiyaru Tyagaraja Aradhana*.
-    - **Muthuswami Dikshitar** (1775–1835): Scholar-mystic who composed exclusively in intellectual **Sanskrit**; famed for slow tempo (*Vilambita laya*), *Navagraha Kritis*, *Kamalamba Navavarna Kritis*, and introducing the Western violin to Carnatic music.
-    - **Syama Sastri** (1762–1827): Oldest of the Trinity, hereditary priest of Kamakshi temple at Kanchipuram; composed in **Telugu and Sanskrit**; unmatched master of complex rhythmic talas (especially *Misra Chapu* tala) and raga *Anandabhairavi*.
-30. The mathematical classification of Carnatic music was codified in the 17th century by **Venkatamakhin** in his seminal treatise **Chaturdandi Prakasika**, creating the rational **72 Melakarta System** (parent heptatonic ragas from which thousands of derivative *Janya* ragas originate).
-31. A standard Carnatic Kriti is structured into three linear movements: **Pallavi** (the opening refrain / thematic line) → **Anupallavi** (the secondary stanza exploring higher octaves) → **Charanam** (the concluding stanza combining melody, lyric, and the composer's signature mudra).
-32. The supreme percussion instrument in Carnatic music is the **Mridangam** (मृदंगम / double-headed barrel drum); a grand Carnatic percussion ensemble (*Tani Avartanam*) features the Mridangam, **Ghatam** (earthen clay pot), **Kanjira** (small tambourine with lizard skin), and **Morsing** (jaw harp).
-33. **Gwalior Gharana** is universally recognized as the **oldest Khayal gharana** of Hindustani music, founded in the 18th century by **Nathan Pir Bakhsh**, Hassu Khan, and Haddu Khan; it is celebrated for broad open-throated singing (*Akar*), straight simple taans, and classical purism.
-34. Legendary masters of the Gwalior Gharana include **Pandit Vishnu Digambar Paluskar** (who founded the Gandharva Mahavidyalaya in 1901 and popularized the devotional anthem *Raghupati Raghava Raja Ram*) and **Krishnarao Shankar Pandit**.
-35. **Agra Gharana** (Rangeela Gharana), founded by Haji Sujan Khan and developed by **Khuda Bakhsh** and **Ustad Faiyaz Khan** (conferred the title *Aftab-e-Mousiqui* / 'Sun of Music'), uniquely synthesizes the gravity of Dhrupad with the freedom of Khayal, opening performances with deep *Nom-Tom alap*.
-36. **Kirana Gharana**, originating in Kirana (Shamli district, Uttar Pradesh), was founded by **Ustad Abdul Karim Khan** and **Ustad Abdul Wahid Khan**; it is characterized by intense emotional pathos, slow note-by-note melodic expansion (*Kharaj ka riyaz*), and perfect microtonal pitch intonation (*Swarasadhana*).
-37. Iconic doyens of the Kirana Gharana: **Pandit Bhimsen Joshi** (Bharat Ratna 2009; famed for *Abhangs* and *Miley Sur Mera Tumhara*), **Gangubai Hangal**, **Sawai Gandharva**, and **Dr. Prabha Atre**.
-38. **Jaipur-Atrauli Gharana**, founded by **Alladiya Khan**, is renowned for intellectual complexity, asymmetrical taans, wide melodic leaps, and mastery over rare, compound joint ragas (*Jod Ragas*); its most celebrated luminary was **Kishori Amonkar** and **Mallikarjun Mansur**.
-39. **Banaras Gharana** (Kashi) is renowned across vocal, instrumental, and percussion traditions:
+
+29. The mathematical classification of Carnatic music was codified in the 17th century by **Venkatamakhin** in his seminal treatise **Chaturdandi Prakasika**, creating the rational **72 Melakarta System** (parent heptatonic ragas from which thousands of derivative *Janya* ragas originate).
+
+30. A standard Carnatic Kriti is structured into three linear movements: **Pallavi** (the opening refrain / thematic line) → **Anupallavi** (the secondary stanza exploring higher octaves) → **Charanam** (the concluding stanza combining melody, lyric, and the composer's signature mudra).
+
+31. The supreme percussion instrument in Carnatic music is the **Mridangam** (मृदंगम / double-headed barrel drum); a grand Carnatic percussion ensemble (*Tani Avartanam*) features the Mridangam, **Ghatam** (earthen clay pot), **Kanjira** (small tambourine with lizard skin), and **Morsing** (jaw harp).
+
+32. **Gwalior Gharana** is universally recognized as the **oldest Khayal gharana** of Hindustani music, founded in the 18th century by **Nathan Pir Bakhsh**, Hassu Khan, and Haddu Khan; it is celebrated for broad open-throated singing (*Akar*), straight simple taans, and classical purism.
+
+33. Legendary masters of the Gwalior Gharana include **Pandit Vishnu Digambar Paluskar** (who founded the Gandharva Mahavidyalaya in 1901 and popularized the devotional anthem *Raghupati Raghava Raja Ram*) and **Krishnarao Shankar Pandit**.
+
+34. **Agra Gharana** (Rangeela Gharana), founded by Haji Sujan Khan and developed by **Khuda Bakhsh** and **Ustad Faiyaz Khan** (conferred the title *Aftab-e-Mousiqui* / 'Sun of Music'), uniquely synthesizes the gravity of Dhrupad with the freedom of Khayal, opening performances with deep *Nom-Tom alap*.
+
+35. **Kirana Gharana**, originating in Kirana (Shamli district, Uttar Pradesh), was founded by **Ustad Abdul Karim Khan** and **Ustad Abdul Wahid Khan**; it is characterized by intense emotional pathos, slow note-by-note melodic expansion (*Kharaj ka riyaz*), and perfect microtonal pitch intonation (*Swarasadhana*).
+
+36. Iconic doyens of the Kirana Gharana: **Pandit Bhimsen Joshi** (Bharat Ratna 2009; famed for *Abhangs* and *Miley Sur Mera Tumhara*), **Gangubai Hangal**, **Sawai Gandharva**, and **Dr. Prabha Atre**.
+
+37. **Jaipur-Atrauli Gharana**, founded by **Alladiya Khan**, is renowned for intellectual complexity, asymmetrical taans, wide melodic leaps, and mastery over rare, compound joint ragas (*Jod Ragas*); its most celebrated luminary was **Kishori Amonkar** and **Mallikarjun Mansur**.
+
+38. **Banaras Gharana** (Kashi) is renowned across vocal, instrumental, and percussion traditions:
     - *Vocal Thumri/Dadra:* Girija Devi, Siddheshwari Devi.
     - *Tabla:* Pandit Kishan Maharaj, Pandit Samta Prasad (Gudai Maharaj), Pandit Anokhelal Mishra.
     - *Shehnai:* Ustad Bismillah Khan (Bharat Ratna 2001; played from Red Fort on 15 August 1947).
-40. **Patiala Gharana** was founded by Ustad Fateh Ali Khan and Ustad Ali Bakhsh Khan (the 'Ali-Fateh' duo); characterized by lightning-fast intricate taans, sargam patterns, and soulful thumris popularized by **Ustad Bade Ghulam Ali Khan** (*Yaad Piya Ki Aaye*).
-41. **Pandit Vishnu Narayan Bhatkhande** (1860–1936) revolutionized modern Hindustani music theory by systematically categorizing hundreds of Hindustani ragas into **Ten Parent Scales (Thaats)**: **Bilawal**, **Kalyan**, **Khamaj**, **Kafi**, **Bhairav**, **Bhairavi**, **Asavari**, **Todi**, **Poorvi**, and **Marwa**.
-42. Bhatkhande established the **Bhatkhande Music Institute (now Bhatkhande Sanskriti Vishwavidyalaya)** in Lucknow in 1926 (originally Marris College of Music), the premier university of classical music in Uttar Pradesh.
-43. The **Quadruple Classification of Musical Instruments (Vadya)** codified in the Natyashastra:
+
+39. **Patiala Gharana** was founded by Ustad Fateh Ali Khan and Ustad Ali Bakhsh Khan (the 'Ali-Fateh' duo); characterized by lightning-fast intricate taans, sargam patterns, and soulful thumris popularized by **Ustad Bade Ghulam Ali Khan** (*Yaad Piya Ki Aaye*).
+
+40. **Pandit Vishnu Narayan Bhatkhande** (1860–1936) revolutionized modern Hindustani music theory by systematically categorizing hundreds of Hindustani ragas into **Ten Parent Scales (Thaats)**: **Bilawal**, **Kalyan**, **Khamaj**, **Kafi**, **Bhairav**, **Bhairavi**, **Asavari**, **Todi**, **Poorvi**, and **Marwa**.
+
+41. Bhatkhande established the **Bhatkhande Music Institute (now Bhatkhande Sanskriti Vishwavidyalaya)** in Lucknow in 1926 (originally Marris College of Music), the premier university of classical music in Uttar Pradesh.
+
+42. The **Quadruple Classification of Musical Instruments (Vadya)** codified in the Natyashastra:
     - **Tata Vadya** (तत वाद्य / Chordophones / Stringed): Sound produced through vibrating strings (e.g., Veena, Sitar, Sarod, Santoor, Sarangi, Tambura, Violin).
     - **Sushira Vadya** (सुषिर वाद्य / Aerophones / Wind): Sound produced by vibrating air columns (e.g., Bansuri / Flute, Shehnai, Nadaswaram, Pungi / Been).
     - **Avanaddha Vadya** (अवनद्ध वाद्य / Membranophones / Percussion): Stretched animal membrane drums struck by hand or stick (e.g., Tabla, Mridangam, Pakhawaj, Chenda, Dholak, Khol, Khanjira).
     - **Ghana Vadya** (घन वाद्य / Idiophones / Solid non-drum resonant percussion): Solid metal, clay, or wooden instruments struck together (e.g., Ghatam, Manjira, Jal Tarang, Kartal, Morsing, Ghungroo).
-44. **Sitar** exponents of global renown: **Pandit Ravi Shankar** (Bharat Ratna 1999; Maihar gharana, globalized Indian classical music with Yehudi Menuhin and George Harrison), **Ustad Vilayat Khan** (Imdadkhani / Etawah gharana; perfected the *Gayaki Ang* vocal style on sitar), and **Pandit Nikhil Banerjee**.
-45. **Sarod** (derived from the Afghan Rabab) exponents: **Ustad Amjad Ali Khan** (Gwalior Senia gharana) and **Ustad Ali Akbar Khan** (Maihar gharana).
-46. **Bansuri (Flute)** maestros: **Pandit Hariprasad Chaurasia** (Maihar gharana; universalized the Hindustani bamboo flute) and **Pandit Pannalal Ghosh** (who adapted the large low-pitched bass bamboo flute for classical recitals).
-47. **Santoor** (the ancient 100-stringed *Shata-tantri Veena* of Kashmir): Single-handedly adapted and transformed into a premier concert instrument by **Pandit Shivkumar Sharma** and continued by **Bhajan Sopori**.
-48. **Sarangi** (the multi-stringed bowed instrument closest to the human singing voice): Legendary virtuosos include **Pandit Ram Narayan** and **Ustad Sultan Khan**.
-49. **Six Eminent Musicians Conferred the Bharat Ratna (India's Highest Civilian Award)**:
+
+43. **Sitar** exponents of global renown: **Pandit Ravi Shankar** (Bharat Ratna 1999; Maihar gharana, globalized Indian classical music with Yehudi Menuhin and George Harrison), **Ustad Vilayat Khan** (Imdadkhani / Etawah gharana; perfected the *Gayaki Ang* vocal style on sitar), and **Pandit Nikhil Banerjee**.
+
+44. **Sarod** (derived from the Afghan Rabab) exponents: **Ustad Amjad Ali Khan** (Gwalior Senia gharana) and **Ustad Ali Akbar Khan** (Maihar gharana).
+
+45. **Bansuri (Flute)** maestros: **Pandit Hariprasad Chaurasia** (Maihar gharana; universalized the Hindustani bamboo flute) and **Pandit Pannalal Ghosh** (who adapted the large low-pitched bass bamboo flute for classical recitals).
+
+46. **Santoor** (the ancient 100-stringed *Shata-tantri Veena* of Kashmir): Single-handedly adapted and transformed into a premier concert instrument by **Pandit Shivkumar Sharma** and continued by **Bhajan Sopori**.
+
+47. **Sarangi** (the multi-stringed bowed instrument closest to the human singing voice): Legendary virtuosos include **Pandit Ram Narayan** and **Ustad Sultan Khan**.
+
+48. **Six Eminent Musicians Conferred the Bharat Ratna (India's Highest Civilian Award)**:
     1. **M.S. Subbulakshmi** (1998 — First musician ever to receive the Bharat Ratna; Carnatic vocal doyenne)
     2. **Pandit Ravi Shankar** (1999 — Sitar maestro)
     3. **Ustad Bismillah Khan** (2001 — Shehnai maestro of Banaras)
     4. **Lata Mangeshkar** (2001 — Legendary playback singer / 'Nightingale of India')
     5. **Pandit Bhimsen Joshi** (2009 — Kirana gharana Hindustani vocal titan)
     6. **Bhupen Hazarika** (2019 — Bard of Brahmaputra; Assamese music and folk culture)
-50. **Time Theory of Ragas (Samay Siddhanta / समय सिद्धांत)** is unique to Hindustani classical music, associating each raga with a specific hour of the day or season to evoke maximum emotional resonance:
+
+49. **Time Theory of Ragas (Samay Siddhanta / समय सिद्धांत)** is unique to Hindustani classical music, associating each raga with a specific hour of the day or season to evoke maximum emotional resonance:
     - *Early Morning (4 AM – 7 AM):* Raga Bhairav, Raga Ramkali, Raga Lalit.
     - *Late Morning (7 AM – 10 AM):* Raga Todi, Raga Bilawal, Raga Jaunpuri.
     - *Afternoon (10 AM – 4 PM):* Raga Sarang, Raga Bhimpalasi.
     - *Evening Twilight / Sandhiprakash (4 PM – 7 PM):* Raga Marwa, Raga Poorvi, Raga Yaman.
     - *Late Night (10 PM – 1 AM):* Raga Darbari Kanada, Raga Malkauns, Raga Bageshri.
     - *Seasonal Ragas:* Raga Megh and Raga Malhar (Monsoon rainy season), Raga Bahar and Raga Basant (Spring season).
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -394,7 +439,7 @@ hide:
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> All four pairs are correctly matched.
 
-**Logic:** Do not park Tappa at Akbar’s court.</div>
+**Logic:** Tappa originated as semi-classical music of camel riders in Punjab and was popularized in the 18th century by Ghulam Nabi Shori (Shori Mian) at the Lucknow Awadh court, not at Akbar's Mughal court.</div>
   </div>
 </div>
 

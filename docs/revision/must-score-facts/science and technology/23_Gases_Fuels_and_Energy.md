@@ -13,7 +13,7 @@ hide:
 | Year/Ref | Key Fact & Significance | Exam Relevance |
 |---|---|---|
 | **2025–2026** | **National Green Hydrogen Mission** | Targeted green hydrogen production capacity of $5\text{ MMT}$ per annum by 2030. Hydrogen ($H_2$) possesses the **highest gravimetric calorific value of all fuels ($150,000\text{ kJ/kg}$)** and burns to produce pure water ($2H_2 + O_2 \to 2H_2O$) with zero greenhouse gas emissions. |
-| **2025** | **UPPCS Prelims 2025** | Direct question on **Biogas Major Constituents**: Keyed strictly as **Methane ($CH_4$, $55–70\%$) + Carbon Dioxide ($CO_2$, $30–45\%$)**. Distractors like Butane (LPG) and Carbon Monoxide (Water/Producer gas) were eliminated. |
+| **2025** | **UPPCS Prelims 2025** | Direct question on **Biogas Major Constituents**: Keyed strictly as **Methane ($CH_4$, $55–70\%$) + Carbon Dioxide ($CO_2$, $30–45\%$)**. Biogas comprises predominantly Methane (55–70%) and Carbon Dioxide (30–45%). |
 | **2024–2025** | **E20 Ethanol Blending Target** | India successfully rolled out **E20 Fuel** ($20\%$ bio-ethanol blended with $80\%$ motor gasoline/petrol) nationwide across retail fuel pumps, advancing the target date from 2030 to 2025. Ethanol acts as a high-octane oxygenate reducing carbon monoxide tailpipe emissions. |
 | **2022** | **UPPCS Prelims 2022** | Re-tested identity of **CNG** and **Natural Gas**: Both consist predominantly of **Methane ($CH_4$, $>85\%$)**. Mechanical compression to $200\text{ bar}$ does not alter the fundamental chemical identity of the gas. |
 | **2021** | **UPPCS Prelims 2021** | Tested **LPG Primary Constituent**: Correctly keyed as **Butane** (together with propane). Highlighted the role of **Ethyl Mercaptan ($C_2H_5SH$)** as the vital foul-smelling leak indicator added to odorless LPG cylinders. |
@@ -21,50 +21,70 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. A **Fuel** is any combustible substance containing chemical energy that undergoes controlled exothermal reaction with oxygen to generate useful thermal energy.
+
 2. An **Ideal Fuel** possesses: high calorific value, moderate ignition temperature (neither too low nor too high), low moisture content, burns without producing poisonous gases or ash, and is safe and economical to transport.
+
 3. **Calorific Value** is the total quantity of heat liberated by the complete combustion of a unit mass ($1\text{ kg}$) or unit volume ($1\text{ m}^3$) of a fuel, expressed in **$\text{kJ/kg}$** or $\text{kcal/kg}$.
+
 4. **Hydrogen ($H_2$)** has the **highest calorific value of all known fuels ($150,000\text{ kJ/kg}$)**, roughly $3$ times higher than petrol or diesel.
+
 5. Despite its immense calorific value, hydrogen is not yet used as a common domestic fuel because of its high flammability, wide explosion limits ($4–75\%$ in air), low ignition energy, and technical difficulty in liquefying and storing it under high pressures.
+
 6. **Master Hierarchy of Calorific Values ($\text{kJ/kg}$)**:
    $$\text{Hydrogen (150,000)} > \text{Methane (55,000)} > \text{LPG (50,000)} > \text{CNG (50,000)} > \text{Petrol/Diesel (45,000)} > \text{Kerosene (45,000)} > \text{Biogas (35,000–40,000)} > \text{Coal (25,000–33,000)} > \text{Wood (17,000)} > \text{Cow dung cake (6,000–8,000)}$$
+
 7. **LPG (Liquefied Petroleum Gas)**:
    - Sourced as a byproduct of petroleum crude fractional distillation and natural gas processing.
    - Primarily composed of **n-Butane and Isobutane ($\approx 60\%$)** with **Propane ($\approx 40\%$)**. In standard state PCS questions where single choices are given, **Butane** is the primary constituent.
    - Liquefies under moderate pressure ($6–8\text{ bar}$) inside steel cylinders at room temperature, expanding $\approx 250$ times into gas upon release through the pressure regulator.
+
 8. **Ethyl Mercaptan (Ethanethiol, $C_2H_5SH$)**: Natural alkane gases (butane, propane, methane) are completely colorless and odorless. To detect accidental leaks instantly and prevent catastrophic household explosions, a minute concentration of foul, pungent **Ethyl Mercaptan** (resembling the odor of rotten cabbages or sulfur) is deliberately blended into commercial LPG cylinders.
+
 9. **Natural Gas**: Naturally occurring gaseous fossil fuel extracted from underground geological reservoirs (often associated with crude petroleum deposits). Composed predominantly of **Methane ($CH_4$, $85–95\%$)**, with minor fractions of ethane ($C_2H_6$), propane, butane, and traces of nitrogen and $CO_2$.
+
 10. **CNG (Compressed Natural Gas)**:
     - Chemically identical to Natural Gas; composed primarily of **Methane ($CH_4$, $>85\%$)**.
     - Compressed to a high pressure of **$200\text{ to }250\text{ bar}$** ($20–25\text{ MPa}$) inside high-strength composite vehicle cylinders.
     - Used as a clean alternative automotive fuel for buses, autos, and cars; emits significantly lower carbon monoxide ($CO$), nitrogen oxides ($NO_x$), and zero lead or sulfur oxides compared to petrol/diesel.
+
 11. **LNG (Liquefied Natural Gas)**:
     - Natural gas chilled to cryogenic temperatures of **$-162^\circ\text{C}$ ($-260^\circ\text{F}$)** at atmospheric pressure.
     - Liquefaction reduces the physical gas volume by approximately **$600\text{ times}$**, enabling economical overseas shipping in double-hulled, insulated cryogenic carrier vessels.
+
 12. **Biogas (Gobar Gas)**:
     - Produced by the **anaerobic microbial digestion** of animal manure (cow dung), human sewage, and wet agricultural biomass by specialized methanogenic archaebacteria (*Methanococcus*, *Methanobacterium*).
     - Composition: **Methane ($CH_4$, $55–70\%$)**, **Carbon Dioxide ($CO_2$, $30–45\%$)**, with traces of Hydrogen ($H_2$, $1–5\%$), Nitrogen ($N_2$, $1–2\%$), and Hydrogen Sulphide ($H_2S$, trace).
     - Methane is the sole combustible, heat-generating component in biogas.
     - The spent digested slurry remaining in the digester tank is exceptionally rich in **Nitrogen ($\approx 1.5–2\%$) and Phosphorus ($\approx 1\%$)**, serving as high-grade organic bio-fertilizer.
+
 13. **Water Gas (Synthesis Gas / Syngas)**:
     - An equimolar gaseous fuel mixture composed of **Carbon Monoxide and Hydrogen ($CO + H_2$)**:
       $$C\text{ (red-hot coke)} + H_2O\text{ (superheated steam)} \xrightarrow{1000^\circ\text{C}} CO + H_2 \quad (\Delta H = +131\text{ kJ/mol, Endothermic})$$
     - Burns with an intensely hot, non-luminous blue flame (historically termed "Blue Water Gas").
     - Key industrial feedstock for the catalytic synthesis of methanol ($CH_3OH$) and liquid hydrocarbons (Fischer-Tropsch process).
+
 14. **Producer Gas**:
     - A gaseous fuel mixture composed primarily of **Carbon Monoxide and Nitrogen ($CO + N_2$)**:
       $$2C\text{ (coke)} + O_2 + 4N_2\text{ (air)} \xrightarrow{1100^\circ\text{C}} 2CO + 4N_2 \quad (\Delta H = -221\text{ kJ/mol, Exothermic})$$
     - Typical volumetric composition: **$\sim 30\% CO, \sim 60\% N_2$**, and small fractions of $H_2$ and $CO_2$.
     - Because inert atmospheric nitrogen makes up nearly two-thirds of the volume, producer gas has a relatively low calorific value ($\approx 5000\text{ kJ/m}^3$); widely used for firing industrial open-hearth steel furnaces, glass-melting tanks, and ceramic kilns.
+
 15. **Coal Gas**:
     - Manufactured by the destructive distillation (pyrolysis) of bituminous coal in sealed retorts in the absence of air at $1000^\circ\text{C}$.
     - Composition: **Hydrogen ($H_2, \approx 50\%$)**, **Methane ($CH_4, \approx 30–35\%$)**, **Carbon Monoxide ($CO, \approx 8–10\%$)**, with traces of ethylene and nitrogen.
     - Historically used for municipal street lighting in 19th-century London and Paris before the advent of electricity.
+
 16. **Coal Classification & Ranks** (by increasing geological age, carbon content, and calorific value):
     $$\text{Peat} \to \text{Lignite} \to \text{Bituminous} \to \text{Anthracite}$$
+
 17. **Peat**: Earliest geological stage of coal formation; brown fibrous mass containing **$<60\%$ Carbon**, high moisture ($>70\%$), burns with heavy smoke and low calorific value ($10,000–15,000\text{ kJ/kg}$).
+
 18. **Lignite ("Brown Coal")**: Soft, crumbly coal containing **$60–70\%$ Carbon** and high residual moisture; lowest commercial rank of coal. In India, massive deposits are mined at **Neyveli (Tamil Nadu)** for thermal power generation.
+
 19. **Bituminous Coal ("Soft Coal" / Commercial Coal)**: The most abundant and widely used commercial coal; black, dense, contains **$75–85\%$ Carbon** and low moisture; standard fuel for thermal electricity generation and metallurgical coking in blast furnaces.
+
 20. **Anthracite Coal ("Hard Coal")**: The highest rank and geologically oldest coal; black, lustrous, contains **$>90–95\%$ Carbon**; burns slowly with a smokeless, pale blue flame, minimal ash, and the highest calorific value ($\approx 33,000\text{ kJ/kg}$). In India, found exclusively in small deposits in **Jammu and Kashmir (Kalakot, Reasi)**.
+
 21. **Petroleum Fractions by Boiling Point**:
     - Petroleum Gas (LPG): b.p. $< 20^\circ\text{C}$ ($C_1–C_4$)
     - Petrol / Gasoline: b.p. $40–120^\circ\text{C}$ ($C_5–C_{10}$)
@@ -72,82 +92,109 @@ hide:
     - Diesel Oil: b.p. $250–350^\circ\text{C}$ ($C_{15–18}$)
     - Lubricating Oil & Paraffin Wax: b.p. $> 350^\circ\text{C}$ ($C_{18–25}$)
     - Bitumen / Asphalt: Non-volatile residue ($C_{30+}$) used for road surfacing.
+
 22. **Engine Knocking**: In an internal combustion engine, if the air-fuel mixture ignites prematurely (pre-ignition or detonation) before the spark plug fires, shock waves hit the cylinder walls, producing an audible metallic rattling noise known as **knocking**, which reduces power output and causes engine wear.
+
 23. **Octane Rating (Octane Number)**:
     - Measures the anti-knock resistance of **Petrol (Gasoline)** in spark-ignition engines.
     - Standardized scale:
       - **n-Heptane ($C_7H_{16}$)** knocks violently and is assigned an **Octane Number = 0**.
       - **Iso-octane (2,2,4-trimethylpentane, $C_8H_{18}$)** burns smoothly and is assigned an **Octane Number = 100**.
     - If a petrol sample has an octane rating of 91, it exhibits the exact anti-knock combustion characteristics of a mixture of $91\%$ isooctane and $9\%$ n-heptane by volume.
+
 24. **Anti-Knock Additives**:
     - Historically, **Tetraethyl Lead (TEL, $Pb(C_2H_5)_4$)** was added to petrol to boost octane rating. Banned globally because lead emissions cause neurological toxicity in children and permanently deactivate automotive catalytic converters.
     - Modern unleaded petrol uses oxygenates such as **MTBE (Methyl tert-butyl ether)** and **Ethanol**.
+
 25. **Cetane Rating (Cetane Number)**:
     - Measures the ignition delay and combustion quality of **Diesel Fuel** in compression-ignition engines.
     - Standardized scale:
       - **n-Hexadecane (Cetane, $C_{16}H_{34}$)** has a very short ignition delay and is assigned **Cetane Number = 100**.
       - **$\alpha$-Methylnaphthalene** has a long ignition delay and is assigned **Cetane Number = 0**.
     - Higher cetane numbers indicate quicker cold starting and smoother diesel engine operation.
+
 26. **Generations of Biofuels**:
     - **1G (First Generation)**: Produced from edible human food crops (sugarcane juice, corn starch, wheat, edible vegetable oils). Creates food-versus-fuel conflict.
     - **2G (Second Generation)**: Produced from non-food agricultural lignocellulosic residues (rice straw, wheat stalk, sugarcane bagasse, corn cobs, bamboo). India's commercial 2G bio-ethanol refinery is operational at **Panipat (Haryana)**.
     - **3G (Third Generation)**: Extracted from aquatic algal biomass (microalgae) grown in sewage or saline wastewater ponds; rapid growth rates, zero arable land needed.
     - **4G (Fourth Generation)**: Utilizes genetically modified photosynthetic microorganisms and solar fuels that capture and convert atmospheric $CO_2$ directly into biofuels.
+
 27. **Ethanol Blending in India**:
     - **Ethanol ($C_2H_5OH$)**: Produced by yeast (*Saccharomyces cerevisiae*) fermentation of molasses (byproduct of sugar manufacturing), broken grains (damaged rice, maize), and agricultural cellulose.
     - **Blending Ratio**: E10 ($10\%$ ethanol, $90\%$ petrol); E20 ($20\%$ ethanol, $80\%$ petrol).
     - Ethanol contains **$34.7\%$ oxygen by mass**, functioning as an effective oxygenate that promotes complete fuel combustion, reducing carbon monoxide ($CO$) tailpipe emissions by up to $30\%$, while boosting the fuel's octane rating.
+
 28. **Biodiesel**:
     - A clean-burning renewable diesel substitute produced by the **transesterification** of non-edible vegetable seed oils.
     - Primary Indian feedstock: Seeds of **Jatropha curcas (Ratanjyot)** and **Pongamia pinnata (Karanja)**, as well as Used Cooking Oil (UCO).
     - **Transesterification Reaction**: Vegetable oil triglycerides react with methanol ($CH_3OH$) in the presence of a base catalyst ($NaOH$ or $KOH$) to produce **Fatty Acid Methyl Esters (FAME, Biodiesel)** and a commercially valuable byproduct, **Glycerol (Glycerine)**.
+
 29. **Combustion**: An exothermic redox chemical reaction between a fuel and an oxidant (usually atmospheric oxygen) accompanied by the evolution of heat and light.
     - *Complete Combustion*: Occurs in excess oxygen; hydrocarbons burn with a clean, non-luminous blue flame, yielding exclusively $CO_2$ and $H_2O$:
       $$CH_4 + 2O_2 \to CO_2 + 2H_2O + 890\text{ kJ/mol}$$
     - *Incomplete Combustion*: Occurs in restricted/deficient oxygen supply; burns with a yellow, smoky, sooty flame, producing toxic **Carbon Monoxide ($CO$)** and unburnt carbon particulate soot.
+
 30. **Carbon Monoxide ($CO$) Toxicity**: Known as the **"Silent Killer"**; a colorless, odorless, non-irritating toxic gas. When inhaled, $CO$ binds to human hemoglobin with an affinity **$\approx 200–250\text{ times}$ greater than oxygen**, forming stable **Carboxyhemoglobin ($CO-Hb$)**. This halts systemic oxygen transport to brain and heart tissues, causing headache, dizziness, unconsciousness, and asphyxiation within minutes (often occurring when charcoal braziers/angithis are burned inside closed, unventilated bedrooms during winter).
+
 31. **Ignition Temperature**: The minimum temperature to which a combustible substance must be heated in air before it catches fire and sustains combustion. A substance cannot catch fire if its temperature is below its ignition temperature.
+
 32. **Inflammable Substances**: Substances with exceptionally low ignition temperatures that easily catch fire with a flame (e.g., Petrol, Alcohol, LPG, Acetone).
+
 33. **Structure of a Candle Flame (Three Concentric Zones)**:
     - **Innermost Dark Zone**: Surrounds the wick; contains unburnt vaporized paraffin wax; dark black; lowest temperature (coolest zone); no combustion occurs due to lack of oxygen.
     - **Middle Luminous Zone**: Region of incomplete combustion; yellow, glowing flame; carbon particles glow incandescently, emitting light; moderately hot.
     - **Outermost Non-Luminous Zone**: Region of complete combustion; blue flame; excess oxygen supply; **hottest part of the flame**. Goldsmiths blow air into this outermost blue zone with a metallic blowpipe to melt gold and silver.
+
 34. **Fire Extinguisher Physics & Chemistry**:
     - Combustion requires three simultaneous elements (the **Fire Triangle**): **Fuel**, **Oxygen**, and **Heat (above ignition temperature)**. Eliminating any one component extinguishes the fire.
     - **Water**: Extinguishes wood and paper fires by cooling the burning material below its ignition temperature, while steam envelopes the fuel, displacing oxygen.
     - *Why Water Cannot Extinguish Oil/Petrol Fires*: Petrol and oil are immiscible with water and have a lower density ($0.7–0.8\text{ g/cm}^3$); water sinks to the bottom, while the burning petrol continues to float and spread across the water surface.
     - *Why Water Cannot Extinguish Electrical Fires*: Impure tap water conducts electricity due to dissolved mineral ions, creating an electric shock hazard for emergency responders.
     - **Carbon Dioxide ($CO_2$) Extinguishers**: Ideal for electrical and flammable liquid fires. $CO_2$ is $\approx 1.5\text{ times}$ denser than air; it blankets the fire like a heavy gas curtain, cutting off atmospheric oxygen supply, while its rapid expansion from high-pressure cylinders cools the fuel below ignition temperature.
+
 35. **Boyle's Law (Robert Boyle, 1662)**: At constant temperature, the volume ($V$) of a given mass of dry gas is inversely proportional to its pressure ($P$):
     $$P \propto \frac{1}{V} \implies P_1 V_1 = P_2 V_2 \quad (\text{at constant } T, n)$$
-36. **Charles's Law (Jacques Charles, 1787)**: At constant pressure, the volume ($V$) of a given mass of dry gas is directly proportional to its absolute thermodynamic temperature ($T$ in Kelvin):
-    $$V \propto T \implies \frac{V_1}{T_1} = \frac{V_2}{T_2} \quad (\text{at constant } P, n)$$
-37. **Gay-Lussac's Law (Pressure-Temperature Law)**: At constant volume, the pressure ($P$) of a given mass of gas is directly proportional to its absolute temperature ($T$):
+
+36. **Gay-Lussac's Law (Pressure-Temperature Law)**: At constant volume, the pressure ($P$) of a given mass of gas is directly proportional to its absolute temperature ($T$):
     $$\frac{P_1}{T_1} = \frac{P_2}{T_2} \quad (\text{at constant } V, n)$$
     Explains why vehicle tyre pressure increases noticeably during long, hot summer highway drives.
-38. **Avogadro's Law (Amedeo Avogadro, 1811)**: Equal volumes of all gases under identical conditions of temperature and pressure contain an equal number of molecules ($V \propto n$).
-39. **Molar Volume of Gas at STP**: One mole of any ideal gas occupies strictly **$22.414\text{ Liters}$ ($22.4\text{ dm}^3$)** at Standard Temperature and Pressure ($0^\circ\text{C}$ or $273.15\text{ K}$, and $1\text{ atm}$ pressure).
-40. **Ideal Gas Equation**: Combining Boyle's, Charles's, and Avogadro's laws yields:
+
+37. **Avogadro's Law (Amedeo Avogadro, 1811)**: Equal volumes of all gases under identical conditions of temperature and pressure contain an equal number of molecules ($V \propto n$).
+
+38. **Molar Volume of Gas at STP**: One mole of any ideal gas occupies strictly **$22.414\text{ Liters}$ ($22.4\text{ dm}^3$)** at Standard Temperature and Pressure ($0^\circ\text{C}$ or $273.15\text{ K}$, and $1\text{ atm}$ pressure).
+
+39. **Ideal Gas Equation**: Combining Boyle's, Charles's, and Avogadro's laws yields:
     $$P V = n R T$$
     where $R$ is the Universal Gas Constant:
     $$R = 8.314\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1} = 0.0821\text{ L}\cdot\text{atm}\cdot\text{mol}^{-1}\cdot\text{K}^{-1} \approx 2.0\text{ cal}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$$
-41. **Real Gases vs. Ideal Gases**: Real gases deviate from ideal behavior at **high pressures and low temperatures** because intermolecular attractive forces become significant and the volume occupied by gas molecules is no longer negligible. A real gas behaves most ideally under conditions of **low pressure and high temperature**.
-42. **van der Waals Equation of State**:
+
+40. **Real Gases vs. Ideal Gases**: Real gases deviate from ideal behavior at **high pressures and low temperatures** because intermolecular attractive forces become significant and the volume occupied by gas molecules is no longer negligible. A real gas behaves most ideally under conditions of **low pressure and high temperature**.
+
+41. **van der Waals Equation of State**:
     $$\left(P + \frac{a n^2}{V^2}\right)(V - n b) = n R T$$
     where $a$ corrects for intermolecular attractive forces and $b$ (co-volume) corrects for the finite physical volume of gas molecules.
-43. **Graham's Law of Diffusion (Thomas Graham, 1829)**: At constant temperature and pressure, the rate of diffusion or effusion of a gas ($r$) is inversely proportional to the square root of its molar mass ($M$) or vapor density ($d$):
+
+42. **Graham's Law of Diffusion (Thomas Graham, 1829)**: At constant temperature and pressure, the rate of diffusion or effusion of a gas ($r$) is inversely proportional to the square root of its molar mass ($M$) or vapor density ($d$):
     $$\frac{r_1}{r_2} = \sqrt{\frac{M_2}{M_1}} = \sqrt{\frac{d_2}{d_1}}$$
     Because Hydrogen ($M=2$) is lighter than Oxygen ($M=32$), hydrogen diffuses $\sqrt{32/2} = \sqrt{16} = 4\text{ times faster}$ than oxygen.
-44. **Dalton's Law of Partial Pressures (John Dalton, 1801)**: The total pressure exerted by a mixture of non-reacting gases is equal to the sum of the partial pressures that each individual gas would exert if it alone occupied the entire volume:
+
+43. **Dalton's Law of Partial Pressures (John Dalton, 1801)**: The total pressure exerted by a mixture of non-reacting gases is equal to the sum of the partial pressures that each individual gas would exert if it alone occupied the entire volume:
     $$P_{\text{total}} = P_1 + P_2 + P_3 + \dots$$
-45. **Joule-Thomson Effect**: When a real gas under high pressure is allowed to expand adiabatically through a porous plug or narrow throttle valve into a region of low pressure, its temperature falls (cooling effect). This phenomenon is the engineering foundation for the **liquefaction of gases (Linde and Claude processes)** and household compression refrigeration cycles. (Exceptions: Hydrogen and Helium warm up slightly at room temperature because their inversion temperatures are well below $0^\circ\text{C}$).
-46. **Laughing Gas**: **Nitrous Oxide ($N_2O$)**; used as an anesthetic in dentistry and as an oxidizer in racing engines.
-47. **Tear Gas**: Chloropicrin ($CCl_3NO_2$) or CS gas (2-chlorobenzalmalononitrile); causes severe lachrymation and temporary incapacitation.
-48. **Phosgene ($COCl_2$)**: Carbonyl chloride; an extremely toxic chemical warfare asphyxiant gas formed when chloroform ($CHCl_3$) slowly oxidizes in air and sunlight:
+
+44. **Joule-Thomson Effect**: When a real gas under high pressure is allowed to expand adiabatically through a porous plug or narrow throttle valve into a region of low pressure, its temperature falls (cooling effect). This phenomenon is the engineering foundation for the **liquefaction of gases (Linde and Claude processes)** and household compression refrigeration cycles. (Exceptions: Hydrogen and Helium warm up slightly at room temperature because their inversion temperatures are well below $0^\circ\text{C}$).
+
+45. **Laughing Gas**: **Nitrous Oxide ($N_2O$)**; used as an anesthetic in dentistry and as an oxidizer in racing engines.
+
+46. **Tear Gas**: Chloropicrin ($CCl_3NO_2$) or CS gas (2-chlorobenzalmalononitrile); causes severe lachrymation and temporary incapacitation.
+
+47. **Phosgene ($COCl_2$)**: Carbonyl chloride; an extremely toxic chemical warfare asphyxiant gas formed when chloroform ($CHCl_3$) slowly oxidizes in air and sunlight:
     $$2CHCl_3 + O_2 \xrightarrow{\text{light}} 2COCl_2 + 2HCl$$
     Hence, medical chloroform is stored in completely filled, dark amber-colored bottles with $1\%$ ethanol added to neutralize trace phosgene.
-49. **Mustard Gas (Dichlorodiethyl sulphide)**: Vesicant chemical warfare blister agent deployed in World War I, causing painful chemical burns on skin and lungs.
-50. **Bhopal Gas Tragedy (December 2–3, 1984)**: The world's worst industrial disaster, caused by the accidental release of over 40 tonnes of lethal **Methyl Isocyanate (MIC, $CH_3NCO$)** gas from the Union Carbide pesticide plant in Bhopal, Madhya Pradesh, reacting with water in a runaway exothermic reaction.
+
+48. **Mustard Gas (Dichlorodiethyl sulphide)**: Vesicant chemical warfare blister agent deployed in World War I, causing painful chemical burns on skin and lungs.
+
+49. **Bhopal Gas Tragedy (December 2–3, 1984)**: The world's worst industrial disaster, caused by the accidental release of over 40 tonnes of lethal **Methyl Isocyanate (MIC, $CH_3NCO$)** gas from the Union Carbide pesticide plant in Bhopal, Madhya Pradesh, reacting with water in a runaway exothermic reaction.
+
 
 ## ⏱️ Timeline / Chronology
 

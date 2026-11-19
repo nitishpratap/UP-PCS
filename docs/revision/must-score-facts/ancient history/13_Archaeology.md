@@ -25,65 +25,99 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Founding of ASI**: The **Archaeological Survey of India (ASI)** was founded in **1861** during the tenure of Viceroy **Lord Canning**; its first Director-General was **Alexander Cunningham**, hailed as the **"Father of Indian Archaeology"**.
+
 2. **ASI Headquarters Location**: The statutory headquarters of the ASI is at **Dharohar Bhawan, 24 Tilak Marg, New Delhi**. Lucknow houses the Directorate of UP State Archaeology and the UP State Museum—a frequent examiner bait!
+
 3. **Cunningham's Archaeological Method**: Alexander Cunningham primarily used accounts of **Chinese Buddhist pilgrims** (Faxian and Xuanzang) as topographic guides to rediscover and excavate major Buddhist holy sites like **Sarnath, Sanchi, Bharhut, Mahabodhi (Bodh Gaya), and Shravasti**.
-4. **Sir John Marshall's Tenure (1902–1928)**: Appointed by Lord Curzon in 1902, Marshall reorganized the ASI into a permanent scientific research institution and formally **announced the discovery of the Indus Valley Civilization** to the world in the *Illustrated London News* in **September 1924**.
-5. **Sir Mortimer Wheeler's Methodological Revolution**: Serving as Director-General from **1944 to 1948**, Wheeler introduced modern scientific excavation methodology—specifically the **balk-and-grid stratigraphic method**—and re-excavated Harappa (1946), Brahmagiri, and Arikamedu. Wheeler did **NOT** discover the IVC!
-6. **First Indian Paleolithic Discovery — Robert Bruce Foote**: On **30 May 1863**, geologist **Robert Bruce Foote** discovered the first recognized Paleolithic stone tool (an Acheulian quartzite handaxe) in India at **Pallavaram** near Chennai (Tamil Nadu), earning him the title **"Father of Indian Prehistory"**.
-7. **Discovery of Harappa (1921)**: **Rai Bahadur Daya Ram Sahni** commenced systematic excavations at **Harappa** (Sahiwal district, Punjab, Pakistan) on the Ravi River in **1921** under the guidance of John Marshall.
-8. **Discovery of Mohenjo-daro (1922)**: **Rakhaldas (R.D.) Banerjee** discovered the urban ruins of **Mohenjo-daro** (Larkana district, Sindh, Pakistan) on the Indus River in **1922** while surveying Buddhist stupa mounds.
-9. **Stratigraphy (स्तरिकी) & Law of Superposition**: Stratigraphy provides **relative dating** based on the geological Law of Superposition: in an undisturbed cultural mound, the **lowest layers are the oldest**, and each overlying layer is progressively younger.
-10. **The Balk (बाल्क) in Excavation**: A **balk** is an unexcavated wall of earth left between grid trenches during excavation so that vertical soil layers (stratigraphic profile) remain preserved for recording, cross-checking, and reading chronological sequences.
-11. **Vertical vs Horizontal Excavation**: **Vertical excavation** (deep stratigraphic shaft/trench) is conducted to establish the overall chronological succession of cultures through time at a site; **Horizontal excavation** (areal stripping) exposes complete architectural layouts and city plans of a single time period.
-12. **Typology (प्रकारिकी) as Relative Clock**: **Typology** classifies artifacts (especially pottery shapes, fabrics, decoration, and stone tool retouch patterns) into sequential developmental series, enabling archaeologists to correlate contemporary cultural horizons across different geographic sites.
-13. **In Situ Importance**: Archaeological finds have reliable historical value only when uncovered **in situ** (in their original undisturbed layer and context); illicit diggings and antique plundering destroy stratigraphic context, rendering precise dating impossible.
-14. **Radiocarbon (C-14) Absolute Dating**: Developed by American chemist **Willard Libby** in 1949 (Nobel Prize in Chemistry, 1960), C-14 dating calculates absolute calendar ages based on the radioactive decay of Carbon-14 in organic remains.
-15. **Carbon-14 Half-Life & Temporal Range**: The half-life of Carbon-14 is **5,730 ± 40 years**; its reliable measurement limit extends back to approximately **50,000 years before present** (BP), beyond which residual C-14 activity is too infinitesimal to detect.
-16. **Organic Sample Requirement of C-14**: Radiocarbon dating works **strictly on organic matter** that once absorbed atmospheric carbon: **charcoal, wood, bone, seeds, shell, peat, and horn**; it CANNOT directly date inorganic materials like flint handaxes, bare rocks, or copper swords.
-17. **Thermoluminescence (TL) Dating**: **TL dating** measures the accumulated radiation dose trapped within mineral crystal lattices (quartz, feldspar) since the object was last heated; it is the premier absolute scientific method for directly dating **fired pottery, terracotta figurines, burnt bricks, and hearth flints**.
-18. **Dendrochronology (Tree-Ring Dating)**: Formulated by A.E. Douglass, dendrochronology establishes exact calendar years by counting and cross-matching annual growth rings in timber and preserved wooden beams.
-19. **Bhimbetka Discovery — V.S. Wakankar**: In **1957–58**, **Dr. V.S. Wakankar** discovered the world-famous **Bhimbetka rock-shelters** in the Vindhyan foothills of Raisen district, **Madhya Pradesh** (UNESCO World Heritage Site), revealing unbroken prehistoric rock art spanning Upper Paleolithic, Mesolithic, and Chalcolithic ages. Bhimbetka is in MP, NOT Uttar Pradesh!
-20. **Lothal Excavation — S.R. Rao**: **S.R. Rao** excavated **Lothal** (Gulf of Khambhat, Gujarat) between 1955 and 1962, discovering the world's oldest brick tidal **dockyard**, bead-manufacturing factories, and a Persian Gulf button seal.
-21. **Kalibangan Excavation — B.B. Lal**: **B.B. Lal** and **B.K. Thapar** excavated **Kalibangan** (Hanumangarh, Rajasthan) on the dry Ghaggar bed in the 1960s, exposing the world's earliest furrowed **ploughed agricultural field** (Early Harappan) and a row of ritual **fire altars**.
-22. **Dholavira Excavation — R.S. Bisht**: **R.S. Bisht** excavated **Dholavira** (Khadir Bet, Rann of Kutch, Gujarat) from 1990 onwards, revealing a tripartite city plan (Citadel, Middle Town, Lower Town), monumental rock-cut water reservoirs, and a 10-character Harappan signboard.
-23. **Rakhigarhi — Largest Indus Site**: **Rakhigarhi** in Hisar district, **Haryana** (excavated by Amarendra Nath and Vasant Shinde) is the largest archaeological mound of the Indus Valley Civilization in India and the entire subcontinent (~350+ hectares); it is in Haryana, NOT Uttar Pradesh.
-24. **Sanauli Royal Necropolis (2018)**: Excavated by ASI under **Dr. Sanjay Kumar Manjul** at Sanauli in Baghpat district, **Uttar Pradesh**, uncovering 126 burials including wooden coffins decorated with copper anthropomorphic figures, copper antenna swords, warrior shields, and **three copper-clad solid-wheel chariots**.
-25. **Terracotta Boat Models — Mohenjo-daro & Lothal**: Tangible archaeological models and representations of sailing boats with masts have been recovered from **Mohenjo-daro** (steatite seal with masted ship) and **Lothal** (terracotta boat models with oar holes).
-26. **Prehistoric Site Matches (UPPCS 2023 Landmark)**:
+
+4. **Sir Mortimer Wheeler's Methodological Revolution**: Serving as Director-General from **1944 to 1948**, Wheeler introduced modern scientific excavation methodology—specifically the **balk-and-grid stratigraphic method**—and re-excavated Harappa (1946), Brahmagiri, and Arikamedu. Wheeler did **NOT** discover the IVC!
+
+5. **Stratigraphy (स्तरिकी) & Law of Superposition**: Stratigraphy provides **relative dating** based on the geological Law of Superposition: in an undisturbed cultural mound, the **lowest layers are the oldest**, and each overlying layer is progressively younger.
+
+6. **The Balk (बाल्क) in Excavation**: A **balk** is an unexcavated wall of earth left between grid trenches during excavation so that vertical soil layers (stratigraphic profile) remain preserved for recording, cross-checking, and reading chronological sequences.
+
+7. **Vertical vs Horizontal Excavation**: **Vertical excavation** (deep stratigraphic shaft/trench) is conducted to establish the overall chronological succession of cultures through time at a site; **Horizontal excavation** (areal stripping) exposes complete architectural layouts and city plans of a single time period.
+
+8. **Typology (प्रकारिकी) as Relative Clock**: **Typology** classifies artifacts (especially pottery shapes, fabrics, decoration, and stone tool retouch patterns) into sequential developmental series, enabling archaeologists to correlate contemporary cultural horizons across different geographic sites.
+
+9. **In Situ Importance**: Archaeological finds have reliable historical value only when uncovered **in situ** (in their original undisturbed layer and context); illicit diggings and antique plundering destroy stratigraphic context, rendering precise dating impossible.
+
+10. **Radiocarbon (C-14) Absolute Dating**: Developed by American chemist **Willard Libby** in 1949 (Nobel Prize in Chemistry, 1960), C-14 dating calculates absolute calendar ages based on the radioactive decay of Carbon-14 in organic remains.
+
+11. **Carbon-14 Half-Life & Temporal Range**: The half-life of Carbon-14 is **5,730 ± 40 years**; its reliable measurement limit extends back to approximately **50,000 years before present** (BP), beyond which residual C-14 activity is too infinitesimal to detect.
+
+12. **Organic Sample Requirement of C-14**: Radiocarbon dating works **strictly on organic matter** that once absorbed atmospheric carbon: **charcoal, wood, bone, seeds, shell, peat, and horn**; it CANNOT directly date inorganic materials like flint handaxes, bare rocks, or copper swords.
+
+13. **Thermoluminescence (TL) Dating**: **TL dating** measures the accumulated radiation dose trapped within mineral crystal lattices (quartz, feldspar) since the object was last heated; it is the premier absolute scientific method for directly dating **fired pottery, terracotta figurines, burnt bricks, and hearth flints**.
+
+14. **Dendrochronology (Tree-Ring Dating)**: Formulated by A.E. Douglass, dendrochronology establishes exact calendar years by counting and cross-matching annual growth rings in timber and preserved wooden beams.
+
+15. **Bhimbetka Discovery — V.S. Wakankar**: In **1957–58**, **Dr. V.S. Wakankar** discovered the world-famous **Bhimbetka rock-shelters** in the Vindhyan foothills of Raisen district, **Madhya Pradesh** (UNESCO World Heritage Site), revealing unbroken prehistoric rock art spanning Upper Paleolithic, Mesolithic, and Chalcolithic ages. Bhimbetka is in MP, NOT Uttar Pradesh!
+
+16. **Lothal Excavation — S.R. Rao**: **S.R. Rao** excavated **Lothal** (Gulf of Khambhat, Gujarat) between 1955 and 1962, discovering the world's oldest brick tidal **dockyard**, bead-manufacturing factories, and a Persian Gulf button seal.
+
+17. **Kalibangan Excavation — B.B. Lal**: **B.B. Lal** and **B.K. Thapar** excavated **Kalibangan** (Hanumangarh, Rajasthan) on the dry Ghaggar bed in the 1960s, exposing the world's earliest furrowed **ploughed agricultural field** (Early Harappan) and a row of ritual **fire altars**.
+
+18. **Dholavira Excavation — R.S. Bisht**: **R.S. Bisht** excavated **Dholavira** (Khadir Bet, Rann of Kutch, Gujarat) from 1990 onwards, revealing a tripartite city plan (Citadel, Middle Town, Lower Town), monumental rock-cut water reservoirs, and a 10-character Harappan signboard.
+
+19. **Rakhigarhi — Largest Indus Site**: **Rakhigarhi** in Hisar district, **Haryana** (excavated by Amarendra Nath and Vasant Shinde) is the largest archaeological mound of the Indus Valley Civilization in India and the entire subcontinent (~350+ hectares); it is in Haryana, NOT Uttar Pradesh.
+
+20. **Sanauli Royal Necropolis (2018)**: Excavated by ASI under **Dr. Sanjay Kumar Manjul** at Sanauli in Baghpat district, **Uttar Pradesh**, uncovering 126 burials including wooden coffins decorated with copper anthropomorphic figures, copper antenna swords, warrior shields, and **three copper-clad solid-wheel chariots**.
+
+21. **Terracotta Boat Models — Mohenjo-daro & Lothal**: Tangible archaeological models and representations of sailing boats with masts have been recovered from **Mohenjo-daro** (steatite seal with masted ship) and **Lothal** (terracotta boat models with oar holes).
+
+22. **Prehistoric Site Matches (UPPCS 2023 Landmark)**:
     * **Nevasa**: Maharashtra (Pravara River, Middle Paleolithic type-site).
     * **Isampur**: Karnataka (Hunsgi Valley, Lower Paleolithic Acheulian limestone quarry).
     * **Didwana**: Rajasthan (Nagaur district, Thar desert margin Lower Paleolithic site).
     * **Gudiyam Cave**: Tamil Nadu (Thiruvallur district, Acheulian rock-shelter).
-27. **Harappan Site Matches (UPPCS 2020 Landmark)**:
+
+23. **Harappan Site Matches (UPPCS 2020 Landmark)**:
     * **Balu**: Haryana (Kaithal district, early/mature Harappan site with plant remains).
     * **Manda**: Jammu & Kashmir (Akhnoor on Chenab, northernmost Harappan outpost).
     * **Padri**: Gujarat (Bhavnagar district, Sorath Harappan site with copper axes).
     * **Hulas**: Uttar Pradesh (Saharanpur district, Katha river basin).
-28. **Mandi vs Manda Trap**: **Mandi** is a Harappan treasure site situated in Muzaffarnagar district, **Uttar Pradesh**; **Manda** is the northernmost Harappan outpost on the Chenab in **Jammu & Kashmir**. Do not confuse them!
-29. **Alamgirpur — Easternmost IVC Outpost**: Located on the **Hindon River** (a tributary of the Yamuna) in Meerut district, **Uttar Pradesh**, excavated by Y.D. Sharma in 1958; forms the absolute **eastern boundary** of the Indus Civilization.
-30. **Uttar Pradesh Harappan Trio**: The three foremost Mature/Late Harappan settlements excavated in western Uttar Pradesh are **Alamgirpur** (Meerut), **Hulas** (Saharanpur), and **Mandi** (Muzaffarnagar).
-31. **Koldihwa & Mahagara — Neolithic Rice**: Situated in the **Belan River valley** near Prayagraj (UP), excavated by G.R. Sharma; yielded cord-impressed pottery and ancient charred rice grains (*Oryza sativa*) embedded in pottery clay, representing one of the earliest rice claims in South Asia.
-32. **Lahuradewa Agricultural Revolution**: Excavations at **Lahuradewa** in Sant Kabir Nagar district, Uttar Pradesh (by UP State Archaeology under Rakesh Tewari) pushed back domesticated rice cultivation in the Middle Ganga plain to **c. 7000–6000 BCE**, overturning older timelines.
-33. **Damdama & Mahadaha — Mesolithic Burials**: **Damdama**, **Mahadaha**, and **Sarai Nahar Rai** in Pratapgarh district, Uttar Pradesh, are premier Mesolithic sites yielding geometric microliths, bone ornaments, and flexed human burials (including joint/double burials).
-34. **Hastinapur Excavation & Lal's Mahabharata Project**: Excavated by **B.B. Lal** in 1950–52 in Meerut district, UP; established a stratified five-period sequence: Period I (OCP) → Period II (**Painted Grey Ware / PGW**, with flood erosion layer) → Period III (NBPW) → Period IV (Shunga-Kushan) → Period V (Early Medieval).
-35. **Atranjikhera — Iron & Pottery Landmark**: Located in Etah district, Uttar Pradesh (on the Kali Nadi), excavated by R.C. Gaur; provided the classic vertical stratigraphy linking Ochre Coloured Pottery (OCP) → Black-and-Red Ware (BRW) → Painted Grey Ware (PGW, with **earliest iron smelting slags**, c. 1000 BCE) → Northern Black Polished Ware (NBPW).
-36. **Kaushambi — Vatsa Capital**: Excavated by Allahabad University under G.R. Sharma; revealed extensive brick ramparts, a palace complex, and the famous **Ghoshitarama Buddhist monastery** visited by the Buddha. The Ashokan pillar was later moved from Kaushambi to Prayagraj Fort by Akbar.
-37. **Ahichchhatra — Panchala Capital**: Located at Ramnagar in Bareilly district, UP; famous for the excavation of tiered brick temple ruins, Painted Grey Ware strata, and exquisite Gupta terracotta images of river goddesses **Ganga and Yamuna**.
-38. **Sarnath (Mrigadava)**: Located near Varanasi, UP; excavated by Alexander Cunningham and F.O. Oertel; yielded the **Lion Capital of Ashoka** (national emblem of India), the Dhamek Stupa, and the famous preaching Buddha in Dharmachakra-pravartana mudra.
-39. **Shravasti (Sahet-Mahet)**: Located on the Rapti River on the border of Shravasti and Balrampur districts, UP; excavated by Cunningham and John Marshall; identified with the ancient Kosalan capital and the **Jetavana Vihara** purchased by merchant Anathapindika.
-40. **Piprahwa & Ganwaria — Kapilavastu Identification**: Excavated by K.M. Srivastava in Siddharthnagar district, UP; inscribed casket lids with Brahmi legend reading *"Om Budhasa Salila Nidhane..."* confirmed Piprahwa as the ancient city of **Kapilavastu** of the Shakya clan.
-41. **Ochre Coloured Pottery (OCP) Horizon**: **OCP** (ओकर कलर्ड पॉटरी) dates to c. 2000–1500 BCE in the Upper Ganga-Yamuna Doab; characterized by an orange-red wash that rubs off easily; commonly found in close stratigraphic association with **Copper Hoards** (anthropomorphs, harpoons, swords).
-42. **Painted Grey Ware (PGW) Horizon**: **PGW** (पेंटेड ग्रे वेयर) dates to c. 1100–500 BCE; made of fine well-levigated clay fired under reducing conditions, painted with black geometric motifs; the signature material culture of the **Later Vedic period** in the Kuru-Panchala heartland.
-43. **Northern Black Polished Ware (NBPW) Horizon**: **NBPW** (उत्तरी कृष्ण मार्जित मृद्भाण्ड) dates to c. 6th to 2nd century BCE; renowned for its lustrous mirror-like jet black or metallic sheen; marks the **Second Urbanization**, the rise of the 16 Mahajanapadas, and the Mauryan Empire.
-44. **The Doab Ceramic Succession Spine**: In the Ganga-Yamuna Doab, the unassailable vertical ceramic clock runs: **Late Harappan / OCP (Chalcolithic) → Black-and-Red Ware (BRW) → Painted Grey Ware (PGW / Later Vedic) → Northern Black Polished Ware (NBPW / Mauryan) → Red Ware (Post-Mauryan / Kushana)**.
-45. **Megaliths in Indian Archaeology**: **Megaliths** are prehistoric stone burial monuments (dolmens, cists, cairn circles, menhirs) predominantly dating to the **Iron Age** in South India (e.g., Brahmagiri, Adichanallur, Paiyampalli) and the Vindhyan fringe of eastern UP (Varanasi, Chandauli, Mirzapur).
-46. **Mehrgarh — Neolithic Prototype**: Located on the Bolan River in Balochistan (Pakistan), excavated by Jean-François Jarrige; documents the earliest transition to settled wheat/barley agriculture and cattle domestication in South Asia (c. 7000 BCE); it is in Pakistan, NOT an Indian state match!
-47. **AMASR Act 1958**: The **Ancient Monuments and Archaeological Sites and Remains Act, 1958** provides statutory protection for monuments of national importance; prohibits construction within a **100-meter prohibited area** around protected monuments and regulates construction in the outer **200-meter regulated area**.
-48. **Antiquities Act 1972**: The **Antiquities and Art Treasures Act, 1972** mandates compulsory registration of antiquities older than 100 years (and manuscripts older than 75 years) and bans illicit export from India by private individuals.
-49. **Horizontal Excavation Pioneers**: In India, broad horizontal excavations exposing whole city sectors were pioneered by **S.R. Rao at Lothal**, **R.S. Bisht at Banawali and Dholavira**, and **H.D. Sankalia at Inamgaon and Nevasa**.
-50. **ASI Field Administration — Circles**: Field preservation and site maintenance of monuments are administered through **ASI Circles** (e.g., Agra Circle, Lucknow Circle, Patna Circle, Delhi Circle), while scientific policy, international collaborations, and overall administration rest with the **Director-General, ASI, New Delhi**.
+
+24. **Mandi vs Manda Distinction**: **Mandi** is a Harappan hoard site in Muzaffarnagar district, **Uttar Pradesh**; **Manda** is the northernmost excavated Harappan settlement on the Chenab River in **Jammu & Kashmir**.
+
+25. **Alamgirpur — Easternmost IVC Outpost**: Located on the **Hindon River** (a tributary of the Yamuna) in Meerut district, **Uttar Pradesh**, excavated by Y.D. Sharma in 1958; forms the absolute **eastern boundary** of the Indus Civilization.
+
+26. **Uttar Pradesh Harappan Trio**: The three foremost Mature/Late Harappan settlements excavated in western Uttar Pradesh are **Alamgirpur** (Meerut), **Hulas** (Saharanpur), and **Mandi** (Muzaffarnagar).
+
+27. **Koldihwa & Mahagara — Neolithic Rice**: Situated in the **Belan River valley** near Prayagraj (UP), excavated by G.R. Sharma; yielded cord-impressed pottery and ancient charred rice grains (*Oryza sativa*) embedded in pottery clay, representing one of the earliest rice claims in South Asia.
+
+28. **Lahuradewa Agricultural Revolution**: Excavations at **Lahuradewa** in Sant Kabir Nagar district, Uttar Pradesh (by UP State Archaeology under Rakesh Tewari) pushed back domesticated rice cultivation in the Middle Ganga plain to **c. 7000–6000 BCE**, overturning older timelines.
+
+29. **Damdama & Mahadaha — Mesolithic Burials**: **Damdama**, **Mahadaha**, and **Sarai Nahar Rai** in Pratapgarh district, Uttar Pradesh, are premier Mesolithic sites yielding geometric microliths, bone ornaments, and flexed human burials (including joint/double burials).
+
+30. **Hastinapur Excavation & Lal's Mahabharata Project**: Excavated by **B.B. Lal** in 1950–52 in Meerut district, UP; established a stratified five-period sequence: Period I (OCP) → Period II (**Painted Grey Ware / PGW**, with flood erosion layer) → Period III (NBPW) → Period IV (Shunga-Kushan) → Period V (Early Medieval).
+
+31. **Kaushambi — Vatsa Capital**: Excavated by Allahabad University under G.R. Sharma; revealed extensive brick ramparts, a palace complex, and the famous **Ghoshitarama Buddhist monastery** visited by the Buddha. The Ashokan pillar was later moved from Kaushambi to Prayagraj Fort by Akbar.
+
+32. **Ahichchhatra — Panchala Capital**: Located at Ramnagar in Bareilly district, UP; famous for the excavation of tiered brick temple ruins, Painted Grey Ware strata, and exquisite Gupta terracotta images of river goddesses **Ganga and Yamuna**.
+
+33. **Sarnath (Mrigadava)**: Located near Varanasi, UP; excavated by Alexander Cunningham and F.O. Oertel; yielded the **Lion Capital of Ashoka** (national emblem of India), the Dhamek Stupa, and the famous preaching Buddha in Dharmachakra-pravartana mudra.
+
+34. **Piprahwa & Ganwaria — Kapilavastu Identification**: Excavated by K.M. Srivastava in Siddharthnagar district, UP; inscribed casket lids with Brahmi legend reading *"Om Budhasa Salila Nidhane..."* confirmed Piprahwa as the ancient city of **Kapilavastu** of the Shakya clan.
+
+35. **Ochre Coloured Pottery (OCP) Horizon**: **OCP** (ओकर कलर्ड पॉटरी) dates to c. 2000–1500 BCE in the Upper Ganga-Yamuna Doab; characterized by an orange-red wash that rubs off easily; commonly found in close stratigraphic association with **Copper Hoards** (anthropomorphs, harpoons, swords).
+
+36. **Painted Grey Ware (PGW) Horizon**: **PGW** (पेंटेड ग्रे वेयर) dates to c. 1100–500 BCE; made of fine well-levigated clay fired under reducing conditions, painted with black geometric motifs; the signature material culture of the **Later Vedic period** in the Kuru-Panchala heartland.
+
+37. **Megaliths in Indian Archaeology**: **Megaliths** are prehistoric stone burial monuments (dolmens, cists, cairn circles, menhirs) predominantly dating to the **Iron Age** in South India (e.g., Brahmagiri, Adichanallur, Paiyampalli) and the Vindhyan fringe of eastern UP (Varanasi, Chandauli, Mirzapur).
+
+38. **Mehrgarh — Neolithic Prototype**: Located on the Bolan River in Balochistan (Pakistan), excavated by Jean-François Jarrige; documents the earliest transition to settled wheat/barley agriculture and cattle domestication in South Asia (c. 7000 BCE); it is in Pakistan, NOT an Indian state match!
+
+39. **AMASR Act 1958**: The **Ancient Monuments and Archaeological Sites and Remains Act, 1958** provides statutory protection for monuments of national importance; prohibits construction within a **100-meter prohibited area** around protected monuments and regulates construction in the outer **200-meter regulated area**.
+
+40. **Antiquities Act 1972**: The **Antiquities and Art Treasures Act, 1972** mandates compulsory registration of antiquities older than 100 years (and manuscripts older than 75 years) and bans illicit export from India by private individuals.
+
+41. **Horizontal Excavation Pioneers**: In India, broad horizontal excavations exposing whole city sectors were pioneered by **S.R. Rao at Lothal**, **R.S. Bisht at Banawali and Dholavira**, and **H.D. Sankalia at Inamgaon and Nevasa**.
+
+42. **ASI Field Administration — Circles**: Field preservation and site maintenance of monuments are administered through **ASI Circles** (e.g., Agra Circle, Lucknow Circle, Patna Circle, Delhi Circle), while scientific policy, international collaborations, and overall administration rest with the **Director-General, ASI, New Delhi**.
 
 ---
+
 
 ## ⏱️ Timeline / Chronology
 

@@ -20,59 +20,110 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Ocean Floor Topography & Major Ocean Basin Relief
+
 1. By area the oceans rank **Pacific > Atlantic > Indian > Southern > Arctic**. The Indian Ocean was the Greek **Erythraean Sea** and straddles **both sides of the Equator**.
+
 2. Ocean-floor order from the shore is **shelf → slope → rise (or trench) → abyssal plain**. A **guyot** is a flat-topped seamount.
+
 3. The continental shelf is shallow (about **200 m**), rich in fish and oil, and covers roughly **7.5%** of the ocean floor. Abyssal plains are the most extensive floor province (~**76%**).
+
 4. India’s **west shelf is wider than the east**. The Gujarat–Mumbai belt is widest and holds **Bombay High**. The east shelf is narrower but carries large delta fans.
+
 5. The **Telegraphic Plateau** is part of the **North Atlantic Ridge**, not a separate land plateau.
-6. Trench–ocean pairs: **Mariana–Pacific**, **Puerto Rico–Atlantic**, **Sunda/Java–Indian**, and **Molloy–Arctic**.
-7. **Agulhas** and **Brazil** are **warm** currents. **Humboldt (Peru)** and **California** are **cold**. Do not mark Agulhas or Brazil as cold.
-8. The **Benguela** is an **Atlantic** cold current off south-west Africa. It is **not** a Pacific current.
-9. Among classic options, the current linked to the **Indian Ocean** is the **Agulhas**. **Kuroshio** is warm (Japan); **Oyashio** is cold (Kurile).
-10. **El Niño** sends warm water off Peru, weakens upwelling, and cuts plankton and fish catch. **La Niña** is the cold opposite phase.
+
+6. The **Carlsberg Ridge** lies in the north-west Indian Ocean. The **Ninetyeast Ridge** is not the Mid-Atlantic Ridge.
+
+7. Trench–ocean pairs: **Mariana–Pacific**, **Puerto Rico–Atlantic**, **Sunda/Java–Indian**, and **Molloy–Arctic**.
+
+8. Deepest deposit is **red clay**. **Globigerina** and **pteropod** oozes are **calcareous**. **Diatom** and **radiolarian** oozes are **siliceous**. **Manganese nodules** sit on abyssal plains.
+
+### Part B: Marine Temperature, Salinity Distribution, Water Masses & Coral Reefs
+
+9. Hydrosphere ≈ **71%** of Earth. Usable fresh ≈ **<1%** of all water. Of fresh water, ice ≫ groundwater ≫ rivers/lakes.
+
+10. Surface temperature peaks near the equator. The **thermocline** lies roughly **300–1000 m**. Deep water is cold in every ocean.
+
 11. Open-ocean **salinity** is about **35‰**. The maximum sits near the **Tropics of Cancer and Capricorn**, not on the Equator. The **Red Sea** is high; the **Baltic** is low.
-12. Seawater density rises when water is **colder** and **saltier**. Cold salty water sinks and drives the **thermohaline** circulation. **NaCl** is about **77%** of dissolved salts.
-13. Surface temperature peaks near the equator. The **thermocline** lies roughly **300–1000 m**. Deep water is cold in every ocean.
-14. A **spring tide** forms at **syzygy** (new/full moon) and is **large**. A **neap tide** forms at **quadrature** and is **small**. Tidal period ≈ **12 h 25 min**.
-15. A **tidal bore** is famous on the **Hooghly** and the **Amazon**. The **Bay of Fundy** has the world’s greatest tidal range. India’s tidal-energy coast fact is the **Gulf of Khambhat**.
-16. **Upwelling** is strongest on **west coasts**: Peru, California, Canary, Benguela, and Somalia.
-17. **Constructive** waves build beaches; **destructive** waves erode them. A **tsunami** is not a tide.
-18. Ocean currents shape climate (mild or foggy coasts, west-coast deserts), concentrate fish where warm and cold meet or upwelling occurs, and affect navigation routes.
-19. Deepest deposit is **red clay**. **Globigerina** and **pteropod** oozes are **calcareous**. **Diatom** and **radiolarian** oozes are **siliceous**. **Manganese nodules** sit on abyssal plains.
-20. The **Suez Canal** (Egypt, **1869**) joins the **Mediterranean** and the **Red Sea**. It is a **sea-level** cut — ships do **not** climb stepped chambers. Ends: **Port Said** (N) and **Suez** (S).
-21. Suez lakes north→south: **Manzala → Timsah → Great Bitter → Little Bitter**. India–Europe sea route is shorter by about **7000 km**. Suez does **not** itself touch the Atlantic or the open Indian Ocean.
-22. The **Panama Canal** (**1914**) joins the **Atlantic/Caribbean** and the **Pacific**. Ships **climb stepped chambers** and use **Gatun Lake**. The **Kiel Canal** joins the **North Sea** and the **Baltic**.
-23. UNCLOS belts: **territorial sea 12 nm**, **contiguous zone 24 nm**, **EEZ 200 nm**. The continental shelf starts at **200 nm** and may extend to **350 nm**.
-24. Classic fishery centres: **Grand Banks** (Labrador meets Gulf Stream), **Dogger Bank**, Peru upwelling, and the **Kuroshio–Oyashio** mix.
-25. India’s **operational** Antarctic stations are **Maitri** and **Bharati**. **Dakshin Gangotri** is not the operational pair. **Himadri** is India’s **Arctic** station.
-26. The **Antarctic Treaty** dates to **1959/61**. India joined in **1983**. India is an **observer** in the Arctic Council (Arctic Policy **2022**).
-27. Key straits: **Hormuz** (Persian Gulf ↔ Gulf of Oman; **Iran north / Oman south**; ~**25%** seaborne oil), **Malacca**, **Gibraltar**, **Bering**, **Bab-el-Mandeb**, **Palk**, and the **10° Channel**.
-28. Persian Gulf coasts = Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE — **not Oman**. Oman sits on the Gulf of Oman / Musandam side of Hormuz.
-29. The **Carlsberg Ridge** lies in the north-west Indian Ocean. The **Ninetyeast Ridge** is not the Mid-Atlantic Ridge.
-30. The International Seabed Authority manages the seabed **Area** beyond national zones (HQ Jamaica).
-31. **Drake Passage** is not the Strait of Magellan. Panama opened in **1914** with stepped chambers; Suez opened in **1869** as a sea-level cut.
-32. Hydrosphere ≈ **71%** of Earth. Usable fresh ≈ **<1%** of all water. Of fresh water, ice ≫ groundwater ≫ rivers/lakes.
-33. **Datum line** = mean-sea-level height/depth zero. **Halocline** = salinity gradient with depth.
-34. **Sargasso** = North Atlantic, **no coast**. **Red Sea** = axial trough. **Diamantina** = Indian Ocean trench/fracture teaching tag.
-35. Türkiye clock: **N = Black**, **S = Mediterranean**, **W = Aegean**, **NW = Marmara**. West→east ladder: **Mediterranean → Black → Caspian → Aral**.
-36. **Gaza** faces the **Mediterranean**. Baltic coasts include Denmark, Germany, Poland, Baltic States, Russia, Finland, Sweden — **not Norway**. **Jordan** has no Mediterranean coast (only **Aqaba** / Red Sea).
-37. Warm currents raise coastal temperature and humidity; cold currents cool and dry coasts and help west-coast deserts. Fog is common where warm and cold currents meet.
-38. Coral needs warm clear shallow water; bleaching pairs with about **2°C** sea-surface warming. India’s reef facts: Andaman & Nicobar, Lakshadweep, Gulf of Mannar, Gulf of Kachchh.
-39. Hormuz oil/LNG chokepoint: roughly **20 mb/d** oil products (~**25%** seaborne oil) and ~**20%** world LNG in recent baseline years; most flows go to **Asia**.
-40. Only **Saudi Arabia** and the **UAE** have meaningful pipeline routes that can skip Hormuz; Iraq, Kuwait, Qatar, Bahrain and Iran lean almost entirely on the strait.
-41. **BBNJ 2023** is the high-seas biodiversity treaty path; UNCLOS **12 / 24 / 200 nm** belts remain the distance spine.
-42. Canary and California are **cold** eastern-boundary currents; Gulf Stream and Kuroshio are **warm** western-boundary currents.
-43. Somali upwelling is a seasonal Indian Ocean west-coast upwelling fact tied to monsoon winds.
-44. North Atlantic Deep Water / thermohaline “conveyor” links dense sinking in high latitudes to global deep circulation.
-45. India’s inland waterway **NW-1** is the **Ganga** from Haldia to Prayagraj — a waterway fact often parked beside ocean chapters in mixed papers.
 
+12. **Datum line** = mean-sea-level height/depth zero. **Halocline** = salinity gradient with depth.
 
----
-46. **Halocline**: Distinct boundary layer in the ocean where **salinity increases rapidly with depth**; typically located between 300 m and 1,000 m beneath the surface mixed layer.
-47. **Thermocline**: Ocean water boundary layer where **temperature drops rapidly with increasing depth**; separates the warm upper epipelagic layer from the cold, deep abyss.
-48. **Pycnocline**: Boundary zone characterized by a **rapid increase in water density** with increasing depth; governed jointly by the thermocline (cooling) and halocline (salinity).
-49. **Great Barrier Reef**: World's largest coral reef system, extending over **2,300 km** along the northeast coast of **Queensland, Australia**; classic example of a barrier reef; UNESCO World Heritage site.
-50. **Bay of Fundy**: Located between Nova Scotia and New Brunswick in Canada; experiences the **highest tidal range in the world (up to 16.3 m / 53.5 ft)** due to tidal resonance and funnel-shaped coastal bathymetry.
+13. **Halocline**: Distinct boundary layer in the ocean where **salinity increases rapidly with depth**; typically located between 300 m and 1,000 m beneath the surface mixed layer.
+
+14. Seawater density rises when water is **colder** and **saltier**. Cold salty water sinks and drives the **thermohaline** circulation. **NaCl** is about **77%** of dissolved salts.
+
+### Part B: Bottom Relief of Major Oceans: Pacific, Atlantic (Mid-Atlantic Ridge), Indian Ocean
+
+15. **Pycnocline**: Boundary zone characterized by a **rapid increase in water density** with increasing depth; governed jointly by the thermocline (cooling) and halocline (salinity).
+
+16. North Atlantic Deep Water / thermohaline “conveyor” links dense sinking in high latitudes to global deep circulation.
+
+17. **Great Barrier Reef**: World's largest coral reef system, extending over **2,300 km** along the northeast coast of **Queensland, Australia**; classic example of a barrier reef; UNESCO World Heritage site.
+
+18. Coral needs warm clear shallow water; bleaching pairs with about **2°C** sea-surface warming. India’s reef facts: Andaman & Nicobar, Lakshadweep, Gulf of Mannar, Gulf of Kachchh.
+
+### Part C: Waves, Tides & Surface Ocean Currents (Gyres, Upwelling, Sargasso Sea)
+
+19. **Constructive** waves build beaches; **destructive** waves erode them. A **tsunami** is not a tide.
+
+20. A **spring tide** forms at **syzygy** (new/full moon) and is **large**. A **neap tide** forms at **quadrature** and is **small**. Tidal period ≈ **12 h 25 min**.
+
+21. A **tidal bore** is famous on the **Hooghly** and the **Amazon**. The **Bay of Fundy** has the world’s greatest tidal range. India’s tidal-energy coast fact is the **Gulf of Khambhat**.
+
+22. **Bay of Fundy**: Located between Nova Scotia and New Brunswick in Canada; experiences the **highest tidal range in the world (up to 16.3 m / 53.5 ft)** due to tidal resonance and funnel-shaped coastal bathymetry.
+
+23. **Agulhas** and **Brazil** are **warm** currents. **Humboldt (Peru)** and **California** are **cold**. Do not mark Agulhas or Brazil as cold.
+
+24. The **Benguela** is an **Atlantic** cold current off south-west Africa. It is **not** a Pacific current.
+
+25. Among classic options, the current linked to the **Indian Ocean** is the **Agulhas**. **Kuroshio** is warm (Japan); **Oyashio** is cold (Kurile).
+
+26. Canary and California are **cold** eastern-boundary currents; Gulf Stream and Kuroshio are **warm** western-boundary currents.
+
+27. Warm currents raise coastal temperature and humidity; cold currents cool and dry coasts and help west-coast deserts. Fog is common where warm and cold currents meet.
+
+28. Ocean currents shape climate (mild or foggy coasts, west-coast deserts), concentrate fish where warm and cold meet or upwelling occurs, and affect navigation routes.
+
+29. **Upwelling** is strongest on **west coasts**: Peru, California, Canary, Benguela, and Somalia.
+
+30. Somali upwelling is a seasonal Indian Ocean west-coast upwelling fact tied to monsoon winds.
+
+31. Classic fishery centres: **Grand Banks** (Labrador meets Gulf Stream), **Dogger Bank**, Peru upwelling, and the **Kuroshio–Oyashio** mix.
+
+### Part C: Marine Temperature, Salinity Distribution, Coral Reefs & Atolls
+
+32. **Sargasso** = North Atlantic, **no coast**. **Red Sea** = axial trough. **Diamantina Deep** = deepest trench point in the south-eastern Indian Ocean (~7,046 m).
+
+33. **El Niño** sends warm water off Peru, weakens upwelling, and cuts plankton and fish catch. **La Niña** is the cold opposite phase.
+
+### Part D: Marine Geopolitics, UNCLOS Maritime Regimes & Strategic Passages
+
+34. UNCLOS belts: **territorial sea 12 nm**, **contiguous zone 24 nm**, **EEZ 200 nm**. The continental shelf starts at **200 nm** and may extend to **350 nm**.
+
+35. The International Seabed Authority manages the seabed **Area** beyond national zones (HQ Jamaica).
+
+36. **BBNJ 2023** is the high-seas biodiversity treaty path; UNCLOS **12 / 24 / 200 nm** belts remain the distance spine.
+
+37. Key straits: **Hormuz** (Persian Gulf ↔ Gulf of Oman; **Iran north / Oman south**; ~**25%** seaborne oil), **Malacca**, **Gibraltar**, **Bering**, **Bab-el-Mandeb**, **Palk**, and the **10° Channel**.
+
+38. Hormuz oil/LNG chokepoint: roughly **20 mb/d** oil products (~**25%** seaborne oil) and ~**20%** world LNG in recent baseline years; most flows go to **Asia**.
+
+39. Only **Saudi Arabia** and the **UAE** have meaningful pipeline routes that can skip Hormuz; Iraq, Kuwait, Qatar, Bahrain and Iran lean almost entirely on the strait.
+
+40. Persian Gulf coasts = Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE — **not Oman**. Oman sits on the Gulf of Oman / Musandam side of Hormuz.
+
+41. The **Suez Canal** (Egypt, **1869**) joins the **Mediterranean** and the **Red Sea**. It is a **sea-level** cut — ships do **not** climb stepped chambers. Ends: **Port Said** (N) and **Suez** (S).
+
+42. Suez lakes north→south: **Manzala → Timsah → Great Bitter → Little Bitter**. India–Europe sea route is shorter by about **7000 km**. Suez does **not** itself touch the Atlantic or the open Indian Ocean.
+
+43. The **Panama Canal** (**1914**) joins the **Atlantic/Caribbean** and the **Pacific**. Ships **climb stepped chambers** and use **Gatun Lake**. The **Kiel Canal** joins the **North Sea** and the **Baltic**.
+
+44. **Drake Passage** is not the Strait of Magellan. Panama opened in **1914** with stepped chambers; Suez opened in **1869** as a sea-level cut.
+
+45. Southern Ocean oceanographic research: India's polar and oceanographic expeditions are conducted under the **National Centre for Polar and Ocean Research (NCPOR, Goa)**, deploying research vessels like *ORV Sagar Nidhi* to monitor Southern Ocean deep-sea currents, thermohaline circulation, and Antarctic marine ecosystems.
+
+46. The **Antarctic Treaty** dates to **1959/61**. India joined in **1983**. India is an **observer** in the Arctic Council (Arctic Policy **2022**).
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -419,7 +470,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Greatest tidal range teaching tag.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The Bay of Fundy (Nova Scotia, Canada) experiences the highest tidal range in the world (up to 16.3 m).
 
 **Logic:** Hooghly/Amazon are tidal-bore pairs; Fundy is range.</div>
   </div>
@@ -470,7 +521,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> About **2°C** warming is the teaching bleach pair.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Sustained sea surface temperatures of 1°C to 2°C above summer maximums cause mass coral bleaching.
 
 **Logic:** India’s reef belts remain Andaman–Nicobar, Lakshadweep, Mannar, Kachchh.</div>
   </div>
@@ -481,7 +532,7 @@ hide:
     <span class="pyq-num">Q18</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Which country list for Persian Gulf coasts is correct in the usual set?</div>
+  <div class="pyq-stem">Which of the following groups of countries border the Persian Gulf?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Includes Oman as a main Gulf littoral like UAE</div><div class="pyq-opt"><span class="opt-letter">B</span> Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE — not Oman</div><div class="pyq-opt"><span class="opt-letter">C</span> Only Iran and Saudi Arabia</div><div class="pyq-opt"><span class="opt-letter">D</span> Includes Jordan</div>
   </div>

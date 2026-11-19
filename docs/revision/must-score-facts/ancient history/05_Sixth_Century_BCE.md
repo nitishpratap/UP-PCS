@@ -94,7 +94,7 @@ hide:
     - **Anguttara Nikaya**: Numerical grouped discourses (grouped by units of 1 to 11; contains list of 16 Mahajanapadas).
     - **Khuddaka Nikaya**: 15 miscellaneous short texts (includes *Dhammapada*, *Udana*, *Itivuttaka*, *Sutta Nipata*, *Theragatha*, *Therigatha*, and 547 *Jataka* birth stories).
 48. **Northern Black Polished Ware (NBPW)**: The diagnostic ceramic hallmark of the Second Urbanization; glossy, mirror-like black surface; manufactured from fine alluvial clay fired at high temperature under reducing conditions; marks the transition from regional chiefdoms to pan-Indian empires.
-49. **Bimbisara vs Bindusara Trap**: **Bimbisara** is the founder of the **Haryanka dynasty** in 6th c. BCE (contemporary of Buddha); **Bindusara** is the son of Chandragupta Maurya and father of Emperor Ashoka in 3rd c. BCE.
+49. **Bimbisara vs Bindusara Distinction:**: **Bimbisara** is the founder of the **Haryanka dynasty** in 6th c. BCE (contemporary of Buddha); **Bindusara** is the son of Chandragupta Maurya and father of Emperor Ashoka in 3rd c. BCE.
 50. **Ajatashatru’s Alliances and Wars**: Fought his maternal uncle Prasenjit of Kosala over Kasi revenue; peace was established when Prasenjit married his daughter **Vajira** to Ajatashatru, formalizing Magadha's permanent possession of Kasi.
 
 ## ⏱️ Timeline / Chronology

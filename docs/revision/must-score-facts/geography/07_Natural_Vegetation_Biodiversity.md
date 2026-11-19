@@ -21,59 +21,116 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Forest Classification Systems (Champion & Seth) & Major Vegetation Belts
+
 1. “Vegetation is the true index of climate” is **Thornthwaite’s** line, not Köppen’s letter codes. Controls are climate, soil, relief, biotic factors, and time.
-2. India is a **mega-biodiversity** country. The four hotspots touching India are **Himalaya**, **Western Ghats–Sri Lanka**, **Indo-Burma**, and **Sundaland** (**Nicobar**, not Andaman). Do not split Himalaya into east and west as if those were the four.
+
+2. The **Champion–Seth Forest Classification (1968)** classifies India's forests into five major groups and **16** type groups: moist tropical, dry tropical, montane subtropical, montane temperate, and alpine.
+
 3. Rain ladder: tropical evergreen **>200 cm**; moist deciduous **100–200 cm** (largest area, about **37%**); dry deciduous **70–100 cm** (about **28%**); thorn below about **70–75 cm**. Semi-evergreen is the mix zone. Some notes put wet evergreen above **250 cm**.
-4. Champion–Seth teaching heads group into five major classes and about **16** sub-types (moist tropical, dry tropical, subtropical montane, temperate montane, alpine).
-5. **Dry evergreen** of the Tamil Nadu Coromandel grows on about **100 cm** of **north-east monsoon** with jamun–neem–tamarind. It is not Western Ghat wet rainforest.
-6. **Chir pine** belts the western Himalaya at about **1000–2000 m**. Alpine moist belts carry rhododendron–birch; dry alpine juniper sits above about **3500 m**. **Shola** forests are South Indian hill patches.
-7. Species diversity **decreases from equator to poles**. Richness is not the same as evenness. Alpha is within one ecosystem, beta between ecosystems, gamma across a region.
-8. India has two realms (Palearctic Himalaya + Indomalayan rest), five biomes, **ten** biogeographic zones, and about **25** provinces.
-9. Evergreen forests of the Western Ghats, north-east, and Andamans are multilayered with rosewood, mahogany, and ebony and do **not** shed all leaves in one dry season. Moist deciduous forests (teak, sal, shisham, sandalwood) shed in the dry season and cover the **largest** area.
-10. Thorn / scrub of Rajasthan, Gujarat, and rain-shadow tracts holds acacia, babool, ber, and khair (xerophytes). Littoral / mangrove forests of deltas hold **sundari** and **pneumatophores** and buffer storms.
-11. World vegetation match: **Maquis** = Mediterranean; **Fynbos** = South Africa; **Chaparral** = California; **Matorral** = Chile. Epiphytes peak in equatorial forest; acacia in Sahara; baobab in savanna; cedars in Mediterranean.
-12. Latest Forest Cover (ISFR 2023 teaching benchmark) stands at about **21.76%** of India’s TGA (Forest + Tree Cover ≈ **25.17%**). Top state by forest **area** is **Madhya Pradesh**. **Forest cover ≠ Recorded Forest Area**. National Forest Policy 1988 aims at about **33%**.
-13. Uttar Pradesh forest cover is about **6.24%** of geographical area (Forest + Tree Cover ≈ **9.96%**). Districts above 20% include **Chandauli** and **Shravasti**, not Bahraich. Ballia has near-nil forest yet holds **Surha Tal** Ramsar. Uttarakhand forest cover is about **45.44%** (legal RFA ~**71%**).
-14. National Parks are stricter than Wildlife Sanctuaries. Biosphere Reserves have **core + buffer + transition**. India has **18** biosphere reserves; **Nilgiri (1986)** was the first.
-15. **In-situ** conservation = National Park, Sanctuary, Biosphere Reserve, sacred grove. **Ex-situ** = zoo, botanical garden, seed bank. A botanical garden is **not** in-situ.
-16. Chronology: Wildlife Protection Act **1972** → Project Tiger **1 April 1973** → Project Elephant **1992** → Biological Diversity Act **2002**.
-17. Park–state pairs: **Simlipal = Odisha** (not Madhya Pradesh); **Nokrek = Meghalaya** (not Manipur); **Nanda Devi = Uttarakhand** (not Uttar Pradesh); **Agasthyamalai = Kerala and Tamil Nadu**; Manas = Assam; Keoladeo = Rajasthan; Kanha = Madhya Pradesh.
-18. **Dachigam** protects the **Hangul** (Kashmir stag). **Keibul Lamjao** sits on **Loktak** (Manipur) for the Sangai.
-19. Uttar Pradesh’s **only National Park** is **Dudhwa** (Lakhimpur Kheri). Tiger Reserves are Dudhwa, Pilibhit, Amangarh, and Ranipur — do not invent extra National Parks.
-20. Dudhwa Tiger Reserve = Dudhwa National Park + Kishanpur + **Katarniaghat** (1975). **Chandraprabha** Wildlife Sanctuary is in **Chandauli**.
-21. Ramsar traps **not** in Uttar Pradesh: Rudrasagar (Tripura), Sultanpur (Haryana), Surinsar–Mansar (J&K). **Surha Tal / JP Narayan BS, Ballia** is India’s **100th Ramsar** (5 Jun 2026) and UP’s 13th.
-22. **MISHTI** restores mangroves and belongs to Budget **2023–24**, not 2019. Mangrove breathing roots are **pneumatophores**. Sundarbans are the sundari mangrove fact.
-23. Coral reefs fact to Andaman & Nicobar, Lakshadweep, Gulf of Mannar, and Gulf of Kachchh. Coral bleaching links to about **2°C** warming of sea water.
-24. **Operation Olivia** is the Coast Guard Olive Ridley programme in Odisha. Nesting season is about **November–May**, not August.
-25. Montane vegetation is an altitude elevator: tropical foothills → oak / deodar / chir → alpine → bugyal → snow. Plains rainfall ladders do not replace this altitude logic.
-26. Keystone species collapse an ecosystem if lost; flagship species are public mascots — do not treat them as the same idea.
-27. India has about **50,000** rice strains and about **1,000** mango varieties in the usual diversity teaching line.
-28. Tea and rubber estates are **plantations**, not climax evergreen forest. Moist and dry deciduous belong to one monsoon-forest family split by rainfall.
-29. Tropical evergreen is also called **Selvas**. Typical figures: rain **>200 cm**, mean annual temperature above about **22°C**.
-30. **Butea monosperma** is the **flame of the forest** (**Dhak / Palash**) and the **state flower of Uttar Pradesh**.
-31. **Katha** is obtained from **khair** wood. **Khejri** is the multipurpose “king of the desert” tree used in social forestry.
-32. Tree-line is **lower** in the **Western** Himalaya (about **3300–3600 m**) than in the Eastern / Central Himalaya (about **3600–3800 m**).
-33. **Southern** Himalayan slopes hold **denser** vegetation than northern slopes because they get **more rainfall and sunlight**.
-34. **Deodar** is abundant in the **western** Himalayan temperate belt at about **1500–2500 m**. Among deodar, chir, sal, and teak, deodar grows at the **highest** elevation.
-35. Classic mangrove match: **Achra–Ratnagiri = Maharashtra**; **Coondapur = Karnataka**; **Pichavaram = Tamil Nadu**; **Vembanad = Kerala**. **Silent Valley (Kerala)** = tropical evergreen.
-36. **Mahogany** is **not** a Himalayan species. Himalayan set = juniper, silver fir, spruce, deodar, birch.
-37. **Jim Corbett** (Uttarakhand) is India’s **first** National Park (1936 as Hailey NP). **Kaziranga** (Assam) is the one-horned rhinoceros flagship. **Gir** (Gujarat) is the Asiatic lion home.
-38. **Bhitarkanika (Odisha)** is the usual second Indian mangrove block after Sundarbans. West-coast mangroves (MH–Goa–KA) are often scrubby and degraded compared with east-coast deltas.
-39. Several Indian biospheres (Nilgiri, Nanda Devi, Sundarbans, Gulf of Mannar, and others) also sit on UNESCO’s **World Network of Biosphere Reserves**.
-40. Halophytes tolerate salt; mangroves are the main Indian halophyte trees and often grow **pneumatophores** for oxygen in waterlogged mud.
-41. Acclimatization is a short physiological adjustment; adaptation is a longer evolutionary trait — do not swap the two words in stems.
-42. ISFR 2017 frozen PYQ figure for forest cover is **21.54%** — always read the **report year** in the stem before using a later percentage.
-43. FSI (Dehradun) under MoEFCC publishes the biennial **India State of Forest Report**. Very dense / moderately dense / open forest classes are cover categories, not legal RFA classes.
-44. Sacred groves are **in-situ** community conservation patches — group them with NP / WLS / BR, not with zoos.
-45. Project Tiger followed WLPA 1972; open-ended recall of the launch year is **1973** even when some MCQ options omit it.
-46. Sundarbans hold Royal Bengal Tiger and crocodile habitat inside **littoral / tidal** forest — not dry deciduous or alpine.
-47. Coral needs clear, warm, shallow tropical seas and symbiotic **zooxanthellae**; bleaching is heat stress expulsion of those algae, not cooling.
-48. Conservation International hotspot logic is high **endemism** plus heavy **habitat loss** — do not equate the four Indian hotspots with the **18** biosphere reserves.
 
+4. **Tropical Moist Deciduous Dominance**: Tropical Moist Deciduous forests constitute the **most widespread forest type in India (~37% of forest cover)**, followed by Tropical Dry Deciduous (~28%); their primary commercial timber species are **Teak (*Tectona grandis*)** and **Sal (*Shorea robusta*)**.
 
----
-49. **Tropical Moist Deciduous Dominance**: Tropical Moist Deciduous forests constitute the **most widespread forest type in India (~37% of forest cover)**, followed by Tropical Dry Deciduous (~28%); their primary commercial timber species are **Teak (*Tectona grandis*)** and **Sal (*Shorea robusta*)**.
-50. **Mangrove Cover Ranking**: **West Bengal (Sundarbans)** holds ~42.3% of India's total mangrove cover, followed by **Gujarat (Gulf of Kutch, ~23.7%)** and the **Andaman & Nicobar Islands (~12.4%)**; *Rhizophora* and *Avicennia* feature specialized aerial breathing roots called **pneumatophores**.
+5. Evergreen forests of the Western Ghats, north-east, and Andamans are multilayered with rosewood, mahogany, and ebony and do **not** shed all leaves in one dry season. Moist deciduous forests (teak, sal, shisham, sandalwood) shed in the dry season and cover the **largest** area.
+
+6. Tropical evergreen is also called **Selvas**. Typical figures: rain **>200 cm**, mean annual temperature above about **22°C**.
+
+7. **Dry evergreen** of the Tamil Nadu Coromandel grows on about **100 cm** of **north-east monsoon** with jamun–neem–tamarind. It is not Western Ghat wet rainforest.
+
+8. Thorn / scrub of Rajasthan, Gujarat, and rain-shadow tracts holds acacia, babool, ber, and khair (xerophytes). Littoral / mangrove forests of deltas hold **sundari** and **pneumatophores** and buffer storms.
+
+9. Tree-line is **lower** in the **Western** Himalaya (about **3300–3600 m**) than in the Eastern / Central Himalaya (about **3600–3800 m**).
+
+10. **Southern** Himalayan slopes hold **denser** vegetation than northern slopes because they get **more rainfall and sunlight**.
+
+11. Montane vegetation is an altitude elevator: tropical foothills → oak / deodar / chir → alpine → bugyal → snow. Plains rainfall ladders do not replace this altitude logic.
+
+12. **Deodar** is abundant in the **western** Himalayan temperate belt at about **1500–2500 m**. Among deodar, chir, sal, and teak, deodar grows at the **highest** elevation.
+
+13. **Mahogany** is **not** a Himalayan species. Himalayan set = juniper, silver fir, spruce, deodar, birch.
+
+14. **Chir pine** belts the western Himalaya at about **1000–2000 m**. Alpine moist belts carry rhododendron–birch; dry alpine juniper sits above about **3500 m**. **Shola** forests are South Indian hill patches.
+
+15. **Butea monosperma** is the **flame of the forest** (**Dhak / Palash**) and the **state flower of Uttar Pradesh**.
+
+16. **Katha** is obtained from **khair** wood. **Khejri** is the multipurpose “king of the desert” tree used in social forestry.
+
+17. World vegetation match: **Maquis** = Mediterranean; **Fynbos** = South Africa; **Chaparral** = California; **Matorral** = Chile. Epiphytes peak in equatorial forest; acacia in Sahara; baobab in savanna; cedars in Mediterranean.
+
+### Part B: Mangroves, Littoral Forests & Marine Coastal Ecology
+
+18. **Mangrove Cover Ranking**: **West Bengal (Sundarbans)** holds ~42.3% of India's total mangrove cover, followed by **Gujarat (Gulf of Kutch, ~23.7%)** and the **Andaman & Nicobar Islands (~12.4%)**; *Rhizophora* and *Avicennia* feature specialized aerial breathing roots called **pneumatophores**.
+
+19. Halophytes tolerate salt; mangroves are the main Indian halophyte trees and often grow **pneumatophores** for oxygen in waterlogged mud.
+
+20. **Bhitarkanika (Odisha)** is the usual second Indian mangrove block after Sundarbans. West-coast mangroves (MH–Goa–KA) are often scrubby and degraded compared with east-coast deltas.
+
+21. Classic mangrove match: **Achra–Ratnagiri = Maharashtra**; **Coondapur = Karnataka**; **Pichavaram = Tamil Nadu**; **Vembanad = Kerala**. **Silent Valley (Kerala)** = tropical evergreen.
+
+22. Sundarbans hold Royal Bengal Tiger and crocodile habitat inside **littoral / tidal** forest — not dry deciduous or alpine.
+
+23. **MISHTI** restores mangroves and belongs to Budget **2023–24**, not 2019. Mangrove breathing roots are **pneumatophores**. Sundarbans are the sundari mangrove fact.
+
+24. Coral reefs fact to Andaman & Nicobar, Lakshadweep, Gulf of Mannar, and Gulf of Kachchh. Coral bleaching links to about **2°C** warming of sea water.
+
+25. Coral needs clear, warm, shallow tropical seas and symbiotic **zooxanthellae**; bleaching is heat stress expulsion of those algae, not cooling.
+
+26. **Operation Olivia** is the Coast Guard Olive Ridley programme in Odisha. Nesting season is about **November–May**, not August.
+
+### Part C: India State of Forest Report (ISFR) Metrics & Forest Geography
+
+27. Total forest cover stands at approximately **21.76%** of India's total geographical area (combined Forest and Tree Cover is **25.17%**). Top state by forest **area** is **Madhya Pradesh**. **Forest cover ≠ Recorded Forest Area**. National Forest Policy 1988 aims at about **33%**.
+
+28. **India State of Forest Report (ISFR) Historical Baselines**: As per ISFR 2021, total forest cover stands at **21.71% (7,13,789 sq km)**, total tree cover is **2.91% (95,748 sq km)**, and combined forest and tree cover is **24.62% (8,09,537 sq km)** (compared to 21.54% forest cover reported in ISFR 2017).
+
+29. FSI (Dehradun) under MoEFCC publishes the biennial **India State of Forest Report**. Very dense / moderately dense / open forest classes are cover categories, not legal RFA classes.
+
+30. Uttar Pradesh forest cover is about **6.24%** of geographical area (Forest + Tree Cover ≈ **9.96%**). Districts above 20% include **Chandauli** and **Shravasti**, not Bahraich. Ballia has near-nil forest yet holds **Surha Tal** Ramsar. Uttarakhand forest cover is about **45.44%** (legal RFA ~**71%**).
+
+### Part B: Major Natural Vegetation Belts (Tropical Evergreen, Deciduous, Thorn, Montane, Mangroves)
+
+31. Tea and rubber estates are **plantations**, not climax evergreen forest. Moist and dry deciduous belong to one monsoon-forest family split by rainfall.
+
+32. **Acclimatization vs Adaptation**: **Acclimatization** refers to short-term, reversible physiological adjustments made by an individual organism to environmental changes; **Adaptation** represents permanent, heritable evolutionary changes across generations.
+
+### Part D: Protected Area Network: National Parks, Wildlife Sanctuaries & Biosphere Reserves
+
+33. India is a **mega-biodiversity** country. The four hotspots touching India are **Himalaya**, **Western Ghats–Sri Lanka**, **Indo-Burma**, and **Sundaland** (**Nicobar**, not Andaman). Do not split Himalaya into east and west as if those were the four.
+
+34. Conservation International hotspot logic is high **endemism** plus heavy **habitat loss** — do not equate the four Indian hotspots with the **18** biosphere reserves.
+
+35. Species diversity **decreases from equator to poles**. Richness is not the same as evenness. Alpha is within one ecosystem, beta between ecosystems, gamma across a region.
+
+36. Keystone species collapse an ecosystem if lost; flagship species are public mascots — do not treat them as the same idea.
+
+37. India possesses immense crop genetic diversity, harboring over **50,000** distinct varieties of rice and more than **1,000** varieties of mango.
+
+38. National Parks are stricter than Wildlife Sanctuaries. Biosphere Reserves have **core + buffer + transition**. India has **18** biosphere reserves; **Nilgiri (1986)** was the first.
+
+39. **In-situ** conservation = National Park, Sanctuary, Biosphere Reserve, sacred grove. **Ex-situ** = zoo, botanical garden, seed bank. A botanical garden is **not** in-situ.
+
+40. Chronology: Wildlife Protection Act **1972** → Project Tiger **1 April 1973** → Project Elephant **1992** → Biological Diversity Act **2002**.
+
+41. Project Tiger followed WLPA 1972; open-ended recall of the launch year is **1973** even when some MCQ options omit it.
+
+42. **Jim Corbett** (Uttarakhand) is India’s **first** National Park (1936 as Hailey NP). **Kaziranga** (Assam) is the one-horned rhinoceros flagship. **Gir** (Gujarat) is the Asiatic lion home.
+
+43. Several Indian biospheres (Nilgiri, Nanda Devi, Sundarbans, Gulf of Mannar, and others) also sit on UNESCO’s **World Network of Biosphere Reserves**.
+
+### Part C: India State of Forest Report (ISFR) Metrics & Forest Conservation
+
+44. Park–state pairs: **Simlipal = Odisha** (not Madhya Pradesh); **Nokrek = Meghalaya** (not Manipur); **Nanda Devi = Uttarakhand** (not Uttar Pradesh); **Agasthyamalai = Kerala and Tamil Nadu**; Manas = Assam; Keoladeo = Rajasthan; Kanha = Madhya Pradesh.
+
+45. **Dachigam** protects the **Hangul** (Kashmir stag). **Keibul Lamjao** sits on **Loktak** (Manipur) for the Sangai.
+
+46. Uttar Pradesh has only **one National Park**: **Dudhwa National Park** (Lakhimpur Kheri). Its Tiger Reserves are Dudhwa, Pilibhit, Amangarh (buffer zone of Corbett), and Ranipur (Chitrakoot).
+
+### Part D: Protected Area Network: National Parks, Wildlife Sanctuaries & Biosphere Reserves
+
+47. Dudhwa Tiger Reserve = Dudhwa National Park + Kishanpur + **Katarniaghat** (1975). **Chandraprabha** Wildlife Sanctuary is in **Chandauli**.
+
+48. Ramsar traps **not** in Uttar Pradesh: Rudrasagar (Tripura), Sultanpur (Haryana), Surinsar–Mansar (J&K). **Surha Tal / JP Narayan BS, Ballia** is India’s **100th Ramsar** (5 Jun 2026) and UP’s 13th.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -200,7 +257,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> The line is linked to **Thornthwaite**.
 
-**Logic:** Köppen is the letter-code climate system — the classic distractor.</div>
+**Logic:** Köppen's classification is an empirical climate classification system based on annual and monthly means of temperature and precipitation, not forest vegetation types.</div>
   </div>
 </div>
 
@@ -321,7 +378,7 @@ hide:
     <span class="pyq-num">Q8</span>
     <span class="pyq-badge">UPPCS Prelims 2020</span>
   </div>
-  <div class="pyq-stem">With reference to mangroves, which of the following statements is/are correct?<br><br>1. Pneumatophores are breathing roots of many mangroves.<br>2. MISHTI is a Budget 2023–24 mangrove programme.<br>3. Vembanad mangrove teaching pair is Karnataka.</div>
+  <div class="pyq-stem">With reference to mangroves, which of the following statements is/are correct?<br><br>1. Pneumatophores are breathing roots of many mangroves.<br>2. MISHTI is a Budget 2023–24 mangrove programme.<br>3. Vembanad mangrove key concept is Karnataka.</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Only 3</div><div class="pyq-opt"><span class="opt-letter">C</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">D</span> 1, 2 and 3</div>
   </div>
@@ -450,7 +507,7 @@ hide:
     <span class="pyq-num">Q15</span>
     <span class="pyq-badge">UP RO/ARO 2014</span>
   </div>
-  <div class="pyq-stem">Coral bleaching in Indian Ocean teaching notes is linked mainly to:</div>
+  <div class="pyq-stem">Coral bleaching in Indian Ocean standard references is linked mainly to:</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> A fall of about 2°C in sea-surface temperature</div><div class="pyq-opt"><span class="opt-letter">B</span> A rise of about 2°C in sea-surface temperature</div><div class="pyq-opt"><span class="opt-letter">C</span> Freshwater flood alone without heat stress</div><div class="pyq-opt"><span class="opt-letter">D</span> Permanent extinction of all zooxanthellae on day one</div>
   </div>

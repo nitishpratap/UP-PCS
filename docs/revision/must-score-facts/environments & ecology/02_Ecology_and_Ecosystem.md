@@ -14,62 +14,109 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Ecology** is the **study** of organism–environment (पर्यावरण) interactions. **Haeckel (1866)** coined the term. **Ramdeo Misra** is called the father of Indian ecology. **Bionomics** (बायोनॉमिक्स) is synonymous with ecology; it does **not** mean “management of life.”
+
 2. An **ecosystem** (पारिस्थितिकी तंत्र) is a **functional unit** of biotic and abiotic interaction with energy flow and nutrient cycling. **Tansley (1935)** coined the word.
+
 3. Ecosystems are normally **open systems**. Calling an ecosystem a closed system is wrong.
+
 4. Four (चातुर्याम) basic components often listed together are **abiotic materials, producers, consumers, and decomposers**.
+
 5. The seven ecological levels run **organism → population (जनसंख्या) → community → ecosystem → landscape → biome (जीवोम) → biosphere**. A frequent shorter order asked is **Population → Community → Ecosystem → Landscape**.
+
 6. The **biosphere** is the largest ecosystem of Earth. Among ecosystem *types*, the **marine/ocean** ecosystem covers the largest area and is cited as the **most stable**.
+
 7. Ecosystems may be natural or anthropogenic, terrestrial or aquatic, and **lentic** (standing) or **lotic** (flowing).
+
 8. Artificial / anthropogenic examples include **farmland / rice field**, orchard, garden, aquarium, and human-made reservoir.
+
 9. A pond’s vertical/horizontal zones include **littoral → limnetic → profundal**. Marine zones include littoral, neritic, pelagic, benthic, and abyssal.
+
 10. Structure runs **producers → primary/secondary/tertiary consumers → decomposers and detritivores**. Producers generally outnumber primary consumers.
+
 11. Core ecosystem functions are **productivity, decomposition, nutrient cycling, and unidirectional energy flow**.
+
 12. A **niche** is a species’ **role**, not its place. A **habitat** (वास स्थान) is the place. **Joseph Grinnell (1917)** coined the ecological-niche concept.
+
 13. A **fundamental niche** (मूल (मौलिक) निकेत) is the full potential role without competitors. A **realized niche** (वास्तविक निकेत) is the narrower role after competition.
+
 14. **Gause’s competitive exclusion** says two species with identical niches cannot stably coexist when resources are limited.
+
 15. **Liebig** = limiting factor; **Shelford** = tolerance range; **Lindeman (1942)** ≈ **10%** energy transfer between trophic levels.
+
 16. **NPP = GPP − plant respiration**. Plants capture only about **1%** of incident sunlight on leaves.
+
 17. Decreasing productivity order often tested: **Mangroves > grasslands > lakes > oceans**.
+
 18. **Primary succession** (प्राथमिक अनुक्रमण) starts on a lifeless substrate. **Secondary succession** (द्वितीयक अनुक्रमण) starts where **soil already exists** after disturbance.
+
 19. Full succession phases: **Nudation → Migration → Ecesis → Reaction → Stabilisation**. The full community sequence is a **sere** (क्रमक). UPPCS 2024 often starts from Migration when Nudation is omitted.
+
 20. Pioneers such as lichen and moss lead through seral stages to a **climax community** (चरम समुदाय). **Monoclimax** theory is linked to **F.E. Clements**. **Hydrosere** is wet; **xerosere** is dry.
+
 21. In grasslands, trees often fail to replace grasses because of **water limits and fire**.
+
 22. An **r-strategist** produces many offspring with fast growth and short life. A **K-strategist** produces few offspring with slow growth and long life.
+
 23. Population growth models contrast the **J-curve** (exponential) with the **S-curve** (logistic) that levels near **carrying capacity**.
+
 24. MEA (**2005**) ecosystem services are usually **provisioning, regulating, supporting, and cultural**. Some WDR/UPSC (संघ लोक सेवा आयोग) framings add **preserving**. Supporting examples include nutrient cycling and (in that framing) crop pollination.
+
 25. Ecosystem balance is a **dynamic equilibrium**. **Resilience** is the capacity to recover after disturbance. **Deforestation** is a main cause of ecological imbalance in India.
+
 26. **Eutrophication** (सुपोषण) is nutrient overload that drives algal bloom and a dissolved-oxygen crash.
+
 27. Energy flow is **one-way**. Nutrients **cycle**. Saying energy cycles is a classic wrong option.
+
 28. A **community** is all populations of different species in an area. A **population** is one interbreeding species in one area.
+
 29. An **ecotone** (इकोटोन) is the transition zone between two communities or ecosystems.
+
 30. Aquatic clines: **pycnocline** = density gradient; **halocline** = salinity gradient; **thermocline** = temperature-with-depth gradient.
+
 31. In the **phosphorus cycle**, weathering of rocks is the main source releasing the nutrient into the cycle.
+
 32. **Upwelling** brings cold, nutrient-rich water to the surface and raises marine productivity.
+
 33. **Eucalyptus** is often treated as an environmental hazard because it draws heavy groundwater and can lower the water table.
+
 34. UP lotic examples include the **Ganga (गंगा), Yamuna (यमुना), and Gomti**. Terai (तराई) forest and Vindhyan scrub are terrestrial examples.
+
 35. UP wetland examples include **Sur Sarovar (Agra)** and **Nawabganj (Unnao)**. Western UP sugarcane belts are classic agro-ecosystems.
+
 36. Odum is linked to modern ecosystem ecology; keep him separate from Haeckel (term ecology) and Tansley (term ecosystem). **Deep ecology** was coined by **Arne Næss (1973)**. **Ecological Transition** was used by **John W. Bennett**.
-37. **Allen’s Rule:** colder climates → smaller appendages (less heat loss). **Bergmann’s Rule:** colder climates → larger body size (heat conservation). Do not swap the pair.
+
+37. **Ecological Temperature Adaptations (Allen's vs Bergmann's Rules)**:
+    - **Allen's Rule:** Endothermic animals in colder climates have shorter extremities (ears, limbs, tails) to minimize surface area and heat dissipation.
+    - **Bergmann's Rule:** Within a broadly distributed taxonomic clade, populations of larger body size occur in colder high-latitude climates (lower surface-area-to-volume ratio minimizes heat loss), while smaller bodies occur in warmer regions.
+
 38. **Gloger’s Rule:** darker pigmentation is more common in warm, humid regions.
+
 39. **Limiting similarity** means coexisting species differ enough in niche use that they do not compete for exactly the same resource at the same time.
-40. **Ecology** (from Greek *Oikos* = house + *Logos* = study) is the study of relationships between living organisms and their environment.
-41. **Ernst Haeckel** coined the term **Ecology** in **1866**.
-42. **Bionomics** (Greek *bio* = life; *nomos* = law) is a comprehensive study of an organism in relation to its environment. It is **synonymous with ecology**.
-43. **Ramdeo Misra** is regarded as the father of **ecology in India** (ecology teaching at BHU).
-44. **Eugene P. Odum** is called the father of modern **ecosystem ecology** (*Fundamentals of Ecology*, 1953).
-45. **Arne Næss** coined **deep ecology** in **1973**.
-46. **John W. Bennett** used the concept of **Ecological Transition** in *The Ecological Transition: Cultural Anthropology and Human Adaptation*.
-47. **Organ** is anatomy, **not** an ecological organisation level.
-48. **Autoecology** studies one species in its environment.
-49. **Synecology** studies communities and ecosystems together.
-50. **A.G. Tansley** introduced the term **ecosystem** in **1935**.
-51. **Ecology Terminological Origins:** Term 'Ecology' (*Oekologie*) coined in 1866 by German biologist **Ernst Haeckel** (from Greek *oikos* meaning home/household and *logos* meaning study); term 'Ecosystem' coined in 1935 by British ecologist **A.G. Tansley**; term 'Biosphere' introduced by geologist **Eduard Suess (1875)**; **Eugene Odum** is regarded as the 'Father of Modern Ecology'.
-52. **Ecological Niche Concept:** First formulated by **Joseph Grinnell (1917)** and refined by **G. Evelyn Hutchinson (1957)**; represents the specific functional role and physical position of an organism within its ecosystem ('Address is habitat, profession is niche'); two species cannot coexist indefinitely in the same niche if they compete for identical resources (**Gause's Principle of Competitive Exclusion**).
-53. **Ecotone & Edge Effect:** **Ecotone** is a transitional zone of junction between two diverse ecological communities/biomes (e.g. mangrove between terrestrial and marine; marshland between aquatic and dry land); exhibits high species richness and population density known as the **Edge Effect**; organisms occurring primarily or most abundantly in this transition zone are called **Edge Species** (e.g. birds in forest borders).
-54. **Ecological Succession Stages:** Directional and predictable process of community change over time; (1) **Primary Succession:** Initiated on previously uncolonized, barren, soil-less surfaces (bare rock, cooled lava, sand dune); pioneer species on bare rock are **Lichens and Mosses** (secrete acids to weather rock into soil); (2) **Secondary Succession:** Occurs in areas where an existing community has been destroyed (forest fire, abandoned farmland, flood) but where soil and seeds already exist (much faster); final stable, self-perpetuating terminal community is the **Climax Community**.
-55. **Ecological Pyramids (Charles Elton, 1927):** (1) **Pyramid of Numbers:** Upright in grassland and pond ecosystems; **Inverted in parasitic food chains and single tree ecosystem** (one large tree supports hundreds of herbivorous birds, which host thousands of lice/parasites); (2) **Pyramid of Biomass:** Upright in terrestrial ecosystems; **Inverted in aquatic / ocean ecosystems** (biomass of primary producers [phytoplankton] at any given time is much smaller than the biomass of consumers [zooplankton, fish] due to rapid turnover rate of microscopic algae); (3) **Pyramid of Energy:** **ALWAYS UPRIGHT** without any exception in all ecosystems, governed by the Second Law of Thermodynamics.
-56. **Lindeman's 10% Energy Transfer Law (1942):** Formulated by Raymond Lindeman; states that during the transfer of organic energy from one trophic level to the next higher level, only about **10% of the energy is conserved and stored as biomass**, while the remaining **90% is dissipated as heat** during metabolic respiration and waste.
-57. **Bioaccumulation vs Biomagnification:** (1) **Bioaccumulation:** Gradual buildup of a persistent, fat-soluble, non-biodegradable chemical substance (like DDT, heavy metals) within the tissues of a single individual organism over its lifetime directly from its environment; (2) **Biomagnification / Bioamplification:** Progressive increase in concentration of the toxic substance at **successively higher trophic levels** across a food chain (e.g. DDT concentration increases from water [0.000003 ppm] -> zooplankton [0.04 ppm] -> small fish [0.5 ppm] -> large fish [2 ppm] -> fish-eating birds [25 ppm], causing eggshell thinning and population collapse of eagles/pelicans).
+
+40. **Bionomics** (Greek *bio* = life; *nomos* = law) is a comprehensive study of an organism in relation to its environment. It is **synonymous with ecology**.
+
+41. **Ramdeo Misra** is regarded as the father of **ecology in India** (ecology teaching at BHU).
+
+42. **Eugene P. Odum** is called the father of modern **ecosystem ecology** (*Fundamentals of Ecology*, 1953).
+
+43. **John W. Bennett** used the concept of **Ecological Transition** in *The Ecological Transition: Cultural Anthropology and Human Adaptation*.
+
+44. **Organ** is anatomy, **not** an ecological organisation level.
+
+45. **Autoecology** studies one species in its environment.
+
+46. **Synecology** studies communities and ecosystems together.
+
+47. **A.G. Tansley** introduced the term **ecosystem** in **1935**.
+
+48. **Ecological Succession Stages:** Directional and predictable process of community change over time; (1) **Primary Succession:** Initiated on previously uncolonized, barren, soil-less surfaces (bare rock, cooled lava, sand dune); pioneer species on bare rock are **Lichens and Mosses** (secrete acids to weather rock into soil); (2) **Secondary Succession:** Occurs in areas where an existing community has been destroyed (forest fire, abandoned farmland, flood) but where soil and seeds already exist (much faster); final stable, self-perpetuating terminal community is the **Climax Community**.
+
+49. **Ecological Pyramids (Charles Elton, 1927):** (1) **Pyramid of Numbers:** Upright in grassland and pond ecosystems; **Inverted in parasitic food chains and single tree ecosystem** (one large tree supports hundreds of herbivorous birds, which host thousands of lice/parasites); (2) **Pyramid of Biomass:** Upright in terrestrial ecosystems; **Inverted in aquatic / ocean ecosystems** (biomass of primary producers [phytoplankton] at any given time is much smaller than the biomass of consumers [zooplankton, fish] due to rapid turnover rate of microscopic algae); (3) **Pyramid of Energy:** **ALWAYS UPRIGHT** without any exception in all ecosystems, governed by the Second Law of Thermodynamics.
+
+50. **Lindeman's 10% Energy Transfer Law (1942):** Formulated by Raymond Lindeman; states that during the transfer of organic energy from one trophic level to the next higher level, only about **10% of the energy is conserved and stored as biomass**, while the remaining **90% is dissipated as heat** during metabolic respiration and waste.
+
+51. **Bioaccumulation vs Biomagnification:** (1) **Bioaccumulation:** Gradual buildup of a persistent, fat-soluble, non-biodegradable chemical substance (like DDT, heavy metals) within the tissues of a single individual organism over its lifetime directly from its environment; (2) **Biomagnification / Bioamplification:** Progressive increase in concentration of the toxic substance at **successively higher trophic levels** across a food chain (e.g. DDT concentration increases from water [0.000003 ppm] -> zooplankton [0.04 ppm] -> small fish [0.5 ppm] -> large fish [2 ppm] -> fish-eating birds [25 ppm], causing eggshell thinning and population collapse of eagles/pelicans).
+
 
 ## 📊 Quick Reference Grid
 

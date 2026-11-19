@@ -39,15 +39,22 @@ hide:
 16. **Beneficial vs Harmful Insects**: *Bombyx mori* (silk), *Laccifer / Kerria lacca* (lac resin), *Apis mellifera* (honey/wax) are beneficial. ***Helicoverpa armigera*** (cotton bollworm/corn earworm) is a polyphagous destructive agricultural pest.
 17. **Parasitoid species**: Larvae develop inside/on a host and ultimately kill it (e.g. parasitic wasps, parasitic flies, certain carabid beetles). Centipedes are generalist predators; termites are detritivores.
 18. **Detritivores & Filter Feeders**:
+    - **Detritivores**: Ingest and digest dead organic matter and decomposing plant/animal remains, aerating soil and driving nutrient cycling: Earthworms (*Pheretima posthuma*), Millipedes, Woodlice, Dung beetles, and Termites.
+    - **Filter Feeders**: Strain suspended organic particles and plankton directly from water columns using specialized sieving anatomical structures: Flamingos (lamellae on beak), Baleen Whales (keratinous baleen plates), Sponges, Oysters, and Clams.
 19. **Ant Biology**: Ants inject **Formic acid** ($HCOOH$, simple carboxylic acid) when they bite. Ants have the **largest brain relative to body size** in the animal kingdom. Leafcutter ants (*Attini*) actively **cultivate fungi** for food.
 20. **Mollusca** is the second largest animal phylum; soft-bodied, unsegmented animals usually enclosed in a calcareous shell ($CaCO_3$); possess a sensory rasping tongue-like feeding organ called **Radula** and a fleshy muscular foot; true pearls are harvested from the marine pearl oyster (***Pinctada vulgaris***, class Bivalvia/Pelecypoda).
 21. **Cephalopods**: **Octopus (Devilfish)** has 8 arms with suckers, camera eyes, and no external shell. **Colossal Squid (*Mesonychoteuthis hamiltoni*)** and **Giant Squid (*Architeuthis dux*)** are the largest living invertebrates.
-22. **False Fish vs True Fish (Must-Score Fact)**:
+22. **False Fish vs True Fish (Must-Score Taxonomic Matrix)**:
+    - **True Fishes (Class Chondrichthyes & Osteichthyes)**: Vertebrates with gills, two-chambered heart, and fins: Dogfish (Shark), Sawfish, Flying fish, Seahorse (*Hippocampus*), Pipefish, Catfish, Rohu, and Katla.
+    - **False Fishes (Non-Pisces Invertebrates / Mammals)**: Jellyfish (Phylum Cnidaria / Coelenterata), Starfish / Brittle star (Phylum Echinodermata), Silverfish (Order Thysanura / Class Insecta), Cuttlefish (Class Cephalopoda / Phylum Mollusca), Devilfish / Octopus (Class Cephalopoda / Phylum Mollusca), Crayfish (Subphylum Crustacea / Phylum Arthropoda), and Whale / Dolphin (Order Cetacea / Class Mammalia).
 23. **Fishes in Frozen Lakes**: Lakes freeze only at the surface; because water reaches maximum density at $4^\circ\text{C}$, the bottom water remains liquid ($>0^\circ\text{C}$), allowing fish and aquatic life to survive under the ice shield. Fish die outside water because gills collapse and cannot absorb gaseous oxygen.
 24. **Echinodermata**: Exclusively marine spiny-skinned animals; exhibit secondary radial symmetry (bilateral in free-swimming larvae, pentamerous radial in adults); possess an ambulacral **Water Vascular System** operating suction-cup **Tube feet (Podia)**; **all echinoderms are NOT viviparous — they are typically oviparous with external fertilisation**.
 25. **Animal heart chambers**: **Fish** = 2 chambers (1 atrium + 1 ventricle; single venous circulation); **Amphibians & most Reptiles** = 3 chambers (2 atria + 1 ventricle; mixed blood tolerated); **Crocodiles, Birds & Mammals** = **4 chambers** (2 atria + 2 ventricles; complete double circulation).
 26. **Amphibian Metamorphosis**: Tadpoles are aquatic and herbivorous; metamorphosis into carnivorous frogs involves **dramatic shortening of the intestine** (controlled by thyroid hormone) to process meat diets. Frogs are cold-blooded and breathe via skin and lungs.
 27. **Reptiles & Snakes**:
+    - **General Biology**: Cold-blooded (poikilothermic) amniotes with epidermal horny scales or scutes; 3-chambered heart (2 atria + 1 partially divided ventricle, except Crocodiles which possess a complete 4-chambered heart).
+    - **King Cobra (*Ophiophagus hannah*)**: The only snake in the world that **builds an arboreal nest of leaves** for laying eggs and guards it fiercely; feeds almost exclusively on other snakes (ophiophagy).
+    - **Sensory & Venom Systems**: Snakes lack external ears and tympanic membranes; detect ground vibrations through the jawbone; detect chemical scents using the **Jacobson's Organ (Vomeronasal organ)** via rapid flicking of the forked tongue. India's 'Big Four' venomous snakes responsible for majority of snakebites: **Spectacled Cobra, Common Krait, Russell's Viper, and Saw-scaled Viper**.
 28. **Poisonous Species Across Taxa**: Poisonous species occur among **butterflies** (African Giant Swallowtail, Monarch — sequester plant alkaloids), **fishes** (Puffer fish Tetraodontidae with tetrodotoxin; Reef stonefish most venomous fish), and **frogs** (poison dart frogs with skin alkaloid secretions).
 29. **Herbivorous Exceptions**: Adult **Green sea turtles** (*Chelonia mydas*) are strictly herbivorous; **Parrot fish** graze on algae; **Dugong / Sea cow** is a large herbivorous marine mammal. (Dogs are carnivores/omnivores, NOT herbivores).
 30. **Flightless Birds & Aves**: **Kiwi** (*Apteryx*) is a small flightless bird endemic to New Zealand. **White Leghorn** is an exotic Mediterranean breed of fowl (chicken).
@@ -132,7 +139,7 @@ Cenozoic Era ('Age of Mammals' — Radiation of placental and marsupial mammals)
 
 ---
 
-### 2. False Fishes vs True Fishes (Examiner Trap Matrix)
+### 2. True Fishes vs Non-Fish Organisms (Taxonomic Matrix)
 
 | Name of Animal | Common Trap Name | Actual Taxonomic Phylum / Class | Key Identification Feature |
 |---|---|---|---|

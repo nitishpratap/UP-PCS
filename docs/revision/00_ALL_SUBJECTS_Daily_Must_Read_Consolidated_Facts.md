@@ -182,11 +182,11 @@
 | **Mandi** | **Muzaffarnagar** (UP; some lists Bijnor / Ramganga) | Doab | ASI | Late Harappan **jewellery / gold-hoard** find. **Mandi (UP) ≠ Manda (J&K)**. With Hulas, the usual UP pair that rejects **Rakhigarhi**. |
 | **Sanauli** | **Baghpat** (Uttar Pradesh) | Yamuna basin | D.V. Sharma / ASI (**2018**) | About **125** graves, coffins, copper antenna swords, solid wooden-wheel **chariots**. Late Harappan / OCP — **not** a Mature grid-city with a Great Bath. Same district belt as Hulas lists, different period label. |
 | **Bargaon / Ambakheri** | **Saharanpur** (Uttar Pradesh) | Doab | ASI | Late Harappan / **OCP** belt of western UP (with Hastinapur, Lal Qila, Atranjikhera). Rural doab, not a citadel city. |
-| **Manda** | Jammu & Kashmir | **Chenab** | J.P. Joshi (1982) | **Northernmost IVC site** in India. Trap: **Manda ≠ Mandi**. |
+| **Manda** | Jammu & Kashmir | **Chenab** | J.P. Joshi (1982) | **Northernmost IVC site** in India (distinguished from Mandi: Muzaffarnagar, UP). |
 | **Sutkagen Dor** | Balochistan (Pak-Iran border) | **Dasht** | Aurel Stein (1927) | **Westernmost IVC site**, Coastal trading post between Harappa & Babylon |
 | **Kunal** | Haryana | Saraswati | J.S. Khatri | 2 silver crowns discovered |
-| **Balu** | Kaithal (**Haryana**) | - | - | Earliest evidence of garlic cultivation. Trap: **Balu ≠ UP**. |
-| **Padri** | Bhavnagar belt (**Gujarat**) | Coastal Saurashtra | - | **Gujarat** match in the Balu–Manda–Padri–Hulas set. Trap: **Padri ≠ Hulas**. |
+| **Balu** | Kaithal (**Haryana**) | - | - | Earliest evidence of garlic cultivation in Mature Harappan levels. |
+| **Padri** | Bhavnagar belt (**Gujarat**) | Coastal Saurashtra | - | Early Harappan ceramic site in Gujarat (distinguished from Hulas: Saharanpur, UP). |
 | **Bhirrana** | Fatehabad (**Haryana**) | Ghaggar | ASI / L.S. Rao | Often called among the **oldest** Harappan settlements. Not a UP site. |
 
 > **UP Harappan quartet:** **Alamgirpur** (Meerut, east end) · **Hulas** (Saharanpur) · **Mandi** (Muzaffarnagar) · **Sanauli** (Baghpat, Late / OCP chariots). **Rakhigarhi is Haryana**, not UP.
@@ -293,7 +293,7 @@
 
 *Mentioned in the **Shatapatha Brahmana** and **Taittiriya Samhita** during the **Ratnahavimshi ceremony** of the **Rajasuya Yajna** (King visits each official's home to offer oblation):*
 
-| # | Ratnin (Jewel-Official) | Exact Designation / Official Portfolio | Key UPPCS Exam Trap |
+| # | Ratnin (Jewel-Official) | Exact Designation / Official Portfolio | Key Administrative Distinction |
 |---|---|---|---|
 | 1 | **Purohita** (पुरोहित) | Chief Royal Priest and chief political adviser to Rajan | Invariable first counselor of the realm |
 | 2 | **Senani** (सेनानी) | Commander-in-Chief of the military forces | Leads the army in times of war |
@@ -301,8 +301,8 @@
 | 4 | **Mahishi** (महिषी) | Chief Queen (first legally wedded queen) | Participated in royal consecration rites |
 | 5 | **Suta** (सूत) | Charioteer, royal court minstrel, and herald | Chronicler of heroic royal deeds |
 | 6 | **Sangrahitri** (संग्रहीतृ) | **Treasurer / Custodian of royal store** | Stores revenue and tribute |
-| 7 | **Bhagadugha** (भागदुघ) | **Collector of the King's share (*Bhaga*) of revenue / taxes** | **UPPCS Trap:** Collects revenue (do NOT confuse with Akshavapa) |
-| 8 | **Akshavapa** (अक्षावाप) | **Superintendent of gambling & royal dice accountant** | **UPPCS Trap (2023):** Dice/gambling officer, NOT revenue collector! |
+| 7 | **Bhagadugha** (भागदुघ) | **Collector of the King's share (*Bhaga*) of revenue / taxes** | **Role:** High royal tax/revenue collection official |
+| 8 | **Akshavapa** (अक्षावाप) | **Superintendent of gambling & royal dice accountant** | **Role:** King's companion, dice keeper, and gambling overseer |
 | 9 | **Govikartana** (गोविकर्तन) | Keeper of forests, game master, companion in the royal hunt | Head of livestock and hunting preserves |
 | 10 | **Palagala** (पालागल) | Royal courier, messenger, and confidential king's companion | Diplomatic emissary |
 | 11 | **Kshattri** (क्षात्तृ) | Royal chamberlain / master of the royal household gate | Managed inner palace affairs |
@@ -387,7 +387,7 @@
 | **Death place** | **Kushinagar** (UP, Malla republic), sala grove, age **80** | **Pavapuri / Pawa** (Bihar), age **72** |
 | **Proof of birthplace** | Ashoka’s **Rummindei** pillar at Lumbini | Kundagrama / Vaishali tradition; not marked by Rummindei |
 
-> **Logic:** Buddha **563–483 BCE**, 80 years. Mahavira **599–527 BCE**, 72 years. Do not swap Lumbini with Kundagrama, or Kushinagar with Pavapuri. **Nayaputta** is an epithet of **Mahavira**, not of Buddha. If a stem uses the shorter Jain pair **540–468 BCE**, both years still sit in the 6th–5th century BCE.
+> **Chronological & Geographical Facts:** Buddha (**563–483 BCE**, 80 years; born in Lumbini, Mahaparinirvana in Kushinagar). Mahavira (**599–527 BCE** / traditional **540–468 BCE**, 72 years; born in Kundagrama/Vaishali, Nirvana in Pavapuri). **Nayaputta** (*Jnatriputra*) is an epithet of **Mahavira**.
 
 ### D. Jain Tirthankaras & Symbols (High-Frequency Match)
 - **1st Rishabhanatha (Adinatha)**: **Bull** (Emblem) | Born in Ayodhya | Mentioned in Rigveda with Arishtanemi.
@@ -654,7 +654,7 @@ Imperial high point **1526–1707**; the house on paper lasts to **1857**.
 | Emperor | Period (from–to) | Last / how it ended | Capital | Key ruler & high-yield |
 |---|---|---|---|---|
 | **Babur** | **1526–1530** | Died; buried **Kabul** (not Delhi) | Agra | Panipat I (**21 Apr 1526**, *Tulughma* + *Araba*); Khanwa 1527 (title *Ghazi*); Chanderi 1528; Ghaghra 1529. *Baburnama* in **Chagatai Turkish**. |
-| **Humayun** | **1530–1540** and **1555–1556** | First reign ends at **Kannauj/Bilgram 1540**; restored **Sirhind 1555**; died 1556 (Sher Mandal stairs). Tomb **Delhi** | Agra / Delhi | Lost **Chausa 1539** and Kannauj 1540 to Sher Shah. Do not swap Daurah **1532** with Dharmat **1658**. |
+| **Humayun** | **1530–1540** and **1555–1556** | First reign ends at **Kannauj/Bilgram 1540**; restored **Sirhind 1555**; died 1556 (Sher Mandal stairs). Tomb **Delhi** | Agra / Delhi | Lost **Chausa 1539** and Kannauj 1540 to Sher Shah; won Battle of Daurah against Afghans (**1532**). |
 | **Sur (Afghan interregnum)** | **1540–1555** | **Sikandar Shah Suri** beaten at Sirhind 1555 | Delhi / Sasaram | **Sher Shah 1540–1545**: GT Road, rupiya, sarkar–pargana, Sasaram tomb. Islam Shah follows. **Not** a Mughal house. |
 | **Akbar** | **1556–1605** | Died; buried **Sikandra (Agra)** | Agra → **Fatehpur Sikri (1571–85)** → Lahore / Agra | Panipat II **5 Nov 1556** (Bairam Khan vs Hemu). *Zabt / Dahsala 1580–81* (Todar Mal). Abolished jizya **1564**. Ibadat Khana 1575; *Sulh-i-Kul*; Din-i-Ilahi **1582**. Allahabad fort **1583**. *Ain-i-Akbari* (Abul Fazl). |
 | **Jahangir** | **1605–1627** | Died; buried **Lahore** (Shahdara) | Agra / Lahore | *Tuzuk-i-Jahangiri*. Hawkins **1608** (*English Khan*); **Sir Thomas Roe 1615–19**. Nur Jahan’s party. Tomb of Itimad-ud-Daulah (Nur Jahan). |
@@ -975,7 +975,7 @@ North chain: **Namdev → Ramananda → Kabir → Nanak → Chaitanya → Surdas
 | **Guru Nanak** | **1469–1539** | Talwandi (Nankana Sahib); died Kartarpur | First Sikh Guru; Nirguna; companion **Mardana** |
 | **Ravidas** | 15th–16th c. | Banaras (UP) | Ramananda circle; Dalit saint; verses in Adi Granth |
 | **Surdas** | **c. 1478–1581** | **Braj** (Mathura–Vrindavan, UP) | Saguna Krishna; *Sursagar*; disciple of **Vallabhacharya** |
-| **Tulsidas** | **1532–1623** | **Awadhi** belt (Rajapur / Banaras, UP) | *Ramcharitmanas* (Awadhi); Saguna Rama. Do not swap with Surdas. |
+| **Tulsidas** | **1532–1623** | **Awadhi** belt (Rajapur / Banaras, UP) | *Ramcharitmanas* (Awadhi); Saguna Rama devotion (Surdas composed *Sur Sagar* in Braj Bhasha for Krishna). |
 | **Mirabai** | **c. 1498–1546** | Rajasthan (Mewar) → later Dwarka tradition | Krishna devotee; **not** Andal (Tamil Alvar) |
 | **Dadu Dayal** | **1544–1603** | Rajasthan | Nirguna; Dadu Panth |
 
@@ -1682,7 +1682,7 @@ To qualify for status as a Classical Language, a language must satisfy the follo
 | **Phulkari** | **Punjab** | Traditional folk floral embroidery executed on coarse dyed cotton cloth (*khaddar*) using vibrant untwisted silk threads (*pat*), traditionally gifted during weddings. |
 | **Mandana** | **Rajasthan & Malwa** | Auspicious geometric floor and wall designs drawn with white chalk (*khadiya*) against red clay plaster to welcome deities and mark domestic festivals. |
 
-> **Key Exam Distinction:** Do not confuse **Sanjhi** (indigenous to the Braj region of Uttar Pradesh), **Aipan** (traditional to Kumaon in Uttarakhand), and **Madhubani** (native to Bihar). Each holds a distinct geographical and cultural identity.
+> **Geographical Folk Art Identity:** **Sanjhi** is traditional stencil art of Mathura/Braj (UP); **Aipan** is ritual floor/wall art of Kumaon (Uttarakhand); **Madhubani (Mithila)** painting belongs to Bihar.
 
 ---
 
@@ -2007,7 +2007,7 @@ National mineral belts stay in the Minerals chapter. Daily sheet needs the **UP 
 | **Building stone / granite** | Mirzapur–Sonbhadra; Lalitpur | Granite–quartzite of Lesser Himalaya | |
 | **Energy water** | **Rihand / Govind Ballabh Pant Sagar** (Sonbhadra) — largest man-made lake by volume | **Tehri** (Bhagirathi–Bhilangana) — highest dam | Hydel ≠ mineral ore |
 
-> **Logic:** **Sonbhadra** is UP’s mineral hub (coal + limestone + refractories). **Bageshwar magnesite** and **Askot copper** are the UK pair. Do not park Rajasthan or Jharkhand fields in these two states.
+> **Logic:** **Sonbhadra** is UP’s primary mineral hub (coal, limestone, refractories); in Uttarakhand, **Bageshwar** is renowned for magnesite and **Askot** (Pithoragarh) for copper.
 
 ---
 
@@ -2015,7 +2015,7 @@ National mineral belts stay in the Minerals chapter. Daily sheet needs the **UP 
 
 | Mineral / Resource | Leading Producing State(s) | Famous Mines / Belts (All-India Match Goldmine) | High-Yield Prelims Exam Triggers |
 |---|---|---|---|
-| **Iron Ore (Hematite & Magnetite)** | **Odisha** (1st in production & reserves), Chhattisgarh, Karnataka, Jharkhand | • **Odisha**: Mayurbhanj (Gorumahisani, Badampahar), Keonjhar (Joda), Sundargarh  <br>• **Chhattisgarh**: **Bailadila** (Bastar/Dantewada — high-grade hematite exported to Japan via Visakhapatnam Port), Dalli-Rajhara (Durg — feeds Bhilai Steel Plant)  <br>• **Karnataka**: **Kudremukh** (Chikkamagaluru — horse-face shaped; slurry pipeline to Mangalore), Bababudan Hills, Bellary-Hospet (Sandur)  <br>• **Jharkhand**: **Noamundi**, Gua, Kiriburu (West Singhbhum)  <br>• **Goa**: Marmagao belt | • India is rich in **Hematite** (~70%) and **Magnetite** (~30%).  <br>• Dharwar and Cuddapah rock systems are primary sources.  <br>• *Trap:* Bailadila is in **Chhattisgarh**, NOT MP or Odisha! |
+| **Iron Ore (Hematite & Magnetite)** | **Odisha** (1st in production & reserves), Chhattisgarh, Karnataka, Jharkhand | • **Odisha**: Mayurbhanj (Gorumahisani, Badampahar), Keonjhar (Joda), Sundargarh  <br>• **Chhattisgarh**: **Bailadila** (Bastar/Dantewada — high-grade hematite exported to Japan via Visakhapatnam Port), Dalli-Rajhara (Durg — feeds Bhilai Steel Plant)  <br>• **Karnataka**: **Kudremukh** (Chikkamagaluru — horse-face shaped; slurry pipeline to Mangalore), Bababudan Hills, Bellary-Hospet (Sandur)  <br>• **Jharkhand**: **Noamundi**, Gua, Kiriburu (West Singhbhum)  <br>• **Goa**: Marmagao belt | • India is rich in **Hematite** (~70%) and **Magnetite** (~30%).  <br>• Dharwar and Cuddapah rock systems are primary sources.  <br>• **Location Focus:** Bailadila iron ore range is located in the Bastar/Dantewada plateau of **Chhattisgarh**. |
 | **Bauxite (Aluminium Ore)** | **Odisha** (>50% of national production), Gujarat, Jharkhand | • **Odisha**: **Panchpatmali** (Koraput — India's largest deposit; feeds NALCO refinery at Damanjodi), Kalahandi, Rayagada, Bolangir  <br>• **Jharkhand**: **Lohardaga**, Gumla, Latehar  <br>• **Gujarat**: Jamnagar, Junagadh, Kutch  <br>• **Madhya Pradesh**: Amarkantak plateau (Shahdol), Balaghat  <br>• **Maharashtra**: Kolhapur, Ratnagiri | • Associated with **laterite rocks** of tertiary age formed via intense leaching.  <br>• NALCO (Damanjodi & Angul) and HINDALCO (Renukoot, UP) are major processors. |
 | **Copper** | **Madhya Pradesh** (1st in production), Rajasthan (1st in reserves), Jharkhand | • **Madhya Pradesh**: **Malanjkhand** (Balaghat district — largest open-cast copper mine in Asia; accounts for ~50% of Indian production)  <br>• **Rajasthan**: **Khetri**, Chandmari, Kolihan (Jhunjhunu), Kho-Dariba (Alwar), Delwara (Udaipur)  <br>• **Jharkhand**: **Mosabani**, **Ghatshila**, Rakha (Singhbhum Copper Belt)  <br>• **Uttarakhand**: Askot (Pithoragarh — old workings) | • Hindustan Copper Limited (HCL, est. 1967) holds public monopoly.  <br>• India is heavily import-dependent for copper ore (~80% imported). |
 | **Manganese** | **Madhya Pradesh** (1st in production), Maharashtra, Odisha | • **Madhya Pradesh**: **Balaghat** (Bharveli underground mine), Chhindwara  <br>• **Maharashtra**: Nagpur, Bhandara, Ratnagiri  <br>• **Odisha**: Sundargarh, Keonjhar, Koraput  <br>• **Karnataka**: Shimoga, Bellary | • Vital ferro-alloy: ~10 kg manganese is needed to manufacture **1 tonne of steel**.  <br>• MOIL (Manganese Ore India Limited) headquartered in Nagpur. |
@@ -2866,7 +2866,7 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 | **3. Western Ghats & Sri Lanka Hotspot** | Covers the continuous mountain chain along the western coast across **Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu**. | Island nation of Sri Lanka | **Lion-Tailed Macaque** (Silent Valley), **Nilgiri Tahr** (Eravikulam), Nilgiri Langur, Malabar Gliding Frog; exceptional concentration of endemic amphibians (~80% endemic), reptiles, and flowering plants. |
 | **4. Sundaland Hotspot** | Covers the **Nicobar Islands** of India (Great Nicobar, Little Nicobar). | Indonesia (Sumatra, Java, Borneo), Malaysia, Singapore, Brunei, and Southern Thailand | Nicobar Megapode (mound-building bird), Nicobar Tree Shrew, Saltwater Crocodile; rich coastal coral reefs and dense tropical rainforests. |
 
-> **Crucial Exam Trap:** Andaman Islands fall under **Indo-Burma Hotspot**, while Nicobar Islands fall under **Sundaland Hotspot**!
+> **Key Biodiversity Hotspot Division:** Andaman Islands belong to the **Indo-Burma Hotspot**, whereas Nicobar Islands form part of the **Sundaland Hotspot**.
 
 ---
 
@@ -2949,7 +2949,7 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 
 *Originally 22 Parts in 1950; currently 25 Parts (counting sub-parts: IVA, IXA, IXB, XIVA; Part VII repealed).*
 
-| Part | Roman | Subject Matter Covered | Article Span | Key Prelims Takeaway / Recurring Trap |
+| Part | Roman | Subject Matter Covered | Article Span | Key Constitutional Takeaway |
 |---|---|---|---|---|
 | **Part I** | **I** | **The Union and its Territory** | **Arts. 1–4** | Art. 1: "India, that is Bharat, shall be a Union of States"; Art. 3: Parliament alters state boundaries/names by simple majority |
 | **Part II** | **II** | **Citizenship** | **Arts. 5–11** | Single citizenship (borrowed from UK); Citizenship Act 1955 |
@@ -2964,7 +2964,7 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 | **Part IXA** | **IX-A** | **The Municipalities** | **Arts. 243P to 243ZG** | Inserted by **74th Amendment 1992**; Urban Local Bodies; 12th Schedule (18 functional items) |
 | **Part IXB** | **IX-B** | **The Co-operative Societies** | **Arts. 243ZH to 243ZT** | Inserted by **97th Amendment 2011** (partially struck down in 2021 for state cooperatives, holds for multi-state) |
 | **Part X** | **X** | **The Scheduled and Tribal Areas** | **Arts. 244–244A** | 5th & 6th Schedules administration |
-| **Part XI** | **XI** | **Relations between the Union and the States** | **Arts. 245–263** | Ch. 1: Legislative Relations (245–255), Ch. 2: Administrative Relations (256–263); Art. 263: Inter-State Council. **Trap: NOT municipalities or tribunals!** |
+| **Part XI** | **XI** | **Relations between the Union and the States** | **Arts. 245–263** | Ch. 1: Legislative Relations (245–255), Ch. 2: Administrative Relations (256–263); Art. 263: Inter-State Council. |
 | **Part XII** | **XII** | **Finance, Property, Contracts and Suits** | **Arts. 264–300A** | Consolidated Fund (266), Contingency Fund (267), GST Council (279A), Finance Commission (280); **Art. 300A**: Right to Property (Legal/Constitutional right, NOT fundamental right!) |
 | **Part XIII** | **XIII** | **Trade, Commerce and Intercourse within India** | **Arts. 301–307** | Freedom of inter-state trade and commerce |
 | **Part XIV** | **XIV** | **Services under the Union and the States** | **Arts. 308–323** | All India Services (Art. 312 created by Rajya Sabha); UPSC & State PSCs (Arts. 315–323) |
@@ -2982,7 +2982,7 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 
 ## 3. All 12 Schedules (The Master Mnemonic: TEARS OF OLD PM)
 
-| Schedule | Mnemonic Letter | Subject Matter | Key Details / High-Yield Trap |
+| Schedule | Mnemonic Letter | Subject Matter | Key Details / High-Yield Highlights |
 |---|---|---|---|
 | **1st** | **T** | **Territories** | Names of the 28 States and 8 Union Territories and their territorial extents |
 | **2nd** | **E** | **Emoluments & Salaries** | Salaries, allowances, and pensions of: President, Governors, Lok Sabha Speaker/Deputy Speaker, Rajya Sabha Chairman/Deputy Chairman, SC/HC Judges, CAG. **PM and Ministers are NOT in the 2nd Schedule!** |
@@ -3363,7 +3363,7 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 
 ## 1. National Income Aggregates & Macroeconomic Formulas
 
-| Concept / Metric | Formula / Technical Definition | Key Exam Traps & Prelims Triggers |
+| Concept / Metric | Formula / Technical Definition | Key Economic Takeaways |
 |---|---|---|
 | **GDP at Market Price** | $GDP_{MP} = C + I + G + (X - M)$ | Total market value of all final goods & services produced **within the domestic territory** in 1 year. Foreigners earning in India included; Indians earning abroad excluded. |
 | **GNP at Market Price** | $GNP_{MP} = GDP_{MP} + NFIA$ | Measures income earned by **nationals/citizens** regardless of geographical location. $NFIA$ = Net Factor Income from Abroad (Factor income from abroad $-$ Factor income paid abroad). |
@@ -3374,7 +3374,7 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 | **Real GDP vs Nominal GDP** | $\text{Real GDP} = \frac{\text{Nominal GDP}}{\text{GDP Deflator}} \times 100$ | Real GDP is calculated at **constant base year prices** (eliminates inflation impact). Nominal GDP is at current prices. |
 | **GDP Deflator** | $\frac{\text{Nominal GDP}}{\text{Real GDP}} \times 100$ | Most comprehensive measure of inflation in an economy because it covers **all goods and services** produced, unlike CPI/WPI which use a fixed basket. |
 
-> **Examiner Trap:** Transfer payments (old age pensions, unemployment allowance, student scholarships) are **excluded** from National Income because no corresponding production of goods or services occurs. Second-hand goods sales are also excluded (only broker commission is included).
+> **National Income Exclusions:** Transfer payments (old age pensions, unemployment allowance, student scholarships) are **excluded** from National Income because no corresponding production of goods or services occurs. Second-hand goods sales are also excluded (only broker/dealer commission is included).
 
 ---
 

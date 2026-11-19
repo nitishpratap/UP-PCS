@@ -177,7 +177,7 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron technology; PGW ware; Taittir
 
 ### 3. The 12 Vedic Ratnins (Jewel Officials)
 
-| # | Ratnin | Portfolio / Official Designation | Exam Trap / Keyword |
+| # | Ratnin | Portfolio / Official Designation | Key Administrative Distinction |
 |---|---|---|---|
 | 1 | **Purohita** | Chief Royal Priest & primary counselor | Invariable first counselor of Rajan |
 | 2 | **Senani** | Commander-in-Chief of royal forces | Military head in battle |
@@ -185,8 +185,8 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron technology; PGW ware; Taittir
 | 4 | **Mahishi** | Chief Queen (first wedded queen) | Participates in royal consecration rites |
 | 5 | **Suta** | Royal Charioteer, bard, and herald | Chronicler of king's ancestry and valor |
 | 6 | **Sangrahitri** | **Treasurer / Keeper of royal purse** | Stores gathered revenue |
-| 7 | **Bhagadugha** | **Collector of royal revenue / taxes (*Bhaga*)** | **UPPCS Trap:** Collects taxes (≠ Akshavapa) |
-| 8 | **Akshavapa** | **Superintendent of gambling & dice accountant** | **UPPCS Trap (2023):** Gambling officer (≠ revenue) |
+| 7 | **Bhagadugha** | **Collector of royal revenue / taxes (*Bhaga*)** | **Key Exam Distinction:** Collects taxes (≠ Akshavapa) |
+| 8 | **Akshavapa** | **Superintendent of gambling & dice accountant** | **Key Exam Distinction (2023):** Gambling officer (≠ revenue) |
 | 9 | **Govikartana** | Companion in the hunt & master of forests | Head of royal hunting reserves |
 | 10 | **Palagala** | Royal courier, messenger, companion | Diplomatic envoy |
 | 11 | **Kshattri** | Chamberlain / gatekeeper of palace | Manages royal household entrance |
@@ -341,7 +341,7 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron technology; PGW ware; Taittir
 
 **Detailed Explanation:**
 - In Kautilya's *Arthashastra*, the **Samaharta (समाहर्ता)** was the **Collector General of Revenue** — responsible for assessing revenues, fixing tax rates, preparing the imperial budget, and superintending tax collection from land, trade, mines, and forests.
-- **Distractor Analysis:**
+- **Comparative Analysis:**
   - **Sannidhata (सन्निधाता):** Chief Treasury Officer and custodian of state granaries, warehouses, and the imperial treasury.
   - **Pradeshika:** Provincial/divisional administrator on 5-year inspection circuits.
   - **Sitadhyaksha:** Superintendent in charge of crown agricultural lands (*Sita*).
@@ -440,7 +440,7 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron technology; PGW ware; Taittir
 
 **Detailed Explanation:**
 - In the **Ratnahavimshi** list of the 12 Ratnins mentioned in the *Shatapatha Brahmana* and *Taittiriya Samhita*, **Akshavapa (अक्षावाप)** was the **superintendent of gambling, master of the royal dice, and keeper of dice accounts**.
-- **Common Examiner Trap:** UPPCS frequently offers "Collector of Revenue" as a distractor for Akshavapa. The tax/revenue collector was **Bhagadugha (भागदुघ)**!
+- **Key Administrative Distinction:** **Akshavapa** was the superintendent of gambling and royal dice accountant; the tax/revenue collector was **Bhagadugha (भागदुघ)**.
 
 **Key Exam Takeaway:**
 - Akshavapa = **Gambling / dice accountant**; Bhagadugha = **Revenue / tax collector**.</div>

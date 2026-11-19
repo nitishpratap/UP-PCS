@@ -19,59 +19,117 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. India’s first non-synchronous census was in **1872** (some papers key **1871**). The first **synchronous** all-India census was in **1881**.
-2. **1921** is the **Great Divide** year of Indian census history. **2011** was the **15th** census and the **7th** after Independence.
-3. Census 2011 India population was about **121.09 crore**. Decadal growth **2001–11** was **17.64%** (often rounded **17.7%**).
-4. Arithmetic density is **population / total area**. India’s 2011 arithmetic density is **382** persons per km².
-5. Physiological density is **population / net sown area**. Agricultural density is **agricultural population / net sown area**. Do not swap these three density types.
-6. Among States, **Bihar** has the highest density (**1106**). **Arunachal Pradesh** has the lowest State density (**17**). Uttar Pradesh is **829**. Delhi UT is very dense but is not a “lowest density State” answer.
-7. Core 2011 figures: sex ratio **943**, child sex ratio **919**, literacy **74.04%** (age **7+**), urban share **31.16%**. SC ~**16.6%**; ST ~**8.6%**.
-8. **Uttar Pradesh** is the most populous State and has the largest rural population. **Sikkim** is the least populous State. **Nagaland** showed negative growth in 2001–11.
-9. Highest State sex ratio is **Kerala**. Among States in the usual 2011 set, lowest sex ratio is **Haryana**. Lowest child sex ratio (rural + urban) is also **Haryana**.
-10. Literacy is highest in **Kerala** and lowest among States in **Bihar**. In Uttar Pradesh, **Shrawasti** has the lowest female literacy among districts.
-11. Absolute growth is **P₂ − P₁**. Growth rate is the percentage change. **Natural growth = CBR − CDR**. Induced change comes from **migration**.
-12. Replacement-level **TFR is 2.1** children per woman, not “per thousand”. NFHS-4 reported **2.2**; NFHS-5 reports about **2.0**.
+### Part A: Demographic Theories, Models & Vital Statistics (Malthus, Transition, TFR)
+
+1. Demographic Transition Theory is linked to **Thompson** (with **Notestein**). Optimum population is linked to **Edwin Cannan**. Social mal-adjustment is linked to **Henry George**.
+
+2. Demographic Transition stages: high birth–high death → falling death (boom) → falling birth → low birth–low death.
+
+3. Malthus argued population grows **geometrically** while food grows **arithmetically**. Positive checks raise deaths; preventive checks lower births. **Karl Marx** criticised Malthus; **Ester Boserup** stressed agricultural intensification.
+
+4. **Social capillarity** is linked to **Arsène Dumont** — aspiration and smaller families — distinct from Henry George’s social mal-adjustment tag.
+
+5. **Lorenz curve** is used for **income inequality**, not literacy or sex ratio.
+
+6. Absolute growth is **P₂ − P₁**. Growth rate is the percentage change. **Natural growth = CBR − CDR**. Induced change comes from **migration**.
+
+7. **CBR** and **CDR** are expressed **per thousand** of population; **TFR** is children **per woman**. Do not mix the units.
+
+8. Replacement-level **TFR is 2.1** children per woman, not “per thousand”. NFHS-4 reported **2.2**; NFHS-5 reports about **2.0**.
+
+9. Replacement fertility **2.1** is the long-run stationarity bench; NFHS-5 ~**2.0** means India is near/below replacement in the survey, while Census 2011 still frames older stems.
+
+10. The demographic dividend window is the large share of working ages **15–59**, not 60+ or 0–6. Dependency compares young plus aged with workers.
+
+11. The demographic age structure in Indian census analysis is categorized into: **0–14 years** (young dependents), **15–59 years** (working-age population), and **60+ years** (elderly dependents).
+
+12. A broad-base population pyramid signals high fertility. Ageing shows earlier in southern States than in the high-fertility northern belt.
+
 13. The National Population Policy **2000** aimed at population stability by **2045**. World Population Day is **11 July**. The World Population Report is associated with **UNFPA**.
-14. The demographic dividend window is the large share of working ages **15–59**, not 60+ or 0–6. Dependency compares young plus aged with workers.
-15. Urbanisation acceleration in the classic curve is linked to the **second stage** of demographic transition. Among religions, **Jains** are the most urbanised.
-16. Demographic Transition Theory is linked to **Thompson** (with **Notestein**). Optimum population is linked to **Edwin Cannan**. Social mal-adjustment is linked to **Henry George**.
-17. Malthus argued population grows **geometrically** while food grows **arithmetically**. Positive checks raise deaths; preventive checks lower births. **Karl Marx** criticised Malthus; **Ester Boserup** stressed agricultural intensification.
-18. The largest internal migration stream is **rural → rural**. Female migration is often for marriage; male migration is often for work. **Immigration** = in; **emigration** = out.
-19. Push factors drive people from the origin; pull factors attract them to the destination. Out-migration sources are often Uttar Pradesh–Bihar; destinations are often Maharashtra–Delhi–Gujarat.
-20. A **census town** needs population **≥5,000**, density **≥400/km²**, and **≥75%** of **male main workers** in non-agriculture.
-21. Census 2011 listed **53** million-plus urban agglomerations. Kanpur crossed the million mark in **1971**; Lucknow in **1981**. 2011 UP UA order is **Kanpur > Lucknow > Ghaziabad > Agra**.
-22. Uttar Pradesh district facts (2011): **Prayagraj** most populous; **Ghaziabad** densest; **Jaunpur** among higher sex-ratio districts; **Shrawasti** lowest female literacy.
-23. Uttar Pradesh holds about **16.5%** of India’s population. Rural share ~**77.7%** vs India **68.84%**. Urban share ~**22.3%** vs India **31.16%**. State sex ratio **912** vs India **943**. Literacy ~**67.7%** vs India **74.04%**.
+
+14. World Population Day (**11 July**) and UNFPA’s World Population Report are the usual international anchors — not IMF or WHO as the report house.
+
+### Part B: Census Milestones, Spatial Distribution & Density Formulations
+
+15. India’s first non-synchronous census was in **1872** (some papers key **1871**). The first **synchronous** all-India census was in **1881**.
+
+16. **1921** is the **Great Divide** year of Indian census history. **2011** was the **15th** census and the **7th** after Independence.
+
+17. **Year of the Great Divide (1921)**: In the 1911–1921 decade, India recorded a negative decadal population growth rate of **-0.31%** (population dropped by ~7.7 lakh) due to the Spanish Flu pandemic of 1918 and severe famines; 1921 marks the transition from stagnant to steady growth.
+
+18. Census 2011 India population was about **121.09 crore**. Decadal growth **2001–11** was **17.64%** (often rounded **17.7%**).
+
+19. Keep **Census 2011** numbers until **Census 2027** results replace them. UN estimates that India became most populous around **2023** do not rewrite the 2011 tables.
+
+20. Arithmetic density is **population / total area**. India’s 2011 arithmetic density is **382** persons per km².
+
+21. **Demographic Density Formulations**:
+    - **Arithmetic Density:** Total Population / Total Land Area.
+    - **Physiological Density:** Total Population / Net Sown Area.
+    - **Agricultural Density:** Total Agricultural Population / Net Sown Area.
+
+22. Physiological density rises when net sown area is scarce relative to population — useful for comparing pressure on farmland across States.
+
+23. Among States, **Bihar** has the highest density (**1106**). **Arunachal Pradesh** has the lowest State density (**17**). Uttar Pradesh is **829**. Delhi UT is very dense but is not a “lowest density State” answer.
+
 24. Crowded belts are the Ganga plain and coasts. Sparse belts are the Himalaya, North-East hills, Thar and dry interior pockets.
-25. Keep **Census 2011** numbers until **Census 2027** results replace them. UN estimates that India became most populous around **2023** do not rewrite the 2011 tables.
-26. A broad-base population pyramid signals high fertility. Ageing shows earlier in southern States than in the high-fertility northern belt.
-27. Occupational structure is taught as primary / secondary / tertiary. Primary still takes a large share of India’s workforce, with a slow shift toward secondary and tertiary.
-28. **CBR** and **CDR** are expressed **per thousand** of population; **TFR** is children **per woman**. Do not mix the units.
-29. Demographic Transition stages: high birth–high death → falling death (boom) → falling birth → low birth–low death.
-30. Age structure teaching bands are often **0–14**, **15–59** (workers) and **60+**.
-31. **Lorenz curve** is used for **income inequality**, not literacy or sex ratio.
-32. **Social capillarity** is linked to **Arsène Dumont** — aspiration and smaller families — distinct from Henry George’s social mal-adjustment tag.
-33. Literacy in Census 2011 is counted for age **7+**. Do not swap with school-enrolment rates or 0–6 literacy claims.
-34. Physiological density rises when net sown area is scarce relative to population — useful for comparing pressure on farmland across States.
-35. Million-city / UA stems use the **2011** Mumbai > Delhi > Kolkata order; the **2001** Mumbai > Kolkata > Delhi order is a trap.
-36. Sex ratio improved from **933 (2001)** to **943 (2011)**; child sex ratio worsened from **927** to **919** — keep the opposite directions.
-37. Highest urban % among States in the usual set is **Goa**; lowest urban % among large teaching States often points to **Himachal Pradesh**.
-38. SC absolute leader is **Uttar Pradesh**; SC proportion leader is often **Punjab**. ST absolute leader is **Madhya Pradesh**; ST proportion leaders include **Lakshadweep / Mizoram**.
-39. Natural increase can be high even when migration is low; induced change can reshape city growth without a high CBR–CDR gap.
-40. World Population Day (**11 July**) and UNFPA’s World Population Report are the usual international anchors — not IMF or WHO as the report house.
-41. Replacement fertility **2.1** is the long-run stationarity bench; NFHS-5 ~**2.0** means India is near/below replacement in the survey, while Census 2011 still frames older stems.
-42. Dependency ratio rises when the share of children and aged grows relative to **15–59** workers — the dividend fades as ageing advances.
-43. Rural→urban migration is highly visible in metros, but **rural→rural** remains the largest internal stream in Census teaching.
-44. Distribution factors include terrain, climate, soil, water, minerals, industry, transport and history — not density alone.
-45. Census town ≠ always a municipality; statutory town and census town are separate urban doors into the urban count.
 
+25. Distribution factors include terrain, climate, soil, water, minerals, industry, transport and history — not density alone.
 
----
-46. **Year of the Great Divide (1921)**: In the 1911–1921 decade, India recorded a negative decadal population growth rate of **-0.31%** (population dropped by ~7.7 lakh) due to the Spanish Flu pandemic of 1918 and severe famines; 1921 marks the transition from stagnant to steady growth.
-47. **Child Sex Ratio (0–6 Years) 2011**: India's child sex ratio stood at **919 girls per 1,000 boys** (down from 927 in 2001); **Arunachal Pradesh (#1 highest, 972)** followed by Mizoram (970); **Haryana recorded the lowest (834)**.
-48. **Scheduled Caste (SC) Demographics 2011**: Scheduled Castes constitute **16.6% (20.14 crore)** of India's population; **Uttar Pradesh** holds the largest absolute SC population (~4.14 crore); **Punjab** has the highest percentage of SC population (31.9%).
-49. **States with NO Scheduled Castes**: There are NO Scheduled Castes notified in **Nagaland, Mizoram, Lakshadweep, and Andaman & Nicobar Islands**.
-50. **Urban Population 2011**: India's urban population was **377.1 million (31.16%)**; **Goa** is the most urbanized state by percentage (62.2%), followed by Mizoram (52.1%) and Tamil Nadu (48.4%); **Maharashtra** holds the largest absolute urban population (5.08 crore).
+### Part B: State-Wise Population Metrics: Density, Decadal Growth & Sex Ratio
+
+26. **Uttar Pradesh** is the most populous State and has the largest rural population. **Sikkim** is the least populous State. **Nagaland** showed negative growth in 2001–11.
+
+27. Uttar Pradesh holds about **16.5%** of India’s population. Rural share ~**77.7%** vs India **68.84%**. Urban share ~**22.3%** vs India **31.16%**. State sex ratio **912** vs India **943**. Literacy ~**67.7%** vs India **74.04%**.
+
+### Part C: Literacy Patterns, Child Sex Ratio (0-6 Years) & Demographic Transition
+
+28. Uttar Pradesh district facts (2011): **Prayagraj** most populous; **Ghaziabad** densest; **Jaunpur** among higher sex-ratio districts; **Shrawasti** lowest female literacy.
+
+### Part C: Sex Ratio Dynamics, Literacy Patterns & Social Caste Composition
+
+29. Core 2011 figures: sex ratio **943**, child sex ratio **919**, literacy **74.04%** (age **7+**), urban share **31.16%**. SC ~**16.6%**; ST ~**8.6%**.
+
+30. Sex ratio improved from **933 (2001)** to **943 (2011)**; child sex ratio worsened from **927** to **919** — keep the opposite directions.
+
+31. Highest State sex ratio is **Kerala**. Among States in the usual 2011 set, lowest sex ratio is **Haryana**. Lowest child sex ratio (rural + urban) is also **Haryana**.
+
+32. **Child Sex Ratio (0–6 Years) 2011**: India's child sex ratio stood at **919 girls per 1,000 boys** (down from 927 in 2001); **Arunachal Pradesh (#1 highest, 972)** followed by Mizoram (970); **Haryana recorded the lowest (834)**.
+
+33. **Census Literacy Definition**: In the Census of India, the effective literacy rate is computed strictly for the **population aged 7 years and above** who can both read and write with understanding in any language.
+
+34. SC absolute leader is **Uttar Pradesh**; SC proportion leader is often **Punjab**. ST absolute leader is **Madhya Pradesh**; ST proportion leaders include **Lakshadweep / Mizoram**.
+
+35. **Scheduled Caste (SC) Demographics 2011**: Scheduled Castes constitute **16.6% (20.14 crore)** of India's population; **Uttar Pradesh** holds the largest absolute SC population (~4.14 crore); **Punjab** has the highest percentage of SC population (31.9%).
+
+36. **States with NO Scheduled Castes**: There are NO Scheduled Castes notified in **Nagaland, Mizoram, Lakshadweep, and Andaman & Nicobar Islands**.
+
+37. Occupational structure is taught as primary / secondary / tertiary. Primary still takes a large share of India’s workforce, with a slow shift toward secondary and tertiary.
+
+### Part D: Migration Typology, Settlement Geography & Urbanization Trends
+
+38. The largest internal migration stream is **rural → rural**. Female migration is often for marriage; male migration is often for work. **Immigration** = in; **emigration** = out.
+
+39. Push factors drive people from the origin; pull factors attract them to the destination. Out-migration sources are often Uttar Pradesh–Bihar; destinations are often Maharashtra–Delhi–Gujarat.
+
+40. Natural increase can be high even when migration is low; induced change can reshape city growth without a high CBR–CDR gap.
+
+41. A **census town** needs population **≥5,000**, density **≥400/km²**, and **≥75%** of **male main workers** in non-agriculture.
+
+42. Census town ≠ always a municipality; statutory town and census town are separate urban doors into the urban count.
+
+### Part D: SC/ST Demographic Distribution, Spatial Disparities & Population Policy
+
+43. Urbanisation acceleration in the classic curve is linked to the **second stage** of demographic transition. Among religions, **Jains** are the most urbanised.
+
+44. **Urban Population 2011**: India's urban population was **377.1 million (31.16%)**; **Goa** is the most urbanized state by percentage (62.2%), followed by Mizoram (52.1%) and Tamil Nadu (48.4%); **Maharashtra** holds the largest absolute urban population (5.08 crore).
+
+45. Highest urban % among States  is **Goa**; Himachal Pradesh has the lowest urban percentage (10.03%), followed by Bihar (11.29%).
+
+46. Census 2011 listed **53** million-plus urban agglomerations. Kanpur crossed the million mark in **1971**; Lucknow in **1981**. 2011 UP UA order is **Kanpur > Lucknow > Ghaziabad > Agra**.
+
+47. **Ranking of Million-Plus Urban Agglomerations (Census 2011)**: Greater Mumbai (18.4 million) > Delhi UA (16.3 million) > Kolkata UA (14.1 million) > Chennai UA (8.7 million) > Bengaluru UA (8.5 million) > Hyderabad UA (7.7 million).
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -327,7 +385,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Stability target year is **2045**.
 
-**Logic:** Do not confuse with SDG 2030 horizons.</div>
+**Logic:** The National Population Policy 2000 set the long-term objective of achieving a stable population by 2045.</div>
   </div>
 </div>
 
@@ -336,7 +394,7 @@ hide:
     <span class="pyq-num">Q10</span>
     <span class="pyq-badge">UPPCS Prelims 2019</span>
   </div>
-  <div class="pyq-stem">Which religion is the most urbanised in the usual Census teaching set?</div>
+  <div class="pyq-stem">According to Census 2011 data, which major religious community in India has the highest proportion of its population residing in urban areas?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Hindus</div><div class="pyq-opt"><span class="opt-letter">B</span> Muslims</div><div class="pyq-opt"><span class="opt-letter">C</span> Christians</div><div class="pyq-opt"><span class="opt-letter">D</span> Jains</div>
   </div>
@@ -429,7 +487,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Positive checks raise mortality; preventive checks reduce fertility.
 
-**Logic:** Swap of the two check types is the classic trap.</div>
+**Logic:** Swap of the two check types is the common pitfall.</div>
   </div>
 </div>
 
@@ -463,7 +521,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Acceleration is classically linked to the **second** stage.
 
-**Logic:** Stage-3/4 keys are common distractors.</div>
+**Logic:** India is currently transitioning through Stage 3 (late expanding / declining birth rate with low death rate) of the Demographic Transition Model.</div>
   </div>
 </div>
 
@@ -489,15 +547,13 @@ hide:
     <span class="pyq-num">Q19</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Which State showed negative decadal growth in 2001–11?</div>
+  <div class="pyq-stem">According to the 2011 Census, which Indian State recorded the highest decadal population growth rate during 2001–2011?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Kerala</div><div class="pyq-opt"><span class="opt-letter">B</span> Goa</div><div class="pyq-opt"><span class="opt-letter">C</span> Nagaland</div><div class="pyq-opt"><span class="opt-letter">D</span> Sikkim</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Bihar</div><div class="pyq-opt"><span class="opt-letter">B</span> Meghalaya</div><div class="pyq-opt"><span class="opt-letter">C</span> Arunachal Pradesh</div><div class="pyq-opt"><span class="opt-letter">D</span> Uttar Pradesh</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Nagaland** recorded negative growth (−0.6%).
-
-**Logic:** Kerala/Goa are low-growth, not negative; Sikkim is least populous, not negative-growth.</div>
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> During 2001–2011, Meghalaya registered the highest decadal population growth rate among states at 27.95%, followed by Arunachal Pradesh (26.03%) and Bihar (25.42%). Dadra and Nagar Haveli recorded highest among UTs (55.88%).</div>
   </div>
 </div>
 

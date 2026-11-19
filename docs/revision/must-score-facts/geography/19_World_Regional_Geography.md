@@ -20,59 +20,179 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. Continent area order: **Asia > Africa > North America > South America > Antarctica > Europe > Australia/Oceania**.
-2. The **Nobi** and **Kanto** plains are in **Japan**, not Korea.
-3. Iraq’s **Sunni Triangle** is **Baghdad, Tikrit, and Ramadi**. **Basra** (Shia south) is the trap.
-4. West Asia mountains west to east: **Pontic → Zagros → Hindu Kush → Karakoram**.
-5. Central Asia capitals: Uzbekistan **Tashkent**, Tajikistan **Dushanbe**, Kyrgyzstan **Bishkek**, Turkmenistan **Ashgabat**, Kazakhstan **Astana**.
-6. The **Kara Kum** desert is in **Turkmenistan**. **Kyzylkum** is the neighbouring “red sand” pair often contrasted with Kara Kum.
-7. **Borneo** is shared by Indonesia, Malaysia, and Brunei and is **not** a volcanic island dump.
-8. Philippines cane and coconut history fact: **Spanish and Americans** (not British/Dutch as the first key).
-9. Korea: **Seoul** south, **Pyongyang** north, roughly the **38th parallel**. Nobi/Kanto are not Korean plains.
-10. Palestine map: **Gaza** on the Egypt side, **West Bank** on the Jordan side, with the **Jordan River / Dead Sea** belt.
-11. Western Europe has **westerlies** and rain in **all months** (not Mediterranean winter-only).
-12. The **Suez Canal** shortened the India–Europe sea route by about **7000 km**.
-13. **Cape Verde**’s capital is **Praia**. **Bamako** is Mali’s capital — do not swap them.
-14. Maghreb capitals: Morocco **Rabat**, Algeria **Algiers**, Tunisia **Tunis**. Maghreb ≠ Sahel.
-15. Brazil points: **Selva** rainforest and **Terra Roxa** coffee soil are both true.
-16. Australia’s **interior is desert**. The **north is tropical**, not temperate. The **Darling Range** lies in **south-west** Australia.
-17. India’s operational Antarctic stations are **Maitri** and **Bharati**. **Dakshin Gangotri** is not the operational answer.
-18. **Madeira** is Atlantic Portugal and is **not** Caribbean.
-19. Indonesia west to east: **Sumatra → Java → Bali → Lombok**.
-20. The **Mekong** delta is in **southern Vietnam**, not Cambodia.
-21. South America’s landlocked pair is **Bolivia** and **Paraguay**. Uruguay, Peru, and Suriname have coasts.
-22. **Igarka** is in **Russia**, not China.
-23. New Zealand’s capital is **Wellington**. NZ has North and South Islands with **Cook Strait** and is **not** an Australian state.
-24. **Ethiopia** is landlocked after Eritrea’s secession; **Eritrea** holds the Red Sea coast. The Horn is Ethiopia–Somalia–Eritrea–Djibouti.
-25. Only **double-landlocked** states in the usual set are **Uzbekistan** and **Liechtenstein**.
-26. Capitals that are not the country’s most-famous tourist city: Turkey **Ankara**, Australia **Canberra**, Brazil **Brasília**, UAE **Abu Dhabi**, NZ **Wellington**.
-27. Boundary parallels: **38th** ≈ Koreas; **49th** ≈ Canada–USA (western land border).
-28. South Asia map: Nepal and Bhutan are landlocked; Maldives and Sri Lanka are islands; **Kabul** is Afghanistan’s capital.
-29. The Caucasus trio is Georgia–Armenia–Azerbaijan; Istanbul is not Turkey’s capital (**Ankara** is).
-30. **Esperanto** is an artificial world auxiliary language. **Tamil** is an official language of **Singapore**. **Bahasa** = Indonesia (not Thailand).
-31. Spanish is official in Chile/Colombia/Cuba — **not** Congo. Mandarin leads classic L-1 speaker counts; English often leads total L-1+L-2.
-32. Great Lakes west→east: **Superior → Michigan → Huron → Erie → Ontario**. The St Lawrence is the seaway outlet.
-33. Sahel is the semi-arid belt south of the Sahara — not the same as Maghreb (Morocco–Algeria–Tunisia).
-34. Alaska is USA; Greenland is Denmark politically / North America geographically.
-35. East Asia flash cards: Japan’s **Honshu** is the main island; Korea split near the **38th parallel**; China’s capital is **Beijing** (not Shanghai).
-36. Pontic = northern Turkey; Zagros = western Iran — keep the west→east mountain ladder ordered.
-37. ASEAN map diet often tests mainland SE Asia vs island SE Asia; Mekong countries vs maritime chokepoints (Malacca).
-38. Caribbean vs Atlantic island trap: Madeira/Cape Verde are Atlantic African/Portuguese tags, not West Indies.
-39. Landlocked Africa after Eritrea: Ethiopia; South America: Bolivia and Paraguay — do not add Uruguay.
-40. Astana (Kazakhstan) and Ashgabat (Turkmenistan) capital swaps are common Central Asia traps with Tashkent/Dushanbe/Bishkek.
-41. Palestine neighbours include Israel, Jordan, Egypt, Lebanon and Syria — map units remain West Bank and Gaza.
-42. Northern Australia tropical climate ≠ temperate — a frequent Australia climate stem.
-43. Cook Strait separates NZ North and South Islands; it is not an Australian state boundary.
-44. Double-landlocked means every neighbour is landlocked — Uzbekistan (Central Asia) and Liechtenstein (Europe).
-45. Igarka’s Russia tag pairs with other “not China” Siberian place traps in world regional stems.
+### Part A: Regional Geography of Asia & the Middle East (Levant, Gulf, Central Asian Steppes)
 
+1. **Central Asian Republics & National Capitals**:
+    - **Kazakhstan:** Capital is **Astana** (briefly renamed Nur-Sultan); world's largest landlocked country.
+    - **Uzbekistan:** Capital is **Tashkent**; one of only two double-landlocked countries in the world.
+    - **Turkmenistan:** Capital is **Ashgabat**; largely covered by the Karakum Desert.
+    - **Kyrgyzstan:** Capital is **Bishkek**; mountainous nation traversed by the Tian Shan.
+    - **Tajikistan:** Capital is **Dushanbe**; rugged Pamir Knot territory.
 
----
-46. **Baltic States**: Refers collectively to the three northeastern European nations bordering the Baltic Sea: **Estonia, Latvia, and Lithuania**; formerly Soviet republics, now EU and NATO members.
-47. **Benelux (Low Countries)**: Politico-economic union of three neighboring coastal nations in Western Europe: **Belgium, the Netherlands, and Luxembourg**; situated on low-lying Rhine–Meuse delta plain.
-48. **Balkan Peninsula**: Geographic region in Southeastern Europe bounded by the Adriatic, Ionian, Aegean, and Black seas; encompasses **Greece, Albania, Bulgaria, Serbia, Croatia, Bosnia & Herzegovina, Montenegro, North Macedonia, and Romania**.
-49. **Golden Crescent & Golden Triangle**: Two major illicit opium-producing regional triangles in Asia; **Golden Crescent** comprises **Iran, Afghanistan, and Pakistan**; **Golden Triangle** comprises **Myanmar, Laos, and Thailand** (meeting at the Ruak and Mekong rivers).
-50. **India's Antarctic Stations**: India operates two permanent research stations in Antarctica: **Maitri** (established 1989 in the Schirmacher Oasis) and **Bharati** (established 2012 in the Larsemann Hills); India's first station, **Dakshin Gangotri (1983)**, was abandoned after being buried under ice.
+2. **Central Asian Sand Deserts**:
+    - **Karakum Desert ('Black Sand'):** Located in **Turkmenistan**; covers ~70% of the country; features the Darvaza natural gas crater.
+    - **Kyzylkum Desert ('Red Sand'):** Spans **Uzbekistan and Kazakhstan** in the historic interfluvial plain between the Amu Darya and Syr Darya rivers.
+
+3. **Double-Landlocked Nations of the World**:
+    - A double-landlocked country is defined as a landlocked nation entirely surrounded by other landlocked nations.
+    - Only **two** double-landlocked countries exist globally:
+        * **Uzbekistan** (Central Asia) — surrounded by Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan, and Turkmenistan.
+        * **Liechtenstein** (Europe) — surrounded by Switzerland and Austria.
+
+4. **Middle East Geopolitical Enclaves & Water Bodies**:
+    - **Gaza Strip:** Coastal enclave on the Mediterranean Sea bordering Egypt to the southwest and Israel to the north and east.
+    - **West Bank:** Landlocked territory bounded by Israel to the west and the Jordan River and Dead Sea to the east.
+    - **Golan Heights:** Strategically elevated basaltic plateau in SW Syria, occupied by Israel since the 1967 Six-Day War.
+    - **Dead Sea:** Hyper-saline endorheic lake (~34% salinity) shared by Israel, the West Bank, and Jordan; its shoreline is the lowest land point on Earth (-430 m).
+
+5. **Iraq Regional Topography & Port Cities**:
+    - **'Sunni Triangle':** Densely populated region in northwest-central Iraq roughly bounded by **Baghdad, Tikrit, and Ramadi**.
+    - **Basra:** Principal port and commercial city of southern Iraq, situated along the Shatt al-Arab waterway near the Persian Gulf.
+
+6. **West Asian Mountain Ladder (West to East)**:
+    - **Pontic Mountains:** Coastal range across northern Turkey along the Black Sea.
+    - **Zagros Mountains:** Extensive fold-and-thrust mountain belt in western and southern Iran.
+    - **Hindu Kush:** Mountain system extending across Afghanistan and northwestern Pakistan.
+    - **Karakoram & Himalayas:** Northern South Asia terminating at the eastern syntaxial bend.
+
+7. **Golden Crescent & Golden Triangle (Asian Opium Belts)**:
+    - **Golden Crescent:** Major illicit opium production region in Southwest Asia encompassing **Iran, Afghanistan, and Pakistan**.
+    - **Golden Triangle:** Illicit opium production area in Southeast Asia where the borders of **Myanmar, Laos, and Thailand** meet at the confluence of the Ruak and Mekong rivers.
+
+8. **East Asian Regional Geography & Plains**:
+    - **Japanese Plains:** **Kanto Plain** (largest plain in Japan, surrounds Tokyo) and **Nobi Plain** (surrounds Nagoya) are located on **Honshu** island.
+    - **Korean Demarcation:** The Korean Peninsula is divided into North Korea (capital: Pyongyang) and South Korea (capital: Seoul) roughly along the **38th Parallel north** (Demilitarized Zone).
+
+9. **Southeast Asian Archipelagos & Stepping Stones**:
+    - **Indonesian Islands (West to East):** **Sumatra → Java → Bali → Lombok** (separated by the Lombok Strait, representing Wallace's biogeographical line).
+    - **Borneo Island:** The third-largest island in the world, shared among three countries: **Indonesia (Kalimantan), Malaysia (Sabah & Sarawak), and Brunei**.
+
+10. **Southeast Asian Drainage & Colonial Spheres**:
+    - **Mekong River Delta:** Major agricultural rice bowl located in **southern Vietnam** (not Cambodia), discharging into the South China Sea.
+    - **Colonial Agricultural Development:** Sugarcane and coconut plantations in the Philippines were developed under Spanish and American rule; spices and rubber in Indonesia were developed under the Dutch; rubber in Malaya was developed under the British.
+
+11. **Siberian Geopolitical Topography**:
+    - **Igarka:** Historic Arctic river port city situated on the Yenisey River in Krasnoyarsk Krai, **Russia** (Siberia), located north of the Arctic Circle.
+
+12. **South Asian Regional Cartography**:
+    - Landlocked Himalayan nations: **Nepal** (capital: Kathmandu) and **Bhutan** (capital: Thimphu).
+    - Island democracies: **Sri Lanka** (Colombo/Sri Jayawardenepura Kotte) and **Maldives** (Malé).
+    - Trans-Himalayan neighbor: **Afghanistan** (capital: Kabul).
+
+### Part B: Regional Geography of Europe (Fennoscandia, Iberia, Balkans, Low Countries)
+
+13. **Baltic States**:
+    - Refers collectively to the three sovereign nations bordering the eastern Baltic Sea: **Estonia, Latvia, and Lithuania**; former Soviet republics, now members of the EU and NATO.
+
+14. **Scandinavia vs. Fennoscandia**:
+    - **Scandinavia (Strict Geographic/Cultural):** Comprises **Norway, Sweden, and Denmark**.
+    - **Fennoscandia:** Broader physical region encompassing the Scandinavian Peninsula (Norway and Sweden), Finland, and the Kola Peninsula and Karelia of Russia.
+
+15. **Benelux (The Low Countries)**:
+    - Politico-economic union of three neighboring coastal nations in Western Europe: **Belgium, the Netherlands, and Luxembourg**; situated on the low-lying delta of the Rhine, Meuse, and Scheldt rivers.
+
+16. **Balkan Peninsula**:
+    - Southeastern European region bounded by the Adriatic, Ionian, Aegean, and Black seas; encompasses **Greece, Albania, Bulgaria, Serbia, Croatia, Bosnia & Herzegovina, Montenegro, North Macedonia, and Romania**.
+
+17. **Iberian Peninsula**:
+    - Southwestern European peninsula occupied primarily by **Spain and Portugal** (along with Andorra, Gibraltar, and a small part of France); separated from the rest of continental Europe by the Pyrenees Mountains.
+
+18. **European Maritime Climate vs. Mediterranean Climate**:
+    - **Western Maritime Europe:** Influenced year-round by prevailing Westerlies and the warm North Atlantic Drift; receives precipitation in **all months** with moderate temperature ranges.
+    - **Mediterranean Europe:** Experiences hot, dry summers under subtropical high pressure and mild, wet winters from the southward shift of the Westerlies.
+
+19. **European Political Capitals & Enclaves**:
+    - **Turkey:** Capital is **Ankara** (situated on the central Anatolian plateau), while Istanbul is the largest city and historic commercial hub.
+    - **Switzerland:** Federal city and de facto capital is **Bern** (not Geneva or Zurich).
+    - **Netherlands:** Constitutional capital is **Amsterdam**, while the seat of government and parliament is **The Hague** (*'s-Gravenhage*).
+
+20. **Caucasus Trio**:
+    - Transcontinental region between the Black Sea and Caspian Sea encompassing three sovereign states: **Georgia (Tbilisi), Armenia (Yerevan), and Azerbaijan (Baku)**.
+
+### Part C: Regional Geography of Africa & the Americas (Rift Valley, Sahel, Pampas, Great Plains)
+
+21. **The Maghreb Region**:
+    - Traditional geographic designation for northwestern Africa bordering the Mediterranean Sea and Atlantic Ocean, strictly comprising **Morocco (Rabat), Algeria (Algiers), and Tunisia (Tunis)**; characterized by the Atlas Mountains and Mediterranean climate.
+
+22. **The Sahel Ecotone**:
+    - Semi-arid biogeographic belt and transitional zone directly south of the Sahara Desert, stretching ~5,400 km from the Atlantic Ocean to the Red Sea (Senegal, Mauritania, Mali, Burkina Faso, Niger, Nigeria, Chad, Sudan, and Eritrea); Alliance of Sahel States (AES) formed by Mali, Burkina Faso, and Niger.
+
+23. **The Horn of Africa & Landlocked Ethiopia**:
+    - Easternmost extension of the African continent comprising **Djibouti, Eritrea, Ethiopia, and Somalia**.
+    - **Ethiopia:** The most populous landlocked country in the world; lost its direct Red Sea coastline following the independence of **Eritrea** in 1993.
+
+24. **Suez Canal Geopolitical Impact**:
+    - Artificial sea-level waterway in Egypt opened in November 1869 across the Isthmus of Suez; connects the Mediterranean Sea directly to the Red Sea, eliminating the circumnavigation of Africa via the Cape of Good Hope and shortening the maritime route between Western Europe and India by ~**7,000 km**.
+
+25. **African National Capitals**:
+    - **Mali:** **Bamako** (situated on the upper Niger River).
+    - **Cape Verde (Cabo Verde):** **Praia** (located on Santiago Island in the Atlantic Ocean).
+    - **Nigeria:** **Abuja** (planned capital established in 1991, replacing Lagos).
+    - **Côte d'Ivoire:** **Yamoussoukro** (official political capital, while Abidjan remains the economic metropolis).
+
+26. **North American Great Lakes System (West to East)**:
+    - Five interconnected freshwater lakes forming the largest surface freshwater system on Earth:
+        * **Lake Superior → Lake Michigan → Lake Huron → Lake Erie → Lake Ontario**.
+        * **Lake Michigan** is the only one of the five located entirely within the United States; the other four straddle the US–Canada international boundary.
+        * Drained into the Atlantic Ocean via the **St. Lawrence River**.
+
+27. **International Boundary Parallels**:
+    - **49th Parallel North:** Serves as the international boundary between **Canada and the United States** from Lake of the Woods west to the Strait of Georgia; longest undefended border in the world.
+    - **38th Parallel North:** Historic post-WWII demarcation line between **North Korea and South Korea**.
+
+28. **South American Landlocked Nations**:
+    - Only **two** countries in South America are landlocked: **Bolivia** (lost its Pacific coast in the War of the Pacific, 1879–1884) and **Paraguay**.
+    - All other South American sovereign states (including Uruguay, Peru, Chile, Suriname, and Guyana) possess maritime coastlines.
+
+29. **South American Regional Biomes & Soils**:
+    - **Selva:** Dense equatorial evergreen tropical rainforest of the Amazon River Basin.
+    - **Terra Roxa:** Highly fertile, dark-reddish basaltic soil of the São Paulo plateau in Brazil, renowned for extensive coffee plantations.
+    - **Pampas:** Temperate agricultural and pastoral grassland plains of Argentina and Uruguay.
+    - **Altiplano:** High-altitude plateau basin between the Andean ranges in Bolivia and Peru.
+
+30. **National Capitals That Are Not the Largest Tourist Cities**:
+    - **Brazil:** Capital is **Brasília** (planned inland federal capital), not Rio de Janeiro or São Paulo.
+    - **Australia:** Capital is **Canberra** (purpose-built federal capital), not Sydney or Melbourne.
+    - **United States:** Capital is **Washington, D.C.**, not New York City.
+    - **Canada:** Capital is **Ottawa**, not Toronto or Montreal.
+    - **United Arab Emirates:** Capital is **Abu Dhabi**, not Dubai.
+
+### Part D: Polar Geography, Oceania, Pacific Ring of Fire & Geopolitical Enclaves
+
+31. **Indian Antarctic Research Stations**:
+    - **Dakshin Gangotri (1983):** India's first permanent base station in Antarctica; decommissioned in 1990 after being buried in ice, currently maintained as a supply depot.
+    - **Maitri (1989):** India's second permanent station, situated in the ice-free Schirmacher Oasis; actively operational (with plans for a modernized green replacement, *Maitri-II*).
+    - **Bharati (2012):** India's state-of-the-art third permanent station, located at Larsemann Hills; operational year-round.
+    - **Himadri (2008):** India's permanent Arctic research base located at Ny-Ålesund, Spitsbergen, Svalbard (Norway).
+
+32. **Regional Geography of Australia**:
+    - **Interior Outback:** Arid desert plateau dominated by subtropical high pressure (Great Victoria, Gibson, Great Sandy Deserts).
+    - **Northern Australia:** Experiences a **tropical monsoonal climate** with heavy summer rainfall and dry winters (not temperate).
+    - **Darling Range:** Low coastal mountain range and escarpment situated in **southwestern Western Australia** near Perth.
+    - **Great Dividing Range:** Eastern highlands running from Cape York to Victoria, acting as the continental drainage divide.
+
+33. **Regional Geography of New Zealand**:
+    - Island nation in the southwestern Pacific consisting of two main islands: **North Island** and **South Island**, separated by **Cook Strait**.
+    - Capital is **Wellington** (situated at the southern tip of the North Island; southernmost national capital city on Earth).
+    - Glaciated Southern Alps dominate the South Island, crowned by **Mount Cook (Aoraki)** at 3,724 m.
+
+34. **Strategic Maritime Chokepoints of the World**:
+    - **Strait of Malacca:** Connects the Indian Ocean and South China Sea between the Malay Peninsula and Sumatra; busiest oil transit passage in Asia.
+    - **Bab-el-Mandeb:** Narrow strait connecting the Red Sea to the Gulf of Aden; guards the southern entrance to the Suez maritime corridor.
+    - **Strait of Hormuz:** Chokepoint connecting the Persian Gulf with the Gulf of Oman and Arabian Sea; handles ~20% of global petroleum liquids consumption.
+    - **Turkish Straits (Bosporus & Dardanelles):** Connect the Black Sea with the Aegean and Mediterranean seas, dividing European and Asian Turkey.
+
+35. **Global Language Geography**:
+    - **Esperanto:** Created in 1887 by Dr. L.L. Zamenhof as an artificial, politically neutral international auxiliary language.
+    - **Singapore Official Languages:** Singapore recognizes four official languages: **English, Malay, Mandarin Chinese, and Tamil**.
+    - **Bahasa:** Official language of Indonesia (*Bahasa Indonesia*) and Malaysia (*Bahasa Melayu*).
+    - **Spanish:** Official language across 18 Latin American nations (Argentina, Chile, Colombia, Cuba, Mexico, Peru, Venezuela, etc.), but **not** in Brazil (Portuguese) or the Democratic Republic of the Congo (French).
+
+36. **Island Sovereignty & Exclaves**:
+    - **Madeira Archipelago:** Autonomous region of **Portugal** situated in the North Atlantic Ocean off the northwest coast of Africa (frequently confused in stems with Caribbean islands).
+    - **Cape Verde (Cabo Verde):** Independent volcanic island nation in the central Atlantic Ocean off the western tip of Senegal.
+    - **Alaska:** Geographic exclave of the United States separated from the lower 48 states by Canada; acquired from the Russian Empire via the Alaska Purchase of 1867.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -288,7 +408,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Capitals that are not the tourist-famous cities.
 
-**Logic:** Istanbul/Sydney/Rio/Auckland are distractors outside the key.</div>
+**Logic:** Ankara is the capital of Turkey (not Istanbul), Canberra is the capital of Australia (not Sydney), and Brasília is the capital of Brazil (not Rio de Janeiro).</div>
   </div>
 </div>
 
@@ -297,7 +417,7 @@ hide:
     <span class="pyq-num">Q7</span>
     <span class="pyq-badge">UPPCS Prelims 2021</span>
   </div>
-  <div class="pyq-stem">Double-landlocked states in the usual set are:</div>
+  <div class="pyq-stem">Which of the following pairs represents the only two double-landlocked countries in the world?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Uzbekistan and Kazakhstan</div><div class="pyq-opt"><span class="opt-letter">B</span> Uzbekistan and Liechtenstein</div><div class="pyq-opt"><span class="opt-letter">C</span> Liechtenstein and Switzerland</div><div class="pyq-opt"><span class="opt-letter">D</span> Bolivia and Paraguay</div>
   </div>
@@ -405,9 +525,9 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> A is false (Igarka = **Russia**); R is true as a teaching note.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> A is false (Igarka is an Arctic river port in **Russia** on the Yenisey); R is true.
 
-**A/R logic:** Place-country misattribution is the stem’s point.</div>
+**A/R logic:** Geographical location matched directly with sovereign country.</div>
   </div>
 </div>
 
@@ -441,7 +561,7 @@ hide:
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> 38th** ≈ Koreas; **49th** ≈ Canada–USA.
 
-**Logic:** Do not invent India–China parallel keys here.</div>
+**Logic:** The Durand Line was demarcated in 1893 between British India and Afghanistan.</div>
   </div>
 </div>
 
@@ -526,6 +646,6 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Cook Strait separates New Zealand’s North and South Islands.
 
-**Logic:** Tasmania’s water is Bass Strait in Australian teaching.</div>
+**Logic:** Bass Strait separates mainland Australia from Tasmania.</div>
   </div>
 </div>

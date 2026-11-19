@@ -14,46 +14,79 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **EIA** studies a project’s likely environmental effects **before** approval. The aim is anticipatory prevention, not reactive cleanup.
+
 2. Legal base is the **Environment (पर्यावरण) (Protection) Act, 1986** (Section **3**). First EIA Notification was **1994**; the current framework is **EIA Notification 2006 (14 September)**.
+
 3. **Environmental Clearance** is mandatory prior clearance for listed projects.
+
 4. **Category A** is appraised centrally by **MoEFCC** (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) through the **EAC**.
+
 5. **Category B** is appraised by **SEIAA** through **SEAC**. **B1** needs full EIA (usually with public hearing); **B2** is simplified.
+
 6. Under a **General Condition**, a Category B project in a sensitive area is treated as Category A.
+
 7. The four (चातुर्याम) classic stages are **screening → scoping → public consultation → appraisal**. Screening applies to Category B only.
+
 8. **Scoping** fixes the **Terms of Reference (ToR)** (संदर्भ की शर्तें) for the EIA study.
+
 9. An EIA report covers baseline, impact prediction, mitigation, and an **Environmental Management Plan (EMP)** (पर्यावरण प्रबंधन योजना).
+
 10. **Rapid EIA** uses one season; **comprehensive EIA** covers all seasons.
+
 11. MoEFCC/SEIAA **grant** EC. EAC/SEAC only **recommend** (सिफारिश). CPCB (केंद्रीय प्रदूषण नियंत्रण बोर्ड)/SPCB set standards and monitor — they do **not** grant EC.
+
 12. **NGT (Act 2010)** hears EC and pollution appeals. **PARIVESH** is MoEFCC’s online EC portal.
+
 13. **SEA** assesses policies, plans, and programmes upstream of projects. India has project-level EIA law but **no standalone SEA statute**.
+
 14. SEA references include the Kiev SEA Protocol **2003** (Espoo family) and the EU SEA Directive.
+
 15. Rio Principle **17** supports EIA for projects with significant impacts.
+
 16. EC must come **before** construction. Ex-post facto clearance is illegal in the standard line.
+
 17. Timeline: Bhopal **1984** → EPA **1986** → EIA Notification **1994** → EIA Notification **2006** → NGT Act **2010** → draft EIA amendment debates **2020** (not a full replacement of 2006).
+
 18. UP examples: Ganga (गंगा) Expressway as Category A; Singrauli TPP expansions; Upper Ganga ESZ plan-level restrictions before project EC.
+
 19. EIA is project-level; SEA is plan/policy-level — do not merge the acronyms.
+
 20. Water Act **1974**/Air Act **1981** create consent regimes; they are **not** the EIA enabling Act (**EPA 1986** (पर्यावरण संरक्षण 1986) is).
+
 21. DEIAA appears in the minor-minerals / B2 district track — not as the Category A central authority.
+
 22. Public consultation includes hearing plus written comments; skipping it on B1 where required is a process defect.
+
 23. EMP is mitigation and monitoring inside the EIA package — not a substitute for the EC grant itself.
+
 24. PARIVESH tracks applications; it does not replace NGT’s appellate role.
+
 25. **Environmental Impact Assessment (EIA)** is a systematic study of a proposed project's likely environmental, social, and health effects **before** major decisions are taken.
-26. **Environmental Clearance (EC)** is mandatory for **listed projects** in the Schedule before construction or land preparation.
-27. **Category A** projects are large, high-impact projects appraised centrally by **MoEFCC** through the **Expert Appraisal Committee (EAC)**.
-28. **Category B** projects are appraised by the **State Environment Impact Assessment Authority (SEIAA)** through the **State Expert Appraisal Committee (SEAC)**.
-29. **Screening** applies to **Category B only** and splits projects into **B1** (full EIA required) or **B2** (no full EIA report).
-30. **Rapid EIA** uses one season of baseline data. **Comprehensive EIA** covers all seasons and is more reliable for monsoon-dry variation.
-31. **CPCB and SPCBs** set pollution standards and monitor compliance. They **do not grant EC**.
-32. **PARIVESH** is MoEFCC's online single-window portal for EC applications and tracking.
-33. **NGT (National Green Tribunal)**, under the **NGT Act 2010**, hears appeals against EC decisions.
-34. **Strategic Environmental Assessment (SEA)** evaluates the environmental consequences of **policies, plans, and programmes (PPP)** at the earliest planning stage.
-35. **SEA sits upstream of EIA**. It asks whether a development path is wise **before** individual projects are designed.
-36. **EIA** can only accept, modify, or reject **one pre-selected project**. It cannot question whether an entire sector plan — such as many dams in one basin — is environmentally sound.
-37. **SEA assesses cumulative impacts** when multiple projects together may overwhelm an ecosystem (पारिस्थितिकी तंत्र) even if each passes individual EIA.
-38. **Public participation** in SEA happens when policy choices are still flexible — earlier and cheaper than late-stage project hearings.
-39. **Rio Declaration (1992) Principle 17** calls for **EIA** for proposed activities with significant adverse impact. It does **not** mandate SEA by name.
-40. **Espoo Convention (1991)** covers **transboundary EIA**. The **SEA Protocol (2003)** signed at **Kiev** extends assessment to plans and programmes.
-41. **India has robust project-level EIA** under the 2006 Notification but **no standalone SEA legislation** as of current law.
+
+26. **Screening** applies to **Category B only** and splits projects into **B1** (full EIA required) or **B2** (no full EIA report).
+
+27. **CPCB and SPCBs** set pollution standards and monitor compliance. They **do not grant EC**.
+
+28. **PARIVESH** is MoEFCC's online single-window portal for EC applications and tracking.
+
+29. **NGT (National Green Tribunal)**, under the **NGT Act 2010**, hears appeals against EC decisions.
+
+30. **Strategic Environmental Assessment (SEA)** evaluates the environmental consequences of **policies, plans, and programmes (PPP)** at the earliest planning stage.
+
+31. **SEA sits upstream of EIA**. It asks whether a development path is wise **before** individual projects are designed.
+
+32. **EIA** can only accept, modify, or reject **one pre-selected project**. It cannot question whether an entire sector plan — such as many dams in one basin — is environmentally sound.
+
+33. **SEA assesses cumulative impacts** when multiple projects together may overwhelm an ecosystem (पारिस्थितिकी तंत्र) even if each passes individual EIA.
+
+34. **Public participation** in SEA happens when policy choices are still flexible — earlier and cheaper than late-stage project hearings.
+
+35. **Rio Declaration (1992) Principle 17** calls for **EIA** for proposed activities with significant adverse impact. It does **not** mandate SEA by name.
+
+36. **Espoo Convention (1991)** covers **transboundary EIA**. The **SEA Protocol (2003)** signed at **Kiev** extends assessment to plans and programmes.
+
+37. **India has robust project-level EIA** under the 2006 Notification but **no standalone SEA legislation** as of current law.
+
 
 ## 📊 Quick Reference Grid
 
@@ -94,7 +127,7 @@ hide:
 
 **Ans: A.** Sustainable carrying capacity requires waste within absorption limits; extraction must be **at or below** regeneration — not above.
 
-**Trap:** EIA stems often embed carrying-capacity logic — statement 2 alone is the sustainable-use rule.</div>
+**Key Distinction: ** EIA stems often embed carrying-capacity logic — statement 2 alone is the sustainable-use rule.</div>
   </div>
 </div>
 
@@ -113,7 +146,7 @@ hide:
 
 **Ans: B.** **MoEFCC** (through EAC recommendation) grants **Category A EC**; CPCB sets standards but does **not** grant clearance.
 
-**Trap:** CPCB is the default wrong pick when stems mention "central environment body."</div>
+**Key Distinction: ** CPCB is the default wrong pick when stems mention "central environment body."</div>
   </div>
 </div>
 
@@ -132,7 +165,7 @@ hide:
 
 **Ans: B.** **Water Act 1974** came first, then **Air Act 1981**, then **EPA 1986** (EIA Notification 2006 derives from EPA).
 
-**Trap:** Swapping Water and Air years (**1981/1974**) is the standard chronology trap.</div>
+**Key Distinction: ** Swapping Water and Air years (**1981/1974**) is the standard chronology trap.</div>
   </div>
 </div>
 
@@ -151,7 +184,7 @@ hide:
 
 **Ans: B.** **EAC/SEAC recommend**; **MoEFCC** (Category A) or **SEIAA** (Category B) **grant** EC.
 
-**Trap:** EAC **does not** issue final clearance — it only appraises and recommends.</div>
+**Key Distinction: ** EAC **does not** issue final clearance — it only appraises and recommends.</div>
   </div>
 </div>
 
@@ -170,7 +203,7 @@ hide:
 
 **Ans: B.** EIA applies to **listed Schedule projects** under EIA Notification 2006 — not all activities.
 
-**Trap:** "All projects" sounds environmentally strict but is **legally false** — only scheduled categories.</div>
+**Key Distinction: ** "All projects" sounds environmentally strict but is **legally false** — only scheduled categories.</div>
   </div>
 </div>
 
@@ -189,7 +222,7 @@ hide:
 
 **Ans: C.** EIA Notification is promulgated under **EPA 1986** Section 3 powers.
 
-**Trap:** Water/Air Acts create **consent regimes** (SPCB) — they do **not** authorise project EC notification.</div>
+**Key Distinction: ** Water/Air Acts create **consent regimes** (SPCB) — they do **not** authorise project EC notification.</div>
   </div>
 </div>
 
@@ -208,7 +241,7 @@ hide:
 
 **Ans: C.** **NGT Act, 2010** established the tribunal; it became operational in **2011**.
 
-**Trap:** EPA **1986** followed Bhopal — NGT came **24 years later**, not the same statute.</div>
+**Key Distinction: ** EPA **1986** followed Bhopal — NGT came **24 years later**, not the same statute.</div>
   </div>
 </div>
 
@@ -227,7 +260,7 @@ hide:
 
 **Ans: B.** SEA evaluates **policies, plans, and programmes (PPP)**; EIA is **project-level**.
 
-**Trap:** India has mandatory **project EIA** but **no standalone SEA statute** — yet SEA concept applies at PPP level internationally.</div>
+**Key Distinction: ** India has mandatory **project EIA** but **no standalone SEA statute** — yet SEA concept applies at PPP level internationally.</div>
   </div>
 </div>
 
@@ -246,7 +279,7 @@ hide:
 
 **Ans: A.** **Espoo Convention (1991)** requires transboundary EIA for projects likely to cause significant cross-border impact.
 
-**Trap:** Gothenburg/CLRTAP = acid rain; Montreal = ODS — Espoo is **EIA-specific**.</div>
+**Key Distinction: ** Gothenburg/CLRTAP = acid rain; Montreal = ODS — Espoo is **EIA-specific**.</div>
   </div>
 </div>
 

@@ -14,55 +14,101 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Environmental degradation (पर्यावरणीय क्षरण) raises disaster risk (deforestation worsens floods and landslides). Disasters also damage ecosystems through erosion, pollution, and forest loss.
+
 2. Flood types include riverine floods on the Ganga (गंगा) plains, flash floods/cloudbursts in Himalaya–Terai (तराई), and urban (नगरीय) waterlogging. UP river facts include Ganga, Yamuna (यमुना), Ghaghara (घाघरा), Rapti (राप्ती), and Gandak (गंडक).
+
 3. **NDMA** (आपदा प्राधिकरण) is under the Disaster Management Act **2005**. The **Prime Minister** chairs NDMA. **NDRF** is the response force. Sendai Framework for disaster risk reduction is **2015**.
+
 4. Drought progresses from **meteorological** (low rain) to **agricultural** (soil moisture) to **hydrological** (rivers and wells). Bundelkhand’s seven UP districts are a chronic drought hotspot.
+
 5. **DPAP** (Drought Prone Areas Programme) is **1973**. Do not date DPAP as **1952**. A rough programme spine is CDP (सीडीपी) 1952 (सामुदायिक विकास) → DPAP 1973 → FWP 1977 → TRYSEM 1979.
+
 6. Landslides need gravity, water, weak slopes, and often vegetation loss. Himalaya and north-eastern hills are core belts. Kedarnath (केदारनाथ) **2013** is the cloudburst–landslide–flood chain fact. Roads, mining, and deforestation are human triggers.
+
 7. Tropical cyclones need warm seas around **26–27°C**. The **Bay of Bengal** produces more than the Arabian Sea. The **eye** is calm; the **eyewall** has the strongest winds; **storm surge** (तूफानी महोर्मि) is the coastal flood killer.
+
 8. Mangroves reduce storm-surge damage. Named cyclone memory often uses Fani (**2019**) and Amphan (**2020**).
+
 9. IMD plains heat-wave idea: about **≥40°C** with departure **+4.5°C to +6.4°C** as heat wave; severe when departure is **≥+6.4°C** or temperature **≥47°C**. Peak is May–June in North India. Urban heat island amplifies cities but is not identical to a heat-wave definition.
+
 10. Forest fires need fuel, oxygen, and ignition. Peak season is roughly March–June. Chir pine needles are a Himalayan fuel fact. FSI issues satellite fire alerts.
+
 11. **Piral Lao–Paise Pao** in Uttarakhand (उत्तराखंड) pays for pine-needle collection to cut fire risk and raise income. It is an Uttarakhand flagship, not a default UP scheme name.
+
 12. NDMA Chair = Prime Minister — a recurring institution fact.
+
 13. Eye ≠ strongest winds. Eyewall holds the violence; eye is the calm core.
-14. Landslides are not “purely natural” when options ignore slope cutting and deforestation.
+
+14. **Anthropogenic Triggers of Landslides**: While high relief, steep slope, and torrential rainfall are primary natural prerequisites, human interventions such as **unscientific road excavation, slope toe cutting, deforestation, and uncontrolled hillside blasting** act as major anthropogenic triggers.
+
 15. Heat wave (IMD criteria) ≠ urban heat island (city microclimate effect), though cities worsen heat stress.
+
 16. DPAP year is **1973**, not the older CDP **1952** tag.
+
 17. Cloudburst is extreme local rain in a short time — often the Himalayan flood trigger neighbour to landslides.
+
 18. Storm surge is sea pushed ashore by cyclone winds — distinct from ordinary astronomical tide.
+
 19. Meteorological drought (मौसमी (मौसम विज्ञान) सूखा) is rainfall failure; agricultural drought (कृषि सूखा) is crop-moisture failure; hydrological drought (जल-वैज्ञानिक सूखा) is stream/groundwater failure. Keep the sequence.
+
 20. Sendai **2015** is the global DRR framework fact beside India’s NDMA architecture.
+
 21. Forest-fire season and chir-pine fuel matter more in Uttarakhand hills than in deep Gangetic floodplain districts.
+
 22. Cyclone naming and Bay of Bengal dominance are coastal facts; UP’s disaster map is flood–drought–heat first.
+
 23. NDRF is the specialised response force; NDMA is the apex policy body chaired by the PM.
+
 24. Bundelkhand drought and Terai/Ganga floods are the two UP geography disaster anchors on this sheet.
+
 25. **Riverine floods** swell slowly over days–weeks on plains. **Flash floods** follow cloudbursts in hills within hours. **Urban flooding** is waterlogging from impervious surfaces and clogged drains.
+
 26. **UP flood rivers:** Ganga, Yamuna, Ghaghara (Saryu), Rapti, Gandak, Gomti** — monsoon inundation of the Gangetic floodplain.
+
 27. **Human amplification:** floodplain encroachment, embankments that raise silted beds, and **deforestation** in catchments that speeds runoff.
+
 28. **Terai flash risk:** Himalayan/Nepal-side catchments can inundate **Pilibhit, Lakhimpur Kheri, Bahraich** rapidly after extreme rain.
+
 29. **Natural flood benefit:** controlled flooding deposits **alluvial (जलोढ़) silt** that renews soil fertility — the problem is uncontrolled flooding of encroached zones.
-30. **Institutions:NDMA (Disaster Management Act 2005)** — **Prime Minister** is Ex-officio Chair; **NDRF** for response; **IMD/CWC (केंद्रीय जल आयोग)** for forecasting; **Sendai Framework 2015** for disaster risk reduction.
-31. **Mitigation:** floodplain zoning, wetland restoration (natural sponges), catchment afforestation, early warning.
-32. **Drought** develops slowly — weeks to months — unlike sudden floods.
-33. **Meteorological drought:** rainfall below long-term normal.
-34. **Agricultural drought:** soil moisture insufficient for crops (even if some rain occurs).
-35. **Hydrological drought:** rivers, lakes, and groundwater below normal after prolonged dry spell.
-36. **Bundelkhand (UP):** seven districts — **Jhansi (झांसी), Lalitpur, Jalaun, Banda, Hamirpur, Mahoba, Chitrakoot (चित्रकूट)** — chronic drought–desertification (मरुस्थलीकरण) hotspot.
-37. **Drought Prone Areas Programme (DPAP)** launched in **1973** — soil conservation, water harvesting, afforestation in dryland districts.
-38. **Feedback loop:** drought kills vegetation → soil exposed → erosion → worse water retention → next drought worse.
-39. **Human triggers:** deforestation (roots bind soil), road cutting/blasting, unplanned hillside construction, mining — landslides are **not purely natural**.
-40. **Earthquake link:** Himalayan seismic shaking can trigger widespread mass failures.
-41. **Downstream risk:** landslide debris can dam (दाम -) rivers; dam-break floods then hit plains including UP Terai.
-42. **Mitigation:** bio-engineering, retaining walls, afforestation, land-use zoning on steep slopes, GSI hazard zonation maps.
-43. **Eye:** calm, clear, low-pressure centre. **Eyewall:** ring of **strongest winds and rain** around the eye. Trap: strongest winds are **not** in the eye.
-44. **Storm surge:** cyclone winds push seawater onshore — often deadlier than wind on flat coasts (Odisha, WB, Bangladesh).
-45. **Bay of Bengal** produces **more frequent and intense** cyclones than the **Arabian Sea** (warmer, shallower, moister waters).
-46. **Mangroves** (e.g. Sundarbans (सुंदरबन)) absorb surge energy — coastal buffer. Deforestation of mangroves increases damage.
-47. **IMD plains criteria:** maximum temperature **≥40°C** with departure **+4.5°C to +6.4°C** = heat wave; departure **≥+6.4°C** or absolute (निरपेक्ष) temp **≥47°C** = **severe heat wave**.
-48. **Urban heat island:** cities stay hotter than surrounding rural areas due to concrete, asphalt, waste heat, and lost greenery — amplifies heat-wave mortality.
-49. **Climate link:** warming makes heat waves more frequent, longer, and hotter (IPCC (आईपीसीसी) AR6).
-50. **Compound risk:** heat + drought raises crop failure and forest-fire fuel dryness; heat + power surge risks blackouts.
+
+30. **Mitigation:** floodplain zoning, wetland restoration (natural sponges), catchment afforestation, early warning.
+
+31. **Drought** develops slowly — weeks to months — unlike sudden floods.
+
+32. **Meteorological drought:** rainfall below long-term normal.
+
+33. **Agricultural drought:** soil moisture insufficient for crops (even if some rain occurs).
+
+34. **Hydrological drought:** rivers, lakes, and groundwater below normal after prolonged dry spell.
+
+35. **Bundelkhand (UP):** seven districts — **Jhansi (झांसी), Lalitpur, Jalaun, Banda, Hamirpur, Mahoba, Chitrakoot (चित्रकूट)** — chronic drought–desertification (मरुस्थलीकरण) hotspot.
+
+36. **Drought Prone Areas Programme (DPAP)** launched in **1973** — soil conservation, water harvesting, afforestation in dryland districts.
+
+37. **Feedback loop:** drought kills vegetation → soil exposed → erosion → worse water retention → next drought worse.
+
+38. **Human triggers:** deforestation (roots bind soil), road cutting/blasting, unplanned hillside construction, mining — landslides are **not purely natural**.
+
+39. **Earthquake link:** Himalayan seismic shaking can trigger widespread mass failures.
+
+40. **Downstream risk:** landslide debris can dam (दाम -) rivers; dam-break floods then hit plains including UP Terai.
+
+41. **Eye:** calm, clear, low-pressure centre. **Eyewall:** ring of **strongest winds and rain** around the eye. Key Distinction: strongest winds are **not** in the eye.
+
+42. **Storm surge:** cyclone winds push seawater onshore — often deadlier than wind on flat coasts (Odisha, WB, Bangladesh).
+
+43. **Bay of Bengal** produces **more frequent and intense** cyclones than the **Arabian Sea** (warmer, shallower, moister waters).
+
+44. **Mangroves** (e.g. Sundarbans (सुंदरबन)) absorb surge energy — coastal buffer. Deforestation of mangroves increases damage.
+
+45. **IMD plains criteria:** maximum temperature **≥40°C** with departure **+4.5°C to +6.4°C** = heat wave; departure **≥+6.4°C** or absolute (निरपेक्ष) temp **≥47°C** = **severe heat wave**.
+
+46. **Urban heat island:** cities stay hotter than surrounding rural areas due to concrete, asphalt, waste heat, and lost greenery — amplifies heat-wave mortality.
+
+47. **Climate link:** warming makes heat waves more frequent, longer, and hotter (IPCC (आईपीसीसी) AR6).
+
+48. **Compound risk:** heat + drought raises crop failure and forest-fire fuel dryness; heat + power surge risks blackouts.
+
 
 ## 📊 Quick Reference Grid
 
@@ -98,7 +144,7 @@ hide:
 
 **Ans: B (2, 4, 1, 3).** Order: **CDP → DPAP → FWP → TRYSEM**.
 
-**Trap:** DPAP **1973** swapped with CDP **1952**.</div>
+**Key Distinction: ** DPAP **1973** swapped with CDP **1952**.</div>
   </div>
 </div>
 
@@ -117,7 +163,7 @@ hide:
 
 **Ans: D (Both 1 and 2).** Both fire-prevention and CM-launch statements are correct.
 
-**Trap:** Assigning the scheme to **UP** instead of Uttarakhand.</div>
+**Key Distinction: ** Assigning the scheme to **UP** instead of Uttarakhand.</div>
   </div>
 </div>
 
@@ -136,7 +182,7 @@ hide:
 
 **Ans: A.** The **Prime Minister** is the ex-officio **NDMA Chairman**.
 
-**Trap:** **Home Minister** — common false association with disaster response.</div>
+**Key Distinction: ** **Home Minister** — common false association with disaster response.</div>
   </div>
 </div>
 
@@ -165,7 +211,7 @@ hide:
 
 **Ans: B (3 4 2 1).** **Baguios–Philippines; Hurricanes–USA; Typhoons–China; Willy-Willies–Australia**.
 
-**Trap:** Swapping **Typhoons** (China) with **Hurricanes** (USA).</div>
+**Key Distinction: ** Swapping **Typhoons** (China) with **Hurricanes** (USA).</div>
   </div>
 </div>
 
@@ -194,7 +240,7 @@ hide:
 
 **Ans: D (2 3 1 4).** Willy-Willies–Australia; Taifu–Japan; Baguio–Philippines; Hurricanes–USA.
 
-**Trap:** **Taifu** (Japan) confused with **Typhoon** generic label only.</div>
+**Key Distinction: ** **Taifu** (Japan) confused with **Typhoon** generic label only.</div>
   </div>
 </div>
 
@@ -213,7 +259,7 @@ hide:
 
 **Ans: C (1, 2 and 4).** Statements 1, 2, and 4 are true.
 
-**Trap:** Statement 3 — India faces floods, cyclones, droughts, landslides, and earthquakes.</div>
+**Key Distinction: ** Statement 3 — India faces floods, cyclones, droughts, landslides, and earthquakes.</div>
   </div>
 </div>
 
@@ -232,7 +278,7 @@ hide:
 
 **Ans: A.** **Sendai Framework is for disaster risk reduction**.
 
-**Trap:** Montreal (ozone) or Kyoto (carbon) cross-topic distractors.</div>
+**Key International Framework:** Disaster risk reduction is governed globally by the **Sendai Framework (2015–2030)**, which succeeded the Hyogo Framework (2005–2015).</div>
   </div>
 </div>
 
@@ -251,7 +297,7 @@ hide:
 
 **Ans: A.** **Cloudburst–landslide–flash flood** cascade.
 
-**Trap:** Pure earthquake or tsunami framing — Kedarnath was hydrometeorological + mass movement.</div>
+**Key Distinction: ** Pure earthquake or tsunami framing — Kedarnath was hydrometeorological + mass movement.</div>
   </div>
 </div>
 
@@ -270,7 +316,7 @@ hide:
 
 **Ans: A.** **Cyclone winds push seawater onshore** as storm surge.
 
-**Trap:** **Eye** is calm — strongest winds and surge occur in the **eyewall**, not the eye.</div>
+**Key Distinction: ** **Eye** is calm — strongest winds and surge occur in the **eyewall**, not the eye.</div>
   </div>
 </div>
 
@@ -289,7 +335,7 @@ hide:
 
 **Ans: B.** The **eyewall** has the **strongest winds**.
 
-**Trap:** **Eye** — calm centre, not maximum wind zone.</div>
+**Key Distinction: ** **Eye** — calm centre, not maximum wind zone.</div>
   </div>
 </div>
 

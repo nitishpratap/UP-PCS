@@ -20,9 +20,39 @@
 | :--- | :--- | :--- |
 | **8th Central Pay Commission** | **Justice Ranjana Prakash Desai** | Appointed **Chairperson** (October 2025); former Supreme Court Judge and Delimitation Commission head. |
 | **53rd Chief Justice of India** | **Justice Surya Kant** | Assumed office on **24 November 2025** as India's 53rd CJI. |
+| **Chief of Defence Staff (CDS)** | **General N. S. Raja Subramani** | Appointed 3rd CDS on **31 May 2026**, succeeding General Anil Chauhan. |
+| **Chief of the Naval Staff (CNS)** | **Vice Admiral Krishna Swaminathan** | Appointed 27th Chief of the Naval Staff (**31 May 2026**). |
+| **Vice Chief of the Naval Staff** | **Vice Admiral Ajay Kochhar** | Appointed 48th Vice Chief of Naval Staff (**29 May 2026**). |
+| **C-in-C Andaman & Nicobar Command (ANC)** | **Vice Admiral Vineet McCarty** | Assumed charge as 20th C-in-C of ANC (**1 June 2026**). |
+| **National Dental Commission (NDC)** | **Dr. Sanjay Tiwari** | Appointed **first Chairperson** of the newly notified NDC (**March 2026**). |
+| **Central Board of Indirect Taxes & Customs (CBIC)** | **Vivek Chaturvedi** | Appointed **Chairman** of CBIC (**1 December 2025**). |
+| **Central Board of Film Certification (CBFC)** | **Shashi Shekhar Vempati** | Appointed **Chairperson** of CBFC (**6 May 2026**). |
+| **Border Security Force (BSF)** | **Praveen Kumar** | Appointed **Director General (DG)** on **14 January 2026**. |
+| **Indo-Tibetan Border Police (ITBP)** | **Shatrujeet Singh Kapoor** | Appointed **Director General (DG)** on **14 January 2026**. |
+| **National Investigation Agency (NIA)** | **Rakesh Agrawal** | Appointed **Director General (DG)** on **14 January 2026**. |
 | **Central Industrial Security Force (CISF)** | **Praveer Ranjan** | Appointed **Director General (DG)**. |
 | **26th Chief Election Commissioner of India** | **Gyanesh Kumar** | Elected **Chair of the Council of Member States of International IDEA** for 2026 in Stockholm, Sweden. |
+| **Attorney General of India** | **R. Venkataramani** | Re-appointed as Attorney General for an extended term of **2 years** (**26 September 2025**). |
+| **Reserve Bank of India (RBI)** | **Rohit Jain** & **Shirish Chandra Murmu** | Appointed **Deputy Governors** of RBI (**May 2026** & **September 2025** respectively). |
+| **Railway Protection Force (RPF)** | **Sonali Mishra** | Appointed **first woman Director General** of RPF (**1 August 2025**). |
+| **Research and Analysis Wing (R&AW)** | **Parag Jain** | Appointed **Chief / Secretary** of R&AW (**July 2025**). |
+| **Vikram Sarabhai Space Centre (VSSC)** | **Dr. A. Rajarajan** | Appointed **Director** of VSSC, Thiruvananthapuram (**1 August 2025**). |
+| **New Development Bank (NDB)** | **Dr. Rajiv Ranjan** | Appointed **Vice President** of NDB (**23 August 2025**). |
 | **India's BRICS Sherpa** | **Sudhakar Dalela** | Led the 1st BRICS Sherpas and Sous-Sherpas meeting under India's 2026 Chairship. |
+
+### Major State Governors & Lt. Governors Reshuffle (March 2026)
+
+| State / UT | Appointee | High-Yield Prelims Detail |
+| :--- | :--- | :--- |
+| **Bihar** | **Lt Gen (Retd) Syed Ata Hasnain** | Appointed Governor of Bihar (**14 March 2026**). |
+| **Nagaland** | **Nand Kishore Yadav** | Appointed Governor of Nagaland (**13 March 2026**). |
+| **Ladakh (UT)** | **Vinay Kumar Saxena** | Appointed 4th Lieutenant Governor of Ladakh (**13 March 2026**). |
+| **West Bengal** | **R. N. Ravi** | Appointed Governor of West Bengal (**12 March 2026**). |
+| **Tamil Nadu** | **Rajendra Vishwanath Arlekar** | Given additional charge as Acting Governor of Tamil Nadu (**12 March 2026**). |
+| **Delhi (NCT)** | **Taranjit Singh Sandhu** | Former Indian Ambassador to the US appointed Lieutenant Governor of Delhi (**11 March 2026**). |
+| **Maharashtra** | **Jishnu Dev Varma** | Appointed Governor of Maharashtra (**10 March 2026**). |
+| **Himachal Pradesh** | **Kavinder Gupta** | Appointed Governor of Himachal Pradesh (**March 2026**). |
+| **Goa** | **P. Ashok Gajapathi Raju** | Former Union Civil Aviation Minister sworn in as Governor of Goa (**July 2025**). |
 
 ### Preeti Saran — CESCR re-election | 2026
 
@@ -62,12 +92,50 @@ Swap mayor names. The 2025 NYC proclamation belongs to **Eric Adams**.
 | **Nepal (Prime Minister)** | **Balendra Shah ("Balen")** | March 2026 | Structural engineer, rapper, and former Mayor of Kathmandu; led Rastriya Swatantra Party (RSP) to victory following the 2025 youth "Gen Z Movement"; became **Nepal's youngest Prime Minister**. |
 | **Nepal (Interim Prime Minister)** | **Sushila Karki** | Late 2025 | Former Chief Justice of Nepal; served as interim Prime Minister, becoming the **first female Prime Minister in Nepal's history**. |
 | **UN General Assembly (81st Session)** | **Khalilur Rahman** | September 2026 | Foreign Minister of **Bangladesh**; elected **President of the 81st UNGA Session** (theme: *"Restoring Trust, Managing Transformation"*). |
+| **New York City (Mayor)** | **Zohran Mamdani** | January 2026 | Sworn in as Mayor of New York City; **first Muslim and first South Asian American Mayor** of NYC. |
+| **UNESCO (Director-General)** | **Khaled El-Enany** | November 2025 | Former Egyptian Minister of Tourism and Antiquities elected Director-General of UNESCO for a 4-year term, succeeding Audrey Azoulay. |
+| **Church of England** | **Dame Sarah Elisabeth Mullally** | January 2026 | Appointed Archbishop of Canterbury; **first female spiritual leader in the Church of England's 1,400-year history**. |
+| **Suriname (President)** | **Jennifer Geerlings-Simons** | July 2025 | Sworn in as Suriname's **first woman President**, succeeding Chandrikapersad Santokhi. |
+| **UK Astronomer Royal** | **Prof. Michele Dougherty** | July 2025 | Appointed UK Astronomer Royal; **first woman in the 350-year history** of the prestigious post. |
+| **American Medical Association (AMA)** | **Dr. Bobby Mukkamala** | June 2025 | First physician of Indian origin elected President of the American Medical Association. |
 | **Albania (Public Procurement)** | **Diella** | September 2025 | **World's first AI-powered Minister** (*Diella* = "sun" in Albanian); integrated into the *e-Albania* digital portal to supervise tenders and curb corruption. |
 | **France (Prime Minister)** | **Sebastien Lecornu** | September 2025 | Appointed Prime Minister of France by President Emmanuel Macron following the resignation of François Bayrou. |
 | **Poland (President)** | **Karol Nawrocki** | August 2025 | Assumed office as President of Poland, succeeding Andrzej Duda after defeating Rafal Trzaskowski. |
 | **Australia (Prime Minister)** | **Anthony Albanese** | May 2025 | Sworn in for a **second term** as Prime Minister of Australia on 13 May 2025. |
 | **Guyana (President)** | **Irfaan Ali** | September 2025 | Re-elected for a second term as President of Guyana (first Muslim head of state in 2020). |
 | **Cameroon (President)** | **Paul Biya** | October 2025 | Re-elected for his **8th consecutive term** at age **92**; remains the **world's oldest serving head of state**. |
+| **Costa Rica (President)** | **Laura Fernandez** | May 2026 | Elected President of Costa Rica. |
+| **Slovenia (Prime Minister)** | **Janez Jansa** | May 2026 | Sworn in as Prime Minister of Slovenia. |
+| **Uganda (President)** | **Yoweri Museveni** | May 2026 | Sworn in for a **7th consecutive term** as President of Uganda. |
+| **Australia (Army Chief)** | **Lt Gen Susan Coyle** | April 2026 | Appointed **first woman Chief of the Australian Army**. |
+| **Hungary (Prime Minister)** | **Peter Magyar** | May 2026 | Leader of Tisza Party elected Prime Minister of Hungary. |
+| **Israel (Mossad Director)** | **Maj Gen Roman Gofman** | April 2026 | Appointed Director of the Institute for Intelligence and Special Operations (Mossad). |
+| **Vietnam (President)** | **To Lam** | April 2026 | Elected President of Vietnam. |
+| **Myanmar (President)** | **Min Aung Hlaing** | April 2026 | Sworn in as President of Myanmar. |
+| **Djibouti (President)** | **Ismail Omar Guelleh** | April 2026 | Re-elected for a **6th term** as President of Djibouti. |
+| **Iraq (President)** | **Nizar Amedi** | April 2026 | Elected President of Iraq. |
+| **Bulgaria (Prime Minister)** | **Rumen Radev** | April 2026 | Elected Prime Minister of Bulgaria. |
+| **Benin (President)** | **Romuald Wadagni** | April 2026 | Elected President of Benin. |
+| **Mongolia (Prime Minister)** | **Nyam-Osoryn Uchral** | March 2026 | Appointed Prime Minister of Mongolia. |
+| **Bangladesh (13th Parliament Speaker)** | **Major (Retd) Hafiz Uddin Ahmed** | March 2026 | BNP leader elected Speaker of the 13th Jatiya Sangsad. |
+| **Chile (President)** | **Jose Antonio Kast** | March 2026 | Elected President of Chile. |
+| **Iran (Supreme Leader)** | **Mojtaba Khamenei** | March 2026 | Chosen as the new Supreme Leader of Iran. |
+| **Netherlands (Prime Minister)** | **Rob Jetten** | February 2026 | Sworn in as Prime Minister of the Netherlands. |
+| **Microsoft Gaming (CEO)** | **Asha Sharma** | February 2026 | Indian-American executive appointed Executive VP and CEO of Microsoft Gaming. |
+| **Bangladesh (Prime Minister)** | **Tarique Rahman** | February 2026 | Bangladesh Nationalist Party (BNP) Chairman sworn in as Prime Minister. |
+| **Venezuela (Acting President)** | **Delcy Rodriguez** | January 2026 | Assumed office as Acting President of Venezuela. |
+| **UNHCR (High Commissioner)** | **Barham Salih** | December 2025 | Former President of Iraq appointed UN High Commissioner for Refugees by UN General Assembly consensus. |
+| **Guinea (President)** | **Mamady Doumbouya** | December 2025 | Elected President of Guinea. |
+| **Czech Republic (Prime Minister)** | **Andrej Babis** | December 2025 | Sworn in as Prime Minister of the Czech Republic. |
+| **NASA (15th Administrator)** | **Jared Isaacman** | December 2025 | Sworn in as the 15th Administrator of NASA. |
+| **INTERPOL (President)** | **Lucas Philippe** | November 2025 | Elected President of the International Criminal Police Organization (INTERPOL) in Lyon, France. |
+| **Ireland (President)** | **Catherine Connolly** | November 2025 | Sworn in as President of Ireland. |
+| **Bolivia (President)** | **Rodrigo Paz Pereira** | November 2025 | Assumed office as President of Bolivia. |
+| **Seychelles (President)** | **Patrick Herminie** | October 2025 | Sworn in as President of Seychelles. |
+| **UK Secret Intelligence Service (MI6)** | **Blaise Metreweli** | October 2025 | Appointed **first woman Chief ('C') in MI6's history**. |
+| **Thailand (Prime Minister)** | **Anutin Charnvirakul** | September 2025 | Sworn in as Prime Minister of Thailand. |
+| **Ukraine (Prime Minister)** | **Yulia Svyrydenko** | July 2025 | Sworn in as Prime Minister of Ukraine. |
+| **Air New Zealand (CEO)** | **Nikhil Ravishankar** | July 2025 | Indian-origin executive appointed CEO of Air New Zealand. |
 
 ---
 
@@ -277,6 +345,74 @@ Do not confuse the retirement age of Supreme Court Judges (**65 years** under Ar
 | **Chief Minister of UT of J&K** | **Omar Abdullah** | Sworn in **16 Oct 2026** (Srinagar) | **First Chief Minister of the Union Territory of Jammu and Kashmir**. |
 | **Deputy Chief Minister of J&K** | **Surinder Kumar Choudhary** | Sworn in **16 Oct 2026** | MLA from Nowshera, representing the Jammu region. |
 | **54th Dadasaheb Phalke Award** | **Mithun Chakraborty** | Conferred **October 2026** | India's highest cinematic honor presented by President Droupadi Murmu. |
+
+---
+
+## Comprehensive Obituaries Compendium (National & International 2025–2026)
+
+> **UPPCS Priority Alert:** Match List and "who among the following passed away recently" questions frequently test field of work, literature, state affiliation, and national honours (Padma / Jnanpith).
+
+### National Obituaries (2025–2026)
+
+| Personality | Date of Passing | Profession / Field of Distinction | Key Honors & Facts for Prelims |
+| :--- | :--- | :--- | :--- |
+| **Vinod Kumar Shukla** | 23 Dec 2025 | Eminent Hindi Novelist & Poet | Conferred **59th Jnanpith Award (2024)**; first writer from Chhattisgarh to win Jnanpith; famed novels: *Deewar Mein Ek Khidki Rahati Thi* (Sahitya Akademi 1999) & *Naukar Ki Kameez*. |
+| **Shivraj Patil** | 12 Dec 2025 | Veteran Parliamentarian & Politician | **10th Speaker of the Lok Sabha (1991–1996)**; former Union Home Minister (2004–2008); former Governor of Punjab and Administrator of Chandigarh. |
+| **Shibu Soren ("Dishom Guru")** | 4 Aug 2025 | Tribal Leader & Founder of JMM | 3-time **Chief Minister of Jharkhand**; former Union Minister for Coal; respected across tribal society as *Dishom Guru*. |
+| **Dharmendra (Dharmendra Singh Deol)** | 24 Nov 2025 | Iconic Bollywood Actor | Debuted with *Dil Bhi Tera Hum Bhi Tere* (1960); awarded **Padma Bhushan (2012)** and Filmfare Lifetime Achievement Award (1997). |
+| **Suman Kalyanpur** | 31 May 2026 | Renowned Playback Singer | Legendary playback singer in Hindi, Marathi, and regional films; awarded **Padma Bhushan (2023)** and Lata Mangeshkar Award (2009). |
+| **Pahlaj Nihalani** | 4 June 2026 | Film Producer | Former Chairperson of Central Board of Film Certification (CBFC). |
+| **Bashir Badr** | 28 May 2026 | Celebrated Urdu Poet & Shayar | Conferred **Padma Shri** (1999) and Sahitya Akademi Award (1999) for *Aas*. |
+| **Bhuwan Chandra Khanduri** | 19 May 2026 | Military Commander & Statesman | Former **Chief Minister of Uttarakhand** (2007–2009, 2011–2012) and Union Minister of Surface Transport. |
+| **Raghu Rai** | 26 April 2026 | Legendary Photojournalist | Conferred **Padma Shri** (1972); nominated to Magnum Photos by Henri Cartier-Bresson; immortalised Bhopal Gas Tragedy. |
+| **Mukul Roy** | 23 Feb 2026 | Politician | Former Union Railway Minister. |
+| **Kabindra Purkayastha** | 7 Jan 2026 | Politician | Former Union Minister of State from Assam; veteran BJP leader. |
+| **Suresh Kalmadi** | 6 Jan 2026 | Politician & Sports Administrator | Former Union Minister of State and Indian Olympic Association (IOA) President. |
+| **Biswa Bandhu Sen** | 26 Dec 2025 | Politician | Serving Speaker of the **Tripura Legislative Assembly**. |
+| **Meher Castelino** | Dec 2025 | Fashion Pioneer | **First Femina Miss India** titleholder (1964). |
+| **Ram Vanji Sutar** | 18 Dec 2025 | Master Sculptor | Sculpted the world's tallest statue — **Statue of Unity** (182m, Sardar Patel) and Kempegowda statue; awarded **Padma Bhushan (2016)**, Padma Shri (1999), and Tagore Award for Cultural Harmony. |
+| **Swaraj Kaushal** | 4 Dec 2025 | Senior Jurist | Senior Advocate of Supreme Court; **former Governor of Mizoram** (one of India's youngest governors); husband of late Sushma Swaraj. |
+| **Dr. Baba Adhav (Babasaheb Pandurang Adhav)** | Dec 2025 | Renowned Social Reformer | Champion of unorganised sector workers, manual scavengers, and *Hamal Panchayat* in Maharashtra. |
+| **Sulakshana Pandit** | 6 Nov 2025 | Singer & Actress | Veteran playback singer and actress; classical music lineage of Mewati gharana (Pandit Jasraj). |
+| **Shriprakash Jaiswal** | 28 Nov 2025 | Politician | Former Union Minister for Coal (MoS Home); 3-time Member of Parliament from **Kanpur, UP**. |
+| **Kamala Lakshminarayanan ("Baby Kamala")** | 23 Nov 2025 | Classical Dancer | Celebrated Bharatanatyam virtuoso; conferred **Padma Bhushan (1970)**; popularized classical dance globally. |
+| **Kamini Kaushal** | 13 Nov 2025 | Veteran Actress | Starred in *Neecha Nagar* (1946, Grand Prix du Festival International du Film at Cannes); BFJA Best Actress. |
+| **Daya Prakash Sinha** | 7 Nov 2025 | Playwright & Retd. IAS | Authored acclaimed historical play *Samrat Ashoka*; awarded **Sahitya Akademi Award (2021)** and Padma Shri (2022). |
+| **Pandit Ramdarash Mishra** | 31 Oct 2025 | Hindi Poet & Literateur | Conferred **Saraswati Samman (2021)** for his poetry collection *Main To Yahan Hoon*; Vyas Samman. |
+| **Satish Shah** | 25 Oct 2025 | Comic Actor | Renowned film and television comedy actor (*Sarabhai vs Sarabhai*, *Jaane Bhi Do Yaaro*). |
+| **Piyush Pandey** | 24 Oct 2025 | Advertising Titan | Former Chief Creative Officer Worldwide of Ogilvy; authored iconic campaigns (*Mile Sur Mera Tumhara*, *Bell Bajao*); Padma Shri (2016). |
+| **Govardhan Asrani ("Asrani")** | 20 Oct 2025 | Actor & Director | Legendary character actor in Hindi cinema (memorable jailer role in *Sholay*). |
+| **Pankaj Dheer** | 15 Oct 2025 | Film & TV Actor | Famed for portraying 'Karna' in B.R. Chopra's *Mahabharat*. |
+| **Ravu Balasaraswathi Devi** | 15 Oct 2025 | Playback Singer | **First playback singer in Telugu cinema** (debuted 1943). |
+| **Gopinath Swain** | 2 Oct 2025 | Folk Artiste | Celebrated folk singer of Odisha's traditional *Krishna Leela*; awarded **Padma Shri (2024)**. |
+| **Pandit Chhannulal Mishra** | 2 Oct 2025 | Classical Vocalist | Doyen of Kirana and Banaras gharanas (Khayal, Thumri); awarded **Padma Vibhushan (2020)** and Padma Bhushan (2010); from Azamgarh/Varanasi, UP. |
+| **Zubeen Garg** | 19 Sept 2025 | Musician & Singer | Renowned Assamese singer, composer, and cultural icon. |
+| **D. D. Lapang** | 12 Sept 2025 | Politician | Former 5-time **Chief Minister of Meghalaya**. |
+| **La Ganesan** | 15 Aug 2025 | Statesman | Serving **Governor of Nagaland**; former Governor of Manipur and West Bengal (additional charge). |
+| **Satyapal Malik** | 5 Aug 2025 | Statesman & Governor | Former Governor of Jammu & Kashmir (during the historic abrogation of Article 370 in August 2019), Bihar, Goa, and Meghalaya. |
+| **Lord Meghnad Desai** | 29 July 2025 | Eminent Economist | Indian-born British economist, Labour Party peer in the UK House of Lords; author and scholar; conferred **Padma Bhushan (2008)**. |
+
+---
+
+### International Obituaries (2025–2026)
+
+| Personality | Country | Field / Distinction | Key Prelims Detail |
+| :--- | :--- | :--- | :--- |
+| **Chandrikapersad Santokhi** | Suriname | Statesman | Former President of Suriname (2020–2025); Indian-origin leader of VHP (Progressive Reform Party). |
+| **Rev. Jesse Jackson** | USA | Civil Rights Leader | Prominent US civil rights activist, Baptist minister, close aide of Dr. Martin Luther King Jr., and founder of Rainbow PUSH Coalition. |
+| **David J. Farber** | USA | Computer Scientist | Known as the **"Godfather of the Internet"**; seminal contributor to early computer networking and ARPANET. |
+| **Sir Mark Tully** | UK / India | Legendary Journalist | Veteran BBC Bureau Chief in New Delhi; reported on milestone subcontinental events (1971 war, Operation Blue Star); conferred **Padma Bhushan (2005)** and Padma Shri (1992). |
+| **Begum Khaleda Zia** | Bangladesh | Politician | First female **Prime Minister of Bangladesh** (1991–1996, 2001–2006); Chairperson of Bangladesh Nationalist Party (BNP). |
+| **Frank Gehry** | Canada / USA | Master Architect | World-famous deconstructivist architect; designed Guggenheim Museum Bilbao, Walt Disney Concert Hall; Pritzker Prize (1989). |
+| **Dr. James Watson** | USA | Molecular Biologist | Co-discovered the **double-helix structure of DNA (1953)** with Francis Crick and Rosalind Franklin; Nobel Prize in Physiology or Medicine (1962). |
+| **Prunella Scales** | UK | Actress | Renowned British stage and television actress (famed as Sybil Fawlty in *Fawlty Towers*). |
+| **Raila Odinga** | Kenya | Statesman | Former **Prime Minister of Kenya** (2008–2013) and prominent opposition leader; **passed away in Kerala, India** while undergoing medical treatment. |
+| **Diane Keaton** | USA | Actress | Academy Award-winning American film actress (*Annie Hall*, *The Godfather* trilogy). |
+| **Farida Parveen** | Bangladesh | Folk Singer | Known as the **"Queen of Lalon songs"**; champion of Bengali mystical Baul and Lalon music. |
+| **Charlie Kirk** | USA | Political Activist | Conservative activist, founder and executive director of Turning Point USA. |
+| **Giorgio Armani** | Italy | Fashion Designer | Iconic haute couture fashion designer and founder of the global luxury house Armani. |
+| **Ozzy Osbourne** | UK | Heavy Metal Icon | Famed rock vocalist of Black Sabbath; known as the "Prince of Darkness"; Rock and Roll Hall of Fame inductee. |
+| **Muhammadu Buhari** | Nigeria | Statesman | Former military ruler and democratically elected **President of Nigeria** (2015–2023). |
 
 ---
 

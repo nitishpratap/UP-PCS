@@ -17,7 +17,7 @@ hide:
 |---|---|---|
 | **2025 Focus** | **Devipatan Division Districts Breakdown** | Devipatan Division headquarters is at **Gonda**; comprises 4 districts: **Bahraich, Balrampur, Gonda, and Shravasti**; classic elimination question in PCS prelims. |
 | **2023 Focus** | **UP Representation in Union Parliament** | UP sends **80 members to Lok Sabha** and **31 members to Rajya Sabha**; both statements are true; highest representation of any State in both Houses. |
-| **2022 Focus** | **Legislative Assembly Strengths Matching** | UP Vidhan Sabha strength is **403**; examiner trap paired Manipur with 62 (Manipur is **60**). |
+| **2022 Focus** | **Legislative Assembly Strengths Matching** | UP Vidhan Sabha strength is **403**; Manipur Legislative Assembly has 60 seats (UP has 403). |
 | **2007 Focus** | **Renaming of Uttaranchal** | The newly created hill State was originally named **Uttaranchal** from 9 Nov 2000 until **1 January 2007**, when it was officially renamed **Uttarakhand**. |
 | **2000 Focus** | **UP Reorganisation Act, 2000 Enforcement** | Carved out 13 hill districts on **9 November 2000** (NOT 1 November — 1 Nov was Chhattisgarh). UP Assembly reduced from 425 to **403**, Lok Sabha from 85 to **80**, Rajya Sabha from 34 to **31**. |
 | **1989 Focus** | **Urdu as Second Official Language** | Urdu declared the **Second Official Language** of UP under the UP Official Language (Amendment) Act, 1989 (Hindi is the first official language). |

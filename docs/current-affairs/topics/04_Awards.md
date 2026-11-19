@@ -488,6 +488,48 @@ President **Droupadi Murmu** conferred the **54th Dadasaheb Phalke Award** and p
 
 ---
 
+## Comprehensive National & International Awards Compendium (Ghatna Chakra Eye Drishti 2026)
+
+> **UPPCS Direct Match Alert:** Memorise the award name, winner, country/state affiliation, and distinguished work or field:
+
+### National Awards & Honors
+
+| Award / Recognition | Winner(s) | Organisation / State | Core Prelims Facts & Significance |
+| :--- | :--- | :--- | :--- |
+| **60th Jnanpith Award (2025)** | **R. Vairamuthu** | Tamil Nadu | Renowned Tamil poet, lyricist, and novelist conferred India's highest literary honour for his monumental contribution to literature (First Jnanpith in 1965 was won by G. Sankara Kurup). |
+| **Sansad Ratna Awards 2026** | **12 Parliamentarians & 4 Standing Committees** | New Delhi (May 2026) | Conferred on 12 MPs including **Jagdambika Pal** (UP), **Praveen Patel** (UP), P.P. Chaudhary, Nishikant Dubey, and Dr. Shrikant Shinde; also committees on Agriculture, Finance, Rural Dev & Panchayati Raj, and Coal & Mines. |
+| **6th National Water Awards (2024)** | **Best State: Maharashtra; Best District (North): Mirzapur (UP)** | Ministry of Jal Shakti | **Best States:** 1. Maharashtra, 2. Gujarat, 3. Haryana. **Best North Zone District:** **Mirzapur (Uttar Pradesh)**. **Best Urban Local Bodies:** Jointly awarded to Navi Mumbai, Bhavnagar, Navadiganta Township, and **Agra (Uttar Pradesh)**. |
+| **IFFCO Sahitya Samman (2025)** | **Maitreyi Pushpa** | IFFCO (Dec 2025) | Renowned Hindi fiction writer awarded the prestigious literary honor; IFFCO Yuva Sahitya Samman awarded to **Ankita Jain**. |
+| **National Lata Mangeshkar Award** | **Sonu Nigam (2025) & Shankar-Ehsaan-Loy (2024)** | Govt. of Madhya Pradesh | Conferred annually by the MP Department of Culture for outstanding lifetime contributions to light music and playback singing. |
+| **3rd Ramnath Goenka Sahitya Samman (2025)** | **Dr. Chandrashekhara Kambara (Lifetime)** | New Delhi (Jan 2026) | Lifetime Achievement Award to Jnanpith-winning Kannada writer Dr. Kambara; Best Fiction Award to **Subi Taba** (Arunachal Pradesh); Best Debut to **Neha Dixit**. |
+| **35th Saraswati Samman (2025)** | **Ramkumar Mukhopadhyay** | KK Birla Foundation | Awarded in March 2026 for his acclaimed Bengali novel ***Hara Parvati Katha***. |
+| **35th GD Birla Award (2025)** | **Prof. Bushra Ateeq** | KK Birla Foundation | Conferred on IIT Kanpur professor for pathbreaking cancer biology research. |
+| **5th Lata Deenanath Mangeshkar Award (2026)** | **Kailash Satyarthi** | Master Deenanath Smruti Trust | Conferred on Nobel Peace Prize laureate Kailash Satyarthi in April 2026. |
+| **Chameli Devi Jain Award (2026)** | **M. M. Vetticad** | The Media Foundation | Awarded for outstanding performance as a woman journalist in India. |
+
+---
+
+### International Awards & Honors
+
+| Award / Honor | Winner(s) | Country / Institution | Core Prelims Facts & Significance |
+| :--- | :--- | :--- | :--- |
+| **UN Military Gender Advocate of the Year (2025)** | **Major Abhilasha Barak** | Indian Army (UNIFIL, Lebanon) | Conferred by UN Peacekeeping in May 2026; **third Indian peacekeeper** to receive this award (following Major Suman Gawani in 2019 and Major Radhika Sen in 2023). |
+| **UNEP Champions of the Earth (2025)** | **Supriya Sahu** *(Inspiration & Action)* | India (Tamil Nadu) | Additional Chief Secretary (Environment, Climate Change & Forests, Tamil Nadu) recognized for landmark afforestation, marine conservation, and *Meendum Manjappai* drives. |
+| **Booker Prize 2025** | **David Szalay** | UK / Hungary | Won for his novel ***Flesh***; Indian author **Kiran Desai** was shortlisted for her novel *The Loneliness of Sonia and Sunny*. |
+| **67th Ramon Magsaysay Awards (2025)** | **Foundation to Educate Girls Globally (Educate Girls)** | India | Indian NGO recognized for mobilizing community volunteers (*Team Balika*) to bring out-of-school girls back into formal classrooms in remote rural areas. |
+| **UNDP Equator Prize (2025)** | **Bibi Fatima Self-Help Group** | India (Karnataka) | Grassroots women's self-help group recognized by UNDP for community-managed organic farming and food security. |
+| **Food Planet Prize 2026** | **Andhra Pradesh Community Managed Natural Farming (APCNF)** | India (Andhra Pradesh) | Conferred in Sweden on 2 June 2026; world's biggest environmental and sustainable agriculture prize (**$2 million**). |
+| **Mrs. Universe 2025** | **Sherry Singh** | India | Conferred at the 48th edition in Manila, Philippines; **first Indian contestant to ever win the Mrs. Universe crown**. |
+| **National Book Critics Circle Award (2025)** | **Arundhati Roy** | India | Conferred in the Autobiography / Memoir category for her memoir ***Mother Mary Comes to Me***. |
+| **Stockholm Water Prize 2026** | **Prof. Kaveh Madani** | Iran / UNU-INWEH | Known as the *"Nobel Prize for Water"*; recognized for groundbreaking research on environmental diplomacy, water scarcity, and transboundary water governance. |
+| **Pritzker Architecture Prize 2026** | **Smiljan Radic Clarke** | Chile | Known as the *"Nobel of Architecture"*; recognized for contextual, organic civic spaces and cultural public architecture. |
+| **UN Sasakawa Award 2025** | **Dr. Mrutyunjay Mohapatra** | India (DG, IMD) | Known as the **"Cyclone Man of India"**; conferred by UNDRR for life-saving early warning systems reducing cyclone mortality to near-zero. |
+| **PEN Translates Award 2025** | **Geetanjali Shree** | India | Awarded for English translation of her work ***Once Elephants Lived Here*** (*Yahan Hathi Rahte The*, translated by Daisy Rockwell). |
+| **Global Student Prize 2025** | **Adarsh Kumar** | India (Bihar) | Conferred by Chegg.org & Varkey Foundation ($100,000 prize) for driving youth rural digital literacy in Bihar. |
+| **PEN Pinter Prize 2025** | **Leila Aboulela** | Sudan / UK | Celebrated Sudanese-Scottish author recognized for literary courage and cross-cultural empathy. |
+
+---
+
 ## Practice Zone — UPPCS Format
 
 > **20 questions** for this sheet only — drill after you revise the months above.

@@ -24,55 +24,105 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Sultanate music fused **Amir Khusrau** (अमीर खुसरो), Chishti (चिश्ती) **sama** (समा), and Hindavi synthesis before the Mughal dhrupad peak.
+
 2. **Dhrupad** is the oldest art form, uses **pakhawaj** (पखावज), and runs from **Man Singh (मान सिंह) Tomar** to **Tansen** (तानसेन).
+
 3. **Khayal** (ख्याल) is dominant today, uses **tabla** (तबला), and bloomed under **Muhammad Shah** through **Sadarang / Adarang**.
+
 4. **Qawwali** (क़व्वाली) is the Sufi (सूफी) chorus linked to **Amir Khusrau** and the **Nizamuddin Auliya** circle.
+
 5. **Tappa** (टप्पा) was refined at **Muhammad Shah Rangeela (रंगीला)’s** court, not at Akbar (अकबर)’s (अकबर) court.
+
 6. **Tarana** (तराना) uses nonsense syllables and is traditionally linked to Khusrau.
+
 7. Before Akbar, **Raja (राजा) Ramchandra of Bhata (Rewa)** patronised **Tansen**.
+
 8. Under Akbar, Tansen was a **Navratna** and dhrupad master; his honorific was **Miyan Tansen**.
+
 9. Tansen ragas include **Miyan Ki Todi**, **Miyan Ki Malhar**, and **Darbari Kanada (वैशेषिक)**.
+
 10. **Amir Khusrau** (1253–1325) was a disciple of **Nizamuddin** and served Balban (बलबन) / Alauddin / Ghiyasuddin courts — not Akbar.
+
 11. Music-treatise facts: **Ragamala (रागमाला)–Pundrik Vitthal**; **Rasa (रस) Kaumudi–Sri Kantha**; **Raga (राग) Vibodh–Somanath (सोमनाथ)**; **Chaturdandi Prakashika (चतुर्दंडी प्रकाशिका)–Venkatamakhin**.
+
 12. **Raga Vibodh** belongs to **Somanath** (1609); **Ashiqa** belongs to **Amir Khusrau** — never swap them.
+
 13. **Akbar** (अकबर) marks the dhrupad peak; **Muhammad Shah** marks the later khayal and tappa bloom.
-14. **Tabla** accompanies khayal and thumri (ठुमरी); **pakhawaj** accompanies dhrupad — do not swap the drums.
-15. **Thumri** (ठुमरी) is Awadh (अवध)–Banaras romantic light classical; do not confuse it with camel-song **tappa**.
+
+14. **Rhythmic Accompaniment in Hindustani Music**:
+    - **Pakhawaj (Mridang):** Barrel-shaped, two-headed wooden drum; primary rhythmic accompaniment for the majestic **Dhrupad** style.
+    - **Tabla:** Pair of tuned hand drums (dayan and bayan); primary rhythmic accompaniment for **Khayal**, **Thumri**, and classical instrumental music.
+
+15. **Thumri vs Tappa Musical Genres**:
+    - **Thumri:** Lyrical, romantic semi-classical genre developed in the royal court of Awadh (Wajid Ali Shah) and the Banaras Gharana; themes focus on Radha-Krishna devotion.
+    - **Tappa:** Fast, rhythmically intricate vocal genre characterized by rapid jumpy embellishments (*taans*); originated from the folk tunes of Punjabi camel drivers and was perfected by Ghulam Nabi Shori (Shori Mian).
+
 16. UP music geography: **Agra gharana (घराना)** for khayal; **Lucknow (लखनऊ)–Banaras thumri**; **Kajri** (कजरी) of the Mirzapur (मिर्ज़ापुर)–Banaras belt.
+
 17. Theory roots remain **Natyashastra** (नाट्यशास्त्र), **Brihaddeshi** (बृहद्देशी) (Matanga; clear use of “raga”), and **Sangeet Ratnakar** (संगीत रत्नाकर) (Sharngadeva (शार्ङ्गदेव)).
+
 18. After the 12th–13th century, **Hindustani** (हिंदुस्तानी) (north) and **Carnatic** (कर्नाटक) (south) classical branches diverged.
+
 19. **Sama** is the Chishti musical assembly; **qawwali** is the related Sufi chorus form.
+
 20. **Aurangzeb** (औरंगजेब) reduced court music patronage, but music survived in regional courts and private mehfils.
+
 21. Early Mughals favoured **dhrupad**; later Mughals favoured **khayal** and lighter forms.
+
 22. Tansen and Amir Khusrau were **not** contemporaries — one is Akbar-age, the other Sultanate-age.
+
 23. Folklore credits Khusrau with sitar, tabla, and qawwali (क़व्वाली) inventions, but key facts keep him as the Nizamuddin–Hindavi music bridge.
+
 24. Gwalior / Behat tradition feeds Tansen’s origin story before the Rewa and Akbar courts.
+
 25. **Amir Khusrau's Instrument Inventions:** Credited in oral tradition with inventing the **Sitar** (by adapting the Persian three-stringed *Sehtar* and the Indian *Veena*) and the **Tabla** (by bifurcating the traditional two-headed *Mridangam* or *Pakhawaj*).
-26. **Invention of Qawwali and Tarana:** Amir Khusrau pioneered **Qawwali** as a Sufi musical genre using Persian poetry set to fast rhythmic cycles at Nizamuddin Auliya's Khanqah, and invented **Tarana** using rhythmic syllables (*nom-tom*).
-27. **Tansen's Origin and Real Name:** Born as **Ramtanu Pandey** (or Trilochan) in a Gaur Brahmin family near **Gwalior**; initially patronized by King **Ramchandra Baghela of Rewa**, who sent him to Akbar upon royal imperial request in **1562 CE**.
-28. **Title and Burial of Tansen:** Akbar conferred upon him the imperial title ***Mian Tansen*** and enrolled him as one of the **Navratnas (Nine Jewels)**; Tansen was buried near his spiritual preceptor, the Sufi saint **Muhammad Ghaus**, in **Gwalior**.
-29. **Swami Haridas of Vrindavan:** Master of the Dhrupad style, founder of the **Haridasi Sampradaya** (Kelimal), and guru to both **Tansen** and **Baiju Bawra**; refused to sing at the royal court, leading Akbar to visit his Vrindavan hermitage in disguise.
-30. **Raja Man Singh Tomar of Gwalior:** Passionate patron of **Dhrupad** music who established the celebrated **Gwalior School of Music** and authored the seminal Hindi musical treatise ***Man Kautuhal***.
-31. **Dhrupad's Four Vanis (Styles):** The classical Dhrupad tradition bifurcated into four distinct vocal lineages (*vanis*): **Gauhar Vani** (associated with Tansen), **Khandar Vani** (associated with Raja Sammokhan Singh), **Nauhar Vani**, and **Dagar Vani**.
-32. **Ragas Created by Tansen:** Innovated major classical ragas including **Mian ki Todi**, **Mian ki Malhar**, **Darbari Kanada**, and **Mian ki Sarang**, transforming traditional temple melodies into regal court compositions.
-33. **Golden Age of Khayal under Rangeela:** **Muhammad Shah 'Rangeela' (1719–1748)** provided royal patronage to court musicians Niyamat Khan (pen-name **Sadarang**) and his nephew Firoz Khan (pen-name **Adarang**), establishing **Khayal** as the preeminent Hindustani classical vocal genre.
-34. **Humayun and Safavid Persian Painters:** While returning from exile in Persia, Humayun recruited two celebrated master painters of the Safavid school: **Mir Sayyid Ali** and **Khwaja Abdus Samad** (given the title *Shirin Qalam* / Sweet Pen), founding the Mughal atelier.
-35. ***Dastan-i-Amir Hamza* (*Hamzanama*):** The first monumental illustrated manuscript project of the Mughal imperial atelier (begun under Humayun, completed under Akbar), comprising nearly **1,400 large paintings on cloth**, illustrating the heroic adventures of Prophet Muhammad's uncle.
-36. **Akbar's Tasvir-khana (Imperial Atelier):** Supervised by Abdus Samad; celebrated master Indian painters included **Daswant** (son of a palanquin bearer / *kahar*, illustrated the *Razmnama*), **Basawan** (master of realistic portraiture and spatial depth), Kesu Das, Lal, and Mukund.
-37. **European Influence in Mughal Painting:** Jesuit missions visiting Akbar's court (1580 onwards) presented Flemish illustrated bibles and Christian oil paintings, introducing **linear perspective, chiaroscuro (light and shade), and atmospheric depth** into the imperial Mughal style.
-38. **Jahangir's Golden Age of Painting:** Jahangir shifted imperial preference from mass narrative book illustrations to **individual miniature portraits, natural history studies, and ornate decorative borders (*hashiyas*)**.
-39. **Ustad Mansur (*Nadir-ul-Asr*):** Jahangir's chief natural history painter, awarded the title 'Wonder of the Age'; renowned for breathtaking botanical and zoological accuracy, painting the **Siberian crane**, the **Bengal florican**, the now-extinct **Mauritius Dodo**, and over 100 Kashmiri wildflowers.
-40. **Abul Hasan (*Nadir-uz-Zaman*):** Awarded the title 'Wonder of the Time' by Jahangir; painted the magnificent coronation portrait for the frontispiece of ***Tuzuk-i-Jahangiri*** and the celebrated painting *Squirrels on a Chenar Tree*.
-41. **Bishandas's Diplomatic Mission to Persia:** Sent by Jahangir with the Mughal diplomatic embassy led by Khan Alam to Safavid Isfahan in 1613 CE; produced remarkably lifelike portraits of **Shah Abbas I** and the Persian royal family.
-42. **Shah Jahan's Formal Miniature Aesthetic:** Painting under Shah Jahan became highly formal, stylized, and ceremonial, characterized by lavish gold embellishments, jewelled portraits, and strict court etiquette seen in the ***Padshahnama*** miniatures.
-43. **Aurangzeb's Veena Mastery:** While Aurangzeb banned court vocal music, dismissed court musicians in his 10th regnal year, and ordered frescoes in royal palaces whitewashed, he was an accomplished, virtuoso player of the **Veena (वीणा)** in his personal chambers.
-44. **Musical Treatises under Aurangzeb:** Paradoxically, more Persian treatises on Indian classical music were authored during the puritanical reign of **Aurangzeb** than in any other period of Mughal history (e.g., Fakirullah's *Rag Darpan* and Mirza Khan's *Tuhfat-ul-Hind*).
-45. **Fakirullah's *Rag Darpan* (1666 CE):** A comprehensive Persian translation and commentary on Raja Man Singh Tomar's earlier Gwalior treatise *Man Kautuhal*, dedicated to Aurangzeb.
-46. ***Tuhfat-ul-Hind* by Mirza Khan:** An encyclopedic Persian treatise composed in 1675 CE for Prince Azam Shah (son of Aurangzeb), analyzing Indian classical music, dance, prosody, dramaturgy, and erotics.
-47. ***Sangeeta Ratnakara* by Sharangadeva:** Written in the 13th century at the Yadava court of Devagiri; universally recognized as the foundational bridge text separating ancient Indian music from the distinct northern Hindustani and southern Carnatic traditions.
-48. ***Chaturdandi Prakasika* by Venkatamakhin:** Composed in the 17th century in Tamil Nadu, this treatise formulated the definitive **72 Melakarta (parent raga) system** that forms the mathematical backbone of classical Carnatic music.
-49. ***Sangeeta Parijata* by Ahobala (1665 CE):** The earliest Indian musical treatise to mathematically establish the exact placement of musical notes (swaras) on the physical strings of the Veena based on measurement.
-50. **Karnatak Trinity of Music (कर्नाटक संगीत त्रिमूर्ति):** The late 18th-century golden era of Carnatic classical music in Thanjavur was defined by the contemporaries **Tyagaraja**, **Muthuswami Dikshitar**, and **Syama Sastri**, who standardized the modern *kriti* format.
+
+26. **Tansen's Origin and Real Name:** Born as **Ramtanu Pandey** (or Trilochan) in a Gaur Brahmin family near **Gwalior**; initially patronized by King **Ramchandra Baghela of Rewa**, who sent him to Akbar upon royal imperial request in **1562 CE**.
+
+27. **Title and Burial of Tansen:** Akbar conferred upon him the imperial title ***Mian Tansen*** and enrolled him as one of the **Navratnas (Nine Jewels)**; Tansen was buried near his spiritual preceptor, the Sufi saint **Muhammad Ghaus**, in **Gwalior**.
+
+28. **Swami Haridas of Vrindavan:** Master of the Dhrupad style, founder of the **Haridasi Sampradaya** (Kelimal), and guru to both **Tansen** and **Baiju Bawra**; refused to sing at the royal court, leading Akbar to visit his Vrindavan hermitage in disguise.
+
+29. **Raja Man Singh Tomar of Gwalior:** Passionate patron of **Dhrupad** music who established the celebrated **Gwalior School of Music** and authored the seminal Hindi musical treatise ***Man Kautuhal***.
+
+30. **Dhrupad's Four Vanis (Styles):** The classical Dhrupad tradition bifurcated into four distinct vocal lineages (*vanis*): **Gauhar Vani** (associated with Tansen), **Khandar Vani** (associated with Raja Sammokhan Singh), **Nauhar Vani**, and **Dagar Vani**.
+
+31. **Golden Age of Khayal under Rangeela:** **Muhammad Shah 'Rangeela' (1719–1748)** provided royal patronage to court musicians Niyamat Khan (pen-name **Sadarang**) and his nephew Firoz Khan (pen-name **Adarang**), establishing **Khayal** as the preeminent Hindustani classical vocal genre.
+
+32. **Humayun and Safavid Persian Painters:** While returning from exile in Persia, Humayun recruited two celebrated master painters of the Safavid school: **Mir Sayyid Ali** and **Khwaja Abdus Samad** (given the title *Shirin Qalam* / Sweet Pen), founding the Mughal atelier.
+
+33. ***Dastan-i-Amir Hamza* (*Hamzanama*):** The first monumental illustrated manuscript project of the Mughal imperial atelier (begun under Humayun, completed under Akbar), comprising nearly **1,400 large paintings on cloth**, illustrating the heroic adventures of Prophet Muhammad's uncle.
+
+34. **Akbar's Tasvir-khana (Imperial Atelier):** Supervised by Abdus Samad; celebrated master Indian painters included **Daswant** (son of a palanquin bearer / *kahar*, illustrated the *Razmnama*), **Basawan** (master of realistic portraiture and spatial depth), Kesu Das, Lal, and Mukund.
+
+35. **European Influence in Mughal Painting:** Jesuit missions visiting Akbar's court (1580 onwards) presented Flemish illustrated bibles and Christian oil paintings, introducing **linear perspective, chiaroscuro (light and shade), and atmospheric depth** into the imperial Mughal style.
+
+36. **Jahangir's Golden Age of Painting:** Jahangir shifted imperial preference from mass narrative book illustrations to **individual miniature portraits, natural history studies, and ornate decorative borders (*hashiyas*)**.
+
+37. **Ustad Mansur (*Nadir-ul-Asr*):** Jahangir's chief natural history painter, awarded the title 'Wonder of the Age'; renowned for breathtaking botanical and zoological accuracy, painting the **Siberian crane**, the **Bengal florican**, the now-extinct **Mauritius Dodo**, and over 100 Kashmiri wildflowers.
+
+38. **Abul Hasan (*Nadir-uz-Zaman*):** Awarded the title 'Wonder of the Time' by Jahangir; painted the magnificent coronation portrait for the frontispiece of ***Tuzuk-i-Jahangiri*** and the celebrated painting *Squirrels on a Chenar Tree*.
+
+39. **Bishandas's Diplomatic Mission to Persia:** Sent by Jahangir with the Mughal diplomatic embassy led by Khan Alam to Safavid Isfahan in 1613 CE; produced remarkably lifelike portraits of **Shah Abbas I** and the Persian royal family.
+
+40. **Shah Jahan's Formal Miniature Aesthetic:** Painting under Shah Jahan became highly formal, stylized, and ceremonial, characterized by lavish gold embellishments, jewelled portraits, and strict court etiquette seen in the ***Padshahnama*** miniatures.
+
+41. **Aurangzeb's Veena Mastery:** While Aurangzeb banned court vocal music, dismissed court musicians in his 10th regnal year, and ordered frescoes in royal palaces whitewashed, he was an accomplished, virtuoso player of the **Veena (वीणा)** in his personal chambers.
+
+42. **Musical Treatises under Aurangzeb:** Paradoxically, more Persian treatises on Indian classical music were authored during the puritanical reign of **Aurangzeb** than in any other period of Mughal history (e.g., Fakirullah's *Rag Darpan* and Mirza Khan's *Tuhfat-ul-Hind*).
+
+43. **Fakirullah's *Rag Darpan* (1666 CE):** A comprehensive Persian translation and commentary on Raja Man Singh Tomar's earlier Gwalior treatise *Man Kautuhal*, dedicated to Aurangzeb.
+
+44. ***Tuhfat-ul-Hind* by Mirza Khan:** An encyclopedic Persian treatise composed in 1675 CE for Prince Azam Shah (son of Aurangzeb), analyzing Indian classical music, dance, prosody, dramaturgy, and erotics.
+
+45. ***Sangeeta Ratnakara* by Sharangadeva:** Written in the 13th century at the Yadava court of Devagiri; universally recognized as the foundational bridge text separating ancient Indian music from the distinct northern Hindustani and southern Carnatic traditions.
+
+46. ***Chaturdandi Prakasika* by Venkatamakhin:** Composed in the 17th century in Tamil Nadu, this treatise formulated the definitive **72 Melakarta (parent raga) system** that forms the mathematical backbone of classical Carnatic music.
+
+47. ***Sangeeta Parijata* by Ahobala (1665 CE):** The earliest Indian musical treatise to mathematically establish the exact placement of musical notes (swaras) on the physical strings of the Veena based on measurement.
+
+48. **Karnatak Trinity of Music (कर्नाटक संगीत त्रिमूर्ति):** The late 18th-century golden era of Carnatic classical music in Thanjavur was defined by the contemporaries **Tyagaraja**, **Muthuswami Dikshitar**, and **Syama Sastri**, who standardized the modern *kriti* format.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -192,7 +242,7 @@ hide:
 - **Statement 2 is incorrect:** As noted above, Dhrupad is strictly accompanied by the **Pakhawaj**, whose deep, resonant, and solemn stroke patterns complement the grave dignity of the Dhrupad style.
 - **Statement 3 is correct:** **Khayal** (derived from the Arabic/Persian word for "imagination" or "thought") emerged as the most flexible and popular form of Hindustani classical vocal music in modern times, and is canonically accompanied by the **Tabla** (which provides dynamic rhythmic patterns / *thekas* like *Teentaal*, *Ektaal*, and *Tilwada*).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Instrument Matching:* **Dhrupad** = **Pakhawaj** (Mridang); **Khayal** and **Thumri** = **Tabla**.</div>
   </div>
 </div>
@@ -226,7 +276,7 @@ hide:
 - **C. Raga Vibodha → 1. Somanatha:** 1609 CE Sanskrit text defining raga scales, shrutis, and veena playing techniques.
 - **D. Chaturdandi Prakashika → 4. Venkatamakhin:** 17th-century Carnatic theoretical treatise establishing the 72 Melakarta parent-scale system.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Matching Code:* A-2, B-3, C-1, D-4 (**Option C**). Note that in pure music-treatise questions, *Raga Vibodha* belongs exclusively to **Somanatha**.</div>
   </div>
 </div>
@@ -248,7 +298,7 @@ hide:
 - **Assertion (A) is completely false:** Amir Khusrau and Miyan Tansen lived centuries apart. Amir Khusrau (1253–1325 CE) lived during the **Delhi Sultanate** (13th–14th century), serving Sultans like Balban, Jalaluddin Khalji, Alauddin Khalji, and Ghiyasuddin Tughlaq. Miyan Tansen (c. 1500/1506–1586/1589 CE) lived during the **Mughal Empire** (16th century) under Emperor Akbar. They were never contemporaries.
 - **Reason (R) is completely true:** Amir Khusrau was a dedicated disciple of Hazrat Nizamuddin Auliya during the Sultanate era, whereas Tansen was an acclaimed Dhrupad master and one of the **Navratnas** (Nine Gems) of Emperor Akbar's court in Agra/Fatehpur Sikri.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Historical Era Gap:* There is an unbridgeable 250-year gap between Amir Khusrau (13th–14th c. Sultanate) and Miyan Tansen (16th c. Mughal).</div>
   </div>
 </div>
@@ -272,7 +322,7 @@ hide:
 - **1. Muhammad Shah's Khayal / Tappa bloom (18th century CE, 1719–1748):** The widespread flourishing and refinement of Khayal (led by court musicians Niyamat Khan 'Sadarang' and Firoz Khan 'Adarang') and Tappa (led by Shori Miyan) in Delhi.
 - **Correct Chronological Sequence:** 2 → 3 → 1 = **2–3–1**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Three-Stage Music Spine:* **Sultanate** (Qawwali/Tarana/Khusrau) → **Early Mughal** (Dhrupad/Tansen) → **Later Mughal** (Khayal/Tappa/Sadarang).</div>
   </div>
 </div>
@@ -295,7 +345,7 @@ hide:
 - **Pair 2 is NOT correctly matched (Correct Answer):** Tappa was **never** Akbar's signature court form. Akbar's signature court form was **Dhrupad**, practiced by Miyan Tansen. Tappa developed over 150 years after Akbar.
 - **Pair 3 is correctly matched:** Thumri is a romantic-devotional light classical vocal genre centered on the Radha-Krishna theme, developed and patronized in the courts of Awadh (under Nawab Wajid Ali Shah) and the cultural salons of Banaras.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Genre Pairing:* Akbar = **Dhrupad**; Muhammad Shah = **Khayal & Tappa**; Wajid Ali Shah of Awadh = **Thumri & Kathak**.</div>
   </div>
 </div>
@@ -318,7 +368,7 @@ hide:
 - **Statement 2 is incorrect:** Raja Ramchandra Singh Baghela of Bhata (Rewa) did *not* ban Tansen's music; on the contrary, he was Tansen's devoted patron and generous admirer, rewarding him fabulously before reluctantly sending him to Akbar in 1562 CE.
 - **Statement 3 is correct:** Emperor Akbar inducted Tansen as one of his revered **Navratnas** (Nine Gems), awarded him the honorific prefix **Miyan**, and hailed him as the peerless vocal master of Dhrupad.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Tansen Essentials:* Primary Genre: **Dhrupad**; Instrument: **Pakhawaj/Rabab**; Pre-Akbar Patron: **Raja Ramchandra of Rewa**; Title: **Miyan**; Resting Place: **Gwalior** (tomb near Muhammad Ghaus).</div>
   </div>
 </div>
@@ -342,7 +392,7 @@ hide:
 - **3. Darbari Kanada:** Composed by Tansen specifically for the grand evening assemblies (*darbar*) of Emperor Akbar, conveying an aura of imperial majesty, depth, and solemn gravity.
 - **Other Ragas Created by Tansen:** *Miyan Ki Sarang* and *Darbari Todi*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Tansen Ragas:* Any raga prefixed with **"Miyan Ki..."** (Miyan Ki Todi, Miyan Ki Malhar, Miyan Ki Sarang) or **"Darbari..."** (Darbari Kanada) is directly attributed to Miyan Tansen.</div>
   </div>
 </div>
@@ -365,7 +415,7 @@ hide:
 - **Reason (R) is correct:** **Sama** refers to the spiritual gathering or musical assembly where Sufis listen to music and poetry to induce spiritual absorption (*fana*) and ecstasy (*wajd*); it is a central liturgical practice of the Chishti order.
 - **Why (R) does NOT explain (A):** Reason (R) defines the general institutional setting (*Sama*) within which Sufi music was practiced. The existence of Sama assemblies in Chishti practice does not itself explain the specific creative agency or authorship of Amir Khusrau in formulating the musical mechanics of the Qawwali genre.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Concept vs Genre:* **Sama** is the *assembly/ritual* of listening; **Qawwali** is the specific musical *genre/form* performed during that assembly.</div>
   </div>
 </div>
@@ -399,7 +449,7 @@ hide:
 - **C. Thumri → 3. Awadh–Banaras romantic light classical:** Expressive, semi-classical vocal genre centered on love, separation, and Radha-Krishna lore, flourishing in Lucknow and Banaras.
 - **D. Sama → 4. Chishti musical assembly:** Sacred musical audition and spiritual concert held in Sufi hospices.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Matching Code:* A-2, B-1, C-3, D-4 (**Option B**).</div>
   </div>
 </div>
@@ -422,7 +472,7 @@ hide:
 - **Statement 2 is correct:** Matanga Muni's *Brihaddeshi* (c. 6th–8th century CE) is the earliest known Sanskrit text to explicitly define and name the musical concept of **Raga** (*"That which delights the mind of the hearer is called a Raga"*).
 - **Statement 3 is correct:** *Sangita Ratnakara* ("Ocean of Music"), authored by Sharngadeva in the 13th century at the court of the Yadava King Singhana of Devagiri, is the monumental medieval authority cited by both Hindustani and Carnatic traditions before their historic divergence.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Chronological Theoretical Trinity:* **Natyashastra** (Bharata) → **Brihaddeshi** (Matanga, first definition of Raga) → **Sangita Ratnakara** (Sharngadeva, 13th c. common fountainhead).</div>
   </div>
 </div>
@@ -446,7 +496,7 @@ hide:
 - **Option B is correctly matched:** Lucknow and Banaras represent the twin historical centers of the *Purab Ang* Thumri style.
 - **Option C is correctly matched:** The Mirzapur–Varanasi region of eastern UP is the legendary homeland of **Kajri** (monsoon semi-classical folk songs).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *System Boundary:* Do not mix up Hindustani gharanas (Agra, Gwalior, Kirana, Delhi, Jaipur-Atrauli) with South Indian Carnatic *Kriti* traditions.</div>
   </div>
 </div>
@@ -469,7 +519,7 @@ hide:
 - **Statement 2 is correct:** Khusrau served at the royal courts of numerous Delhi Sultans spanning three dynasties (Mamluks, Khaljis, and Tughlaqs), including Sultan Balban, Kaiqubad, Jalaluddin Khalji, Alauddin Khalji, and Ghiyasuddin Tughlaq.
 - **Statement 3 is incorrect:** Amir Khusrau died in 1325 CE during the early Tughlaq period; he lived more than two centuries before Emperor Akbar (1556–1605 CE). Akbar's Navratna Dhrupad master was **Miyan Tansen**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Era Distinction:* Amir Khusrau = **Delhi Sultanate**; Miyan Tansen = **Mughal Empire** (Akbar's Navratna).</div>
   </div>
 </div>
@@ -492,7 +542,7 @@ hide:
 - **Statement 2 is correct:** Niyamat Khan (pen name **Sadarang**) and his nephew Firoz Khan (pen name **Adarang**) were the preeminent court musicians of Muhammad Shah who composed hundreds of classical Khayal bandishes that remain the bedrock of the Hindustani vocal repertoire.
 - **Statement 3 is incorrect:** In the tenth year of his reign (1668 CE), Emperor Aurangzeb banned instrumental music and vocal singing at his court, dismissing royal musicians and ordering the symbolic "burial of music" (though he personally remained an expert player of the *Veena* and music treatises continued to be written).
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Later Mughal Music Shift:* Aurangzeb banned court music performances; **Muhammad Shah Rangeela** revived lavish court patronage, creating the golden age of **Khayal** (Sadarang & Adarang) and **Tappa** (Shori Miyan).</div>
   </div>
 </div>
@@ -515,7 +565,7 @@ hide:
 - **Reason (R) is correct:** Raja Man Singh Tomar of Gwalior (reigned 1486–1516 CE) was the great pioneer who institutionalized Dhrupad in vernacular Hindi (Brajbhasha), patronized masters like Bakshu, Bhanu, and Baiju Bawra, and compiled the seminal musical treatise *Mankutuhal*, establishing Gwalior as the primary incubator of Dhrupad decades before Tansen carried the tradition to Akbar's court.
 - **Why (R) explains (A):** The institutional groundwork, vocal repertoire, and pedagogical training developed at Raja Man Singh Tomar's Gwalior court formed the direct musical foundation inherited by Tansen (born near Gwalior), explaining why historical tradition links Tomar directly to Tansen's ultimate peak.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Gwalior as Dhrupad Cradle:* Raja Man Singh Tomar is the royal patron credited with reforming and establishing **Dhrupad**; Tansen brought that Gwalior heritage to its imperial zenith under Akbar.</div>
   </div>
 </div>
@@ -539,7 +589,7 @@ hide:
 - **3. Muhammad Shah – Sadarang / Adarang (First half of 18th century, c. 1719–1748 CE):** Later Mughal era; golden age of Khayal and Tappa.
 - **Correct Chronological Sequence:** 2 → 1 → 3 = **2–1–3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Chronology Sequence:* 13th c. Khusrau (Sultanate) → 16th c. Tansen (Akbar) → 18th c. Sadarang/Adarang (Muhammad Shah).</div>
   </div>
 </div>

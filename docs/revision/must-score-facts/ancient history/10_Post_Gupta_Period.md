@@ -256,7 +256,7 @@ ightarrow$ **I**-tsing (671 CE).
   
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Kharavela.** Option C is the Harsha distractor. Home of the inscription = Post-Mauryan file.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Kharavela.** The Hathigumpha inscription belongs to King Kharavela of Kalinga (2nd–1st c. BCE), not Harsha.</div>
   </div>
 </div>
 
@@ -429,7 +429,7 @@ ightarrow$ **I**-tsing (671 CE).
     <span class="ans-tag">Correct Answer: (A)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> 1-A, 2-B, 3-C, 4-D.
 
-**Logic:** Hathigumpha is the classic Harsha distractor.</div>
+**Logic:** Hathigumpha inscription records the exploits of Kharavela of Kalinga, not Harsha.</div>
   </div>
 </div>
 

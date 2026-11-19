@@ -21,72 +21,188 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Cropping Seasons, Agro-Climatic Zones & Farming Systems
+
 1. **Net sown area (NSA)** is land sown at least once a year. **Gross cropped area (GCA)** counts every sowing. **Cropping intensity** = **GCA / NSA × 100** (about **111%** in 1950–51 to about **156%** now). About **86%** of holdings are small or marginal, and about half of NSA is still rainfed.
-2. Groundwater covers about **64%** of irrigated area (**2018–19**: tubewell ~**48.5%**; canals ~**23%**; tanks ~**2.3%**). Canals suit clayey plains; tube wells dominate north-west and western Uttar Pradesh; tanks suit the peninsula; drip suits horticulture. Minor projects (CCA ≤ **2,000 ha**) create ~**62%** of irrigation potential.
-3. **Kharif** (June–October) includes rice, maize, jowar, bajra, ragi, cotton, jute, groundnut, soy, and tur. **Rabi** (October–March) includes wheat, barley, gram, mustard, peas, and linseed, helped by Western Disturbances. **Zaid** (March–June) covers melons, cucumber, fodder, and vegetables. Cane is long-duration; tea, coffee, and rubber are perennial.
-4. Rice needs hot-wet conditions (often above **20–27°C** and above **100 cm** rain) on clayey alluvium. Methods include transplant, broadcast, drill, **DSR**, and **AWD**. Aus / Aman / Boro are eastern season names. **Azolla** is a biofertiliser. Golden rice carries **Vitamin A**.
-5. West Bengal often leads rice **volume**; Punjab leads **yield**. India is usually the world’s **second** rice producer after **China**. A 2024–25 Union claim of first rank is a separate headline, not the usual textbook rank.
-6. Wheat needs cool growing weather and bright ripening, about **50–75 cm** rain, and loam soils. It is a **rabi** crop with two belts: Ganga–Satluj plains and Deccan black soil. Assam–Wheat is a wrong pair. India is usually world **number two**.
-7. Millet leaders: **Jowar = Maharashtra**, **Bajra = Rajasthan**, **Ragi = Karnataka**. Maize is food plus feed and mostly kharif. International Year of Millets 2023 marketed millets as **Shree Anna**.
-8. Pulses fix nitrogen through **Rhizobium**. Gram is rabi; tur, moong, and urad are kharif. India is the world’s top pulse producer. **Rajma** is the major pulse with poor symbiotic fixation. Cobalt is the micronutrient linked to the Rhizobium system.
-9. Oilseed leaders: **Groundnut = Gujarat**, **Mustard = Rajasthan** (rabi), **Soybean = Madhya Pradesh** (kharif). The **Yellow Revolution** is oilseeds — not the Golden Revolution. Groundnut **pegging** needs gypsum for pod fill.
-10. Cotton (**white gold**) needs above about **21°C**, **50–100 cm** rain, about **210 frost-free days**, and preferably black soil. It is **kharif**, lasts about **6–8 months**, is about two-thirds rainfed, hates waterlogging, and has three zones (north alluvial, central black, south mixed). India grows all four species; bulk is *hirsutum* / Bt; crop is mostly **medium** staple.
-11. Ahmedabad lies in the cotton belt, but India’s traditional largest textile mill centre is **Mumbai**, not Ahmedabad. Cotton belongs to the **Malvaceae** family; India pioneered hybrid cotton.
-12. Jute (**golden fibre**) needs about **25–35°C**, above **150 cm** rain, alluvial soil, and standing water for **retting**. White (*C. capsularis*) and tossa (*C. olitorius*) are the two fibres; **mesta** is the drier-area ally. State leader is **West Bengal**. Uttar Pradesh–Jute is wrong.
-13. Sugarcane needs about **21–27°C** and **75–150 cm** rain or irrigation. **Uttar Pradesh leads quantity**; **Maharashtra leads productivity** and cooperatives. Price policy is **FRP** (plus SAP), not cereal MSP. Ratoon means a crop from stubble. Adsali cane in Maharashtra takes **16–18 months**.
-14. Tea is a plantation crop needing about **20–30°C**, **150–300 cm** rain, and slopes — Assam, West Bengal, and Nilgiri. Coffee needs shade and is strongest in **Karnataka**, then Kerala and Tamil Nadu.
-15. Rubber needs about **25–35°C** and above **200 cm** rain; the correct state pair is **Kerala**. Pepper and cardamom also concentrate in **Kerala**. World citrus is a Mediterranean specialty.
-16. Potato leadership is with **Uttar Pradesh**. CIP-SARC is at **Agra (Singna)**, not Aligarh. **Sultana, Gulabi and Kali Champa** are **guava** varieties — not grapes.
-17. Planning Commission agro-climatic zones = **15**; NARP zones about **127**; agro-ecological regions about **20**. The Trans-Gangetic belt is the classic Green Revolution wheat–rice zone.
-18. **CACP recommends** MSP; the **Cabinet decides**. Mandated MSP crops are **22**. Cane uses FRP, not the cereal MSP schedule. Budget 2018–19 set the **≥1.5×** cost target for MSP.
-19. Green Revolution = HYV seed + water + fertiliser (Lerma Rojo, Sonora 64, IR-8) in Punjab–Haryana–western Uttar Pradesh. Costs include groundwater stress, monoculture, and the stubble window. **BGREI** targets eastern rice systems. Norman Borlaug’s Nobel is for **Peace**.
-20. **M.S. Swaminathan** is the Green / Evergreen face. **Verghese Kurien** is White Revolution / Operation Flood / NDDB / Amul — not milk for Swaminathan.
-21. Revolution colours: **Golden** = horticulture + honey; **Grey** = fertiliser; **Yellow** = oilseed; **Black** = petroleum; **Silver** = egg; **Pink** = onion / meat / prawn; **Rainbow** = integrated; **Evergreen** = sustainable agriculture; **Blue** = fish (**Hiralal Chaudhuri**).
-22. Institutions: **ICAR** Delhi; **IARI** Pusa; seed chain **Breeder → Foundation → Certified** (bag tags: golden yellow / white / blue); **KVK** at district level. First agri university = **Pantnagar (1960)**. **Agmark** = Act **1937**. FAO grain moisture ≤ **14%**.
-23. **Jhum** is north-east shifting cultivation (also podu / bewar / dahiya / kumari / waltre). Organic farming bans synthetics; **Sikkim** is the first fully organic state (2016, NPOP / APEDA). Precision farming is GIS / GPS site-specific management.
-24. India usually ranks **first** in milk, pulses, and jute, and often **second** in rice, wheat, and cane.
-25. Red rot of cane is a **fungus**; citrus canker is a **bacterium**. Command Area Development improves an existing command — it is not a new dam.
-26. Green Revolution costs include monoculture and groundwater stress in Punjab–Haryana. Bio-decomposer sprays are the free fungal stubble-management tool in recent papers.
-27. Amartya Sen’s food thesis is **entitlements**, not Swaminathan’s breeding story.
-28. Lift irrigation matters where southern canal layouts are irregular. Drip and sprinkler raise water-use efficiency in horticulture and dry tracts.
-29. Cotton is **kharif**; wheat is **rabi** — never swap those seasons. Cane is long-duration and straddles seasons.
-30. World coffee order often taught for 2016 is Brazil > Vietnam > Colombia > Indonesia. Do not put Gujarat–Tea or Assam–Wheat in a correct-pair list.
-31. Mixed farming = crops + livestock. Double cropping = two crops in one year. Parallel cropping classic = **wheat + mustard**. Contract farming pioneer = **Punjab**.
-32. Green manure N% fact: **cowpea** often highest among common options; sunhemp often max kg N/ha. Fertigation avoids rock / super phosphate. Conservation agri = min till + residue + rotation.
-33. Cane points: Sugar Bowl **UP**; breeding **Coimbatore (SBI, 1912)**; first mill **Pratappur 1903**; SSI = WWF–ICRISAT **2009**. Rice Bowl of India = **Krishna–Godavari delta**.
-34. Board HQ: Coffee **Bengaluru**, Tea **Kolkata**, Rubber **Kottayam**, Tobacco **Guntur**, Spices **Kochi**. History of Indian Agriculture = **M.S. Randhawa**.
-35. **Norin-10** is the principal wheat dwarfing gene. **Sonora-64** was developed through induced mutation at IARI. **Macaroni wheat** (*T. durum*) suits rainfed tracts. **Triticale** is a wheat × rye cross.
-36. **Crown Root Initiation (CRI)** at about **20–25 days** after sowing is the most critical irrigation stage for wheat.
-37. **SRI** (Madagascar, 1980s) uses alternate wetting and drying and cuts seed rate, methane, and electricity use versus continuous flooding.
-38. Eastern rice seasons: **Aman** (winter; sow Jun–Jul, harvest Nov–Dec); **Aus / Kar** (autumn); **Boro / Dalua** (summer; sow Nov–Dec, harvest Mar–Apr).
-39. Sustainable Sugarcane Initiative uses fewer seed canes, bud chips, wide spacing, and drip fertigation (WWF–ICRISAT, 2009).
-40. Sericulture: India alone produces all four commercial silks — **Mulberry** (Karnataka lead), **Tasar** (Jharkhand), **Muga** (Assam, endemic golden silk), and **Eri** (Assam lead).
-41. Livestock flash: India usually leads world **milk** volume. 2019 Cattle Census order often taught as West Bengal #1, UP #2, MP #3 for cattle; UP leads buffaloes; Telangana leads sheep. **Jamunapari** is a high-yield goat; **Kharai** camels of Kutch swim to mangrove graze.
-42. Horticulture / plantation boards keep HQ matches straight — Coffee Bengaluru, Tea Kolkata, Rubber Kottayam, Tobacco Guntur, Spices Kochi.
-43. Animal husbandry flash pairs White Revolution / Operation Flood with **Verghese Kurien** and **NDDB Anand**.
-44. Khandwa–Khargone (Nimar, MP) is a classic *White Gold* cotton region. Cotton fibres are seed hairs.
-45. Safflower oil is high in linoleic acid in coaching nutrition notes; do not confuse safflower with mustard as the Rajasthan leader.
-46. Balanced NPK teaching ratios for pulses often use **1:2:2** or **1:2:3** — pulses need less N because of fixation.
-47. Evergreen Revolution (Swaminathan) means sustainable productivity with ecology — not a second chemical GR wave.
-48. PM-AASHA (PSS via NAFED/NCCF), e-NAM, PM-KISAN, and PMFBY are the living scheme set around price support, markets, income, and crop insurance.
-49. Shree Anna branding after International Year of Millets 2023 pushes millets for diversification away from rice–wheat monoculture.
-50. Zaid crops fill the short summer window with irrigation; they are neither classic kharif nor rabi staples.
-51. **Indian Agricultural Cropping Seasons:** (1) **Kharif:** Sown in June–July (onset of monsoon), harvested in September–October; crops: Rice, Maize, Jowar, Bajra, Cotton, Jute, Groundnut, Soybean, Arhar/Tur; (2) **Rabi:** Sown in October–December (onset of winter), harvested in April–May; crops: Wheat, Barley, Gram, Mustard, Peas, Linseed; (3) **Zaid:** Short summer season between March and June; crops: Watermelon, Muskmelon, Cucumber, Vegetables, Fodder.
-52. **Rice (Oryza sativa) Agronomy:** High temperature (>25°C), high humidity, annual rainfall >100 cm (or irrigation); major rice types in Bengal/Assam: **Aus, Aman, and Boro** (three crops a year); leading producer states: (1) **West Bengal**, (2) **Uttar Pradesh**, (3) **Punjab**; Punjab and Haryana have highest per-hectare productivity due to Green Revolution irrigation.
-53. **Wheat (Triticum aestivum) Agronomy:** Cool growing season (10–15°C) and bright sunshine during ripening (20–25°C); 50–75 cm rainfall; well-drained loamy/alluvial soils; leading producer states: (1) **Uttar Pradesh** (highest total output), (2) **Madhya Pradesh**, (3) **Punjab** (highest per-hectare yield).
-54. **Millets / Nutri-Cereals (Coarse Grains):** Declared 'Nutri-Cereals' by Government of India; UN declared 2023 as **International Year of Millets (IYM)**; (1) **Jowar (Sorghum):** Rainfed crop; leading state: **Maharashtra**, followed by Karnataka; (2) **Bajra (Pearl Millet):** Sandy and shallow black soils; leading state: **Rajasthan**, followed by UP; (3) **Ragi (Finger Millet):** Rich in iron and calcium; leading state: **Karnataka**.
-55. **Pulses (Leguminous Crops):** Nitrogen-fixing crops restoring soil fertility (except Arhar/Pigeon pea); India is the **world's largest producer, consumer, and importer** of pulses; leading producer states: (1) **Madhya Pradesh**, (2) **Rajasthan**, (3) **Maharashtra**; **Gram (Chana)** accounts for >40% of total pulse production.
-56. **Sugarcane Agronomy:** Tropical and subtropical crop; 21–27°C temperature, 75–100 cm rainfall; hot and humid climate; leading producer states: (1) **Uttar Pradesh** (highest production and area), (2) **Maharashtra** (higher sucrose content and longer crushing season due to maritime climate), (3) **Karnataka**; Indian Institute of Sugarcane Research (IISR) is at **Lucknow**; Sugarcane Breeding Institute (SBI) is at **Coimbatore**.
-57. **Cotton (Fibre Crop / 'White Gold'):** Tropical/subtropical crop; requires 210 frost-free days and bright sunshine; well-suited to deep **Regur / Black soils** of Deccan Plateau; leading producer states: (1) **Gujarat**, (2) **Maharashtra**, (3) **Telangana**; Central Institute for Cotton Research (CICR) is at **Nagpur**.
-58. **Jute ('Golden Fibre'):** Requires high temperature (25–35°C), high humidity, and heavy rainfall (>150 cm); fertile floodplains where soils are renewed every year; leading producer states: (1) **West Bengal** (>70% of total production), (2) **Assam**, (3) **Bihar**; Central Research Institute for Jute and Allied Fibres (CRIJAF) is at **Barrackpore (WB)**.
-59. **Tea (Beverage Crop):** Subtropical crop; requires deep, fertile, humus-rich well-drained soil; warm and moist frost-free climate throughout the year; gentle hill slopes to prevent waterlogging; leading producer states: (1) **Assam** (>50% of national production - Brahmaputra & Surma valleys), (2) **West Bengal** (Darjeeling & Jalpaiguri - Darjeeling tea was 1st Indian GI Tag in 2004), (3) **Tamil Nadu** (Nilgiris); Tea Board of India headquarters is at **Kolkata**.
-60. **Coffee Agronomy:** Grown under shade trees on hill slopes (1,000–1,500 m); two main commercial varieties: **Arabica** (high quality, mild flavor) and **Robusta** (hardier, higher yield); legendary introduction by **Baba Budan** from Yemen at Baba Budan Hills (Chikkamagaluru, Karnataka); leading producer states: (1) **Karnataka** (>70% of total production), (2) **Kerala**, (3) **Tamil Nadu**; Coffee Board of India is at **Bengaluru**.
-61. **Rubber and Spices Distribution:** **Natural Rubber:** Equatorial crop requiring >200 cm rainfall and >25°C; leading state: **Kerala** (>85% of total production - Kottayam); Rubber Board is at **Kottayam**. **Spices:** Black Pepper ('King of Spices') and Cardamom ('Queen of Spices') in Western Ghats (Kerala, Karnataka, TN); Cardamom Hills in Kerala; Spices Board is at **Kochi**.
-62. **Agricultural Revolutions in India:** (1) **Green Revolution:** Foodgrains (Wheat & Rice) - Father: **Norman Borlaug** (Global), **Dr. M.S. Swaminathan** (India); (2) **White Revolution / Operation Flood (1970):** Milk & Dairy - Father: **Dr. Verghese Kurien** (NDDB, Anand); (3) **Blue Revolution:** Fisheries / Aquaculture - Hiralal Chaudhuri & Dr. Arun Krishnan; (4) **Yellow Revolution:** Oilseeds (Mustard/Sunflower) - Sam Pitroda; (5) **Golden Revolution:** Horticulture and Honey - Nirpakh Tutej; (6) **Silver Revolution:** Egg & Poultry - Indira Gandhi; (7) **Round Revolution:** Potato; (8) **Grey Revolution:** Fertilizers; (9) **Pink Revolution:** Onion, Prawn, and Pharmaceuticals; (10) **Red Revolution:** Meat and Tomato.
-63. **Shifting Cultivation Local Names in India:** (1) **Jhum:** North-East India (Assam, Meghalaya, Nagaland); (2) **Bewar / Dahiya:** Madhya Pradesh; (3) **Podu / Dabiya:** Andhra Pradesh and Odisha; (4) **Koman / Bringa:** Odisha; (5) **Kumari:** Western Ghats (Kerala/Karnataka); (6) **Valre / Waltre:** South-Eastern Rajasthan; (7) **Khil:** Himalayan belt; (8) **Kuruwa:** Jharkhand; (9) **Dipa:** Bastar district (Chhattisgarh) and Andaman & Nicobar Islands.
+
+2. **Kharif** (June–October) includes rice, maize, jowar, bajra, ragi, cotton, jute, groundnut, soy, and tur. **Rabi** (October–March) includes wheat, barley, gram, mustard, peas, and linseed, helped by Western Disturbances. **Zaid** (March–June) covers melons, cucumber, fodder, and vegetables. Cane is long-duration; tea, coffee, and rubber are perennial.
+
+3. Zaid crops fill the short summer window with irrigation; they are neither classic kharif nor rabi staples.
+
+4. **Indian Agricultural Cropping Seasons**:
+    - **Kharif:** Sown in June–July (onset of monsoon), harvested in September–October; crops: Rice, Maize, Jowar, Bajra, Cotton, Jute, Groundnut, Soybean, Arhar/Tur
+    - **Rabi:** Sown in October–December (onset of winter), harvested in April–May; crops: Wheat, Barley, Gram, Mustard, Peas, Linseed
+    - **Zaid:** Short summer season between March and June; crops: Watermelon, Muskmelon, Cucumber, Vegetables, Fodder
+
+5. Planning Commission agro-climatic zones = **15**; NARP zones about **127**; agro-ecological regions about **20**. The Trans-Gangetic belt is the classic Green Revolution wheat–rice zone.
+
+6. **Jhum** is north-east shifting cultivation (also podu / bewar / dahiya / kumari / waltre). Organic farming bans synthetics; **Sikkim** is the first fully organic state (2016, NPOP / APEDA). Precision farming is GIS / GPS site-specific management.
+
+7. **Shifting Cultivation Local Names in India**:
+    - **Jhum:** North-East India (Assam, Meghalaya, Nagaland)
+    - **Bewar / Dahiya:** Madhya Pradesh
+    - **Podu / Dabiya:** Andhra Pradesh and Odisha
+    - **Koman / Bringa:** Odisha
+    - **Kumari:** Western Ghats (Kerala/Karnataka)
+    - **Valre / Waltre:** South-Eastern Rajasthan
+    - **Khil:** Himalayan belt
+    - **Kuruwa:** Jharkhand
+    - **Dipa:** Bastar district (Chhattisgarh) and Andaman & Nicobar Islands
 
 
 ---
+
+8. Mixed farming = crops + livestock. Double cropping = two crops in one year. Parallel cropping classic = **wheat + mustard**. Contract farming pioneer = **Punjab**.
+
+### Part C: Plantation Crops, Horticulture, Spices & Green Revolution Milestones
+
+9. **Green Manures, Fertigation & Conservation Agriculture**:
+    - **Green Manuring Crops:** Leguminous cover crops ploughed under to enrich soil organic nitrogen and humus; **Dhaincha (*Sesbania aculeata*)** and **Sunn hemp (*Crotalaria juncea*)** produce maximum biomass and nitrogen yield per hectare (~80–100 kg N/ha), while **Cowpea** provides high nitrogen percentage on dry-matter basis.
+    - **Fertigation Principles:** Direct application of water-soluble fertilizers through drip irrigation systems; utilizes completely soluble urea, ammonium nitrate, and potassium nitrate; insoluble phosphorus forms (such as rock phosphate or standard single superphosphate) are strictly avoided to prevent nozzle clogging.
+    - **Conservation Agriculture Pillars:** (1) Minimum mechanical soil disturbance (zero/reduced tillage); (2) Permanent soil organic cover with crop residues; and (3) Diversified crop species rotations.
+
+10. **SRI** (Madagascar, 1980s) uses alternate wetting and drying and cuts seed rate, methane, and electricity use versus continuous flooding.
+
+11. Sustainable Sugarcane Initiative uses fewer seed canes, bud chips, wide spacing, and drip fertigation (WWF–ICRISAT, 2009).
+
+### Part B: Major Foodgrain Crops: Rice, Wheat, Millets & Pulses
+
+12. **Rice (Oryza sativa) Agronomy**:
+    - High temperature (>25°C), high humidity, annual rainfall >100 cm (or irrigation); major rice types in Bengal/Assam: **Aus, Aman, and Boro** (three crops a year); leading producer states:
+    - **West Bengal**,
+    - **Uttar Pradesh**,
+    - **Punjab**; Punjab and Haryana have highest per-hectare productivity due to Green Revolution irrigation
+
+13. Rice needs hot-wet conditions (often above **20–27°C** and above **100 cm** rain) on clayey alluvium. Methods include transplant, broadcast, drill, **DSR**, and **AWD**. Aus / Aman / Boro are eastern season names. **Azolla** is a biofertiliser. Golden rice carries **Vitamin A**.
+
+14. West Bengal often leads rice **volume**; Punjab leads **yield**. India is usually the world’s **second** rice producer after **China**. A 2024–25 Union claim of first rank is a separate headline, not the usual textbook rank.
+
+15. Eastern rice seasons: **Aman** (winter; sow Jun–Jul, harvest Nov–Dec); **Aus / Kar** (autumn); **Boro / Dalua** (summer; sow Nov–Dec, harvest Mar–Apr).
+
+16. **Wheat (Triticum aestivum) Agronomy**:
+    - Cool growing season (10–15°C) and bright sunshine during ripening (20–25°C); 50–75 cm rainfall; well-drained loamy/alluvial soils; leading producer states:
+    - **Uttar Pradesh** (highest total output),
+    - **Madhya Pradesh**,
+    - **Punjab** (highest per-hectare yield)
+
+17. **Wheat (*Triticum aestivum*) Agro-Climatic Requirements**: Major **rabi** cereal crop requiring a cool growing season (10°C–15°C at sowing) and bright warm sunshine (20°C–25°C at harvest); thrives with 50–75 cm annual rainfall; grown primarily in fertile well-drained loams in two major belts: the Ganga–Satluj alluvial plains (Punjab, Haryana, Western UP) and the Deccan black soil region (Madhya Pradesh); Uttar Pradesh leads in total production, Punjab leads in per-hectare yield; India is the world's second-largest producer after China.
+
+18. **Norin-10** is the principal wheat dwarfing gene. **Sonora-64** was developed through induced mutation at IARI. **Macaroni wheat** (*T. durum*) suits rainfed tracts. **Triticale** is a wheat × rye cross.
+
+19. **Crown Root Initiation (CRI)** at about **20–25 days** after sowing is the most critical irrigation stage for wheat.
+
+20. **Millets / Nutri-Cereals (Coarse Grains)**:
+    - Declared 'Nutri-Cereals' by Government of India; UN declared 2023 as **International Year of Millets (IYM)**
+    - **Jowar (Sorghum):** Rainfed crop; leading state: **Maharashtra**, followed by Karnataka
+    - **Bajra (Pearl Millet):** Sandy and shallow black soils; leading state: **Rajasthan**, followed by UP
+    - **Ragi (Finger Millet):** Rich in iron and calcium; leading state: **Karnataka**
+
+21. Millet leaders: **Jowar = Maharashtra**, **Bajra = Rajasthan**, **Ragi = Karnataka**. Maize is food plus feed and mostly kharif. International Year of Millets 2023 marketed millets as **Shree Anna**.
+
+22. Shree Anna branding after International Year of Millets 2023 pushes millets for diversification away from rice–wheat monoculture.
+
+23. **Pulses (Leguminous Crops)**:
+    - Nitrogen-fixing crops restoring soil fertility (except Arhar/Pigeon pea); India is the **world's largest producer, consumer, and importer** of pulses; leading producer states:
+    - **Madhya Pradesh**,
+    - **Rajasthan**,
+    - **Maharashtra**; **Gram (Chana)** accounts for >40% of total pulse production
+
+24. Pulses fix nitrogen through **Rhizobium**. Gram is rabi; tur, moong, and urad are kharif. India is the world’s top pulse producer. **Rajma** is the major pulse with poor symbiotic fixation. Cobalt is the micronutrient linked to the Rhizobium system.
+
+25. Balanced NPK Ratios for Pulses & Cereals: The ideal NPK fertilizer ratio for cereal crops is **4:2:1**, whereas for leguminous pulse crops it is **1:2:2** (or **1:2:3**), because root nodules contain symbiotic *Rhizobium* bacteria that fix atmospheric nitrogen, requiring less external nitrogen and more phosphorus/potash for root development.
+
+### Part C: Commercial Crops, Oilseeds, Plantation Crops & Horticulture
+
+26. **Sugarcane Agronomy**:
+    - Tropical and subtropical crop; 21–27°C temperature, 75–100 cm rainfall; hot and humid climate; leading producer states:
+    - **Uttar Pradesh** (highest production and area),
+    - **Maharashtra** (higher sucrose content and longer crushing season due to maritime climate),
+    - **Karnataka**; Indian Institute of Sugarcane Research (IISR) is at **Lucknow**; Sugarcane Breeding Institute (SBI) is at **Coimbatore**
+
+27. Sugarcane needs about **21–27°C** and **75–150 cm** rain or irrigation. **Uttar Pradesh leads quantity**; **Maharashtra leads productivity** and cooperatives. Price policy is **FRP** (plus SAP), not cereal MSP. Ratoon means a crop from stubble. Adsali cane in Maharashtra takes **16–18 months**.
+
+28. Cane points: Sugar Bowl **UP**; breeding **Coimbatore (SBI, 1912)**; first mill **Pratappur 1903**; SSI = WWF–ICRISAT **2009**. Rice Bowl of India = **Krishna–Godavari delta**.
+
+29. **Cotton (Fibre Crop / 'White Gold')**:
+    - Tropical/subtropical crop; requires 210 frost-free days and bright sunshine; well-suited to deep **Regur / Black soils** of Deccan Plateau; leading producer states:
+    - **Gujarat**,
+    - **Maharashtra**,
+    - **Telangana**; Central Institute for Cotton Research (CICR) is at **Nagpur**
+
+30. Cotton (**white gold**) needs above about **21°C**, **50–100 cm** rain, about **210 frost-free days**, and preferably black soil. It is **kharif**, lasts about **6–8 months**, is about two-thirds rainfed, hates waterlogging, and has three zones (north alluvial, central black, south mixed). India grows all four species; bulk is *hirsutum* / Bt; crop is mostly **medium** staple.
+
+31. Ahmedabad lies in the cotton belt, but India’s traditional largest textile mill centre is **Mumbai**, not Ahmedabad. Cotton belongs to the **Malvaceae** family; India pioneered hybrid cotton.
+
+32. Khandwa–Khargone (Nimar, MP) is a classic *White Gold* cotton region. Cotton fibres are seed hairs.
+
+33. Jute (**golden fibre**) needs about **25–35°C**, above **150 cm** rain, alluvial soil, and standing water for **retting**. White (*C. capsularis*) and tossa (*C. olitorius*) are the two fibres; **mesta** is the drier-area ally. State leader is **West Bengal**. Uttar Pradesh–Jute is wrong.
+
+34. Oilseed leaders: **Groundnut = Gujarat**, **Mustard = Rajasthan** (rabi), **Soybean = Madhya Pradesh** (kharif). The **Yellow Revolution** is oilseeds — not the Golden Revolution. Groundnut **pegging** needs gypsum for pod fill.
+
+35. **Safflower & Mustard Oils**: Safflower (*Kusum*) oil is exceptionally rich in polyunsaturated linoleic fatty acids; **Rajasthan** is India's leading producer of Rapeseed & Mustard, while Maharashtra and Karnataka lead in Safflower.
+
+36. **Tea (Beverage Crop)**:
+    - Subtropical crop; requires deep, fertile, humus-rich well-drained soil; warm and moist frost-free climate throughout the year; gentle hill slopes to prevent waterlogging; leading producer states:
+    - **Assam** (>50% of national production - Brahmaputra & Surma valleys),
+    - **West Bengal** (Darjeeling & Jalpaiguri - Darjeeling tea was 1st Indian GI Tag in 2004),
+    - **Tamil Nadu** (Nilgiris); Tea Board of India headquarters is at **Kolkata**
+
+37. Tea is a plantation crop needing about **20–30°C**, **150–300 cm** rain, and slopes — Assam, West Bengal, and Nilgiri. Coffee needs shade and is strongest in **Karnataka**, then Kerala and Tamil Nadu.
+
+### Part B: Foodgrain Crops: Rice, Wheat, Millets, Pulses & Commercial Cash Crops
+
+38. **Coffee Agronomy**:
+    - Grown under shade trees on hill slopes (1,000–1,500 m); two main commercial varieties: **Arabica** (high quality, mild flavor) and **Robusta** (hardier, higher yield); legendary introduction by **Baba Budan** from Yemen at Baba Budan Hills (Chikkamagaluru, Karnataka); leading producer states:
+    - **Karnataka** (>70% of total production),
+    - **Kerala**,
+    - **Tamil Nadu**; Coffee Board of India is at **Bengaluru**
+
+### Part D: Irrigation Systems (Groundwater, Canals, Wells, Tanks) & Agricultural Modernization
+
+39. World coffee order often taught for 2016 is Brazil > Vietnam > Colombia > Indonesia. Do not put Gujarat–Tea or Assam–Wheat in a correct-pair list.
+
+40. **Rubber and Spices Distribution:** **Natural Rubber:** Equatorial crop requiring >200 cm rainfall and >25°C; leading state: **Kerala** (>85% of total production - Kottayam); Rubber Board is at **Kottayam**. **Spices:** Black Pepper ('King of Spices') and Cardamom ('Queen of Spices') in Western Ghats (Kerala, Karnataka, TN); Cardamom Hills in Kerala; Spices Board is at **Kochi**.
+
+41. Rubber needs about **25–35°C** and above **200 cm** rain; the correct state pair is **Kerala**. Pepper and cardamom also concentrate in **Kerala**. World citrus is a Mediterranean specialty.
+
+42. Potato leadership is with **Uttar Pradesh**. CIP-SARC is at **Agra (Singna)**, not Aligarh. **Sultana, Gulabi and Kali Champa** are **guava** varieties — not grapes.
+
+43. Sericulture: India alone produces all four commercial silks — **Mulberry** (Karnataka lead), **Tasar** (Jharkhand), **Muga** (Assam, endemic golden silk), and **Eri** (Assam lead).
+
+### Part D: Irrigation Systems, Agricultural Revolutions & Government Policies
+
+44. Groundwater covers about **64%** of irrigated area (**2018–19**: tubewell ~**48.5%**; canals ~**23%**; tanks ~**2.3%**). Canals suit clayey plains; tube wells dominate north-west and western Uttar Pradesh; tanks suit the peninsula; drip suits horticulture. Minor projects (CCA ≤ **2,000 ha**) create ~**62%** of irrigation potential.
+
+45. Lift irrigation matters where southern canal layouts are irregular. Drip and sprinkler raise water-use efficiency in horticulture and dry tracts.
+
+46. Green Revolution = HYV seed + water + fertiliser (Lerma Rojo, Sonora 64, IR-8) in Punjab–Haryana–western Uttar Pradesh. Costs include groundwater stress, monoculture, and the stubble window. **BGREI** targets eastern rice systems. Norman Borlaug’s Nobel is for **Peace**.
+
+47. **M.S. Swaminathan** is the Green / Evergreen face. **Verghese Kurien** is White Revolution / Operation Flood / NDDB / Amul — not milk for Swaminathan.
+
+48. Evergreen Revolution (Swaminathan) means sustainable productivity with ecology — not a second chemical GR wave.
+
+49. Revolution colours: **Golden** = horticulture + honey; **Grey** = fertiliser; **Yellow** = oilseed; **Black** = petroleum; **Silver** = egg; **Pink** = onion / meat / prawn; **Rainbow** = integrated; **Evergreen** = sustainable agriculture; **Blue** = fish (**Hiralal Chaudhuri**).
+
+50. Green Revolution costs include monoculture and groundwater stress in Punjab–Haryana. Bio-decomposer sprays are the free fungal stubble-management tool in recent papers.
+
+51. **CACP recommends** MSP; the **Cabinet decides**. Mandated MSP crops are **22**. Cane uses FRP, not the cereal MSP schedule. Budget 2018–19 set the **≥1.5×** cost target for MSP.
+
+52. PM-AASHA (PSS via NAFED/NCCF), e-NAM, PM-KISAN, and PMFBY are the living scheme set around price support, markets, income, and crop insurance.
+
+53. Board HQ: Coffee **Bengaluru**, Tea **Kolkata**, Rubber **Kottayam**, Tobacco **Guntur**, Spices **Kochi**. History of Indian Agriculture = **M.S. Randhawa**.
+
+54. Institutions: **ICAR** Delhi; **IARI** Pusa; seed chain **Breeder → Foundation → Certified** (bag tags: golden yellow / white / blue); **KVK** at district level. First agri university = **Pantnagar (1960)**. **Agmark** = Act **1937**. FAO grain moisture ≤ **14%**.
+
+55. India usually ranks **first** in milk, pulses, and jute, and often **second** in rice, wheat, and cane.
+
+56. Livestock flash: India usually leads world **milk** volume. 2019 Cattle Census order often taught as West Bengal #1, UP #2, MP #3 for cattle; UP leads buffaloes; Telangana leads sheep. **Jamunapari** is a high-yield goat; **Kharai** camels of Kutch swim to mangrove graze.
+
+57. Animal husbandry flash pairs White Revolution / Operation Flood with **Verghese Kurien** and **NDDB Anand**.
+
+58. Red rot of cane is a **fungus**; citrus canker is a **bacterium**. Command Area Development improves an existing command — it is not a new dam.
+
+59. Amartya Sen’s food thesis is **entitlements**, not Swaminathan’s breeding story.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -168,7 +284,7 @@ hide:
 | **Yellow Revolution** (पीली क्रांति) | Oilseeds (Mustard, Groundnut, Soybean) | Sam Pitroda (Technology Mission on Oilseeds, 1986) | Aims at achieving self-sufficiency in edible oils |
 | **Blue Revolution** (नीली क्रांति) | Fish & Marine aquaculture | Dr. Hiralal Chaudhuri & Dr. Arun Krishnan | Pradhan Mantri Matsya Sampada Yojana (PMMSY) |
 | **Golden Revolution** (स्वर्ण क्रांति) | Horticulture, Honey & Fruits | Nirpakh Tutej | National Horticulture Mission; India 2nd in fruits & vegetables |
-| **Golden Fibre Revolution** | Jute cultivation | — | Do not confuse with Golden Revolution (Horticulture/Honey) |
+| **Golden Fibre Revolution** | Jute cultivation | — | Distinct from Golden Revolution (Horticulture / Honey) |
 | **Silver Revolution** (रजत क्रांति) | Eggs & Poultry production | Indira Gandhi (initiative era) | Modernized commercial layer poultry farming |
 | **Silver Fibre Revolution** | Cotton cultivation | — | Distinguish from Silver Revolution (Eggs) |
 | **Red Revolution** (लाल क्रांति) | Tomato and Meat production | Vishal Tewari | Focus on cold chains and processing |
@@ -374,7 +490,7 @@ hide:
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Borlaug’s Nobel is for **Peace**.
 
-**Logic:** “Agriculture Nobel” is the distractor; there is no Nobel category named Agriculture.</div>
+**Logic:** Dr. Norman Borlaug was awarded the Nobel Peace Prize (1970) for his Green Revolution contributions, as there is no Nobel Prize category for Agriculture.</div>
   </div>
 </div>
 
@@ -408,7 +524,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> (A) is true; (R) is false.
 
-**A/R logic:** Jute leader is **West Bengal**. UP–Jute is a wrong pair despite alluvium.</div>
+**A/R logic:** West Bengal is India's leading producer of raw jute (~80% of national production), concentrated in the humid lower Ganga delta.</div>
   </div>
 </div>
 
@@ -493,7 +609,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> CRI (~20–25 days after sowing) is the key wheat irrigation stage.
 
-**Logic:** Moisture stress at CRI cuts tillering — a wheat-specific teaching point.</div>
+**Core Memory Fact:** The **Crown Root Initiation (CRI)** stage (20–25 days after sowing) is the single most critical irrigation stage in wheat; moisture stress at CRI severely reduces tillering and grain yield.</div>
   </div>
 </div>
 
@@ -546,7 +662,7 @@ hide:
     <span class="pyq-num">Q17</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Assertion (A): India is the only country producing all four commercial silks — mulberry, tasar, muga and eri.<br>Reason (R): Muga silk is endemic to Assam in the usual teaching map.</div>
+  <div class="pyq-stem">Assertion (A): India is the only country in the world that commercially produces all five known varieties of natural silk (Mulberry, Tropical Tasar, Oak Tasar, Eri, and Muga).<br>Reason (R): Golden Muga silk (*Antheraea assamensis*) is geographically endemic to the Brahmaputra Valley of Assam.</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Both (A) and (R) are true, but (R) is not the correct explanation of (A)</div><div class="pyq-opt"><span class="opt-letter">B</span> (A) is false, but (R) is true</div><div class="pyq-opt"><span class="opt-letter">C</span> (A) is true, but (R) is false</div><div class="pyq-opt"><span class="opt-letter">D</span> Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
   </div>
@@ -580,7 +696,7 @@ hide:
     <span class="pyq-num">Q19</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">With reference to irrigation in India, which of the following statements is/are correct?<br><br>1. Groundwater accounts for about two-thirds of irrigated area in the usual teaching figure.<br>2. Tube wells dominate much of north-west India and western UP.<br>3. Minor irrigation projects (CCA ≤ 2,000 ha) create a majority of irrigation potential.</div>
+  <div class="pyq-stem">With reference to irrigation in India, which of the following statements is/are correct?<br><br>1. Groundwater accounts for over 60% (about two-thirds) of India's net irrigated area.<br>2. Tube wells dominate much of north-west India and western UP.<br>3. Minor irrigation projects (CCA ≤ 2,000 ha) create a majority of irrigation potential.</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Only 1</div><div class="pyq-opt"><span class="opt-letter">B</span> 1 and 2</div><div class="pyq-opt"><span class="opt-letter">C</span> 2 and 3</div><div class="pyq-opt"><span class="opt-letter">D</span> 1, 2 and 3</div>
   </div>
@@ -597,7 +713,7 @@ hide:
     <span class="pyq-num">Q20</span>
     <span class="pyq-badge">UPPCS Prelims 2022</span>
   </div>
-  <div class="pyq-stem">Parallel cropping in the classic coaching example is:</div>
+  <div class="pyq-stem">Which of the following is a classic example of parallel cropping?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Potato + rice in the same rows always</div><div class="pyq-opt"><span class="opt-letter">B</span> Wheat + mustard</div><div class="pyq-opt"><span class="opt-letter">C</span> Cotton + rubber plantation</div><div class="pyq-opt"><span class="opt-letter">D</span> Tea + wheat on the same field in Assam</div>
   </div>

@@ -19,59 +19,114 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Scheduled Tribes Constitutional Framework, Demographics & Welfare Policies
+
 1. Scheduled Tribe lists are **state-wise** under **Article 342**. Parliament amends the lists by law. A community listed in one State need not be listed in another.
+
 2. STs are about **8.6%** of India’s population (Census 2011). Among the largest groups are **Bhil, Gond and Santhal**. **Madhya Pradesh** often leads in absolute ST population.
+
 3. **Lokur Committee** criteria for ST listing include primitive traits, distinctive culture, geographical isolation, shyness of contact, and economic backwardness.
-4. There are **75 Particularly Vulnerable Tribal Groups (PVTGs)** (Dhebar PTG renamed PVTG in **2006**). **Odisha** has the most PVTG communities. **PM-JANMAN** is the main outreach mission.
-5. PVTG criteria stress pre-agricultural technology, stagnant or declining population, extremely low literacy, and a subsistence economy.
-6. The **Fifth Schedule** covers Scheduled Areas in many States. The **Sixth Schedule** covers autonomous councils in **Assam, Meghalaya, Tripura and Mizoram** only.
-7. State–tribe pairs: **Angami / Rengma = Nagaland**; **Toda / Paliyan = Tamil Nadu**; **Birhor = Jharkhand**; **Khasi = Meghalaya** (not Arunachal); **Yanadi = Andhra Pradesh**; **Chenchu = Andhra / Telangana**.
-8. **Kuki** is a North-East tribe and is **not** a Uttar Pradesh Scheduled Tribe. **Bodo = Assam**; **Lepcha = Sikkim**; **Meena = Rajasthan**; **Warli = Maharashtra**; **Apatani = Arunachal**.
-9. **Khasi and Garo** of Meghalaya are classic **matrilineal** societies.
-10. Uttar Pradesh has **15** notified ST entries. The classic five are **Tharu, Bhotia, Buksa, Jaunsari and Raji**. UP PVTGs are **Buksa and Raji**.
-11. In Uttar Pradesh, **Tharu** live in the **Terai**; **Buksa** on the Bijnor fringe; **Saharya** in **Lalitpur**; **Agariya** are linked to **iron smelting** in the Sonbhadra–Mirzapur belt.
-12. After the **2003** Act, many UP ST notifications are **district-limited**. Two clusters matter: Terai north versus Vindhyan / Sonbhadra south.
-13. Central Indian heartland tribes include **Gond** (with Maria/Muria), **Bhil**, Baiga, Kol, Korku, Sahariya, Halba, Warli and Meena.
-14. Jharkhand core tribes include **Santhal, Munda, Oraon**, Ho, Kharia, Birhor, Bhumij, Asur and **Birjia**. Birjia is **not** an Andaman tribe.
-15. Santhali uses the **Ol Chiki** script. **Birsa Munda** and the **Hul of 1855** are classic pairs. **Janjatiya Gaurav Diwas** is **15 November** (Birsa’s birth anniversary).
-16. Andaman **Negrito** natives are Great Andamanese, **Onge**, **Jarawa** and **Sentinelese** (North Sentinel Island). Nicobar **Mongoloid** groups are Nicobarese and **Shompen** (Great Nicobar PVTG).
-17. World habitat pairs: **Bushman = Kalahari**; **Eskimo = northern Canada**; **Pygmy = Congo**; **Masai = East Africa** (not West Africa); **Ainu = Japan**; **Punan = Borneo**; Lapps/Sami = Sweden–Finland.
-18. Also: **Semang = Malaysia** (not Indonesia); Bedouin = Arabia; **Kirghiz = Central Asia** (not Sudan); **Maori = New Zealand**; **Zulu = South Africa**; Bantu ≠ Sahara.
-19. **Transhumance** = seasonal valley–mountain herding. Gypsies’ original home in the usual teaching line = **India**. Cro-Magnon is the most recent among classic fossil-human options.
-20. **Koryak** live in north-east Siberia, not Alaska. **Rengma** is a Nagaland tribe, not an Andaman island tribe.
-21. **IMD** headquarters is New Delhi (**1875**). **ICAR** headquarters is New Delhi (**1929**). **IARI** is at **Pusa, New Delhi** — it is not the apex ICAR council itself.
-22. **FRI** and **ICFRE** are at **Dehradun**. **WII** is also Dehradun but is not the FRI answer. **NDRI** is at **Karnal**. **IVRI** is at **Izatnagar, Bareilly (UP)**.
-23. **NDDB** is at **Anand** and ran **Operation Flood** — it is not NDRI. **IIHR** is at Bengaluru. **CISH** is at Lucknow. **CSAUAT** is at Kanpur. **Pantnagar** is the first State Agricultural University tradition.
-24. The **Forest Rights Act** is **2006**. It recognises individual and community forest rights. **Adi Karmayogi** (June 2025) is a **Ministry of Tribal Affairs** programme.
-25. Main tribal belts are the North-Eastern hills, the central Indian plateau, western Bhil country, and the Andaman–Nicobar isolates.
-26. Krishi Vigyan Kendras (KVKs) are the frontline **extension** arms under the ICAR system.
-27. **PESA, 1996** extends panchayat provisions to Fifth Schedule areas with special gram-sabha powers over land, minor forest produce and local resources.
-28. **TRIFED** markets tribal products; **Van Dhan Vikas** clusters support value-addition of minor forest produce under MoTA / TRIFED framing.
-29. **Eklavya Model Residential Schools (EMRS)** are the flagship residential schooling network for ST students under the Ministry of Tribal Affairs.
-30. Odisha PVTG names often asked include **Dongria Kondh, Bonda, Juang and Lodha**. Do not park Birjia among Andaman Negrito groups.
-31. **Sentinelese** remain largely isolated on North Sentinel Island; **Jarawa** inhabit the Andaman trunk-road belt — do not treat them as Nicobar Mongoloid groups.
-32. Gond country spans **Madhya Pradesh–Chhattisgarh–Maharashtra–Odisha** belts; Bhil country is strongest in **Rajasthan–Gujarat–MP–Maharashtra**.
-33. **Article 275(1)** grants provide special Central assistance for Scheduled Tribes / Scheduled Areas welfare schemes.
-34. Sixth Schedule autonomous councils (e.g. Bodo / BTC framing) sit only in the four NE States named above — Fifth Schedule States do not get Sixth Schedule councils by default.
-35. **Keria / Kharia** map to **Odisha** (Kharia also Jharkhand). Do not park them as western-desert tribes.
-36. Institute traps: **NDRI = Karnal dairy research**; **NDDB = Anand cooperative board**; **IVRI = Izatnagar veterinary**; **FRI = Dehradun forestry**.
-37. World habitat extras: **Masai = East Africa**; **Ainu = Japan**; **Punan = Borneo**; Lapps / Sami = Sweden–Finland; **Maori = New Zealand**; **Zulu = South Africa**.
-38. **CMFRI** is classically linked to Kochi fisheries research; do not confuse it with FRI Dehradun or IARI Pusa.
-39. Primitive traits + isolation + distinctive culture remain the Lokur spine; economic backwardness alone does **not** make a community ST.
-40. UP ST desk: **15** entries, classic five, PVTGs **Buksa + Raji**, Tharu–Terai / Saharya–Lalitpur / Agariya–iron — keep district-limited notifications after 2003 in mind.
-41. Andaman Negrito set = Great Andamanese, Onge, Jarawa, Sentinelese; Nicobar Mongoloid set = Nicobarese + **Shompen** — **Rengma** is never in either island set.
+
+4. Primitive traits + isolation + distinctive culture remain the Lokur spine; economic backwardness alone does **not** make a community ST.
+
+5. The **Forest Rights Act** is **2006**. It recognises individual and community forest rights. **Adi Karmayogi** (June 2025) is a **Ministry of Tribal Affairs** programme.
+
+6. **Ministry of Tribal Affairs** (not Social Justice / AYUSH) is the nodal ministry for PM-JANMAN and Adi Karmayogi framing.
+
+7. **PESA, 1996** extends panchayat provisions to Fifth Schedule areas with special gram-sabha powers over land, minor forest produce and local resources.
+
+8. **TRIFED** markets tribal products; **Van Dhan Vikas** clusters support value-addition of minor forest produce under MoTA / TRIFED framing.
+
+9. **Eklavya Model Residential Schools (EMRS)** are the flagship residential schooling network for ST students under the Ministry of Tribal Affairs.
+
+10. **Article 275(1)** grants provide special Central assistance for Scheduled Tribes / Scheduled Areas welfare schemes.
+
+11. The **Fifth Schedule** covers Scheduled Areas in many States. The **Sixth Schedule** covers autonomous councils in **Assam, Meghalaya, Tripura and Mizoram** only.
+
+12. Sixth Schedule autonomous councils (e.g. Bodo / BTC framing) sit only in the four NE States named above — Fifth Schedule States do not get Sixth Schedule councils by default.
+
+### Part B: Major Tribal Communities of India, Regional Distribution & Uttar Pradesh STs
+
+13. Main tribal belts are the North-Eastern hills, the central Indian plateau, western Bhil country, and the Andaman–Nicobar isolates.
+
+14. Central Indian heartland tribes include **Gond** (with Maria/Muria), **Bhil**, Baiga, Kol, Korku, Sahariya, Halba, Warli and Meena.
+
+15. Gond country spans **Madhya Pradesh–Chhattisgarh–Maharashtra–Odisha** belts; Bhil country is strongest in **Rajasthan–Gujarat–MP–Maharashtra**.
+
+16. Jharkhand core tribes include **Santhal, Munda, Oraon**, Ho, Kharia, Birhor, Bhumij, Asur and **Birjia**. Birjia is **not** an Andaman tribe.
+
+17. Santhali uses the **Ol Chiki** script. **Birsa Munda** and the **Hul of 1855** are classic pairs. **Janjatiya Gaurav Diwas** is **15 November** (Birsa’s birth anniversary).
+
+18. Kharia (Keria) Tribe: The Kharia are an Austroasiatic-speaking tribal group inhabiting the plateau and forest belts of **Jharkhand, Odisha, and Chhattisgarh**, traditionally divided into Dudh Kharia, Dhelki Kharia, and Hill Kharia.
+
+19. **Khasi and Garo** of Meghalaya are classic **matrilineal** societies.
+
+20. Matriliny fact: Khasi–Garo of Meghalaya; do not extend that tag blindly to all North-East tribes.
+
+### Part C: Particularly Vulnerable Tribal Groups (PVTGs) & Cultural Anthropological Traits
+
+21. State–tribe pairs: **Angami / Rengma = Nagaland**; **Toda / Paliyan = Tamil Nadu**; **Birhor = Jharkhand**; **Khasi = Meghalaya** (not Arunachal); **Yanadi = Andhra Pradesh**; **Chenchu = Andhra / Telangana**.
+
+22. **Kuki** is a North-East tribe and is **not** a Uttar Pradesh Scheduled Tribe. **Bodo = Assam**; **Lepcha = Sikkim**; **Meena = Rajasthan**; **Warli = Maharashtra**; **Apatani = Arunachal**.
+
+23. **Transhumance** = seasonal valley–mountain herding. Linguistic and genetic studies trace the ancestral origin of the Romani (Gypsy) people to north-western India. Cro-Magnon is the most recent among classic fossil-human options.
+
+24. After the **2003** Act, many UP ST notifications are **district-limited**. Two clusters matter: Terai north versus Vindhyan / Sonbhadra south.
+
+25. Uttar Pradesh has **15** notified ST entries. The classic five are **Tharu, Bhotia, Buksa, Jaunsari and Raji**. UP PVTGs are **Buksa and Raji**.
+
+26. In Uttar Pradesh, **Tharu** live in the **Terai**; **Buksa** on the Bijnor fringe; **Saharya** in **Lalitpur**; **Agariya** are linked to **iron smelting** in the Sonbhadra–Mirzapur belt.
+
+27. World habitat pairs: **Bushman = Kalahari**; **Eskimo = northern Canada**; **Pygmy = Congo**; **Masai = East Africa** (not West Africa); **Ainu = Japan**; **Punan = Borneo**; Lapps/Sami = Sweden–Finland.
+
+28. Also: **Semang = Malaysia** (not Indonesia); Bedouin = Arabia; **Kirghiz = Central Asia** (not Sudan); **Maori = New Zealand**; **Zulu = South Africa**; Bantu ≠ Sahara.
+
+29. **Koryak** live in north-east Siberia, not Alaska. **Rengma** is a Nagaland tribe, not an Andaman island tribe.
+
+### Part C: Particularly Vulnerable Tribal Groups (PVTGs) & Andaman-Nicobar Tribes
+
+30. There are **75 Particularly Vulnerable Tribal Groups (PVTGs)** (Dhebar PTG renamed PVTG in **2006**). **Odisha** has the most PVTG communities. **PM-JANMAN** is the main outreach mission.
+
+31. Particularly Vulnerable Tribal Groups (PVTGs): Odisha has the highest number of PVTGs in India (13 groups, including **Dongria Kondh, Bonda, Juang, Lodha, and Kutia Kondh**); the **Birjia** are a PVTG of Jharkhand and Bihar; Andaman PVTGs (Great Andamanese, Onge, Jarawa, Sentinelese) belong to the Negrito racial stock.
+
+32. PVTG criteria stress pre-agricultural technology, stagnant or declining population, extremely low literacy, and a subsistence economy.
+
+33. Andaman **Negrito** natives are Great Andamanese, **Onge**, **Jarawa** and **Sentinelese** (North Sentinel Island). Nicobar **Mongoloid** groups are Nicobarese and **Shompen** (Great Nicobar PVTG).
+
+34. **Sentinelese** remain largely isolated on North Sentinel Island; **Jarawa** inhabit the Andaman trunk-road belt — do not treat them as Nicobar Mongoloid groups.
+
+35. **Indira Gandhi Rashtriya Manav Sangrahalaya (IGRMS)**: National Museum of Mankind located in **Bhopal, Madhya Pradesh**; autonomous organization under the Ministry of Culture depicting the story of human evolution and living tribal cultures.
+
+36. Santhal **Hul (1855)** and Birsa’s anti-colonial resistance are separate Jharkhand identity anchors — Janjatiya Gaurav Diwas marks Birsa’s birth, not the Hul date.
+
+### Part D: Premier Geoscientific, Agricultural & Survey Research Organisations
+
+37. **Survey of India (SoI)**: Established in **1767**; headquarters at **Dehradun, Uttarakhand**; India's oldest scientific department and the national mapping agency under the Department of Science & Technology.
+
+38. **Indian Institute of Remote Sensing (IIRS)**: Located at **Dehradun, Uttarakhand**; premier training and educational institute for remote sensing, GIS, and GPS technologies under ISRO.
+
+### Part D: Premier Research Institutions, Geoscientific Laboratories & Survey Organisations
+
+39. **National Remote Sensing Centre (NRSC)**: Located at **Hyderabad, Telangana** (under ISRO / Department of Space); responsible for satellite data acquisition, processing, and aerial remote sensing dissemination.
+
+40. **FRI** and **ICFRE** are at **Dehradun**. **WII** is also Dehradun but is not the FRI answer. **NDRI** is at **Karnal**. **IVRI** is at **Izatnagar, Bareilly (UP)**.
+
+### Part B: Major Tribal Communities of India: Northern, Central, Southern & North-Eastern Belts
+
+41. **IMD** headquarters is New Delhi (**1875**). **ICAR** headquarters is New Delhi (**1929**). **IARI** is at **Pusa, New Delhi** — it is not the apex ICAR council itself.
+
 42. IMD’s **150-year** anniversary note still keeps headquarters at **New Delhi**; do not move IMD HQ to Pune or Lucknow in institute stems.
-43. **Ministry of Tribal Affairs** (not Social Justice / AYUSH) is the nodal ministry for PM-JANMAN and Adi Karmayogi framing.
-44. Santhal **Hul (1855)** and Birsa’s anti-colonial resistance are separate Jharkhand identity anchors — Janjatiya Gaurav Diwas marks Birsa’s birth, not the Hul date.
-45. Matriliny fact: Khasi–Garo of Meghalaya; do not extend that tag blindly to all North-East tribes.
 
+43. **NDDB** is at **Anand** and ran **Operation Flood** — it is not NDRI. **IIHR** is at Bengaluru. **CISH** is at Lucknow. **CSAUAT** is at Kanpur. **Pantnagar** is the first State Agricultural University tradition.
 
----
-46. **Survey of India (SoI)**: Established in **1767**; headquarters at **Dehradun, Uttarakhand**; India's oldest scientific department and the national mapping agency under the Department of Science & Technology.
-47. **National Remote Sensing Centre (NRSC)**: Located at **Hyderabad, Telangana** (under ISRO / Department of Space); responsible for satellite data acquisition, processing, and aerial remote sensing dissemination.
-48. **Indian Institute of Remote Sensing (IIRS)**: Located at **Dehradun, Uttarakhand**; premier training and educational institute for remote sensing, GIS, and GPS technologies under ISRO.
-49. **Indira Gandhi Rashtriya Manav Sangrahalaya (IGRMS)**: National Museum of Mankind located in **Bhopal, Madhya Pradesh**; autonomous organization under the Ministry of Culture depicting the story of human evolution and living tribal cultures.
-50. **Central Institute of Agricultural Engineering (CIAE)**: Located at **Bhopal, Madhya Pradesh**; premier ICAR institute dedicated to farm mechanization, post-harvest engineering, and renewable energy in agriculture.
+44. Institute traps: **NDRI = Karnal dairy research**; **NDDB = Anand cooperative board**; **IVRI = Izatnagar veterinary**; **FRI = Dehradun forestry**.
+
+45. **CMFRI** is classically linked to Kochi fisheries research; Forest Research Institute (FRI) is at Dehradun; Indian Agricultural Research Institute (IARI) is at Pusa, New Delhi.
+
+46. **Central Institute of Agricultural Engineering (CIAE)**: Located at **Bhopal, Madhya Pradesh**; premier ICAR institute dedicated to farm mechanization, post-harvest engineering, and renewable energy in agriculture.
+
+47. Krishi Vigyan Kendras (KVKs) are the frontline **extension** arms under the ICAR system.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -270,7 +325,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> UP PVTGs are **Buksa and Raji**.
 
-**Logic:** Tharu is a classic UP ST but not the PVTG pair in the usual teaching set.</div>
+**Logic:** In Uttar Pradesh, Buksa and Raji are recognized as Particularly Vulnerable Tribal Groups (PVTGs); Tharu is the most populous scheduled tribe in UP but not a PVTG.</div>
   </div>
 </div>
 
@@ -348,7 +403,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> It marks **Birsa Munda’s** birth anniversary on **15 November**.
 
-**Logic:** Do not confuse with Hul (1855) or Independence Day.</div>
+**Logic:** Birsa Munda initiated the Ulgulan in 1899–1900; the Santhal Hul took place earlier in 1855–1856.</div>
   </div>
 </div>
 
@@ -416,7 +471,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> A is true; R is false.
 
-**A/R logic:** Matriliny is a Khasi–Garo teaching tag, not a blanket NE rule.</div>
+**A/R logic:** Matrilineal descent and matrilocal residence are practiced specifically by the Khasi, Jaintia, and Garo communities of Meghalaya.</div>
   </div>
 </div>
 
@@ -433,7 +488,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> The Forest Rights Act is **2006**.
 
-**Logic:** Do not confuse with PESA 1996.</div>
+**Logic:** The Forest Rights Act (FRA) was enacted in 2006; PESA was enacted earlier in 1996.</div>
   </div>
 </div>
 

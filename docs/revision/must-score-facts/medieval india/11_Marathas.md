@@ -24,55 +24,101 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Shivaji (1630–1680)** built swaraj (स्वराज), was crowned **Chhatrapati at Raigad (रायगढ़) in 1674** (**Gaga Bhatt / Vishweshwar** of Banaras declared him Kshatriya), and died at Raigad in **1680**.
+
 2. He was born at **Shivneri** to **Shahji Bhonsle** and **Jijabai**; tradition remembers **Samarth Ramdas** as his guru (गुरु).
+
 3. At **Pratapgad in 1659**, Shivaji killed Bijapur (बीजापुर)'s **Afzal Khan** and expanded western Deccan (दक्कन) power.
+
 4. By the **Treaty of Purandar (पुरंदर) (1665)** with **Raja (राजा) Jai Singh I**, Shivaji surrendered **23 forts**; the **Agra** (आगरा) detention followed in **1666**. He defeated the Mughals at **Salher in 1672**.
+
 5. Big **Deshmukhs** opposed an independent Maratha state because they preferred remaining **Bijapur feudal lords**.
+
 6. The **Ashtapradhan** (अष्टप्रधान) was Shivaji's eight-minister council; under him the **Peshwa** (पेशवा) was one minister, not the sovereign.
+
 7. Ashtapradhan portfolios: **Peshwa** (पेशवा / मुख्य प्रधान - admin), **Amatya** (अमात्य / मजूमदार - finance/revenue), **Mantri** (मंत्री / वाक़ियानवीस - records/home), **Senapati** (सेनापति / सर-ए-नौबत - army (सेना) chief), **Sumant** (सुमंत / डबीर - foreign affairs), **Nyayadish** (न्यायाधीश - justice), **Pandit Rao** (पंडितराव / दानाध्यक्ष - religious endowments), **Sachiv** (सचिव / सुरनवीस - royal correspondence).
+
 8. **Chauth** (चौथ) is a **25%** (1/4) protection levy; **sardeshmukhi** (सरदेशमुखी) is an extra **10%** (1/10) hereditary chief claim (together up to **35%**). **Saranzami** (सरंजामी) land supported Maratha jagirdars’ livelihood.
+
 9. From **1713**, **Balaji Vishwanath** (बालाजी विश्वनाथ) made the Peshwa office **hereditary** and de facto ruling under Shahu (शाहू).
+
 10. Core Peshwa order: **Balaji Vishwanath → Bajirao (बाजीराव) I (बाजीराव I) → Balaji Bajirao (बालाजी बाजीराव) → Madhav Rao I (माधवराव) → Narayan Rao (नारायणराव) → Raghunath Rao**.
+
 11. **Bajirao I (1720–40)** drove north expansion; **Balaji Bajirao (1740–61)** belongs to the Panipat III generation. By the **Sangola (सांगोला) agreement (1750)**, the Chhatrapati became a do-nothing king and the **Peshwa** the real head.
+
 12. **Madhav Rao I (1761–72)** comes **before Narayan Rao (1772–73)**; do not reverse them.
+
 13. At **Panipat III on 14 January 1761**, **Ahmad Shah Abdali (अब्दाली)** defeated the Marathas under **Sadashiv Rao Bhau (भाऊ)**; heir **Vishwas Rao** was killed. Eyewitness **Kashiraj Pandit** called it catastrophic; immediate spark was Maratha expulsion of Abdali’s viceroy (वायसराय) **Timur Shah** from **Lahore**.
+
 14. Panipat III is not Panipat I (**1526**) or II (**1556**); **Shivaji** (शिवाजी) was already dead and did not fight it.
+
 15. **Nadir Shah (नादिर शाह)'s Delhi sack (1739)** is a separate Afghan shock from Abdali's Panipat victory.
+
 16. After Shivaji, **Sambhaji** (सम्भाजी) was executed in **1689**; **Rajaram** then **Tarabai** (for **Shivaji II**) led resistance; at **Aurangzeb (औरंगजेब)’s death** Maratha leadership was with **Tarabai**. **Shahu** was released after **1707** and the Peshwa line rose.
+
 17. Later confederacy seats: **Peshwa–Pune (पुणे)**, **Scindia–Gwalior**, **Holkar–Indore**, **Gaekwad–Baroda**, **Bhonsle–Nagpur**.
+
 18. The **Treaty of Lanavada (लानावड़ा) (1718)** won Mughal (मुग़ल) recognition (मान्यता) of Maratha chauth rights.
+
 19. **Palkhed (1728)** is Bajirao I's famous campaign against the **Nizam** (निजाम).
+
 20. Shivaji's navy used Konkan forts such as **Sindhudurg** and **Vijaydurg**.
+
 21. Maratha **chauth** reached the **Doab** (दोआब), **Bundelkhand**, and **Rohilkhand**.
+
 22. Peshwa power ended with the British in **1818**; the last Peshwa was **Baji Rao II**.
+
 23. **Shaista Khan** was raided in Pune in **1663** before the Purandar settlement.
-24. **Abwab** (अबवाब) and **Jamadani** are distractors; the protection revenue name asked is **Chauth**.
+
+24. **Fiscal Instruments of the Maratha Empire**: **Chauth** was a tax of 25% (one-fourth) of assessed land revenue collected from non-Maratha territories in exchange for protection from external plunder; **Sardeshmukhi** was an additional 10% levy claimed by Shivaji as hereditary head (*Sardeshmukh*) of Maharashtra; **Abwabs** referred to miscellaneous unapproved cesses.
+
 25. Cause–course–result for Purandar: Aurangzeb sent Jai Singh, Shivaji surrendered forts under treaty, then recovered strength toward the 1674 coronation.
+
 26. Cause–course–result for Panipat III: Maratha northern surge met Abdali and Najib-ud-Daula; Bhau's army was crushed; the all-India northern surge broke though the confederacy survived.
+
 27. **Modi script** (मोड़ी लिपि) was used in Maratha revenue and administrative papers.
+
 28. **Ahilyabai Holkar** (अहल्याबाई होल्कर) ruled from the **Holkar** house of **Indore**.
+
 29. Ashtapradhan ministers headed departments but did **not** hold independent cabinet power; Shivaji could accept or reject advice.
+
 30. **Shivaji's Birth and Family Lineage:** Born at **Shivneri Fort** (near Junnar, Pune) on **19 February 1630**; son of Shahaji Bhonsle (feudatory noble of Ahmadnagar and Bijapur) and Jijabai (daughter of Lakhuji Jadhav of Sindkhed).
+
 31. **First Fort Conquest (Torna 1646):** Captured the fortress of **Torna** at the tender age of 16 from the Sultan of Bijapur, utilizing the discovered royal treasure to fortify the adjoining hill into **Rajgad Fort**, his first administrative capital.
+
 32. **Encounter with Afzal Khan (10 November 1659):** Met the giant Bijapuri commander Afzal Khan at the foot of **Pratapgad Fort**; when Afzal Khan attempted assassination in a treacherous embrace, Shivaji slew him using concealed **Bagh Nakh** (steel tiger claws) and a **Bichhwa** (curved dagger).
-33. **Shaista Khan Night Attack (April 1663):** Daringly infiltrated the heavily guarded **Lal Mahal** in Pune with 400 chosen Mavali commandos; wounded the Mughal viceroy Shaista Khan (maternal uncle of Aurangzeb), cutting off his three fingers and killing his son Abul Fath.
-34. **First Sack of Surat (January 1664):** Plundered the paramount Mughal western trade emporium of **Surat** for six days, extracting over 1 crore rupees in bullion and merchandise without molesting European Christian missionaries or innocent civilians.
-35. **Treaty of Purandar (11 June 1665):** Besieged at Purandar Fort by **Mirza Raja Jai Singh I** of Amber; Shivaji agreed to surrender **23 out of 35 forts** yielding 4 lakh huns annual revenue, retaining 12 forts for himself, and sending Sambhaji with 5,000 horse to imperial service.
-36. **Escape from Agra (17 August 1666):** Insulted by Aurangzeb at court by being placed behind 5,000-rank nobles; placed under house arrest in Ram Singh's haveli; staged a dramatic escape concealed in large sweetmeat and fruit baskets dispatched as alms to Brahmins and fakirs.
-37. **Battle of Salher (February 1672):** Historic open-field cavalry battle in which Maratha commanders **Moro Pant Pingle** and **Prataprao Gujar** decisively routed a 40,000-strong Mughal army, shattering the myth of Mughal tactical superiority.
-38. **Formal Coronation at Raigad (6 June 1674):** Anointed *Chhatrapati* according to full Vedic rites by celebrated scholar **Gaga Bhatt (Visheshwar)** of Varanasi; took the titles ***Haidava Dharmoddharak*** (Protector of Hindu Faith) and ***Kshatriya Kulavantas***; struck gold **Hon** and copper **Shivrai** coins and founded the **Rajyabhisheka Shaka** calendar.
-39. **Second Tantric Coronation (September 1674):** Following the demise of his beloved mother Jijabai eleven days after the first coronation, Shivaji underwent a second, tantric consecration ceremony officiated by ascetic priest **Nishchal Puri Goswami**.
-40. **Composition of the Ashtapradhan Council:** 1. **Peshwa** (Prime Minister), 2. **Amatya** (Finance), 3. **Waqia-Navis** (Interior/Intelligence), 4. **Shuru-Navis / Sachiv** (Royal Correspondence), 5. **Senapati / Sari-Naubat** (Armed Forces), 6. **Sumant / Dabir** (Foreign Affairs), 7. **Nyayadhish** (Chief Justice), 8. **Panditrao** (Ecclesiastical & Charity).
-41. **Military Obligation of Ashtapradhan:** A perennial UPPCS trap: with the sole exception of the **Nyayadhish** (Judge) and **Panditrao** (Priest), all the remaining six ministers of the Ashtapradhan were legally bound to lead armed military campaigns and command battalions in the field.
-42. **Kathi Land Measurement:** Replaced arbitrary estimations with exact field measurement utilizing the **Kathi** (measuring bamboo rod of 5 cubits and 5 closed fists); state revenue was fixed at 33%, later revised to 40% after abolishing 40 irregular feudal taxes (*abwabs*).
-43. **Chauth vs Sardeshmukhi Formula:** **Chauth** was 1/4th (25%) of gross revenue collected from non-Maratha territories as insurance against Maratha plundering; **Sardeshmukhi** was an additional 1/10th (10%) tribute claimed by Shivaji by virtue of his hereditary royal right as paramount chief (*Sardeshmukh*) of Maharashtra.
-44. **Bargir vs Silahdar Cavalry:** **Bargirs** were regular cavalry troopers mounted on state-owned horses and equipped directly from the imperial armory (*paga*); **Silahdars** were aristocratic freelance horsemen who maintained their own war-horses, weapons, and provisions.
-45. **Founding of the Maratha Navy:** Shivaji recognized that *'He who commands the sea commands the realm'*; built fortified naval arsenals at **Sindhudurg, Vijaydurg, and Kolaba**, commanding over 400 fighting vessels under admirals **Maynak Bhandari** and **Daryasarang**.
-46. **Torture and Martyrdom of Sambhaji (1689 CE):** Betrayed by local chieftains and captured by Muqarrab Khan at Sangameshwar; brought before Aurangzeb at Bahadurgarh; steadfastly refused conversion to Islam; endured horrific torture (eyes gouged out, tongue severed) and executed at **Tulapur** on 11 March 1689.
-47. **Siege of Jinji and Santaji-Dhanaji Heroics:** Following Sambhaji's death, younger brother **Rajaram** shifted the Maratha royal court to **Jinji (Tamil Nadu)**, holding off Mughal commander Zulfiqar Khan for eight years (1690–1698) while generals **Santaji Ghorpade** and **Dhanaji Jadhav** paralyzed Mughal supply lines across the Deccan.
-48. **Rani Tarabai's Heroic Leadership (1700–1707 CE):** Following Rajaram's death, his courageous widow **Tarabai** served as regent for her infant son Shivaji II, organizing the counter-offensive that drove imperial Mughal armies out of Maharashtra and into defensive retreat.
-49. **Baji Rao I's Hindu Pad-Padshahi:** Son of Balaji Vishwanath; legendary military genius who never lost a battle in his 20-year career (1720–1740); championed **Hindu Pad-Padshahi**; defeated Nizam-ul-Mulk at **Palkhed (1728)** using lightning cavalry speed; captured Bassein from the Portuguese (1739).
-50. **Third Battle of Panipat (14 January 1761):** Fought on Makar Sankranti between the Maratha Empire under **Sadashivrao Bhau** and Afghan invader **Ahmad Shah Abdali** allied with Najib-ud-Daulah and Shuja-ud-Daulah; over 100,000 Maratha soldiers and camp-followers massacred; ended Maratha aspirations to replace the Mughals on the Delhi throne.
+
+33. **First Sack of Surat (January 1664):** Plundered the paramount Mughal western trade emporium of **Surat** for six days, extracting over 1 crore rupees in bullion and merchandise without molesting European Christian missionaries or innocent civilians.
+
+34. **Treaty of Purandar (11 June 1665):** Besieged at Purandar Fort by **Mirza Raja Jai Singh I** of Amber; Shivaji agreed to surrender **23 out of 35 forts** yielding 4 lakh huns annual revenue, retaining 12 forts for himself, and sending Sambhaji with 5,000 horse to imperial service.
+
+35. **Escape from Agra (17 August 1666):** Insulted by Aurangzeb at court by being placed behind 5,000-rank nobles; placed under house arrest in Ram Singh's haveli; staged a dramatic escape concealed in large sweetmeat and fruit baskets dispatched as alms to Brahmins and fakirs.
+
+36. **Battle of Salher (February 1672):** Historic open-field cavalry battle in which Maratha commanders **Moro Pant Pingle** and **Prataprao Gujar** decisively routed a 40,000-strong Mughal army, shattering the myth of Mughal tactical superiority.
+
+37. **Formal Coronation at Raigad (6 June 1674):** Anointed *Chhatrapati* according to full Vedic rites by celebrated scholar **Gaga Bhatt (Visheshwar)** of Varanasi; took the titles ***Haidava Dharmoddharak*** (Protector of Hindu Faith) and ***Kshatriya Kulavantas***; struck gold **Hon** and copper **Shivrai** coins and founded the **Rajyabhisheka Shaka** calendar.
+
+38. **Second Tantric Coronation (September 1674):** Following the demise of his beloved mother Jijabai eleven days after the first coronation, Shivaji underwent a second, tantric consecration ceremony officiated by ascetic priest **Nishchal Puri Goswami**.
+
+39. **Military Obligations in Shivaji's Ashtapradhan Council**: In Shivaji's administrative system, with the sole exception of the **Nyayadhish** (Chief Justice) and **Panditrao** (Ecclesiastical & Charity Head), all the remaining six ministers of the Ashtapradhan held active military commands and were legally obligated to lead armies in field campaigns.
+
+40. **Kathi Land Measurement:** Replaced arbitrary estimations with exact field measurement utilizing the **Kathi** (measuring bamboo rod of 5 cubits and 5 closed fists); state revenue was fixed at 33%, later revised to 40% after abolishing 40 irregular feudal taxes (*abwabs*).
+
+41. **Chauth vs Sardeshmukhi Formula:** **Chauth** was 1/4th (25%) of gross revenue collected from non-Maratha territories as insurance against Maratha plundering; **Sardeshmukhi** was an additional 1/10th (10%) tribute claimed by Shivaji by virtue of his hereditary royal right as paramount chief (*Sardeshmukh*) of Maharashtra.
+
+42. **Bargir vs Silahdar Cavalry:** **Bargirs** were regular cavalry troopers mounted on state-owned horses and equipped directly from the imperial armory (*paga*); **Silahdars** were aristocratic freelance horsemen who maintained their own war-horses, weapons, and provisions.
+
+43. **Founding of the Maratha Navy:** Shivaji recognized that *'He who commands the sea commands the realm'*; built fortified naval arsenals at **Sindhudurg, Vijaydurg, and Kolaba**, commanding over 400 fighting vessels under admirals **Maynak Bhandari** and **Daryasarang**.
+
+44. **Torture and Martyrdom of Sambhaji (1689 CE):** Betrayed by local chieftains and captured by Muqarrab Khan at Sangameshwar; brought before Aurangzeb at Bahadurgarh; steadfastly refused conversion to Islam; endured horrific torture (eyes gouged out, tongue severed) and executed at **Tulapur** on 11 March 1689.
+
+45. **Siege of Jinji and Santaji-Dhanaji Heroics:** Following Sambhaji's death, younger brother **Rajaram** shifted the Maratha royal court to **Jinji (Tamil Nadu)**, holding off Mughal commander Zulfiqar Khan for eight years (1690–1698) while generals **Santaji Ghorpade** and **Dhanaji Jadhav** paralyzed Mughal supply lines across the Deccan.
+
+46. **Rani Tarabai's Heroic Leadership (1700–1707 CE):** Following Rajaram's death, his courageous widow **Tarabai** served as regent for her infant son Shivaji II, organizing the counter-offensive that drove imperial Mughal armies out of Maharashtra and into defensive retreat.
+
+47. **Baji Rao I's Hindu Pad-Padshahi:** Son of Balaji Vishwanath; legendary military genius who never lost a battle in his 20-year career (1720–1740); championed **Hindu Pad-Padshahi**; defeated Nizam-ul-Mulk at **Palkhed (1728)** using lightning cavalry speed; captured Bassein from the Portuguese (1739).
+
+48. **Third Battle of Panipat (14 January 1761):** Fought on Makar Sankranti between the Maratha Empire under **Sadashivrao Bhau** and Afghan invader **Ahmad Shah Abdali** allied with Najib-ud-Daulah and Shuja-ud-Daulah; over 100,000 Maratha soldiers and camp-followers massacred; ended Maratha aspirations to replace the Mughals on the Delhi throne.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -141,7 +187,7 @@ hide:
 
 ### 2. Maratha Military & Revenue Glossary
 
-| Term | Category | Specific Definition & Examiner Trap |
+| Term | Category | Specific Definition & Historical Scope |
 |---|---|---|
 | **Chauth (चौथ)** | Revenue Tax | **1/4th (25%)** of the standard land revenue demanded from non-Maratha territories in exchange for protection from plunder |
 | **Sardeshmukhi (सरदेशमुखी)** | Sovereign Tribute | Additional **1/10th (10%)** tax claimed by Shivaji as hereditary paramount chief (*Sardeshmukh*) of Maharashtra |
@@ -172,7 +218,7 @@ hide:
    - 1665: **Treaty of Purandar** (Signed with Mirza Raja Jai Singh I; 23 forts surrendered)
    - 1666: **Agra House Arrest & Sweet-Basket Escape**
 
-2. **The Ashtapradhan Military Exemption Trap:**
+2. **The Ashtapradhan Military Command Rule:**
    - **Exempt from War:** ONLY **Nyayadhish** (Judge) and **Panditrao** (Priest).
    - **Compelled to Fight:** All other 6 (Peshwa, Amatya, Mantri, Sachiv, Senapati, Sumant).
 
@@ -211,7 +257,7 @@ hide:
 - **Statement 2 is correct:** Shivaji's grand Vedic coronation (*Rajyabhisheka*) was solemnized on **6 June 1674** at **Raigad Fort**. The ceremony was officiated by **Gaga Bhatt** (Vishweshwar), a renowned Pandit of Varanasi, who traced Shivaji's lineage to the Sisodia Kshatriyas of Mewar.
 - **Statement 3 is correct:** Shivaji was born at the hill fort of **Shivneri** (near Junnar, Pune district) to **Shahji Bhonsle** (a prominent military commander in the Nizam Shahi and Adil Shahi sultanates) and **Jijabai**.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Do not let timeline anachronisms slip past you: Shivaji (1630–1680) lived entirely in the 17th century; the Panipat battles belong to 1526 (Babur), 1556 (Akbar), and 1761 (Abdali vs Marathas).</div>
   </div>
 </div>
@@ -234,7 +280,7 @@ hide:
 - **Statement 2 is correct (Course):** Jai Singh besieged the fort of Purandar and laid waste to the countryside, compelling Shivaji to sign the **Treaty of Purandar (June 1665)**. Shivaji surrendered **23 out of 35 forts** (yielding 4 lakh huns annually), retained 12 forts, and sent his son Sambhaji to the Mughal court with a 5,000 mansab. In 1666, Shivaji visited Aurangzeb's court at **Agra**, where he was detained in Jaipur Bhawan before staging his dramatic escape.
 - **Statement 3 is incorrect (Result):** The treaty was merely a temporary tactical setback. By 1670, Shivaji renewed war against the Mughals, recaptured almost all his surrendered forts (including Kondana/Sinhagad in 1670), sacked Surat a second time, defeated Mughal armies at Salher (1672), and triumphantly crowned himself **Chhatrapati in 1674**.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - The Treaty of Purandar was an intermediate retreat, not the end of Shivaji's power. By 1674, Shivaji had rebuilt a much larger and formally sovereign kingdom.</div>
   </div>
 </div>
@@ -257,7 +303,7 @@ hide:
 - **Pair 2 is correctly matched:** **Sardeshmukhi** was an additional **10%** levy claimed by Shivaji by virtue of being the hereditary paramount head (*Sardesmukh*) of the Maratha country.
 - **Pair 3 is NOT correctly matched:** Chauth was never a category of Mughal land; crown lands directly administered by the Mughal royal imperial treasury under Akbar were designated as **Khalisa** (or *Khalsa*).
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Always distinguish Maratha revenue instruments from Mughal agrarian categories: **Khalisa** = Imperial Crown land; **Jagir** = Revenue assignment in lieu of salary; **Chauth** = Maratha 25% protection levy.</div>
   </div>
 </div>
@@ -280,7 +326,7 @@ hide:
 - **Reason (R) is true:** Under the Adil Shahi Sultanate of Bijapur, these Deshmukhs enjoyed vast hereditary privileges (*watans*), near-total local autonomy, and the right to maintain private armies. Shivaji's new state curtailed feudal lawlessness, strictly audited revenue collection, and required subordinating their private interests to the sovereign crown. They preferred their secure, semi-independent status as Bijapuri feudal lords over being obedient subjects in a centralized Maratha state.
 - **Why (R) explains (A):** The desire to protect their entrenched feudal privileges and status within the Bijapuri system was the primary causal reason why the Deshmukhs opposed Shivaji.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - UPPCS 2024 tested this exact sociological dynamic. The consolidation of Maratha power required subduing both regional Muslim sultanates and local conservative Maratha watandars.</div>
   </div>
 </div>
@@ -304,7 +350,7 @@ hide:
 - **3. Balaji Bajirao / Nana Saheb (1740–1761):** Transformed the state into a pan-Indian empire; oversaw the 1750 Sangola Agreement; empire reached Attock (1758); died after Panipat III (1761).
 - **4. Madhav Rao I (1761–1772):** Orchestrated the remarkable post-Panipat recovery, subduing the Nizam, Hyder Ali, and re-establishing Maratha supremacy in Delhi (1771).
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - The foundation quartet of the Peshwaship follows the exact sequence: **Balaji Vishwanath $\rightarrow$ Bajirao I $\rightarrow$ Balaji Bajirao $\rightarrow$ Madhav Rao I**.</div>
   </div>
 </div>
@@ -314,7 +360,7 @@ hide:
     <span class="pyq-num">Q6</span>
     <span class="pyq-badge">UP RO/ARO Prelims 2021</span>
   </div>
-  <div class="pyq-stem">Match List-I with List-II and select the correct answer from the code given below:</div>
+  <div class="pyq-stem">Match List-I (Ashtapradhan Minister) with List-II (Portfolio / Duty) and select the correct answer from the code given below:</div>
   <table class="pyq-match-table">
     <thead>
       <tr>
@@ -345,7 +391,7 @@ hide:
 - **(c) Senapati (Sarnobat):** Commander-in-Chief of the armed forces; responsible for troop recruitment, training, fort garrisons, and battlefield deployment (List-II: 3).
 - **(d) Sumant (Dabir):** Foreign minister; managed diplomatic relations with foreign powers and received ambassadors (List-II: 4).
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - The eight ministers of the Ashtapradhan are standard match-the-column fare in UPPCS. Keep their portfolios distinct: Peshwa (General Admin), Amatya (Finance), Sachiv (Secretariat), Mantri (Intelligence), Senapati (Army), Sumant (Foreign), Nyayadhish (Law), Panditrao (Charity).</div>
   </div>
 </div>
@@ -368,7 +414,7 @@ hide:
 - **Statement 2 is correct:** **Sadashivrao Bhau** (Peshwa's cousin) was the actual supreme commander of the Maratha expeditionary force, while young **Vishwasrao** (the Peshwa's 17-year-old eldest son and heir) served as the nominal commander. Both fell fighting on the battlefield.
 - **Statement 3 is correct:** **Ibrahim Khan Gardi**, a highly skilled artillery general trained in French modern military tactics under Marquis de Bussy, commanded the Maratha modernized artillery and European-style musket infantry battalions (*Gardis*).
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Ibrahim Khan Gardi's left wing wreaked havoc on Abdali's right wing during the early hours of the battle. All three statements are historically accurate and frequently tested.</div>
   </div>
 </div>
@@ -391,7 +437,7 @@ hide:
 - **Statement 2 is correct (Course):** After being blockaded and starved at Panipat for over two months, the Maratha army attacked on **14 January 1761**. Over 28,000 Maratha soldiers and commanders perished, including Vishwasrao, Sadashivrao Bhau, and Tukoji Scindia.
 - **Statement 3 is correct (Result):** While Maratha military power recovered under Madhav Rao I a decade later, the disaster broke the political unity of the confederacy and eliminated the only native power capable of replacing the Mughals, creating a power vacuum that facilitated the consolidation of the British East India Company.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Historian Sardesai observed: *"Panipat did not decide who was to rule India, but rather who was not to rule India."* It eliminated the Maratha bid for an all-India empire and opened the path for the British.</div>
   </div>
 </div>
@@ -414,8 +460,8 @@ hide:
 - **Reason (R) is true:** The **Sangola Agreement (1750)**, concluded thirty-seven years later between Peshwa Balaji Bajirao and Chhatrapati Ramaraja, formally relegated the monarch to a figurehead at Satara and vested all sovereign authority in the Peshwa at Pune.
 - **Why (R) does NOT explain (A):** The Sangola Agreement of 1750 was a later constitutional milestone in the consolidation of Peshwa supremacy; it occurred decades after the hereditary nature of the Peshwaship had already been established in 1713. A later event cannot be the historical cause of an earlier one.
 
-**Key Exam Takeaway / Trap:**
-- Classic chronology-causality trap in UPPCS A/R questions: both milestones are true facts regarding the rise of the Peshwas, but 1750 cannot explain 1713.</div>
+**Key Revision Point:**
+- Chronology-causality relationship: both milestones are true facts regarding the rise of the Peshwas, but 1750 cannot explain 1713.</div>
   </div>
 </div>
 
@@ -437,7 +483,7 @@ hide:
 - **Statement 2 is correct:** **Sardeshmukhi** was an additional **10% (one-tenth)** levy claimed by the Maratha ruler on the basis of being the supreme hereditary head (*Sardesmukh*) of the Deccan.
 - **Statement 3 is incorrect:** Combined, Chauth (25% or 1/4th) + Sardeshmukhi (10% or 1/10th) equalled **35%**, not over 50%.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Swarajya lands = Direct state revenue. External neighboring lands = Chauth (25%) + Sardeshmukhi (10%) = Total 35%.</div>
   </div>
 </div>
@@ -461,7 +507,7 @@ hide:
 - **3. Battle of Salher (February 1672):** Major open pitched battle where Maratha forces defeated an imperial Mughal army.
 - **4. Coronation at Raigad (6 June 1674):** Formal Vedic coronation of Shivaji as Chhatrapati by Gaga Bhatt.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Chronological anchor: **Pratapgad (1659) $\rightarrow$ Purandar (1665) $\rightarrow$ Salher (1672) $\rightarrow$ Raigad Coronation (1674)**.</div>
   </div>
 </div>
@@ -471,7 +517,7 @@ hide:
     <span class="pyq-num">Q12</span>
     <span class="pyq-badge">UPPCS Prelims 2018</span>
   </div>
-  <div class="pyq-stem">Match List-I with List-II and select the correct answer from the code given below:</div>
+  <div class="pyq-stem">Match List-I (Maratha Confederacy Branch) with List-II (Capital Seat) and select the correct answer from the code given below:</div>
   <table class="pyq-match-table">
     <thead>
       <tr>
@@ -503,7 +549,7 @@ hide:
 - **(d) Gaekwad:** Founded by Damaji Gaekwad; established their ruling seat at **Baroda** (Vadodara) in Gujarat.
 - *(Note: Bhonsles ruled from Nagpur).*
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - A staple UPPCS match: Peshwa (Pune), Scindia (Gwalior), Holkar (Indore), Gaekwad (Baroda), Bhonsle (Nagpur).</div>
   </div>
 </div>
@@ -525,7 +571,7 @@ hide:
 - **Statement 1 is correct:** **Bajirao I (1720–1740)** formulated the forward policy of striking at the decaying Mughal Empire's heart (*"Let us strike at the trunk of the withering tree, and the branches will fall off themselves"*), promoting the ideal of **Hindu Pad Padshahi** (Hindu Empire) and leading victorious campaigns across Malwa, Gujarat, and Bundelkhand.
 - **Statement 2 is correct:** **Balaji Bajirao (Nana Saheb, 1740–1761)** signed the **Sangola Agreement (1750)** with Chhatrapati Ramaraja, whereby the Maratha King became a ceremonial monarch at Satara and the Peshwa became the undisputed constitutional and executive head of the Maratha state.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Bajirao I = Military expansionist (*Hindu Pad Padshahi*). Balaji Bajirao = Administrative centralizer (Sangola Agreement 1750). Both statements are accurate.</div>
   </div>
 </div>
@@ -548,7 +594,7 @@ hide:
 - **Pair 2 is correctly matched:** The **Sangola Agreement (1750)** formally made the Peshwa the de facto head of the Maratha Empire.
 - **Pair 3 is NOT correctly matched:** The surrender of 23 forts to the Mughals took place under the **Treaty of Purandar (1665)** between Shivaji and Mirza Raja Jai Singh, not at Lanavada in 1718.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - Fort surrender of 23 forts = **Treaty of Purandar (1665)**. Never confuse 17th-century treaties of Shivaji with 18th-century Peshwa diplomatic settlements.</div>
   </div>
 </div>
@@ -571,7 +617,7 @@ hide:
 - **Reason (R) is true:** Chronologically, **Madhav Rao I (1761–1772)** preceded his younger brother **Narayan Rao (1772–1773)**. Narayan Rao ruled for only nine months before being murdered in 1773.
 - Therefore, Assertion (A) is false, and Reason (R) is true.
 
-**Key Exam Takeaway / Trap:**
+**Key Revision Point:**
 - The great post-Panipat restorer was **Madhav Rao I**. English historian Grant Duff famously wrote: *"The plains of Panipat were not more fatal to the Maratha Empire than the early death of this excellent prince."</div>
   </div>
 </div>

@@ -14,50 +14,86 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **UNEP** was created after **Stockholm 1972** (स्टॉकहोम सम्मेलन). Its HQ is **Nairobi**. Flagship products include the **Emissions Gap Report** (उत्सर्जन अंतराल रिपोर्ट) and **GEO**.
+
 2. **UNDP** sits in **New York** and publishes the **Human Development Report / HDI** (from **1990**).
+
 3. **FAO** sits in **Rome** and publishes **SOFO**. It co-hosts Rotterdam work with UNEP.
+
 4. **UNESCO** sits in **Paris** and runs World Heritage (विश्व धरोहर) and the **MAB** Biosphere Reserve (जैवमंडल आरक्षित क्षेत्र) programme.
+
 5. **IUCN** (आईयूसीएन) sits in **Gland** and publishes the **Red List** of extinction risk.
+
 6. **WWF** also sits in **Gland** and publishes the **Living Planet Report / LPI**.
+
 7. **IPCC** sits in **Geneva**. It was created by **WMO + UNEP** in **1988** and shared the **2007** Nobel Peace Prize.
-8. Emissions Gap Report = **UNEP**, not IPCC or UNDP. HDR = **UNDP**, not UNEP.
-9. IPCC does science assessment. **UNFCCC** (यूएनएफसीसीसी) is the climate treaty. Do not merge the two.
-10. IUCN assesses extinction risk. **CITES** (साइट्स) regulates wildlife **trade** (पण्याध्यक्ष). Different jobs.
-11. IUCN and WWF share a city but differ: assessment union versus conservation NGO campaigning and Living Planet metrics.
-12. UNEP coordinates environment (पर्यावरण). UNDP coordinates development. HQ and report facts separate them.
-13. UNESCO heritage–education–MAB is not the same as UNEP environment coordination.
-14. The **GEF (1991)** is a multilateral funder. Donors are not “developed countries only” as a rigid fact.
-15. IPCC Assessment Reports synthesize climate science. They do not set national NDCs.
-16. FAO’s food–forest–agriculture mandate explains why SOFO and pesticide PIC work sit there.
-17. Red List categories are IUCN risk ranks, not CITES Appendix numbers.
-18. Living Planet Index tracks vertebrate abundance trends for WWF messaging.
-19. Nairobi versus Geneva versus New York versus Rome versus Paris versus Gland is a high-yield HQ ladder.
-20. Do not credit IPCC with the Emissions Gap Report.
-21. Do not credit UNEP with HDI.
-22. Treaty secretariats hosted or supported by UNEP (Montreal, Basel, Stockholm POPs, Minamata) are still treaty bodies, not UNEP synonyms.
-23. WWF is not the Red List author. IUCN is.
-24. FAO HQ is Rome, not Paris or Geneva.
-25. **WMO** headquarters is **Geneva**. It grew from the International Meteorological Organization (**1873**) and became WMO on **17 March 1951**. It co-created the **IPCC** with UNEP in **1988**.
-26. **Greenpeace International** is an environmental NGO headquartered in **Amsterdam**, Netherlands.
-27. The **US EPA** was established on **2 December 1970**. Do not confuse it with India’s **Environment (Protection) Act, 1986**.
-28. **OPCW** implements the **Chemical Weapons Convention** (force **29 April 1997**); HQ is **The Hague**. It won the Nobel Peace Prize in **2013**. It is **not** an EU, NATO, or WHO body.
-29. **UN-Habitat** (UN Human Settlements Programme; HQ **Nairobi**, from **1978**) promotes sustainable towns and shelter. Partners are **not** governments-only.
-30. **UNEP (United Nations Environment Programme)** is the UN’s principal environment coordination body, created after the **Stockholm Conference (1972)** (स्टॉकहोम सम्मेलन).
-31. **HQ: Nairobi, Kenya** — not Geneva or New York.
-32. **GEF (Global Environment Facility, 1991)** finances projects under major environment conventions; UNEP is an implementing agency. Donors are **not** “developed countries only.”
-33. **UNDP (United Nations Development Programme)** is the UN’s development network agency.
-34. **FAO (Food and Agriculture Organization)** is the UN specialised agency for food and agriculture.
-35. **UNESCO** leads education, science, and culture — environment enters via heritage and biosphere programmes.
-36. **Limits to Growth** is **Club of Rome**, not UNESCO.
-37. **IUCN (International Union for Conservation of Nature)** is a global conservation union of governments and NGOs, founded **1948**.
-38. **HQ: Gland, Switzerland**.
-39. **Threatened** categories commonly = **VU + EN + CR**.
-40. **WWF (World Wide Fund for Nature)** is a global conservation **NGO**, not a UN agency.
-41. **HQ: Gland, Switzerland** — same city as IUCN, different organisation.
-42. **IPCC (Intergovernmental Panel on Climate Change (जलवायु परिवर्तन))** was established in **1988** by **WMO** and **UNEP**.
-43. **UNFCCC/COP** is the policy–treaty track; IPCC informs it.
-44. **WMO headquarters is Geneva, Switzerland.** It co-created the **IPCC** with UNEP in **1988**.
-45. **OPCW (Organisation for the Prohibition (प्रतिषेध) of Chemical Weapons)** implements the **Chemical Weapons Convention** (force **29 April 1997**); HQ **The Hague**, Netherlands. It verifies destruction/non-re-emergence of chemical weapons and assists states against chemical threats — **not** an EU/NATO/WHO body. Nobel Peace Prize **2013**.
+
+8. IPCC does science assessment. **UNFCCC** (यूएनएफसीसीसी) is the climate treaty. Do not merge the two.
+
+9. IUCN assesses extinction risk. **CITES** (साइट्स) regulates wildlife **trade** (पण्याध्यक्ष). Different jobs.
+
+10. IUCN and WWF share a city but differ: assessment union versus conservation NGO campaigning and Living Planet metrics.
+
+11. UNEP coordinates environment (पर्यावरण). UNDP coordinates development. HQ and report facts separate them.
+
+12. UNESCO heritage–education–MAB is not the same as UNEP environment coordination.
+
+13. The **GEF (1991)** is a multilateral funder. Donors are not “developed countries only” as a rigid fact.
+
+14. IPCC Assessment Reports synthesize climate science. They do not set national NDCs.
+
+15. FAO’s food–forest–agriculture mandate explains why SOFO and pesticide PIC work sit there.
+
+16. Red List categories are IUCN risk ranks, not CITES Appendix numbers.
+
+17. Living Planet Index tracks vertebrate abundance trends for WWF messaging.
+
+18. Nairobi versus Geneva versus New York versus Rome versus Paris versus Gland is a high-yield HQ ladder.
+
+19. Do not credit IPCC with the Emissions Gap Report.
+
+20. Do not credit UNEP with HDI.
+
+21. Treaty secretariats hosted or supported by UNEP (Montreal, Basel, Stockholm POPs, Minamata) are still treaty bodies, not UNEP synonyms.
+
+22. WWF is not the Red List author. IUCN is.
+
+23. FAO HQ is Rome, not Paris or Geneva.
+
+24. **WMO** headquarters is **Geneva**. It grew from the International Meteorological Organization (**1873**) and became WMO on **17 March 1951**. It co-created the **IPCC** with UNEP in **1988**.
+
+25. **Greenpeace International** is an environmental NGO headquartered in **Amsterdam**, Netherlands.
+
+26. The **US EPA** was established on **2 December 1970**. Do not confuse it with India’s **Environment (Protection) Act, 1986**.
+
+27. **OPCW** implements the **Chemical Weapons Convention** (force **29 April 1997**); HQ is **The Hague**. It won the Nobel Peace Prize in **2013**. It is **not** an EU, NATO, or WHO body.
+
+28. **UN-Habitat** (UN Human Settlements Programme; HQ **Nairobi**, from **1978**) promotes sustainable towns and shelter. Partners are **not** governments-only.
+
+29. **UNEP (United Nations Environment Programme)** is the UN’s principal environment coordination body, created after the **Stockholm Conference (1972)** (स्टॉकहोम सम्मेलन).
+
+30. **HQ: Nairobi, Kenya** — not Geneva or New York.
+
+31. **GEF (Global Environment Facility, 1991)** finances projects under major environment conventions; UNEP is an implementing agency. Donors are **not** “developed countries only.”
+
+32. **UNDP (United Nations Development Programme)** is the UN’s development network agency.
+
+33. **FAO (Food and Agriculture Organization)** is the UN specialised agency for food and agriculture.
+
+34. **Limits to Growth** is **Club of Rome**, not UNESCO.
+
+35. **IUCN (International Union for Conservation of Nature)** is a global conservation union of governments and NGOs, founded **1948**.
+
+36. **HQ: Gland, Switzerland**.
+
+37. **Threatened** categories commonly = **VU + EN + CR**.
+
+38. **WWF Global Initiatives & Flagship Campaign:** Founded in 1961 as the World Wildlife Fund, WWF operates as an independent international NGO; organizes **Earth Hour** annually on the last Saturday of March, urging individuals and businesses worldwide to switch off non-essential electric lights for one hour to demonstrate environmental commitment.
+
+39. **HQ: Gland, Switzerland** — same city as IUCN, different organisation.
+
+40. **IPCC (Intergovernmental Panel on Climate Change (जलवायु परिवर्तन))** was established in **1988** by **WMO** and **UNEP**.
+
+41. **UNFCCC/COP** is the policy–treaty track; IPCC informs it.
 
 ## 📊 Quick Reference Grid
 

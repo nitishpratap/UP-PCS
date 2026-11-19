@@ -14,49 +14,86 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. **Ozone (O₃)** is triatomic oxygen. **Good ozone** (अच्छा ओजोन) sits in the **stratosphere** (समतापमंडल) (about **15–30/35 km**). Ground-level ozone is a harmful pollutant.
+
 2. About **90%** of atmospheric ozone is in the **stratosphere**; about **10%** is in the **troposphere** (क्षोभमंडल).
-3. Stratospheric ozone (समतापमंडलीय ओजोन) forms when **UV** acts on **O₂** (Chapman cycle). Ozone absorbs **ultraviolet**, not IR as its main protective role.
+
+3. **Brewer-Dobson Circulation:** Large-scale stratospheric circulation pattern that transports air and ozone from the tropical stratosphere poleward and downward into polar regions; explains why total column ozone reaches highest natural values in polar spring despite ozone photochemically forming predominantly in the tropics.
+
 4. Ozone amount is measured in **Dobson Units**. **1 DU ≈ 0.01 mm** of pure ozone at **0°C and 1 atm**. Average column ≈ **300 DU**. An ozone hole is often taken as below **220 DU**.
+
 5. Stratospheric ozone is naturally regulated in part by **nitrogen dioxide (NO₂)**. Column thickness is often highest in **spring** and lowest in the **rainy season** (general seasonal pattern — distinct from the Antarctic spring hole).
-6. Ozone depletion is driven by **ODS** such as CFCs through chlorine and bromine catalytic cycles.
+
+6. **Polar Stratospheric Clouds (PSCs) & Catalytic Chlorine Activation:** During extreme Antarctic winter cold (below -78°C), Type I PSCs (nitric acid trihydrate - NAT) and Type II PSCs (water ice at -85°C) form in the polar vortex; they provide solid heterogeneous catalytic surfaces converting unreactive chlorine reservoirs (HCl and ClONO₂) into photolabile molecular chlorine (Cl₂), which rapidly photolyzes upon arrival of spring sunlight.
+
 7. One chlorine atom can destroy on the order of **100,000** ozone molecules before it is removed.
+
 8. The classic **ozone hole** forms over **Antarctica** in spring (**September–October**) with polar stratospheric clouds, polar front/vortex, and CFCs.
+
 9. Joe **Farman** (फ़रमान), Brian **Gardiner**, and Jonathan **Shanklin** (British Antarctic Survey) reported the Antarctic ozone hole in **Nature (May 1985)**; TOMS mapping was used in that era of monitoring.
+
 10. ODS include **CFCs, Halon-1211/1301, carbon tetrachloride, methyl chloroform, methyl bromide, HCFCs**, and related chlorine/bromine carriers. **HFCs** are **not** classic ODS.
-11. Refrigerant trade (पण्याध्यक्ष) name **Mafron** (halocarbon coolants) is common in domestic refrigerators; **ammonia** is used in many large plants. CFCs are **not** primarily “automobile exhaust” gases.
+
+11. **Methyl Bromide (CH₃Br) Agricultural Phase-Out:** Highly potent ozone-depleting substance widely used as a broad-spectrum agricultural soil and quarantine fumigant; phased out globally under the Montreal Protocol with limited critical-use exemptions (CUE) granted only where no technically feasible substitutes exist.
+
 12. CFCs are used in refrigerators/AC, foam blowing, aerosol propellants, and cleaning some electronic components — **not** tubeless-tyre production as a classic CFC use.
-13. **HFCs** are high-GWP climate gases under **Kigali**. They are **not** classic ozone-depleting substances.
+
+13. **Kigali Amendment Article 5 Categorization:** Differentiates developing nations into two compliance groups: Group 1 (most Article 5 parties including China, Brazil: baseline 2020–2022, freeze 2024, 80% phase-down by 2045) and Group 2 (India, Pakistan, Iran, Saudi Arabia: baseline 2024–2026, freeze in 2028, and 85% phase-down by 2047).
+
 14. The **Vienna Convention (1985)** (वियना कन्वेंशन) is the framework treaty. The **Montreal Protocol (16 September 1987; force 1 January 1989)** is the binding ODS phase-out.
+
 15. World Ozone Day (विश्व ओजोन दिवस) is **16 September** (Montreal signing; UN observance from **1994**).
+
 16. The **Kigali Amendment (2016; force 1 January 2019)** phases down **HFCs** for climate reasons under the Montreal family.
+
 17. **Montreal = ozone. Kyoto (क्योटो) = climate.** Carbon trading ≠ Montreal.
-18. ODP measures ozone-damage potential. GWP measures heat-trapping potential.
+
+18. **Multilateral Fund for the Implementation of the Montreal Protocol (MLF):** Established in 1991 (headquartered in Montreal, Canada) to provide dedicated financial and technical assistance to Article 5 developing countries; operates on contributions from non-Article 5 developed nations, having disbursed over $4 billion to support industrial transition to ozone-safe technologies.
+
 19. Stratospheric ozone absorbs harmful UV (**~93–99%** of the most damaging wavelengths). Tropospheric ozone (क्षोभमंडलीय ओजोन) is a pollutant and greenhouse gas.
+
 20. **UV-A (315–400 nm)** largely reaches the surface; **UV-B (280–315 nm)** is mostly blocked by ozone; **UV-C (100–280 nm)** is blocked and does not reach the surface under normal conditions.
+
 21. Extra UV-B raises **skin cancer**, cataracts, crop damage, and plankton stress — not “liver/brain/oral cancer” as the classic stem key.
+
 22. India’s Ozone Cell under MoEFCC (पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय) tracks HCFC phase-out and cooling-sector compliance.
+
 23. Do not place the protective ozone layer in the troposphere.
-24. CFCs are both ODS and strong greenhouse gases — “CFC not a GHG” is false.
-25. Polar spring timing matters: the deepest Antarctic loss is not midsummer.
-26. Vienna does not itself list every control measure; Montreal carries the binding phase-out schedules.
+
+24. **WMO/UNEP Scientific Assessment of Ozone Depletion Timelines:** The 2022/2026 quadrennial scientific assessment confirmed that the ozone layer is on track for full recovery: Antarctic ozone hole is projected to recover to 1980 baseline levels around **2066**, Arctic ozone by **2045**, and global average stratospheric ozone by approximately **2040**.
+
+25. **Sudden Stratospheric Warming (SSW) Events:** Large-scale meteorological disturbances in winter polar stratosphere where temperatures rapidly spike by up to 50°C; disrupts or displaces the polar vortex, terminating PSC formation early and resulting in anomalously small ozone hole areas (as observed in 2002 and 2019).
+
+26. **Hydrochlorofluorocarbons (HCFCs) Accelerated Phase-Out:** Transitional alternatives to CFCs with lower Ozone Depletion Potentials (e.g., HCFC-22 with ODP = 0.055); under Montreal Protocol adjustment decisions, developed countries completed phase-out by 2020, while developing nations (including India under HPMP Stage-II) are mandated for 100% phase-out by 2030.
+
 27. **G.W. Kent Moore** (University of Toronto) led the **2005** report of an ozone “halo” / low-ozone feature over the **Tibetan Plateau**.
+
 28. Homosphere (सममंडल) (uniform composition) ≈ troposphere + stratosphere + mesosphere (मध्यमंडल); **ionosphere** is **not** part of the homosphere set in UKPCS-style stems.
-29. Troposphere is deepest in the tropics (~**18–20 km**) and shallower near the poles.
-30. Dobson Unit is a column measure, not a surface concentration in ppm.
-31. A stem pairing Montreal with climate mitigation (जलवायु शमन) is usually the Kyoto/Paris trap.
-32. Ozone as a gas near the surface is poisonous to lungs/respiratory systems; as a stratospheric layer it is essential for biotic life via UV shielding.
-33. Formation of ozone is slower over polar regions, so depletion effects are strongest there.
-34. Acid rain (अम्ल वर्षा) is driven by **SO₂ / NOx**, not “nitric acid alone” as a matched pair with ozone–CFC style keys.
-35. **Ozone (O₃)** is triatomic oxygen that absorbs harmful solar ultraviolet radiation.
-36. **Ozone depletion** is a sustained fall in stratospheric ozone below natural levels.
-37. **Rowland–Molina (1974)** linked CFCs to ozone loss; Nobel Prize in Chemistry **1995**.
-38. **ODS** are chemicals controlled under the Montreal Protocol because they destroy stratospheric ozone.
-39. **CFCs:** refrigerants, aerosol propellants, foam blowing, electronics cleaning — long-lived chlorine sources.
-40. **Halons (e.g. Halon-1211, Halon-1301):** fire suppressants — bromine; often higher ozone-depleting impact per molecule.
-41. **ODP (Ozone Depleting Potential)** ranks destructiveness relative (सापेक्ष) to **CFC-11 = 1**.
-42. **HFCs** were ozone-friendly replacements but have high **GWP**; controlled later by the **Kigali Amendment** (climate, not classic ODS).
-43. **Nitrous oxide (N₂O)** also contributes to ozone chemistry / long-term ozone loss discussions, but CFCs/halons dominate classic “ozone hole” stems.
-44. **16 September** is observed as **International Day for the Preservation of the Ozone Layer (World Ozone Day)** — UN observance from **1994**.
+
+29. **Umkehr Effect in Dobson Spectrophotometry:** Optical phenomenon observed when measuring zenith sky light at two ultraviolet wavelengths as the sun sets (solar zenith angle 60° to 90°); the ratio of intensities reverses (turns around / 'umkehr'), allowing atmospheric scientists to calculate the vertical profile and concentration of ozone across atmospheric layers.
+
+30. **Satellite Monitoring Instruments (TOMS & OMI):** Spaceborne mapping of the ozone hole was pioneered by the Total Ozone Mapping Spectrometer (TOMS on NASA Nimbus-7) and continued by the Ozone Monitoring Instrument (OMI aboard NASA Aura satellite) and Tropomi aboard Sentinel-5P, providing continuous daily global total column ozone data.
+
+31. **Hydrofluoroolefins (HFOs) Fourth-Generation Coolants:** Unsaturated hydrofluorocarbons containing carbon-carbon double bonds (e.g., HFO-1234yf with atmospheric lifetime ~11 days, ODP = 0, and GWP < 1); widely adopted in modern automobile air-conditioning systems to replace high-GWP HFC-134a without contributing to either ozone depletion or global warming.
+
+32. **Secondary Photochemical Ozone Production:** In the troposphere, ozone is formed exclusively as a secondary pollutant via NO₂ photolysis: NO₂ + hν (λ < 420 nm) &rarr; NO + O(³P), followed by O(³P) + O₂ + M &rarr; O₃ + M; volatile organic compounds (VOCs) drive sustained ozone accumulation by oxidizing NO back to NO₂ without consuming ozone.
+
+33. **Arctic vs Antarctic Ozone Depletion Asymmetry:** The Antarctic ozone hole is substantially larger, deeper, and more persistent than Arctic ozone loss because Antarctica is a continental landmass surrounded by oceans, generating a strong, uninterrupted circumpolar vortex with much colder winter temperatures (-85°C vs -75°C in Arctic).
+
+34. **Dual Global Warming Potential of CFCs:** Beyond their ozone destruction, chlorofluorocarbons are extraordinarily powerful greenhouse gases: CFC-11 has a 100-year GWP of approximately **4,750**, and CFC-12 has a GWP of **10,900**; the Montreal Protocol has consequently avoided more radiative forcing than any other international climate treaty to date.
+
+35. **Ozone depletion** is a sustained fall in stratospheric ozone below natural levels.
+
+36. **Crutzen, Molina, and Rowland 1995 Nobel Prize:** Paul Crutzen demonstrated in 1970 that soil-derived nitrous oxide catalytically destroys stratospheric ozone; Mario Molina and F. Sherwood Rowland discovered in 1974 that CFCs photolyze under solar UV to release free chlorine radicals, initiating catalytic chain destruction.
+
+37. **Ozone Depletion Potential (ODP) Index Benchmark:** ODP is a relative metric measuring the integrated ozone destruction per unit mass of a compound compared to that of **trichlorofluoromethane (CFC-11)**, which is assigned an arbitrary reference value of exactly **1.0**; Halon-1301 has an ODP of ~10–12, while HCFC-22 has an ODP of ~0.055.
+
+38. **CFCs:** refrigerants, aerosol propellants, foam blowing, electronics cleaning — long-lived chlorine sources.
+
+39. **Halon Fire Suppression Agents & Bromine Potency:** Halons (e.g., Halon-1211 / CBrClF₂ and Halon-1301 / CBrF₃) contain bromine atoms that are **45 to 60 times more efficient** than chlorine on an atom-for-atom basis at destroying ozone; production was completely phased out in developed nations by 1994 and in developing nations by 2010.
+
+40. **Carbon Tetrachloride (CCl₄) & Methyl Chloroform Solvents:** Widely used as industrial cleaning agents and chemical feedstocks; phased out globally under the Montreal Protocol; global atmospheric emissions of CCl₄ continue to decline steadily, tracked by AGAGE (Advanced Global Atmospheric Gases Experiment) monitoring stations.
+
+41. **Very Short-Lived Substances (VSLS):** Naturally occurring brominated and chlorinated marine biogenic trace gases (e.g., bromoform - CHBr₃, dibromomethane - CH₂Br₂) emitted by tropical marine macroalgae and phytoplankton with atmospheric lifetimes under 6 months; transported rapidly into the lowermost stratosphere via intense tropical deep convection.
 
 ## 📊 Quick Reference Grid
 

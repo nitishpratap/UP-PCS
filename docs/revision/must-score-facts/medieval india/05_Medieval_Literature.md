@@ -50,7 +50,9 @@ hide:
 25. **Gulbadan Begum** is a rare female voice in Mughal prose through **Humayunnama**.
 26. Court Persian ran from **Iltutmish** (इल्तुतमिश) through **Aurangzeb** (औरंगजेब) as the main administrative literary language.
 27. Vernacular Bhakti (भक्ति) poetry of Kabir (कबीर), Tulsidas (तुलसीदास), and Surdas (सूरदास) ran parallel to Persian court literature.
-28. **Afif** covers later Firuz; Barani’s Tarikh stops earlier — that period split is the double-title trap.
+28. **Historical Chronicles of the Tughlaq Era**:
+    - **Ziauddin Barani:** Authored *Tarikh-i-Firuz Shahi* covering the Sultanate history from the accession of Balban (1266) to the sixth regnal year of Firuz Shah Tughlaq (1357).
+    - **Shams-i Siraj Afif:** Authored a separate work titled *Tarikh-i-Firuz Shahi*, chronicling the entire reign and administrative reforms of Firuz Shah Tughlaq.
 29. **Al-Biruni's *Kitab-al-Hind* (किताब-अल-हिंद):** Composed in **Arabic** by Abu Raihan al-Biruni (who accompanied Mahmud of Ghazni), covering Indian astronomy, mathematics, philosophy, religion, and social customs in **80 systematic chapters**.
 30. **Utbi's *Tarikh-i-Yamini* (तारीख-ए-यामिनी):** Written in ornate **Arabic** by Abu Nasr Utbi, court secretary to Mahmud of Ghazni, chronicling the expeditions of Sabuktigin and Mahmud up to 1020 CE.
 31. **Hasan Nizami's *Taj-ul-Maasir* (ताज-उल-मासिर):** The first official history written in India in mixed Persian prose and verse, detailing the military campaigns of **Qutbuddin Aibak** and **Iltutmish** from 1191 to 1217 CE.
@@ -223,7 +225,7 @@ hide:
 - **Option B is correctly matched:** *Tarikh-i-Firoz Shahi* was composed by Shams-i-Siraj Afif (often printed as Shams-i-Siraj 'Alif'), who wrote a comprehensive history focused on Firuz Shah Tughlaq's peaceful reign and public welfare works, picking up from where Barani's narrative ended.
 - **Option D is correctly matched:** *Humayunnama* was composed in Persian by Gulbadan Begum (Babur's daughter and Humayun's sister) on the order of Emperor Akbar, providing unique inside details of the early Mughal household.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Two Tarikh-i-Firoz Shahis:* Both Ziauddin Barani and Shams-i-Siraj Afif wrote books titled *Tarikh-i-Firoz Shahi*.
 - *Tughlaqnama Authorship:* *Tughlaqnama* is authored by **Amir Khusrau**, NOT Ibn Battuta.</div>
   </div>
@@ -258,7 +260,7 @@ hide:
 - **C. Somnath → 4. Rag Vibodh:** Pandit Somanatha wrote the Sanskrit music treatise *Raga Vibodha* in **1609 CE**.
 - **D. Amir Khusrau → 2. Ashiqa:** Amir Khusrau wrote the romantic Persian masnavi *Ashiqa* / *Deval Rani Khizr Khan*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Primary Anchor:* Mulla Daud–Chandayan (1) and Damodar Kavi–Padmavati Katha (3) leave **C-4 / D-2** → code **1-3-4-2** (**Option B**).</div>
   </div>
 </div>
@@ -283,7 +285,7 @@ hide:
 - **4. Death of Prince Daniyal (April 1604 CE):** Akbar's third son died of excessive drinking at Burhanpur in 1604 CE, just a year before Akbar's own death in 1605 CE.
 - **Chronological Sequence:** 3 (Faizi, 1595) → 2 (Mubarak, 1597) → 1 (Abul Fazl, 1602) → 4 (Daniyal, 1604) = **3-2-1-4**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Abul Fazl Murder Year:* Abul Fazl was assassinated in **1602 CE**. He died *after* his brother Faizi (1595) and father Mubarak (1597), but *before* Prince Daniyal (1604) and Emperor Akbar (1605).</div>
   </div>
 </div>
@@ -305,8 +307,8 @@ hide:
 - **Assertion (A) is correct:** Babur wrote his intimate memoirs, *Tuzk-e-Babri* (*Baburnama*), in his mother tongue **Chagatai Turki**, providing rich descriptions of the geography, flora, fauna, people, and battles of Fergana, Kabul, and Hindustan.
 - **Reason (R) is incorrect:** Turki was **never** the official administrative language of the Mughal court. From the Sultanate through the Mughal era, **Persian** (*Farsi*) served as the sole language of royal chanceries, revenue documentation, and imperial administration.
 
-**Key Exam Takeaway / Trap:**
-- *Language Trap:* *Baburnama* is an isolated exception written in Chagatai Turki; all other official Mughal chronicles were composed in **Persian**.</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Language Distinction:* *Baburnama* is an isolated exception written in Chagatai Turki; all other official Mughal chronicles were composed in **Persian**.</div>
   </div>
 </div>
 
@@ -337,7 +339,7 @@ hide:
 - **Amir Khusrau (1253–1325 CE):** The "Parrot of India" (*Tuti-e-Hind*) was the foremost *murid* (disciple) of the Chishti Sufi saint Hazrat Nizamuddin Auliya in Delhi. He spent his life in devotion to his master, composing numerous Persian ghazals and Hindavi verses celebrating their spiritual bond.
 - **Matching Context:** Kabir → Swami Ramananda; Amir Khusrau → Nizamuddin Auliya; Surdas → Vallabhacharya; Mardana → Guru Nanak Dev.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Grave Proximity:* Amir Khusrau died within six months of Nizamuddin Auliya's demise in 1325 CE; their dargahs stand side by side in Nizamuddin Basti, New Delhi.</div>
   </div>
 </div>
@@ -361,7 +363,7 @@ hide:
 - **Option C is incorrect:** Shihabuddin al-Umari was a Syrian scholar whose *Masalik al-Absar* described Sultanate administration.
 - **Option D is incorrect:** Amir Khusrau was dubbed *Tuti-e-Hind*, but he was *not* the translator of *Tutinama*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Parrot Distinction:* *Tuti-e-Hind* = Amir Khusrau; *Tutinama* (author/translator) = **Ziya-ud-din Nakhshabi**.</div>
   </div>
 </div>
@@ -395,7 +397,7 @@ hide:
 - **C. Riyaz-us-Salatin → 1. History of Bengal:** Authored by Ghulam Husain Salim (1787–88 CE); the first comprehensive Persian history of Islamic rule in Bengal.
 - **D. Riyaz-ul-Insha → 3. Collection of Mahmud Gawan's letters:** Compiled by Khwaja Mahmud Gawan, premier minister of the Bahmani Sultanate, preserving his diplomatic correspondence.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Salatin vs Insha:* **Riyaz-us-Salatin** = Sultans of Bengal. **Riyaz-ul-Insha** = Letters (*Insha*) of Mahmud Gawan (Bahmani).</div>
   </div>
 </div>
@@ -418,7 +420,7 @@ hide:
 - **Statement 2 is correct:** Persian maintained an unbroken status as the supreme official language of statecraft, diplomacy, law, judicial decrees, and historical chronicles from the establishment of the Delhi Sultanate under Iltutmish (early 13th century) through the Mughal Empire until it was replaced by English and vernaculars by the British East India Company in 1837.
 - **Statement 3 is incorrect:** *Baburnama* (*Tuzk-e-Babri*) was composed in **Chagatai Turki**, Babur's native Central Asian language, and was an intimate personal memoir, not an official administrative gazetteer. The official administrative statistical gazetteer was the *Ain-i-Akbari*, written in **Persian** by Abul Fazl.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Court Language Continuity:* Persian was the sole court language of both Sultanate and Mughal empires. *Baburnama* is an isolated literary exception written in Chagatai Turki, not Persian.</div>
   </div>
 </div>
@@ -452,7 +454,7 @@ hide:
 - **C. Kitab-ul-Hind → 3. Abu Raihan Alberuni:** Written in Arabic (c. 1030 CE); an encyclopedic survey of 11th-century Indian religion, philosophy, mathematics, astronomy, customs, and caste society.
 - **D. Taj-ul-Maasir → 4. Hasan Nizami:** The first official history of the Delhi Sultanate, composed in mixed Persian prose and verse, detailing the campaigns of Muhammad Ghori and Qutbuddin Aibak from 1191 to 1217 CE.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Matching Code:* A-2, B-1, C-3, D-4 (**Option B**). Remember that Shams-i-Siraj Afif *also* authored a *Tarikh-i-Firoz Shahi*, but in standard pairing with Barani, Barani is paired here.</div>
   </div>
 </div>
@@ -475,8 +477,8 @@ hide:
 - **Reason (R) is correct:** Ibn Battuta's famous travelogue is titled **Kitab-ur-Rihla** (written in Arabic), which describes his travels across Africa, West Asia, India, the Maldives, and China. Ibn Battuta never composed a chronicle titled *Tughlaqnama*.
 - **Why (R) does NOT explain (A):** Clarifying that Ibn Battuta wrote *Rihla* is an independent bibliographical fact that eliminates Ibn Battuta as an author of *Tughlaqnama*, but it does not causally explain the curricular categorization or authorship grouping in teaching tables.
 
-**Key Exam Takeaway / Trap:**
-- *Primary Distractor:* When UPPCS tests *Tughlaqnama*, Ibn Battuta is frequently presented as a false option because he lived in Muhammad bin Tughlaq's court. Always remember: *Rihla* = Ibn Battuta; *Tughlaqnama* = Amir Khusrau.</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Literary Authorship:* *Kitab-ur-Rehla* was authored by Ibn Battuta; *Tughlaqnama* was composed by Amir Khusrau.</div>
   </div>
 </div>
 
@@ -500,7 +502,7 @@ hide:
 - **3. Death of Prince Daniyal (April 1604 CE):** Akbar's third son died of chronic alcoholism at Burhanpur in April 1604 CE, deeply distressing Akbar in his final year.
 - **Chronological Sequence:** 2 (Faizi, 1595) → 4 (Mubarak, 1597) → 1 (Abul Fazl, 1602) → 3 (Daniyal, 1604) = **2–4–1–3**.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Anchor Sequence:* Faizi (1595) died first, followed by father Mubarak (1597), then Abul Fazl's murder (1602), and finally Prince Daniyal (1604).</div>
   </div>
 </div>
@@ -523,7 +525,7 @@ hide:
 - **Pair 2 is correctly matched:** *Ain-i-Akbari* forms the third volume of the *Akbarnama*; it is an administrative, statistical, and socio-economic gazetteer detailing imperial regulations, army organization, revenue rates (*Dahsala*), and provincial topography.
 - **Pair 3 is NOT correctly matched (Correct Answer):** Gulbadan Begum authored the **Humayunnama**, an intimate domestic account of the lives of Babur and Humayun. She did *not* write *Ain-i-Akbari*.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Author Attribution:* *Akbarnama* and *Ain-i-Akbari* = **Abul Fazl**; *Humayunnama* = **Gulbadan Begum**.</div>
   </div>
 </div>
@@ -546,7 +548,7 @@ hide:
 - **Statement 2 is incorrect:** *Khazain-ul-Futuh* ("Treasures of Victories", also called *Tarikh-i-Alai*) was composed in elaborate Persian prose to describe the conquests and reforms of Sultan **Alauddin Khalji** (including his northern campaigns, defense against Mongol assaults, and Malik Kafur's Deccan expeditions).
 - **Statement 3 is incorrect:** *Tutinama* ("Tales of a Parrot") was authored and translated from the Sanskrit *Suka Saptati* by **Khwaja Ziya-ud-din Nakhshabi** in 1329–30 CE, not by Amir Khusrau.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Khalji Sultan Pairings in Khusrau:* **Miftah-ul-Futuh** = Jalaluddin Khalji; **Khazain-ul-Futuh** = Alauddin Khalji.</div>
   </div>
 </div>
@@ -569,8 +571,8 @@ hide:
 - **Pair 2 is correctly matched:** Damodar Kavi composed *Padmavati Katha* (in early Rajasthani/Apabhramsha idiom) narrating the tragic romance of Princess Padmavati of Simhala and Ratansen.
 - **Pair 3 is correctly matched:** Malik Muhammad Jayasi composed the magnum opus *Padmavat* in 1540 CE in chaste Awadhi (during Sher Shah Suri's reign), depicting the allegorical quest of King Ratansen of Chittor for Rani Padmini.
 
-**Key Exam Takeaway / Trap:**
-- *Title Trap:* Distinguish between **Padmavati Katha** (Damodar Kavi, Rajasthani) and **Padmavat** (Malik Muhammad Jayasi, Awadhi).</div>
+**Key Exam Takeaway / Key Distinction: **
+- *Title Distinction:* Distinguish between **Padmavati Katha** (Damodar Kavi, Rajasthani) and **Padmavat** (Malik Muhammad Jayasi, Awadhi).</div>
   </div>
 </div>
 
@@ -591,7 +593,7 @@ hide:
 - **Assertion (A) is completely false:** *Baburnama* and *Akbarnama* are fundamentally different in author, language, style, and literary genre. *Baburnama* is an autobiographical memoir written directly by the ruler himself (Babur), while *Akbarnama* is an official commissioned panegyric history composed by court scholar Abul Fazl.
 - **Reason (R) is completely true:** *Baburnama* (*Tuzk-e-Babri*) was composed by Babur in **Chagatai Turki**, recording personal impressions and candid reflections. *Akbarnama* was authored by **Abul Fazl** in ornate **Persian**, functioning as the authorized narrative history of Akbar's empire.
 
-**Key Exam Takeaway / Trap:**
+**Key Exam Takeaway / Key Distinction: **
 - *Genre Difference:* Autobiography/Memoir (*Tuzk-e-Babri*, *Tuzuk-i-Jahangiri*) vs Court-commissioned official chronicle (*Akbarnama*, *Padshahnama*, *Alamgirnama*).</div>
   </div>
 </div>

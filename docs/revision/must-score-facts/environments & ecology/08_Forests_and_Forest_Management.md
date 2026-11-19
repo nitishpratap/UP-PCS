@@ -14,55 +14,88 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. Forest cover (वन आवरण) in ISFR means a patch of at least **1 ha** with canopy **≥10%**, on any land ownership.
+
 2. Canopy classes: **VDF ≥70%**, **MDF 40–70%**, **OF 10–40%**.
+
 3. ISFR **2023** India figures: forest cover about **21.76%**, tree cover (वृक्ष आवरण) about **3.41%**, total green cover about **25.17%**. ISFR **2021** held forest cover at about **21.71%** and forest+tree cover about **24.62%** (still used in older stems).
+
 4. **Madhya Pradesh** has the largest forest **area**. **Mizoram** has the highest **percentage** cover among States. **Arunachal Pradesh** often leads **very dense forest** area.
+
 5. **Forest cover ≠ Recorded Forest Area ≠ tree cover**. Recorded forest area is a legal-notification figure near about **23%**.
+
 6. Under the **Indian Forest Act, 1927**, **Reserved Forest** is strictest (acts banned unless permitted). **Protected Forest** is State-regulated with some customary rights possible.
+
 7. **Champion and Seth (1968)** classify Indian forests into **16 types in 6 groups**. The largest share is **Tropical Dry Deciduous** (about **38%**).
-8. **Tropical wet evergreen** (>**200 cm** rain) holds maximum plant diversity / biomass among common options — Western Ghats (पश्चिमी घाट), NE hills, A&N (not Himachal (हिमाचल) as wet evergreen).
-9. **Teak** dominates **tropical moist deciduous** forests; **Madhya Pradesh** has the maximum teak area among common options.
+
+8. **Tropical Wet Evergreen Forests**: Characterized by annual precipitation >200 cm, high humidity, and mean temperature >22°C; harbor the highest plant diversity and biomass density in India; located in the Western Ghats (Kerala, Karnataka), Andaman & Nicobar Islands, and northeastern hills (Assam, Meghalaya, Arunachal Pradesh).
+
+9. **Teak (*Tectona grandis*) Forestry**: Dominant climax timber species of **Tropical Moist and Dry Deciduous Forests** (rainfall 100–200 cm); **Madhya Pradesh** holds India's largest total area under teak forests (followed by Maharashtra and Karnataka).
+
 10. **Red Sanders (*Pterocarpus santalinus*)** is a dry-deciduous South India endemic (Palkonda–Seshachalam / southern Eastern Ghats (पूर्वी घाट)) — **not** a tropical rainforest tree.
+
 11. **Taxus** (Himalaya (हिमालय); Red Data) yields **taxol** (anti-cancer; also cited vs Parkinson’s in older stems).
-12. **Amazon rainforest** is often called the **“lungs of the Earth”** (~**20%** of terrestrial photosynthetic oxygen share in coaching figures).
+
+12. **Amazon rainforest** is often called the **“lungs of the Earth”** (~**20%** of terrestrial photosynthetic oxygen production).
+
 13. UP type facts: Terai (तराई) = moist deciduous; Vindhyan = dry deciduous; Bundelkhand = thorn.
+
 14. Law chronology: **IFA 1927 → FCA 1980 → NFP 1988 → JFM 1990 → FRA 2006 → CAMPA Act 2016**.
+
 15. The **Forest (Conservation) Act, 1980** requires **Central** approval before diverting forest land. Compensatory afforestation is mandatory.
+
 16. **National Forest Policy 1988** targets about **33%** national forest/tree cover and **66%** in hills. **NFP 1952** classes: Protected/Conserved, National, Village Forests, Tree Lands — **not** “National Park” as a forest class.
+
 17. NFP 1988 includes afforestation/wasteland, reforestation, and wood substitutes — **not** wide promotion of insecticides/pesticides.
+
 18. **Chipko (1973, Reni, Uttarakhand (उत्तराखंड))** — Bahuguna, Bhatt, **Gaura Devi**. The **Godavarman (1996)** line broadened “forest.”
+
 19. Afforestation tools include **NAP (2000)**, **Green India Mission (2014)**, **Miyawaki** mini-forests, and **CAMPA**.
+
 20. **Social forestry** grows trees on **non-forest** land. **Agroforestry** integrates trees with crops/livestock (**CAFRI Jhansi (झांसी)**).
+
 21. **JFM (1990)** is State–village co-management of **degraded forest**. **FRA 2006** recognises dweller rights (**IFR ~4 ha**).
+
 22. **FCA** controls **diversion**. **FRA** recognises **rights**. **JFM** is executive co-management — three different tools.
-23. UP ISFR **2023** forest cover is about **6.24%** of State area.
-24. **Sonbhadra** (सोनभद्र) has UP’s highest district forest cover. Districts above **20%** include **Chandauli** and **Shravasti**.
-25. **Urbanisation is a cause of deforestation**, not an “impact/effect” of deforestation (classic trap).
-26. Forests are a **renewable** resource; they also enhance environment (पर्यावरण) quality — but the second fact does **not** alone explain renewability.
-27. **Aluminium** is called a **“green metal”** for recyclability/eco profile — not primarily “to save forests by replacing wood.”
-28. **Living root bridges** are characteristic of **Meghalaya** (मेघालय).
-29. ISFR 2021 top absolute (निरपेक्ष) gains: **Andhra Pradesh, Telangana, Odisha**. NE states showed large losses.
-30. Mangrove area rank (ISFR 2021 style): **WB > Gujarat > A&N (~616–617 km²) > AP**. **Coringa** = Godavari (गोदावरी) delta (डेल्टा) (AP).
-31. **Andaman (अंडमान) & Nicobar (निकोबार)** uniquely combine mangrove + evergreen + deciduous in one option set.
-32. International Day of Forests = **21 March** (UN **2012**). Wildlife Week = **2–8 October**. WWF (डब्ल्यूडब्ल्यूएफ) logo = **Giant Panda**.
-33. Bhutan constitutionally aims for **≥60%** forest cover (actual cover much higher).
-34. Bamboo on **non-forest** land was omitted from “tree” under the **Indian Forest (Amendment) Act, 2017**.
-35. **FRI Dehradun (देहरादून) (1906)**; **ICFRE HQ Dehradun**; **IIFM Bhopal**; Survey of India ≠ environment agency.
-36. CAMPA manages compensatory afforestation funds after diversion — it is not FRA Gram Sabha (ग्राम सभा) rights recognition (मान्यता).
-37. **Global forest types** include tropical rainforest, tropical deciduous, temperate, boreal, Mediterranean scrub, and mangrove.
-38. **Reserved Forest** has the strictest protection. Most acts are prohibited unless permitted.
-39. **Protected Forest** is state-regulated forest where some grazing, collection, or customary use may continue under rules.
-40. **Unclassed Forest** is forest land not yet formally placed in the Reserved or Protected category.
-41. **ISFR forest cover** means any patch of **1 hectare or more** with **10% or more** tree canopy, regardless of ownership.
-42. **Very Dense Forest** has canopy density **70% or more**. **Moderately Dense Forest** has **40–70%**. **Open Forest** has **10–40%**.
-43. **Forest cover** is not the same as **Recorded Forest Area**. Much forest cover exists outside legally notified forest land.
-44. **Tree cover** counts scattered trees in orchards and farms that fall below the 1-hectare forest patch rule.
-45. **Mangrove and littoral swamp forests** are distinct coastal types with salt-tolerant species such as sundari in the Sundarbans (सुंदरबन).
-46. **Champion and Seth (1968)** is India's standard forest type classification with **16 major types** in **6 groups**.
-47. **Tropical Wet Evergreen** forest occurs where rainfall exceeds about **200 cm**, mainly on the Western Ghats, Northeast hills (e.g. Arunachal, Mizoram/Khasi (खासी)–Jaintia (जयंतिया) belt), and Andaman & Nicobar — **not** Himachal (pine/temperate belts).
-48. **Tropical Semi-Evergreen** forest is a transition type with rainfall around **1500–2500 mm**.
-49. **Tropical Moist Deciduous** forest (about **100–200 cm** rain) drops leaves in the dry season; **teak** is the dominant commercial species. **Madhya Pradesh** has the maximum teak area among common state options. Other species: bamboo, sal, shisham, sandalwood, khair, arjun.
-50. **Taxus** grows naturally in the Himalaya, is Red Data–listed, and yields **taxol** (anti-cancer; older stems also cite Parkinson’s).
+
+23. **Sonbhadra** (सोनभद्र) has UP’s highest district forest cover. Districts above **20%** include **Chandauli** and **Shravasti**.
+
+24. **Urbanisation is a cause of deforestation**, not an “impact/effect” of deforestation (Key Exam Distinction).
+
+25. Forests are a **renewable** resource; they also enhance environment (पर्यावरण) quality — but the second fact does **not** alone explain renewability.
+
+26. **Aluminium** is called a **“green metal”** for recyclability/eco profile — not primarily “to save forests by replacing wood.”
+
+27. **Living root bridges** are characteristic of **Meghalaya** (मेघालय).
+
+28. ISFR 2021 top absolute (निरपेक्ष) gains: **Andhra Pradesh, Telangana, Odisha**. NE states showed large losses.
+
+29. Mangrove area rank (ISFR 2021 style): **WB > Gujarat > A&N (~616–617 km²) > AP**. **Coringa** = Godavari (गोदावरी) delta (डेल्टा) (AP).
+
+30. **Andaman (अंडमान) & Nicobar (निकोबार)** uniquely combine mangrove + evergreen + deciduous in one option set.
+
+31. International Day of Forests = **21 March** (UN **2012**). Wildlife Week = **2–8 October**. WWF (डब्ल्यूडब्ल्यूएफ) logo = **Giant Panda**.
+
+32. Bhutan constitutionally aims for **≥60%** forest cover (actual cover much higher).
+
+33. Bamboo on **non-forest** land was omitted from “tree” under the **Indian Forest (Amendment) Act, 2017**.
+
+34. **FRI Dehradun (देहरादून) (1906)**; **ICFRE HQ Dehradun**; **IIFM Bhopal**; Survey of India ≠ environment agency.
+
+35. CAMPA manages compensatory afforestation funds after diversion — it is not FRA Gram Sabha (ग्राम सभा) rights recognition (मान्यता).
+
+36. **Global forest types** include tropical rainforest, tropical deciduous, temperate, boreal, Mediterranean scrub, and mangrove.
+
+37. **Protected Forest** is state-regulated forest where some grazing, collection, or customary use may continue under rules.
+
+38. **Unclassed Forest** is forest land not yet formally placed in the Reserved or Protected category.
+
+39. **Very Dense Forest** has canopy density **70% or more**. **Moderately Dense Forest** has **40–70%**. **Open Forest** has **10–40%**.
+
+40. **Tree cover** counts scattered trees in orchards and farms that fall below the 1-hectare forest patch rule.
+
+41. **Mangrove and littoral swamp forests** are distinct coastal types with salt-tolerant species such as sundari in the Sundarbans (सुंदरबन).
+
+42. **Tropical Semi-Evergreen** forest is a transition type with rainfall around **1500–2500 mm**.
 
 ## 📊 Quick Reference Grid
 
@@ -109,7 +142,7 @@ hide:
 
 **Ans: C.** **Chandauli** and **Shravasti** exceed 20%; Bahraich is below that mark despite Terai forest presence.
 
-**Trap:** Bahraich is a Terai forest district but **does not** cross the 20% ISFR threshold — a frequent wrong pick.</div>
+**Key Distinction: ** Bahraich is a Terai forest district but **does not** cross the 20% ISFR threshold — a frequent wrong pick.</div>
   </div>
 </div>
 
@@ -128,7 +161,7 @@ hide:
 
 **Ans: D.** Villagers collect pine needles (**piral**) for cash while reducing summer fuel load; the campaign was launched under the **Uttarakhand CM**.
 
-**Trap:** This is a **Uttarakhand** scheme — not a default Uttar Pradesh flagship programme.</div>
+**Key Distinction: ** This is a **Uttarakhand** scheme — not a default Uttar Pradesh flagship programme.</div>
   </div>
 </div>
 
@@ -147,7 +180,7 @@ hide:
 
 **Ans: C.** JFM began with a **June 1990** MoEF resolution creating Van Samrakshan Samitis / Forest Protection Committees.
 
-**Trap:** **1992** is Project Elephant — JFM is **1990**, eight years earlier.</div>
+**Key Distinction: ** **1992** is Project Elephant — JFM is **1990**, eight years earlier.</div>
   </div>
 </div>
 
@@ -166,7 +199,7 @@ hide:
 
 **Ans: C.** ISFR 2017 reported forest cover at about **21.54%** of India's geographical area.
 
-**Trap:** Do not confuse with the **33% national policy target** — that is aspirational, not the 2017 measured cover.</div>
+**Key Distinction: ** Do not confuse with the **33% national policy target** — that is aspirational, not the 2017 measured cover.</div>
   </div>
 </div>
 
@@ -185,7 +218,7 @@ hide:
 
 **Ans: C.** ISFR 2023 gives UP forest cover about **6.24%**, not 12.8%; Jaunpur–Ghazipur–Ballia indeed have negligible forest land.
 
-**Trap:** Statement 1 uses an **outdated/higher** figure — do not accept both statements as true.</div>
+**Key Distinction: ** Statement 1 uses an **outdated/higher** figure — do not accept both statements as true.</div>
   </div>
 </div>
 
@@ -204,7 +237,7 @@ hide:
 
 **Ans: D.** **Andhra Pradesh** led absolute forest-cover gains (~647 km²), followed by Telangana and Odisha in ISFR 2021.
 
-**Trap:** Mizoram leads **percentage** cover; Madhya Pradesh leads **total area** — neither is the ISFR 2021 **maximum increase** answer.</div>
+**Key Distinction: ** Mizoram leads **percentage** cover; Madhya Pradesh leads **total area** — neither is the ISFR 2021 **maximum increase** answer.</div>
   </div>
 </div>
 
@@ -223,7 +256,7 @@ hide:
 
 **Ans: B.** IFR is capped at **4 hectares** per eligible household under FRA 2006.
 
-**Trap:** **10 hectares** is a common wrong guess — the statutory cap is **4 ha**.</div>
+**Key Distinction: ** **10 hectares** is a common wrong guess — the statutory cap is **4 ha**.</div>
   </div>
 </div>
 
@@ -242,7 +275,7 @@ hide:
 
 **Ans: B.** FCA 1980 requires **prior approval** from the Centre/State for using forest land for non-forest purposes — the core anti-deforestation check.
 
-**Trap:** Forest dweller rights belong to **FRA 2006**, not FCA 1980.</div>
+**Key Distinction: ** Forest dweller rights belong to **FRA 2006**, not FCA 1980.</div>
   </div>
 </div>
 
@@ -261,7 +294,7 @@ hide:
 
 **Ans: C.** **Central Agroforestry Research Institute (CAFRI)** is at **Jhansi, Uttar Pradesh**, not Banda.
 
-**Trap:** CAFRI sounds like it could be in Bundelkhand's Banda — the correct UP city is **Jhansi**.</div>
+**Key Distinction: ** CAFRI sounds like it could be in Bundelkhand's Banda — the correct UP city is **Jhansi**.</div>
   </div>
 </div>
 
@@ -280,7 +313,7 @@ hide:
 
 **Ans: C.** **Art 48A** (DPSP) directs the State to protect environment, forests, and wildlife; **Art 51A(g)** makes it every citizen's duty.
 
-**Trap:** Neither provision sits alone — both pillars carry forest/environment language.</div>
+**Key Distinction: ** Neither provision sits alone — both pillars carry forest/environment language.</div>
   </div>
 </div>
 
@@ -312,7 +345,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Teak dominates tropical moist deciduous (100–200 cm). **Madhya Pradesh** leads teak area among common options.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Teak dominates tropical moist deciduous forests (100–200 cm rainfall); Madhya Pradesh leads India in total teak forest area.</div>
   </div>
 </div>
 

@@ -20,70 +20,163 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
+### Part A: Freshwater & Brackish Water Lakes of India & Wetlands (Ramsar Sites)
+
 1. Classify lakes first by origin: lagoon, inland saline, freshwater, crater, glacial, oxbow or artificial. Origin pairs: **Wular** tectonic; **Chilika** lagoon; **Lonar** meteorite crater; **Sambhar** wind / playa; **Kabartal** oxbow.
-2. **Chilika** is the largest **east-coast lagoon** (Odisha). If a stem says “largest saline” and omits “inland,” Chilika is often the intended key.
+
+2. **Chilika Lake (Odisha)**: India's largest coastal lagoon and brackish water lake; designated as the first Indian wetland of international importance under the Ramsar Convention in 1981; separates from the Bay of Bengal by a 60-km barrier beach and hosts the endangered Irrawaddy dolphin.
+
 3. **Sambhar** is the largest **inland** saline lake (Rajasthan). Sister Rajasthan saline names include Didwana, Kuchaman, Sargol and Khatu.
-4. **Wular** is the largest-freshwater volume fact (J&K, on the Jhelum, tectonic). **Dal** is the tourism lake. **Roopkund** is Uttarakhand’s Mystery / Skeleton Lake.
-5. **Loktak** (Manipur) holds **phumdis**, **Keibul Lamjao** and the Sangai. **Kabartal** is Bihar’s oxbow Ramsar lake.
-6. **Pulicat** is the second major brackish lagoon (AP–TN, Sriharikota bar). **Kolleru** is mainly **freshwater**, not a lagoon king.
-7. **Vembanad** is Kerala’s largest lake and India’s **longest**; it is a **west-coast kayal / Ramsar**, not India’s overall largest lake. **Kayal** = Kerala coastal lagoon / backwater.
-8. **Phulhar** (Pilibhit) links to the Gomti source. **Kodaikanal** lake is artificial. Periyar Lake is **not** a coastal lagoon.
-9. World lake traps: **Onega** and **Ladoga** are in **Russia** (not Canada). Michigan is USA-only; Superior is USA + Canada. Size ladder often asked: Superior > Victoria > Michigan >> Chilika.
-10. Not-UP Ramsar traps: **Rudrasagar** = Tripura; **Sultanpur** = Haryana; **Surinsar–Mansar** = J&K; **Hokera** = J&K (≠ Punjab); **Sasthamkotta** = Kerala; **Renuka** = Himachal.
-11. India has **100 Ramsar** sites; Uttar Pradesh has **13**. The **100th** national site is **Surha Tal / JP Narayan Bird Sanctuary, Ballia** (5 Jun 2026).
-12. India has >**17%** of world people, ~**4%** of water and ~**2.45%** of land. Precipitation ~**4000 BCM**; available ~**1869 BCM**; utilisable ~**1122 BCM** (surface ~690 + groundwater ~433).
-13. The Ganga–Brahmaputra–Barak belt is ~**one-third** of area but ~**60%** of surface water. Irrigation takes ~**89%** of surface use and ~**92%** of groundwater use.
-14. Groundwater now covers >**60%** of irrigated area. Canals dominate the Indo-Gangetic plains; **tanks** matter on the peninsula. Among major states, **UP** leads groundwater resources available for irrigation.
-15. Quality tags: **arsenic** in the Ganga belt; **fluoride** in Rajasthan / parts of Maharashtra; **usar** from over-irrigation in the NW; Yamuna’s Delhi–Etawah stretch is the classic dirty stretch.
-16. National Water Policy **2012** puts **drinking first**. **PMKSY** = har khet + more crop per drop (approved **1 July 2015**). **Atal Jal** covers seven states including **UP**. Ken–Betwa is the live interlinking project.
-17. Irrigation by CCA: **minor** ≤ **2000 ha** (~**62%** of potential); **medium** 2000–10,000 ha; **major** > **10,000 ha**. Wells / tubewells — not canals alone — dominate national source share.
-18. Source-share teaching (2018–19 class): tubewells ~**48.5%**; wells + tubewells ~**64%**; canals ~**23%**; tanks ~**2.3%**.
-19. **Kunchikal** (Varahi) = usual **highest** waterfall key; **Nohkalikai** = tallest **plunge**; **Jog** (Sharavati) = famous for **width**, not height.
-20. **Shivanasamudra** (Cauvery) = volume king. **Kapildhara** is on the **Narmada**, not Godavari. Sharavati is a **west-flowing** Karnataka river, not a Cauvery tributary.
-21. Fall pairs: **Dudhsagar–Goa (Mandovi)**; Barkana–Karnataka; Khandadhar–Odisha; **Hundru–Subarnarekha**; **Lodh / Budha Ghagh–Burha** (Jharkhand’s highest ≠ Kanchi); **Dhuandhar–Narmada** (Bhedaghat); **Chitrakote–Indravati**.
-22. **Chachai–Bihad** is a **wrong** pair. **Bhalkund** is on the **Bina**, not the Narmada. Other pairs: Amritdhara–Hasdeo; Chulia–Chambal; Duduma–Machhkund; Gokak–Ghataprabha.
-23. **Bhakra–Nangal** = Sutlej + **Gobind Sagar** (PB–HR–RJ). **Tehri** = tallest rock-fill on **Bhagirathi** (+ Bhilangana). **Hirakud** (Mahanadi, Odisha) = longest-earthen narrative (**1948–57**).
-24. **Indira Sagar** (Narmada, **MP**) = volume king (Harsud submerged). **Sardar Sarovar** = Narmada in **Gujarat** (beneficiaries GJ–RJ–MH–MP). **Ban Sagar** = **Son**, not Narmada. **Idukki** = arch dam on **Periyar**.
-25. **Nagarjuna Sagar** and **Srisailam** are both on the **Krishna**. **Tulbul** = Jhelum / Wular. **Baglihar / Dulhasti** = Chenab. **Pandoh / Pong** = Beas.
-26. Ramganga project tags: length ~**825.8 m**, power ~**198 MW**, Garhwal location; irrigation is **not** a neat **6 lakh ha**.
-27. **Indira Gandhi Canal** = India’s **longest** (Harike Barrage; Sutlej–Beas–Ravi waters → western Rajasthan). **Gang Canal (1927**, Ganga Singh) is among the oldest developed RJ systems. Upper Ganga Canal offtake = **Bhimgoda / Haridwar**; Lower Ganga Canal = **Narora**.
-28. A **dam stores** water; a **barrage diverts** it. **Farakka** (1975) diverts ~**40,000 cusec** toward the Hooghly — it is not a storage dam.
-29. **DVC (1948)** is the first multipurpose valley project of independent India; Damodar = **Sorrow of Bengal**. Tilaiya / Maithon on **Barakar**; Panchet on Damodar.
-30. Oldest hydro = **Sidrapong (Darjeeling, 1897)**; second = **Shivasamudram (Cauvery, 1902)**. Cauvery dispute parties = **TN–KA–KL–Puducherry**.
-31. Chambal chain = **Gandhi Sagar (MP) + Rana Pratap Sagar + Jawahar Sagar (RJ)**. **Telugu Ganga** carries Krishna water to **Chennai**. Nehru called dams the **“temples of modern India.”**
-32. **Narmada Bachao Andolan / Medha Patkar** opposed **Sardar Sarovar** height. Narmada plan scale ≈ **30 major / 135 medium / 3000 small**.
-33. Multipurpose logic = flood control + irrigation + power (+ navigation / recreation). Koyna is linked to reservoir-induced seismicity (**1967**).
-34. India–Bhutan hydro names: **Chukha**, Tala, Kurichhu, **Mangdechhu / Mungdechhu**. Eastern UP / Bihar cannot tap the Himalaya immediately to their north because those ranges lie in **Nepal**.
-35. **Garland Canal** idea = Captain **Dinshaw J. Dastur**. First river-linking thought often tagged to **M. Visvesvaraya**; later **K.L. Rao**. **Hariyali** (27 Jan **2003**) = watershed / rural water storage.
-36. Oxbow = cut-off meander on a floodplain; lagoon = barred coastal water body. Chilika is a **lagoon**, not an oxbow. Lonar is a **meteorite crater** in Maharashtra basalt — not a volcanic caldera and not tectonic like Wular.
-37. West-coast kayals (Vembanad) ≠ inland playas (Sambhar) ≠ tectonic freshwater basins (Wular). **Yaya Tso** is a Ladakh biodiversity heritage site.
-38. Pant Sagar is linked with **Rihand / Sonbhadra** — do not swap it with Gobind Sagar (Bhakra) or the Chambal chain.
-39. **Jawai Project** is in **Rajasthan** (Luni tributary) — not Tamil Nadu.
-40. Jal Jeevan Mission is a rural tap-water **supply** overlay — not a dam–river multipurpose fact.
-41. Peninsula irrigation classic = **tanks / ponds** on hard rock + seasonal rivers; Indo-Gangetic irrigation mixes canals and tubewells.
-42. **Pant / Gobind / Chambal** reservoir names are high-swap traps: Gobind = Bhakra–Sutlej; Pant = Rihand; Chambal = Gandhi / RPS / Jawahar Sagar.
-43. **Idukki vs Mullaperiyar**: both on the **Periyar** belt; Idukki is the arch hydro tag — do not put Idukki on Cauvery.
-44. Waterfall formation teaching: youth stage / knickpoint / hard–soft rock contact — height crowns (Kunchikal / Nohkalikai) still decide most match stems.
-45. **Palani** fall teaching pair is Himachal in the usual match set — do not park it with South-Indian Cardamom hills without reading the stem.
-46. Surface vs groundwater: utilisable total ~**1122 BCM** splits roughly surface **690** + groundwater **433** in the standard teaching figures.
-47. Interlinking live project = **Ken–Betwa** only under NPP implementation; do not invent multiple “operational” national links.
-48. Ramsar count stems need both national (**100**) and UP (**13**) numbers plus the Ballia 100th-site name — count alone is not enough if the stem asks the latest site.
 
+4. **Loktak** (Manipur) holds **phumdis**, **Keibul Lamjao** and the Sangai. **Kabartal** is Bihar’s oxbow Ramsar lake.
 
----
-49. **Tehri Dam Characteristics**: Located at the confluence of **Bhagirathi and Bhilangna** rivers in Tehri Garhwal, Uttarakhand; at **260.5 m (855 ft)** it is the **highest dam in India** and 4th highest earth-and-rock fill dam in the world; creates Swami Ramtirth Sagar reservoir.
-50. **Hirakud Dam Dimensions**: Constructed across the **Mahanadi River** near Sambalpur in Odisha; with an overall dyke length of **25.8 km (main dam 4.8 km)**, it is the **longest earthen dam in India**; operational since 1957.
-51. **Wular Lake (Bandipora, J&K):** Largest freshwater lake in India; tectonic origin, fed and drained by the **Jhelum River**; hosts Tulbul Navigation Project; designated Ramsar Wetland (1990).
-52. **Dal Lake (Srinagar, J&K):** 'Jewel in the crown of Kashmir'; fed by Telbal nallah; famous for **Shikaras**, houseboats, and floating gardens (*Radh*); connected to Nagin Lake.
-53. **Chilika Lake (Odisha):** Largest brackish water coastal lagoon in India and second largest in the world; separated from Bay of Bengal by 60 km long sand spit; designated India's **first Ramsar site (1981)**; home to endangered **Irrawaddy dolphins**; hosts Nalabana Bird Sanctuary.
-54. **Pulicat Lake (Andhra Pradesh & Tamil Nadu border):** Second largest brackish water lagoon in India; 84% in AP (Nellore), 16% in TN; separated from Bay of Bengal by barrier island of **Sriharikota** (ISRO Satish Dhawan Space Centre); famous for greater flamingos.
-55. **Vembanad Lake (Kerala):** Longest lake in India (96 km) and largest in Kerala; covers Kottayam, Alappuzha, and Ernakulam districts; famous for **Nehru Trophy Snake Boat Race (*Vallam Kali*)** held at Punnamada; feeds Cochin port; separated from sea by barrier spit; Kumarakom Bird Sanctuary on eastern bank.
-56. **Loktak Lake (Bishnupur, Manipur):** Largest freshwater lake in North-East India; unique for **Phumdis** (floating heterogeneous masses of vegetation, soil, and organic matter); hosts **Keibul Lamjao National Park** (the world's ONLY floating national park), the sole natural habitat of the endangered brow-antlered deer (**Sangai** / 'dancing deer').
-57. **Sambhar Salt Lake (Jaipur/Nagaur, Rajasthan):** India's largest inland saline lake; Ramsar wetland; key source of salt production in Rajasthan; shallow playa depression fed by Mendha, Runpangarh, Khari, and Khandel rivers.
-58. **Lonar Crater Lake (Buldhana, Maharashtra):** Unique hyper-velocity meteorite impact crater lake formed ~50,000 years ago during Pleistocene epoch; basaltic rock; saline and alkaline water; turned bright pink in 2020 due to Haloarchaea microbes.
-59. **Pangong Tso & Tso Moriri (Ladakh):** **Pangong Tso** is the world's highest saltwater endorheic lake (4,225 m), extending across Ladakh (40%) and Tibet (60%); **Tso Moriri** (Mountain Lake) is a high-altitude freshwater-to-brackish Ramsar wetland in Changthang plateau.
-60. **Highest Altitude Lakes of India:** (1) **Cholamu / Tso Lhamo Lake (Sikkim):** 5,330 m (source of Teesta River) - highest lake in India; (2) **Gurudongmar Lake (Sikkim):** 5,154 m (sacred to Buddhists and Sikhs); (3) Suraj Tal (Himachal Pradesh - source of Bhaga river, 4,883 m).
-61. **Major Waterfalls of India (Exam Frequency):** (1) **Kunchikal Falls (Shimoga, Karnataka):** 455 m on Varahi river (tiered cascading waterfall); (2) **Nohkalikai Falls (East Khasi Hills, Meghalaya):** 340 m (tallest plunge waterfall in India near Cherrapunji); (3) **Jog / Gersoppa Falls (Shimoga, Karnataka):** 253 m on **Sharavathi River** (four distinct cascades: Raja, Roarer, Rocket, Rani); (4) **Dhuandhar Falls (Jabalpur, MP):** On **Narmada River** cutting through white marble rocks at Bhedaghat; (5) **Dudhsagar Falls (Goa/Karnataka border):** 310 m tiered waterfall on **Mandovi River**; (6) **Chitrakote Falls (Bastar, Chhattisgarh):** 30 m horse-shoe waterfall on **Indravati River** ('Niagara of India'); (7) **Hundru Falls (Ranchi, Jharkhand):** 98 m on **Subarnarekha River**; (8) **Kapildhara & Dudhdhara Falls (Amarkantak, MP):** On Narmada river; (9) **Shivasamudram Falls (Mandya/Chamarajanagar, Karnataka):** On **Kaveri River** (Barachukki and Gaganachukki branches).
+5. **Pulicat** is the second major brackish lagoon (AP–TN, Sriharikota bar). **Kolleru** is mainly **freshwater**, not a lagoon king.
+
+6. **Vembanad** is Kerala’s largest lake and India’s **longest**; it is a **west-coast kayal / Ramsar**, not India’s overall largest lake. **Kayal** = Kerala coastal lagoon / backwater.
+
+7. **Phulhar** (Pilibhit) links to the Gomti source. **Kodaikanal** lake is artificial. Periyar Lake is **not** a coastal lagoon.
+
+8. World lake traps: **Onega** and **Ladoga** are in **Russia** (not Canada). Michigan is USA-only; Superior is USA + Canada. Size ladder often asked: Superior > Victoria > Michigan >> Chilika.
+
+9. Not-UP Ramsar traps: **Rudrasagar** = Tripura; **Sultanpur** = Haryana; **Surinsar–Mansar** = J&K; **Hokera** = J&K (≠ Punjab); **Sasthamkotta** = Kerala; **Renuka** = Himachal.
+
+10. India has **100 Ramsar** sites; Uttar Pradesh has **13**. The **100th** national site is **Surha Tal / JP Narayan Bird Sanctuary, Ballia** (5 Jun 2026).
+
+11. Oxbow = cut-off meander on a floodplain; lagoon = barred coastal water body. Chilika is a **lagoon**, not an oxbow. Lonar is a **meteorite crater** in Maharashtra basalt — not a volcanic caldera and not tectonic like Wular.
+
+12. West-coast kayals (Vembanad) ≠ inland playas (Sambhar) ≠ tectonic freshwater basins (Wular). **Yaya Tso** is a Ladakh biodiversity heritage site.
+
+13. **Lonar Crater Lake (Buldhana, Maharashtra):** Unique hyper-velocity meteorite impact crater lake formed ~50,000 years ago during Pleistocene epoch; basaltic rock; saline and alkaline water; turned bright pink in 2020 due to Haloarchaea microbes.
+
+14. **Wular Lake (Bandipora, J&K):** Largest freshwater lake in India; tectonic origin, fed and drained by the **Jhelum River**; hosts Tulbul Navigation Project; designated Ramsar Wetland (1990).
+
+15. **Dal Lake (Srinagar, J&K):** 'Jewel in the crown of Kashmir'; fed by Telbal nallah; famous for **Shikaras**, houseboats, and floating gardens (*Radh*); connected to Nagin Lake.
+
+16. **Pangong Tso & Tso Moriri (Ladakh):** **Pangong Tso** is the world's highest saltwater endorheic lake (4,225 m), extending across Ladakh (40%) and Tibet (60%); **Tso Moriri** (Mountain Lake) is a high-altitude freshwater-to-brackish Ramsar wetland in Changthang plateau.
+
+17. **Highest Altitude Lakes of India**:
+    - **Cholamu / Tso Lhamo Lake (Sikkim):** 5,330 m (source of Teesta River) - highest lake in India
+    - **Gurudongmar Lake (Sikkim):** 5,154 m (sacred to Buddhists and Sikhs)
+    - Suraj Tal (Himachal Pradesh - source of Bhaga river, 4,883 m)
+
+18. Ramsar Wetlands in India & Uttar Pradesh: India has **85 Ramsar Sites** (as per official Ministry of Environment data), with **Uttar Pradesh** holding the second-highest tally in India (10 Ramsar sites, including Bakhira Wildlife Sanctuary, Nawabganj Bird Sanctuary, and Samaspur Sanctuary).
+
+### Part B: Major Waterfalls of India (Geomorphic Formations & River Cascades)
+
+19. Waterfall Geomorphology: Waterfalls typically form along a river's youthful course where flow crosses a tectonic **knickpoint** or sharp vertical boundary between resistant cap-rock and softer underlying strata; **Kunchikal Falls** (455 m, tiered) and **Nohkalikai Falls** (340 m, single plunge) are India's tallest cascades.
+
+20. **Major Waterfalls of India (Exam Frequency)**:
+    - **Kunchikal Falls (Shimoga, Karnataka):** 455 m on Varahi river (tiered cascading waterfall)
+    - **Nohkalikai Falls (East Khasi Hills, Meghalaya):** 340 m (tallest plunge waterfall in India near Cherrapunji)
+    - **Jog / Gersoppa Falls (Shimoga, Karnataka):** 253 m on **Sharavathi River** (four distinct cascades: Raja, Roarer, Rocket, Rani)
+    - **Dhuandhar Falls (Jabalpur, MP):** On **Narmada River** cutting through white marble rocks at Bhedaghat
+    - **Dudhsagar Falls (Goa/Karnataka border):** 310 m tiered waterfall on **Mandovi River**
+    - **Chitrakote Falls (Bastar, Chhattisgarh):** 30 m horse-shoe waterfall on **Indravati River** ('Niagara of India')
+    - **Hundru Falls (Ranchi, Jharkhand):** 98 m on **Subarnarekha River**
+    - **Kapildhara & Dudhdhara Falls (Amarkantak, MP):** On Narmada river
+    - **Shivasamudram Falls (Mandya/Chamarajanagar, Karnataka):** On **Kaveri River** (Barachukki and Gaganachukki branches)
+
+21. **Kunchikal** (Varahi) = usual **highest** waterfall key; **Nohkalikai** = tallest **plunge**; **Jog** (Sharavati) = famous for **width**, not height.
+
+22. **Shivanasamudra** (Cauvery) = volume king. **Kapildhara** is on the **Narmada**, not Godavari. Sharavati is a **west-flowing** Karnataka river, not a Cauvery tributary.
+
+23. **Major High-Yield Waterfalls of Peninsular India**:
+    - **Dudhsagar Falls:** Four-tiered waterfall on the **Mandovi River** on the Goa–Karnataka border (height: ~310 m).
+    - **Barkana Falls:** Tiered waterfall formed by the **Seetha River** in the Agumbe valley, Shimoga district, Karnataka (~260 m).
+    - **Khandadhar Falls:** Horsetail waterfall on the **Korapani Nala** (Brahmani River basin) in Sundargarh district, Odisha (~244 m).
+    - **Hundru Falls:** Formed by the **Subarnarekha River** in Ranchi district, Jharkhand (height: 98 m).
+    - **Lodh / Budha Ghagh Falls:** Located on the **Burha River** in Latehar district; it is the **highest waterfall of Jharkhand** (height: 143 m).
+    - **Dhuandhar Falls:** Cascade on the **Narmada River** at Bhedaghat (cutting through white marble rocks), Jabalpur district, Madhya Pradesh (~30 m).
+    - **Chitrakote Falls:** Wide horseshoe-shaped waterfall on the **Indravati River** in Bastar district, Chhattisgarh; known as the **'Niagara of India'** (~30 m).
+
+24. **Key Waterfalls and Associated Rivers of India**:
+    - **Amritdhara Falls:** Located on the **Hasdeo River** in Koriya district, Chhattisgarh.
+    - **Chulia Falls:** Located on the **Chambal River** near Rawatbhata in Chittorgarh district, Rajasthan (height: ~18 m).
+    - **Duduma Falls:** Located on the **Machhkund River** on the Odisha–Andhra Pradesh border in Koraput district (~175 m).
+    - **Gokak Falls:** Located on the **Ghataprabha River** in Belagavi district, Karnataka (horse-shoe shaped cascade, ~52 m).
+    - **Bhalkund (Rahatgarh) Falls:** Located on the **Bina River** (tributary of Betwa) in Sagar district, Madhya Pradesh (~38 m).
+    - **Chachai Falls:** Located on the **Bihad (Beehar) River** (tributary of Tons/Tamsa) in Rewa district, Madhya Pradesh (~130 m).
+    - **Keoti Falls:** Located on the **Mahana River** (tributary of Tons/Tamsa) in Rewa district, Madhya Pradesh (~98 m).
+    - **Bahuti Falls:** Located on the **Odda River** (tributary of Bihad/Tons) in Rewa district, Madhya Pradesh (~198 m; highest waterfall in MP).
+
+25. Palani Hills & Major Waterfalls: **Palani Hills** are situated in **Tamil Nadu** (an eastward spur of the Western Ghats, home to Kodaikanal hill station and Silver Cascade Falls); prominent waterfalls of **Himachal Pradesh** include **Rahla Falls** (near Manali) and **Bhagsunag Falls** (near Dharamshala).
+
+### Part C: Multipurpose River Valley Projects, Major Dams & Hydroelectric Reservoirs
+
+26. A **dam stores** water; a **barrage diverts** it. **Farakka** (1975) diverts ~**40,000 cusec** toward the Hooghly — it is not a storage dam.
+
+27. **DVC (1948)** is the first multipurpose valley project of independent India; Damodar = **Sorrow of Bengal**. Tilaiya / Maithon on **Barakar**; Panchet on Damodar.
+
+28. **Bhakra–Nangal** = Sutlej + **Gobind Sagar** (PB–HR–RJ). **Tehri** = tallest rock-fill on **Bhagirathi** (+ Bhilangana). **Hirakud** (Mahanadi, Odisha) = longest-earthen narrative (**1948–57**).
+
+29. **Tehri Dam Characteristics**: Located at the confluence of **Bhagirathi and Bhilangna** rivers in Tehri Garhwal, Uttarakhand; at **260.5 m (855 ft)** it is the **highest dam in India** and 4th highest earth-and-rock fill dam in the world; creates Swami Ramtirth Sagar reservoir.
+
+30. **Hirakud Dam Dimensions**: Constructed across the **Mahanadi River** near Sambalpur in Odisha; with an overall dyke length of **25.8 km (main dam 4.8 km)**, it is the **longest earthen dam in India**; operational since 1957.
+
+### Part B: Major Waterfalls of India (Geomorphic Formations & River Cascades)
+
+31. **Narmada Bachao Andolan / Medha Patkar** opposed **Sardar Sarovar** height. Narmada plan scale ≈ **30 major / 135 medium / 3000 small**.
+
+32. Chambal chain = **Gandhi Sagar (MP) + Rana Pratap Sagar + Jawahar Sagar (RJ)**. **Telugu Ganga** carries Krishna water to **Chennai**. Nehru called dams the **“temples of modern India.”**
+
+33. **Nagarjuna Sagar** and **Srisailam** are both on the **Krishna**. **Tulbul** = Jhelum / Wular. **Baglihar / Dulhasti** = Chenab. **Pandoh / Pong** = Beas.
+
+34. **Dams on the Periyar River**: Both the **Idukki Dam** (double-curvature concrete arch dam) and the **Mullaperiyar Dam** (gravity masonry dam operated by Tamil Nadu) are located on the **Periyar River** in Kerala.
+
+### Part D: Inter-State Water Disputes, National Water Policy & Wetland Conservation
+
+35. **Govind Ballabh Pant Sagar vs Gobind Sagar**: Govind Ballabh Pant Sagar is India's largest man-made reservoir by volume and area, created by the **Rihand Dam** on the Rihand River at Pipri in Sonbhadra district, UP; Gobind Sagar is the reservoir created by the **Bhakra Dam** on the **Sutlej River** in Bilaspur district, HP.
+
+36. **Ramganga Multipurpose Project & Major Reservoirs**:
+    - **Ramganga Dam (Kalagarh Dam):** Embankment dam on the **Ramganga River** located within Corbett National Park (Pauri Garhwal / Bijnor border); length ~825.8 m, generating ~198 MW of hydroelectric power and providing vital irrigation to Western Uttar Pradesh.
+    - **Matatila Dam:** Masonry dam on the **Betwa River** in Lalitpur district, UP, irrigating southern UP and MP.
+    - **Rana Pratap Sagar Dam:** Dam on the **Chambal River** located at Rawatbhata in Chittorgarh district, Rajasthan.
+    - **Gandhi Sagar Dam:** Dam on the **Chambal River** located in Mandsaur district, Madhya Pradesh.
+
+37. **Jawai Project** is in **Rajasthan** (Luni tributary) — not Tamil Nadu.
+
+38. **Key Multipurpose Reservoirs and River Basins**:
+    - **Indira Sagar Dam:** Premier concrete gravity dam on the **Narmada River** in Khandwa district, Madhya Pradesh; holds India's largest reservoir by storage volume (submerged historic town of Harsud).
+    - **Sardar Sarovar Dam:** Terminal dam on the **Narmada River** at Kevadia, Gujarat; multi-state joint project benefiting Gujarat, Rajasthan, Madhya Pradesh, and Maharashtra.
+    - **Bansagar Dam:** Multipurpose project on the **Son River** in Shahdol district, Madhya Pradesh; joint venture of Madhya Pradesh, Uttar Pradesh, and Bihar.
+    - **Idukki Dam:** Double-curvature arch dam constructed across the Kuravan and Kurathi hills on the **Periyar River** in Kerala.
+
+39. Oldest hydro = **Sidrapong (Darjeeling, 1897)**; second = **Shivasamudram (Cauvery, 1902)**. Cauvery dispute parties = **TN–KA–KL–Puducherry**.
+
+40. Multipurpose logic = flood control + irrigation + power (+ navigation / recreation). Koyna is linked to reservoir-induced seismicity (**1967**).
+
+41. India–Bhutan hydro names: **Chukha**, Tala, Kurichhu, **Mangdechhu / Mungdechhu**. Eastern UP / Bihar cannot tap the Himalaya immediately to their north because those ranges lie in **Nepal**.
+
+### Part D: Canals, Irrigation Architecture, National Water Policy & Inter-Linking
+
+42. **Indira Gandhi Canal** = India’s **longest** (Harike Barrage; Sutlej–Beas–Ravi waters → western Rajasthan). **Gang Canal (1927**, Ganga Singh) is among the oldest developed RJ systems. Upper Ganga Canal offtake = **Bhimgoda / Haridwar**; Lower Ganga Canal = **Narora**.
+
+43. Irrigation Sources Share in India: Wells and tubewells constitute India's largest irrigation source (~**64%** of net irrigated area, with tubewells alone ~**48.5%**), followed by government and private canals (~**23%**), tanks (~**2.3%**), and other sources (~**10%**).
+
+44. Peninsula irrigation classic = **tanks / ponds** on hard rock + seasonal rivers; Indo-Gangetic irrigation mixes canals and tubewells.
+
+### Part C: Multipurpose River Valley Projects, Major Dams & Hydroelectric Reservoirs
+
+45. Irrigation by CCA: **minor** ≤ **2000 ha** (~**62%** of potential); **medium** 2000–10,000 ha; **major** > **10,000 ha**. Wells / tubewells — not canals alone — dominate national source share.
+
+46. India has >**17%** of world people, ~**4%** of water and ~**2.45%** of land. Precipitation ~**4000 BCM**; available ~**1869 BCM**; utilisable ~**1122 BCM** (surface ~690 + groundwater ~433).
+
+47. The Ganga–Brahmaputra–Barak belt is ~**one-third** of area but ~**60%** of surface water. Irrigation takes ~**89%** of surface use and ~**92%** of groundwater use.
+
+48. Utilisable Water Resources of India: Out of India's total estimated annual precipitation of ~4,000 BCM, total utilisable water is **1,122 BCM**, comprising **690 BCM** from surface water resources and **433 BCM** from replenishable groundwater aquifers.
+
+49. Groundwater now covers >**60%** of irrigated area. Canals dominate the Indo-Gangetic plains; **tanks** matter on the peninsula. Among major states, **UP** leads groundwater resources available for irrigation.
+
+50. Quality tags: **arsenic** in the Ganga belt; **fluoride** in Rajasthan / parts of Maharashtra; **usar** from over-irrigation in the NW; Yamuna’s Delhi–Etawah stretch is the classic dirty stretch.
+
+51. National Water Policy **2012** puts **drinking first**. **PMKSY** = har khet + more crop per drop (approved **1 July 2015**). **Atal Jal** covers seven states including **UP**. Ken–Betwa is the live interlinking project.
+
+52. Jal Jeevan Mission is a rural tap-water **supply** overlay — not a dam–river multipurpose fact.
+
+53. National River Interlinking Project: Under the National Perspective Plan (NPP), the **Ken–Betwa Link Project (KBLP)** is India's first river interlinking project taken up for active implementation, transferring surplus water from the Ken River in MP to the Betwa River in UP's drought-prone Bundelkhand.
+
+54. **Garland Canal** idea = Captain **Dinshaw J. Dastur**. First river-linking thought often tagged to **M. Visvesvaraya**; later **K.L. Rao**. **Hariyali** (27 Jan **2003**) = watershed / rural water storage.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -253,7 +346,7 @@ hide:
     <span class="pyq-num">Q4</span>
     <span class="pyq-badge">UPPCS Prelims 2023</span>
   </div>
-  <div class="pyq-stem">Assertion (A): Kunchikal is the usual highest waterfall key in UPPCS-type teaching sets.<br>Reason (R): Jog Falls on the Sharavati is famous mainly for its width, not for being India’s highest fall.</div>
+  <div class="pyq-stem">Assertion (A): Kunchikal Falls (455 m) on the Varahi River in Karnataka is officially recognized as India's highest waterfall.<br>Reason (R): Jog Falls (253 m) on the Sharavati River is a plunge waterfall, whereas Kunchikal descends in a tiered cascade over rocky slopes.</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> Both (A) and (R) are true, but (R) is not the correct explanation of (A)</div><div class="pyq-opt"><span class="opt-letter">B</span> (A) is false, but (R) is true</div><div class="pyq-opt"><span class="opt-letter">C</span> (A) is true, but (R) is false</div><div class="pyq-opt"><span class="opt-letter">D</span> Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
   </div>
@@ -407,7 +500,7 @@ hide:
     <span class="ans-tag">Correct Answer: (C)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Loktak** (Manipur) — phumdis, Keibul Lamjao, Sangai.
 
-**Logic:** Do not park Keibul on Wular/Dal.</div>
+**Core Memory Fact:** Keibul Lamjao National Park is on **Loktak Lake** (Manipur), famous for floating phumdis; Wular is in Jammu & Kashmir.</div>
   </div>
 </div>
 
@@ -452,13 +545,11 @@ hide:
   </div>
   <div class="pyq-stem">Which one of the following is NOT correctly matched?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Dudhsagar — Goa (Mandovi)</div><div class="pyq-opt"><span class="opt-letter">B</span> Chitrakote — Indravati</div><div class="pyq-opt"><span class="opt-letter">C</span> Chachai — Bihad</div><div class="pyq-opt"><span class="opt-letter">D</span> Dhuandhar — Narmada at Bhedaghat</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Dudhsagar — Goa (Mandovi)</div><div class="pyq-opt"><span class="opt-letter">B</span> Chitrakote — Indravati</div><div class="pyq-opt"><span class="opt-letter">C</span> Bhalkund — Narmada</div><div class="pyq-opt"><span class="opt-letter">D</span> Dhuandhar — Narmada at Bhedaghat</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Chachai–Bihad** is a wrong pair.
-
-**Logic:** Other three fall–river/state pairs are standard correct matches.</div>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Bhalkund (Rahatgarh) Falls is located on the Bina River (Betwa tributary) in Sagar district, MP, not on the Narmada River. Dudhsagar (Mandovi), Chitrakote (Indravati), and Dhuandhar (Narmada) are all correctly matched.</div>
   </div>
 </div>
 
@@ -509,7 +600,7 @@ hide:
     <span class="ans-tag">Correct Answer: (D)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> TN–KA–KL–Puducherry**.
 
-**Logic:** Adding Gujarat or dropping Puducherry is the distractor set.</div>
+**Logic:** Cauvery Water Disputes Tribunal / CWMA covers four riparian entities: Karnataka, Tamil Nadu, Kerala, and the Union Territory of Puducherry.</div>
   </div>
 </div>
 
@@ -535,7 +626,7 @@ hide:
     <span class="pyq-num">Q20</span>
     <span class="pyq-badge">UPPCS Prelims 2022</span>
   </div>
-  <div class="pyq-stem">Which one of the following correctly states utilisable water resources in the standard teaching figures?</div>
+  <div class="pyq-stem">According to official Central Water Commission estimates, what is the total utilisable water resource potential of India?</div>
   <div class="pyq-options">
     <div class="pyq-opt"><span class="opt-letter">A</span> About 4000 BCM utilisable; 1122 BCM precipitation</div><div class="pyq-opt"><span class="opt-letter">B</span> About 1869 BCM utilisable; 1122 BCM available</div><div class="pyq-opt"><span class="opt-letter">C</span> About 690 BCM groundwater and 433 BCM surface utilisable</div><div class="pyq-opt"><span class="opt-letter">D</span> About 1122 BCM utilisable (surface ~690 + groundwater ~433)</div>
   </div>

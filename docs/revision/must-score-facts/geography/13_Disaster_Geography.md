@@ -19,59 +19,112 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. Coaching risk fact: **Risk ≈ Hazard × Vulnerability / Capacity**. A disaster happens when a hazard hits exposed people or assets and capacity is too weak.
-2. The disaster-management cycle runs **mitigation → preparedness → response → recovery**. Mitigation is before impact; response is during and just after.
-3. Earthquake **focus** is the point **inside** the Earth; **epicentre** is the point on the **surface** above it. **Richter** measures magnitude; **Mercalli** measures intensity / damage.
-4. Seismic waves split into **body** (P, S) and **surface** (Love, Rayleigh). Body waves arrive **P then S**; surface waves come last and do most damage.
-5. **P-wave** shadow is about **103–142°**; **S-wave** shadow lies beyond about **103°** because the outer core is liquid. **P** travels through solids, liquids and gases; **S** through **solids only**.
-6. India uses seismic **Zones II–V** only (Zone I dropped in 2002). **Zone V is highest**. A draft Zone VI was **withdrawn in March 2026** — maps still follow the 2016 II–V zones.
-7. Zone V covers the North-East, Himalayan pockets, **Kutch** and the **Andaman & Nicobar** belt. Much of Rajasthan and the Deccan sits in Zones II–III.
-8. About **59%** of India’s landmass is earthquake-prone in NDMA note. Famous shocks: Kangra 1905, Bihar–Nepal 1934, **Koyna 1967 (reservoir-induced)**, **Latur 1993 (peninsular / Killari)**, Bhuj 2001.
-9. A **tsunami** (Japanese “harbour wave”) is caused by **seafloor displacement**, not ordinary wind waves. India’s warning hub is **INCOIS, Hyderabad**. Hall event: **26 Dec 2004**.
-10. **Kilimanjaro** sits on the East African Rift and is **not** part of the Pacific Ring of Fire.
-11. Landslide belts are the Himalaya, Western Ghats and North-East. Landmark pairs include Kedarnath **2013**, Joshimath subsidence **2023**, and Sikkim GLOF **2023**.
-12. Flood types include riverine (Ganga–Brahmaputra), flash floods in hills, urban floods and coastal storm surge. Drought is meteorological, hydrological and agricultural. IMD drought criteria often use rainfall deficiency **>25%** of normal.
-13. IMD **cloudburst** fact is rainfall **≥100 mm in one hour**, typically in Uttarakhand–Himachal–J&K–North-East hill belts around **1000–2500 m**.
-14. IMD plains heat-wave gate: when **Tmax ≥40°C**, a departure of **4.5–6.4°C** is a heat wave and **>6.4°C** is severe; or actual **≥45°C / ≥47°C**. Cold-wave plains gate is **Tmin ≤10°C** with a sharp drop.
-15. The **Bay of Bengal** produces **more** cyclones than the Arabian Sea. Peak seasons are roughly **May–June** and **October–December**.
-16. Cyclone-name pairs: **Baguio = Philippines**; Hurricane = USA; Typhoon = China–Japan; **Willy-willy = Australia**; cyclone = North Indian Ocean.
-17. **NDMA** is chaired by the **Prime Minister**. **SDMA** is chaired by the **Chief Minister**. **DDMA** is chaired by the District Magistrate / Collector.
-18. Framework years: **DM Act 2005**, **NPDM 2009**, **NDRF 2006** (MHA), **NDMP 2016**, **Sendai Framework 2015–2030**, **CDRI 2019**. International Day for DRR is **13 October**.
-19. NEC pair = Union Home Secretary. **NIDM** handles training from Delhi. Its ancestor **NCDM** was set up in **1995** under **IIPA**. India is **not** a disaster-free country.
-20. India’s multi-hazard note: ~**59%** quake-prone, ~**12%** flood-prone, ~**5,700 km** cyclone/tsunami coast, ~**68%** of cultivable area drought-vulnerable.
-21. **Mangroves** cut cyclone and surge impact. **Bhopal 1984** is the classic man-made industrial / chemical disaster.
-22. **DPAP** began in **1973–74**. The earlier Community Development Programme pair is **1952**.
-23. Uttar Pradesh sits mainly in seismic **Zones III–IV** (not Zone V as a whole-State label). Eastern districts face river floods; Bundelkhand faces drought.
-24. Plains heat waves (**Loo**) peak in **May–June**; cold-wave and fog risk in western UP and the Terai peaks in **December–January**.
-25. In the 2018 UP paper, the **Gomati** carried the “biological disaster” pollution label among the given rivers.
-26. Hazard is potential danger; disaster is when capacity fails. Do not treat the two words as identical.
-27. Hazard classes include geophysical, hydrological, meteorological, climatological and technological / industrial.
-28. Landslide triggers include steep slopes, heavy rain, earthquakes, deforestation and toe-cutting of slopes. Avalanche risk sits mainly in high Himalayan snow belts.
-29. Early-warning chain: **IMD** (weather / cyclone / heat), **INCOIS** (tsunami / ocean), **CWC** (floods), GSI / NDMA guidance for landslides.
-30. **Sendai Framework** has **seven** global targets and **four** priorities for action. Priority 4 includes **Build Back Better**. Adopted at the **Third** UN World Conference on DRR (Sendai, Japan).
-31. Cyclone formation needs warm SST (about **27°C**), Coriolis force, and low vertical wind shear — Arabian Sea can still produce severe storms (e.g. Tauktae).
-32. GLOF means glacial-lake outburst flood; Sikkim **2023** is the teaching CA pair, distinct from ordinary monsoon riverine floods.
-33. Joshimath **2023** = subsidence; Kedarnath **2013** = rain–debris–flood — do not merge the mechanisms.
-34. Pacific **Ring of Fire** holds most of the world’s quakes and volcanoes; India’s Himalayan quakes are mainly **Indian–Eurasian** convergence, not island-arc volcanoes.
-35. Reservoir-induced seismicity classic = **Koyna 1967**; peninsular Stable Continental Region shock classic = **Latur / Killari 1993**.
-36. Storm surge is a coastal cyclone hazard; flash flood is a hill / urban intense-rain hazard — do not label every flood as storm surge.
-37. CDRI (**2019**) is India’s coalition for disaster-resilient infrastructure — distinct from NDMA’s statutory authority role.
-38. Hyogo Framework (**2005–15**) preceded Sendai (**2015–30**); Yokohama is an older DRR conference tag, not the Sendai successor name.
-39. NDRF was raised in **2006** under MHA; DM Act year **2005** is the statute, not the force-raising year.
-40. Heat-wave plains need the **Tmax ≥40°C** gate before departure/actual cuts apply — a warm 36°C afternoon is not automatically a heat wave.
-41. Willy-willy = Australia; Baguio = Philippines; Hurricane = Atlantic/USA naming — regional name swaps are frequent.
-42. Tsunami warning for India is **INCOIS Hyderabad** (MoES), not NDMA HQ and not IMD Pune as the tsunami hub.
-43. Mitigation reduces risk before impact; preparedness stages people and systems; response saves lives in the impact window; recovery rebuilds — including Build Back Better under Sendai Priority 4.
-44. About **12%** flood-prone and **68%** drought-vulnerable cultivable area sit beside the **59%** quake-prone landmass note in multi-hazard stems.
-45. Man-made / technological disasters include industrial chemical events (Bhopal) and can intersect natural triggers (Natech) — India is not “natural disasters only.”
+### Part A: Disaster Risk Governance, DM Act 2005 & Sendai Framework
 
+1. **Disaster Risk Formula**: **Risk = (Hazard × Vulnerability) / Capacity**. A disaster occurs when an extreme natural or anthropogenic hazard impacts exposed populations lacking adequate coping and adaptive capacity.
 
----
-46. **Sendai Framework for Disaster Risk Reduction (2015–2030)**: Adopted at the 3rd UN World Conference on DRR in Sendai, Japan; non-binding successor to the Hyogo Framework (2005–2015); establishes **4 Priorities for Action** and **7 Global Targets** (reducing global disaster mortality, economic loss, and damage to critical infrastructure).
-47. **National Disaster Management Plan (NDMP)**: First released by Prime Minister Narendra Modi in **June 2016**; India became one of the first countries in the world to align its national disaster framework directly with the Sendai Framework 2015–2030.
-48. **National Disaster Response Force (NDRF)**: Constituted under Section 44 of the DM Act, 2005; dedicated federal disaster response force organized into **16 operational battalions** requisitioned from paramilitary forces (BSF, CISF, CRPF, ITBP, SSB, Assam Rifles).
-49. **Indian Tsunami Early Warning Centre (ITEWC)**: Established in **October 2007** at the **Indian National Centre for Ocean Information Services (INCOIS) in Hyderabad** (Ministry of Earth Sciences); operates real-time BBO ocean bottom pressure recorders and tide gauges to issue tsunami advisories within 10 minutes of an oceanic earthquake.
-50. **Kosi River Avulsions (Sorrow of Bihar)**: The **Kosi River** is an antecedent Himalayan transboundary river notorious for shifting its course over **150 km westward** during the past 250 years through dynamic sediment clogging, braiding, and sudden catastrophic embankment avulsions (e.g. Kushaha breach in August 2008).
+2. Hazard is potential danger; disaster is when capacity fails. Do not treat the two words as identical.
+
+3. The disaster-management cycle runs **mitigation → preparedness → response → recovery**. Mitigation is before impact; response is during and just after.
+
+4. Mitigation reduces risk before impact; preparedness stages people and systems; response saves lives in the impact window; recovery rebuilds — including Build Back Better under Sendai Priority 4.
+
+### Part B: Seismic Zonation of India, Fault Lines & Earthquake Vulnerability
+
+5. **NDMA** is chaired by the **Prime Minister**. **SDMA** is chaired by the **Chief Minister**. **DDMA** is chaired by the District Magistrate / Collector.
+
+6. Framework years: **DM Act 2005**, **NPDM 2009**, **NDRF 2006** (MHA), **NDMP 2016**, **Sendai Framework 2015–2030**, **CDRI 2019**. International Day for DRR is **13 October**.
+
+7. **National Disaster Management Plan (NDMP)**: First released by Prime Minister Narendra Modi in **June 2016**; India became one of the first countries in the world to align its national disaster framework directly with the Sendai Framework 2015–2030.
+
+8. **National Disaster Response Force (NDRF)**: Constituted under Section 44 of the DM Act, 2005; dedicated federal disaster response force organized into **16 operational battalions** requisitioned from paramilitary forces (BSF, CISF, CRPF, ITBP, SSB, Assam Rifles).
+
+9. NDRF was raised in **2006** under MHA; DM Act year **2005** is the statute, not the force-raising year.
+
+10. NEC pair = Union Home Secretary. **NIDM** handles training from Delhi. Its ancestor **NCDM** was set up in **1995** under **IIPA**. India is **not** a disaster-free country.
+
+11. Early-warning chain: **IMD** (weather / cyclone / heat), **INCOIS** (tsunami / ocean), **CWC** (floods), GSI / NDMA guidance for landslides.
+
+12. **Sendai Framework** has **seven** global targets and **four** priorities for action. Priority 4 includes **Build Back Better**. Adopted at the **Third** UN World Conference on DRR (Sendai, Japan).
+
+13. Hyogo Framework (**2005–15**) preceded Sendai (**2015–30**); Yokohama is an older DRR conference tag, not the Sendai successor name.
+
+14. CDRI (**2019**) is India’s coalition for disaster-resilient infrastructure — distinct from NDMA’s statutory authority role.
+
+15. India’s multi-hazard note: ~**59%** quake-prone, ~**12%** flood-prone, ~**5,700 km** cyclone/tsunami coast, ~**68%** of cultivable area drought-vulnerable.
+
+### Part C: Cyclone Tracks, Storm Surges, Flood Inundation & Tsunami Hazards
+
+### Part B: Seismic Zonation of India, Fault Lines & Earthquake Vulnerability
+
+16. Earthquake **focus** is the point **inside** the Earth; **epicentre** is the point on the **surface** above it. **Richter** measures magnitude; **Mercalli** measures intensity / damage.
+
+17. Seismic waves split into **body** (P, S) and **surface** (Love, Rayleigh). Body waves arrive **P then S**; surface waves come last and do most damage.
+
+18. **P-wave** shadow is about **103–142°**; **S-wave** shadow lies beyond about **103°** because the outer core is liquid. **P** travels through solids, liquids and gases; **S** through **solids only**.
+
+19. India uses seismic **Zones II–V** only (Zone I dropped in 2002). **Zone V is highest**. A draft Zone VI was **withdrawn in March 2026** — maps still follow the 2016 II–V zones.
+
+20. Zone V covers the North-East, Himalayan pockets, **Kutch** and the **Andaman & Nicobar** belt. Much of Rajasthan and the Deccan sits in Zones II–III.
+
+21. About **59%** of India’s landmass is earthquake-prone in NDMA note. Famous shocks: Kangra 1905, Bihar–Nepal 1934, **Koyna 1967 (reservoir-induced)**, **Latur 1993 (peninsular / Killari)**, Bhuj 2001.
+
+22. Uttar Pradesh sits mainly in seismic **Zones III–IV** (not Zone V as a whole-State label). Eastern districts face river floods; Bundelkhand faces drought.
+
+23. Reservoir-induced seismicity classic = **Koyna 1967**; peninsular Stable Continental Region shock classic = **Latur / Killari 1993**.
+
+### Part C: Tropical Cyclones, Tsunami Early Warning (INCOIS) & Coastal Bioshields
+
+24. The **Bay of Bengal** produces **more** cyclones than the Arabian Sea. Peak seasons are roughly **May–June** and **October–December**.
+
+25. Cyclone formation needs warm SST (about **27°C**), Coriolis force, and low vertical wind shear — Arabian Sea can still produce severe storms (e.g. Tauktae).
+
+26. Cyclone-name pairs: **Baguio = Philippines**; Hurricane = USA; Typhoon = China–Japan; **Willy-willy = Australia**; cyclone = North Indian Ocean.
+
+27. Willy-willy = Australia; Baguio = Philippines; Hurricane = Atlantic/USA naming — regional name swaps are frequent.
+
+28. A **tsunami** (Japanese “harbour wave”) is caused by **seafloor displacement**, not ordinary wind waves. India’s warning hub is **INCOIS, Hyderabad**. Hall event: **26 Dec 2004**.
+
+29. Tsunami warning for India is **INCOIS Hyderabad** (MoES), not NDMA HQ and not IMD Pune as the tsunami hub.
+
+30. **Indian Tsunami Early Warning Centre (ITEWC)**: Established in **October 2007** at the **Indian National Centre for Ocean Information Services (INCOIS) in Hyderabad** (Ministry of Earth Sciences); operates real-time BBO ocean bottom pressure recorders and tide gauges to issue tsunami advisories within 10 minutes of an oceanic earthquake.
+
+31. Pacific **Ring of Fire** holds most of the world’s quakes and volcanoes; India’s Himalayan quakes are mainly **Indian–Eurasian** convergence, not island-arc volcanoes.
+
+32. **Mangroves** cut cyclone and surge impact. **Bhopal 1984** is the classic man-made industrial / chemical disaster.
+
+33. Storm surge is a coastal cyclone hazard; flash flood is a hill / urban intense-rain hazard — do not label every flood as storm surge.
+
+### Part D: Floods, GLOFs, Landslides, Heatwaves & Industrial Hazards
+
+34. Flood types include riverine (Ganga–Brahmaputra), flash floods in hills, urban floods and coastal storm surge. Drought is meteorological, hydrological and agricultural. IMD drought criteria often use rainfall deficiency **>25%** of normal.
+
+35. **Kosi River Avulsions (Sorrow of Bihar)**: The **Kosi River** is an antecedent Himalayan transboundary river notorious for shifting its course over **150 km westward** during the past 250 years through dynamic sediment clogging, braiding, and sudden catastrophic embankment avulsions (e.g. Kushaha breach in August 2008).
+
+36. IMD **cloudburst** fact is rainfall **≥100 mm in one hour**, typically in Uttarakhand–Himachal–J&K–North-East hill belts around **1000–2500 m**.
+
+37. GLOF means glacial-lake outburst flood; the October 2023 South Lhonak lake outburst in Sikkim destroyed the Chungthang dam downstream.
+
+38. Landslide belts are the Himalaya, Western Ghats and North-East. Landmark pairs include Kedarnath **2013**, Joshimath subsidence **2023**, and Sikkim GLOF **2023**.
+
+39. Landslide triggers include steep slopes, heavy rain, earthquakes, deforestation and toe-cutting of slopes. Avalanche risk sits mainly in high Himalayan snow belts.
+
+40. Joshimath **2023** = subsidence; Kedarnath **2013** = rain–debris–flood — do not merge the mechanisms.
+
+41. IMD plains heat-wave gate: when **Tmax ≥40°C**, a departure of **4.5–6.4°C** is a heat wave and **>6.4°C** is severe; or actual **≥45°C / ≥47°C**. Cold-wave plains gate is **Tmin ≤10°C** with a sharp drop.
+
+42. Plains heat waves (**Loo**) peak in **May–June**; cold-wave and fog risk in western UP and the Terai peaks in **December–January**.
+
+43. **DPAP** began in **1973–74**. The earlier Community Development Programme pair is **1952**.
+
+44. Man-made / technological disasters include industrial chemical events (Bhopal) and can intersect natural triggers (Natech) — India is not “natural disasters only.”
+
+### Part D: Landslides, Drought Profiling, Badland Erosion & Disaster Mitigation Strategies
+
+45. In the 2018 UP paper, the **Gomati** carried the “biological disaster” pollution label among the given rivers.
+
+46. Hazard classes include geophysical, hydrological, meteorological, climatological and technological / industrial.
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -215,7 +268,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Official teaching map uses **Zones II–V** (Zone I dropped; draft Zone VI withdrawn).
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The Bureau of Indian Standards (IS 1893) seismic zonation map classifies India into four active seismic zones: **Zone II, Zone III, Zone IV, and Zone V** (Zone I was merged into Zone II).
 
 **Logic:** Zone V is highest, not the only zone.</div>
   </div>
@@ -380,7 +433,7 @@ hide:
     <span class="ans-tag">Correct Answer: (B)</span>
     <div class="ans-expl"><strong>Core Memory Fact:</strong> Seven** global targets and **four** priorities (including Build Back Better).
 
-**Logic:** Hyogo-era counts are common distractors.</div>
+**Logic:** The Sendai Framework for Disaster Risk Reduction (2015–2030) established 7 global targets and 4 priority areas for action.</div>
   </div>
 </div>
 
@@ -446,7 +499,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Plains heat-wave teaching starts from the **≥40°C** gate.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The IMD declares a heatwave over plains when maximum temperature reaches at least **40°C** and departs by 4.5°C to 6.4°C above normal.
 
 **Logic:** Dec–Jan is cold-wave/fog season; Loo/heat is May–June.</div>
   </div>

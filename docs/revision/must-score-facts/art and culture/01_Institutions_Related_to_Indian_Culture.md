@@ -200,13 +200,13 @@ hide:
     <span class="pyq-num">Q2</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Who is the author of the novel **"All the Lives We Never Lived"**, which received the Sahitya Akademi Award 2022?</div>
+  <div class="pyq-stem">In which year was the Sangeet Natak Akademi, India’s first national academy for music, dance and drama, established by the Government of India?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Anita Desai</div><div class="pyq-opt"><span class="opt-letter">B</span> Anuradha Roy</div><div class="pyq-opt"><span class="opt-letter">C</span> Shobha De</div><div class="pyq-opt"><span class="opt-letter">D</span> Sudha Murthy</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> 1950</div><div class="pyq-opt"><span class="opt-letter">B</span> 1952</div><div class="pyq-opt"><span class="opt-letter">C</span> 1953</div><div class="pyq-opt"><span class="opt-letter">D</span> 1954</div>
   </div>
   <div class="pyq-ans-box">
-    <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Anuradha Roy.</div>
+    <span class="ans-tag">Correct Answer: (C)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> The Sangeet Natak Akademi was created by an executive resolution of the Ministry of Education on 31 May 1952 and officially inaugurated on 28 January 1953 by India's first President, Dr. Rajendra Prasad.</div>
   </div>
 </div>
 

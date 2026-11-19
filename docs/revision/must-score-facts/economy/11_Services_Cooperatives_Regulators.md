@@ -27,107 +27,151 @@ hide:
 
 1. The **tertiary sector (services sector)** encompasses intangible economic activities including wholesale and retail trade, hotels and restaurants, transport, storage, communication, banking, insurance, real estate, professional services, public administration, education, and healthcare.
 
+
 2. In macroeconomic three-sector classification: **Primary** exploits natural resources directly (agriculture, forestry, fishing, mining, quarrying); **Secondary** processes raw materials into manufactured goods; **Tertiary** supplies commercial and personal services.
+
 
 3. **Forestry, logging, and fishing**, alongside **mining and quarrying**, belong strictly to the **Primary sector**, not the tertiary sector.
 
+
 4. **Marketing**, transportation, advertising, and commercial merchandising are tertiary activities; **spinning and weaving textile cloth** is a secondary manufacturing activity; **dairy cattle farming** is a primary activity.
+
 
 5. The **storage and warehousing of agricultural produce** is classified as a **tertiary sector activity** (logistics and trade), rather than a secondary industrial activity.
 
+
 6. In India's structural development path, the economy skipped the classic manufacturing-intensive phase, transitioning directly from an agrarian economy to a **services-dominated output structure**.
+
 
 7. The relative contribution of sectors to India's Gross Value Added (GVA) at current prices ranks: **Services (~54%) > Industry (~28%) > Agriculture & Allied (~18%)**.
 
+
 8. Within the services sector, the sub-category of **financial, real estate, and professional services** constitutes the largest single component (contributing over 26% of total national GVA), followed by trade, hotels, transport, and communications.
+
 
 9. In national income accounting, **construction** is categorized under **Industry (Secondary sector)**, alongside manufacturing, mining, and electricity; it is not counted within the tertiary sector.
 
+
 10. Under Clark-Fisher structural change theory, as per capita income rises and an economy modernizes, the **proportionate share of the tertiary sector in national income expands steadily**.
+
 
 11. India's service sector is a crucial foreign exchange earner, driven by software services (IT-BPM), business process management, global capability centres (GCCs), and international tourism.
 
+
 12. The **IT-BPM sector** is India's flagship tradable service export, concentrated across major technological hubs such as Bengaluru, Hyderabad, Pune, Chennai, and the National Capital Region.
+
 
 13. **Tourism and hospitality** serve as vital labor-intensive service industries, generating substantial multiplier effects across transport, handicrafts, and cultural preservation.
 
+
 14. **Logistics and freight transportation** (rail, highway, civil aviation, coastal shipping, and inland waterways) represent critical backbone tertiary infrastructure, accelerated through PM Gati Shakti.
+
 
 15. **Education and healthcare** constitute essential social services that directly generate human capital formation, combining public universal provisioning with private delivery.
 
+
 16. The expansion of **e-commerce, digital payments, and fintech platforms** has fundamentally transformed retail trade, regulated concurrently under consumer protection, competition, and IT laws.
+
 
 17. Banking and insurance constitute core **financial intermediation services**, mobilizing domestic household savings into long-term industrial and infrastructure capital.
 
+
 18. A **cooperative society** is a voluntary association of individuals united democratically to satisfy their shared economic, cultural, and social needs through a jointly owned enterprise.
+
 
 19. Constitutional standing: **Article 43B** of the Directive Principles of State Policy directs the State to promote voluntary formation, autonomous functioning, democratic control, and professional management of cooperative societies.
 
+
 20. The **97th Constitutional Amendment Act, 2011** accorded constitutional protection to cooperatives by inserting Article 19(1)(c) (right to form cooperative societies), Article 43B, and Part IXB (The Co-operative Societies).
+
 
 21. The Union **Ministry of Cooperation** was established in **July 2021** to provide a dedicated institutional and legal architecture for realizing the vision of *Sahakar se Samriddhi*.
 
+
 22. Diverse cooperative structures operate in India: Primary Agricultural Credit Societies (PACS), District Central Cooperative Banks (DCCBs), marketing cooperatives, and dairy federations.
+
 
 23. Urban cooperative banks and multi-state cooperative banks are brought under the direct regulatory and supervisory purview of the **Reserve Bank of India (RBI)** to protect depositor savings.
 
+
 24. The **Amul model** (Kaira District Co-operative Milk Producers' Union) established the foundation for India's **Operation Flood (White Revolution)**, orchestrated through the National Dairy Development Board (NDDB) under Dr. Verghese Kurien.
+
 
 25. Under Indian jurisprudence, an incorporated **company** is an artificial legal person possessing perpetual succession, a common seal, and a distinct corporate entity separate from its shareholders.
 
+
 26. The **Companies Act, 2013** represents the principal statutory framework governing the incorporation, corporate governance, auditing, and dissolution of corporate entities in India.
 
-27. **Section 135 of the Companies Act, 2013** mandates that every qualifying company must allocate at least **2% of the average net profits made during the three immediately preceding financial years** toward Corporate Social Responsibility (CSR).
 
-28. A company is legally obligated to comply with CSR provisions if it satisfies any of three financial criteria during the immediately preceding financial year:
+27. A company is legally obligated to comply with CSR provisions if it satisfies any of three financial criteria during the immediately preceding financial year:
 
     * Net worth of **₹500 crore or more**, or
     * Turnover of **₹1,000 crore or more**, or
     * Net profit of **₹5 crore or more**.
 
-29. The administrative machinery and operational procedures for corporate philanthropy are delineated in the **Companies (Corporate Social Responsibility Policy) Rules, 2014**.
 
-30. CSR expenditures must be directed exclusively toward activities listed in **Schedule VII** of the Companies Act, 2013, including poverty eradication, preventive healthcare, education, gender equality, environmental sustainability, and rural sports.
+28. The administrative machinery and operational procedures for corporate philanthropy are delineated in the **Companies (Corporate Social Responsibility Policy) Rules, 2014**.
 
-31. Company expenditures that benefit **exclusively the company's own employees and their families** are expressly disqualified from counting toward mandatory CSR obligations.
 
-32. India holds the distinction of being the **first country in the world** to mandate corporate social responsibility by statutory legislation (operational from 1 April 2014).
+29. CSR expenditures must be directed exclusively toward activities listed in **Schedule VII** of the Companies Act, 2013, including poverty eradication, preventive healthcare, education, gender equality, environmental sustainability, and rural sports.
 
-33. Qualifying companies are required to constitute a **CSR Committee of the Board of Directors**, comprising three or more directors, including at least one independent director.
 
-34. The **Uday Kotak Committee on Corporate Governance (SEBI, 2017)** recommended the progressive separation of the roles of Chairman of the Board and Managing Director/CEO, advocating that listed companies have a non-executive Chairperson.
+30. Company expenditures that benefit **exclusively the company's own employees and their families** are expressly disqualified from counting toward mandatory CSR obligations.
 
-35. The **Reserve Bank of India (RBI)**, established under the RBI Act, 1934, acts as the central monetary authority and prudential regulator of commercial and cooperative banking institutions.
 
-36. The **Securities and Exchange Board of India (SEBI)**, established in 1988 and given statutory autonomy under the SEBI Act, 1992, regulates capital markets, stock exchanges, mutual funds, and investor protection.
+31. India holds the distinction of being the **first country in the world** to mandate corporate social responsibility by statutory legislation (operational from 1 April 2014).
 
-37. The **Insurance Regulatory and Development Authority of India (IRDAI)** is a statutory body established under the IRDA Act, 1999, headquartered in **Hyderabad, Telangana**.
 
-38. The **Pension Fund Regulatory and Development Authority (PFRDA)** was established under the PFRDA Act, 2013, to regulate the National Pension System (NPS) and the broader pension sector.
+32. Qualifying companies are required to constitute a **CSR Committee of the Board of Directors**, comprising three or more directors, including at least one independent director.
 
-39. The **Competition Commission of India (CCI)**, established under the Competition Act, 2002, is tasked with preventing anti-competitive agreements, prohibiting abuse of dominant position, and regulating corporate combinations (mergers and acquisitions).
 
-40. The **Telecom Regulatory Authority of India (TRAI)** was established on **20 February 1997** under the TRAI Act, 1997, to regulate telecommunication tariffs and interconnection; appellate jurisdiction is vested in the **Telecom Disputes Settlement and Appellate Tribunal (TDSAT)**.
+33. The **Uday Kotak Committee on Corporate Governance (SEBI, 2017)** recommended the progressive separation of the roles of Chairman of the Board and Managing Director/CEO, advocating that listed companies have a non-executive Chairperson.
 
-41. The **Universal Service Obligation Fund (USOF)**, statutory under the Indian Telegraph (Amendment) Act, 2003 (now the Telecommunications Act, 2023 / Digital Bharat Nidhi), subsidizes telecom connectivity and broadband infrastructure across rural and remote regions.
 
-42. **Project Arrow**, initiated by the Department of Posts in **April 2008**, is a national modernization initiative aimed at transforming traditional **post offices** through computerized operations, improved core banking, and citizen-friendly service delivery.
+34. The **Securities and Exchange Board of India (SEBI)**, established in 1988 and given statutory autonomy under the SEBI Act, 1992, regulates capital markets, stock exchanges, mutual funds, and investor protection.
 
-43. The **International Financial Services Centres Authority (IFSCA)**, headquartered at GIFT City, Gandhinagar, serves as the unified statutory regulator for financial products, financial services, and institutions located in International Financial Services Centres (IFSCs).
 
-44. The **Bureau of Indian Standards (BIS)** is the National Standards Body of India established under the BIS Act, 2016, administering quality marks such as the **ISI mark** for industrial goods and **Hallmarking** for gold jewelry.
+35. The **Insurance Regulatory and Development Authority of India (IRDAI)** is a statutory body established under the IRDA Act, 1999, headquartered in **Hyderabad, Telangana**.
 
-45. The **Food Safety and Standards Authority of India (FSSAI)** is an autonomous statutory body established under the Food Safety and Standards Act, 2006, within the Ministry of Health and Family Welfare, regulating food manufacturing, storage, and hygiene standards.
 
-46. **ECOMARC** is India's national eco-label scheme launched in 1991, administered by BIS in coordination with the Ministry of Environment, Forest and Climate Change; it awards an **earthen pot logo** to consumer goods that meet stringent environmental standards alongside quality parameters.
+36. The **Pension Fund Regulatory and Development Authority (PFRDA)** was established under the PFRDA Act, 2013, to regulate the National Pension System (NPS) and the broader pension sector.
 
-47. **AGMARK** is a certification mark for agricultural produce under the Agricultural Produce (Grading and Marking) Act, 1937, administered by the Directorate of Marketing and Inspection (DMI) under the Ministry of Agriculture and Farmers Welfare.
 
-48. Under the Legal Metrology (Packaged Commodities) Rules, the **Maximum Retail Price (MRP)** represents the statutory upper bound inclusive of all taxes; retailers may lawfully sell or discount **below the MRP**, but charging any amount above the printed MRP is a punishable offense.
+37. The **Competition Commission of India (CCI)**, established under the Competition Act, 2002, is tasked with preventing anti-competitive agreements, prohibiting abuse of dominant position, and regulating corporate combinations (mergers and acquisitions).
 
-49. The **Consumer Protection Act, 2019** repealed the older 1986 statute, establishing the **Central Consumer Protection Authority (CCPA)** to protect consumer rights against false advertising, unfair trade practices, and defective goods, introducing statutory product liability.
 
-50. Consumer dispute redressal operates through a three-tier quasi-judicial forum structure: District Consumer Disputes Redressal Commissions, State Consumer Disputes Redressal Commissions, and the National Consumer Disputes Redressal Commission (NCDRC).
+38. The **Telecom Regulatory Authority of India (TRAI)** was established on **20 February 1997** under the TRAI Act, 1997, to regulate telecommunication tariffs and interconnection; appellate jurisdiction is vested in the **Telecom Disputes Settlement and Appellate Tribunal (TDSAT)**.
+
+
+39. The **Universal Service Obligation Fund (USOF)**, statutory under the Indian Telegraph (Amendment) Act, 2003 (now the Telecommunications Act, 2023 / Digital Bharat Nidhi), subsidizes telecom connectivity and broadband infrastructure across rural and remote regions.
+
+
+40. **Project Arrow**, initiated by the Department of Posts in **April 2008**, is a national modernization initiative aimed at transforming traditional **post offices** through computerized operations, improved core banking, and citizen-friendly service delivery.
+
+
+41. The **International Financial Services Centres Authority (IFSCA)**, headquartered at GIFT City, Gandhinagar, serves as the unified statutory regulator for financial products, financial services, and institutions located in International Financial Services Centres (IFSCs).
+
+
+42. The **Bureau of Indian Standards (BIS)** is the National Standards Body of India established under the BIS Act, 2016, administering quality marks such as the **ISI mark** for industrial goods and **Hallmarking** for gold jewelry.
+
+
+43. The **Food Safety and Standards Authority of India (FSSAI)** is an autonomous statutory body established under the Food Safety and Standards Act, 2006, within the Ministry of Health and Family Welfare, regulating food manufacturing, storage, and hygiene standards.
+
+
+44. **ECOMARC** is India's national eco-label scheme launched in 1991, administered by BIS in coordination with the Ministry of Environment, Forest and Climate Change; it awards an **earthen pot logo** to consumer goods that meet stringent environmental standards alongside quality parameters.
+
+
+45. **AGMARK** is a certification mark for agricultural produce under the Agricultural Produce (Grading and Marking) Act, 1937, administered by the Directorate of Marketing and Inspection (DMI) under the Ministry of Agriculture and Farmers Welfare.
+
+
+46. Under the Legal Metrology (Packaged Commodities) Rules, the **Maximum Retail Price (MRP)** represents the statutory upper bound inclusive of all taxes; retailers may lawfully sell or discount **below the MRP**, but charging any amount above the printed MRP is a punishable offense.
+
+
+47. The **Consumer Protection Act, 2019** repealed the older 1986 statute, establishing the **Central Consumer Protection Authority (CCPA)** to protect consumer rights against false advertising, unfair trade practices, and defective goods, introducing statutory product liability.
+
+
+48. Consumer dispute redressal operates through a three-tier quasi-judicial forum structure: District Consumer Disputes Redressal Commissions, State Consumer Disputes Redressal Commissions, and the National Consumer Disputes Redressal Commission (NCDRC).
+
 
 ## ⏱️ Timeline / Chronology
 
@@ -245,7 +289,7 @@ hide:
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (D)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> A/R logic:** Decide from the stem options; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** Statutory regulatory frameworks; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
 
 **Ans: D.** Both (A) and (R) are true and (R) is the correct explanation of (A)</div>
   </div>

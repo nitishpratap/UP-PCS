@@ -14,53 +14,90 @@ hide:
 ## 🎯 Consolidated Must-Score Facts
 
 1. A **food chain** is a single linear who-eats-whom sequence. A **food web** is a network of interconnected chains and is more stable than one chain alone.
+
 2. A **grazing food chain** starts from **living green plants**. A **detritus food chain** starts from **dead organic matter**.
+
 3. Classic terrestrial chain: **Grass → Grasshopper → Frog → Snake**. Classic human-linked chain: **Grass → Goat → Human**.
+
 4. Classic marine chain: **Diatoms → Crustaceans → Herrings**.
+
 5. **Trophic levels** are feeding ranks counted from producers: **T1 producers, T2 herbivores, T3–T5 carnivores**.
+
 6. The **Sun is the energy source**, not a trophic level. Never count sunlight as T1. **Solar energy** is the driving force of the ecosystem.
+
 7. Energy flow is **unidirectional**: Sun → producers → consumers → heat. Nutrients cycle; **energy does not**.
+
 8. About **10%** of energy passes to the next trophic level (**Lindeman, 1942**). About **90%** is lost as heat, respiration, and movement. Energy **decreases** upward.
+
 9. Food chains stay short, usually about **3–5 levels**, because usable energy runs out. Food chains are **not** found within a single species.
+
 10. **Humans** are **primary as well as secondary** consumers (plants and meat).
+
 11. Main marine primary producers are **phytoplankton**.
+
 12. Primary consumers are mainly herbivores such as **deer**; **ants** may also act as primary consumers (and scavengers/decomposers in broader roles). Fox and tiger are not primary consumers.
+
 13. Decomposers are **fungi and bacteria**, not viruses.
+
 14. The **energy pyramid** (kcal/m²/yr) is **always upright**. An inverted energy pyramid is never correct.
+
 15. A **biomass pyramid** can invert in **pond / marine** systems. A **numbers pyramid** can invert in a parasitic chain (one tree, many insects).
+
 16. **Biomagnification** raises toxin concentration up the chain. For DDT, the **snake** (tertiary consumer) shows higher concentration than grasshopper or toad.
+
 17. Butterfly decline harms **pollination** and can cut populations of predators such as wasps, spiders, and birds. It does not by itself force a drastic rise in fungal infections of crops.
-18. Grazing does **not** start from dead matter. Detritus does **not** start from living green plants.
-19. More links in a food web raise stability, but energy still flows **one way**.
-20. Decomposers and detritivores close the detritus path and recycle nutrients back to producers.
-21. Apex predators sit at the top trophic levels and are often scarce because little energy remains.
-22. Dudhwa (दुधवा)’s grass → deer → tiger chain is a classic UP **grazing** example with tiger as apex predator.
-23. A Ganga (गंगा) algae → fish → dolphin web is a standard UP **lotic aquatic** food-web example.
-24. Terai (तराई) sal leaf litter → earthworm is a UP **detritus** start. Do not call it grazing.
-25. Western UP sugarcane → pest → predator is a short **cropland** chain of about three levels.
-26. Vulture decline after veterinary **diclofenac** (डाइक्लोफेनाक) disrupts the **detritus / scavenging** pathway.
-27. Ecological pyramids may show energy, biomass, or numbers — always note which quantity is plotted.
-28. Saying “energy is cyclic like nutrients” is a frequent false statement.
-29. Match pyramid type to exception: energy never inverts; biomass may invert at sea/pond; numbers may invert with parasites.
-30. Keep Lindeman’s **10% rule** as an approximate key fact, not an exact laboratory constant for every ecosystem.
-31. **Omnivores** such as bears, crows, and humans link grazing and detritus pathways. They can occupy **more than one trophic level** at once.
-32. **Keystone predators** such as tigers regulate entire webs. Removing them causes trophic cascade across several chains.
-33. **T1 (Producers)** are autotrophs such as green plants, algae, and phytoplankton. They fix solar energy into chemical energy.
-34. **T2 (Primary consumers)** are herbivores that eat producers directly. Examples include deer, zooplankton, and caterpillars.
-35. **T3 (Secondary consumers)** are carnivores that eat primary consumers. Examples include frogs and small fish.
-36. **T4 (Tertiary consumers)** eat secondary consumers. Examples include snakes and large fish.
-37. **T5 (Quaternary consumers)** are top predators with few or no natural enemies. Tigers and eagles appear here when the chain is long enough.
-38. **Omnivores** eat both plants and animals. They span **multiple trophic levels** simultaneously.
-39. **Decomposers** break down dead matter from **all levels**. They recycle nutrients but are usually drawn **beside** the main chain, not as the top of an energy pyramid.
-40. **Detritivores** such as earthworms fragment dead material and bridge the detritus chain toward decomposers.
-41. **Biomagnification** means a non-degradable toxin (classic example **DDT**, also mercury) rises in concentration at successive trophic levels and lodges in fatty tissues. The highest concentration appears in top consumers such as a **snake** in a grasshopper–toad–snake chain.
-42. **Energy flow** is the movement of solar energy through living systems via food chains and food webs.
-43. **Nutrients** such as carbon and nitrogen **cycle** through decomposers and return to producers. **Energy does not cycle.**
-44. **Raymond Lindeman (1942)** showed that roughly **10%** of energy or organic matter passes to the next higher trophic level.
-45. **Ecological efficiency** equals energy at the higher level divided by energy at the lower level, multiplied by 100. The NCERT standard is about **10%**.
-46. **Charles Elton (1927)** developed the early pyramid concept in trophic studies.
-47. **Decomposers** are usually omitted from standard pyramid diagrams. They act on all levels and return nutrients to producers.
-48. **Biomagnification** of toxins such as DDT increases concentration up the food chain. Top predators suffer most even as energy decreases upward.
+
+18. More links in a food web raise stability, but energy still flows **one way**.
+
+19. Decomposers and detritivores close the detritus path and recycle nutrients back to producers.
+
+20. Apex predators sit at the top trophic levels and are often scarce because little energy remains.
+
+21. Dudhwa (दुधवा)’s grass → deer → tiger chain is a classic UP **grazing** example with tiger as apex predator.
+
+22. A Ganga (गंगा) algae → fish → dolphin web is a standard UP **lotic aquatic** food-web example.
+
+23. Terai (तराई) sal leaf litter → earthworm is a UP **detritus** start. Do not call it grazing.
+
+24. Western UP sugarcane → pest → predator is a short **cropland** chain of about three levels.
+
+25. Vulture decline after veterinary **diclofenac** (डाइक्लोफेनाक) disrupts the **detritus / scavenging** pathway.
+
+26. Ecological pyramids may show energy, biomass, or numbers — always note which quantity is plotted.
+
+27. Saying “energy is cyclic like nutrients” is a frequent false statement.
+
+28. Match pyramid type to exception: energy never inverts; biomass may invert at sea/pond; numbers may invert with parasites.
+
+29. Keep Lindeman’s **10% rule** as an approximate key fact, not an exact laboratory constant for every ecosystem.
+
+30. **Omnivores** such as bears, crows, and humans link grazing and detritus pathways. They can occupy **more than one trophic level** at once.
+
+31. **Keystone predators** such as tigers regulate entire webs. Removing them causes trophic cascade across several chains.
+
+32. **T1 (Producers)** are autotrophs such as green plants, algae, and phytoplankton. They fix solar energy into chemical energy.
+
+33. **T2 (Primary consumers)** are herbivores that eat producers directly. Examples include deer, zooplankton, and caterpillars.
+
+34. **T3 (Secondary consumers)** are carnivores that eat primary consumers. Examples include frogs and small fish.
+
+35. **T4 (Tertiary consumers)** eat secondary consumers. Examples include snakes and large fish.
+
+36. **T5 (Quaternary consumers)** are top predators with few or no natural enemies. Tigers and eagles appear here when the chain is long enough.
+
+37. **Decomposers** break down dead matter from **all levels**. They recycle nutrients but are usually drawn **beside** the main chain, not as the top of an energy pyramid.
+
+38. **Detritivores** such as earthworms fragment dead material and bridge the detritus chain toward decomposers.
+
+39. **Energy flow** is the movement of solar energy through living systems via food chains and food webs.
+
+40. **Nutrients** such as carbon and nitrogen **cycle** through decomposers and return to producers. **Energy does not cycle.**
+
+41. **Raymond Lindeman (1942)** showed that roughly **10%** of energy or organic matter passes to the next higher trophic level.
+
+42. **Ecological efficiency** equals energy at the higher level divided by energy at the lower level, multiplied by 100. The NCERT standard is about **10%**.
+
+43. **Charles Elton (1927)** developed the early pyramid concept in trophic studies.
 
 ## 📊 Quick Reference Grid
 
@@ -94,9 +131,13 @@ hide:
     <span class="pyq-num">Q1</span>
     <span class="pyq-badge">UPPCS Prelims 2025</span>
   </div>
-  <div class="pyq-stem">With reference to 'Ecosystem', which of the following statements is/are correct?<br><br>1. Green plants in terrestrial ecosystem capture about 1% of energy of the sunlight that falls on their leaves.<br>2. Around 10% of organic matter reaches to the next higher level of consumers.</div>
+  <div class="pyq-stem">The 'Ten Percent Law' of energy transfer, stating that only approximately 10% of the chemical energy available at one trophic level is transferred to the next higher level, was formulated in 1942 by:</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Only 2</div><div class="pyq-opt"><span class="opt-letter">B</span> Neither 1 nor 2</div><div class="pyq-opt"><span class="opt-letter">C</span> Both 1 and 2</div><div class="pyq-opt"><span class="opt-letter">D</span> Only 1</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Arthur Tansley</div><div class="pyq-opt"><span class="opt-letter">B</span> Raymond Lindeman</div><div class="pyq-opt"><span class="opt-letter">C</span> Eugene Odum</div><div class="pyq-opt"><span class="opt-letter">D</span> Charles Elton</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (B)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Raymond Lindeman (1942) formulated the 10% Rule of trophic efficiency. The remaining 90% of energy is lost as metabolic heat, respiration, and excretion during energy transfer through food chains.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
@@ -109,9 +150,13 @@ hide:
     <span class="pyq-num">Q2</span>
     <span class="pyq-badge">UPPCS Prelims 2024</span>
   </div>
-  <div class="pyq-stem">Trophic levels are formed by—</div>
+  <div class="pyq-stem">In a terrestrial grassland ecosystem, what is the shape of the ecological Pyramid of Biomass and the Pyramid of Energy respectively?</div>
   <div class="pyq-options">
-    <div class="pyq-opt"><span class="opt-letter">A</span> Organisms linked in a food chain</div><div class="pyq-opt"><span class="opt-letter">B</span> Plants only</div><div class="pyq-opt"><span class="opt-letter">C</span> Animals only</div><div class="pyq-opt"><span class="opt-letter">D</span> Carnivorous animals only</div>
+    <div class="pyq-opt"><span class="opt-letter">A</span> Both are always Upright</div><div class="pyq-opt"><span class="opt-letter">B</span> Inverted and Upright</div><div class="pyq-opt"><span class="opt-letter">C</span> Upright and Inverted</div><div class="pyq-opt"><span class="opt-letter">D</span> Both are Inverted</div>
+  </div>
+  <div class="pyq-ans-box">
+    <span class="ans-tag">Correct Answer: (A)</span>
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> In terrestrial ecosystems (grassland, forest), the Pyramid of Biomass is upright (producers have the highest biomass). The Pyramid of Energy is *always* upright in all ecosystems due to the second law of thermodynamics. In deep aquatic ecosystems (ponds/oceans), the Pyramid of Biomass is inverted.</div>
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (A)</span>
