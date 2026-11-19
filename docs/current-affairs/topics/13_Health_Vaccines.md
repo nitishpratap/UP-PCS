@@ -112,7 +112,7 @@ Union Home Minister **Amit Shah** laid the foundation stone for India's first st
 
 - **3 new All India Institutes of Ayurveda**.
 - Upgrade of AYUSH pharmacies and drug testing labs.
-- Upgrade of the **WHO Global Traditional Medicine Centre** at **Jamnagar**.
+- Infrastructure modernization of the WHO Global Traditional Medicine Centre (GTMC) at **Jamnagar**.
 
 **Hospital capacity**
 
@@ -319,7 +319,7 @@ The Ministry of Health and Family Welfare (**MoHFW**) released the national fact
 - **Demographics & Coverage**:
   - **Health Insurance**: **60.2%** of households covered by health insurance/financing scheme (up from 41.4%).
   - **Elderly Population ($\ge$60 years)**: **12.9%**.
-  - **Overweight or Obese Adults (BMI $\ge$ 25)**: Women **30.7%**, Men **26.8%**.
+  - **Adult Obesity (BMI $\ge$ 25)**: Women **30.7%**, Men **26.8%**; **Health Insurance Coverage**: **60.2%** of households.
 
 ### Sample Registration System (SRS) Bulletin 2024 | Released 20 May 2026
 
@@ -598,7 +598,7 @@ D. 1, 2 and 3
 **Q6.** With reference to Biopharma SHAKTI, which of the following statements is/are correct?
 
 1. Outlay locked at ₹10,000 crore over five years.
-2. Coverage spoke of three new NIPER institutes and upgrading seven older ones.
+2. Coverage emphasized strengthening national biopharma clusters and upgrading existing NIPER institutes.
 3. Coverage spoke of 1,000+ clinical trial sites.
 
 Select the correct answer from the code given below:

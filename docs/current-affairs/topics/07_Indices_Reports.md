@@ -915,6 +915,29 @@ A Candere Hurun India Women Leaders list put **Meena Bindra** (BIBA) at the top.
 
 ---
 
+## 45. NITI Aayog SDG India Index 2023–24 (4th Edition | Released July 2024)
+- **Publisher**: **NITI Aayog** (computes baseline progress towards 2030 Agenda across 16 SDGs using 113 national indicators).
+- **Composite National Score**: India’s overall composite score improved to **71** (up from 66 in 2020–21 and 57 in the 2018 baseline).
+- **Four Categorisation Tiers**:
+  - *Aspirant*: 0–49
+  - *Performer*: 50–64
+  - *Front-Runner*: 65–99
+  - *Achiever*: 100
+- **State Rankings (Overall Composite Score)**:
+  - **Top Performing States (Joint #1)**: **Uttarakhand** & **Kerala** (Score: **79** each).
+  - **Runner-up States**: **Tamil Nadu** (Score: 78, Rank 3), **Goa** (Score: 77, Rank 4), **Himachal Pradesh** (Score: 75, Rank 5).
+  - **Lowest Performing States**: **Bihar** (Score: **57** — lowest in India), **Jharkhand** (Score: 62), **Nagaland** (Score: 63), **Meghalaya** (Score: 63).
+- **Union Territory Rankings**:
+  - **Top UT**: **Chandigarh** (Score: **77**), followed by Jammu & Kashmir (74), Puducherry (74), Andaman & Nicobar (73), Delhi (72).
+- **Uttar Pradesh Performance Highlights**:
+  - **Score**: **67** (up from 60 in 2020–21; an improvement of **+7 points**).
+  - **National Rank**: **11th** overall among Indian States/UTs.
+  - **Category**: Upgraded to **'Front-Runner'** (65–99 score bracket).
+  - **Biggest National Leap**: Uttar Pradesh recorded the **highest absolute score increase (+25 points)** across the entire country compared to the 2018 baseline.
+  - **Perfect 100 Score**: UP achieved **100/100 (Achiever status) in SDG 7 (Affordable and Clean Energy)**, driven by rural electrification and PM Ujjwala / solar initiatives.
+
+---
+
 ## October 2026
 
 ### Global Hunger Index (GHI) 2024/2026 | October Release

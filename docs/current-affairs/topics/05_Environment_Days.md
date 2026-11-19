@@ -461,6 +461,10 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
   - **Bihar**: **Gokul Reservoir**, **Udipur Lake**, and **Gogabil Lake** (all notified 13 May 2025; joining Kabartal, Nagi, and Nakati).
   - **Rajasthan**: **Khichan Wetland** (19 Feb 2025), **Menar Wetland Complex** (19 Feb 2025), **Siliserh Lake** (7 July 2025).
   - **Sikkim**: **Khachoedpalri Wetland** (15 July 2024).
+  - **August 2024 Additions (Sites 83, 84, 85)**:
+    - **83. Tawa Reservoir**: Narmadapuram, Madhya Pradesh (borders Satpura Tiger Reserve).
+    - **84. Nanjarayan Bird Sanctuary**: Tiruppur district, Tamil Nadu (shallow rain-fed lake, Bar-headed goose sanctuary).
+    - **85. Kazhuveli Bird Sanctuary**: Villupuram district, Tamil Nadu (brackish water coastal wetland along Coromandel coast).
 
 ### Maitri II Research Station in Antarctica (East Antarctica)
 - **Cabinet Approval**: Ministry of Finance approved the construction of **'Maitri II'** on **4 October 2025**.
@@ -592,8 +596,14 @@ Do not swap Ozone Day with Earth Day (22 Apr) or Biodiversity Day (22 May).
 - **Ek Ped Maa Ke Naam**: **262.4 crore saplings planted** as of 24 December 2025; digitally monitored on the **Meri LiFE portal**.
 - **Project Tiger Milestone**:
   - India expanded its network to **58 Tiger Reserves** covering ~85,000 sq km (up from 46 reserves in 2014).
-  - New Tiger Reserve Added: **Madhav Tiger Reserve (Shivpuri district, Madhya Pradesh)**.
   - 6th cycle of All India Tiger Estimation initiated.
+  - **Chronological Master Board of India's Recent Tiger Reserves (53rd to 58th)**:
+    1. **53rd**: **Ranipur Tiger Reserve** (Chitrakoot, Uttar Pradesh — notified Oct 2022; 4th in UP; crucial dispersal corridor for Panna TR).
+    2. **54th**: **Veerangana Durgavati Tiger Reserve** (Sagar, Damoh & Narsinghpur, Madhya Pradesh).
+    3. **55th**: **Dholpur-Karauli Tiger Reserve** (Rajasthan).
+    4. **56th**: **Guru Ghasidas-Tamor Pingla Tiger Reserve** (Chhattisgarh — notified 18 Nov 2024; area 2,829 sq km; **3rd largest tiger reserve in India** after Nagarjunasagar-Srisailam and Manas).
+    5. **57th**: **Ratapani Tiger Reserve** (Raisen & Sehore, Madhya Pradesh — notified 2 Dec 2024; encloses the **UNESCO World Heritage Bhimbetka Rock Shelters**).
+    6. **58th**: **Madhav National Park Tiger Reserve** (Shivpuri, Madhya Pradesh — notified March 2025; 9th in MP; encloses **Sakhya Sagar Ramsar site**).
 - **Project Elephant**:
   - Elephant Reserves expanded to **33** (covering ~8,610 sq km additional protected habitat).
   - **150 elephant corridors** formally ground-truthed across 15 states.

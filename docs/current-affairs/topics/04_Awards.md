@@ -128,7 +128,12 @@
 - **Vigyan Team Award:** Conferred on **The Aroma Mission Team** of the Council of Scientific and Industrial Research (**CSIR**) for the transformative Purple Revolution and lavender cultivation in J&K.
 - **Structure (4 Tiers):** Vigyan Ratna (lifetime achievement), Vigyan Shri (distinguished contribution), Vigyan Yuva-Shanti Swarup Bhatnagar (exceptional young scientists $\le 45$ years), and Vigyan Team.
 
-#### Other Landmark Global & National Honours (2025–2026)
+#### Other Landmark Global & National Honours (2024–2026)
+- **2024 Abel Prize (Mathematics):** Conferred on French mathematician **Michel Talagrand** (CNRS) by the Norwegian Academy of Science and Letters for groundbreaking work in probability theory, stochastic processes, and concentration of measure.
+- **2024 Pritzker Architecture Prize:** Conferred on Japanese architect **Riken Yamamoto** ("Nobel of Architecture") for community-centric architecture that bridges public and private space.
+- **34th Saraswati Samman (2024/25):** Conferred by the K.K. Birla Foundation on Sanskrit scholar **Sadhu Bhadreshdas** (Bhadreshdas Swami) for his 5-volume Sanskrit philosophical work ***Swaminarayana Siddhanta Sudha*** (first Sanskrit scholar in 34 years to win).
+- **34th Vyas Samman (2024/25):** Conferred by the K.K. Birla Foundation on acclaimed Hindi author **Suryabala** for her novel ***Kaun Des Ko Vasi: Venu Ki Diary***.
+- **46th UNESCO World Heritage Committee Session (July 2024 | Bharat Mandapam, New Delhi):** Hosted by India for the first time in history; inscribed **Moidams – the Mound-Burial System of the Ahom Dynasty** in **Charaideo, Assam** as India's **43rd World Heritage Site** (the first cultural World Heritage Site from Northeast India).
 - **2026 Abel Prize (Mathematics):** Conferred on German mathematician **Gerd Faltings** for foundational work in arithmetic geometry and Diophantine equations.
 - **2026 Goldman Environmental Prize (April 2026):** Six women grassroots leaders honoured: Iroro Tanshi (Nigeria), Borim Kim (South Korea), Sarah Finch (UK), Theonila Roka Matbob (Papua New Guinea), Alannah Acaq Hurley (USA), and Yuvelis Morales Blanco (Colombia).
 - **2025 SASTRA Ramanujan Prize:** Conferred on mathematician **Alexander Smith** (Northwestern University).
@@ -433,21 +438,7 @@ Professor **Deepak Dhar** shared the **Dirac Medal 2026** of the Abdus Salam Int
 ---
 
 ### 54th Dadasaheb Phalke Award & 70th National Film Awards | October 2026
-
-**What happened**
-President **Droupadi Murmu** conferred the **54th Dadasaheb Phalke Award** and presented honours at the **70th National Film Awards** ceremony at Vigyan Bhawan, New Delhi.
-
-**Core awards & winners**
-- **54th Dadasaheb Phalke Award:** Veteran superstar and actor **Mithun Chakraborty** was conferred India's highest accolade in cinema for his iconic contribution to Indian cinema.
-- **Best Feature Film:** ***Aattam*** (The Play) — Malayalam psychological thriller directed by **Anand Ekarshi**.
-- **Best Actor in a Leading Role:** **Rishab Shetty** for his performance in the Kannada mythological hit ***Kantara***.
-- **Best Actress in a Leading Role (Jointly awarded):**
-  1. **Nithya Menen** for the Tamil film ***Thiruchitrambalam***.
-  2. **Manasi Parekh** for the Gujarati film ***Kutch Express***.
-- **Best Director:** **Sooraj R. Barjatya** for the Hindi film ***Uunchai***.
-- **Best Feature Film in Hindi:** ***Gulmohar*** (directed by Rahul V. Chittella, starring Manoj Bajpayee & Sharmila Tagore).
-- **Best Popular Film Providing Wholesome Entertainment:** ***Kantara*** (directed by Rishab Shetty).
-- **Best Film on Social Issues / National Integration:** ***Samman / Aygiri***.
+*(Note: Complete winners board for the 54th Dadasaheb Phalke Award (Mithun Chakraborty) and 70th National Film Awards is detailed in the foundational [Cinema & Film Honours](#54th--55th-dadasaheb-phalke-awards) section above).*
 
 ---
 

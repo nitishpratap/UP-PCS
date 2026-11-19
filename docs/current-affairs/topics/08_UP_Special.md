@@ -849,6 +849,23 @@ The UP Cabinet cleared two big road projects to grow the state’s expressway ne
 #### Uttar Pradesh's First Municipal Space Lab (Padrauna)
 - **Location**: Established at **Padrauna in Kushinagar district** by the Padrauna Municipal Council in partnership with Vyomika Space, offering hands-on astronomical instrumentation for rural schoolchildren.
 
+#### Ranipur Tiger Reserve (Chitrakoot)
+- **Notification**: Notified under Section 38V of the Wildlife (Protection) Act, 1972 as Uttar Pradesh's **4th Tiger Reserve** (joining Dudhwa, Pilibhit, and Amangarh) and India's **53rd Tiger Reserve**.
+- **Location**: Located in the **Bundelkhand region** in **Chitrakoot district**; encompasses 529.36 sq km (core area: 230.31 sq km, buffer: 299.05 sq km).
+- **Ecological Role**: Serves as a vital tiger dispersal corridor for tigers migrating from **Panna Tiger Reserve in Madhya Pradesh**.
+
+#### Uttar Pradesh GI Tags Leadership (75+ GI Tags)
+- **National Benchmark**: Uttar Pradesh achieved a landmark tally of **75+ registered Geographical Indications (GI)**, ranking at the pinnacle of Indian states alongside Tamil Nadu.
+- **Key GI Crafts & Products**:
+  - **Sambhal**: Horn and Bone Handicraft
+  - **Mainpuri**: Tarkashi (fine brass wire inlay on seasoned shisham wood)
+  - **Mahoba**: Gaura Patthar Hastashilp (radiant pyrophyllite soft stone carvings)
+  - **Amroha**: Dholak (indigenous percussion instrument)
+  - **Baghpat**: Home Furnishings
+  - **Kalpi (Jalaun)**: Handmade Paper Industry
+  - **Barabanki**: Handloom Textile Weaving
+  - **Varanasi**: Tabla, Lal Peda, Tirangi Barfi, and Banaras Metal Repousse Craft.
+
 #### Parvati Arga Bird Sanctuary Declared Eco-Sensitive Zone (ESZ)
 - **Notification**: Declared an **Eco-Sensitive Zone (ESZ)** by the Ministry of Environment, Forest and Climate Change; situated in **Gonda district, Uttar Pradesh** (also an accredited Ramsar site).
 

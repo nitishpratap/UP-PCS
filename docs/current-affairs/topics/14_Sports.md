@@ -600,6 +600,16 @@ The Indian shooting contingent dominated the **ISSF Junior World Championship** 
 ### Chess, Multi-Sport Games & National Landmarks
 
 #### Chess Landmarks
+- **45th FIDE Chess Olympiad (Budapest, Hungary | September 2024) — Historic Double Gold**:
+  - **Historic Feat**: India clinched **Gold medals in BOTH Open and Women's divisions** for the first time in history, becoming only the **3rd country in world history** (after USSR and China) to achieve this double gold sweep.
+  - **Open Team (Gold)**: **D. Gukesh, Arjun Erigaisi, R. Praggnanandhaa, Vidit Gujrathi, and Pentala Harikrishna** (Captain: GM Srinath Narayanan); scored 21 out of 22 match points (10 wins, 1 draw vs Uzbekistan).
+  - **Women's Team (Gold)**: **Harika Dronavalli, R. Vaishali, Divya Deshmukh, Vantika Agrawal, and Tania Sachdev** (Captain: GM Abhijit Kunte); secured 19 match points.
+  - **Gaprindashvili Cup**: Awarded to **India** for best combined performance across Open and Women's divisions.
+  - **Individual Board Gold Medals**:
+    1. **D. Gukesh**: **Gold on Board 1** (Open) (scored 9/10, performance rating 3056).
+    2. **Arjun Erigaisi**: **Gold on Board 3** (Open) (scored 10/11, live rating crossed 2800).
+    3. **Divya Deshmukh**: **Gold on Board 3** (Women) (scored 9.5/11).
+    4. **Vantika Agrawal**: **Gold on Board 4** (Women) (scored 7.5/9).
 - **FIDE Candidates Tournament 2026 (Pegeia, Cyprus)**:
   - Open Winner: **Javokhir Sindarov** (Uzbekistan) — earned the right to challenge World Champion D. Gukesh.
   - Women's Candidates Winner: **Vaishali Rameshbabu** (India) — earned the right to challenge Women's World Champion Ju Wenjun.

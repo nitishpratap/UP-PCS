@@ -54,6 +54,7 @@ On **27 January 2026**, India and the EU announced that FTA negotiations were co
 ### Firsts from sports and policy
 
 - **Men's T20 World Cup Records**: India created three unprecedented tournament records by becoming the **first team to defend the title**, the **first host nation to win**, and the **first 3-time champion**.
+- **Chess Olympiad Double Gold**: India became only the **3rd nation in world history** (after the Soviet Union and China) to win Gold medals in BOTH Open and Women's divisions at the 45th FIDE Chess Olympiad in Budapest.
 - Gujarat became the **second** Indian state to pass a full UCC law after Uttarakhand.
 - NavIC fell below the minimum **four** positioning satellites after the IRNSS-1F clock failure.
 
