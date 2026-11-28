@@ -20,7 +20,7 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. **Metals** are electropositive elements that readily donate valence electrons to form positive cations ($M \to M^{n+} + n e^-$).
+1. **Metals** are electropositive elements that readily donate valence electrons to form positive cations ($M → M^{n+} + n e^-$).
 2. **Gold ($Au$)** is the most **malleable** and most **ductile** metal known: a single gram of gold can be drawn into a microscopic wire over $2\text{ kilometers}$ long or beaten into gold leaf only $0.00001\text{ mm}$ thick.
 3. **Silver ($Ag$)** has the **highest electrical and thermal conductivity** of all metals, followed in sequence by Copper ($Cu$), Gold ($Au$), and Aluminium ($Al$).
 4. **Lead ($Pb$)** and **Mercury ($Hg$)** are the **poorest conductors of heat** among common commercial metals.
@@ -40,7 +40,7 @@ hide:
 18. **Graphene** is a single two-dimensional planar sheet of carbon atoms packed in a honeycomb crystal lattice; it is nearly transparent, conducts electricity with zero effective mass electrons, and is $>100$ times stronger than structural steel.
 19. Most metal oxides are **basic** (e.g., $Na_2O, CaO, MgO$), forming hydroxides with water. Most non-metal oxides are **acidic** (e.g., $SO_2, SO_3, CO_2, P_4O_{10}$), forming oxyacids with water.
 20. **Amphoteric Oxides** react with both acids and strong bases to yield salt and water. The two classic examples are **Aluminium oxide ($Al_2O_3$)** and **Zinc oxide ($ZnO$)**:
-    $$ZnO + 2HCl \to ZnCl_2 + H_2O, \quad ZnO + 2NaOH \to Na_2ZnO_2\text{ (Sodium zincate)} + H_2O$$
+    $$ZnO + 2HCl → ZnCl_2 + H_2O, \quad ZnO + 2NaOH → Na_2ZnO_2\text{ (Sodium zincate)} + H_2O$$
 21. **Neutral Oxides** exhibit neither acidic nor basic properties: Nitrous oxide ($N_2O$, laughing gas), Nitric oxide ($NO$), Carbon monoxide ($CO$), and Water ($H_2O$).
 22. **The Reactivity Series of Metals** in descending order:
     $$K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Pt > Au$$
@@ -48,7 +48,7 @@ hide:
 24. **Calcium ($Ca$)** reacts moderately with cold water; the bubbles of liberated $H_2$ gas stick to the metal surface, causing the calcium lumps to **float to the top of the water**.
 25. **Magnesium ($Mg$)** does not react with cold water; it reacts slowly with hot water and vigorously with steam to form magnesium oxide ($MgO$) and $H_2$.
 26. **Aluminium ($Al$), Zinc ($Zn$), and Iron ($Fe$)** react neither with cold nor hot water, but react exclusively with **superheated steam**:
-    $$3Fe + 4H_2O\text{ (steam)} \to Fe_3O_4\text{ (Magnetic iron oxide)} + 4H_2 \uparrow$$
+    $$3Fe + 4H_2O\text{ (steam)} → Fe_3O_4\text{ (Magnetic iron oxide)} + 4H_2 \uparrow$$
 27. **Lead, Copper, Silver, Platinum, and Gold** do not react with water, hot water, or steam at any temperature.
 28. Metals situated **above hydrogen** in the reactivity series displace hydrogen gas ($H_2 \uparrow$) from dilute mineral acids ($HCl, H_2SO_4$). Metals situated **below hydrogen** ($Cu, Ag, Au, Pt$) cannot displace $H_2$ from dilute acids.
 29. **Nitric Acid ($HNO_3$)** is a powerful oxidizing agent. When metals react with $HNO_3$, hydrogen gas is generally NOT evolved; instead, $HNO_3$ oxidizes $H_2$ to $H_2O$ and gets reduced to nitrogen oxides ($NO_2, NO, N_2O$).
@@ -58,12 +58,12 @@ hide:
 33. **Iron Ores**: Haematite ($Fe_2O_3$, red ore, $>65\% Fe$), Magnetite ($Fe_3O_4$, black ore, magnetic, up to $72\% Fe$), Limonite ($2Fe_2O_3 \cdot 3H_2O$), Siderite ($FeCO_3$).
 34. **Iron Pyrites ($FeS_2$)** displays a brassy golden metallic luster and is popularly termed **"Fool's Gold"**; it is an ore of sulphur, not iron extraction.
 35. In the metallurgical blast furnace, iron extraction yields **Pig Iron** ($\sim 4\% C$, highly brittle), which is remelted into **Cast Iron** ($\sim 3\% C$). **Wrought Iron** ($0.1–0.25\% C$) is the **purest commercial form of iron**, possessing high malleability and fibrous toughness.
-36. **Cinnabar ($HgS$)** is the primary ore of Mercury; heating cinnabar in air roasts it directly into volatile mercury vapor, which condenses into liquid mercury ($HgS + O_2 \to Hg + SO_2$).
+36. **Cinnabar ($HgS$)** is the primary ore of Mercury; heating cinnabar in air roasts it directly into volatile mercury vapor, which condenses into liquid mercury ($HgS + O_2 → Hg + SO_2$).
 37. **Galena ($PbS$)** is the primary ore of Lead; **Pitchblende ($U_3O_8$)** is the primary ore of Uranium (from which Marie Curie discovered Radium and Polonium).
 38. **Monazite sand**, abundant in the placer beach sands of Kerala, is the primary global resource for **Thorium ($Th$)** and rare earth elements (cerium, lanthanum).
 39. **Froth Flotation Process** (invented by Mrs. Carrie Everson) is used selectively to concentrate **sulphide ores** (e.g., $ZnS, PbS, CuFeS_2$) using pine oil as a frothing collector and xanthates to make ore particles hydrophobic.
-40. **Calcination vs. Roasting**: Calcination heats carbonate/hydrated ores in the **absence or limited supply of air** below melting point ($CaCO_3 \xrightarrow{\Delta} CaO + CO_2$). Roasting heats sulphide ores in a **regular, excess supply of air** ($2ZnS + 3O_2 \to 2ZnO + 2SO_2$).
-41. **Thermite Process (Goldschmidt Reaction)**: Highly exothermic reduction of metal oxides using aluminium powder ($Fe_2O_3 + 2Al \to Al_2O_3 + 2Fe\text{ (molten)} + \text{immense heat}$). The generated molten iron reaches $>2500^\circ\text{C}$ and is used on-site for welding broken railway tracks and heavy machinery cracks.
+40. **Calcination vs. Roasting**: Calcination heats carbonate/hydrated ores in the **absence or limited supply of air** below melting point ($CaCO_3 \xrightarrow{\Delta} CaO + CO_2$). Roasting heats sulphide ores in a **regular, excess supply of air** ($2ZnS + 3O_2 → 2ZnO + 2SO_2$).
+41. **Thermite Process (Goldschmidt Reaction)**: Highly exothermic reduction of metal oxides using aluminium powder ($Fe_2O_3 + 2Al → Al_2O_3 + 2Fe\text{ (molten)} + \text{immense heat}$). The generated molten iron reaches $>2500^\circ\text{C}$ and is used on-site for welding broken railway tracks and heavy machinery cracks.
 42. **Brass** is an alloy of **Copper ($60–70\%$) and Zinc ($30–40\%$)**; it is corrosion-resistant, acoustic, and used for musical instruments, cartridge casings, and decorative hardware.
 43. **Bronze** is an alloy of **Copper ($88–90\%$) and Tin ($10–12\%$)**; it is harder than brass and used for statues, medals, ship propellers, and coins.
 44. **German Silver** consists of **Copper ($50–60\%$), Zinc ($20–30\%$), and Nickel ($10–20\%$)**; it contains **ZERO percent silver** and is named solely for its silvery appearance.
@@ -264,7 +264,7 @@ hide:
   
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** The reaction is: $Fe2O3 + 2Al \to Al2O3 + 2Fe\text{ (molten)} + \text{heat}$.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** The reaction is: $Fe2O3 + 2Al → Al2O3 + 2Fe\text{ (molten)} + \text{heat}$.
 
 **Ans: B.** Aluminium powder</div>
   </div>

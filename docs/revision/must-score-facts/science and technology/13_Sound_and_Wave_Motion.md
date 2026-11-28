@@ -89,8 +89,7 @@ hide:
 
 | Landmark Year | Physicist / Engineer | Acoustic Discovery & Breakthrough |
 |---|---|---|
-| **1687 / 1816**| Newton & Laplace | Newton derived isothermal velocity; Laplace corrected for **adiabatic compression** ($v = \sqrt{\gamma P/
-ho}$). |
+| **1687 / 1816**| Newton & Laplace | Newton derived isothermal velocity; Laplace corrected for **adiabatic compression** ($v = \sqrt{\gamma P/ ho}$). |
 | **1842** | Christian Doppler | Discovered apparent frequency shift when source and observer are in relative motion. |
 | **1887** | Ernst Mach | Defined the **Mach Number** ($v_{	ext{object}} / v_{	ext{sound}}$); photographed sonic shock waves. |
 | **1917** | Paul Langevin | Developed piezoelectric quartz transducers to create the first submarine **active SONAR**. |
@@ -157,7 +156,9 @@ ho}$). |
 - **Vacuum**: **ZERO (Does not travel)**.
 
 ### 2. Echo Distance Formula:
-$$d = rac{v 	imes t}{2} = rac{344	ext{ m/s} 	imes 0.1	ext{ s}}{2} = \mathbf{17.2	ext{ meters}}$$
+$$d = 
+rac{v 	imes t}{2} = 
+rac{344	ext{ m/s} 	imes 0.1	ext{ s}}{2} = \mathbf{17.2	ext{ meters}}$$
 
 ### 3. Mach Number Flight Regimes:
 - **Subsonic**: $	ext{Mach} < 1$

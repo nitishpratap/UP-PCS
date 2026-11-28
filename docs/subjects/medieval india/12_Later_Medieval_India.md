@@ -571,7 +571,7 @@ D. 2, 1, 3, 4
 - **3. First Anglo-Sikh War (1845–1846):** Fought following the death of Maharaja Ranjit Singh; concluded with British victory at Sobraon and the Treaty of Lahore (1846) under Lord Hardinge.
 
 **Key Exam Takeaway / Trap:**
-- Chronology anchor: **Second Carnatic (1749–54) $\rightarrow$ First Anglo-Mysore (1767–69) $\rightarrow$ First Anglo-Afghan (1839–42) $\rightarrow$ First Anglo-Sikh (1845–46)**.
+- Chronology anchor: **Second Carnatic (1749–54) $→$ First Anglo-Mysore (1767–69) $→$ First Anglo-Afghan (1839–42) $→$ First Anglo-Sikh (1845–46)**.
 
 </details>
 
@@ -602,7 +602,7 @@ D. 1, 3, 2, 4
 - **2. Ilbert Bill Controversy (1883–1884):** Legislative storm during Lord Ripon's viceroyalty over Sir Courtenay Ilbert's bill seeking to empower Indian district magistrates and sessions judges to try European British subjects in criminal cases.
 
 **Key Exam Takeaway / Trap:**
-- Chronology anchor: **Awadh Annexation (1856) $\rightarrow$ Indigo Revolt (1859) $\rightarrow$ Second Afghan War (1878) $\rightarrow$ Ilbert Bill (1883)**.
+- Chronology anchor: **Awadh Annexation (1856) $→$ Indigo Revolt (1859) $→$ Second Afghan War (1878) $→$ Ilbert Bill (1883)**.
 
 </details>
 
@@ -769,16 +769,11 @@ D. None of the above
 
 **Key Exam Takeaway / Trap:**
 - Bengal European settlements cheat-sheet:
-  - Portuguese $
-ightarrow$ **Hooghly & Bandel**
-  - Dutch $
-ightarrow$ **Chinsurah**
-  - Danes $
-ightarrow$ **Serampore (Sriramapur)**
-  - French $
-ightarrow$ **Chandernagore**
-  - English $
-ightarrow$ **Calcutta (Sutanuti)**
+  - Portuguese  →  **Hooghly & Bandel**
+  - Dutch  →  **Chinsurah**
+  - Danes  →  **Serampore (Sriramapur)**
+  - French  →  **Chandernagore**
+  - English  →  **Calcutta (Sutanuti)**
 
 </details>
 
@@ -899,10 +894,8 @@ D. Babur
 
 **Key Exam Takeaway / Trap:**
 - Classic dual-fact trap:
-  - When the English EIC was **founded (1600)** $
-ightarrow$ Mughal Emperor was **Akbar**.
-  - When the first English envoy **arrived in India (1608)** $
-ightarrow$ Mughal Emperor was **Jahangir**.
+  - When the English EIC was **founded (1600)**  →  Mughal Emperor was **Akbar**.
+  - When the first English envoy **arrived in India (1608)**  →  Mughal Emperor was **Jahangir**.
 
 </details>
 
@@ -973,9 +966,7 @@ D. Spanish
 - In **1668**, King Charles II leased Bombay to the English East India Company for an annual nominal rent of just **£10 in gold**. Bombay was heavily fortified under Governor Gerald Aungier and became the headquarters of the Company's Western Presidency in 1687 (replacing Surat).
 
 **Key Exam Takeaway / Trap:**
-- Bombay dowry sequence: **Portuguese $
-ightarrow$ King Charles II (1661) $
-ightarrow$ English East India Company (1668)** for £10/year.
+- Bombay dowry sequence: **Portuguese  →  King Charles II (1661)  →  English East India Company (1668)** for £10/year.
 
 </details>
 
@@ -1176,12 +1167,9 @@ D. Treaty of Salbai
 
 **Key Exam Takeaway / Trap:**
 - Concluding treaty cheat-sheet:
-  - 1st Carnatic (1746–48) $
-ightarrow$ **Aix-la-Chapelle (1748)**
-  - 2nd Carnatic (1749–54) $
-ightarrow$ **Pondicherry / Godeheu (1754)**
-  - 3rd Carnatic (1756–63) $
-ightarrow$ **Paris (1763)**
+  - 1st Carnatic (1746–48)  →  **Aix-la-Chapelle (1748)**
+  - 2nd Carnatic (1749–54)  →  **Pondicherry / Godeheu (1754)**
+  - 3rd Carnatic (1756–63)  →  **Paris (1763)**
 
 </details>
 
@@ -1309,12 +1297,7 @@ D. 1, 2, 3, 4
   - **4. French:** 1668 (First factory at Surat by François Caron).
 
 **Key Exam Takeaway / Trap:**
-- Golden chronological mnemonic: **P-D-E-D-F** $
-ightarrow$ **Portuguese (1498) $
-ightarrow$ Dutch (1605) $
-ightarrow$ English (1608/11) $
-ightarrow$ Danes (1620) $
-ightarrow$ French (1668)**.
+- Golden chronological mnemonic: **P-D-E-D-F**  →  **Portuguese (1498)  →  Dutch (1605)  →  English (1608/11)  →  Danes (1620)  →  French (1668)**.
 
 </details>
 
@@ -2216,7 +2199,7 @@ D. French
 - The Dutch (first factory Masulipatnam 1605), English (Masulipatnam 1611, Surat 1613), and French (Surat 1668) arrived more than a century later.
 
 **Key Exam Takeaway / Trap:**
-- Arrival sequence in India: **Portuguese (1498) $\rightarrow$ Dutch (1605) $\rightarrow$ English (1608/1611) $\rightarrow$ Danes (1620) $\rightarrow$ French (1668)**. The Portuguese were the first to arrive (1498) and the last to leave (Goa, 1961).
+- Arrival sequence in India: **Portuguese (1498) $→$ Dutch (1605) $→$ English (1608/1611) $→$ Danes (1620) $→$ French (1668)**. The Portuguese were the first to arrive (1498) and the last to leave (Goa, 1961).
 
 </details>
 
@@ -2301,11 +2284,7 @@ D. 1, 2 and 3
 - **Statement 3 is correct:** The Dutch United East India Company (**VOC**) was chartered in **1602** and established its first commercial factory in India at **Masulipatnam in 1605**.
 
 **Key Exam Takeaway / Trap:**
-- Mnemonic for arrival order: **P-D-E-D-F** (Portuguese 1498 $
-ightarrow$ Dutch 1605 $
-ightarrow$ English 1608/1611 $
-ightarrow$ Danes 1620 $
-ightarrow$ French 1668).
+- Mnemonic for arrival order: **P-D-E-D-F** (Portuguese 1498  →  Dutch 1605  →  English 1608/1611  →  Danes 1620  →  French 1668).
 
 </details>
 
@@ -2331,9 +2310,7 @@ D. 1, 2 and 3
 - **Statement 3 is correct (Result):** Throughout the 16th century, Portugal maintained a near-monopoly on Indian Ocean sea lanes via their armed naval escort and permit pass system (**Cartaz system**). Their power declined in the 17th century due to internal corruption, religious intolerance, and decisive naval defeats inflicted by the English (Swally 1612) and the Dutch (loss of Malacca 1641 and Ceylon 1658).
 
 **Key Exam Takeaway / Trap:**
-- All three stages (Geopolitical Cause $
-ightarrow$ Maritime Course $
-ightarrow$ Hegemony & Decline Result) are historically coherent and accurate.
+- All three stages (Geopolitical Cause  →  Maritime Course  →  Hegemony & Decline Result) are historically coherent and accurate.
 
 </details>
 
@@ -2390,12 +2367,9 @@ D. Both (A) and (R) are true and (R) is the correct explanation of (A)
 
 **Key Exam Takeaway / Trap:**
 - Do not confuse the early English visitors:
-  - 1585 (Akbar) $
-ightarrow$ **Ralph Fitch**
-  - 1608/09 (Jahangir) $
-ightarrow$ **William Hawkins**
-  - 1615 (Jahangir) $
-ightarrow$ **Sir Thomas Roe**
+  - 1585 (Akbar)  →  **Ralph Fitch**
+  - 1608/09 (Jahangir)  →  **William Hawkins**
+  - 1615 (Jahangir)  →  **Sir Thomas Roe**
 
 </details>
 
@@ -2425,10 +2399,7 @@ D. 3, 1, 2, 4
 - **4. Sir Thomas Roe (September 1615):** Arrived at Surat as King James I's royal ambassador and met Jahangir at Ajmer in January 1616.
 
 **Key Exam Takeaway / Trap:**
-- Exact chronological order: **Fitch (1585) $
-ightarrow$ Hawkins (1608) $
-ightarrow$ Downton (1614) $
-ightarrow$ Roe (1615)**.
+- Exact chronological order: **Fitch (1585)  →  Hawkins (1608)  →  Downton (1614)  →  Roe (1615)**.
 
 </details>
 
@@ -2545,13 +2516,8 @@ D. Both (A) and (R) are true and (R) is the correct explanation of (A)
 
 **Key Exam Takeaway / Trap:**
 - Do not conflate the two great 18th-century foreign invasions:
-  - **1739:** **Nadir Shah of Persia** $
-ightarrow$ Battle of Karnal $
-ightarrow$ Defeated Muhammad Shah $
-ightarrow$ Plundered Delhi and Peacock Throne.
-  - **1761:** **Ahmad Shah Abdali of Afghanistan** $
-ightarrow$ Third Battle of Panipat $
-ightarrow$ Defeated Marathas under Sadashivrao Bhau.
+  - **1739:** **Nadir Shah of Persia**  →  Battle of Karnal  →  Defeated Muhammad Shah  →  Plundered Delhi and Peacock Throne.
+  - **1761:** **Ahmad Shah Abdali of Afghanistan**  →  Third Battle of Panipat  →  Defeated Marathas under Sadashivrao Bhau.
 
 </details>
 
@@ -2607,10 +2573,7 @@ D. 3, 1, 4, 2
 - **4. Battle of Wandiwash:** **1760** (British defeated French in the Third Carnatic War).
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **1707 $
-ightarrow$ 1717 $
-ightarrow$ 1739 $
-ightarrow$ 1760**.
+- Chronological anchor: **1707  →  1717  →  1739  →  1760**.
 
 </details>
 
@@ -2784,10 +2747,7 @@ D. 3, 1, 2, 4
 - **4. French East India Company (*Compagnie des Indes Orientales*):** Founded in **1664** by Jean-Baptiste Colbert under King Louis XIV.
 
 **Key Exam Takeaway / Trap:**
-- Company charter sequence: **English (1600) $
-ightarrow$ Dutch (1602) $
-ightarrow$ Danish (1616) $
-ightarrow$ French (1664)**. *(Note: Portuguese Estado da Índia was established in 1505 as a crown monopoly, not a chartered joint-stock company).*
+- Company charter sequence: **English (1600)  →  Dutch (1602)  →  Danish (1616)  →  French (1664)**. *(Note: Portuguese Estado da Índia was established in 1505 as a crown monopoly, not a chartered joint-stock company).*
 
 </details>
 
@@ -2811,8 +2771,7 @@ D. Neither 1 nor 2
 - **Statement 2 is correct:** In **1632**, Emperor **Shah Jahan**, incensed by Portuguese piracy, unauthorized fortifications, and the abduction and forced baptism of Mughal subjects (including two slave-girls of Empress Mumtaz Mahal), ordered Subahdar **Qasim Khan** to besiege Hooghly. The town was stormed, hundreds of ships were burned, and over 4,000 Portuguese prisoners were marched to Agra.
 
 **Key Exam Takeaway / Trap:**
-- Hooghly milestones: Settled under **Akbar (1579)** $
-ightarrow$ Sacked and expelled under **Shah Jahan (1632, Qasim Khan)**. Both statements are correct.
+- Hooghly milestones: Settled under **Akbar (1579)**  →  Sacked and expelled under **Shah Jahan (1632, Qasim Khan)**. Both statements are correct.
 
 </details>
 
@@ -2974,10 +2933,7 @@ D. 3, 1, 4, 2
 - **4. Ilbert Bill Controversy:** **1883–1884** (under Viceroy Lord Ripon).
 
 **Key Exam Takeaway / Trap:**
-- Chronology anchor: **1856 $
-ightarrow$ 1859 $
-ightarrow$ 1878 $
-ightarrow$ 1883**.
+- Chronology anchor: **1856  →  1859  →  1878  →  1883**.
 
 </details>
 

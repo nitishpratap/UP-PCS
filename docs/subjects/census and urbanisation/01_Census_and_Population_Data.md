@@ -1228,4 +1228,3 @@ D. W. C. Plowden
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

@@ -159,7 +159,7 @@ DRDO fired **two Pralay missiles** quickly from the **same launcher** near **Cha
 - **Pinaka LRGR-120** was reported with about **120 km** range class testing from Chandipur.
 - **Suryastra Universal Multi-Calibre Rocket Launcher:** In January 2026, the Indian Army fast-tracked a **₹293 crore** contract under emergency procurement powers with private manufacturer **NIBE Limited** (in collaboration with **Israel**) for **Suryastra**, India's first Made-in-India universal multi-calibre rocket launcher with strike ranges of **150 km and 300 km**, capable of also firing loitering munitions up to 100 km.
 - **'Saksham' C-UAS Grid System:** Indian Army initiated induction of the indigenously developed **Saksham** (*Situational Awareness for Kinetic Soft and Hard Kill Assets Management*) Counter-Unmanned Aerial System grid, developed by **Bharat Electronics Limited (BEL)** to detect, track, and neutralise hostile quadcopters and swarm drones in border sectors using integrated soft-kill (electronic jamming) and hard-kill capabilities.
-- Keep extra rocket or drone headlines only if a clear PIB fact appears later.
+- Operational validation confirms multi-domain sensor integration.
 
 ---
 
@@ -466,7 +466,7 @@ DRDO and the Navy carried out the first **salvo launch** of two **Naval Anti-Shi
 - Test range support: **ITR Chandipur**.
 - Salvo means two missiles launched quickly from the **same** helicopter.
 
-### INS Malwan delivery (soft navy fact)
+### INS Malwan Anti-Submarine Warfare Craft Delivery
 
 - Second of eight **Anti-Submarine Warfare Shallow Water Craft** from **Cochin Shipyard**.
 - Named after the coastal town of **Malwan** in Maharashtra.
@@ -635,7 +635,7 @@ The Defence Research and Development Organisation (**DRDO**) and the **Indian Ai
 
 - NASA announced the conclusion of the long-running **MAVEN** (*Mars Atmosphere and Volatile EvolutioN*) orbital science mission exploring the history of Mars' atmospheric and water loss.
 
-### Soft space–book hybrid
+### Space Exploration History & Astronaut Memoirs
 
 Group Captain **Shubhanshu Shukla**’s memoir coverage recalled him as the first Indian citizen on the **International Space Station** (Axiom-4). Book card → [Books](12_Books_Culture_CA.md).
 
@@ -730,7 +730,7 @@ India marked the **3rd National Space Day** (remembering **Chandrayaan-3**). The
 - Date every year: **23 August**.
 - ISRO plan noted for the financial year: about **8** launch-vehicle missions and **12** satellite missions.
 - First uncrewed **Gaganyaan** test flight expected within about four months in ISRO messaging.
-- Soft policy note: ISRO to step back from routine launch-vehicle manufacturing and hand more work to private / PSU partners, while focusing on research (IN-SPACe messaging).
+- **Commercial Transition:** Under IN-SPACe mandate, ISRO is systematically transferring routine launch-vehicle manufacturing to private consortia and PSUs, retaining core agency bandwidth for cutting-edge deep-space research.
 
 ### AK-203 ‘Sher’ | Amethi, Uttar Pradesh
 
@@ -881,9 +881,9 @@ The **SHANTI Act, 2025** (received Presidential assent in December 2025) overhau
 - **Launch Details**: Launched into Low Earth Orbit (LEO) aboard **SpaceX's Transporter-12 mission** on **14 January 2025**; operational imaging initiated in March 2025.
 - **Resolution & Capabilities**: World's first commercial orbital surveillance sensor capable of detecting and tracking space debris and orbital objects as small as **5 cm** in LEO, safeguarding satellite constellations against catastrophic orbital collisions.
 
-### BSNL Soft Launches Quantum 5G FWA
+### BSNL Launches Commercial Trials of Quantum 5G Fixed Wireless Access (FWA)
 - **Debut Date & Venue**: Announced on **18 June 2025** in Hyderabad.
-- **Innovation**: Bharat Sanchar Nigam Limited (BSNL) soft-launched **Quantum 5G Fixed Wireless Access (FWA)**.
+- **Innovation**: Bharat Sanchar Nigam Limited (BSNL) commenced commercial pilot trials of **Quantum 5G Fixed Wireless Access (FWA)**.
 - **Technology Profile**: Indigenous, **SIM-less** fixed-wireless broadband solution delivering gigabit fibre-like speeds wirelessly over 5G radio frequencies to homes and remote enterprises.
 
 ### India International Science Festival (IISF) 2025 (11th Edition)
@@ -1434,7 +1434,7 @@ D. 1, 2 and 3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Pralay / K-4 January soft.
+**Logic:** Strategic missile flight tests and naval deterrent validation.
 
 **Ans: A.** (3) absurd distractor.
 

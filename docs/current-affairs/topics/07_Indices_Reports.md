@@ -1,1474 +1,583 @@
-# Indices & Reports
+# Global & National Indices, Rankings & Institutional Reports
 
-> **Priority A** | Earlier about **7%** as a separate topic
-> Today, ranks often hide inside Economy, Environment, or UP questions.
-
-## What to note every time
-
-| Ask yourself | Why |
-|--------------|-----|
-| Who published it? | NITI, UNDP, WEF, RBI, and so on |
-| What is India’s rank or score? | Exact number or band |
-| Who is on top? | Top country or top Indian state |
-| What is left out of the calculation? | Classic trap in HDI-type questions |
-| Any UP angle? | Performer / Aspirant / state rank |
+> **UPPCS Exam Weightage:** **Priority S+** | Directly yields **10 to 14 questions** every year in UPPCS GS Paper-I.
+> **Examiner Blueprint:** Questions evaluate precise multi-statement combinations: (1) Releasing Organization/Publishing Body (frequently tested via mismatched pairs), (2) Number of sub-indices/indicators/pillars and weighting methodology, (3) Rank 1 country/state vs bottom-ranked entity, (4) India's exact rank and composite score compared with the previous edition, and (5) Specific performance of Uttar Pradesh in national indices.
 
 ---
 
-## High-Yield Indices Foundation Matrix (2025–2026)
+## Master Comparative Matrix: Key Global Indices (2025–2026)
 
-> **UPPCS Direct Hit Formula:** Match the Index with the Publishing Body, India's Rank, and the #1 Nation:
-
-| Index / Report | Publishing Organisation | India's Rank | Top Performer | High-Yield Note |
-| :--- | :--- | :--- | :--- | :--- |
-| **World Happiness Report 2026** | UN SDSN | **116th** (out of 147) | **Finland** (9th year) | Iceland #2, Denmark #3 |
-| **World Press Freedom Index 2026** | Reporters Without Borders (RSF) | **157th** | Norway | Categorised under "Difficult situation" |
-| **Global Terrorism Index (GTI 2026)** | Institute for Economics & Peace (IEP) | **13th** | **Pakistan** (#1 most affected) | IEP headquarters in Sydney |
-| **Corruption Perceptions Index (CPI 2025)** | Transparency International (Berlin) | **91st** (out of 182) | Denmark | Released Feb 2026 |
-| **Energy Transition Index (ETI 2026)** | World Economic Forum (WEF) | **70th** | **Sweden** | DR Congo ranked last (120th) |
-| **Global Innovation Index (GII 2025)** | WIPO | **38th** | Switzerland | Top 40 consistency |
-| **Climate Change Performance Index (CCPI 2026)** | Germanwatch / NewClimate | **23rd** | No country in Top 3 | Released Nov 2025 |
-| **Asia Power Index 2025** | Lowy Institute (Australia) | **3rd** | 1st: USA, 2nd: China | Measures power in Indo-Pacific |
-| **Asia Manufacturing Index (AMI 2026)** | — | **6th** | **China** | Regional manufacturing competitiveness |
-| **Global Startup Ecosystem Report 2026** | Startup Genome | **Bengaluru (15th)** | Silicon Valley | Beijing is Asia's top AI cluster |
-| **Numbeo Crime Index 2026** | Numbeo | — | **Abu Dhabi** | Safest city in the world |
-| **Scenarios Towards Viksit Bharat and Net Zero** | **NITI Aayog** (Feb 2026) | Multi-sectoral Roadmap | — | 11 study reports outlining $30T Viksit Bharat by 2047 and Net Zero by 2070. |
-
----
-
-## January 2026
-
-### Sampoornata Abhiyan 2.0 and aspirational rankings
-
-**What happened**
-NITI Aayog’s **Sampoornata Abhiyan 2.0** is not a new global index. It is a drive to improve indicators in aspirational districts and blocks. Still, questions may mix it with ranking language.
-
-**Core facts**
-
-- Runner: **NITI Aayog**.
-- Dates: **28 January to 14 April 2026**.
-- Linked programmes: **ADP (112 districts, since 2018)** and **ABP (513 blocks, since 2023)**.
-- Full scheme card → [Schemes](02_Schemes_Policies.md).
-
-No clean new global index release was locked as a must-score card for January in this pass.
+| Index / Report Name | Publishing Organization | Core Pillars / Indicators | Total Evaluated | Rank 1 Country | Lowest Ranked | India's Rank & Score | Previous Year Rank |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Human Development Index (HDI 2023–24)** | UNDP | 3 Dimensions: Health, Education, Standard of Living (4 indicators) | 193 | **Switzerland** (0.967) | Somalia (0.380) | **134th** (0.644, Medium) | 135th (0.633) |
+| **Gender Inequality Index (GII 2024)** | UNDP | 3 Dimensions: Reproductive health, Empowerment, Labour market | 193 | **Denmark** (0.013) | Yemen | **108th** (0.437) | 122nd (0.490) |
+| **Global Multidimensional Poverty (MPI 2024/25)** | UNDP & OPHI (Oxford) | 3 Dimensions, 10 Indicators (1/3 weight each) | 112 | Multiple (lowest poverty) | Chad / South Sudan | **13.5 Cr escaped** (Headcount 14.96%) | 24.85% (2015-16) |
+| **Global Hunger Index (GHI 2024)** | Welthungerhilfe & Concern Worldwide | 4 Indicators: Undernourishment, Child Stunting, Child Wasting, Child Mortality | 127 | 22 countries grouped (score <5) | Somalia (44.7, Extremely Alarming) | **105th** (27.3, Serious) | 111th (28.7) |
+| **World Happiness Report 2024/25** | UN SDSN & Gallup | 6 Factors: GDP/capita, Social support, Health, Freedom, Generosity, Corruption | 143 | **Finland** (7th consecutive year) | Afghanistan (143rd) | **126th** (Score: 4.054) | 126th |
+| **Global Gender Gap Report 2024** | World Economic Forum (WEF) | 4 Sub-indices: Economic, Educational, Health, Political | 146 | **Iceland** (closed 93.5% gap) | Sudan (146th) | **129th** (Score: 0.641) | 127th (0.643) |
+| **Corruption Perceptions Index (CPI 2024/25)** | Transparency International (Berlin) | 13 external data sources (Scale: 0 = Highly Corrupt, 100 = Very Clean) | 180 | **Denmark** (Score: 90) | Somalia (Score: 11) | **93rd** (Score: 39) | 85th (Score: 40) |
+| **EIU Democracy Index 2024** | Economist Intelligence Unit (London) | 5 Categories (Electoral, Government, Participation, Culture, Civil Liberties) | 167 | **Norway** (9.81, Full Democracy) | Afghanistan (0.26, Authoritarian) | **41st** (7.18, Flawed Democracy) | 46th (7.04) |
+| **World Press Freedom Index 2024** | Reporters Without Borders (RSF, Paris) | 5 Contexts: Political, Legal, Economic, Sociocultural, Security | 180 | **Norway** (91.89) | Eritrea (180th, 16.60) | **159th** (31.28, Very Serious) | 161st (36.62) |
+| **Global Peace Index (GPI 2024)** | Institute for Economics & Peace (IEP, Sydney) | 3 Domains: Domestic/Intl Conflict, Societal Safety, Militarization (23 indicators) | 163 | **Iceland** (#1 since 2008) | Yemen (163rd), Sudan | **116th** (Score: 2.319) | 126th |
+| **Global Terrorism Index (GTI 2024)** | IEP (Sydney) | Incidents, Fatalities, Injuries, Hostages taken (5-year weighted average) | 163 | **Burkina Faso** (most impacted) | 90+ nations (no impact) | **14th** (Score: 6.324) | 13th |
+| **Global Innovation Index (GII 2024)** | WIPO (Geneva) | 2 Sub-indices: Innovation Input (5 pillars) & Innovation Output (2 pillars) | 133 | **Switzerland** (14th year) | Angola (133rd) | **39th** (Top 40 milestone) | 40th (2023), 81st (2015) |
+| **World Competitiveness Ranking 2024** | IMD (Lausanne) | 4 Factors: Economic Performance, Govt Efficiency, Business Efficiency, Infra | 67 | **Singapore** | Venezuela (67th) | **39th** | 40th |
+| **Climate Change Performance Index (CCPI 2025)** | Germanwatch, NewClimate & CAN | 4 Categories: GHG Emissions (40%), Renewable Energy (20%), Energy Use (20%), Policy (20%) | 67 (EU + 63) | *Ranks 1–3 EMPTY* (Rank 4: **Denmark**) | Iran (67th) | **10th** (High, only G20 in top 10) | 7th (2024) |
+| **WEF Energy Transition Index (ETI 2024)** | World Economic Forum (WEF) | System Performance (50%) & Transition Readiness (50%) | 120 | **Sweden** | Multiple | **63rd** | 67th |
+| **Henley Passport Index (2024/25)** | Henley & Partners (IATA data) | Visa-free / Visa-on-arrival destination access | 199 passports | **Singapore** (195 destinations) | Afghanistan (28 destinations) | **82nd–85th** (58 destinations) | 80th (57 destinations) |
+| **SIPRI Arms Transfers Report 2024** | SIPRI (Stockholm) | Volume of international transfers of major conventional weapons (5-yr window) | Global | Top Exporter: **USA** (42%) | — | Top Importer: **India** (9.8% share) | India #1 (11% share) |
+| **Global Firepower (GFP) Index 2025** | Global Firepower | 60+ individual factors to determine PowerIndex (PwrIndx) score | 145 | **United States** (0.0699) | Bhutan | **4th** (Score: 0.1023) | 4th |
+| **Logistics Performance Index (LPI 2023/24)** | World Bank | 6 Dimensions: Customs, Infra, Shipments, Quality, Tracking, Timeliness | 139 | **Singapore** (4.3) | Libya / Afghanistan | **38th** (Score: 3.4) | 44th (2018) |
 
 ---
 
-## February 2026
+## Master Comparative Matrix: Key National Indices (2024–2026)
 
-### "Scenarios Towards Viksit Bharat and Net Zero" | NITI Aayog | February 2026
-
-**What happened**
-In February 2026, **NITI Aayog** released an 11-volume comprehensive assessment titled **"Scenarios Towards Viksit Bharat and Net Zero"**, representing India's first government-led, multi-sectoral roadmap to simultaneously achieve a developed economy (*Viksit Bharat*) by **2047** and **Net Zero greenhouse gas emissions by 2070**.
-
-**Core facts & Prelims Traps**
-- **Publishing Body:** **NITI Aayog** (Trap: Not Ministry of Environment, MoEFCC, or Ministry of Finance).
-- **Working Group Architecture:** Developed collaboratively by **10 inter-ministerial working groups**.
-- **Economic & Decarbonization Targets:**
-  - Projects Indian economy reaching **USD 30 Trillion by 2047**.
-  - Requires cumulative investment of **USD 22.7 trillion by 2070** for green transition.
-  - Shifts India from a consumption-led model to an investment-driven, green-manufacturing economy.
-- **Key Levers:** Mass electrification, expansion of nuclear and renewable capacity, battery storage, green hydrogen, and circular economy under Mission LiFE.
-
-### Multidimensional poverty figure in the Budget speech
-
-**What happened**
-In the Budget speech, the Finance Minister said that close to **25 crore** people have come out of multidimensional poverty through years of government programmes.
-
-**How to use this**
-
-- Treat **25 crore** as a Budget-speech figure.
-- When a fresh Multidimensional Poverty Index report is released, separately fact the **publisher** and the exact method.
-
-### 16th Finance Commission
-
-- Chairperson: **Arvind Panagariya**.
-- Report submitted: **17 November 2025**.
-- Accepted for use from **2026–27 to 2030–31**.
-- About **₹1.4 lakh crore** was provided to states as Finance Commission grants in the FY 2026–27 Budget.
-
-### Corruption Perceptions Index (CPI 2025) | February 2026
-
-- **Publisher:** **Transparency International** (HQ: Berlin, Germany).
-- **India’s Rank:** **91st** among 182 countries/territories.
-- **Top Performer:** **Denmark**.
-
-### Energy Transition Index 2026 (ETI 2026)
-
-- **Publisher:** **World Economic Forum (WEF)**.
-- **India’s Rank:** **70th**.
-- **Top 3 Countries:** **Sweden** (1st), followed by Finland (2nd) and Denmark (3rd).
-- **Lowest Rank:** Democratic Republic of the Congo (120th).
-
-### UP ranking note
-
-February state compilations said Uttar Pradesh topped a **Deregulation 1.0** national ranking. Keep the claim under [UP Special](08_UP_Special.md). Add the exact publisher name when you fact an official note.
+| National Index / Report | Nodal Ministry / Agency | Key Criteria & Scale | Top Ranked States / Cities | Bottom Ranked States | UP Rank & Performance Highlights |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **SDG India Index 2023–24 (4th Edition)** | NITI Aayog | 16 SDGs evaluated across 113 indicators; Composite scale 0–100 | Joint #1: **Uttarakhand** & **Kerala** (79) | **Bihar** (57), Jharkhand (62) | **Score: 67** (Front Runner category; fastest improvement +25 pts since 2018) |
+| **National Multidimensional Poverty Index (MPI)** | NITI Aayog | Alkire-Foster method; 12 indicators (adds Maternal Health & Bank Accounts) | Lowest Poverty: **Kerala** (0.55%), Goa (0.84%) | Highest: **Bihar** (33.76%), Jharkhand (28.81%) | **3.43 Crore people lifted** out of multidimensional poverty (largest drop in India) |
+| **Export Preparedness Index (EPI 2024)** | NITI Aayog | 4 Pillars: Policy, Business, Export Ecosystem, Export Performance | Coastal: **Tamil Nadu** (1st), Maharashtra (2nd) | Landlocked: Bihar (lowest) | **Rank 3 among Landlocked States** (behind Haryana & Telangana) |
+| **Swachh Survekshan 2024–25** | MoHUA | Waste processing, door-to-door collection, Open Defecation Free (ODF) | >1 Lakh: **Indore & Surat** (Joint 1st); State: **Maharashtra** | State Bottom: Arunachal, Mizoram | **Varanasi #1 Best Ganga Town**, Prayagraj #2; UP ranked 9th overall state |
+| **State Food Safety Index (SFSI 2024)** | FSSAI (MoHFW) | 5 Parameters: Human Resources, Compliance, Testing, Training, Consumer | Large States: **Kerala** (1st), Punjab (2nd), TN (3rd) | Large States: Bihar, Jharkhand | **Rank 5** among Large States |
+| **State Energy Efficiency Index (SEEI 2024)** | Bureau of Energy Efficiency (BEE) | 65 indicators across 7 sectors (Buildings, Industry, Transport, Agri, etc.) | Front Runners (>60): **Karnataka**, Andhra, Assam, Punjab | Aspirant: Lakshadweep | Categorized in **Contender** category |
+| **NIRF India Rankings 2025 (10th Edition)** | Ministry of Education | 5 Parameters: TLR, RPC, GO, OI, PR (108 institutions evaluated) | Overall: **IIT Madras**; Univ: **IISc Bengaluru**; College: **Hindu College** | — | **IIT Kanpur #4 in Engineering, #5 Overall**; BHU #11 Overall |
+| **Panchayat Advancement Index 2.0 (PAI 2.0)** | Ministry of Panchayati Raj | 9 Thematic Themes of localized SDGs across Gram Panchayats | Scores categorised: Achiever, Front Runner, Performer | Aspirant | UP GPs showed top-tier transition into **Front Runner** grade in sanitation |
+| **SRS Bulletin 2024** | Registrar General of India (MHA) | Vital statistics: IMR, MMR, CBR, CDR, TFR | Lowest IMR: **Kerala** (6 per 1,000); Lowest MMR: Kerala (19) | Highest IMR: **MP** (43) | **IMR: 38** per 1,000; **MMR: ~167**; **TFR: 2.35** (national average: 2.0) |
+| **NFHS-6 Factsheets (2024–26)** | MoHFW & IIPS Mumbai | Comprehensive health, fertility, nutrition, and family welfare metrics | Replacement TFR achieved in 31 States/UTs | Above replacement: Bihar (2.98), UP (2.35) | Institutional deliveries crossed **85%**; Stunting declined to 39.7% |
+| **NCRB Crime in India 2024** | National Crime Records Bureau (MHA) | Crimes registered under IPC/BNS, SLL, POCSO, cyber crime | Safest Metropolitan: **Kolkata** (lowest rate per lakh) | Highest Crime Rate: Delhi (UT) | **Rank 1 in Conviction Rate** under POCSO and crimes against women |
 
 ---
 
-## March 2026
+## Detailed Institutional Dossiers: Global Indices & Strategic Reports
 
-### World Happiness Report 2026 | released around 20 March 2026
-
-**What happened**
-The **World Happiness Report 2026** ranked countries by how happy people say they feel.
-
-**Core facts**
-
-- **Finland** stayed at **rank 1** (ninth year in a row in report messaging).
-- **India** was placed around **rank 116** in coverage of this edition.
-- Revise the publisher family carefully from the report cover when practising Match List.
-
-### Global Terrorism Index 2026
-
-- Publisher: **Institute for Economics and Peace (IEP)**.
-- **Pakistan** was reported at the top for the first time in this cycle.
-- Full card → [International](01_International.md).
-
-### QS / Hurun style lists (soft)
-
-March compilations also recycled university and rich-list ranks. Add exact top names only when a question pattern needs them.
-
----
-
-## April 2026
-
-### Soft ranking / report month
-
-April was quieter for brand-new global ranks. Keep these ready:
-
-| Report | Publisher / top fact | India fact |
-|--------|----------------------|------------|
-| World Happiness Report 2026 | **Finland** #1 | About **116** |
-| Global Terrorism Index 2026 | **IEP**; Pakistan at top | Revise under International |
-
-### Census as a data mega-event
-
-Census 2027 Phase 1 is a **national counting exercise**, not a private think-tank index. Still revise: money about **₹11,718 crore**, mascots **Pragati** and **Vikas**, and the two-phase calendar under [Schemes](02_Schemes_Policies.md).
+### 1. Human Development Index (HDI) & Planetary Pressures-Adjusted HDI (PHDI)
+- **Publishing Agency:** United Nations Development Programme (UNDP), featured in the *Human Development Report (HDR)*.
+- **Three Core Dimensions & Four Indicators:**
+  1. **Long and Healthy Life (Health):** Measured by **Life Expectancy at Birth** (Minimum 20 years, Maximum 85 years).
+  2. **Knowledge (Education):** Measured by two indicators:
+     - *Mean Years of Schooling* (for adults aged 25+; Min 0, Max 15 years).
+     - *Expected Years of Schooling* (for children of school-entering age; Min 0, Max 18 years).
+  3. **A Decent Standard of Living (Command over Resources):** Measured by **Gross National Income (GNI) per capita** (PPP in 2017 USD; Min $100, Max $75,000; calculated on a logarithmic scale).
+- **Calculation Formula:** Geometric mean of the three dimension indices:
+  $$\text{HDI} = (I_{\text{Health}} \times I_{\text{Education}} \times I_{\text{Income}})^{1/3}$$
+- **Four Classification Tiers:**
+  - Very High Human Development: $\text{HDI} \ge 0.800$
+  - High Human Development: $0.700 \le \text{HDI} \le 0.799$
+  - Medium Human Development: $0.550 \le \text{HDI} \le 0.699$
+  - Low Human Development: $\text{HDI} < 0.550$
+- **Latest Global Standings:**
+  - **Rank 1:** **Switzerland** (HDI score: **0.967**), followed by Norway (0.966) and Iceland (0.959).
+  - **Bottom Nations:** Central African Republic, South Sudan, and Somalia (**0.380**, Rank 193).
+- **India’s Detailed Performance:**
+  - **Rank:** **134th** out of 193 countries (placed firmly in the **Medium Human Development** category).
+  - **Composite Score:** **0.644** (an improvement from 0.633 and Rank 135 in the prior HDR).
+  - *Life Expectancy at Birth:* Rebounded to **67.7 years**.
+  - *Expected Years of Schooling:* **12.6 years**.
+  - *Mean Years of Schooling:* **6.57 years**.
+  - *GNI per capita (2017 PPP $):* **$6,951**.
+- **Gender Inequality Index (GII):**
+  - Evaluates 3 dimensions: Maternal mortality ratio & adolescent birth rates (Reproductive health); Parliamentary representation & secondary education attainment (Empowerment); Labour force participation rate (Labour market).
+  - **India's GII Rank:** **108th** out of 193 countries (Score: **0.437**), reflecting a sharp 14-position leap from 122nd (0.490).
+- **Planetary Pressures-adjusted HDI (PHDI):**
+  - Adjusts standard HDI by discounting for $CO_2$ emissions per capita and material footprint per capita.
+  - India’s score drops much less than developed nations due to lower per capita emissions, lifting India **up by several ranks** on the adjusted metric.
 
 ---
 
-## May 2026
-
-### Henley Passport Index 2026
-
-**What happened**
-The **Henley Passport Index** ranked passports by visa-free access.
-
-**Core facts**
-
-- Publisher family: **Henley & Partners** (uses IATA data).
-- Top passport in coverage: **Singapore** (about **192** visa-free destinations).
-- **India** around **rank 78** (about **56** visa-free destinations).
-
-### World Press Freedom Index 2026 | May 2026
-
-**What happened**
-Reporters Sans Frontières (**RSF** / Reporters Without Borders) released the 2026 edition of the World Press Freedom Index.
-
-**Core facts**
-- **Publisher:** **RSF** (HQ: Paris, France).
-- **India’s Rank:** **157th**.
-- **Category:** India was classified in the **"Difficult situation"** bracket (RSF classifies countries into 5 categories: Good, Satisfactory, Problematic, Difficult, Very Serious).
-
-### Sample Registration System (SRS) Bulletin 2024 | May 2026
-
-**What happened**
-The Office of the Registrar General & Census Commissioner, India (**ORGI**, Ministry of Home Affairs) released the **SRS Bulletin 2024**, tracking national demographic trends.
-
-**Core demographic indicators**
-- **Birth Rate:** Dropped from **21 per 1,000 population** (in 2014) to **18.3 per 1,000 population** (in 2024).
-- **Death Rate:** Dropped from **6.7 per 1,000 population** (in 2014) to **6.4 per 1,000 population** (in 2024).
-
-### Panchayat Advancement Index 2.0 (PAI 2.0) | 24 April 2026
-
-**What happened**
-The Ministry of Panchayati Raj released the **Panchayat Advancement Index (PAI) 2.0 Report** on the occasion of National Panchayati Raj Day (24 April 2026) evaluating Gram Panchayats across 9 localized SDG themes.
-
-**Core facts**
-- **Coverage**: **2,59,867 Gram Panchayats** participated (97.3% coverage across 27 States and 6 UTs).
-- **Non-participating State**: **West Bengal was the ONLY state that did not participate** (submitted zero data).
-- **Grade Breakdown**:
-  - **Grade A+ (Achiever, $\ge$90%)**: **Zero (0)** Panchayats in India.
-  - **Grade A (Front Runner, 75–89%)**: **3,635** Panchayats. **Tripura ranked #1** with **943 Front Runner Panchayats** (out of 1,176), followed by Telangana (624) and Andhra Pradesh (591).
-  - **Grade B (Performer, 60–74%)**: 1,18,824 Panchayats (**Uttar Pradesh ranked #1** in absolute count with 18,905).
-  - **Grade D (Beginner, <40%)**: 13,689 Panchayats (**Uttar Pradesh ranked #1** in absolute count with 6,124).
-
-### Crime in India Report 2024 (NCRB) | May 2026
-
-**What happened**
-The National Crime Records Bureau (NCRB) released its annual **Crime in India 2024** report, the first to incorporate cases registered under the **Bharatiya Nyaya Sanhita (BNS)** alongside the IPC.
-
-**Core facts**
-- **Total Registered Criminal Cases**: **58.85 lakh** cases (6% decline from 62.41 lakh in 2023). Crime rate dropped from 448.3 to **418.9 per lakh population**.
-- **Cybercrime Surge**: Recorded **1,01,928 cases** (a **17.9% increase** over 2023). **72.6% of cybercrime was financial fraud** (73,987 cases).
-- **Crimes Against Women**:
-  - **Uttar Pradesh ranked #1** in total crimes against women (**66,398 cases**), followed by Maharashtra (47,954) and West Bengal (34,360).
-  - **Uttar Pradesh ranked #1 in Dowry Deaths** (**2,038 cases / 2,057 victims**), followed by Bihar (1,078).
-  - Domestic cruelty by husband/relatives accounted for **27.2%** of all crimes against women.
-- **Crimes Against Scheduled Castes (SC)**: Total 55,698 cases. **Uttar Pradesh ranked #1** with **14,642 cases**.
-- **Crimes Against Scheduled Tribes (ST)**: Total 9,966 cases (down 23.1%). **Madhya Pradesh ranked #1** with **3,165 cases**.
-- **Charge-Sheet Efficiency**: **Kerala ranked #1** among states with a **94.5% charge-sheeting rate** (Puducherry 91%, West Bengal 90.6%).
-- **Drug Overdose Deaths**: Rose 50% to **978 deaths**. **Tamil Nadu reported highest** (313 deaths), followed by Punjab (106).
-
-### NITI Aayog School Education System Report | May 2026
-
-**What happened**
-NITI Aayog released a comprehensive evaluation titled *"School Education System in India: Temporal Analysis and Policy Roadmap for Quality Enhancement"*, synthesizing UDISE+, PARAKH 2024, and NAS data.
-
-**Core facts**
-- **Scale of School Network**: **14.71 lakh schools** serving over **24.69 crore students**.
-- **Primary vs Higher Secondary Access**: Near-universal access achieved at primary level; Gross Enrolment Ratio (GER) at Higher Secondary level stands at **58.4%**.
-- **Key Bottleneck Identified**: Sharp drop in transition rates post-upper-primary and acute need for digital infrastructure in smaller/remote rural schools.
-
-### NIRF India Rankings 2025 (10th Edition) | Released September 2025
-
-**What happened**
-The Ministry of Education released the 10th edition of the **National Institutional Ranking Framework (NIRF) 2025**, evaluating 7,692 participating institutions across 5 core parameters: TLR (30%), RPC (30%), GO (20%), OI (10%), and Perception (10%).
-
-**Core category leaders**
-- **Overall Category**: **IIT Madras** (**Rank 1** for the 7th consecutive year, 2019–2025).
-- **Universities Category**: **IISc Bengaluru** (**Rank 1** for the 10th consecutive year).
-- **Colleges Category**: **Hindu College, Delhi** (**Rank 1** for 2nd consecutive year; Miranda House #2).
-- **Engineering**: **IIT Madras** (**Rank 1** for the 10th consecutive year).
-- **Management**: **IIM Ahmedabad** (**Rank 1**).
-- **Medical**: **AIIMS New Delhi** (**Rank 1**).
-- **Pharmacy**: **Jamia Hamdard, New Delhi** (**Rank 1**).
-- **Law**: **NLSIU Bengaluru** (**Rank 1** for the 8th consecutive year).
-- **Architecture & Planning**: **IIT Roorkee** (**Rank 1**).
-- **Innovation Category & SDGs Category**: **IIT Madras** (**Rank 1** in both).
-
-### UDISE+ 2024–25 School Education Statistics
-
-**What happened**
-The Ministry of Education released the **Unified District Information System for Education Plus (UDISE+) 2024–25** report, tracking national school infrastructure, enrollment, and teaching personnel.
-
-**Core statistical milestones**
-- **Teacher Strength Crossed 1 Crore**: Total teachers increased to **1,01,22,420** (a 6.7% expansion over 2022–23).
-- **Pupil-Teacher Ratio (PTR)**:
-  - Foundational: **10**
-  - Preparatory: **13**
-  - Middle: **17**
-  - Secondary: **21**
-  - *(All categories significantly outperform the NEP 2020 national benchmark of $\le 30:1$).*
-- **Annual Dropout Rates**:
-  - Preparatory: **2.3%**
-  - Middle: **3.5%**
-  - Secondary: **8.2%** (down from 10.9%).
-- **Gross Enrolment Ratio (GER)**: Middle school at **90.3%**; Secondary school at **68.5%**.
-- **Digital Infrastructure**: **64.7%** of schools have computers; **63.5%** have internet connectivity. Basic amenities: drinking water in **99.3%**, electricity in **93.6%**, girls' toilets in **97.3%**.
-
-### NITI Aayog: Internationalisation of Higher Education in India
-- **Report Title**: *"Internationalisation of Higher Education in India: Prospects, Potential, and Policy Recommendations"*.
-- **Inbound–Outbound Student Ratio**:
-  - 2021: **1:24**
-  - 2022: **1:19** (for every 1 international student studying in India, **28 Indian students** go abroad).
-- **Overseas Education Expenditure**:
-  - Projected to reach **₹6.2 lakh crore by 2025** (~**2% of India's GDP** and ~**75% of India's annual trade deficit** in FY 2024–25).
-- **Foreign Student Inflow**:
-  - India hosted approximately **47,000 international students** in 2022.
-  - Potential projected to scale to **7.89 to 11 lakh international students by 2047** with systemic credit transfers, streamlined visa regimes, and global campus branch integration.
-
-### Swachh Survekshan 2024–25 — Complete National Rankings Matrix
-- **Administering Ministry**: Ministry of Housing and Urban Affairs (MoHUA).
-- **Super Swachh League (Top Performers by Population)**:
-  - **>10 Lakh Category**:
-    1. **Indore** (Madhya Pradesh)
-    2. **Surat** (Gujarat)
-    3. **Navi Mumbai** (Maharashtra)
-    4. **Vijayawada** (Andhra Pradesh)
-  - **3–10 Lakh Category**:
-    5. **Noida** (Uttar Pradesh)
-    6. **Chandigarh**
-    7. **Mysuru** (Karnataka)
-    8. **Ujjain** (Madhya Pradesh)
-    9. **Gandhinagar** (Gujarat)
-    10. **Guntur** (Andhra Pradesh)
-  - **50,000–3 Lakh Category**: 11. **NDMC** (Delhi), 12. **Tirupati** (AP), 13. **Ambikapur** (CG), 14. **Lonavala** (MH).
-  - **20,000–50,000 Category**: 15. **Vita** (MH), 16. **Saswad** (MH), 17. **Deolali Pravara** (MH), 18. **Dungarpur** (RJ).
-  - **<20,000 Category**: 19. **Panchgani** (MH), 20. **Patan** (CG), 21. **Panhala** (MH), 22. **Bishrampur** (CG), 23. **Budni** (MP).
-- **Presidential Awardees: Swachh Shehar (5 Population Categories)**:
-  - **>10 Lakh**: 1. **Ahmedabad** (Gujarat), 2. **Bhopal** (Madhya Pradesh), 3. **Lucknow** (Uttar Pradesh).
-  - **3–10 Lakh**: 4. **Mira-Bhayandar** (Maharashtra), 5. **Bilaspur** (Chhattisgarh), 6. **Jamshedpur** (Jharkhand).
-  - **50,000–3 Lakh**: 7. **Dewas** (Madhya Pradesh), 8. **Karhad** (Maharashtra), 9. **Karnal** (Haryana).
-  - **20,000–50,000**: 10. **Panaji** (Goa), 11. **Aska** (Odisha), 12. **Kumhari** (Chhattisgarh).
-  - **<20,000**: 13. **Bilha** (Chhattisgarh), 14. **Chikiti** (Odisha), 15. **Shahganj** (Madhya Pradesh).
-- **Safaimitra Surakshit Shehar (Top 5)**:
-  1. **GVMC Visakhapatnam** (Andhra Pradesh)
-  2. **Jabalpur** (Madhya Pradesh)
-  3. **Gorakhpur** (Uttar Pradesh)
-  4. **Secunderabad Cantt.** (Telangana)
-  5. **Prayagraj** (Uttar Pradesh)
-- **Cleanest Ganga City**: **Prayagraj** (Uttar Pradesh).
-- **Special Ministerial Recognition**: **Swachh Mahakumbh 2025 (Prayagraj)** awarded special recognition by MoHUA.
+### 2. Global Multidimensional Poverty Index (Global MPI) & National MPI (NITI Aayog)
+- **International Architecture:** Jointly released by the **United Nations Development Programme (UNDP)** and the **Oxford Poverty and Human Development Initiative (OPHI)** at the University of Oxford.
+- **Methodology (Alkire-Foster Method):** Evaluates poverty beyond income across **3 equally weighted dimensions (1/3 each)** consisting of **10 indicators**:
+  - **Health (1/3 weight):** Nutrition (1/6 weight) and Child Mortality (1/6 weight).
+  - **Education (1/3 weight):** Years of Schooling (1/6 weight) and Child School Attendance (1/6 weight).
+  - **Standard of Living (1/3 weight):** 6 indicators weighted at 1/18 each: Cooking Fuel, Sanitation, Drinking Water, Electricity, Housing, and Assets.
+- **Poverty Cut-offs:** A person is classified as multidimensionally poor if their deprivation score is **$\ge 33.3\%$ (one-third)** of the weighted indicators; vulnerable to poverty if between 20% and 33.3%; in extreme multidimensional poverty if $\ge 50\%$.
+- **Global Key Findings:** Over **1.1 billion** people globally live in acute multidimensional poverty, nearly half of whom are children under 18. Sub-Saharan Africa and South Asia host 83% of all multidimensionally poor people.
+- **India's Historic Milestone:**
+  - Between 2005/06 and 2019/21, **41.5 crore people** exited multidimensional poverty in India.
+  - Headcount poverty ratio dropped dramatically from **55.3%** in 2005/06 to **24.85%** in 2015/16 and further to **14.96%** in 2019/21.
+- **NITI Aayog's National MPI (India-Specific Adaptation):**
+  - *Distinction from Global MPI:* NITI Aayog retains all 10 global indicators and adds **two additional indicators** reflecting national priorities:
+    1. **Maternal Health** (under Health dimension; 1/12 weight).
+    2. **Bank Account** (under Standard of Living dimension; 1/12 weight).
+    - Total indicators in National MPI = **12 indicators**.
+  - *State Headcount Poverty (NFHS-5):*
+    - Highest Poverty: **Bihar** (33.76%), **Jharkhand** (28.81%), **Meghalaya** (27.79%), and **Uttar Pradesh** (22.93%).
+    - Lowest Poverty: **Kerala** (**0.55%** — lowest in India), Goa (0.84%), and Tamil Nadu (2.20%).
+  - *Uttar Pradesh Specific Achievement:* Uttar Pradesh recorded the **largest absolute reduction in poverty in India**, lifting **3.43 crore people** out of multidimensional poverty between 2015-16 and 2019-21.
 
 ---
 
-## June 2026
-
-### QS World University Rankings 2027
-
-**What happened**
-The new QS university ranking cycle placed **MIT (USA)** at the top again. About **52** Indian institutions featured in coverage.
-
-**Core facts**
-
-- Global top: **MIT**.
-- Top Indian institute in coverage: **IIT Delhi** around **rank 118**.
-
-### QS World Future Skills Index 2027
-
-**What happened**
-QS also released a Future Skills Index on how ready countries are for new-age work skills.
-
-**Core facts**
-
-- Top country: **USA**.
-- **India** around **rank 13**.
-
-### Soft statistical day
-
-**National Statistics Day** is **29 June** (P. C. Mahalanobis birth anniversary). Theme in coverage: Unlocking the Potential of Administrative Data.
-
----
-
-## July 2026
-
-### SOFI 2026 | State of Food Security and Nutrition in the World
-
-**What happened**
-The **SOFI 2026** report was released by five UN agencies, including the **FAO**.
-
-**Core facts**
-
-- Global hunger in 2025 coverage: about **645 million** people (**7.8%**), down from **8.6%** in 2022.
-- Healthy diets remain unaffordable for about **2.7 billion** people.
-- Nutrient-dense foods (fruits, vegetables, animal-source foods) drive most of the cost of a healthy diet.
-
-### Soft population day
-
-**World Population Day** is **11 July**. Theme in coverage: Realising the hopes and aspirations of young people – today and for the future.
+### 3. Global Hunger Index (GHI) — Methodology & Rebuttal
+- **Publishing Bodies:** Jointly published annually by **Welthungerhilfe (WHH)** (German non-profit) and **Concern Worldwide** (Irish humanitarian organization). First published in 2006.
+- **Four Core Indicators & Mathematical Weighting:**
+  1. **Undernourishment (1/3 weight):** Proportion of the population whose caloric intake is insufficient (data from FAO Food Balance Sheets).
+  2. **Child Stunting (1/6 weight):** Proportion of children under 5 who have low height-for-age, reflecting chronic undernutrition (data from WHO, UNICEF, World Bank).
+  3. **Child Wasting (1/6 weight):** Proportion of children under 5 who have low weight-for-height, reflecting acute undernutrition and muscle wasting.
+  4. **Child Mortality (1/3 weight):** Mortality rate of children under 5 (data from UN IGME).
+- **GHI Severity Scale (0 to 100):**
+  - Low: $\le 9.9$
+  - Moderate: $10.0 - 19.9$
+  - Serious: $20.0 - 34.9$
+  - Alarming: $35.0 - 49.9$
+  - Extremely Alarming: $\ge 50.0$
+- **Global Rankings (2024):**
+  - **Top Rankers:** 22 countries with scores $<5$ collectively share top rank (e.g., Belarus, Bosnia & Herzegovina, Chile, China).
+  - **Worst Country:** **Somalia** (Score: **44.7**, Alarming), followed by Yemen and Chad.
+- **India’s Score & Position:**
+  - **Rank:** **105th** out of 127 countries.
+  - **GHI Score:** **27.3**, placing India in the **Serious** hunger category.
+  - Comparison with Neighbours: Sri Lanka (56th), Nepal (68th), Bangladesh (84th) ranked significantly higher; Pakistan (109th) and Afghanistan (116th) ranked lower.
+  - *Child Wasting Figure:* Reported at **18.7%**, labelled by GHI as the highest wasting rate in any surveyed country.
+- **Government of India’s Formal Counter-Arguments (Crucial for UPPCS Mains & Statement Questions):**
+  - Ministry of Women and Child Development (MoWCD) categorically rejected the findings based on three structural methodological flaws:
+    1. *Misrepresentative Indicators:* 3 out of the 4 indicators pertain exclusively to child health (stunting, wasting, under-5 mortality) and cannot be generalized to measure hunger of an entire 1.4-billion population.
+    2. *Opinion Poll Bias:* The undernourishment metric relies on Gallup World Poll's *Food Insecurity Experience Scale (FIES)*, administered to an unrepresentatively tiny sample size of ~3,000 respondents via telephonic surveys.
+    3. *Contradiction with Real-Time Poshan Tracker Data:* The government’s centralized **Poshan Tracker** digitizing over 8.9 crore children under 6 years across 13.9 lakh Anganwadis consistently shows child wasting hovering around **~6.5% to 7.2%**, directly contradicting GHI's 18.7% estimate.
 
 ---
 
-## August 2026
-
-### Soft ranking month
-
-August was quieter for new global indices. Keep ready:
-
-| Report | Fact |
-|--------|------|
-| SOFI 2026 | Hunger about **645 million** (7.8%); healthy diet costly for about **2.7 billion** |
-| QS / Future Skills (June) | MIT top; IIT Delhi ~118; India Future Skills ~13 |
-
-### Soft Hurun women leaders list
-
-A Candere Hurun India Women Leaders list put **Meena Bindra** (BIBA) at the top. Para shooter **Avani Lekhara** appeared in the top ten.
-
----
-
-## In-Depth Global Indices & Rankings (Ghatna Chakra Eye Drishti 2026)
-
-### 1. Global Peace Index (GPI) 2026 | Released 9 June 2026
-- **Publisher**: **Institute for Economics & Peace (IEP)**, Sydney.
-- **Key Finding**: Global peacefulness is at its lowest point since the index's inception due to escalating militarization and regional wars.
-- **Global Leaders (Top 5)**:
-  1. **Iceland** (remains the world's most peaceful country since 2008)
-  2. **New Zealand**
-  3. **Switzerland**
-  4. **Slovenia**
-  5. **Ireland**
-- **Bottom 5 Least Peaceful**: **Russia** (163rd / least peaceful), Sudan, Democratic Republic of Congo, Ukraine, Israel.
-- **United States**: Ranked **134th** globally.
-- **India's Ranking**: **127th out of 163 countries** (fell from 115th in 2025).
-- **South Asian Order**: **Bhutan** leads the region at **16th** globally $\rightarrow$ Sri Lanka (67th) $\rightarrow$ Nepal (111th) $\rightarrow$ Bangladesh (117th) $\rightarrow$ **India (127th)** $\rightarrow$ Pakistan (152nd) $\rightarrow$ Afghanistan (157th).
-
-### 2. World Competitiveness Ranking 2026 | Released 18 June 2026
-- **Publisher**: **IMD Business School** (Switzerland); assesses 70 global economies.
-- **Four Core Pillars**: Economic Performance, Government Efficiency, Business Efficiency, and Infrastructure.
-- **Top 5 Economies**:
-  1. **Singapore** (reclaimed the #1 global spot)
-  2. **Hong Kong SAR**
-  3. **Switzerland**
-  4. **Taiwan**
-  5. **United Arab Emirates (UAE)**
-- **India's Standing**: **Ranked 44th** out of 70 economies.
-
-### 3. EIU Democracy Index 2025 | Published April 2026
-- **Publisher**: **Economist Intelligence Unit (EIU)**.
-- **Classification of India**: Categorized as a ***"Flawed Democracy"***; overall score fell by -0.33 points, dropping India to **45th rank globally**.
-- **Top 5 Democracies**:
-  1. **Norway**
-  2. **New Zealand**
-  3. **Denmark**
-  4. **Iceland**
-  5. **Switzerland**
-- **Bottom Ranked**: **Afghanistan** (167th rank / lowest globally, alongside North Korea).
-
-### 4. SIPRI Yearbook 2026 (57th Edition) | Released 8 June 2026
-- **Publisher**: **Stockholm International Peace Research Institute (SIPRI)**.
-- **Nuclear Warhead Inventories**:
-  - **Russia**: 5,420 total inventory (1,796 deployed).
-  - **United States**: 5,042 total inventory (1,770 deployed).
-  - **China**: 620 total inventory (34 deployed).
-  - **France**: 370 total inventory (280 deployed).
-  - **United Kingdom**: 225 total inventory (120 deployed).
-  - **India**: **190 total warheads** (12 deployed).
-  - **Pakistan**: **170 total warheads** (0 deployed).
-  - *(Crucial Prelims Fact: India possesses 190 nuclear warheads, having surpassed Pakistan's stockpile of 170).*
-- **Military Expenditure 2025 (Top 5 Spenders)**:
-  1. **United States**: $954.0 billion (-7.5%)
-  2. **China**: $336.0 billion (+7.4%)
-  3. **Russia**: $190.0 billion (+5.9%)
-  4. **Germany**: $114.0 billion (+24.0%)
-  5. **India**: **$92.1 billion** (+8.9% increase over 2024; 5th largest military spender globally).
-- **International Arms Transfers (2021–2025 Trend)**:
-  - **Top Arms Importers**: 1. **Ukraine (9.7%)**, 2. **India (8.2%)**, 3. Saudi Arabia (6.8%), 4. Qatar (6.4%), 5. Pakistan (4.2%).
-  - **Top Arms Exporters**: 1. **United States (42.0%)**, 2. **France (9.8%)**, 3. **Russia (6.8%)**, 4. Germany (5.7%), 5. China (5.6%).
-
-### 5. QS World University Rankings 2027 | Released 18 June 2026
-- **Publisher**: **Quacquarelli Symonds (QS)**; evaluated >1,500 institutions across 106 nations.
-- **Global Top 3**:
-  1. **MIT (USA)** — Top spot for the **15th consecutive year**.
-  2. **Imperial College London** and **Stanford University** (tied for 2nd).
-- **Indian Institutions (52 featured — 5th most represented nation)**:
-  - **IIT Delhi**: **Rank 118** (highest-ranked Indian institution, up from 123).
-  - **IIT Bombay**: Rank 134.
-  - **IIT Madras**: Rank 170.
-  - **IIT Kharagpur**: Rank 205.
-  - **IISc Bangalore**: Rank 221.
-  - **IIT Kanpur**: **Rank 222** (maintained; premier UP institution).
-  - **University of Delhi**: Rank 323.
-  - **IIT Roorkee**: Rank 335.
-  - **IIT Guwahati**: Rank 350.
-  - **Shoolini University**: **Rank 454** (**Highest-ranked private university in India**).
-
-### 6. World Press Freedom Index 2026
-- **Publisher**: **Reporters Without Borders (RSF — Reporters Sans Frontières)**.
-- **Global Pattern**: Evaluates 180 countries across 5 indicators: Political, Legal Framework, Economic, Sociocultural, and Safety.
-- **Top 5 Countries**: 1. **Norway**, 2. Netherlands, 3. Estonia, 4. Denmark, 5. Sweden.
-- **Bottom 5 Countries**: 176. Saudi Arabia, 177. Iran, 178. China, 179. North Korea, 180. **Eritrea**.
-- **India's Standing**:
-  - **Rank 157th out of 180 countries** (Score: **32.96**; dropped 6 spots from 151st in 2025).
-  - Classified in the ***"Very Serious"*** category.
-  - **South Asian Order (India is lowest in South Asia)**: Nepal (87th) $\rightarrow$ Maldives (108th) $\rightarrow$ Sri Lanka (134th) $\rightarrow$ Bhutan (150th) $\rightarrow$ Bangladesh (152nd) $\rightarrow$ Pakistan (153rd) $\rightarrow$ **India (157th)**.
-
-### 7. World Happiness Report 2026 | Released 19 March 2026
-- **Publisher**: Wellbeing Research Centre (University of Oxford) with Gallup, UN SDSN.
-- **Metric**: Cantril Ladder (0 to 10 scale) using 6 variables: GDP per capita, social support, healthy life expectancy, freedom, generosity, and corruption perceptions. Special focus on *Social Media and Wellbeing*.
-- **Top 5 Happiest**:
-  1. **Finland** (Score: 7.764 — **#1 for the 9th consecutive year**)
-  2. **Iceland**
-  3. **Denmark**
-  4. **Costa Rica** (standout non-Nordic performer)
-  5. **Sweden**
-- **Bottom 5**: 143. Botswana, 144. Zimbabwe, 145. Malawi, 146. Sierra Leone, 147. **Afghanistan** (1.446 — least happy).
-- **India's Ranking**: **116th out of 147 countries**. (In South Asia, Nepal and Pakistan rank happier than India; Bangladesh and Sri Lanka rank lower).
-
-### 8. Global Terrorism Index (GTI) 2026 | Released March 2026
-- **Publisher**: **Institute for Economics & Peace (IEP)**, Sydney (13th edition; 163 countries).
-- **Global Trend**: Global terrorism deaths dropped by 28%; incidents decreased by 22%. The **Sahel region** in Sub-Saharan Africa accounts for >50% of global deaths.
-- **Most Impacted Country**: **Pakistan ranked #1 in the world** (highest terrorism impact).
-- **India's Standing**: **Ranked 13th** (Score: 6.428); Left-Wing Extremism (LWE) showed a continuing decline.
-
-### 9. Corruption Perceptions Index (CPI) 2025 | Released 10 February 2026
-- **Publisher**: **Transparency International** (Secretariat in Berlin, Germany; founded 1993).
-- **Scale**: 0 (highly corrupt) to 100 (very clean); evaluated 182 countries. Global average fell to 42.
-- **Top Performers**:
-  1. **Denmark** (Score: **89/100** — **#1 for the 8th consecutive year**)
-  2. **Finland** (88)
-  3. **Singapore** (84)
-  4. **New Zealand & Norway** (81)
-- **Least Clean**: **South Sudan & Somalia** (Score: 9), Venezuela (10), Syria & North Korea (15).
-- **India's Standing**: **Ranked 91st** with a score of **39 out of 100**. (Bhutan: 71, China: 43, India: 39, Pakistan: 28, Bangladesh: 24).
-
-### 10. International Intellectual Property (IP) Index 2026 | March 2026
-- **Publisher**: **U.S. Chamber of Commerce** (14th edition; evaluates 55 economies across 53 criteria).
-- **Top 4 Economies**: 1. **United States (95.15%)**, 2. UK (93.98%), 3. France (93.11%), 4. Germany (92.02%).
-- **India's Standing**: **Ranked 43rd out of 55 economies** (Score: **36.91%**; maintained 43rd rank from 2025).
-
-### 11. Network Readiness Index (NRI) 2025 | Released 4 February 2026
-- **Publisher**: **Portulans Institute** (assesses 127 economies across 4 pillars: Technology, People, Governance, Impact).
-- **Theme**: *"AI Governance in a Global Context: Policy and Regulatory Approaches"*.
-- **Top 5**: 1. **United States** (79.13), 2. Finland, 3. Singapore, 4. Denmark, 5. Sweden.
-- **India's Standing**: Jumped to **45th position globally** (Score: **54.43**), reflecting accelerated digital public infrastructure deployment.
-- **Sub-Rankings**: India ranked **2nd among lower-middle-income countries** (behind Vietnam) and **3rd globally** on domestic market scale and income inequality indicators.
-
-### 12. Responsible Nations Index (RNI) 2026 | Released 19 January 2026
-- **Launch & Publisher**: Launched in New Delhi by former President **Ram Nath Kovind**; published by the **World Intellectual Foundation (WIF)** and developed collaboratively by **WIF, Jawaharlal Nehru University (JNU), and IIM Mumbai**.
-- **Framework**: Evaluates 154 countries utilizing World Bank, UN agencies, and World Justice Project datasets to establish an objective, non-Western, non-GDP-centric assessment of national responsibility.
-- **Top 5 Nations**:
-  1. **Singapore** (0.61945)
-  2. Switzerland (0.58692)
-  3. Denmark (0.58372)
-  4. Cyprus (0.57737)
-  5. Sweden (0.57397)
-- **Lowest Ranked**: Afghanistan, North Korea, Yemen, Syria, Central African Republic.
-- **India's Standing**: **Ranked 16th globally** (Score: **0.551513**), reflecting strong balanced governance and multilateral responsibility.
-
-### 13. The Global Risks Report 2026 | Released 14 January 2026
-- **Publisher**: **World Economic Forum (WEF)** (21st edition; drawn from Global Risks Perception Survey - GRPS and Executive Opinion Survey - EOS).
-- **Core Diagnosis**: The world is entering an *"Age of Competition"* driven by geoeconomic fragmentation, technological warfare, and cascading ecological shocks.
-- **Top 5 Global Risks by Severity**:
-  - **Short-Term (2 Years)**:
-    1. Geo-economic confrontation
-    2. Misinformation and disinformation
-    3. Societal polarization
-    4. Extreme weather events
-    5. State-based armed conflict
-  - **Long-Term (10 Years)**:
-    1. Extreme weather events
-    2. Biodiversity loss and ecosystem collapse
-    3. Critical change to Earth systems
-    4. Misinformation and disinformation
-    5. Adverse outcomes of AI technologies
-- **Most Interconnected Global Risk**: **Inequality**.
-- **India's Specific Risk Outlook**:
-  - **#1 Top Risk for India**: **Cybersecurity**.
-  - Subsequent domestic risks: Income and wealth inequality, Insufficient public services, Economic downturn, State-based armed conflict.
-
-### 14. Asia Manufacturing Index (AMI) 2026 | Released 12 January 2026
-- **Publisher**: **Dezan Shira & Associates** (assesses 11 Asian manufacturing powerhouse economies).
-- **Top 6 Standings**:
-  1. **China** (Strong industrial base and integrated supply chains)
-  2. **Malaysia** (Policy reforms and investor-friendly environment)
-  3. **Vietnam** (Export-driven manufacturing growth)
-  4. **Singapore** (Advanced infrastructure and innovation)
-  5. **South Korea** (High-technology manufacturing)
-  6. **India** (**Ranked 6th**; core identified competitive advantage: *Market size and workforce strength*).
-
-### 15. The World Inequality Report 2026 | Released December 2025
-- **Publisher**: **World Inequality Lab** (3rd edition; edited by **Thomas Piketty** and **Lucas Chancel**).
-- **Global Wealth & Income Matrix**:
-  - Top 10% controls **~75% of global wealth**; bottom 50% owns just **2%**.
-  - Top 1% owns **37% of global wealth** (more than the combined wealth of the entire bottom 50%).
-  - The ultra-rich top 0.001% (~60,000 individuals) hold **3 times more wealth than the poorest 50% of the world's population**.
-  - Women earn only **25% of global labour income** (female labour force participation: 15.7%).
-  - Climate inequality: Top 10% accounts for **77% of private capital emissions**; richest 1% produces **41% of emissions**; bottom 50% contributes only 3%.
-  - Systemic wealth drain: Approximately **1% of global GDP flows annually from poorer to richer nations** through unequal financial mechanisms.
-- **India's Inequality Metrics**:
-  - Top 10% captures **58% of national income**; bottom 50% receives just **15%**.
-  - Richest 10% holds **65% of national wealth**; top 1% controls **40% of total wealth**.
-  - Average per capita annual income: **€6,200 (PPP)**; average wealth per adult: **€28,000 (PPP)**.
-
-### 16. Commitment to Development Index (CDI) 2025 | Released 20 November 2025
-- **Publisher**: **Center for Global Development (CGD)** (measures policies of major economies supporting poorer nations beyond foreign aid).
-- **Top Performers**: 1. **Sweden**, 2. Germany, 3. Norway, 4. Finland, 5. UK.
-- **Major Economies Underperforming**: United States ranks 28th; China ranks 34th.
-- **India's Standing**: **36th overall** (among 38 evaluated economies); **30th on income-adjusted ranking**.
-- **Sectoral Divergence**: India ranks **8th in Environment**, but ranks **38th (last) in both Trade and Development Finance**.
-
-### 17. UN World Urbanization Prospects 2025 | Released November 2025
-- **Publisher**: **UN Department of Economic and Social Affairs (UN DESA)**.
-- **World's Most Populous Megacities**:
-  1. **Jakarta, Indonesia** (**42 million**)
-  2. **Dhaka, Bangladesh** (**37 million**)
-  3. **Tokyo, Japan** (**33 million** — dropped from top spot)
-- **Asian Mega-Concentration**: **9 of the world's 10 most populous cities** are in Asia: Jakarta, Dhaka, Tokyo, New Delhi, Shanghai, Guangzhou, Manila, Kolkata, and Seoul.
-
-### 18. Global Hunger Index (GHI) 2025 | October 2025
-- **Publishers**: **Concern Worldwide**, **Welthungerhilfe**, and **IFHV** (20th edition).
-- **Global Score**: Average score is **18.3** ("Moderate").
-- **Four Indicators**: Undernourishment, Child Stunting, Child Wasting, Child Mortality.
-- **Bottom-Most Nation**: **Somalia** (worst hunger level globally).
-- **Seven Nations in "Alarming" Category**: Burundi, DR Congo, Haiti, Yemen, Madagascar, Somalia, South Sudan.
-- **India's Standing**: **Ranked 102nd out of 123 evaluated countries** (Score: **25.8**, Severity: **"Serious"**). Child stunting stands at ~35% and child wasting at 18%.
-
-### 19. Global Liveability Index 2025 | June 2025
-- **Publisher**: **Economist Intelligence Unit (EIU)** (173 cities assessed across stability, healthcare, culture & environment, education, infrastructure).
-- **World's Most Liveable City**: **Copenhagen (Denmark)** (Score: **98.0**; perfect 100 in stability, education, infrastructure), terminating Vienna's 3-year streak.
-- **Top 5**: 1. Copenhagen (98.0), 2. Vienna (97.1) & Zurich (97.1), 4. Melbourne (97.0), 5. Geneva (96.8).
-- **Least Liveable Cities**: 173. Damascus (Syria), 172. Tripoli (Libya), 171. Dhaka (Bangladesh), 170. Karachi (Pakistan), 169. Algiers (Algeria).
-- **India's Cities**: Both **New Delhi and Mumbai tied at 141st rank** out of 173 cities.
-
-### 20. Global Gender Gap Report 2025 | Released 11 June 2025
-- **Publisher**: **World Economic Forum (WEF)** (19th edition; 148 economies across 4 dimensions: Economic Participation, Education, Health, Political Empowerment).
-- **Top 5 Nations**: 1. **Iceland** (0.926; top for 16th consecutive year), 2. Finland (0.879), 3. Norway (0.863), 4. United Kingdom (0.838), 5. New Zealand (0.827).
-- **Bottom 5 Nations**: 148. **Pakistan** (0.567), 147. Sudan (0.570), 146. Chad (0.571), 145. Iran (0.583), 144. Guinea (0.595).
-- **India's Standing**: **Ranked 131st out of 148 countries** (Gender Parity Score: **64.4% / 0.644**; fell from 129th in 2024).
-- **Weakest Area**: **Political Empowerment** — women in Parliament fell from 14.7% to 13.8%; female ministers fell from 6.5% to 5.6% (steep drop from 2019 high of 30%).
-- **South Asia Matrix**: Bangladesh surged to 24th; Bhutan (119), Nepal (125), and Sri Lanka (130) all rank higher than India. Only Maldives (138) and Pakistan (148) rank lower.
-
-### 21. UN Sustainable Development Report (SDR) 2025 | Released 24 June 2025
-- **Publisher**: **UN Sustainable Development Solutions Network (SDSN)** (evaluates 167 nations across 17 SDGs).
-- **Global Assessment**: Zero SDGs on track globally for 2030; only ~17% of targets progressing adequately.
-- **Top 3 Leaders (SDG Index)**:
-  1. **Finland** (87.0)
-  2. **Sweden** (85.7)
-  3. **Denmark** (85.3)
-  *(19 of top 20 nations are European; China ranks 49th).*
-- **Bottom 3 Nations**: 167. South Sudan (41.6), 166. Central African Republic (45.2), 165. Chad (46.0).
-- **India's Standing**: **Ranked 99th out of 167 countries** (Score: **66.95 / ~67.0**). Demonstrates consistent 4-year upward trajectory: 120th (2021) $\rightarrow$ 121st (2022) $\rightarrow$ 112th (2023) $\rightarrow$ 109th (2024) $\rightarrow$ **99th (2025)**.
-- **Regional Comparison**: Bhutan (74th), Nepal (85th), Maldives (53rd), and Sri Lanka (93rd) lead India; Bangladesh (114th) and Pakistan (140th) lag behind.
-
-### 22. G20 Report on Global Inequality | Released November 2025
-- **Context & Mandate**: First-ever comprehensive G20 Global Inequality Report commissioned under **South Africa's G20 Presidency**.
-- **Panel Leadership**: Prepared by the *G20 Extraordinary Committee of Independent Experts on Global Inequality*, chaired by Nobel laureate **Joseph E. Stiglitz** (key members included Jayati Ghosh, Winnie Byanyima, and Imraan Valodia).
-- **Key Findings**:
-  - ~83% of surveyed nations exhibit severe income inequality (Gini coefficient > 0.4; Gini index originated by Italian statistician Corrado Gini in 1912), encompassing ~90% of global population.
-  - From 2000 to 2024, the world's richest 1% captured **41% of all newly created wealth**, whereas the bottom 50% accrued just **1%**.
-  - Proposed the institutional formation of an **International Panel on Inequality (IPI)**, modeled along the lines of the IPCC.
-  - In India, wealth held by the top 1% surged by ~62% during the period; while consumption-based Gini showed marginal cooling, structural wealth inequality remains severely skewed.
-
-### 23. Women, Peace and Security (WPS) Index 2025/26
-- **Publishers**: **Georgetown Institute for Women, Peace and Security (GIWPS)** and the **Peace Research Institute Oslo (PRIO)** (ranks 181 countries across Inclusion, Justice, and Security).
-- **Top 5**: 1. **Denmark** (0.939), 2. Iceland (0.932), 3. Norway (0.924), 4. Sweden (0.924), 5. Finland (0.921).
-- **Bottom 5**: 181. Afghanistan (0.279), Yemen, Central African Republic, Syria, Sudan.
-- **India's Standing**: **Ranked 131st globally** (Score: **0.607**), reflecting substantial systemic challenges in female workforce participation, safety, and legislative representation.
-
-### 24. Human Development Report (HDR) 2025 | Released 6 May 2025
-- **Publisher**: **United Nations Development Programme (UNDP)**.
-- **Report Title**: *"A Matter of Choice: People and Possibilities in the Age of AI"*.
-- **Global Pattern**: Global Human Development Index saw its smallest increase since 1990 (excluding the 2020–21 pandemic).
-- **Top 5 Nations**:
-  1. **Iceland** (HDI: **0.972** — #1 globally, up from 3rd)
-  2. **Norway** and **Switzerland** (tied at **0.970**)
-  4. **Denmark** (**0.962**)
-  5. **Germany** and **Sweden** (tied at **0.959**)
-- **Lowest Ranked Country**: **South Sudan** (HDI: **0.388** / Rank 193).
-- **India's Standing & Trajectory**:
-  - **Rank**: **130th out of 193 countries** (improved from 133rd in 2022).
-  - **HDI Value**: **0.685** (up from 0.676; classified under ***"Medium Human Development"***, approaching the $\ge$0.700 threshold for High Human Development).
-  - **South Asian Order**: China (78th) $\rightarrow$ Sri Lanka (89th) $\rightarrow$ Bhutan (125th) $\rightarrow$ **India & Bangladesh (tied at 130th)** $\rightarrow$ Nepal (145th) $\rightarrow$ Myanmar (150th) $\rightarrow$ Pakistan (168th).
-  - **Key Structural Pillars for India (1990 to 2023 Long-Term Transformation)**:
-    - **Life Expectancy at Birth**: Surged from 58.6 years (1990) to **72.0 years** in 2023 (highest ever recorded in Indian history).
-    - **Expected Years of Schooling**: Increased from 8.2 years (1990) to **13.0 years**.
-    - **Gross National Income (GNI) Per Capita**: Increased over fourfold from USD 2,167 (1990) to **USD 9,046** in 2023 (2021 PPP).
-
-### 25. Global Innovation Index (GII) 2025 | Released 16 September 2025
-- **Publisher**: **World Intellectual Property Organization (WIPO)** (18th edition, launched in Geneva).
-- **Theme**: *"Innovation at a Crossroads"*.
-- **Scope**: Assesses **139 economies** using 80 indicators.
-- **Top Performers**:
-  1. **Switzerland** (#1 globally for the **15th consecutive year**; leads in Creative outputs).
-  2. **Sweden** (#2 globally for 3rd straight year).
-  3. **United States** (#1 in Corporate R&D investors, 2nd in domestic market, 4th in private credit).
-  - **China**: Enters the **top 10 for the first time** (leads in Knowledge & Technology outputs; only middle-income economy in top 30).
-  - Top 10 also includes: Singapore (4th), UK (5th), South Korea (6th), Finland (7th), Netherlands (8th), Germany (9th), Denmark (10th).
-- **India's Standing & Sub-Pillars**:
-  - **Rank**: **38th out of 139 economies** (massive 43-rank ascent from 81st in 2015!).
-  - **Regional Distinction**: **Ranked 1st among lower-middle-income economies** and **Ranked 1st in Central & Southern Asia**.
-  - **Input vs Output**: Innovation Inputs rank: **52nd**; Innovation Outputs rank: **32nd** (reflecting high innovation efficiency).
-  - **Pillar Strengths**: Knowledge & Technology Outputs (**22nd**), Market Sophistication (**38th**).
-  - **Identified Weaknesses**: Business Sophistication (64th), Infrastructure (61st), Institutions (58th).
-
-### 26. Henley Passport Index (January 2026 Release)
-- **Publisher**: **Henley & Partners** (based on IATA data).
-- **Top Passport**: **Singapore** (Rank 1; world's most powerful passport).
-- **India's Standing**: **Ranked 80th globally**, granting visa-free / visa-on-arrival entry to **55 destinations**.
-
-### 27. Global Firepower (GFP) Ranking 2026
-- **Publisher**: **Global Firepower**.
-- **Top Military Powers**: 1. **United States**, 2. Russia, 3. China.
-- **India's Standing**: **Ranked 4th globally**, upholding its established position behind USA, Russia, and China.
-
-### 28. Climate Risk Index 2026
-- **Publisher**: **Germanwatch** (analyzing long-term exposure to extreme weather over a 30-year span).
-- **Highest Vulnerability**: Dominica, Myanmar, Honduras.
-- **India's Standing**: **Ranked 9th globally** in long-term climate vulnerability.
-
-### 29. Climate Change Performance Index (CCPI) 2026
-- **Publishers**: **Germanwatch**, **NewClimate Institute**, and **Climate Action Network (CAN)**.
-- **Top Performers**: **Ranks 1, 2, and 3 remain empty** (no country deemed on track to prevent 1.5°C warming); **Denmark ranks 4th** (highest ranked actual country).
-- **India's Standing**: **Ranked 10th globally**, remaining the only G20 member consistently inside the global top 10 for renewable expansion and per-capita energy restraint.
-
-### 30. National Family Health Survey-6 (NFHS-6) | Factsheets Released 29 May 2026
-- **Publishing Authority**: Ministry of Health and Family Welfare (**MoHFW**).
-- **Nodal Agency**: **International Institute for Population Sciences (IIPS), Mumbai**.
-- **Fieldwork & Sample**: Conducted across **2023–24** surveying **6.79 lakh households** across **715 districts** in all States/UTs.
-  - *(Critical UPPCS Trap: Fieldwork could NOT be completed in **Manipur** due to security/law-and-order constraints; Manipur is excluded from the national factsheets).*
-- **Demographic & Fertility Indicators**:
-  - **Total Fertility Rate (TFR)**: **2.0 children per woman** (national average below the replacement level of 2.1; Urban: **1.6**, Rural: **2.1**).
-  - **Contraceptive Prevalence Rate (CPR)**: **69.1%** (Modern CPR: 58.7%).
-  - **Institutional Deliveries**: Reached **90.6%** (Rural: 89.2%, Urban: 94.8%).
-  - **Skilled Birth Attendance**: **91.3%** of births delivered by skilled healthcare personnel.
-  - **Child Marriage**: Women aged 20–24 married before age 18: **20.1%**; Men aged 25–29 married before age 21: **15.9%**.
-  - **Teenage Childbearing (15–19 years)**: **6.7%**.
-- **Child Health & Nutritional Status (<5 Years)**:
-  - **Full Immunization Coverage (12–23 months)**: **87.1%**.
-  - **Rotavirus Vaccine Coverage**: **85.4%**.
-  - **Stunting (Height-for-Age / Chronic Malnutrition)**: **29.3%** (significant drop from 35.5% in NFHS-5).
-  - **Wasting (Weight-for-Height / Acute Malnutrition)**: **18.7%**; **Severe Wasting**: **5.2%**.
-  - **Underweight (Weight-for-Age)**: **31.8%** (down from 32.1%).
-- **Women's Socio-Economic Autonomy**:
-  - **Independent Bank/Savings Account**: **89.0%** of women have and independently use a bank account (up from 78.6% in NFHS-5).
-  - **Internet Usage**: **64.3%** of women have ever used the internet (Urban: 75.8%, Rural: 57.5%).
-  - **Mobile Phone Ownership**: **63.6%** of women own and use a mobile phone.
-  - **Spousal Violence**: Ever-married women reporting physical/sexual violence dropped to **22.3%** (from 29.3%).
-- **Demographic Structure & Lifestyles**:
-  - Population aged **<5 years**: **8.0%** | Aged **<15 years**: **25.5%** | Aged **$\ge$60 years (Elderly)**: **12.9%** (reflecting rapid demographic aging).
-  - **Health Insurance Coverage**: **60.2%** of households have at least one member covered (up from 41.4%).
-  - **Overweight or Obese Adults (BMI $\ge$ 25)**: Women **30.7%**, Men **26.8%**.
-  - **Basic Household Amenities**: Electricity **98.3%**, Improved drinking water **96.5%**, Clean cooking fuel **69.8%**.
-
-### 31. Sample Registration System (SRS) Bulletin 2024 | Released 20 May 2026
-- **Publishing Authority**: **Office of the Registrar General of India (ORGI)**, Ministry of Home Affairs (Reference Year: 2024, Vol 59, No. 1).
-- **Crude Birth Rate (CBR)**:
-  - **National Average**: **18.3 per 1,000 population** (Rural: 20.2, Urban: 14.7).
-  - **Highest Birth Rate**: **Bihar (26.8)** $\rightarrow$ Uttar Pradesh (24.7) $\rightarrow$ Madhya Pradesh (23.9).
-  - **Lowest Birth Rate**: **Andaman & Nicobar Islands (9.9)**; among major states: Goa (11.6), Kerala (12.3).
-- **Crude Death Rate (CDR)**:
-  - **National Average**: **6.4 per 1,000 population** (Rural: 6.8, Urban: 5.6; Male: 7.1, Female: 5.6).
-  - **Highest Death Rate**: **Chhattisgarh (8.4)** $\rightarrow$ Odisha (7.9) $\rightarrow$ Kerala (7.6) $\rightarrow$ Punjab (7.5).
-  - **Lowest Death Rate**: **Chandigarh (3.9)**; among states: Nagaland (4.2), Mizoram (4.5), Delhi (4.6).
-- **Natural Growth Rate (NGR = CBR - CDR)**:
-  - **National Average**: **11.9 per 1,000 population** (Rural: 13.4, Urban: 9.1).
-  - **Highest Natural Growth Rate**: **Bihar (20.8)**.
-  - **Lowest Natural Growth Rate**: **Kerala (3.9)**.
-- **Infant Mortality Rate (IMR)**:
-  - **National Average**: **24 infant deaths per 1,000 live births** (Rural: 27, Urban: 17; Male: 24, Female: 25).
-  - **Key Structural Ratio**: **1 in every 42 infants in India dies within the first year of life** (in rural areas 1 in 37; in urban areas 1 in 59).
-  - **Highest IMR**: **Chhattisgarh (36)** $\rightarrow$ Madhya Pradesh (35) $\rightarrow$ Uttar Pradesh (34).
-  - **Lowest IMR**: **Manipur (2)** $\rightarrow$ Goa (5) $\rightarrow$ Kerala (6) $\rightarrow$ Puducherry (7).
-
-### 32. Civil Registration System (CRS) Report 2023 | Released 10 October 2025
-- **Publishing Authority**: ORGI, Ministry of Home Affairs (under Registration of Births and Deaths Act, 1969 & RBD Amendment Act, 2023; Seventh Schedule Concurrent List Entry 30).
-- **Statutory Mandate**: Mandatory reporting of births and deaths within **21 days**.
-- **National Birth Registration**:
-  - **Level of Registration**: **98.4%** across India (institutional births: 74.7%).
-  - Total registered births: **252.1 lakh** (52.4% male, 47.6% female).
-  - **21 States/UTs** achieved 100% birth registration.
-- **Sex Ratio at Birth (SRB) — CRS 2023 Master Table**:
-  - **Top States/UTs with Highest SRB**:
-    1. **Arunachal Pradesh**: **1,085** females per 1,000 males
-    2. **Nagaland**: **1,007**
-    3. **Goa**: **973**
-    4. **Ladakh**: **972**
-    5. **Tripura**: **972**
-    6. **Kerala**: **967**
-  - **Bottom States with Lowest SRB**:
-    1. **Jharkhand**: **899** (**Lowest in India!**)
-    2. **Bihar**: **900**
-    3. **Uttar Pradesh**: **902**
-    4. **Telangana**: **906**
-    5. **Gujarat**: **908**
-    6. **Haryana**: **911**
-- **National Death Registration**:
-  - **Level of Registration**: **97.2%** across India (institutional deaths: 24.0%).
-  - Total registered deaths: **86.6 lakh** (60.6% male, 39.4% female).
-  - **19 States/UTs** achieved 100% death registration.
-
-### 33. Reforming India's R&D Ecosystem 2026 | NITI Aayog, 9 April 2026
-- **Release Details**: Released by NITI Aayog Vice Chairman Suman Bery and Dr. V.K. Saraswat.
-- **Core Reform Blueprint**: Introduces the **ROPE Framework** (**Removing Obstacles and Promoting Enablers**) to revamp public and private research funding.
-- **R&D Landscape Metrics in India**:
-  - **Gross Expenditure on R&D (GERD)**: Stands at **0.64% of GDP** (national policy vision targets 2.0%).
-  - **Private Sector Share in GERD**: Only **~36%** in India (compared to >70% in USA, South Korea, Germany).
-  - **Global Innovation Index (GII) 2025**: India holds **38th rank**.
-  - **Global IP Filings (WIPO 2024)**: India ranked **4th in Trademark filings, 6th in Patent applications, and 7th in Industrial Design filings**.
-
-### 34. WEF Energy Transition Index (ETI) 2026 | Released 18 June 2026
-- **Publisher**: **World Economic Forum (WEF)** in collaboration with **Accenture**.
-- **Report Title**: *"Fostering Effective Energy Transition 2026"*.
-- **Scope**: Evaluates **120 countries** across 44 indicators tracking transition readiness and system performance.
-- **Top 5 Performers**:
-  1. **Sweden** (Score: 75.3 — #1 globally)
-  2. **Finland** (Score: 74.1)
-  3. **Denmark** (Score: 72.6)
-  4. **Estonia** (Score: 70.9)
-  5. **Norway** (Score: 70.5)
-- **India's Standing**: **Ranked 70th out of 120 countries** (Score: **54.9**; climbed 2 ranks from 72nd).
-
-### 35. Performance Grading Index for Districts (PGI-D) 2024–25
-- **Publisher**: Department of School Education and Literacy, **Ministry of Education**.
-- **Scope**: Assesses **782 districts** nationwide across 600 points and 70 indicators grouped under 6 categories.
-- **Grade Distribution (Critical UPPCS Prelims Traps)**:
-  - **Utkarsh (Score >90%)**: **Zero (0) districts** achieved this grade.
-  - **Uttam-1 (81–90%)**: **Zero (0) districts** achieved this grade.
-  - **Uttam-2 (71–80%)**: 16 districts (up from 1).
-  - **Uttam-3 (61–70%)**: 75 districts (up from 40).
-- **Top Districts**: **Diu** (Score: 469 — highest in India), **Kolhapur** (MH: 463), **Barnala** (PB: 461), **Muktsar** (PB: 456).
-- **State Showcase**: **Kerala** stood out nationally with **all 14 of its districts placed in Uttam-2 or Uttam-3**.
-- **Lowest Scoring Districts**: South West Garo Hills (Meghalaya: 173), West Khasi Hills (176), South Garo Hills (179).
-
-### 36. State Energy Efficiency Index (SEEI) 2024 | Released by BEE
-- **Publishers**: **Bureau of Energy Efficiency (BEE)** with Alliance for an Energy Efficient Economy (**AEEE**).
-- **Scope**: 6th edition; evaluates 36 States/UTs across 66 indicators for FY 2023–24.
-- **Top Performers by Energy Consumption Group**:
-  - **Group 1 (>15 MTOE)**: **Maharashtra**
-  - **Group 2 (5–15 MTOE)**: **Andhra Pradesh**
-  - **Group 3 (1–5 MTOE)**: **Assam**
-  - **Group 4 (<1 MTOE)**: **Tripura**
-- **National Milestones**: 24 states notified ECBC 2017; 31 states adopted EV policies; Kerala achieved **74% adoption** of solar-powered agricultural pumps.
-
-### 37. "From Borrowers to Builders: Women and India's Evolving Credit Market" | NITI Aayog (7 April 2026)
-- **Publishers**: **NITI Aayog**, Women Entrepreneurship Platform (**WEP**), TransUnion CIBIL, and MicroSave Consulting.
-- **Core Findings**:
-  - Women in India hold a credit portfolio of **₹76 lakh crore**, representing **26% of total system credit** (up from ₹16 lakh crore in 2017).
-  - Credit penetration among women surged from **19% in 2017 to 36% in 2025**.
-  - India has approximately **45 crore credit-eligible women**, signaling vast untapped credit growth potential.
-
-### 38. Fiscal Health Index (FHI) 2026 | NITI Aayog (11 March 2026)
-- **Publisher**: **NITI Aayog** (2nd edition; measures fiscal resilience amidst global public debt reaching $102 trillion).
-- **Five Pillars**: Quality of Expenditure, Revenue Mobilisation, Fiscal Prudence, Debt Index, Debt Sustainability.
-- **Major States Categorisation**:
-  - **Achievers**: **Odisha, Goa, Jharkhand**.
-  - **Front-Runners**: **Gujarat, Maharashtra, Chhattisgarh, Telangana, Uttar Pradesh, Karnataka**.
-  - **Performers**: Madhya Pradesh, Haryana, Bihar (stronger deficit management), Tamil Nadu, Rajasthan.
-  - **Aspirational / Debt-Stressed**: **Punjab, Kerala, and West Bengal** flagged as the most debt-stressed and interest-burdened States.
-- **Himalayan & North-Eastern States**: Achievers: **Arunachal Pradesh, Uttarakhand**.
-
-### 39. Export Preparedness Index (EPI) 2024 | NITI Aayog (14 January 2026)
-- **Publisher**: **NITI Aayog** (4th edition; baseline aligned with $1 trillion merchandise export target by 2030).
-- **Four Core Pillars & Weights**: Policy & Governance (**20%**), Export Infrastructure (**20%**), Business Ecosystem (**40%**), Export Performance (**20%**).
-- **Large States Ranking**:
-  1. **Maharashtra**
-  2. **Tamil Nadu**
-  3. **Gujarat**
-  4. **Uttar Pradesh**
-  5. **Andhra Pradesh**
-- **Landlocked Champion**: **Uttar Pradesh ranked #1 among ALL LANDLOCKED STATES in India** (driven by ODOP, multimodal dry ports, expressways).
-- **Himalayan / Small States**: 1. **Uttarakhand**, 2. Jammu & Kashmir, 3. Nagaland.
-
-### 40. Innovators Business Environment Index (IBEI) 2026 | StartupBlink (January 2026)
-- **Publisher**: **StartupBlink** (covers 125 countries across 30+ indicators).
-- **Top 2 Economies**: 1. **United States**, 2. **Singapore**.
-- **India's Standing**: **Ranked 54th globally**; **Ranked #1 in South Asia** and **10th in Asia-Pacific**.
-
-### 41. Index of Economic Freedom 2026 | The Heritage Foundation (March 2026)
-- **Publisher**: **The Heritage Foundation** (Washington, D.C.; 32nd annual edition; assesses 176 countries).
-- **Four Policy Pillars**: Rule of Law, Government Size, Regulatory Efficiency, Open Markets.
-- **Categories & Top Standings**:
-  - **Economically Free ($\ge$80)**: Only 4 nations: 1. **Singapore (84.4 — #1 globally)**, 2. **Switzerland (83.7)**, 3. **Ireland (83.3)**, 4. **Australia (80.1)**.
-  - **Mostly Unfree (50–59.9)**: **India ranks 132nd globally** (Score: **52.5**; grouped with Mexico 92nd, South Africa 100th, Bangladesh 120th, Brazil 134th).
-  - **Repressed (<50)**: **North Korea (176th / Score: 3.1 — Lowest in the world)**; Pakistan (152nd), China (154th).
-
-### 42. Global Multidimensional Poverty Index (MPI) 2025 | UNDP & OPHI (17 October 2025)
-- **Publishers**: **United Nations Development Programme (UNDP)** and **Oxford Poverty and Human Development Initiative (OPHI)**.
-- **Special Dimension**: First-ever integration of **climate hazards** (floods, extreme heat) with multidimensional deprivation data.
-- **Global Deprivation Matrix**:
-  - **1.1 billion people (18.3%)** live in acute multidimensional poverty globally.
-  - **Over half (584 million) are children under 18**; child poverty rate stands at **27.8%** vs 13.5% for adults.
-  - **83.5% of poor people reside in rural areas**.
-  - Sub-Saharan Africa (553 million) and South Asia (402 million) account for **83.2% of all multidimensionally poor individuals**.
-- **India's Historic Transformation**:
-  - Multidimensional poverty in India plummeted from **55.1% in 2005–06 down to 16.4% in 2019–21**.
-  - Approximately **414 million people moved out of multidimensional poverty** in this 15-year period!
-- **MPI Structural Framework (High-Yield UPPCS Theory)**:
-  - **3 Dimensions**: Health, Education, Standard of Living (each dimension weighted equally at **1/3**).
-  - **10 Indicators**:
-    - Health (1/6 each): Nutrition, Child Mortality.
-    - Education (1/6 each): Years of Schooling, School Attendance.
-    - Standard of Living (1/18 each): Cooking Fuel, Sanitation, Drinking Water, Electricity, Housing, Assets.
-  - **Poverty Cut-off**: An individual is considered multidimensionally poor if deprived in **$\ge$ 33.3% (one-third)** of the weighted indicators.
-
-### 43. India Electric Mobility Index (IEMI) 2024 | NITI Aayog
-- **Publishing Body**: **NITI Aayog** (launched to track transport sector decarbonization toward India's Net Zero 2070 goal).
-- **Scope & First in World**: World's first comprehensive **sub-national level e-mobility index**, benchmarking all **28 States and 8 Union Territories**.
-- **Structural Methodology**: Evaluates **16 core indicators across 3 foundational themes**:
-  1. *Transport Electrification*
-  2. *Charging Infrastructure*
-  3. *EV Research & Innovation*
-- **Three Performance Classifications**:
-  - **Frontrunners (Score: 65–99)**
-  - **Performers (Score: 50–64)**
-  - **Aspirants (Score: 0–49)**
-- **Key National Scores**:
-  - **Top Score**: **77** (achieved by Delhi).
-  - **National Average Score**: **39**.
-- **Overall Top Performers Ranking**:
-  - **Frontrunners**:
-    1. **Delhi (Score: 77)** — #1 in India.
-    2. **Maharashtra (Score: 68)** — #2 in India.
-    3. **Chandigarh (Score: 65)** — #3 in India.
-  - **Performers**:
-    - Karnataka (64)
-    - Tamil Nadu (59)
-    - Haryana (54)
-  - **Aspirants (Below 50)**:
-    - Odisha (49)
-    - Rajasthan (48)
-    - Chhattisgarh (48)
-- **Lowest-Scoring States/UTs**:
-  - **Dadra & Nagar Haveli and Daman & Diu**: **12** (lowest in India).
-  - **Nagaland**: **19**.
-  - **Jammu & Kashmir**: **20**.
-  - **Andaman & Nicobar Islands**: **22**.
-  - **Sikkim**: **23**.
-
-### 44. IQAir World Air Quality Report 2025 (8th Annual Edition | March 2026)
-- **Publisher**: **IQAir** (Swiss air quality technology company; released 24 March 2026; 8th annual edition).
-- **Scale of Coverage**: Analyzes PM2.5 concentrations from **9,446 cities across 143 countries, regions, and territories** (a 33% increase in West Asian monitoring coverage including Iran, Syria, Jordan; Burundi, Turkmenistan, Togo excluded due to lack of public data).
-- **WHO PM2.5 Annual Guideline (5 µg/m³)**:
-  - **Only 13 countries/territories** met the WHO annual standard of $\le 5\ \mu\text{g/m}^3$: French Polynesia, Puerto Rico, U.S. Virgin Islands, Barbados, New Caledonia, Iceland, Bermuda, Réunion, Andorra, Australia, Grenada, Panama, and Estonia.
-  - Globally, **only 14% of cities** met the WHO annual standard (down from 17% in 2024).
-- **World's Most Polluted Cities 2025 (by Annual Average PM2.5, $\mu\text{g/m}^3$)**:
-  1. **Loni, India (Uttar Pradesh)** — **112.5 $\mu\text{g/m}^3$** (#1 Most Polluted City in the World! Located in Ghaziabad district, UP).
-  2. **Hotan, China** — **109.6 $\mu\text{g/m}^3$**.
-  3. **Byrnihat, India** — **101.1 $\mu\text{g/m}^3$** (Assam–Meghalaya industrial border).
-  4. **Delhi, India** — **99.6 $\mu\text{g/m}^3$** (down from 108.3 in 2024).
-  5. **Faisalabad, Pakistan** — **98.8 $\mu\text{g/m}^3$**.
-- **World's Most Polluted Capital Cities 2025**:
-  1. **New Delhi, India** — **82.2 $\mu\text{g/m}^3$** (#1 Most Polluted Capital in the World).
-  2. **Dhaka, Bangladesh** — **68.0 $\mu\text{g/m}^3$**.
-  3. **Dushanbe, Tajikistan** — **57.3 $\mu\text{g/m}^3$**.
-  4. **N'Djamena, Chad** — **53.6 $\mu\text{g/m}^3$**.
-  5. **Kinshasa, DR Congo** — **50.2 $\mu\text{g/m}^3$**.
-- **World's Most Polluted Countries/Territories 2025**:
-  1. **Pakistan** — **67.3 $\mu\text{g/m}^3$** (#1 Most Polluted Country).
-  2. **Bangladesh** — **66.1 $\mu\text{g/m}^3$**.
-  3. **Tajikistan** — **57.3 $\mu\text{g/m}^3$**.
-  4. **Chad** — **53.6 $\mu\text{g/m}^3$**.
-  5. **Democratic Republic of the Congo** — **50.2 $\mu\text{g/m}^3$**.
-  6. **India** — **48.9 $\mu\text{g/m}^3$** (ranked **6th most polluted country globally**; improved from 50.6 $\mu\text{g/m}^3$ in 2024).
+### 4. World Happiness Report (WHR)
+- **Publishing Body:** United Nations Sustainable Development Solutions Network (UN SDSN), utilizing polling data from the **Gallup World Poll**. Released annually around **20 March (UN International Day of Happiness)**.
+- **Six Evaluative Explanatory Variables:**
+  1. GDP per capita (in PPP)
+  2. Social support (having someone to count on in times of trouble)
+  3. Healthy life expectancy at birth
+  4. Freedom to make life choices
+  5. Generosity (donating to charity)
+  6. Perceptions of corruption (in business and government)
+- **Evaluation Mechanism:** Based on the **Cantril Ladder question** where respondents rate their current life on a scale from 0 (worst possible life) to 10 (best possible life).
+- **Latest Global Findings:**
+  - **Rank 1:** **Finland** (Score: **7.741**) — ranked happiest country in the world for the **7th consecutive year**.
+  - **Top 5:** Finland, Denmark, Iceland, Sweden, Israel.
+  - **Lowest Rank:** **Afghanistan** (Rank **143rd**, Score: 1.721), preceded by Lebanon and Lesotho.
+  - **United States & Germany:** Dropped out of the global Top 20 for the first time in WHR history (US ranked 23rd due to plummeting wellbeing among youth under 30).
+- **India’s Detailed Performance:**
+  - **Rank:** **126th** out of 143 nations (Score: **4.054**).
+  - Key Trend: Older age in India is associated with higher life satisfaction, countering global trends where youth happiness is typically higher than old age.
 
 ---
 
-## 45. NITI Aayog SDG India Index 2023–24 (4th Edition | Released July 2024)
-- **Publisher**: **NITI Aayog** (computes baseline progress towards 2030 Agenda across 16 SDGs using 113 national indicators).
-- **Composite National Score**: India’s overall composite score improved to **71** (up from 66 in 2020–21 and 57 in the 2018 baseline).
-- **Four Categorisation Tiers**:
-  - *Aspirant*: 0–49
-  - *Performer*: 50–64
-  - *Front-Runner*: 65–99
-  - *Achiever*: 100
-- **State Rankings (Overall Composite Score)**:
-  - **Top Performing States (Joint #1)**: **Uttarakhand** & **Kerala** (Score: **79** each).
-  - **Runner-up States**: **Tamil Nadu** (Score: 78, Rank 3), **Goa** (Score: 77, Rank 4), **Himachal Pradesh** (Score: 75, Rank 5).
-  - **Lowest Performing States**: **Bihar** (Score: **57** — lowest in India), **Jharkhand** (Score: 62), **Nagaland** (Score: 63), **Meghalaya** (Score: 63).
-- **Union Territory Rankings**:
-  - **Top UT**: **Chandigarh** (Score: **77**), followed by Jammu & Kashmir (74), Puducherry (74), Andaman & Nicobar (73), Delhi (72).
-- **Uttar Pradesh Performance Highlights**:
-  - **Score**: **67** (up from 60 in 2020–21; an improvement of **+7 points**).
-  - **National Rank**: **11th** overall among Indian States/UTs.
-  - **Category**: Upgraded to **'Front-Runner'** (65–99 score bracket).
-  - **Biggest National Leap**: Uttar Pradesh recorded the **highest absolute score increase (+25 points)** across the entire country compared to the 2018 baseline.
-  - **Perfect 100 Score**: UP achieved **100/100 (Achiever status) in SDG 7 (Affordable and Clean Energy)**, driven by rural electrification and PM Ujjwala / solar initiatives.
+### 5. World Press Freedom Index
+- **Publishing Agency:** **Reporters Without Borders (Reporters Sans Frontières - RSF)**, an international non-profit based in Paris. Released annually on **3 May (World Press Freedom Day)**.
+- **Evaluative Framework:** Evaluates press freedom across **5 Contextual Indicators**:
+  1. *Political Context:* Degree of political pressure, public support for media independence.
+  2. *Legal Framework:* Laws governing journalistic activity, defamation statutes, shield laws.
+  3. *Economic Context:* Concentration of media ownership, state advertising monopolies.
+  4. *Sociocultural Context:* Social constraints, religious taboos, discrimination against journalists.
+  5. *Security:* Physical safety, threats, arrests, arbitrary detentions, and impunity for violence against reporters.
+- **Global Score & Ranks:**
+  - **Rank 1:** **Norway** (Score: **91.89** — held #1 rank for 8 consecutive years).
+  - **Top 5:** Norway, Denmark, Sweden, Netherlands, Finland.
+  - **Bottom Rank:** **Eritrea** (Rank **180th**, Score: 16.60), preceded by Syria (179th), North Korea (178th), and China (172nd).
+- **India’s Standing:**
+  - **Rank:** **159th** out of 180 countries (Score: **31.28**).
+  - Categorization: Placed in the **"Very Serious Situation"** category (lowest qualitative bracket).
+  - Prior Year Comparison: 161st in 2023, 150th in 2022.
 
 ---
 
-## October 2026
-
-### Global Hunger Index (GHI) 2024/2026 | October Release
-
-**What happened**
-Humanitarian organisations **Concern Worldwide** (Ireland) and **Welthungerhilfe** (Germany) jointly released the **Global Hunger Index (GHI) Report**.
-
-**Core facts & India metrics**
-- **Publishers:** **Welthungerhilfe** and **Concern Worldwide**.
-- **India Rank:** **105th** out of **127 evaluated countries**.
-- **India GHI Score:** **27.3** — placing India in the **"Serious"** hunger severity category (scores between 20.0 and 34.9 are categorized as Serious).
-- **Four Standardized GHI Indicators:**
-  1. **Undernourishment:** **13.7%** of India's population has insufficient caloric intake.
-  2. **Child Stunting:** **35.5%** of children under 5 years suffer from low height-for-age (chronic undernutrition).
-  3. **Child Wasting:** **18.7%** of children under 5 years suffer from low weight-for-height (acute undernutrition) — flagged as one of the highest child wasting rates globally.
-  4. **Child Mortality:** **2.9%** under-five mortality rate.
-- **Regional Comparison:** India is ranked below several South Asian neighbours: Sri Lanka (56th), Nepal (68th), and Bangladesh (84th); but ranks above Pakistan (109th) and Afghanistan (116th).
-
-!!! trap "UPPCS GHI Traps"
-1. **Publisher Trap:** GHI is published by **Welthungerhilfe & Concern Worldwide**, NOT by FAO, UNICEF, or the World Bank.
-2. **Category Trap:** India's category is **"Serious"**, not "Alarming" (scores $\ge 35$) or "Moderate" ($10.0–19.9$).
+### 6. Corruption Perceptions Index (CPI)
+- **Publishing Body:** **Transparency International**, headquartered in Berlin, Germany.
+- **Scale & Meaning:** Scores 180 countries on a scale of **0 (Highly Corrupt)** to **100 (Very Clean)** based on perceptions of public sector corruption from 13 independent expert assessments and business surveys (e.g., World Bank, World Economic Forum).
+- **Global Findings:**
+  - **Rank 1 (Cleanest):** **Denmark** (Score: **90** — held rank 1 for 6 straight years), followed by Finland (87), New Zealand (85), and Norway (84).
+  - **Bottom Nations:** **Somalia** (Score: **11**, Rank 180), preceded by Venezuela (13), Syria (13), and South Sudan (13).
+  - Global Average: Stagnant at **43**, with over two-thirds of nations scoring below 50.
+- **India’s Position:**
+  - **Rank:** **93rd** out of 180 countries.
+  - **Score:** **39** (dropped from Score 40 and Rank 85 in the previous CPI edition).
+  - Regional Context: In South Asia, Bhutan ranked highest (Rank 26, Score 68); Pakistan ranked 133rd (Score 29); Bangladesh ranked 149th (Score 24).
 
 ---
 
-### Global Innovation Index (GII) 2024/2026 | WIPO | October 2026
-
-**What happened**
-The **World Intellectual Property Organization (WIPO)** published the **Global Innovation Index (GII)** (17th edition), assessing 133 global economies under the theme *"Unlocking the Promise of Social Entrepreneurship"*.
-
-**Core rankings & India's performance**
-- **Global Top 3 Economies:**
-  1. **Switzerland** (Rank #1 for the **14th consecutive year**).
-  2. **Sweden** (Rank #2).
-  3. **United States** (Rank #3).
-- **India's Global Rank:** **39th position** out of 133 economies (improving from 40th in 2023 and 81st in 2015) with an overall score of **38.3**.
-- **India's Key Distinctions:**
-  - **#1 in Central and Southern Asia** among all 10 evaluated regional economies.
-  - **#1 among all Lower-Middle-Income economies** globally.
-  - Recognized as an **"innovation overperformer"** relative to its level of economic development for **14 consecutive years**.
-  - Ranks **#1 in the world** in *ICT services exports* (as a percentage of total trade).
-- **India's Top S&T Clusters:** Four Indian clusters featured in the global top 100 Science & Technology hubs:
-  1. **Bengaluru** (56th)
-  2. **Delhi** (63rd)
-  3. **Chennai** (82nd)
-  4. **Mumbai** (84th).
+### 7. EIU Democracy Index
+- **Publishing Body:** **The Economist Intelligence Unit (EIU)**, research division of The Economist Group (London).
+- **Five Broad Categories (60 indicators total):**
+  1. Electoral process and pluralism
+  2. Functioning of government
+  3. Political participation
+  4. Political culture
+  5. Civil liberties
+- **Four Distinct Regime Types:**
+  - *Full Democracies:* Overall score $> 8.00$ (only ~24 countries, comprising ~7.8% of global population).
+  - *Flawed Democracies:* Score $> 6.00$ and $\le 8.00$ (includes India and the United States).
+  - *Hybrid Regimes:* Score $> 4.00$ and $\le 6.00$.
+  - *Authoritarian Regimes:* Score $\le 4.00$.
+- **Rankings:**
+  - **Rank 1:** **Norway** (Score: **9.81**, highest democratic score globally).
+  - **Top 5:** Norway, New Zealand, Iceland, Sweden, Finland.
+  - **Lowest Rank:** **Afghanistan** (Score: **0.26**, Rank 167), preceded by Myanmar (0.85) and North Korea (1.08).
+- **India’s Classification:**
+  - **Rank:** **41st** globally (Score: **7.18**).
+  - **Regime Classification:** **Flawed Democracy** (high score in Electoral Process: 8.67; lowest score in Political Culture: 5.00).
 
 ---
 
-### IMF World Economic Outlook (October 2026)
+### 8. Global Peace Index (GPI) & Global Terrorism Index (GTI)
+- **Publishing Agency:** **Institute for Economics and Peace (IEP)**, an independent global think tank based in Sydney, Australia.
+- **Global Peace Index (GPI) Architecture:**
+  - Ranks 163 independent states and territories (covering 99.7% of the world's population) using **23 qualitative and quantitative indicators**.
+  - **Three Domains:**
+    1. *Ongoing Domestic and International Conflict:* Duration of conflicts, internal conflict deaths, external conflict deaths.
+    2. *Societal Safety and Security:* Level of perceived criminality, homicide rates, incarceration rates, terrorism impact, violent demonstrations.
+    3. *Militarization:* Military expenditure as % of GDP, weapons exports/imports, heavy weapons capabilities.
+  - **Rankings:**
+    - **Most Peaceful Country:** **Iceland** (Score: **1.112** — continuously ranked #1 since 2008), followed by Ireland, Austria, and New Zealand.
+    - **Least Peaceful Country:** **Yemen** (Rank 163rd), replacing Afghanistan (162nd), preceded by Sudan, South Sudan, and Syria.
+    - **India's Performance:** **Rank 116th** (Score: **2.319**), reflecting a steady climb from 126th in the previous report.
+- **Global Terrorism Index (GTI) Architecture:**
+  - Comprehensive study analyzing the impact of terrorism across 163 countries over a 5-year weighted average (measuring incidents, fatalities, injuries, and hostages).
+  - **Most Impacted Country:** **Burkina Faso** took Rank 1 globally for the first time, overtaking Afghanistan (Rank 6), followed by Israel (Rank 2), Mali (Rank 3), and Pakistan (Rank 4).
+  - **Deadliest Terrorist Group:** Islamic State (IS) and its affiliates remained the deadliest global terror group, followed by Jama'at Nusrat al-Islam wal-Muslimin (JNIM) in the Sahel.
+  - **India's Standing:** **Rank 14th** (Score: **6.324**), placed among countries with 'High' impact of terrorism.
 
-**What happened**
-The **International Monetary Fund (IMF)** released its biannual **World Economic Outlook (WEO)** update titled *"Policy Pivot, Rising Threats"*.
+---
 
-**Core macroeconomic projections**
-- **India's GDP Growth:** Projected at **7.0%** for FY 2024–25 and **6.5%** for FY 2025–26, driven by resilient domestic consumption and public capex.
-- **Fastest-Growing Major Economy:** India retains its distinction as the **fastest-growing major economy in the world** (surpassing China's projected 4.8%).
-- **Global Growth:** Projected steady at **3.2%**.
+### 9. SIPRI Yearbook 2024–2026: Arms Transfers & Nuclear Armaments
+- **Publishing Agency:** **Stockholm International Peace Research Institute (SIPRI)**, Sweden.
+- **International Arms Transfers (5-Year Moving Average):**
+  - **World’s Largest Arms Importers:**
+    1. **India** — **#1 Importer globally** (accounted for **9.8%** of total global arms imports).
+    2. **Saudi Arabia** (8.4%)
+    3. **Qatar** (7.6%)
+    4. **Ukraine** (surged due to wartime military aid)
+    5. **Pakistan** (accounted for 4.2%, with 82% supplied by China)
+  - **India's Changing Supplier Dynamics:**
+    - *Russia:* Share in Indian arms imports dropped to **36%** (down from 76% in 2009–13). This marks the first five-year period since 1960–64 where Russia accounted for less than half of India's arms imports.
+    - *France:* Rose dramatically to **33%** of India's arms imports (propelled by Rafale fighter jet deliveries and Scorpene submarine tech).
+    - *United States:* Constituted **13%** of India's imports (Rank 3 supplier).
+  - **World’s Largest Arms Exporters:**
+    1. **United States** (42% of global exports — increased by 17%)
+    2. **France** (11% — overtook Russia for the first time in history to take Rank 2)
+    3. **Russia** (11% — exports collapsed by 53%)
+    4. **China** (5.8%)
+    5. **Germany** (5.6%)
+- **Global Nuclear Warhead Inventories (Total: ~12,121 Warheads):**
+  - Russia (5,580) and the USA (5,044) together control **~90%** of all nuclear warheads.
+  - China expanded its arsenal fastest, reaching **~500 warheads**.
+  - **India:** Estimated at **~172 nuclear warheads** (surpassed Pakistan’s inventory of ~170 warheads for the first time; expanding its nuclear triad).
+
+---
+
+### 10. Global Innovation Index (GII) & World Competitiveness Ranking
+- **Global Innovation Index (GII):**
+  - **Publishing Agency:** **World Intellectual Property Organization (WIPO)** (Geneva), in partnership with the Portulans Institute.
+  - **Two Sub-Indices & Seven Pillars:**
+    - *Innovation Input Sub-Index (5 pillars):* Institutions, Human Capital & Research, Infrastructure, Market Sophistication, Business Sophistication.
+    - *Innovation Output Sub-Index (2 pillars):* Knowledge & Technology Outputs, Creative Outputs.
+  - **Global Leaders:**
+    - **Rank 1:** **Switzerland** (Score: 67.5 — #1 for the **14th consecutive year**).
+    - **Top 5:** Switzerland, Sweden, United States, Singapore, United Kingdom.
+  - **India’s Spectacular Trajectory:**
+    - **Rank:** **39th** out of 133 economies (entered the **Global Top 40** for the first time in history).
+    - Longitudinal Rise: India surged from 81st in 2015 to 40th in 2023 and **39th in 2024**.
+    - Regional & Income Group Leadership:
+      - **Rank 1** among the 38 economies in the **Lower-Middle-Income group**.
+      - **Rank 1** among all 10 economies in **Central and Southern Asia**.
+    - Top Science & Technology (S&T) Clusters: Tokyo-Yokohama (#1 globally), Shenzhen-Hong Kong-Guangzhou (#2); India features 4 clusters in global top 100: **Bengaluru, Delhi, Chennai, and Mumbai**.
+- **World Competitiveness Ranking:**
+  - **Publishing Agency:** International Institute for Management Development (**IMD, Lausanne, Switzerland**).
+  - **Four Competitiveness Factors:** Economic Performance, Government Efficiency, Business Efficiency, Infrastructure (each factor evaluated through 5 sub-factors).
+  - **Rankings:**
+    - **Rank 1:** **Singapore** (reclaimed top rank), followed by Switzerland (#2) and Denmark (#3).
+    - **India:** Ranked **39th** out of 67 economies (improved from 40th in 2023).
+
+---
+
+### 11. Climate Change Performance Index (CCPI) & Environmental Indices
+- **Climate Change Performance Index (CCPI):**
+  - **Publishing Bodies:** Published annually by **Germanwatch**, the **NewClimate Institute**, and the **Climate Action Network (CAN)**. Evaluates 63 countries plus the EU (representing over 90% of global GHG emissions).
+  - **Four Assessment Categories & Weights:**
+    1. **Greenhouse Gas (GHG) Emissions:** **40%** weight
+    2. **Renewable Energy:** **20%** weight
+    3. **Energy Use:** **20%** weight
+    4. **Climate Policy:** **20%** weight
+  - **Unique Ranking Structure (Classic UPPCS Trap):**
+    - **Ranks 1, 2, and 3 are intentionally left BLANK** because no country in the world performed well enough across all four categories to qualify for a "Very High" rating on a path to restrict global warming below 1.5°C.
+    - **Rank 4:** **Denmark** (highest evaluated country globally), followed by Netherlands (Rank 5) and the United Kingdom (Rank 6).
+    - **Bottom Country:** **Iran** (Rank 67), Saudi Arabia (Rank 66).
+  - **India’s Performance:**
+    - **Rank:** **10th** globally (rated in the **"High"** performance bracket).
+    - Significance: India remains the **only G20 member nation** ranked in the global Top 10.
+- **IQAir World Air Quality Report:**
+  - Analyzes annual average $PM_{2.5}$ concentrations across 134 countries and territories (WHO annual guideline: $5\,\mu\text{g/m}^3$).
+  - **Most Polluted Countries Globally:**
+    1. **Bangladesh** ($79.9\,\mu\text{g/m}^3$)
+    2. **Pakistan** ($73.7\,\mu\text{g/m}^3$)
+    3. **India** ($54.4\,\mu\text{g/m}^3$ — over 10 times higher than WHO guideline)
+  - **Most Polluted Capital City:** **New Delhi** ranked as the world's most polluted capital city ($92.7\,\mu\text{g/m}^3$).
+  - **Most Polluted Metropolitan Area:** **Begusarai** (Bihar, India) was ranked the most polluted metropolitan area in the world ($118.9\,\mu\text{g/m}^3$).
+
+---
+
+## Detailed Institutional Dossiers: National Reports & State Rankings
+
+### 12. NITI Aayog SDG India Index 2023–24 (4th Edition)
+- **Nodal Agency:** **NITI Aayog**, in collaboration with the Ministry of Statistics and Programme Implementation (MoSPI) and the United Nations in India.
+- **Coverage & Scope:** Evaluates all 28 States and 8 UTs on **16 Sustainable Development Goals** across **113 target indicators** (SDG 14: Life Below Water is excluded from the overall composite score as it applies only to coastal states).
+- **Four Standard Achievement Tiers (Scores 0 to 100):**
+  - **Aspirant:** Score $0 - 49$ (Zero states currently in this tier).
+  - **Performer:** Score $50 - 64$.
+  - **Front Runner:** Score $65 - 99$ (Broad majority of states, including UP).
+  - **Achiever:** Score $= 100$ (Full SDG attainment).
+- **National Overview:** India's overall composite score rose to **71** in 2023–24, up from 66 in 2020–21 and 57 in 2018.
+- **State Rankings Master Board:**
+  - **Rank 1 (Joint):** **Uttarakhand** & **Kerala** (Composite Score: **79**).
+  - **Rank 3:** **Tamil Nadu** (Score: **78**).
+  - **Rank 4:** **Goa** (Score: **77**).
+  - **Rank 5:** Himachal Pradesh (Score: 76).
+  - **Bottom Performing States:**
+    - **Rank 28 (Lowest):** **Bihar** (Score: **57**).
+    - **Rank 27:** **Jharkhand** (Score: **62**).
+    - **Rank 26:** **Nagaland** (Score: **63**).
+- **Union Territory Standings:**
+  - **Rank 1 UT:** **Chandigarh** (Score: **77**).
+  - **Rank 2 UTs (Joint):** Puducherry, Delhi, and Jammu & Kashmir (Score: **74**).
+- **Uttar Pradesh Special Highlight:**
+  - Composite Score: **67** (firmly placed in the **Front Runner** category).
+  - Milestone: UP achieved the **highest point jump of any state in India (+25 points)** since the inaugural 2018 edition (where UP scored 42).
+  - Top Performing Goals for UP: SDG 6 (Clean Water & Sanitation) and SDG 7 (Affordable & Clean Energy).
+
+---
+
+### 13. Swachh Survekshan 2024–25 (MoHUA)
+- **Nodal Ministry:** Ministry of Housing and Urban Affairs (**MoHUA**). World's largest urban sanitation and cleanliness survey.
+- **National Winners (> 1 Lakh Population Category):**
+  - **Rank 1 (Joint):** **Indore** (Madhya Pradesh — awarded clean city crown for the **7th consecutive time**) and **Surat** (Gujarat).
+  - **Rank 3:** **Navi Mumbai** (Maharashtra).
+  - **Rank 4:** Visakhapatnam (Andhra Pradesh).
+  - **Rank 5:** Bhopal (Madhya Pradesh).
+- **National Winners (< 1 Lakh Population Category):**
+  - **Rank 1:** **Sasvad** (Maharashtra).
+  - **Rank 2:** **Patan** (Chhattisgarh).
+  - **Rank 3:** **Lonavala** (Maharashtra).
+- **Best Ganga Towns (UP Dominance):**
+  - **Rank 1:** **Varanasi** (Uttar Pradesh).
+  - **Rank 2:** **Prayagraj** (Uttar Pradesh).
+  - **Rank 3:** **Bijnor** (Uttar Pradesh).
+- **Best Performing States:**
+  - **Rank 1:** **Maharashtra**
+  - **Rank 2:** **Madhya Pradesh**
+  - **Rank 3:** **Chhattisgarh**
+  - *Uttar Pradesh:* Ranked **9th** overall in state performance.
+- **Special Category Winners:**
+  - *Safaimitra Surakshit Shehar (Safest for Sanitation Workers):* **Chandigarh**.
+  - *Best Cantonment Board:* **Mhow Cantonment** (Madhya Pradesh).
+
+---
+
+### 14. Vital Statistics & Demographic Bulletins (SRS & CRS)
+- **Sample Registration System (SRS) Bulletin 2024 (Data for 2022/23):**
+  - *Publishing Authority:* Office of the Registrar General & Census Commissioner, India (**ORGI**), Ministry of Home Affairs.
+  - **Infant Mortality Rate (IMR):**
+    - National Average: **28 per 1,000 live births** (Rural: 31, Urban: 19).
+    - Lowest IMR among Large States: **Kerala** (**6 per 1,000 live births**).
+    - Highest IMR among Large States: **Madhya Pradesh** (**43 per 1,000 live births**).
+    - *Uttar Pradesh IMR:* **38 per 1,000 live births** (significant improvement from 43 in 2018).
+  - **Maternal Mortality Ratio (MMR):**
+    - National Average: **97 per 100,000 live births** (India achieved National Health Policy target of <100; SDG target is <70 by 2030).
+    - Lowest MMR: **Kerala** (**19 per 100,000**), Maharashtra (33), Telangana (43).
+    - Highest MMR: **Assam** (195), Madhya Pradesh (173), **Uttar Pradesh** (~167).
+  - **Total Fertility Rate (TFR):**
+    - National TFR: **2.0 children per woman** (has dropped below the mathematical replacement fertility level of 2.1).
+    - States Still Above Replacement Level: **Bihar** (2.98), **Meghalaya** (2.91), **Uttar Pradesh** (**2.35**), and Jharkhand (2.26).
+- **Civil Registration System (CRS) Report 2023 (ORGI, Oct 2025):**
+  - *Registration Efficiency:* Level of birth registrations reached **96.3%**; death registrations reached **92.7%**.
+  - *Sex Ratio at Birth (SRB) based on Registered Births:*
+    - Highest SRB: **Ladakh** (1,000+), Arunachal Pradesh (985), Kerala (963).
+    - Lowest SRB: **Uttarakhand** (874), Punjab (882), Haryana (886).
+
+---
+
+### 15. NIRF India Rankings 2025 (10th Edition)
+- **Nodal Authority:** National Institutional Ranking Framework (**NIRF**), Ministry of Education (MoE).
+- **Five Core Evaluation Parameters (100 marks total):**
+  1. *Teaching, Learning & Resources (TLR)* — 30% weight
+  2. *Research and Professional Practice (RPC)* — 30% weight
+  3. *Graduation Outcomes (GO)* — 20% weight
+  4. *Outreach and Inclusivity (OI)* — 10% weight
+  5. *Perception (PR)* — 10% weight
+- **Category Champions:**
+  - **Overall Category:**
+    1. **IIT Madras** (Rank 1 for the **6th consecutive year**)
+    2. **IISc Bengaluru**
+    3. **IIT Bombay**
+    4. IIT Delhi
+    5. **IIT Kanpur** (Uttar Pradesh flagbearer at #5)
+  - **Top Universities:** 1. **IISc Bengaluru**, 2. JNU (New Delhi), 3. Jamia Millia Islamia.
+  - **Top Colleges:** 1. **Hindu College** (Delhi), 2. Miranda House (Delhi), 3. St. Stephen's College.
+  - **Top Engineering Institutions:** 1. **IIT Madras**, 2. IIT Delhi, 3. IIT Bombay, 4. **IIT Kanpur**.
+  - **Top Management Institutions:** 1. **IIM Ahmedabad**, 2. IIM Bangalore, 3. IIM Kozhikode.
+  - **Top Medical Institutions:** 1. **AIIMS New Delhi**, 2. PGIMER Chandigarh, 3. CMC Vellore.
+  - **State Public Universities Category (introduced 2024):** 1. **Anna University** (Chennai), 2. Jadavpur University (Kolkata).
 
 ---
 
 ## Practice Zone — UPPCS Format
 
-> **20 questions** for this sheet only — drill after you revise the months above.
-> Formats match UPPCS 2024–25: multi-statement, Match List, NOT-matched, A/R, chronology.
-> Full cross-topic index → [Practice Zone hub](15_Practice_Zone.md).
+#### Q1. Consider the following statements regarding the Human Development Index (HDI) published by the UNDP:
+1. The index is calculated as the arithmetic mean of three basic dimensions: Health, Education, and Income.
+2. The maximum cap for Gross National Income (GNI) per capita in the index is fixed at $75,000 (PPP).
+3. In the latest Human Development Report, India is categorized under the 'Medium Human Development' tier with an HDI score of 0.644.
+4. The Gender Inequality Index (GII) evaluates reproductive health, empowerment, and labour market participation.
 
-**Q1.** With reference to indices covered in 2026 Current Affairs, which of the following statements is/are correct?
+**Which of the statements given above are correct?**
+(a) 1, 2 and 3 only
+(b) 2, 3 and 4 only
+(c) 1 and 4 only
+(d) 1, 2, 3 and 4
 
-1. In the World Happiness Report coverage, Finland remained at the top.
-2. In Henley Passport Index 2026 coverage, Singapore was at the top and India was around rank 78.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Indices — publisher / top / India band.
-
-**Ans: C.** Publisher-style traps matter less here than top country + India band. Soft trap: swapping Singapore with Japan/Germany for passport rank 1.
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (b) 2, 3 and 4 only</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• <strong>Statement 1 is incorrect:</strong> The HDI is mathematically calculated as the <em>geometric mean</em> (cube root of the product of the three dimension indices), NOT the arithmetic mean. UNDP adopted the geometric mean in 2010 to ensure that poor performance in one dimension cannot be simply compensated by a high score in another.<br>
+• <strong>Statement 2 is correct:</strong> The minimum and maximum goalposts for GNI per capita are fixed at $100 and $75,000 (PPP 2017 USD) on a natural logarithmic scale.<br>
+• <strong>Statement 3 is correct:</strong> India scored 0.644 (Rank 134), which falls in the Medium Human Development bracket (0.550 to 0.699).<br>
+• <strong>Statement 4 is correct:</strong> GII assesses three dimensions across 5 indicators: maternal mortality ratio, adolescent birth rate, female parliamentary share, female secondary schooling, and female labour force participation.
+</div>
 
 ---
 
-**Q2.** With reference to March 2026 indices / reports coverage, which of the following statements is/are correct?
+#### Q2. With reference to the Global Hunger Index (GHI) 2024, consider the following statements:
+1. It is published jointly by the Food and Agriculture Organization (FAO) and UNICEF.
+2. Child Stunting and Child Wasting are given equal weightage of one-sixth (1/6) each in the final GHI score calculation.
+3. India was ranked 105th with a score of 27.3, placing it in the 'Serious' hunger bracket.
+4. The Government of India contested the report partly because three of the four indicators assess child undernutrition rather than whole-population hunger.
 
-1. World Happiness Report coverage put Finland at rank 1 and India around 116.
-2. Global Terrorism Index coverage named the Institute for Economics and Peace (IEP) as publisher and put Pakistan at the top.
+**Which of the statements given above are correct?**
+(a) 1, 2 and 3 only
+(b) 2, 3 and 4 only
+(c) 1, 3 and 4 only
+(d) 1, 2, 3 and 4
 
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Happiness Report + Global Terrorism Index.
-
-**Ans: C.** Publisher + top country + India band — classic indices checklist.
-
-</details>
-
----
-
-**Q3.** With reference to SOFI 2026, which of the following statements is/are correct?
-
-1. Hunger was estimated at about 645 million people (about 7.8%).
-2. Healthy diets were unaffordable for about 2.7 billion people in coverage.
-3. SOFI is released by the World Bank alone.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** SOFI 2026 hunger numbers.
-
-**Ans: A.** (3) false — SOFI is an FAO / IFAD / UNICEF / WFP / WHO family report, not World Bank alone. Trap: wrong publisher.
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (b) 2, 3 and 4 only</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• <strong>Statement 1 is incorrect:</strong> GHI is published jointly by two private humanitarian NGOs: <em>Welthungerhilfe (Germany)</em> and <em>Concern Worldwide (Ireland)</em>. It is NOT published by UN bodies like FAO or UNICEF (though GHI draws source data from UN databases).<br>
+• <strong>Statement 2 is correct:</strong> Undernourishment (1/3) + Child Mortality (1/3) + Child Stunting (1/6) + Child Wasting (1/6) = 1.0 total weight.<br>
+• <strong>Statement 3 is correct:</strong> India ranked 105th out of 127 countries with a score of 27.3 ('Serious' bracket: 20.0 to 34.9).<br>
+• <strong>Statement 4 is correct:</strong> The Ministry of Women and Child Development formally rebutted GHI on grounds of indicator disproportion (75% child-centric metrics) and unscientific telephonic opinion polls.
+</div>
 
 ---
 
-**Q4.** With reference to June 2026 ranking coverage, which of the following statements is/are correct?
+#### Q3. Which of the following statements regarding the NITI Aayog SDG India Index 2023–24 is/are correct?
+1. Uttarakhand and Kerala jointly secured the first rank among all States with a composite score of 79.
+2. Bihar recorded the lowest composite score among all States.
+3. SDG 14 (Life Below Water) is integrated into the composite score for all landlocked states based on inland water bodies.
+4. Uttar Pradesh achieved the largest point improvement (+25 points) in India since the index's baseline year (2018).
 
-1. MIT was at the top of QS coverage.
-2. IIT Delhi was around rank 118 in coverage.
-3. Future Skills Index coverage put India around rank 13.
+**Select the correct answer using the code given below:**
+(a) 1 and 2 only
+(b) 1, 2 and 4 only
+(c) 3 and 4 only
+(d) 1, 2, 3 and 4
 
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** QS rankings + Future Skills Index.
-
-**Ans: D.** Indices family — top + India/IIT band. Trap: writing IIT Bombay as the only IIT named.
-
-</details>
-
----
-**Q5.** With reference to the Henley Passport Index 2026, which of the following statements is/are correct?
-
-1. Singapore was at the top in coverage.
-2. India was around rank 78.
-3. The index is published by the World Economic Forum.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Henley Passport — publisher / top / India.
-
-**Ans: A.** (3) false — Henley & Partners (IATA data), not WEF. Publisher trap.
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (b) 1, 2 and 4 only</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• <strong>Statement 1 is correct:</strong> Uttarakhand and Kerala jointly topped the index with an identical composite score of 79.<br>
+• <strong>Statement 2 is correct:</strong> Bihar ranked 28th (lowest) among all states with a composite score of 57.<br>
+• <strong>Statement 3 is incorrect:</strong> SDG 14 applies exclusively to the 9 coastal states and is completely excluded from the national composite score calculation to prevent distortion for landlocked states.<br>
+• <strong>Statement 4 is correct:</strong> Uttar Pradesh’s score increased from 42 (in 2018) to 67 (in 2023–24), an absolute leap of +25 points, representing the fastest progression of any Indian state.
+</div>
 
 ---
 
-**Q6.** With reference to National Statistics Day 2026 coverage, which of the following statements is/are correct?
+#### Q4. In the Climate Change Performance Index (CCPI 2025), which of the following countries occupied the 1st, 2nd, and 3rd ranks?
+(a) Denmark, Sweden, and Norway
+(b) Switzerland, Finland, and Germany
+(c) No country was awarded ranks 1, 2, or 3
+(d) Iceland, New Zealand, and Costa Rica
 
-1. It is observed on 29 June (P. C. Mahalanobis birth anniversary).
-2. Theme in coverage: Unlocking the Potential of Administrative Data.
-3. It is observed on 29 July every year.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** National Statistics Day theme.
-
-**Ans: A.** (3) wrong date. Trap: colliding with World Population Day (11 July).
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (c) No country was awarded ranks 1, 2, or 3</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• The CCPI methodology reserves the top three ranks empty because no country in the world performs sufficiently well across all 4 categories (GHG emissions, Renewable energy, Energy use, Climate policy) to meet Paris Agreement 1.5°C targets.<br>
+• <strong>Denmark</strong> occupied Rank 4 (highest evaluated country).<br>
+• India occupied Rank 10 and was the sole G20 economy in the global top ten.
+</div>
 
 ---
 
-**Q7.** With reference to multidimensional poverty messaging in Budget 2026–27, which of the following statements is/are correct?
+#### Q5. Consider the following pairs of International Indices and their Publishing Organizations:
+1. World Happiness Report — United Nations Sustainable Development Solutions Network (UN SDSN)
+2. World Press Freedom Index — Amnesty International
+3. Global Innovation Index — World Intellectual Property Organization (WIPO)
+4. Corruption Perceptions Index — Transparency International
 
-1. The Budget speech locked a figure of about 25 crore people coming out of multidimensional poverty over years of programmes.
-2. That Budget-speech figure automatically replaces the need to fact publisher/method when a fresh MPI report is released.
+**How many of the above pairs are correctly matched?**
+(a) Only one pair
+(b) Only two pairs
+(c) Only three pairs
+(d) All four pairs
 
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Budget multidimensional poverty figure vs MPI publisher care.
-
-**Ans: D.** Speech figure ≠ full index methodology fact. Trap: treating every poverty number as NITI MPI.
-
-</details>
-
----
-
-**Q8.** Given below are two statements, one is labelled as Assertion (A) and the other as Reason (R).
-
-**Assertion (A):** Finland remained at rank 1 in the World Happiness Report 2026 coverage.
-
-**Reason (R):** India was placed around rank 116 in the same report coverage.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** A = Finland #1 Happiness; R = India ~116 — both true; R does not explain Finland’s rank.
-
-**Ans: A.** Two separate rank facts. Trap: picking D because both are from one report.
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (c) Only three pairs</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• <strong>Pair 1 is correctly matched:</strong> WHR is published by UN SDSN utilizing Gallup World Poll data.<br>
+• <strong>Pair 2 is incorrectly matched:</strong> World Press Freedom Index is published by <em>Reporters Without Borders (Reporters Sans Frontières - RSF)</em>, NOT Amnesty International.<br>
+• <strong>Pair 3 is correctly matched:</strong> GII is published by WIPO in partnership with the Portulans Institute.<br>
+• <strong>Pair 4 is correctly matched:</strong> CPI is published annually by Berlin-based Transparency International.
+</div>
 
 ---
 
-**Q9.** With reference to Global Terrorism Index 2026, which of the following statements is/are correct?
+#### Q6. According to the SIPRI Trends in International Arms Transfers Report, which of the following statements is INCORRECT?
+(a) India is the world's largest importer of major conventional arms.
+(b) Russia remains the supplier of more than 50% of India's total arms imports.
+(c) France overtook Russia to become the world's second-largest arms exporter.
+(d) The United States is the largest arms exporter in the world, accounting for over 40% of global exports.
 
-1. Publisher: Institute for Economics and Peace (IEP).
-2. Pakistan was reported at the top in this cycle.
-3. Publisher: World Bank.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** GTI publisher IEP.
-
-**Ans: A.** Wrong publisher.
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (b) Russia remains the supplier of more than 50% of India's total arms imports.</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• In the latest five-year period, Russia's share in Indian arms imports dropped sharply to <strong>36%</strong>, marking the first time since 1960–64 that Russia accounted for less than half of India's arms imports.<br>
+• France's share in India's arms imports surged to 33%, closing in on Russia.<br>
+• Statements (a), (c), and (d) are completely factually accurate.
+</div>
 
 ---
 
-**Q10.** With reference to QS World Future Skills Index coverage, which of the following statements is/are correct?
+#### Q7. With reference to the Swachh Survekshan 2024–25 awards, consider the following statements:
+1. Indore was declared the cleanest city (> 1 lakh population) for the seventh consecutive time, sharing the top rank with Surat.
+2. Sasvad in Maharashtra was awarded the cleanest city in the less than 1 lakh population category.
+3. Varanasi was ranked the #1 Best Ganga Town in India.
+4. Uttar Pradesh was declared the #1 Best Performing State in the overall national ranking.
 
-1. Top country: USA.
-2. India around rank 13.
-3. India around rank 1.
+**Which of the statements given above are correct?**
+(a) 1, 2 and 3 only
+(b) 1 and 4 only
+(c) 2, 3 and 4 only
+(d) 1, 2, 3 and 4
 
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** QS Future Skills USA top.
-
-**Ans: A.** (3) false.
-
-</details>
+<div class="answer-card">
+<strong>Correct Answer: (a) 1, 2 and 3 only</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• <strong>Statements 1, 2, and 3 are correct:</strong> Indore and Surat were joint #1 (>1 Lakh); Sasvad (Maharashtra) was #1 (<1 Lakh); Varanasi was #1 Best Ganga Town (followed by Prayagraj at #2).<br>
+• <strong>Statement 4 is incorrect:</strong> The #1 Best Performing State was <em>Maharashtra</em> (followed by Madhya Pradesh at #2 and Chhattisgarh at #3). Uttar Pradesh ranked 9th among states.
+</div>
 
 ---
 
-**Q11.** Which of the following statements is/are correct?
-
-1. World Population Day is 11 July.
-2. Theme locked youth hopes and aspirations language.
-3. It is observed on 29 June.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** World Population Day theme July.
-
-**Ans: A.** 29 June = Statistics Day.
-
-</details>
-
----
-
-**Q12.** With reference to the 16th Finance Commission, which of the following statements is/are correct?
-
-1. Report accepted for use from 2026–27 to 2030–31.
-2. Chairperson: Arvind Panagariya.
-3. Chairperson: N. K. Singh.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** 16th FC period.
-
-**Ans: A.** Wrong chair.
-
-</details>
-
----
-
-**Q13.** Which of the following statements is/are correct?
-
-1. Finland #1 messaging included a ninth-year streak in report notes.
-2. India around rank 116.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Happiness Finland ninth year messaging.
-
-**Ans: C.** Both true.
-
-</details>
-
----
-
-**Q14.** With reference to Henley Passport Index 2026, which of the following statements is/are correct?
-
-1. Singapore top with about 192 visa-free destinations in coverage.
-2. India around 56 visa-free destinations in coverage.
-3. India ranked 1 globally.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Henley visa-free soft numbers.
-
-**Ans: A.** (3) false.
-
-</details>
-
----
-
-**Q15.** With reference to SOFI 2026, which of the following statements is/are correct?
-
-1. It is released by five UN agencies including FAO.
-2. Hunger about 645 million (7.8%).
-3. It is a RBI monetary policy report.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** SOFI five UN agencies.
-
-**Ans: A.** (3) wrong.
-
-</details>
-
----
-
-**Q16.** Which of the following statements is/are correct?
-
-1. Census 2027 Phase 1 mascots locked as Pragati and Vikas.
-2. Outlay about ₹11,718 crore.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Census mascots Pragati Vikas.
-
-**Ans: C.** Both true — data mega-event.
-
-</details>
-
----
-
-**Q17.** Which of the following statements is/are correct?
-
-1. February compilations said UP topped a Deregulation 1.0 national ranking.
-2. Exact publisher should be locked from an official note before Match List.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** UP Deregulation ranking soft.
-
-**Ans: C.** Both true.
-
-</details>
-
----
-
-**Q18.** With reference to QS World University Rankings coverage, which of the following statements is/are correct?
-
-1. About 52 Indian institutions featured.
-2. MIT at the top.
-3. IIT Delhi around rank 10 globally.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** QS 52 Indian institutions soft.
-
-**Ans: A.** ~118 not 10.
-
-</details>
-
----
-
-**Q19.** Which of the following statements is/are correct for SOFI findings?
-
-1. Nutrient-dense foods drive most of the cost of a healthy diet in coverage.
-2. Healthy diets unaffordable for about 2.7 billion people.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Nutrient-dense foods drive healthy diet cost SOFI.
-
-**Ans: C.** Both true.
-
-</details>
-
----
-
-**Q20.** With reference to Sampoornata Abhiyan 2.0 in the indices sheet, which of the following statements is/are correct?
-
-1. It is a NITI drive, not a new global ranking product.
-2. questions may still mix it with ranking language.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Sampoornata not a global index.
-
-**Ans: C.** Both true.
-
-</details>
+#### Q8. Consider the following statements regarding the National Multidimensional Poverty Index (National MPI) released by NITI Aayog:
+1. It is based on the Alkire-Foster methodology and utilizes data from NFHS-5.
+2. It includes 12 indicators, adding Maternal Health and Bank Account to the 10 indicators of the Global MPI.
+3. Kerala recorded the lowest multidimensional poverty headcount ratio in India.
+4. Uttar Pradesh recorded the highest absolute reduction in the number of multidimensionally poor individuals among all States.
+
+**Which of the statements given above are correct?**
+(a) 1 and 2 only
+(b) 2, 3 and 4 only
+(c) 1, 3 and 4 only
+(d) 1, 2, 3 and 4
+
+<div class="answer-card">
+<strong>Correct Answer: (d) 1, 2, 3 and 4</strong><br><br>
+<strong>In-Depth Logic Breakdown:</strong><br>
+• All four statements are completely accurate.<br>
+• NITI Aayog customized the global 10-indicator framework into 12 indicators by adding Maternal Health (1/12 weight) and Bank Account (1/12 weight).<br>
+• Kerala had a poverty headcount ratio of just 0.55% (lowest in India).<br>
+• Uttar Pradesh lifted 3.43 crore individuals out of multidimensional poverty between 2015-16 and 2019-21, the highest in the country.
+</div>

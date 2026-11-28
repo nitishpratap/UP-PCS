@@ -171,23 +171,23 @@ hide:
 
 75. **Water vapour** is the strongest natural tropospheric greenhouse gas by volume, but mainly a climate **feedback**.
 
-76. Assertion (A): Dry air is about N₂ 78%, O₂ 21%, argon ~0.93%, CO₂ ~0.04%.
+76. **Permanent Atmospheric Constituents (Dry Air):** Nitrogen (N₂ ~78.08%), Oxygen (O₂ ~20.95%), Argon (Ar ~0.93%), and Carbon Dioxide (CO₂ ~0.04% / 420 ppm).
 
-77. Reason (R): Argon is a major greenhouse gas.
+77. **Argon is NOT a Greenhouse Gas:** Monatomic noble gases (Argon, Helium, Neon) and symmetric homonuclear diatomic gases (N₂, O₂) do not possess dipole moments and cannot absorb infrared radiation; Argon plays zero role in the greenhouse effect.
 
-78. Assertion (A): Stratospheric temperature rises with height largely because ozone absorbs UV.
+78. **Greenhouse Absorption Physics:** Polyatomic asymmetric gases (H₂O, CO₂, CH₄, N₂O, O₃, CFCs) absorb outgoing long-wave terrestrial infrared radiation; CO₂ is NOT the only radiation-absorbing gas.
 
-79. Reason (R): The ozone layer’s maximum concentration is in the stratosphere.
+79. **Vertical Thermal Inversion in Stratosphere:** Temperature rises with height in the stratosphere because the **Ozone Layer** (peak concentration at 20–30 km) absorbs incoming solar ultraviolet (UV-B and UV-C) radiation.
 
-80. Reason (R): The tropopause sits atop the troposphere neighbourhood.
+80. **Atmospheric Boundary Inversions:** The **Tropopause** is the isothermal transition boundary separating the turbulent troposphere below from the stable stratosphere above.
 
-81. Assertion (A): Temperature falls with height in the troposphere.
+81. **Normal Lapse Rate in Troposphere:** Temperature falls steadily with altitude in the troposphere at an average rate of **6.5°C per kilometre** (1°C per 165 metres).
 
-82. Reason (R): Temperature rises with height in the stratosphere.
+82. **Mesospheric Cold Trap:** The **Mesosphere** is the coldest thermal layer of Earth's atmosphere (plunging to -90°C), bounded above by the Mesopause.
 
-83. Assertion (A): Oxygen and helium are not greenhouse gases.
+83. **Atmospheric Heating Mechanism:** Earth's atmosphere is heated primarily from below by **re-radiated long-wave terrestrial infrared radiation**, rather than by direct incoming short-wave solar insolation.
 
-84. Reason (R): Only CO₂ among all atmospheric gases can ever affect radiation.
+84. **Ozone Layer Stratospheric Localization:** Over 90% of atmospheric ozone resides in the stratosphere as a vital planetary UV shield, whereas tropospheric ozone acts as a toxic secondary pollutant and greenhouse gas.
 
 ## 📊 Quick Reference Grid
 

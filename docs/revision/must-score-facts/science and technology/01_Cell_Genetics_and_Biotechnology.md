@@ -103,8 +103,8 @@ hide:
 39. Nitrogen is an essential constituent of **DNA, RNA, proteins, and chlorophyll**, but is **not** an essential constituent of ordinary **carbohydrates** (composed solely of C, H, and O).
 
 40. The **Cell Cycle** consists of Interphase ($G_1 
-ightarrow S 
-ightarrow G_2$) and M-Phase; **DNA replication and centriole duplication occur strictly during the S (Synthesis) phase**; chromosome number remains $2n$ while DNA content doubles from $2C$ to $4C$.
+→ S 
+→ G_2$) and M-Phase; **DNA replication and centriole duplication occur strictly during the S (Synthesis) phase**; chromosome number remains $2n$ while DNA content doubles from $2C$ to $4C$.
 
 41. **Mitosis** (equational division) occurs in somatic cells, yielding 2 genetically identical diploid ($2n$) daughter cells; metaphase is the best stage to study chromosome morphology and count; anaphase is the stage where sister chromatids separate.
 
@@ -123,7 +123,7 @@ ightarrow G_2$) and M-Phase; **DNA replication and centriole duplication occur s
 48. **Pleiotropy** is when a single gene influences multiple phenotypic traits (e.g., Phenylketonuria, Sickle-cell anaemia); **Polygenic inheritance** is when a single trait is controlled by three or more genes (e.g., human skin colour, human height).
 
 49. **Sickle-cell anaemia** is an autosomal recessive point mutation on chromosome 11: substitution of **Glutamic acid by Valine** at position 6 of the $eta$-globin chain ($GAG 
-ightarrow GUG$).
+→ GUG$).
 
 50. Sex-linked recessive disorders carried on the X chromosome include **Haemophilia** (bleeder's / royal disease, factor VIII or IX deficiency) and **Red-Green Colour Blindness** (Daltonism); males are affected far more frequently ($XY$) while females are usually carriers ($X^h X$).
 
@@ -542,7 +542,7 @@ ightarrow GUG$).
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (B)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** In sickle-cell anaemia, a transversion mutation ($GAG \rightarrow GUG$) substitutes hydrophilic Glutamic acid with hydrophobic Valine at position 6 of the $\beta$-globin polypeptide chain.
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> Logic:** In sickle-cell anaemia, a transversion mutation ($GAG → GUG$) substitutes hydrophilic Glutamic acid with hydrophobic Valine at position 6 of the $\beta$-globin polypeptide chain.
 
 **Ans: B.** Glutamic acid by Valine</div>
   </div>

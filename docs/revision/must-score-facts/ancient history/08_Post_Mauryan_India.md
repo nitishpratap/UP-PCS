@@ -158,8 +158,7 @@ c. 165–194 CE ── Yajna Sri Satakarni (Ship-motif coins; peak Roman maritim
 | Attribute | **Cheras** | **Cholas** | **Pandyas** |
 |---|---|---|---|
 | **Territory** | Kerala & Western Tamil Nadu (Kongu) | Kaveri Delta & Central TN (*Cholamandalam*) | Southern Tamil Nadu (Madurai & Tirunelveli) |
-| **Capital City** | **Vanji / Karur** | **Uraiyur** (textiles) $
-ightarrow$ **Poompuhar** | **Madurai** (on Vaigai river) |
+| **Capital City** | **Vanji / Karur** | **Uraiyur** (textiles)  →  **Poompuhar** | **Madurai** (on Vaigai river) |
 | **Royal Emblem** | **Bow and Arrow** (धनुष-बाण) | **Tiger** (बाघ) | **Two Carp / Fish** (दो मछलियां) |
 | **Premier Port** | **Muziris** & Tondi (Malabar) | **Poompuhar (Kaveripattinam)** | **Korkai** (Pearl fisheries) |
 | **Greatest Monarch** | **Senguttuvan** (Red Chera; Pattini cult) | **Karikala** (Kallanai Dam, Venni battle) | **Neduncheliyan** (Talaiyalanganam battle) |
@@ -184,9 +183,7 @@ ightarrow$ **Poompuhar** | **Madurai** (on Vaigai river) |
 
 1. **Post-Mauryan Imperial Ladder (North & Deccan):**
    - **Mnemonic:** **S - K - S**
-   - **Order:** **S**hunga (185 BCE) $
-ightarrow$ **K**anva (73 BCE) $
-ightarrow$ **S**atavahana.
+   - **Order:** **S**hunga (185 BCE)  →  **K**anva (73 BCE)  →  **S**atavahana.
 2. **The Sangam Muvendar Triad (Capitals & Emblems):**
    - **Chera** = **Bow** (Bows shoot from **V**anji)
    - **Chola** = **Tiger** (Tigers roar at **U**raiyur & **P**oompuhar)

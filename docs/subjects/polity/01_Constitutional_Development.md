@@ -5095,4 +5095,3 @@ D. 1 and 3
 24. Gandhi was **not** a CA member; election was **indirect PR-STV**, not UAF
 25. Minorities Sub-Committee chair = **H.C. Mukherjee** (Advisory Committee = Patel)
 26. **284** signed on **26 Nov 1949**; FR = **USA**; DPSP = **Ireland**; GOI **1935** = structural skeleton
-

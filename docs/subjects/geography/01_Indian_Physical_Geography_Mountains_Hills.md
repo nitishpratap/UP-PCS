@@ -461,13 +461,13 @@ D. 1, 2 and 3 are correct
 
 ##### B. West to East Sequence of Major Himalayan Peaks (पश्चिम से पूर्व चोटियां)
 > **West → East:**
-> **Nanga Parbat (8126 m, PoK/J&K)** $\to$ **Kamet (7756 m, Uttarakhand)** $\to$ **Nanda Devi (7816 m, Uttarakhand)** $\to$ **Dhaulagiri (8167 m, Nepal)** $\to$ **Annapurna (8091 m, Nepal)** $\to$ **Manaslu (8163 m, Nepal)** $\to$ **Cho Oyu (8188 m, Nepal)** $\to$ **Mt. Everest (8848.86 m, Nepal/Tibet)** $\to$ **Lhotse (8516 m, Nepal)** $\to$ **Makalu (8485 m, Nepal)** $\to$ **Kanchenjunga (8586 m, Sikkim)** $\to$ **Namcha Barwa (7782 m, Tibet/Arunachal)**
+> **Nanga Parbat (8126 m, PoK/J&K)** $→$ **Kamet (7756 m, Uttarakhand)** $→$ **Nanda Devi (7816 m, Uttarakhand)** $→$ **Dhaulagiri (8167 m, Nepal)** $→$ **Annapurna (8091 m, Nepal)** $→$ **Manaslu (8163 m, Nepal)** $→$ **Cho Oyu (8188 m, Nepal)** $→$ **Mt. Everest (8848.86 m, Nepal/Tibet)** $→$ **Lhotse (8516 m, Nepal)** $→$ **Makalu (8485 m, Nepal)** $→$ **Kanchenjunga (8586 m, Sikkim)** $→$ **Namcha Barwa (7782 m, Tibet/Arunachal)**
 
 ##### C. West to East Sequence of Arunachal / Purvanchal Foothills
-> **West → East:** **Dafla Hills (डफला)** $\to$ **Miri Hills (मिरी)** $\to$ **Abor Hills (अबोर्)** $\to$ **Mishmi Hills (मिशमी)**
+> **West → East:** **Dafla Hills (डफला)** $→$ **Miri Hills (मिरी)** $→$ **Abor Hills (अबोर्)** $→$ **Mishmi Hills (मिशमी)**
 
 ##### D. West to East Sequence of West Asian to Indian Ranges (UPPCS 2024 Paper Pattern)
-> **West → East:** **Pontic (Turkey)** $\to$ **Zagros (Iran)** $\to$ **Hindu Kush (Afghanistan)** $\to$ **Karakoram (Ladakh/Pak/China)**
+> **West → East:** **Pontic (Turkey)** $→$ **Zagros (Iran)** $→$ **Hindu Kush (Afghanistan)** $→$ **Karakoram (Ladakh/Pak/China)**
 
 ---
 

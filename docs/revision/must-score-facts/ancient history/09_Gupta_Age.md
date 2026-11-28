@@ -22,13 +22,7 @@ hide:
 
 ## 🎯 Consolidated Must-Score Facts
 
-1. The imperial Gupta dynasty runs: **Sri Gupta $
-ightarrow$ Ghatotkacha $
-ightarrow$ Chandragupta I $
-ightarrow$ Samudragupta $
-ightarrow$ Chandragupta II Vikramaditya $
-ightarrow$ Kumaragupta I $
-ightarrow$ Skandagupta**.
+1. The imperial Gupta dynasty runs: **Sri Gupta  →  Ghatotkacha  →  Chandragupta I  →  Samudragupta  →  Chandragupta II Vikramaditya  →  Kumaragupta I  →  Skandagupta**.
 
 2. **Sri Gupta** and **Ghatotkacha** held the subordinate feudal title **Maharaja**, indicating they were feudatories (likely of the Kushanas or Murundas).
 
@@ -100,12 +94,9 @@ ightarrow$ Skandagupta**.
 25. **Eran Stone Pillar Inscription of Bhanugupta (510 CE, MP)**: Mentions that king Bhanugupta and his noble general **Goparaja** fought a fierce battle against the Hunas; Goparaja fell on the field, and his devoted wife immolated herself on his funeral pyre — **the earliest dated epigraphic record of Sati in India**.
 
 26. **Gupta Administrative Structure**:
-    - **Empire (*Rajya*)** $
-ightarrow$ divided into **Provinces (*Bhuktis*)**, governed by **Uparikas** (appointed directly by the emperor).
-    - **Bhuktis** $
-ightarrow$ divided into **Districts (*Vishayas*)**, governed by **Vishayapatis**.
-    - **Vishayas** $
-ightarrow$ divided into sub-districts (**Vithis**), and finally into **Villages (*Gramas*)**, governed by the **Gramika** / *Gramadhyaksha* assisted by village elders (*Mahattaras*).
+    - **Empire (*Rajya*)**  →  divided into **Provinces (*Bhuktis*)**, governed by **Uparikas** (appointed directly by the emperor).
+    - **Bhuktis**  →  divided into **Districts (*Vishayas*)**, governed by **Vishayapatis**.
+    - **Vishayas**  →  divided into sub-districts (**Vithis**), and finally into **Villages (*Gramas*)**, governed by the **Gramika** / *Gramadhyaksha* assisted by village elders (*Mahattaras*).
 
 27. In district administration, the **Vishayapati** was advised by a representative advisory council (**Adhisthana-adhikarana**) composed of four leading municipal figures:
     - 1. **Nagara-sreshthi**: Chief of the city merchant guild / head banker.
@@ -305,19 +296,12 @@ c. 550 CE  ── Reign of Vishnugupta; End of the Imperial Gupta dynasty
 
 1. **Gupta Imperial Succession:**
    - **Mnemonic:** **C - S - C - K - S**
-   - **Order:** **C**handragupta I $
-ightarrow$ **S**amudragupta $
-ightarrow$ **C**handragupta II $
-ightarrow$ **K**umaragupta I $
-ightarrow$ **S**kandagupta.
+   - **Order:** **C**handragupta I  →  **S**amudragupta  →  **C**handragupta II  →  **K**umaragupta I  →  **S**kandagupta.
 2. **Samudragupta's Conquest Formula (Prayag Prashasti):**
-   - **North (Aryavarta)**: **9 Kings** $
-ightarrow$ **Uprooted** (*Prasabhoddharana*).
-   - **South (Dakshinapatha)**: **12 Kings** $
-ightarrow$ **Released & Restored** (*Grahana-Mokshanugraha*).
+   - **North (Aryavarta)**: **9 Kings**  →  **Uprooted** (*Prasabhoddharana*).
+   - **South (Dakshinapatha)**: **12 Kings**  →  **Released & Restored** (*Grahana-Mokshanugraha*).
 3. **The Two Chinese Pilgrims & Court Match:**
-   - **F** comes before **X** $
-ightarrow$ **F**a-Hien (Gupta / Chandragupta II) came before **X**uanzang (Harsha).
+   - **F** comes before **X**  →  **F**a-Hien (Gupta / Chandragupta II) came before **X**uanzang (Harsha).
 4. **Sudarshana Lake Dam Restorers:**
    - **Built by:** Chandragupta Maurya (**Pushyagupta**)
    - **Canals by:** Ashoka (**Tushaspha**)

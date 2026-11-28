@@ -4187,10 +4187,7 @@ Other open documents:
 
 | Department / Office | Official Designation / Term | Scope & Functions |
 |---|---|---|
-| **Provincial Tiers** | **Suba $
-ightarrow$ Sarkar $
-ightarrow$ Pargana $
-ightarrow$ Gram** | *Chakla* introduced under Shah Jahan as an intermediate administrative tier between Suba and Pargana (not identical to Sarkar). |
+| **Provincial Tiers** | **Suba  →  Sarkar  →  Pargana  →  Gram** | *Chakla* introduced under Shah Jahan as an intermediate administrative tier between Suba and Pargana (not identical to Sarkar). |
 | **Sarkar Officials** | **Faujdar & Amalguzar** | • **Faujdar:** Executive military & police head of Sarkar.<br>• **Amalguzar:** Chief revenue assessment & collection officer.<br>• **Bitikchi:** Revenue scribe & record keeper.<br>• **Khajandar:** District treasurer.<br>• **Kotwal:** Urban municipal police chief. |
 | **Central Ministries** | **Mir Bakshi & Diwan-i-Tan** | • **Mir Bakshi:** Head of military administration, inspects *dagh* (branding) and *chehra* (rolls), issues pay certificate (*Sarkhat*); called *Vetanadhikari* (Pay Master) by Jadunath Sarkar.<br>• **Diwan-i-Tan:** In charge of salaries and jagir allotments.<br>• **Muhtasib:** Censor of public morals, checks weights and measures, enforces Shariat canon law. |
 | **Standing Troops** | **Ahadis & Dakhilis** | • **Ahadi:** Gentlemen troopers recruited directly by the Emperor, paid by imperial treasury, served as royal bodyguards.<br>• **Dakhili:** Troops recruited and paid by imperial treasury but assigned to serve under various Mansabdars. |

@@ -57,13 +57,13 @@ hide:
 
 21. **Maiti Movement** (मैती आंदोलन) (Uttarakhand; pioneered by **Kalyan Singh Rawat**, mid-1990s) asks newly married couples to plant a sapling at the bride’s parental home — separate from Chipko.
 
-22. Reason (R): Appiko and Silent Valley are UP movements.
+22. **Geographical Separation of Movements:** **Appiko Movement** is strictly located in **Karnataka** (Western Ghats, Uttara Kannada), while **Silent Valley Movement** is strictly in **Kerala** (Palakkad district); neither is located in Uttar Pradesh.
 
-23. Reason (R): Same letters can mean different bodies.
+23. **Bishnoi Movement & Khejarli Martyrdom (1730):** Led by **Amrita Devi Bishnoi** in Khejarli village near Jodhpur, **Rajasthan**, where 363 Bishnois sacrificed their lives protecting sacred Khejri (*Prosopis cineraria*) trees; inspired India's modern Amrita Devi Bishnoi National Award for Wildlife Conservation.
 
-24. Reason (R): State alone often decides the key.
+24. **Silent Valley Movement (1970s–1980s):** Fought to prevent submergence of pristine tropical moist evergreen rainforests by a proposed hydroelectric dam across the **Kunthipuzha River** in Palakkad, Kerala; successfully protected the endangered **Lion-tailed Macaque**.
 
-25. Assertion (A): Khejarli martyrdom is Rajasthan Bishnoi memory.
+25. **Narmada Bachao Andolan (1985 onwards):** Grassroots mass movement led by **Medha Patkar** and **Baba Amte** across Madhya Pradesh, Maharashtra, and Gujarat opposing displacement caused by large dams on the Narmada River (primarily Sardar Sarovar Dam).
 
 ## 📊 Quick Reference Grid
 

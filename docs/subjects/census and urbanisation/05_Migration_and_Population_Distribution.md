@@ -73,7 +73,9 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
 
 | Confused Pair / Concept A | Confused Pair / Concept B | Trap / Crucial Difference Tested in UPPSC |
 | :--- | :--- | :--- |
-| **Arithmetic Density**: $rac{	ext{Total Population}}{	ext{Total Land Area}}$ | **Physiological Density**: $rac{	ext{Total Population}}{	ext{Net Cultivated Arable Land Area}}$ | **Trap**: Arithmetic density uses *total* geographical area; physiological density uses only *arable / cultivated* land area. Physiological density is always much higher than arithmetic density. |
+| **Arithmetic Density**: $
+rac{	ext{Total Population}}{	ext{Total Land Area}}$ | **Physiological Density**: $
+rac{	ext{Total Population}}{	ext{Net Cultivated Arable Land Area}}$ | **Trap**: Arithmetic density uses *total* geographical area; physiological density uses only *arable / cultivated* land area. Physiological density is always much higher than arithmetic density. |
 | **Highest Out-Migration State**: **Uttar Pradesh** (Origin) | **Highest In-Migration State**: **Maharashtra** (Destination) | **Trap**: UP is the #1 state where migrants *leave from*; Maharashtra (Mumbai/Pune) is the #1 state where migrants *arrive at*. |
 | **Largest Migration Stream (Overall)**: **Rural to Rural** (Female dominated) | **Largest Migration Stream for Economic Jobs**: **Rural to Urban** (Male dominated) | **Trap**: Overall migration is dominated by Rural $	o$ Rural (due to marriage). Employment-seeking migration is dominated by Rural $	o$ Urban. |
 | **Primary Reason for Female Migration**: **Marriage (66.7%)** | **Primary Reason for Male Migration**: **Work / Employment (38%)** | **Trap**: Two-thirds of women migrate due to marriage; over one-third of men migrate for employment. |
@@ -81,7 +83,7 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
 | **Highest Density State in 2001**: **West Bengal (903 / km²)** | **Highest Density State in 2011**: **Bihar (1,106 / km²)** | **Trap**: Bihar surpassed West Bengal in Census 2011 to take the 1st rank in density among States. |
 | **Ghost Villages (Almora & Pauri Garhwal)**: Mountainous out-migration | **Urban Congestion (Ghaziabad & Delhi)**: Destination in-migration pressure | **Trap**: Almora and Pauri Garhwal in Uttarakhand recorded *negative* decadal growth due to extreme out-migration. |
 | **Intra-District Migration**: Within the same district (62% of migrants) | **Inter-State Migration**: Across different States (12% of migrants) | **Trap**: The vast majority of migration in India is local and intra-district, not inter-state. |
-| **Agricultural Density**: $rac{	ext{Agricultural Workers}}{	ext{Net Cultivated Area}}$ | **Agricultural Population Density**: Total farm household members on arable land | **Trap**: Agricultural density measures the ratio of farm workers to farm land; high agricultural density indicates agricultural overcrowding and low labour productivity. |
+| **Agricultural Density**: $ rac{	ext{Agricultural Workers}}{	ext{Net Cultivated Area}}$ | **Agricultural Population Density**: Total farm household members on arable land | **Trap**: Agricultural density measures the ratio of farm workers to farm land; high agricultural density indicates agricultural overcrowding and low labour productivity. |
 | **One Nation One Ration Card (ONORC)**: Domestic food ration portability | **e-Shram Portal**: National database of unorganized & migrant labour | **Trap**: ONORC provides food grain portability across PDS ration shops; e-Shram is a digital registry issuing 12-digit UAN numbers. |
 
 </details>
@@ -104,10 +106,10 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
 
 | Density Type | Exact Mathematical Formula | Numerator | Denominator | Real-World Economic & Analytical Purpose |
 | :--- | :--- | :--- | :--- | :--- |
-| **Arithmetic Population Density** | $rac{	ext{Total Population}}{	ext{Total Geographical Area}}$ | Total headcount of people in the territory | Total land area (including barren, forest, urban, and arable land) in km² | Crude, universally reported standard density. (India 2011 = **382 persons / km²**; UP = **829 / km²**). |
-| **Physiological Density (Nutritional Density)** | $rac{	ext{Total Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Total population of the country | Only the net arable / cultivated agricultural land area | Measures true population pressure on food-producing arable land. Crucial for assessing carrying capacity. |
-| **Agricultural Density** | $rac{	ext{Total Agricultural Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Farmers + Cultivators + Agricultural Labourers | Only the net cultivated land area | Measures land-man ratio among farming workers. High agricultural density indicates severe disguised unemployment. |
-| **Economic Density** | $rac{	ext{Total Population}}{	ext{Total Economic Resources / Wealth Index}}$ | Total population | Monetary index of total productive capital and natural resource capacity | Reflects standard of living and resource adequacy relative to population. |
+| **Arithmetic Population Density** | $ rac{	ext{Total Population}}{	ext{Total Geographical Area}}$ | Total headcount of people in the territory | Total land area (including barren, forest, urban, and arable land) in km² | Crude, universally reported standard density. (India 2011 = **382 persons / km²**; UP = **829 / km²**). |
+| **Physiological Density (Nutritional Density)** | $ rac{	ext{Total Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Total population of the country | Only the net arable / cultivated agricultural land area | Measures true population pressure on food-producing arable land. Crucial for assessing carrying capacity. |
+| **Agricultural Density** | $ rac{	ext{Total Agricultural Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Farmers + Cultivators + Agricultural Labourers | Only the net cultivated land area | Measures land-man ratio among farming workers. High agricultural density indicates severe disguised unemployment. |
+| **Economic Density** | $ rac{	ext{Total Population}}{	ext{Total Economic Resources / Wealth Index}}$ | Total population | Monetary index of total productive capital and natural resource capacity | Reflects standard of living and resource adequacy relative to population. |
 
 ---
 
@@ -580,14 +582,19 @@ D. Children under 15
 </details>
 
 2. What is Agricultural Density in demographic geography?
-A. $rac{	ext{Total Rural Population}}{	ext{Total Forest Area}}$  
-B. $rac{	ext{Total Agricultural Population (Cultivators + Labourers)}}{	ext{Net Cultivated Land Area}}$  
-C. $rac{	ext{Total Food Grain Output}}{	ext{Total Population}}$  
-D. $rac{	ext{Number of Tractors}}{	ext{Total Cropped Area}}$  
+A. $
+rac{	ext{Total Rural Population}}{	ext{Total Forest Area}}$  
+B. $
+rac{	ext{Total Agricultural Population (Cultivators + Labourers)}}{	ext{Net Cultivated Land Area}}$  
+C. $
+rac{	ext{Total Food Grain Output}}{	ext{Total Population}}$  
+D. $
+rac{	ext{Number of Tractors}}{	ext{Total Cropped Area}}$  
 <details>
 <summary>Show answer</summary>
 
-**Ans: B. $rac{	ext{Total Agricultural Population (Cultivators + Labourers)}}{	ext{Net Cultivated Land Area}}$**  
+**Ans: B. $
+rac{	ext{Total Agricultural Population (Cultivators + Labourers)}}{	ext{Net Cultivated Land Area}}$**  
 **Logic:** Agricultural density measures the ratio of actual farm workers to net cultivated land, reflecting agricultural crowding and mechanisation levels.
 </details>
 
@@ -892,4 +899,3 @@ D. Dense equatorial rainforests
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

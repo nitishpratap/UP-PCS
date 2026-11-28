@@ -1965,7 +1965,7 @@ D. Barakar
 <details>
 <summary>Show answer</summary>
 
-**Ans: B.** Both North Koel (which joins the Son) and Barakar (which joins the Damodar $\to$ Hooghly) belong to the Ganga basin. Official BPSC answer was More than one of the above / (e). North Koel is a prime right-bank tributary of the Son.
+**Ans: B.** Both North Koel (which joins the Son) and Barakar (which joins the Damodar $→$ Hooghly) belong to the Ganga basin. Official BPSC answer was More than one of the above / (e). North Koel is a prime right-bank tributary of the Son.
 
 </details>
 
@@ -2697,7 +2697,7 @@ D. Mahanadi, Subarnarekha, Krishna, Godavari, Cauvery, Vaigai, Pennar
 <details>
 <summary>Show answer</summary>
 
-**Ans: A.** From North to South: Subarnarekha $\to$ Mahanadi $\to$ Godavari $\to$ Krishna $\to$ Pennar $\to$ Cauvery $\to$ Vaigai.
+**Ans: A.** From North to South: Subarnarekha $→$ Mahanadi $→$ Godavari $→$ Krishna $→$ Pennar $→$ Cauvery $→$ Vaigai.
 
 </details>
 
@@ -3289,7 +3289,7 @@ D. 1, 2, 4, 3
 <details>
 <summary>Show answer</summary>
 
-**Ans: A.** From North to South: Kishanganga (Jammu & Kashmir, ~34°N) $\to$ Ganga (Uttarakhand/UP/Bihar, ~25°–30°N) $\to$ Wainganga (Madhya Pradesh/Maharashtra, ~20°N) $\to$ Penganga (Maharashtra, ~19°N).
+**Ans: A.** From North to South: Kishanganga (Jammu & Kashmir, ~34°N) $→$ Ganga (Uttarakhand/UP/Bihar, ~25°–30°N) $→$ Wainganga (Madhya Pradesh/Maharashtra, ~20°N) $→$ Penganga (Maharashtra, ~19°N).
 
 </details>
 
@@ -3576,7 +3576,7 @@ D. Inland drainage only
 <details>
 <summary>Show answer</summary>
 
-**Ans: A.** One Khari river rises in Sirohi and joins the Western Banas (flowing into the Arabian Sea via Little Rann of Kutch); the other Khari rises near Pushkar and joins Banas $\to$ Chambal $\to$ Yamuna $\to$ Ganga $\to$ Bay of Bengal.
+**Ans: A.** One Khari river rises in Sirohi and joins the Western Banas (flowing into the Arabian Sea via Little Rann of Kutch); the other Khari rises near Pushkar and joins Banas $→$ Chambal $→$ Yamuna $→$ Ganga $→$ Bay of Bengal.
 
 </details>
 
@@ -3639,7 +3639,7 @@ D. Zanskar – Sutlej – Shyok – Spiti
 <details>
 <summary>Show answer</summary>
 
-**Ans: B.** From North to South: Shyok (Karakoram range) $\to$ Zanskar (Ladakh range) $\to$ Spiti (Himachal Pradesh) $\to$ Sutlej (Kinnaur/Punjab).
+**Ans: B.** From North to South: Shyok (Karakoram range) $→$ Zanskar (Ladakh range) $→$ Spiti (Himachal Pradesh) $→$ Sutlej (Kinnaur/Punjab).
 
 </details>
 

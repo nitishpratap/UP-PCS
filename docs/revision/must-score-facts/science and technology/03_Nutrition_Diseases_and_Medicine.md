@@ -14,7 +14,7 @@ hide:
 |---|---|---|
 | **2024–25** | WHO documented recurring **Nipah virus** cases in Kerala, localized to **Malappuram and Palakkad** districts. | Nipah virus is a zoonotic Henipavirus transmitted by fruit bats (genus ***Pteropus***); causes fatal acute encephalitis; **not** mosquito-borne. |
 | **2025** | Global malaria eradication push: WHO prequalified the second malaria vaccine **R21/Matrix-M** (developed by University of Oxford & Serum Institute of India). | Follows RTS,S/AS01 (Mosquirix); both target the circumsporozoite protein of *Plasmodium falciparum*. |
-| **Still Current** | **Sickle Cell Anaemia Elimination Mission** launched by Prime Minister from Shahdol, Madhya Pradesh, targeting elimination by **2047**. | Focuses on tribal populations; point mutation on chromosome 11 substituting Glutamic acid with Valine ($GAG \rightarrow GUG$). |
+| **Still Current** | **Sickle Cell Anaemia Elimination Mission** launched by Prime Minister from Shahdol, Madhya Pradesh, targeting elimination by **2047**. | Focuses on tribal populations; point mutation on chromosome 11 substituting Glutamic acid with Valine ($GAG → GUG$). |
 | **COVID Platform Facts** | Diverse COVID-19 vaccine platforms: **Covaxin** = Inactivated whole virus; **Covishield** = Non-replicating chimpanzee adenovirus vector; **Moderna / Pfizer** = mRNA nanoparticle; **Corbevax** = Protein subunit; **ZyCoV-D** = Plasmid DNA (world's first needle-free DNA vaccine, Zydus Cadila). | Frequently tested matching pair in state PSCs (UPPCS 2022 tested Sinovac = inactivated whole virus). |
 
 ## 🎯 Consolidated Must-Score Facts

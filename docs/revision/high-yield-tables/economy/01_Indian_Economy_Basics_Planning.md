@@ -1,413 +1,73 @@
----
-hide:
-  - toc
----
+# Topic 1 — Indian Economy Basics & Planning — High-Yield Tables
 
-# Indian Economy Basics Planning — High-Yield Tables
+## Table 1: The Twelve Five-Year Plans of India (1951–2017) Master Matrix
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">📈 Economy &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Indian Economy Basics Planning</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs
-
-| Year | Fact | Why it matters |
-|------|------|----------------|
-| **2026 (MoSPI)** | New National Accounts series with base year **2022–23** (released **27 Feb 2026**); replaces **2011–12**. | Real GDP uses 2022–23 prices; do not quote 2011–12 as current base. |
-| **2025 (NITI FHI)** | **Fiscal Health Index 2025** (FY **2022–23**): **Odisha** topped major States; **Uttar Pradesh** scored **45.9** (7th). | NITI index ranking + UP score stems. |
-| **2025 (UKPCS)** | NITI set up by **Cabinet resolution**; date is **1 Jan 2015** (not 2014); Chairperson is the **Prime Minister** (not President). | Only the resolution statement stands. |
-| **2025 (UKPCS)** | **11th Plan** keyed for **inclusive growth**. | 12th adds sustainable; do not swap. |
-| **2024** | India = **underdeveloped / developing** (textbook structure) + **mixed economy**. Keynes ≠ “Father of Economics”. | Adam Smith is the classical father tag. |
-| **2024** | Development = living standards / welfare; **per capita income growth alone is not enough**. | Growth ≠ development A/R. |
-| **2023 (UPPCS)** | **Voluntary social service** is **not** an economic activity. | Farming / transport / service are. |
-| **2015+** | **DMEO** (18 Sep 2015) is an attached office of **NITI Aayog** (PEO + IEO merged). | Monitor/evaluate GoI programmes — not PMO / Cabinet Secretariat. |
+| Plan & Period | Guiding Growth Model / Architect | Primary Strategic Focus / Objective | Target vs Actual Growth | Landmark Initiatives & Institutional Milestones |
+|:---|:---|:---|:---:|:---|
+| **First Plan (1951–56)** | **Harrod-Domar Model** (K.N. Raj) | **Agriculture, Price Stability, Irrigation, Power** | Target: 2.1% <br>**Actual: 3.6%** | Major river valley projects: **Bhakra Nangal, Damodar Valley (DVC), Hirakud**; Community Development Programme (CDP, 1952); Five IITs established |
+| **Second Plan (1956–61)** | **Nehru-Mahalanobis Model** (P.C. Mahalanobis) | **Rapid Industrialisation & Heavy / Basic Capital Goods** | Target: 4.5% <br>**Actual: 4.27%** | Industrial Policy Resolution (IPR 1956); Three steel plants set up with foreign aid: **Bhilai (USSR), Rourkela (Germany), Durgapur (UK)**; Atomic Energy Commission |
+| **Third Plan (1961–66)** | John Sandy & Sukhamoy Chakravarty | **Self-reliant & self-generating economy**; Agriculture & Wheat self-sufficiency | Target: 5.6% <br>**Actual: 2.84%** | **Most disastrous failure** due to Sino-Indian War (1962), Indo-Pak War (1965), and severe drought (1965–66); Bokaro Steel Plant (1964); FCI and CACP established |
+| **Plan Holidays (1966–69)** | Three Annual Plans | Agricultural crisis management; **Green Revolution** | Actual: 3.9% | Devaluation of Indian Rupee (June 1966); Launch of HYV Green Revolution seeds (MS Swaminathan / Norman Borlaug) |
+| **Fourth Plan (1969–74)** | **Ashok Rudra & A.S. Manne** (Gadgil Formula) | **Growth with Stability and Progressive Self-reliance** | Target: 5.7% <br>**Actual: 3.3%** | **Nationalisation of 14 major commercial banks (19 July 1969)**; Indo-Pak War (1971) & Bangladesh Liberation; Pokhran-I Nuclear Test (*Smiling Buddha*, 1974); Drought Prone Areas Programme |
+| **Fifth Plan (1974–79)** | **D.D. Dhar Model** | **Garibi Hatao (Poverty Eradication) & Self-reliance** | Target: 4.4% <br>**Actual: 4.8%** | **Garibi Hatao slogan**; 20-Point Programme (1975); Minimum Needs Programme (MNP); Regional Rural Banks (RRBs, 2 Oct 1975); Terminated 1 year early (1978) by Janata Party |
+| **Rolling Plan (1978–80)** | Prof. Gunnar Myrdal concept (D.T. Lakdawala) | Flexible annual revisions | Actual: ~3.4% | Introduced by Morarji Desai Janata Government; rejected when Congress returned to power in 1980 |
+| **Sixth Plan (1980–85)** | Investment model (shifting from Harrod-Domar) | **Direct attack on poverty; economic liberalisation beginnings** | Target: 5.2% <br>**Actual: 5.66%** | **Nationalisation of 6 more commercial banks (1980)**; NABARD established (**12 July 1982**, Shivaraman Committee); EXIM Bank (1982); IRDP, NREP, TRYSEM launched |
+| **Seventh Plan (1985–90)** | Pranab Mukherjee / Long-Term Fiscal Policy | **Food, Work, and Productivity**; Social justice | Target: 5.0% <br>**Actual: 6.01%** | Jawahar Rozgar Yojana (JRY, 1989); SEBI established (1988); First time the private sector received priority capital outlay over public sector |
+| **Annual Plans (1990–92)** | Fast crisis management | Severe BOP balance-of-payments crisis; Forex drop | Actual: ~3.4% | Gold pledged with Bank of England; **New Economic Policy (LPG reforms: Liberalisation, Privatisation, Globalisation)** announced July 1991 (Manmohan Singh / Narasimha Rao) |
+| **Eighth Plan (1992–97)** | **John W. Miller Model** (Rao-Manmohan era) | **Human Resource Development** (Employment, Education, Health) | Target: 5.6% <br>**Actual: 6.68%** | Launch of Mid-Day Meal Scheme (15 Aug 1995); National Social Assistance Programme (NSAP); India joined the World Trade Organization (**WTO, 1 Jan 1995**) |
+| **Ninth Plan (1997–2002)** | Output-Capital Model | **Growth with Social Justice and Equity** | Target: 6.5% <br>**Actual: 5.35%** | Swarna Jayanti Gram Swarozgar Yojana (SGSY, 1999); Pradhan Mantri Gram Sadak Yojana (PMGSY, Dec 2000); Sarva Shiksha Abhiyan (2001); Hit by 1997 East Asian Crisis & 1998 sanctions |
+| **Tenth Plan (2002–07)** | Target-driven monitorable targets | **Doubling per capita income in 10 years; reduction of poverty** | Target: 8.0% <br>**Actual: 7.58%** | Fiscal Responsibility & Budget Management Act (**FRBM Act, 2003**); Launch of **MGNREGA Act, 2005** (operationalized Feb 2006); National Rural Health Mission (NRHM, 2005) |
+| **Eleventh Plan (2007–12)** | C. Rangarajan / Planning Commission | **Towards Faster and More Inclusive Growth** | Target: 9.0% <br>**Actual: 7.9%** | Highest growth achieved among all plans (7.9%); Right to Education Act (RTE 2009); National Skill Development Mission; Aadhar project (UIDAI 2009) |
+| **Twelfth Plan (2012–17)** | Montek Singh Ahluwalia | **Faster, More Inclusive, and Sustainable Growth** | Target: 8.0% | **Last Five-Year Plan of India**; Planning Commission dissolved (Aug 2014); NITI Aayog established **1 January 2015** |
 
 ---
 
+## Table 2: Historical Pre-Independence & Early Post-Independence Planning Blueprints
 
-### High-Yield Data: Distinguishing Fact
-
-| A | B | Distinguishing fact |
-|---|---|---|
-| **Growth** | **Development** | Output / income rise vs broader welfare / living standards |
-| **GDP** | **GNP** | Domestic territory vs residents + NFIA |
-| **Nominal GDP** | **Real GDP** | Current prices vs constant prices |
-| **GDP deflator** | **CPI** | Output-price index vs retail consumer basket (Topic 4) |
-| **Planning Commission** | **NITI Aayog** | Plan allocation body vs think tank from 2015 |
-| **NITI Chairperson** | **President** | PM chairs NITI; President does not |
-| **NITI date 2015** | **2014** | 1 January 2015 correct |
-| **NITI full-time Chair** | **full-time Vice-Chair** | PM is ex-officio Chair; VC is the full-time head |
-| **Economic & Social Planning** | **Union / State List** | Concurrent List (List-III), not exclusive Union/State |
-| **NDC** | **NITI Governing Council** | 1952 Plan-approval apex vs post-2015 CM forum; NDC not formally abolished |
-| **DMEO** | **PMO / Cabinet Secretariat** | Attached office of **NITI** (18 Sep 2015) |
-| **Finance Commission** | **Planning Commission** | Constitutional (Art. 280) vs non-constitutional Plan body |
-| **Imperative planning** | **Indicative planning** | Command replaces market vs State guides the market |
-| **11th Plan inclusive** | **12th Plan sustainable+inclusive** | Inclusive slogan vs adds sustainable |
-| **Plan Holiday 1966–69** | **Rolling Plan 1978–80** | Three Annual Plans after Third vs Janata yearly revision |
-| **Garibi Hatao slogan (1971)** | **Fifth Plan objective** | Election slogan in Fourth-Plan years vs Plan twin goal in Fifth |
-| **Bombay Plan** | **Gandhian Plan** | Industrialists / state-led industry vs Agarwal / village–cottage |
-| **Adam Smith** | **Keynes** | Father of Economics vs father of modern macro |
-| **Mixed economy** | **Pure capitalist / socialist** | Both sectors present vs one-pole ideal types |
-| **Rajiv first-phase reforms** | **1991 LPG** | Mid-80s delicensing wave vs systemic crisis reforms |
-| **Governors in NITI GC** | **CMs / Lt Governors** | Governors not GC members; CMs and Lt Govs are |
-| **National Income** | **NNPmp** | NI = NNP at **factor cost**, not market price alone |
-| **Nominal GDP** | **Real GDP base year** | Current prices vs constant **2022–23** prices (from Feb 2026) |
-| **Hindu rate** | **Population growth** | Raj Krishna NI/GDP ~3.5% tag — not population |
-| **Real sector** | **Financial sector** | Crops/textiles vs bank lending / Masala bonds |
-| **Stabilisation** | **Structural adjustment** | Short-term demand vs long-term supply-side |
-| **Naoroji** | **V.K.R.V. Rao** | First NI estimate vs first scientific NI |
-| **High COR** | **Low COR** | High capital per output slows growth despite savings |
-| **Gadgil–Mukherjee** | **Finance Commission formula** | Plan assistance weights (pop. 60%) vs tax-devolution FC |
+| Planning Blueprint / Initiative | Year | Key Proponent / Architect | Core Strategy & High-Yield Exam Detail |
+|:---|:---:|:---|:---|
+| **Planned Economy for India** | **1934** | **Sir M. Visvesvaraya** | **First systematic blueprint for Indian planning**; proposed doubling national income in 10 years through heavy industrial investment |
+| **National Planning Committee (NPC)** | **1938** | Set up by **Subhash Chandra Bose** (INC President, Haripura); Chaired by **Jawaharlal Nehru** | First official political effort towards structured planning; emphasized state control of basic defense and key industries |
+| **The Bombay Plan** | **1944** | **8 Leading Industrialists** (J.R.D. Tata, G.D. Birla, Ardeshir Dalal, Purshotamdas Thakurdas, etc.) | *A Plan of Economic Development for India*; proposed 15-year plan to double per capita income; advocated significant state sector role |
+| **The Gandhian Plan** | **1944** | **Shriman Narayan Agarwal (S.N. Agarwal)** | Emphasized agricultural decentralisation, cottage industries, rural self-sufficiency, and village swaraj; opposed heavy mechanization |
+| **The People's Plan** | **1945** | **M.N. Roy** (on behalf of Indian Federation of Labour) | 10-year plan emphasizing socialised agriculture and consumer goods production under strict state ownership |
+| **The Sarvodaya Plan** | **1950** | **Jayaprakash Narayan (JP)** | Inspired by Gandhi & Vinoba Bhave's Bhoodan; emphasized agriculture, small-scale industries, land reforms, and decentralized planning |
 
 ---
 
-## Must-score drill — plans and institutions
+## Table 3: Institutional Comparison — Planning Commission vs NITI Aayog
 
-| Item | Tag |
-|---|---|
-| Economic & Social Planning | Concurrent List (List-III) |
-| Planning Commission | Cabinet resolution, 15 Mar 1950; advisory / quasi-political |
-| Ashok Chandra tag | Planning Commission = Economic Cabinet |
-| NDC | 6 Aug 1952; PM Chair; final FYP approval |
-| NITI start | 1 Jan 2015; Cabinet resolution; PM Chair |
-| First NITI VC / CEO | Arvind Panagariya / Sindhushree Khullar |
-| DMEO | Attached to NITI; 18 Sep 2015 (PEO+IEO) |
-| SDG nodal | NITI Aayog |
-| AIM | NITI Aayog |
-| Imperative vs indicative | Command replaces market vs guides market |
-| Gadgil–Mukherjee | Population 60% highest weight |
-| 1st Plan | Agriculture / irrigation; Harrod–Domar |
-| 2nd Plan | Heavy industry / Mahalanobis / socialistic pattern |
-| Plan Holiday | 1966–69 |
-| Rolling Plan | 1978–80; Janata; Myrdal teaching |
-| 5th Plan | Garibi Hatao + self-reliance; ended early |
-| 7th Plan | Food, Work and Productivity |
-| 8th Plan | Human development core; infrastructure thrust |
-| 9th Plan | Growth with Social Justice and Equity; WCP |
-| 11th Plan | Inclusive growth; 2007–12 |
-| 12th Plan | Faster, more inclusive and sustainable; 2012–17 last FYP |
-| NPC 1938 | Bose sets up; Nehru chairs |
-| Bombay Plan 1944 | Tata, Birla, Shri Ram… — not Dhirubhai Ambani |
-| Gandhian Plan | Sriman Narayan Agarwal |
-| Sarvodaya Plan | Jayaprakash Narayan |
-| Vision 2020 | S.P. Gupta Committee |
-| Fiscal Health Index 2025 | Odisha top; UP 45.9 |
-| Innovation Index 2019 | Karnataka (major States) |
-| National Income (old key) | NNP at factor cost |
-| Mixed economy | Public + private |
-| Hindu rate | Raj Krishna; NI/GDP ~3.5% |
-| Base year (now) | 2022–23 (from Feb 2026) |
-| NI release | NSO (MoSPI) |
-| First NI / scientific NI | Naoroji / V.K.R.V. Rao |
-| Lowest State PCI | Bihar |
-| Largest State economy | Maharashtra |
+| Institutional Parameter | Planning Commission (योजना आयोग) | NITI Aayog (नीति आयोग) | High-Yield UPPSC Exam Lock |
+|:---|:---|:---|:---|
+| **Date of Establishment** | **15 March 1950** (Dissolved 17 August 2014) | **1 January 2015** (Cabinet Resolution) | Both are **non-constitutional, extra-statutory** advisory bodies |
+| **Full Nomenclature** | Planning Commission of India | **National Institution for Transforming India** | NITI stands for National Institution for Transforming India |
+| **Planning Paradigm** | **Top-Down Approach** ("One-size-fits-all" centralized command) | **Bottom-Up Approach** (Cooperative & Competitive Federalism) | States play an active decision-making role in NITI Aayog |
+| **Governing / Collective Body** | National Development Council (**NDC**, formed 6 Aug 1952) | **Governing Council** (PM, all Chief Ministers, and UT Lt. Governors) | CMs are direct statutory members of NITI Governing Council |
+| **Financial Allocation Powers** | Allocated central funds and approved State annual budgets | **Zero fund allocation power**; fund devolution rests with Finance Ministry | NITI Aayog is strictly a think-tank and policy reform body |
+| **Role of States** | States were passive recipients attending annual budget meetings | States are equal stakeholders and co-architects of national policy | Promotes "Team India" hub and Knowledge & Innovation hub |
+| **Long-Term Planning Framework** | Five-Year Plans (1951–2017) | **15-Year Vision Document**, 7-Year Strategy, and 3-Year Action Agenda | Replaced the 5-year cycle with 15-year perspective vision |
 
 ---
 
+## Table 4: Landmark Expert Committees on Poverty Estimation in India
 
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Adam Smith is commonly called the Father of Economics. J.M. Keynes is the father of modern macroeconomics, not the blanket “Father of Economics” tag.
-- **Exam Anchor:** Voluntary social service is not an economic activity; farming, transport and market services are.
-- **Exam Anchor:** Economic growth is a rise in real output / real income. The best single sign among options is a sustained rise in real per capita income.
-- **Exam Anchor:** Economic development is broader — living standards, welfare, health, education, inequality and poverty outcomes.
-- **Exam Anchor:** Hindu rate of growth (Prof. Raj Krishna) = stagnant National Income / GDP growth around ~3.5% from the 1950s to early 1980s.
-- **Exam Anchor:** GDP is the market value of all final goods and services produced within the domestic territory in a period.
-- **Exam Anchor:** GNP / GNI adjusts domestic product for net factor income from abroad (NFIA): roughly GNP = GDP + NFIA.
-- **Exam Anchor:** NDP = GDP − depreciation (never GDP + depreciation). NNP = GNP − depreciation. Also NNP = GDP + NFIA − depreciation.
+| Expert Committee | Year Submitted | Consumption Basket & Methodology | Poverty Line Threshold | All-India Poverty Headcount Ratio |
+|:---|:---:|:---|:---|:---:|
+| **Y.K. Alagh Task Force** | **1979** | Minimum calorie intake per capita per day: **2,400 kcal in rural** areas and **2,100 kcal in urban** areas | Based on 1973–74 prices: ₹49.09 (Rural) / ₹56.64 (Urban) per capita per month | ~54.9% (1973–74 baseline) |
+| **D.T. Lakdawala Committee** | **1993** | Calorie intake benchmark retained; disaggregated into **State-specific poverty lines** using CPI-AL (rural) and CPI-IW (urban) | State-specific price indices; no uniform national consumption basket | 36.0% (1993–94) |
+| **Suresh Tendulkar Committee** | **2009** | Moved away from pure calories to **Mixed Reference Period (MRP)** basket including nutrition, health, and education | **₹27.20 per day in rural** areas; **₹33.30 per day in urban** areas (2011–12 prices: ₹816 rural / ₹1,000 urban per month) | **21.9%** (2011–12) <br>(Rural: 25.7%, Urban: 13.7%) |
+| **C. Rangarajan Committee** | **2014** | Modified Mixed Reference Period (MMRP); separate nutrient and non-food fat/protein normative minimums | **₹32 per day in rural** areas; **₹47 per day in urban** areas (2011–12 prices: ₹972 rural / ₹1,407 urban per month) | **29.5%** (2011–12) <br>(Rural: 30.9%, Urban: 26.4%) |
 
 ---
 
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Which of the following is a Nodal Institution for implementation of Sustainable Development Goals in India?
-
-A. Planning Commission
-B. Disinvestment Commission
-C. NITI Aayog
-D. Finance Commission
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** It is established with the aim to achieve SDGs with cooperative federalism
-
-**Ans: C.** NITI Aayog is the Nodal Institution for implementation of Sustainable Development Goals (SDGs) in India.
-
-</details>
-
-**Q2.**
-
-Who was the first Vice-Chairman of the NITI Aayog?
-
-A. Arvind Panagariya
-B. Raghuram Rajan
-C. Chandrashekhara Subramanyam
-D. Rajiv Kumar
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Indian economist Ashok Kumar Lahiri is currently (since 8 May, 2026) the Vice-Chairman of the NITI Aayog, in the rank and status of a Cabinet Minister.
-
-**Ans: A.** Arvind Panagariya, served as first Vice-Chairman of the NITI Aayog between January, 2015 and August, 2017.
-
-</details>
-
-**Q3.**
-
-As per the latest report of the NITI Aayog, which ofthe following States has emerged as the fastest growingeconomy in India in 2014-15?
-
-A. Madhya Pradesh
-B. Maharashtra
-C. Bihar
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** s per the data of Ministry of Statistics and Programme Implementation, the highest growth rate of Gross State Domestic Product at constant Prices (2011-12 series) in the year 2023-24 was in Assam (12.00%) and Bihar (1……
-
-**Ans: C.** Bihar
-</details>
-
-**Q4.**
-
-Who opposed Planned Development in India?
-
-A. Mahatma Gandhi
-B. Jawaharlal Nehru
-C. Indira Gandhi
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** His basic idea was to use local resources and a local workforce for the production of commodities for local consumption to the extent possible, with minimal dependence on th
-
-**Ans: A.** of self-reliance was of simple living and self-sufficiency.
-
-</details>
-
-**Q5.**
-
-In which one of the following years ‘Rolling Plan' was in operation in India ?
-
-A. 1968-69
-B. 1978-79
-C. 1988-89
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Rolling Plan operated under the Janata government around 1978–80 (yearly target revision); do not confuse with Plan Holiday 1966–69 — 1978-79
-
-**Ans: B.** 1978-79
-</details>
-
-**Q6.**
-
-Year Which one of the following is the period ofthe 12th Five Plan ?
-
-A. 2011-2016
-B. 2012-2017
-C. 2013-2018
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Twelfth Five Year Plan period is 2012–2017 — the last FYP before NITI’s vision–strategy–action style — 2012-2017
-
-**Ans: B.** 2012-2017
-</details>
-
-**Q7.**
-
-During the 12th Five Year Plan, the growth rate of agriculture, forestry and fish farming has been estimated to be:
-
-A. 3.5%
-B. 4.0%
-C. 5.0%
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Twelfth Plan targeted about 4% growth for agriculture, forestry and fisheries — 4.0%
-
-**Ans: B.** 4.0%
-</details>
-
-**Q8.**
-
-The theme of the Approach Paper of the Eleventh Five Year Plan has been :
-
-A. Indicative Planning
-B. Growth with Social Justice
-C. Towards faster and more Inclusive growth
-D. Planning for prosperity
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Eleventh Plan Approach theme: Towards Faster and More Inclusive Growth — Towards faster and more Inclusive growth
-
-**Ans: C.** Towards faster and more Inclusive growth
-</details>
-
-**Q9.**
-
-According to the Approach Paper of the 11th Five Year Plan, with the achievement of targeted growth rate and population growing at 1.5 percent per annum, the real income of the average Indian would double in :
-
-A. 5 years
-B. 10 years
-C. 15 years
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Economic & Social Development
-
-**Ans: B.** opulation growing at 1.5 percent the real income ofthe average Indian would double in ten years.
-
-</details>
-
-**Q10.**
-
-The largest increase of employment opportunities during the Eleventh Five Year Plan has been expected in:
-
-A. Agriculture
-B. Construction
-C. Manufacturing
-D. Transport and communication
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Expectations for increase of employment opportunities in other sectors during the 11th Plan were as follows: Transport and Communication (7.6%), Man
-
-**Ans: B.** During the Eleventh Five Year Plan, the maximum growth in employment opportunities was expected in the construction sector (8.27%).
-
-</details>
-
-**Q11.**
-
-In the Eleventh Five Year Plan highest allocation has been made for :
-
-A. Energy sector
-B. Physical infrastructure
-C. Agriculture and irrigation
-D. Education
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Thus, among the given options, option
-
-**Ans: A.** In the 11th Five Year Plan, highest allocation had been made for social services followed by the energy sector.
-
-</details>
-
-**Q12.**
-
-Reducing the gender gap in literacy to 10 percentage points by 2011-12. Increasing the percentage of each cohort going to higher education from the present 10% to 15% by 2011-12. How many IITs (Indian Institute of Technology) will be set up in the Eleventh Five Year Plan?
-
-A. 8.0 percent
-B. 8.5 percent
-C. 9.0 percent
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** te achieved during the Plan period was 8.0 percent — 9.0 percent
-
-**Ans: C.** 9.0 percent
-</details>
-
-**Q13.**
-
-The annual growth rate of the economy as envisaged in the mid-term appraisal of the 10th plan is:
-
-A. 7.0 percent
-B. 7.5 percent
-C. 8.0 percent
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The annual growth rate target of the economy as envisaged in the mid-term appraisal of the 10h plan was reduced to 7 percent.
-
-**Ans: A.** (2002-07) had set 'monitorable targets' fora few (11)key indicators of development besides 8 percent average annual growth target.
-
-</details>
-
-**Q14.**
-
-During Tenth Five Year Plan, growth rate was highest in:
-
-A. Pulses and oilseeds
-B. Fruits and Vegetables
-C. Cereals
-D. Other crops
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Growth rate of different crops during the Tenth Five Year Plan were as follows: Crop Pulses and oilseeds Fruits and vegetables Cereals Other crops Growth rate (%) 4.29 2.97 1.28 3.58 — Pulses and oilseeds
-
-**Ans: A.** Pulses and oilseeds
-</details>
-
-**Q15.**
-
-In the Tenth Five Year Plan investment rate was:
-
-A. lower than savings rate
-B. higher than savings rate
-C. equal to savings rate
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Tenth Plan Domestic savings rate (as a percentage of GDP) Investment rate (as a percentage of GDP) 26.84 32.10 General Studies E-209
-
-**Ans: B.** In the Tenth Five Year Plan investment rate was higher than savings rate.
-
-</details>
-
-**Q16.**
-Match List-I with List-II and select the correct answer using the code given below the lists:
-
-**(List-I ↔ List-II)**
-
-| List-I | List-II |
-|---|---|
-| A. Bombay Plan | 1. Sriman Narayan Agarwal |
-| B. Gandhian Plan | 2. Industrialists (Tata, Birla, Shri Ram…) |
-| C. Sarvodaya Plan | 3. Subhash Chandra Bose / Nehru NPC link |
-| D. National Planning Committee (1938) | 4. Jayaprakash Narayan |
-
-*Row order is not the answer code.*
-
-A. 2 1 4 3
-
-B. 1 2 4 3
-
-C. 2 4 1 3
-
-D. 2 1 3 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Code **2 1 4 3**.
-
-**Logic:** A → 2 (Bombay Plan ↔ Industrialists (Tata, Birla, Shri Ram…)) B → 1 (Gandhian Plan ↔ Sriman Narayan Agarwal) C → 4 (Sarvodaya Plan ↔ Jayaprakash Narayan) D → 3 (National Planning Committee (1938) ↔ Subhash Chandra Bose / Nehru NPC link). Trap: treating table row order as the answer code.
-
-</details>
-
+## Table 5: National Income Accounting Concepts & Formulae Matrix
+
+| National Income Aggregate | Core Economic Definition & Exact Formula | Key Distinguishing Factor / Memory Anchor |
+|:---|:---|:---|
+| **Gross Domestic Product (GDP)** | Total monetary value of all final goods and services produced **within the domestic territory** of a country in a financial year | Geographic boundary concept; includes foreign citizens producing in India |
+| **Gross National Product (GNP)** | $\text{GNP} = \text{GDP} + \text{Net Factor Income from Abroad (NFIA)}$ | Citizenship concept; excludes earnings of foreign nationals in India |
+| **Net Domestic Product (NDP)** | $\text{NDP} = \text{GDP} - \text{Depreciation (Consumption of Fixed Capital)}$ | Accounts for wear and tear of physical capital assets |
+| **Net National Product (NNP)** | $\text{NNP} = \text{GNP} - \text{Depreciation}$ | Purest measure of an economy's net production capacity |
+| **National Income (NI) at Factor Cost** | $\text{NI} = \text{NNP at Factor Cost} = \text{NNP at Market Price} - \text{Net Product Taxes} - \text{Net Production Taxes}$ | True **"National Income"** reported by Central Statistics Office (CSO / NSO) |
+| **Market Price vs Factor Cost** | $\text{Market Price (MP)} = \text{Factor Cost (FC)} + \text{Indirect Taxes} - \text{Subsidies}$ | Market price includes net indirect taxes (Taxes minus Subsidies) |
+| **Real GDP vs Nominal GDP** | $\text{Real GDP} = (\text{Nominal GDP} / \text{GDP Deflator}) \times 100$ (Calculated at constant base year prices: currently **2011–12**) | Real GDP eliminates inflation effects; reflects actual volume growth |

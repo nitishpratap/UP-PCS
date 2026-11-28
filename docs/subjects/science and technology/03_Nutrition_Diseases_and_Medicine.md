@@ -20,7 +20,7 @@ Human Body Composition & Major Elements | Nutrition & Balanced Diet (Macronutrie
 |------|-------------|----------------------|
 | **2024–25** | WHO documented recurring **Nipah virus** cases in Kerala, localized to **Malappuram and Palakkad** districts. | Nipah virus is a zoonotic Henipavirus transmitted by fruit bats (genus ***Pteropus***); causes fatal acute encephalitis; **not** mosquito-borne. |
 | **2025** | Global malaria eradication push: WHO prequalified the second malaria vaccine **R21/Matrix-M** (developed by University of Oxford & Serum Institute of India). | Follows RTS,S/AS01 (Mosquirix); both target the circumsporozoite protein of *Plasmodium falciparum*. |
-| **Still Current** | **Sickle Cell Anaemia Elimination Mission** launched by Prime Minister from Shahdol, Madhya Pradesh, targeting elimination by **2047**. | Focuses on tribal populations; point mutation on chromosome 11 substituting Glutamic acid with Valine ($GAG \rightarrow GUG$). |
+| **Still Current** | **Sickle Cell Anaemia Elimination Mission** launched by Prime Minister from Shahdol, Madhya Pradesh, targeting elimination by **2047**. | Focuses on tribal populations; point mutation on chromosome 11 substituting Glutamic acid with Valine ($GAG → GUG$). |
 | **COVID Platform Facts** | Diverse COVID-19 vaccine platforms: **Covaxin** = Inactivated whole virus; **Covishield** = Non-replicating chimpanzee adenovirus vector; **Moderna / Pfizer** = mRNA nanoparticle; **Corbevax** = Protein subunit; **ZyCoV-D** = Plasmid DNA (world's first needle-free DNA vaccine, Zydus Cadila). | Frequently tested matching pair in state PSCs (UPPCS 2022 tested Sinovac = inactivated whole virus). |
 
 ---
@@ -3860,7 +3860,7 @@ D. Gelatine
   - **Vitamin A (Retinol)**:
     - Converted from dietary provitamin carotenoids ($\beta$-carotene) in the intestinal mucosa and liver.
     - Forms **Rhodopsin (visual purple)** in retinal rod cells, essential for scotopic dim-light vision.
-    - Deficiency cascade: **Nyctalopia (Night Blindness)** $\rightarrow$ **Xerophthalmia** (conjunctival dryness, Bitot's triangular foamy spots on sclera) $\rightarrow$ **Keratomalacia** (corneal softening, ulceration, permanent blindness) and hyperkeratosis of skin (*toad skin*).
+    - Deficiency cascade: **Nyctalopia (Night Blindness)** $→$ **Xerophthalmia** (conjunctival dryness, Bitot's triangular foamy spots on sclera) $→$ **Keratomalacia** (corneal softening, ulceration, permanent blindness) and hyperkeratosis of skin (*toad skin*).
   - **Vitamin D (Calciferol)**:
     - Precursor 7-dehydrocholesterol in skin is converted to Cholecalciferol ($D_3$) by UV-B sunlight; converted in liver to 25-hydroxycalciferol, and activated in kidney by 1-$\alpha$-hydroxylase to **1,25-dihydroxycholecalciferol (Calcitriol)**.
     - Stimulates active intestinal absorption of $Ca^{2+}$ and phosphate, maintaining bone mineralization.
@@ -3897,7 +3897,7 @@ D. Gelatine
     - Requires **Castle's Intrinsic Factor** (secreted by gastric parietal/oxyntic cells) for absorption in the ileum.
     - Deficiency: **Pernicious Anaemia** (autoimmune destruction of parietal cells, giant megaloblasts) and subacute combined degeneration of the spinal cord (tingling, ataxia).
   - **Vitamin C (Ascorbic Acid)**:
-    - Powerful water-soluble antioxidant; keeps prolyl and lysyl hydroxylase enzymes in reduced state for **collagen triple-helix cross-linking**; promotes intestinal non-haem iron absorption by reducing $Fe^{3+} \rightarrow Fe^{2+}$.
+    - Powerful water-soluble antioxidant; keeps prolyl and lysyl hydroxylase enzymes in reduced state for **collagen triple-helix cross-linking**; promotes intestinal non-haem iron absorption by reducing $Fe^{3+} → Fe^{2+}$.
     - Deficiency: **Scurvy** (breakdown of capillaries, bleeding swollen spongy gums, loss of teeth, petechiae, delayed wound healing, anaemia).
     - Extremely thermolabile: destroyed by heating, boiling, and prolonged drying. Amla is the richest Indian food source.
 
@@ -3970,7 +3970,7 @@ D. Gelatine
 | **Syphilis** | *Treponema pallidum* (Spirochaete bacterium) | Genital tract, skin, cardiovascular & CNS | Direct sexual contact, transplacental; primary painless hard ulcer (**chancre**), secondary rash, tertiary gummas | **Penicillin G**; VDRL / RPR serological tests |
 | **Gonorrhoea** | *Neisseria gonorrhoeae* (Gram-negative diplococcus) | Genitourinary mucous membranes | Sexual transmission; painful micturition, purulent urethral discharge; can cause pelvic inflammatory disease (PID) | Ceftriaxone + Azithromycin |
 | **Anthrax ("Splenic Fever")** | *Bacillus anthracis* (Spore-forming Gram-positive rod) | Spleen (marked splenomegaly), skin, lungs, intestines | Zoonotic: contact with infected livestock, hides, wool ("wool-sorter's disease"); weapon of bioterrorism | Ciprofloxacin, Doxycycline |
-| **Botulism (Food Intoxication)** | *Clostridium botulinum* (Anaerobic spore-forming bacterium) | Peripheral neuromuscular junctions | **Food-borne intoxication**: Ingestion of preformed lethal neurotoxin in improperly canned/stored alkaline foods (low oxygen); blocks acetylcholine release $\rightarrow$ flaccid paralysis, respiratory failure | Polyvalent botulinum antitoxin; mechanical ventilation |
+| **Botulism (Food Intoxication)** | *Clostridium botulinum* (Anaerobic spore-forming bacterium) | Peripheral neuromuscular junctions | **Food-borne intoxication**: Ingestion of preformed lethal neurotoxin in improperly canned/stored alkaline foods (low oxygen); blocks acetylcholine release $→$ flaccid paralysis, respiratory failure | Polyvalent botulinum antitoxin; mechanical ventilation |
 
 - **Antimicrobial Pharmacology & Landmark Discoveries**:
   - **Selman Waksman (1942)**: Coined the term **"Antibiotic"** to designate biochemical substances produced by microorganisms that inhibit or destroy competing microbes. Discovered **Streptomycin** from *Streptomyces griseus* (effective against TB; Nobel Prize 1952).
@@ -4095,7 +4095,7 @@ D. Gelatine
   - **Carcinogens**: Agents that induce cancer:
     - Physical: UV rays, X-rays, gamma rays.
     - Chemical: Tobacco smoke (contains benzo[a]pyrene, causing lung and oral cancer), coal tar, asbestos, aniline dyes (bladder cancer).
-    - Biological: Oncogenic viruses (HPV $\rightarrow$ cervical cancer; Hepatitis B & C $\rightarrow$ liver cancer; Epstein-Barr Virus / EBV $\rightarrow$ Burkitt's lymphoma).
+    - Biological: Oncogenic viruses (HPV $→$ cervical cancer; Hepatitis B & C $→$ liver cancer; Epstein-Barr Virus / EBV $→$ Burkitt's lymphoma).
   - **Diagnostic Biomarkers & Techniques**:
     - **Biopsy**: Microscopic histopathological examination of excised tissue section.
     - **Pap Smear (Papanicolaou Test)**: Cytological screening test for cervical dysplasia and cancer.
@@ -4104,10 +4104,10 @@ D. Gelatine
     - **Alpha-Fetoprotein (AFP)**: Biomarker for hepatocellular carcinoma.
 - **Diabetes Mellitus: Etiology & Clinical Management**:
   - Endocrine disorder arising from defects in insulin secretion, insulin action, or both:
-  - **Physiological Action of Insulin**: Secreted by $\beta$-cells of pancreatic islets of Langerhans; promotes glucose uptake into skeletal muscle and adipose cells via GLUT-4 transporters; stimulates **Glycogenesis** (glucose $\rightarrow$ glycogen) in liver; inhibits **Glycogenolysis** and **Gluconeogenesis**; promotes lipogenesis and protein synthesis.
+  - **Physiological Action of Insulin**: Secreted by $\beta$-cells of pancreatic islets of Langerhans; promotes glucose uptake into skeletal muscle and adipose cells via GLUT-4 transporters; stimulates **Glycogenesis** (glucose $→$ glycogen) in liver; inhibits **Glycogenolysis** and **Gluconeogenesis**; promotes lipogenesis and protein synthesis.
   - **Glucagon**: Secreted by $\alpha$-cells; acts antagonistically to insulin to elevate blood glucose levels by triggering rapid glycogenolysis.
   - **Clinical Triad of Diabetes**: **Polyuria** (frequent urination), **Polydipsia** (increased fluid intake), and **Polyphagia** (voracious appetite).
-  - **Long-term Microvascular Complications**: Diabetic Retinopathy (blindness), Diabetic Nephropathy (renal glomerulosclerosis), and Diabetic Neuropathy (loss of peripheral sensation $\rightarrow$ diabetic foot ulcers).
+  - **Long-term Microvascular Complications**: Diabetic Retinopathy (blindness), Diabetic Nephropathy (renal glomerulosclerosis), and Diabetic Neuropathy (loss of peripheral sensation $→$ diabetic foot ulcers).
   - **Glycated Haemoglobin (HbA1c)**: Glucose binds non-enzymatically to the N-terminal valine of haemoglobin $\beta$-chains; reflects ambient average blood glucose concentration over the **past 90–120 days** (erythrocyte lifespan); unaffected by day-to-day dietary fluctuations:
     - Normal: $<5.7\%$
     - Pre-diabetes: $5.7\%–6.4\%$
@@ -4125,7 +4125,7 @@ D. Gelatine
 | **Alkaptonuria (AKU)** | **Autosomal Recessive**; mutation in HGD gene | Defective homogentisate 1,2-dioxygenase in tyrosine metabolism pathway | Accumulation of homogentisic acid (alkapton); **urine turns dark black upon standing on exposure to air**; ochronosis (bluish-black pigmentation of cartilages and sclera) and early severe degenerative arthritis. |
 | **Albinism** | **Autosomal Recessive**; enzyme mutation | Total congenital absence or defect of the copper-containing enzyme **Tyrosinase** | Complete failure to synthesize **Melanin** pigment; snowy white hair, milky pinkish-white skin, translucent pink irises; extreme photophobia, sunburn, and high risk of cutaneous carcinoma. |
 | **Severe Combined Immunodeficiency (SCID / "Bubble Baby Disease")** | Autosomal recessive (ADA deficiency) or X-linked | Adenosine deaminase mutation or IL-2R $\gamma$-chain defect halting T and B cell maturation | Complete absence of adaptive cell-mediated and humoral immunity; infants die of minor infections unless isolated in sterile plastic isolator bubbles; curable via allogeneic bone marrow transplantation or retroviral ex-vivo gene therapy. |
-| **Sickle Cell Anaemia (SCD)** | **Autosomal Recessive / Codominant**; point mutation in $HBB$ gene on chromosome 11 | Single nucleotide substitution ($GAG \rightarrow GTG$) replacing glutamic acid with valine at codon 6 of $\beta$-globin chain | Deoxygenated mutant hemoglobin ($HbS$) polymerizes into rigid fibers, twisting RBCs into rigid crescent/sickle shapes; microvascular occlusion, painful vaso-occlusive bone crises, splenic infarction, chronic hemolytic anemia. **National Sickle Cell Elimination Mission** launched July 2023 in Shahdol (MP) to eliminate transmission by **2047**. |
+| **Sickle Cell Anaemia (SCD)** | **Autosomal Recessive / Codominant**; point mutation in $HBB$ gene on chromosome 11 | Single nucleotide substitution ($GAG → GTG$) replacing glutamic acid with valine at codon 6 of $\beta$-globin chain | Deoxygenated mutant hemoglobin ($HbS$) polymerizes into rigid fibers, twisting RBCs into rigid crescent/sickle shapes; microvascular occlusion, painful vaso-occlusive bone crises, splenic infarction, chronic hemolytic anemia. **National Sickle Cell Elimination Mission** launched July 2023 in Shahdol (MP) to eliminate transmission by **2047**. |
 | **Thalassemia** | **Autosomal Recessive** blood disorder | Quantitative deficiency in synthesis of $\alpha$-globin ($\alpha$-thalassemia) or $\beta$-globin ($\beta$-thalassemia) chains | Imbalanced globin chain synthesis leads to erythrocyte hemolysis, microcytic hypochromic anemia, skeletal deformities (iron overload from frequent blood transfusions), and hepatosplenomegaly. |
 | **Duchenne Muscular Dystrophy (DMD)** | **X-Linked Recessive** | Mutation in the *dystrophin* gene on X-chromosome | Progressive necrosis and degeneration of skeletal muscle fibers; early childhood onset of proximal muscle weakness, calf pseudohypertrophy, wheelchair dependence by adolescence. |
 | **Down Syndrome (Trisomy 21 / "Mongolian Idiocy")** | **Aneuploidy: Trisomy of Chromosome 21** ($2n+1 = 47\text{ chromosomes}$, $45A + XX/XY$) | Primary non-disjunction of chromosome 21 pair during maternal gametogenesis | Flat facial profile, epicanthic eye folds, protruding furrowed tongue, transverse single palmar crease (simian crease), congenital endocardial cushion heart defects, and mild-to-moderate intellectual disability. |
@@ -4136,7 +4136,7 @@ D. Gelatine
 
 - **Mechanisms of Carcinogenesis & Metastasis**:
   - Cancer involves uncontrolled mitotic proliferation of transformed neoplastic cells, evasion of apoptosis, and induction of neo-angiogenesis.
-  - **Metastasis Hierarchy**: Primary tumour cells invade local tissue $\rightarrow$ intravasate into blood and lymphatic vessels $\rightarrow$ travel via circulation $\rightarrow$ arrest and extravasate across capillary endothelium into distant organs $\rightarrow$ form micrometastases.
+  - **Metastasis Hierarchy**: Primary tumour cells invade local tissue $→$ intravasate into blood and lymphatic vessels $→$ travel via circulation $→$ arrest and extravasate across capillary endothelium into distant organs $→$ form micrometastases.
   - **Oncogenes**: Mutated, hyper-activated cellular proto-oncogenes encoding oncoproteins that drive continuous mitotic signaling. First discovered retroviral oncogene was the *src* gene of **Rous Sarcoma Virus** (causes connective tissue sarcomas in fowl).
   - **Carcinogens**: Physical (UV radiation, ionizing gamma/X-rays), chemical (tobacco benzopyrenes, asbestos, arsenic, aromatic amines, aflatoxins), and biological oncoviruses (HPV, HBV, EBV).
 - **Radioisotopes & Advanced Radiation Modalities in Oncology**:
@@ -7348,4 +7348,3 @@ D. Diabetes
 12. **Vitamin B12**: Contains **cobalt**; absent in ordinary plant foods.
 
 ---
-

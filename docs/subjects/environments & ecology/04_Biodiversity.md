@@ -1499,4 +1499,3 @@ D. David
 | Gangetic Plain is a hotspot | **Not** a global hotspot |
 
 ---
-

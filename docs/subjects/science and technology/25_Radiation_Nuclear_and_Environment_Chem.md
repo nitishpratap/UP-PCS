@@ -20,7 +20,7 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
 |------|--------------|-----------------------------------|
 | **2025–2026** | **Global Carbon & Methane Pledges** | Enhanced monitoring of non-$CO_2$ greenhouse gases under COP agreements. Methane ($CH_4$) possesses a **Global Warming Potential (GWP) $\approx 28–36\text{ times}$ greater than $CO_2$** over a 100-year timescale, primarily emanating from flooded paddy cultivation, livestock rumination, and coalbed degassing. |
 | **2025** | **UPPCS Prelims 2025** | Direct question on **Stratospheric Ozone Layer & CFCs**: Both statements confirmed correct—the ozone layer shields the biosphere from lethal solar UV-B rays, and chlorofluorocarbons (CFCs) trigger catalytic ozone destruction via free chlorine radicals ($Cl^\bullet$). |
-| **2024** | **UPPCS Prelims 2024** | Assertion-Reason on **Acid Rain Chemistry**: Rainwater acidity is driven by atmospheric $SO_2$ and $NO_x$ dissolving to form sulphuric ($H_2SO_4$) and nitric ($HNO_3$) acids, with pH dropping below $5.6$. Causes severe "stone cancer" on white marble monuments ($CaCO_3 \to CaSO_4$). |
+| **2024** | **UPPCS Prelims 2024** | Assertion-Reason on **Acid Rain Chemistry**: Rainwater acidity is driven by atmospheric $SO_2$ and $NO_x$ dissolving to form sulphuric ($H_2SO_4$) and nitric ($HNO_3$) acids, with pH dropping below $5.6$. Causes severe "stone cancer" on white marble monuments ($CaCO_3 → CaSO_4$). |
 | **2022** | **UPPCS Prelims 2022** | Greenhouse Gas Identification: **Argon ($Ar$)** is strictly **NOT** a greenhouse gas. Diatomic/monatomic symmetric gases ($N_2, O_2, Ar$) lack dipole moments during vibrational excitation and cannot absorb infrared radiation. |
 | **2021** | **UPPCS Prelims 2021** | Nuclear vs Atomic Trap: **Radioactivity is strictly a nuclear property** (originating in the unstable nucleus), completely unaffected by chemical bonds, temperature, or pressure. Confirmed the **Hydrogen Bomb operates on Nuclear Fusion**, using a fission device only as a detonating trigger. |
 
@@ -34,7 +34,7 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
 3. In 1898, **Marie Curie and Pierre Curie** isolated two new radioactive elements from pitchblende ore ($U_3O_8$): **Polonium ($Po$, named after Poland)** and **Radium ($Ra$)**. Marie Curie is the only scientist to win Nobel Prizes in two distinct sciences (Physics 1903, Chemistry 1911).
 4. **Nuclear Property**: Radioactivity is governed exclusively by nuclear stability (neutron-to-proton ratio, $N/Z$); it is completely **independent of temperature, pressure, chemical combination, or physical state**.
 5. **Alpha ($\alpha$) Particles**: Helium nuclei carrying a double positive charge (**$^4_2He^{2+}$**). Possess the highest mass ($4\text{ u}$), **highest ionizing power ($\approx 10,000\times \gamma$)**, but the **lowest penetrating power**; completely stopped by a single sheet of paper or the dead outer keratin layer of human skin.
-6. **Beta ($\beta^-$) Particles**: Fast-moving electrons (**$^0_{-1}e$**) originating from the nucleus when a neutron decays into a proton, electron, and antineutrino ($n \to p + e^- + \bar{\nu}$). Moderate ionizing power and moderate penetrating power; stopped by a few millimeters of aluminium foil.
+6. **Beta ($\beta^-$) Particles**: Fast-moving electrons (**$^0_{-1}e$**) originating from the nucleus when a neutron decays into a proton, electron, and antineutrino ($n → p + e^- + \bar{\nu}$). Moderate ionizing power and moderate penetrating power; stopped by a few millimeters of aluminium foil.
 7. **Gamma ($\gamma$) Rays**: High-energy, short-wavelength electromagnetic photons emitted by excited nuclei transitioning to the ground state. Carry zero charge and zero rest mass; travel at the speed of light ($3 \times 10^8\text{ m/s}$). Possess the **lowest ionizing power**, but the **highest penetrating power** among nuclear emissions; require thick lead blocks or dense reinforced concrete barriers for shielding.
 8. **Soddy-Fajans Group Displacement Law**:
    - Emission of an **$\alpha$-particle** reduces the atomic number ($Z$) by 2 units and the mass number ($A$) by 4 units:
@@ -46,7 +46,7 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
    - Emission of a **$\gamma$-ray** causes no change in atomic number or mass number, merely dissipating excess nuclear excitation energy.
 9. **Radioactive Decay Kinetics & Half-Life ($t_{1/2}$)**:
    - Radioactive decay strictly follows **first-order reaction kinetics**:
-     $$-\frac{dN}{dt} = \lambda N \implies N(t) = N_0 e^{-\lambda t}$$
+     $$-\frac{dN}{dt} = \lambda N ⇒ N(t) = N_0 e^{-\lambda t}$$
    - The Half-Life ($t_{1/2}$) is the time required for half the radioactive nuclei in a sample to disintegrate:
      $$t_{1/2} = \frac{\ln 2}{\lambda} = \frac{0.693}{\lambda}$$
    - After $n$ half-lives, the remaining radioactive fraction is: $N = N_0 \left(\frac{1}{2}\right)^n$.
@@ -56,16 +56,16 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
     - **Rutherford (Rd)**: $1\text{ Rd} = 10^6\text{ disintegrations/sec}$.
 11. **Radiometric Dating Techniques**:
     - **Radiocarbon Dating ($^{14}C$)**: Devised by Willard Libby (1949, Nobel Prize 1960). Based on the decay of cosmogenic $^{14}C$ ($t_{1/2} = 5,730\text{ years}$) into $^{14}N$. Used for dating once-living biological archaeological artifacts (wood, bone, charcoal, fossils) up to $\approx 50,000\text{ years}$ old.
-    - **Uranium-Lead Dating ($^{238}U \to {}^{206}Pb$)**: Half-life $\approx 4.5\text{ billion years}$; used to calculate the geological age of the Earth ($\approx 4.54\text{ billion years}$), ancient continental cratons, and lunar meteorites.
-    - **Potassium-Argon Dating ($^{40}K \to {}^{40}Ar$)**: Half-life $\approx 1.25\text{ billion years}$; used to date ancient volcanic igneous rocks and early hominid fossil strata.
+    - **Uranium-Lead Dating ($^{238}U → {}^{206}Pb$)**: Half-life $\approx 4.5\text{ billion years}$; used to calculate the geological age of the Earth ($\approx 4.54\text{ billion years}$), ancient continental cratons, and lunar meteorites.
+    - **Potassium-Argon Dating ($^{40}K → {}^{40}Ar$)**: Half-life $\approx 1.25\text{ billion years}$; used to date ancient volcanic igneous rocks and early hominid fossil strata.
 12. **Nuclear Fission**:
     - Discovered in 1938 by German chemists **Otto Hahn and Fritz Strassmann**; theoretical mechanism explained by Lise Meitner and Otto Frisch.
     - The splitting of a heavy, fissile atomic nucleus (such as **Uranium-235** or **Plutonium-239**) upon absorbing a slow-moving **thermal neutron ($0.025\text{ eV}$)** into two medium-sized daughter nuclei, releasing $2\text{ to }3$ fast neutrons and an enormous quantity of energy ($\approx 200\text{ MeV}$ per fission event):
-      $$^{235}_{92}U + {}^1_0n \to {}^{236}_{92}U^* \to {}^{141}_{56}Ba + {}^{92}_{36}Kr + 3{}^1_0n + 200\text{ MeV}$$
+      $$^{235}_{92}U + {}^1_0n → {}^{236}_{92}U^* → {}^{141}_{56}Ba + {}^{92}_{36}Kr + 3{}^1_0n + 200\text{ MeV}$$
     - The liberated energy arises from the conversion of missing mass into energy according to Einstein's mass-energy equivalence equation ($E = \Delta m \cdot c^2$).
 13. **Atomic Bomb (Fission Weapon)**:
     - Operates on an **uncontrolled, supercritical nuclear chain reaction**.
-    - If the mass of fissile material exceeds the **Critical Mass** ($k > 1$), neutron multiplication is exponential ($1 \to 3 \to 9 \to 27 \dots$), causing a catastrophic thermonuclear explosion within microseconds.
+    - If the mass of fissile material exceeds the **Critical Mass** ($k > 1$), neutron multiplication is exponential ($1 → 3 → 9 → 27 \dots$), causing a catastrophic thermonuclear explosion within microseconds.
     - World's first nuclear detonations: "Little Boy" (Uranium-235, Hiroshima, August 6, 1945) and "Fat Man" (Plutonium-239, Nagasaki, August 9, 1945).
 14. **Nuclear Power Reactor (Controlled Fission)**:
     - Maintains a steady critical chain reaction ($k = 1.0$) to generate commercial steam for electricity.
@@ -111,10 +111,10 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
     - Sulphuric acid formation accounts for **$\approx 65–70\%$ of total acidity**:
       $$2SO_2 + O_2 + 2H_2O \xrightarrow{\text{catalytic dust}} 2H_2SO_4$$
     - Nitric acid formation accounts for **$\approx 30–35\%$ of total acidity**:
-      $$4NO_2 + O_2 + 2H_2O \to 4HNO_3$$
+      $$4NO_2 + O_2 + 2H_2O → 4HNO_3$$
 26. **Marble Cancer (Stone Leprosy)**:
     - Sulphuric acid in acid rain attacks calcium carbonate ($CaCO_3$) in historical white marble monuments (notably the **Taj Mahal in Agra**, threatened by emissions from the nearby Mathura Oil Refinery and Firozabad glass foundries):
-      $$CaCO_3\text{ (white marble)} + H_2SO_4 \to CaSO_4 \cdot 2H_2O\text{ (Gypsum)} + CO_2 \uparrow$$
+      $$CaCO_3\text{ (white marble)} + H_2SO_4 → CaSO_4 \cdot 2H_2O\text{ (Gypsum)} + CO_2 \uparrow$$
     - The formation of soluble, crumbly gypsum causes the marble surface to blister, turn yellowish, flake away, and suffer irreversible pitting corrosion.
 27. **Ecological Damage of Acid Rain**:
     - Drops lake and river water pH below $5.0$, triggering the leaching of toxic free **Aluminium ($Al^{3+}$) ions** from surrounding soils into waterways, precipitating mucus on fish gills and causing asphyxiation.
@@ -128,14 +128,14 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
     - Chemically, it is an **Oxidizing Smog** formed by complex solar ultraviolet photolytic reactions between **Nitrogen Oxides ($NO_x$)** and **Volatile Organic Compounds (Hydrocarbons)**.
     - **Key Ingredients & Byproducts**:
       - **Ozone ($O_3$)**: Formed at ground level via photolysis of $NO_2$:
-        $$NO_2 \xrightarrow{h\nu} NO + O^\bullet, \quad O^\bullet + O_2 \to O_3$$
+        $$NO_2 \xrightarrow{h\nu} NO + O^\bullet, \quad O^\bullet + O_2 → O_3$$
       - **PAN (Peroxyacetyl Nitrate, $CH_3COOONO_2$)**: Potent eye and lung irritant, causing severe tearing (lachrymation) and plant leaf bronzing.
       - **Acrolein ($CH_2=CH-CHO$) and Formaldehyde ($HCHO$)**.
 30. **Stratospheric Ozone Layer**:
     - Concentrated in the lower stratosphere between **$15\text{ and }35\text{ kilometers}$** altitude ("Ozono-sphere").
     - Formed and maintained naturally via the dynamic **Chapman Cycle**:
       $$O_2 \xrightarrow{\text{solar UV-C } (<240\text{ nm})} O + O$$
-      $$O + O_2 + M \to O_3 + M$$
+      $$O + O_2 + M → O_3 + M$$
       $$O_3 \xrightarrow{\text{UV-B } (240–310\text{ nm})} O_2 + O$$
     - Shields terrestrial life by absorbing $>99\%$ of solar UV-C and biological harmful UV-B radiation ($280–315\text{ nm}$), which causes human skin melanoma, cataract blindness, and immune suppression.
 31. **Dobson Unit (DU)**:
@@ -147,8 +147,8 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
     - CFCs (Freons, such as $CF_2Cl_2$ / CFC-12) are non-flammable, non-toxic refrigerants and aerosol propellants that do not break down in the troposphere.
     - Upon diffusing into the stratosphere, high-energy UV radiation photolytically cleaves $C-Cl$ bonds, releasing reactive **free chlorine radicals ($Cl^\bullet$)**:
       $$CF_2Cl_2 \xrightarrow{h\nu} CF_2Cl^\bullet + Cl^\bullet$$
-      $$Cl^\bullet + O_3 \to ClO^\bullet + O_2$$
-      $$ClO^\bullet + O \to Cl^\bullet + O_2$$
+      $$Cl^\bullet + O_3 → ClO^\bullet + O_2$$
+      $$ClO^\bullet + O → Cl^\bullet + O_2$$
     - *Catalytic Cycle*: The chlorine radical is continually regenerated; **a single chlorine atom can catalytically destroy over $100,000\text{ ozone molecules}$** before being removed by reservoir species ($HCl, ClONO_2$).
 33. **The Antarctic Ozone Hole**:
     - Discovered in 1985 by British Antarctic Survey scientists (Joe Farman, Brian Gardiner, and Jonathan Shanklin) over Halley Bay.
@@ -209,7 +209,7 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
 
 | Confused Pair | Concept A | Concept B | Razor-Sharp Distinguishing Line |
 |---|---|---|---|
-| **Atomic Bomb vs. Hydrogen Bomb** | **Atomic Bomb**: Operates strictly on **Nuclear Fission** (splitting $^{235}U$ or $^{239}Pu$). Critical mass trigger. | **Hydrogen Bomb**: Operates on **Nuclear Fusion** (joining $^2H + {}^3H \to {}^4He$). Requires an internal fission atomic bomb as an ignition trigger. | **Energy Mechanism**: Atomic bomb = Fission; Hydrogen bomb = Thermonuclear Fusion (triggered by a fission core). |
+| **Atomic Bomb vs. Hydrogen Bomb** | **Atomic Bomb**: Operates strictly on **Nuclear Fission** (splitting $^{235}U$ or $^{239}Pu$). Critical mass trigger. | **Hydrogen Bomb**: Operates on **Nuclear Fusion** (joining $^2H + {}^3H → {}^4He$). Requires an internal fission atomic bomb as an ignition trigger. | **Energy Mechanism**: Atomic bomb = Fission; Hydrogen bomb = Thermonuclear Fusion (triggered by a fission core). |
 | **Classical Smog vs. Photochemical Smog** | **Classical (London) Smog**: Occurs in **cool, humid winter**; **Reducing smog**; mixture of smoke, fog, and **$SO_2$**. | **Photochemical (LA) Smog**: Occurs in **warm, sunny dry weather**; **Oxidizing smog**; formed by UV photolysis of **$NO_x$ + Hydrocarbons**, yielding **$O_3$ and PAN**. | **Chemical Character & Sunlight**: Classical is reducing ($SO_2$) in dark humid cold; Photochemical is oxidizing ($O_3$, PAN) under intense sunlight. |
 | **BOD vs. COD** | **BOD (Biochemical Oxygen Demand)**: Measures oxygen used by **microorganisms to biologically break down** organic matter over 5 days. | **COD (Chemical Oxygen Demand)**: Measures oxygen used by **chemical oxidizer ($K_2Cr_2O_7$)** to oxidize *all* organic matter. | **Scope & Speed**: BOD measures biological oxidation over 5 days; COD measures total chemical oxidation in hours ($\text{COD} > \text{BOD}$). |
 | **Greenhouse Gas vs. Atmospheric Non-Absorber** | **Greenhouse Gas ($CO_2, CH_4, N_2O, H_2O$)**: Polyatomic or asymmetric; vibrates with dipole change; absorbs thermal IR radiation. | **Non-Absorber ($N_2, O_2, Ar$)**: Monatomic or symmetric diatomic; zero dipole change; completely transparent to thermal IR. | **Infrared Interaction**: Argon, Nitrogen, and Oxygen do NOT absorb heat radiation; $CO_2$, Methane, and Water Vapor absorb and re-emit heat. |
@@ -243,7 +243,7 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
 | **Minamata Disease** | **Methylmercury ($CH_3Hg^+$)** | Ingestion of contaminated fish from industrial bay | Central Nervous System, brain cortex | Severe ataxia, numbness in limbs, tunnel vision, deafness, death (Japan, 1956). |
 | **Itai-Itai Disease** | **Cadmium ($Cd$)** | River water contaminated by zinc/lead mines irrigating rice | Skeletal bones, kidney renal tubules | **Osteomalacia**, bone softening, multiple painful fractures, kidney failure. |
 | **Blackfoot Disease** | **Inorganic Arsenic ($As$)** | Contaminated groundwater in alluvial plains (Bengal basin) | Peripheral vascular system, skin | Gangrenous necrosis of lower extremities, hyperkeratosis of palms, skin cancer. |
-| **Blue Baby Syndrome** | **Nitrate ($NO_3^- > 45\text{ mg/L}$)** | Runoff of agricultural fertilizers into drinking wells | Blood hemoglobin | Oxidizes $Fe^{2+} \to Fe^{3+}$, forming **methemoglobin**; infant cyanosis (hypoxia). |
+| **Blue Baby Syndrome** | **Nitrate ($NO_3^- > 45\text{ mg/L}$)** | Runoff of agricultural fertilizers into drinking wells | Blood hemoglobin | Oxidizes $Fe^{2+} → Fe^{3+}$, forming **methemoglobin**; infant cyanosis (hypoxia). |
 | **Dental & Skeletal Fluorosis** | **Fluoride ($F^- > 1.5\text{ ppm}$)** | Deep granitic groundwater leaching natural fluoride | Tooth enamel, skeletal bone matrix | Enamel yellow-brown mottling; permanent skeletal stiffness, knock-knee deformity. |
 | **Plumbism (Saturnism)** | **Lead ($Pb$)** | Leaded paints, old lead plumbing pipes, industrial fumes | Central nervous system, bone marrow | Lowered IQ in children, anemia, behavioral changes, **Burton's blue line on gums**. |
 
@@ -264,7 +264,7 @@ Radioactivity & Radiations (Alpha, Beta, Gamma Properties & Soddy-Fajans Displac
 
 #### 2. Radiocarbon Dating ($^{14}C$)
 - Natural nitrogen in the upper atmosphere is bombarded by cosmic-ray neutrons:
-  $$^{14}_7N + {}^1_0n \to {}^{14}_6C + {}^1_1p$$
+  $$^{14}_7N + {}^1_0n → {}^{14}_6C + {}^1_1p$$
 - $^{14}C$ rapidly oxidizes into $^{14}CO_2$, which enters the terrestrial carbon cycle via plant photosynthesis and food chains.
 - While an organism is alive, continuous metabolic exchange maintains a constant equilibrium ratio of $^{14}C / {}^{12}C \approx 1 : 10^{12}$.
 - Upon death, metabolic assimilation ceases. The radioactive $^{14}C$ within tissues disintegrates with a half-life of **$5,730\text{ years}$**:
@@ -293,20 +293,20 @@ High radioactive fission waste products        Minimal direct radioactive waste 
 
 #### 1. Acid Rain Dynamics
 - High-temperature combustion in automobile engines oxidizes atmospheric nitrogen to nitric oxide:
-  $$N_2 + O_2 \xrightarrow{>1500^\circ\text{C}} 2NO, \quad 2NO + O_2 \to 2NO_2$$
+  $$N_2 + O_2 \xrightarrow{>1500^\circ\text{C}} 2NO, \quad 2NO + O_2 → 2NO_2$$
 - Coal combustion oxidizes pyrite and organic sulphur impurities:
-  $$S + O_2 \to SO_2$$
+  $$S + O_2 → SO_2$$
 - In the presence of suspended particulate matter (soot, metal dust) and sunlight, $SO_2$ and $NO_2$ undergo aqueous-phase catalytic oxidation in cloud droplets into $H_2SO_4$ and $HNO_3$.
 - Marble stone corrosion (Stone Leprosy):
-  $$CaCO_3\text{ (Insoluble marble)} + H_2SO_4 \to CaSO_4 \cdot 2H_2O\text{ (Soluble gypsum)} + CO_2 \uparrow$$
+  $$CaCO_3\text{ (Insoluble marble)} + H_2SO_4 → CaSO_4 \cdot 2H_2O\text{ (Soluble gypsum)} + CO_2 \uparrow$$
 
 #### 2. Stratospheric Ozone Destruction by CFCs
 - The stability of CFCs enables them to survive intact in the troposphere for 50–100 years.
 - In the stratosphere, solar UV radiation photolyzes CFCs to release atomic chlorine:
   $$\text{Initiation: } CF_2Cl_2 \xrightarrow{h\nu\ (\lambda < 220\text{ nm})} CF_2Cl^\bullet + Cl^\bullet$$
-  $$\text{Propagation 1: } Cl^\bullet + O_3 \to ClO^\bullet + O_2$$
-  $$\text{Propagation 2: } ClO^\bullet + O^\bullet \to Cl^\bullet + O_2$$
-  $$\text{Net Reaction: } O_3 + O^\bullet \to 2O_2$$
+  $$\text{Propagation 1: } Cl^\bullet + O_3 → ClO^\bullet + O_2$$
+  $$\text{Propagation 2: } ClO^\bullet + O^\bullet → Cl^\bullet + O_2$$
+  $$\text{Net Reaction: } O_3 + O^\bullet → 2O_2$$
 - The $Cl^\bullet$ radical acts as a true homogeneous catalyst: it accelerates the destruction of ozone without being consumed in the net reaction.
 
 ---
@@ -1117,4 +1117,3 @@ Why is an internal atomic (fission) bomb needed inside a thermonuclear hydrogen 
 | **Radiation Penetration Order** | Reversing alpha and gamma penetration. | **Gamma has the highest penetration** ($\alpha < \beta < \gamma$); **Alpha has the highest ionization power**. |
 
 ---
-

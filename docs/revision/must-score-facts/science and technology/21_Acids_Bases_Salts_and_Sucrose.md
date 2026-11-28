@@ -13,7 +13,7 @@ hide:
 | Year/Ref | Key Fact & Significance | Exam Relevance |
 |---|---|---|
 | **2025–2026** | **Global Ocean Acidification Monitoring** | Ocean absorption of anthropogenic $CO_2$ produces carbonic acid ($CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-$), dropping surface ocean pH from pre-industrial $8.25$ to $\approx 8.14$. Even this $0.1$ unit drop represents a $\approx 30\%$ increase in $[H^+]$ activity, severely impairing calcium carbonate ($CaCO_3$) calcification by coral reefs and molluscs. |
-| **2025** | **UPPCS Prelims 2025** | Direct question on **pH Scale Inversion & Acid-Base Identification**: Keyed that statements claiming "Acids have pH > 7" or "Bases have pH < 7" are unequivocally false. Re-tested baking soda ($NaHCO_3$) decomposition in soda-acid fire extinguishers ($2NaHCO_3 + H_2SO_4 \to Na_2SO_4 + 2H_2O + 2CO_2 \uparrow$). |
+| **2025** | **UPPCS Prelims 2025** | Direct question on **pH Scale Inversion & Acid-Base Identification**: Keyed that statements claiming "Acids have pH > 7" or "Bases have pH < 7" are unequivocally false. Re-tested baking soda ($NaHCO_3$) decomposition in soda-acid fire extinguishers ($2NaHCO_3 + H_2SO_4 → Na_2SO_4 + 2H_2O + 2CO_2 \uparrow$). |
 | **2024** | **UPPCS Prelims 2024** | Question on **Litmus Paper Response**: Acid turns blue litmus paper red; base turns red litmus blue. Litmus is derived naturally from **Lichens** (symbiotic association of fungus and alga). |
 | **2024** | **UPPCS / UKPCS Trends** | Formula: **Baking Soda is $NaHCO_3$** (Sodium hydrogen carbonate); **Washing Soda is $Na_2CO_3 \cdot 10H_2O$** (Sodium carbonate decahydrate); **Plaster of Paris is $CaSO_4 \cdot \frac{1}{2}H_2O$**; **Gypsum is $CaSO_4 \cdot 2H_2O$**. |
 | **2023** | **Biomolecules & Sweeteners** | Testing of **Relative Sweetness Index**: **Fructose** is the sweetest naturally occurring sugar ($1.7\times$ sweeter than sucrose). Cane sugar (**Sucrose**) is a non-reducing disaccharide composed of $\alpha\text{-D-glucose} + \beta\text{-D-fructose}$, hydrolyzing to yield optically inverted **Invert Sugar**. |
@@ -78,10 +78,10 @@ hide:
 18. **Olfactory Indicators** are substances whose characteristic odor changes depending on whether they are in an acidic or basic medium. Examples: **Vanilla extract, Onion juice, and Clove oil** completely lose their smell in alkaline solutions ($NaOH$), but retain their scent in acids.
 
 19. **Neutralization Reaction**: The exothermic chemical reaction between an acid and a base to produce a salt and water:
-    $$\text{Acid} + \text{Base} \to \text{Salt} + \text{Water} + \text{Heat}$$
+    $$\text{Acid} + \text{Base} → \text{Salt} + \text{Water} + \text{Heat}$$
     For any strong acid reacting with a strong base in dilute aqueous solution, the **standard enthalpy of neutralization is constant**:
     $$\Delta H_{\text{neut}}^\circ = -57.1\text{ kJ/mol} \quad (-13.7\text{ kcal/mol})$$
-    because the net reaction is always: $H^+\text{(aq)} + OH^-\text{(aq)} \to H_2O\text{(l)}$.
+    because the net reaction is always: $H^+\text{(aq)} + OH^-\text{(aq)} → H_2O\text{(l)}$.
 
 20. **Salt Hydrolysis and Solution pH**:
     - *Salt of Strong Acid + Strong Base* ($NaCl, KNO_3$): Neutral solution ($\text{pH} = 7.0$).
@@ -92,7 +92,7 @@ hide:
 21. **Baking Soda**: Chemically **Sodium Hydrogen Carbonate / Sodium Bicarbonate ($NaHCO_3$)**:
     - Prepared industrially by the **Solvay Process** using brine ($NaCl$), ammonia ($NH_3$), and carbon dioxide ($CO_2$).
     - Mild, non-corrosive basic salt.
-    - Used in medicine as an **antacid** to neutralize hyperacidity in the stomach ($NaHCO_3 + HCl \to NaCl + H_2O + CO_2 \uparrow$).
+    - Used in medicine as an **antacid** to neutralize hyperacidity in the stomach ($NaHCO_3 + HCl → NaCl + H_2O + CO_2 \uparrow$).
     - Used in **soda-acid fire extinguishers**: when inverted, concentrated sulphuric acid mixes with $NaHCO_3$ solution, generating high-pressure $CO_2$ gas that smothers flames.
 
 22. **Baking Powder**: A dry commercial blend of **Baking Soda ($NaHCO_3$)** and a mild edible solid acid like **Tartaric Acid** or cream of tartar (potassium bitartrate).
@@ -107,9 +107,9 @@ hide:
 
 24. **Bleaching Powder**: Chemically **Calcium Oxychloride / Calcium Hypochlorite ($CaOCl_2$)**:
     - Manufactured by passing chlorine gas over dry slaked lime at $40^\circ\text{C}$:
-      $$Ca(OH)_2 + Cl_2 \to CaOCl_2 + H_2O$$
+      $$Ca(OH)_2 + Cl_2 → CaOCl_2 + H_2O$$
     - Gives off a strong odor of chlorine in air because it reacts with atmospheric $CO_2$:
-      $$CaOCl_2 + CO_2 \to CaCO_3 + Cl_2 \uparrow$$
+      $$CaOCl_2 + CO_2 → CaCO_3 + Cl_2 \uparrow$$
     - Functions as a powerful **oxidizing agent, textile bleach, and bactericide/disinfectant** for municipal drinking water sterilization.
 
 25. **Plaster of Paris (PoP)**: Chemically **Calcium Sulphate Hemihydrate ($CaSO_4 \cdot \frac{1}{2}H_2O$ or $(CaSO_4)_2 \cdot H_2O$)**:
@@ -149,7 +149,7 @@ hide:
 
 35. **Slaked Lime**: Calcium Hydroxide ($Ca(OH)_2$). Clear aqueous solution is called **Lime Water**. Reacts with $CO_2$ to turn milky due to insoluble $CaCO_3$ precipitation.
 
-36. **Quicklime**: Calcium Oxide ($CaO$). Prepared by thermal calcination of limestone. Highly exothermic reaction with water yields slaked lime: $CaO + H_2O \to Ca(OH)_2 + \text{heat}$.
+36. **Quicklime**: Calcium Oxide ($CaO$). Prepared by thermal calcination of limestone. Highly exothermic reaction with water yields slaked lime: $CaO + H_2O → Ca(OH)_2 + \text{heat}$.
 
 37. **Carbohydrates**: Polyhydroxy aldehydes or polyhydroxy ketones (or compounds that yield them upon hydrolysis), having the general empirical formula $C_x(H_2O)_y$ (though exceptions like rhamnose $C_6H_{12}O_5$ and acetic acid $C_2H_4O_2$ exist).
 
@@ -166,14 +166,14 @@ hide:
     - **Maltose ($C_{12}H_{22}O_{11}$)**: Malt sugar. Formed by two $\alpha\text{-D-glucose}$ units linked via an $\alpha-1,4$ glycosidic bond. Produced during starch digestion by amylase.
 
 41. **Reducing vs. Non-Reducing Sugars**:
-    - **Reducing Sugars**: Contain free hemiacetal or hemiketal groups; reduce **Fehling's solution** (blue cupric $\to$ red cuprous oxide $Cu_2O\downarrow$) and **Tollens' reagent** (ammoniacal silver nitrate $\to$ silver mirror).
+    - **Reducing Sugars**: Contain free hemiacetal or hemiketal groups; reduce **Fehling's solution** (blue cupric $→$ red cuprous oxide $Cu_2O\downarrow$) and **Tollens' reagent** (ammoniacal silver nitrate $→$ silver mirror).
     - **All Monosaccharides** (Glucose, Fructose, Galactose) and **Maltose & Lactose** are reducing sugars!
     - **Sucrose is a NON-REDUCING sugar** because both of its anomeric carbons (C-1 of glucose and C-2 of fructose) are mutually locked in the glycosidic bond, leaving no free functional group to reduce Tollens' or Fehling's reagents.
 
 42. **Invert Sugar**:
     - Sucrose is **dextrorotatory** ($[\alpha]_D = +66.5^\circ$).
     - When sucrose undergoes hydrolysis by dilute acid or the enzyme **invertase**:
-      $$C_{12}H_{22}O_{11}\text{ (Sucrose)} + H_2O \to C_6H_{12}O_6\text{ (D-Glucose)} + C_6H_{12}O_6\text{ (D-Fructose)}$$
+      $$C_{12}H_{22}O_{11}\text{ (Sucrose)} + H_2O → C_6H_{12}O_6\text{ (D-Glucose)} + C_6H_{12}O_6\text{ (D-Fructose)}$$
     - D-Glucose is dextrorotatory ($+52.7^\circ$), but D-Fructose is strongly levorotatory ($-92.4^\circ$).
     - The resulting equimolar mixture has a net negative (levorotatory) specific rotation of **$-19.8^\circ$**.
     - Because the sign of optical rotation **inverts from dextro ($+$) to levo ($-$)**, the hydrolyzed product is called **Invert Sugar** (present naturally in honey).
@@ -219,7 +219,7 @@ hide:
 | **~800 CE** | Jabir ibn Hayyan | Father of Early Chemistry; synthesized sulfuric acid, nitric acid, and the royal solvent **Aqua Regia**. |
 | **1664** | Robert Boyle | Pioneered the use of natural vegetable extracts (**Litmus from lichens**) as diagnostic acid-base indicators. |
 | **1884** | Svante Arrhenius | Defined **Acids** as substances releasing $H^+$ ions in water, and **Bases** as releasing $OH^-$ ions (Nobel 1903). |
-| **1909** | S. P. L. Sørensen | Defined the **$	ext{pH}$ scale** ($	ext{pH} = -\log_{10}[H^+]$) at the Carlsberg Laboratory in Copenhagen. |
+| **1909** | S. P. L. Sørensen | Defined the **pH scale** (pH = -log₁₀[H⁺]) at the Carlsberg Laboratory in Copenhagen. |
 | **1923** | Brønsted & Lowry | Expanded definitions beyond aqueous systems: Acid is a **proton donor**; Base is a **proton acceptor**. |
 | **1923** | G. N. Lewis | Formulated electronic theory: **Lewis Acid** accepts an electron pair ($AlCl_3, BF_3$); **Lewis Base** donates an electron pair ($NH_3$). |
 
@@ -271,7 +271,7 @@ hide:
 | **Washing Soda** | Sodium Carbonate Decahydrate | **$Na_2CO_3 \cdot 10H_2O$** | Softens permanent hard water, soap manufacture, glass industry |
 | **Baking Powder** | $NaHCO_3$ + Tartaric Acid | $NaHCO_3 + C_4H_6O_6$ | Tartaric acid neutralizes bitter sodium carbonate formed on heating |
 | **Bleaching Powder** | Calcium Hypochlorite / Oxychloride | **$CaOCl_2$** | Disinfectant in municipal drinking water, bleaching cotton and paper |
-| **Plaster of Paris (POP)** | Calcium Sulphate Hemihydrate | **$CaSO_4 \cdot rac{1}{2}H_2O$** | Setting bone fractures, statues, decorative false ceilings; prepared by heating Gypsum at $373	ext{ K}$ |
+| **Plaster of Paris (POP)** | Calcium Sulphate Hemihydrate | **$CaSO_4 \cdot rac{1}{2}H_2O$** | Setting bone fractures, statues, decorative false ceilings; prepared by heating Gypsum at $373	ext{ K}$ |
 | **Gypsum** | Calcium Sulphate Dihydrate | **$CaSO_4 \cdot 2H_2O$** | Added to **Portland Cement to slow down initial setting time**; soil amendment |
 | **Caustic Soda** | Sodium Hydroxide | **$NaOH$** | Soap making, paper pulp, petroleum refining, bauxite leaching |
 | **Slaked Lime** | Calcium Hydroxide | **$Ca(OH)_2$** | Whitewashing walls (reacts with $CO_2$ to form shiny $CaCO_3$ film) |
@@ -289,7 +289,9 @@ hide:
 - **B**ase turns Red to **B**lue.
 
 ### 3. POP vs Gypsum Hydration Hook:
-- **POP** has **$rac{1}{2}$** water ($CaSO_4 \cdot rac{1}{2}H_2O$) $	o$ Needs half water to pop!
+- **POP** has **$
+rac{1}{2}$** water ($CaSO_4 \cdot 
+rac{1}{2}H_2O$) $	o$ Needs half water to pop!
 - **Gypsum** has **$2$** full waters ($CaSO_4 \cdot 2H_2O$).
 
 ### 4. Natural Acids in Foods:

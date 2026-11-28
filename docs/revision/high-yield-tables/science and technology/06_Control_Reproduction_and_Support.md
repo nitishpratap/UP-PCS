@@ -1,49 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 6 — Nervous System, Hormones, Reproduction and Support — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🔬 Science & Technology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 6 — Nervous System, Hormones, Reproduction and Support</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs
-
-| Year | Event / Fact | Must-Score Fact |
-|------|-------------|----------------------|
-| **25 May** | **World Thyroid Day** observed annually on **25 May** to promote awareness of thyroid health, iodine deficiency goitre, and Hashimoto's thyroiditis. | Thyroid hormones ($T_3$ and $T_4$) regulate basal metabolic rate (BMR); require iodine for synthesis. |
-| **Still Current** | **Saheli (Centchroman / Ormeloxifene)**: The world's first **non-steroidal, non-hormonal, once-a-week oral contraceptive pill**. | Developed by Indian scientists at **Central Drug Research Institute (CDRI), Lucknow**; incorporated into the National Family Planning Programme as 'Chhaya'. |
-| **PCPNDT Act** | Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, **1994** (enacted to prohibit prenatal sex determination via amniocentesis or ultrasonography). | Strictly penalises sex-selective abortions to correct adverse juvenile sex ratio. |
-
----
-
-
-### Comparative Matrix: Concept A ↔ Concept B ↔ Core Distinguishing Fact
-
-| Concept A | Concept B | Core Distinguishing Fact | Hindi Key |
-|-----------|-----------|-------------------------------|-----------|
-| **Myopia** | **Hypermetropia** | Image falls in front of retina, near vision clear, corrected by concave lens vs image behind retina, far vision clear, convex lens | निकट दृष्टि / दूर दृष्टि दोष |
-| **Cataract** | **Glaucoma** | Opacity/clouding of crystalline lens vs pathological elevation of intraocular pressure ($>21\text{ mm Hg}$) damaging optic nerve | मोतियाबिंद / काला मोतिया (ग्लूकोमा) |
-| **Tendon** | **Ligament** | Inelastic collagen cord connecting muscle to bone vs elastic tissue connecting bone to bone (sprain = ligament tear) | कंडरा (टेंडन) / स्नायु (लिगामेंट) |
-| **Endocrine Gland** | **Exocrine Gland** | Ductless gland pouring hormones directly into bloodstream vs ducted gland secreting enzymes/mucus/sweat locally | अंतःस्रावी / बहिःस्रावी ग्रंथि |
-| **Oxytocin** | **Prolactin** | Ejects milk from breast and contracts uterus during labour vs synthesises and produces milk in mammary glands | ऑक्सीटोसिन / प्रोलैक्टिन |
-| **Calcitonin** | **Parathyroid Hormone (PTH)**| Lowers blood calcium (hypocalcemic, builds bone) vs raises blood calcium (hypercalcemic, resorbs bone) | कैल्सीटोनिन / पैराथाइरॉइड हार्मोन |
-| **Gigantism** | **Acromegaly** | Childhood GH excess (tall stature before epiphyseal fusion) vs adult GH excess (thickened jaw, hands, feet after fusion) | भीमकायता (जायगैंटिज्म) / एक्रोमेगाली |
-| **Vasectomy** | **Tubectomy** | Surgical cutting and ligation of vas deferens in males vs cutting and ligation of fallopian tubes in females | पुरुष नसबंदी / महिला नसबंदी |
-| **Femur** | **Stapes** | Longest, strongest, heaviest bone of human body (thigh) vs smallest, lightest bone of human body (middle ear, ~3 mm) | फीमर (उर्विका) / स्टेपीज़ |
-| **Ball-and-Socket Joint**| **Hinge Joint** | Multiaxial movement in all planes (shoulder, hip) vs uniaxial movement in one plane like a door (elbow, knee) | कंदुक-खल्लिका / कब्जा संधि |
-| **Sympathetic System** | **Parasympathetic System**| "Fight or Flight" (dilates pupil, speeds heart, stops gut) vs "Rest and Digest" (constricts pupil, slows heart, aids gut) | अनुकंपी / परानुकंपी तंत्र |
-| **Corpus Luteum** | **Graafian Follicle** | Endocrine yellow body secreting progesterone after ovulation vs ovarian follicle maturing egg and secreting estrogen before ovulation | कॉर्पस ल्यूटियम / ग्रैफ़ियन फॉलिकल |
-
----
-
-### Master Gland Secretions & Clinical Pathology
+## Table 1: Master Gland Secretions & Clinical Pathology
 
 | Endocrine Gland | Primary Hormones | Physiological Target & Action | Clinical Hypo / Hyper Disorder |
 |-----------------|------------------|-------------------------------|--------------------------------|
@@ -63,7 +20,7 @@ hide:
 
 ---
 
-### Complete Human Skeleton 206 Bones Breakdown
+## Table 2: Complete Human Skeleton 206 Bones Breakdown
 
 | Skeletal Division | Sub-region / Group | Exact Bone Count | Named Bones to Memorize |
 |-------------------|--------------------|------------------|-------------------------|
@@ -80,7 +37,7 @@ hide:
 
 ---
 
-### Comprehensive Master Table: Endocrine Glands, Secretions & Landmark Clinical Pathology
+## Table 3: Endocrine Glands, Secretions & Landmark Clinical Pathology
 
 | Endocrine Gland | Primary Hormones Synthesized | Target Tissue / Physiological Function | Clinical Hypersecretion Disorder | Clinical Hyposecretion Disorder |
 |-----------------|------------------------------|---------------------------------------|----------------------------------|---------------------------------|
@@ -97,7 +54,7 @@ hide:
 
 ---
 
-### Fertilization, Cleavage & Extraembryonic Membranes
+## Table 4: Fertilization, Cleavage & Extraembryonic Membranes
 
 | Stage / Structure | Timing / Duration | Landmark Biological Events | Common Traps & High-Yield Facts |
 |-------------------|-------------------|----------------------------|-------------------------------|
@@ -112,7 +69,7 @@ hide:
 
 ---
 
-### Master Comparative Architecture: Bones, Cartilage, Ligaments & Tendons
+## Table 5: Master Comparative Architecture: Bones, Cartilage, Ligaments & Tendons
 
 | Connective Tissue | Cellular / Matrix Components | Vascularity & Innervation | Mechanical Function & Clinical Focus |
 |-------------------|------------------------------|---------------------------|--------------------------------------|
@@ -122,243 +79,3 @@ hide:
 | **Tendons (Sinew)** | Dense parallel bundles of **white non-elastic collagen fibres** | Poorly vascularized | **Attaches Muscle to Bone**; withstands high mechanical tensile stress during contraction. |
 
 ---
-
-## Bilingual Terminology -- Control, Reproduction and Support
-
-| English Term | Hindi Term | Key Anchor |
-|---|---|---|
-| **Nervous System** (तंत्रिका तंत्र) | तंत्रिका तंत्र | Control and coordination system; CNS + PNS |
-| **Neuron / Nerve Cell** (तंत्रिका कोशिका) | तंत्रिका कोशिका / न्यूरॉन | Basic unit of nervous system; dendrite + cell body + axon |
-| **Brain** (मस्तिष्क) | मस्तिष्क | Control centre; cerebrum (thinking), cerebellum (balance), medulla (vital functions) |
-| **Spinal Cord** (मेरुदण्ड) | मेरु रज्जु | Connects brain to body; enclosed in vertebral column |
-| **Reflex Action** (प्रतिवर्ती क्रिया) | प्रतिवर्ती क्रिया | Automatic involuntary response to stimulus; controlled by spinal cord |
-| **Hormone** (हार्मोन) | हार्मोन | Chemical messenger secreted by endocrine glands into blood |
-| **Endocrine Gland** (अन्तःस्रावी ग्रन्थि) | अन्तःस्रावी ग्रन्थि | Ductless gland; secretes hormones directly into bloodstream |
-| **Pituitary Gland** (पीयूष ग्रंथि) | पीयूष ग्रन्थि | "Master gland"; in brain; controls other glands |
-| **Thyroid Gland** (थायरॉयड ग्रंथि) | अवटु ग्रन्थि | Secretes thyroxine; regulates metabolism; iodine needed |
-| **Adrenal Gland** (अधिवृक्क ग्रंथि) | अधिवृक्क ग्रन्थि | On kidneys; secretes adrenaline (fight/flight) + cortisol |
-| **Insulin** (इंसुलिन) | इन्सुलिन | Lowers blood glucose; secreted by beta cells of islets of Langerhans (pancreas) |
-| **Glucagon** (ग्लूकागन) | ग्लूकागन | Raises blood glucose; secreted by alpha cells of pancreas |
-| **Reproduction** (प्रजनन) | प्रजनन | Producing new organisms; sexual or asexual |
-| **Ovum / Egg** (अण्डाणु) | अण्डाणु | Female gamete; haploid (n); largest human cell |
-| **Sperm / Spermatozoon** (शुक्राणु) | शुक्राणु | Male gamete; haploid; smallest human cell |
-| **Fertilisation** (निषेचन) | निषेचन | Fusion of sperm and egg to form zygote (2n) |
-| **Skeleton** (कंकाल) | कंकाल / अस्थि-पंजर | Framework of bones; axial (80 bones) + appendicular (126 bones) |
-| **Bone** (हड्डी / अस्थि) | अस्थि | Hard connective tissue; calcium + phosphate; 206 bones in adult human |
-
----
-
-## One-Liner Revision -- Control, Reproduction and Support
-
-| # | Fast Fact |
-|---|---|
-| 1 | Human body has **206 bones** (adult); newborn has ~270-300 (fuse over time) |
-| 2 | Smallest bone = **Stapes** (stirrup bone in ear) |
-| 3 | Largest bone = **Femur** (thigh bone) |
-| 4 | Hardest substance in body = **Enamel** (of teeth) |
-| 5 | Brain weight (adult) = ~**1.4 kg** (approximately 2% of body weight; uses 20% energy) |
-| 6 | Cerebrum = thinking, memory, voluntary movement, speech |
-| 7 | Cerebellum = balance, coordination, posture |
-| 8 | Medulla oblongata = controls heartbeat, breathing, BP (vital centres) |
-| 9 | Reflex arc: Stimulus -> Receptor -> Sensory nerve -> Spinal cord -> Motor nerve -> Effector |
-| 10 | Pituitary = "**Master gland**"; controls thyroid, adrenal, gonads via trophic hormones |
-| 11 | Thyroid secretes **Thyroxine** (T4); requires iodine; deficiency = goitre/cretinism |
-| 12 | Parathyroid = secretes **PTH** (parathormone); raises blood calcium |
-| 13 | Adrenal medulla = **Adrenaline** (epinephrine); emergency "fight-or-flight" hormone |
-| 14 | Adrenal cortex = **Cortisol** (stress); Aldosterone (Na+ retention) |
-| 15 | Pancreas islets: Alpha cells = Glucagon; Beta cells = **Insulin** |
-| 16 | Diabetes mellitus = insufficient insulin; high blood glucose (hyperglycaemia) |
-| 17 | Diabetes insipidus = ADH deficiency (NOT insulin); excessive urination |
-| 18 | Pineal gland = secretes **Melatonin**; regulates sleep-wake cycle (circadian rhythm) |
-| 19 | Thymus = secretes **Thymosin**; maturation of T-lymphocytes; largest in childhood |
-| 20 | Human ovum = largest cell in human body; sperm = smallest |
-| 21 | Gestation period (human) = **266-280 days** (~9 months) |
-| 22 | In vitro fertilisation (IVF) = test-tube baby; first = **Louise Brown (1978, UK)** |
-| 23 | Amniocentesis = prenatal diagnosis of chromosomal abnormalities (amniotic fluid) |
-| 24 | Menstrual cycle = **28 days** (average); ovulation on ~Day 14 |
-| 25 | Testosterone = male sex hormone; secreted by testes (Leydig cells) |
-| 26 | Oestrogen + Progesterone = female sex hormones; secreted by ovaries |
-| 27 | Joint types: Hinge (elbow/knee), Ball-and-socket (hip/shoulder), Pivot (neck/atlas-axis) |
-| 28 | Cartilage = flexible connective tissue; no blood vessels; found in ears, nose, joints |
-| 29 | Osteoporosis = low bone density; post-menopausal women; calcium + Vit D needed |
-| 30 | EEG = Electroencephalogram (brain waves); ECG = Electrocardiogram (heart waves) |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Cerebrum: Largest part of the human brain (~80% of brain mass); seat of intelligence, conscious thought, memory, reasoning, voluntary motor control, speech (Broca's area), and sensation; right and left cerebral hemispheres are joined internally by a broad transverse curved band of white nerve fibres called the Corpus Callosum.
-- **Exam Anchor:** Hypothalamus: Situated at the base of the diencephalon; acts as the body's Thermostat (regulates core body temperature); controls hunger, thirst, satiety, sleep-wake cycles, emotional responses (anger, fear, pleasure via the limbic system), and regulates the pituitary gland via releasing and inhibiting neurohormones.
-- **Exam Anchor:** Cerebellum: Second largest part of the brain; displays an internal tree-like branching pattern of white matter called Arbor Vitae ("Tree of Life"); coordinates voluntary muscular contractions, maintains posture, and controls physical equilibrium and body balance; alcohol intoxication temporarily depresses the cerebellum, causing muscular uncoordination and a staggering gait.
-- **Exam Anchor:** Medulla Oblongata: Continues inferiorly into the spinal cord; houses vital autonomous reflex centres controlling respiratory rhythm, cardiac rate, arterial blood pressure (vasomotor centre), as well as protective reflexes: swallowing, coughing, sneezing, vomiting, and salivation.
-- **Exam Anchor:** Endocrine Glands (Ductless Glands): Secretions are poured directly into circulating blood; target distant organs; e.g. Pituitary, Thyroid, Parathyroid, Adrenal, Pineal, Thymus.
-- **Exam Anchor:** Exocrine Glands: Possess tubular ducts that deliver secretions locally onto an epithelial surface; e.g. Salivary, Sweat, Sebaceous, Lacrimal (tear), Mammary glands.
-- **Exam Anchor:** Heterocrine / Mixed Glands: The Pancreas acts as both an exocrine gland (acinar cells secrete digestive enzymes via the pancreatic duct) and an endocrine gland (Islets of Langerhans secrete insulin and glucagon into blood).
-- **Exam Anchor:** The Pituitary Gland (Hypophysis / Master Gland):
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Addison's disease is caused by the pathological hyposecretion of hormones from the:
-A. Thyroid gland  
-B. Adrenal cortex  
-C. Posterior pituitary  
-D. Parathyroid gland  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Hyposecretion of adrenal glucocorticoids and mineralocorticoids causes Addison's disease (hypotension, bronze skin).
-
-**Ans: B.** Adrenal cortex
-</details>
-
-**Q2.**
-
-A medical condition characterized by elevated intraocular pressure ($>21\text{ mm Hg}$) that damages the optic nerve is:
-A. Cataract  
-B. Glaucoma  
-C. Astigmatism  
-D. Trachoma  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Glaucoma is caused by impaired drainage of aqueous humour, raising intraocular pressure and damaging optic nerve fibres.
-
-**Ans: B.** Glaucoma
-</details>
-
-**Q3.**
-
-The total number of cranial nerves in a human being is:
-A. 10 pairs  
-B. 12 pairs  
-C. 31 pairs  
-D. 24 pairs  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Humans possess 12 pairs of cranial nerves and 31 pairs of spinal nerves.
-
-**Ans: B.** 12 pairs
-</details>
-
-**Q4.**
-
-Ovulation in a 28-day human menstrual cycle is triggered around Day 14 primarily by a surge in:
-A. Progesterone  
-B. Luteinizing Hormone (LH)  
-C. Growth Hormone  
-D. Oxytocin  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The mid-cycle LH surge triggers the rupture of the mature Graafian follicle and ovum release.
-
-**Ans: B.** Luteinizing Hormone / LH
-</details>
-
-**Q5.**
-
-Acromegaly in adults is caused by the hypersecretion of which hormone after epiphyseal plate closure?
-A. Thyroxine  
-B. Cortisol  
-C. Growth Hormone (GH)  
-D. Aldosterone  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Hypersecretion of GH in adulthood leads to acromegaly (thickening of facial, jaw, and extremity bones).
-
-**Ans: C.** Growth Hormone / GH
-</details>
-
-**Q6.**
-
-Which organ of the inner ear contains sensory hair cells that function as the receptor for hearing?
-A. Semicircular canals  
-B. Organ of Corti in the Cochlea  
-C. Saccule  
-D. Eustachian tube  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The Organ of Corti resting on the basilar membrane within the cochlea converts acoustic sound waves into auditory nerve impulses.
-
-**Ans: B.** Organ of Corti in the Cochlea
-</details>
-
-**Q7.**
-
-Surgical cutting and ligation of the vas deferens in the male reproductive system is termed:
-A. Tubectomy  
-B. Vasectomy  
-C. Castration  
-D. Laparoscopy  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Vasectomy is the male surgical sterilization procedure that cuts and seals the vas deferens.
-
-**Ans: B.** Vasectomy
-</details>
-
-**Q8.**
-
-The state of sustained muscular stiffness that sets in shortly after death due to the complete depletion of ATP is known as:
-A. Tetanus  
-B. Tetany  
-C. Rigor Mortis  
-D. Muscle Sprain  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** In the absence of ATP after death, myosin heads cannot detach from actin, producing rigor mortis.
-
-**Ans: C.** Rigor Mortis
-</details>
-
-**Q9.**
-
-Which of the following is a sesamoid bone formed within a tendon?
-A. Clavicle  
-B. Patella  
-C. Scapula  
-D. Sternum  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Patella.
-
-**Ans: B.** Patella
-</details>
-
-**Q10.**
-
-The respiratory and cardiovascular autonomic reflex centres are located within which division of the human brain?
-A. Cerebrum  
-B. Cerebellum  
-C. Medulla Oblongata  
-D. Thalamus  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The medulla oblongata houses vital reflex centres regulating heart rate, blood pressure, and breathing.
-
-**Ans: C.** Medulla Oblongata
-</details>

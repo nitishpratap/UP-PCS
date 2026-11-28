@@ -130,8 +130,7 @@ c. 321 BCE ── Chandragupta Maurya & Chanakya overthrow Dhana Nanda; Maurya E
 
 | Mahajanapada | Ancient Capital | Modern Territory / District | Polity Type | Diagnostic High-Yield Association |
 |---|---|---|---|---|
-| **Magadha** | Girivraja / Rajagriha $
-ightarrow$ Pataliputra | Patna, Gaya, Nalanda (Bihar) | Monarchy | Iron mines, war elephants, fluvial junction; founded by Brihadratha |
+| **Magadha** | Girivraja / Rajagriha  →  Pataliputra | Patna, Gaya, Nalanda (Bihar) | Monarchy | Iron mines, war elephants, fluvial junction; founded by Brihadratha |
 | **Anga** | **Champa** (ancient Malini) | Bhagalpur, Munger (Bihar) | Monarchy | Annexed by Bimbisara; great maritime river-port to Suvarnabhumi |
 | **Vajji** | **Vaishali** | Vaishali, Muzaffarpur (Bihar)| **Republic (Confederacy)** | 8-clan Gana-sangha (Lichchhavis); world's earliest constitutional republic |
 | **Kasi** | **Varanasi** | Varanasi, Chandauli (UP) | Monarchy | Between Varuna and Asi rivers; premier center for cotton & silk |
@@ -170,10 +169,7 @@ ightarrow$ Pataliputra | Patna, Gaya, Nalanda (Bihar) | Monarchy | Iron mines, w
 
 1. **Magadhan Imperial Succession Ladder:**
    - **Mnemonic:** **H - S - N - M** (*"Hasin Mauryan"*)
-   - **Order:** **H**aryanka $
-ightarrow$ **S**hishunaga $
-ightarrow$ **N**anda $
-ightarrow$ **M**aurya.
+   - **Order:** **H**aryanka  →  **S**hishunaga  →  **N**anda  →  **M**aurya.
 2. **The King Names Confusion Anchor:**
    - **Bim-bi-sara (Haryanka)** = **B**efore (6th c. BCE, contemporary of **B**uddha).
    - **Bin-du-sara (Maurya)** = **D**own in time (3rd c. BCE, son of Chandragupta, father of Ashoka).

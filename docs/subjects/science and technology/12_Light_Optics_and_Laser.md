@@ -7,10 +7,10 @@
 
 ## Current Affairs
 - **71st BPSC (Pre 2025) Optics Fact**:
-  - *Focal Length of Plane Mirror*: Treated as the limiting case of a spherical mirror with an infinite radius of curvature ($R = \infty$) $\implies$ **Focal length $f = R/2 = \mathbf{\infty}$ (Infinity)**. Its optical power is $P = 1/f = 0\text{ Dioptre}$.
+  - *Focal Length of Plane Mirror*: Treated as the limiting case of a spherical mirror with an infinite radius of curvature ($R = \infty$) $⇒$ **Focal length $f = R/2 = \mathbf{\infty}$ (Infinity)**. Its optical power is $P = 1/f = 0\text{ Dioptre}$.
 - **70th BPSC (Pre Re-Exam 2024) Dual Facts**:
   - *Shadow Formation*: Shadows are produced directly due to the **rectilinear propagation of light** (light travels in straight lines and cannot bend around macroscopic opaque objects).
-  - *Telescope Objective Diameter & Resolution*: As the aperture diameter ($D$) of a telescope's objective lens increases, diffraction decreases and light-gathering power increases $\implies$ **Resolving power / resolution increases** (Rayleigh criterion $\theta = 1.22 \lambda / D$).
+  - *Telescope Objective Diameter & Resolution*: As the aperture diameter ($D$) of a telescope's objective lens increases, diffraction decreases and light-gathering power increases $⇒$ **Resolving power / resolution increases** (Rayleigh criterion $\theta = 1.22 \lambda / D$).
 - **UKPCS (Pre 2024) Young's Double-Slit Numerical**:
   - Wavelength $\lambda = 500\text{ nm} = 5 \times 10^{-7}\text{ m}$, screen distance $D = 1\text{ m}$, slit separation $d = 1\text{ mm} = 10^{-3}\text{ m}$.
   - Fringe separation (fringe width): **$\beta = \frac{\lambda D}{d} = \frac{5 \times 10^{-7} \times 1}{10^{-3}} = 5 \times 10^{-4}\text{ m} = \mathbf{0.5\text{ mm}}$**.
@@ -67,7 +67,7 @@
 35. **Convex Lens (Converging Lens)**:
 36. **Concave Lens (Diverging Lens)**:
 37. **Air Bubble in Water**: An air bubble trapped inside water has convex physical surfaces, but because the refractive index of water ($1.33$) is greater than air ($1.0$), it behaves optically as a **concave (divergent) lens**.
-38. **Convex + Concave Lens in Contact**: If a convex lens and concave lens of identical focal length are placed in contact, their combined focal length is $1/F = 1/f - 1/f = 0 \implies F = \infty$. The combination acts as a **flat plane glass sheet**.
+38. **Convex + Concave Lens in Contact**: If a convex lens and concave lens of identical focal length are placed in contact, their combined focal length is $1/F = 1/f - 1/f = 0 ⇒ F = \infty$. The combination acts as a **flat plane glass sheet**.
 39. **Power of Lens ($P$)**: Defined as the reciprocal of focal length in metres: $P = \frac{1}{f(\text{m})}$. Measured in **Dioptres ($D$)**. Converging (convex) lens has positive power ($+D$); diverging (concave) lens has negative power ($-D$).
 40. **Lens Power Calculation**: A $+2\text{ D}$ lens has focal length $f = \frac{1}{2}\text{ m} = \mathbf{50\text{ cm}}$. Sunglasses with zero curvature power have **$0\text{ Dioptres}$**.
 41. **Least Distance of Distinct Vision ($D$)**: For a normal, healthy human eye, the minimum clear focusing distance is **$25\text{ cm}$**.
@@ -320,7 +320,7 @@ These points sit in teaching theory (not the Consolidated spine).
 - **Solar Eclipse Retinal Hazard**: Directly observing a solar eclipse without specialized filters causes permanent photochemical retinal burns caused primarily by invisible **ultraviolet (UV) radiation**.
 - **Star Color Indicates Temperature**: The observed spectrum and color of a distant star reflect its surface temperature (Wien's Law): **Blue/white stars are young and extremely hot**, while **red stars are cool and evolved**.
 - **Relativistic Redshift of Spacecraft**: A receding rocketship travelling at $0.2c$ emitting blue light appears **yellow-orange** to a stationary observer on Earth due to the relativistic Doppler redshift.
-- **Two Thin Lenses in Contact**: Placing a convex lens and a concave lens of identical focal length ($f$) in contact yields net focal length $\frac{1}{F} = \frac{1}{f} - \frac{1}{f} = 0 \implies F = \mathbf{\infty}$. The combination behaves as a **flat plane glass sheet**.
+- **Two Thin Lenses in Contact**: Placing a convex lens and a concave lens of identical focal length ($f$) in contact yields net focal length $\frac{1}{F} = \frac{1}{f} - \frac{1}{f} = 0 ⇒ F = \mathbf{\infty}$. The combination behaves as a **flat plane glass sheet**.
 - **Motion Picture Frame Rate**: Films are projected at **24 frames per second** because human retinal persistence of vision lasts for **$1/16\text{th}$ of a second**, seamlessly blending static frames into continuous motion.
 - **Optimal Umbrella Design**: An umbrella with a **white top and black bottom** is most effective against heat: the white outer canopy reflects incident solar radiation, while the black underside absorbs ambient ground-reflected heat and glare.
 - **Astronomical Optical Illusions**: The enlarged apparent size of the Sun at dusk, the crimson color of the Sun at dawn, and the twinkling of stars are **optical illusions** caused by atmospheric refraction and scattering. (The Moon or Polestar being visible are physical facts, NOT illusions).
@@ -1416,9 +1416,9 @@ Two glass lenses of same focal length, one being convex and the other concave, a
 <details>
 <summary>Show answer</summary>
 
-**Ans:** **A** ($v = f \lambda$; $\mu > 1 \implies \lambda = \lambda_0 / \mu$).
+**Ans:** **A** ($v = f \lambda$; $\mu > 1 ⇒ \lambda = \lambda_0 / \mu$).
 
-**Logic:** ($v = f \lambda$; $\mu > 1 \implies \lambda = \lambda_0 / \mu$).
+**Logic:** ($v = f \lambda$; $\mu > 1 ⇒ \lambda = \lambda_0 / \mu$).
 
 </details>
 
@@ -1545,9 +1545,9 @@ Two glass lenses of same focal length, one being convex and the other concave, a
 <details>
 <summary>Show answer</summary>
 
-**Ans:** **C** ($1/F = 1/f - 1/f = 0 \implies F = \infty$).
+**Ans:** **C** ($1/F = 1/f - 1/f = 0 ⇒ F = \infty$).
 
-**Logic:** ($1/F = 1/f - 1/f = 0 \implies F = \infty$).
+**Logic:** ($1/F = 1/f - 1/f = 0 ⇒ F = \infty$).
 
 ---
 
@@ -1559,8 +1559,8 @@ Two glass lenses of same focal length, one being convex and the other concave, a
 3. **Frequency Never Changes**: When light refracts into a new medium, **frequency remains constant**. Speed and wavelength change proportionally.
 4. **Rainbow at Noon Trap**: A rainbow **cannot be seen at 12 noon** because rainbows require the Sun to be at the observer's back and lower than $42^\circ$ elevation.
 5. **Myopia vs Hypermetropia Lens**:
-   - **Myopia** $\implies$ **Concave lens** (diverging, minus power).
-   - **Hypermetropia** $\implies$ **Convex lens** (converging, plus power).
+   - **Myopia** $⇒$ **Concave lens** (diverging, minus power).
+   - **Hypermetropia** $⇒$ **Convex lens** (converging, plus power).
 6. **Mirror Height for Full View**: The required mirror height is **half the person's height ($H/2$)**, independent of distance from the mirror.
 7. **Color TV Pixels**: Uses **Red, Green, Blue (RGB)** additive lights, NOT Red, Yellow, Blue.
 8. **Soap Bubble / Film Colors**: Caused by **interference**, NOT dispersion or prism refraction!
@@ -1568,4 +1568,3 @@ Two glass lenses of same focal length, one being convex and the other concave, a
 10. **Telescope Aperture and Resolution**: Larger objective lens aperture **increases resolution and light-gathering power**, decreasing diffraction blur.
 
 ---
-

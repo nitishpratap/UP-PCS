@@ -66,7 +66,7 @@ hide:
 35. **Convex Lens (Converging Lens)**: Thicker at center than edges; focal length is positive ($f > 0$, power $+D$). Converges parallel light rays to a real focus. Forms real, inverted images (except when object is between optical centre and focus, yielding an erect, magnified, virtual image). Applications: **Magnifying glasses (simple microscope)**, spectacles for correcting **Hypermetropia (Farsightedness)**, camera and telescope objective lenses.
 36. **Concave Lens (Diverging Lens)**: Thinner at center than edges; focal length is negative ($f < 0$, power $-D$). Diverges parallel light rays. **Always forms a virtual, erect, and diminished image** between the optical center and principal focus. Applications: Spectacles for correcting **Myopia (Nearsightedness)**, wide-angle peepholes in hotel doors, eyepieces in Galilean telescopes.
 37. **Air Bubble in Water**: An air bubble trapped inside water has convex physical surfaces, but because the refractive index of water ($1.33$) is greater than air ($1.0$), it behaves optically as a **concave (divergent) lens**.
-38. **Convex + Concave Lens in Contact**: If a convex lens and concave lens of identical focal length are placed in contact, their combined focal length is $1/F = 1/f - 1/f = 0 \implies F = \infty$. The combination acts as a **flat plane glass sheet**.
+38. **Convex + Concave Lens in Contact**: If a convex lens and concave lens of identical focal length are placed in contact, their combined focal length is $1/F = 1/f - 1/f = 0 ⇒ F = \infty$. The combination acts as a **flat plane glass sheet**.
 39. **Power of Lens ($P$)**: Defined as the reciprocal of focal length in metres: $P = \frac{1}{f(\text{m})}$. Measured in **Dioptres ($D$)**. Converging (convex) lens has positive power ($+D$); diverging (concave) lens has negative power ($-D$).
 40. **Lens Power Calculation**: A $+2\text{ D}$ lens has focal length $f = \frac{1}{2}\text{ m} = \mathbf{50\text{ cm}}$. Sunglasses with zero curvature power have **$0\text{ Dioptres}$**.
 41. **Least Distance of Distinct Vision ($D$)**: For a normal, healthy human eye, the minimum clear focusing distance is **$25\text{ cm}$**.
@@ -106,16 +106,14 @@ hide:
 | **1678** | Christiaan Huygens | Proposed wave front construction; explained reflection and refraction as wave phenomena. |
 | **1801** | Thomas Young | Demonstrated wave nature of light via **Double-Slit Interference** fringes. |
 | **1865** | James Clerk Maxwell | Proved mathematically that light is an **electromagnetic wave** traveling at $c = 1/\sqrt{\mu_0 \epsilon_0}$. |
-| **1905** | Albert Einstein | Established **Particle/Photon nature of light** in the Photoelectric Effect ($E = h
-u$). |
+| **1905** | Albert Einstein | Established **Particle/Photon nature of light** in the Photoelectric Effect ($E = h u$). |
 | **1960** | Theodore H. Maiman | Built the first **Ruby Laser**; produced coherent, monochromatic, collimated beam. |
 
 ## 📊 Quick Reference Grid
 
 ### 1. Master Electromagnetic Spectrum Matrix (Decreasing Wavelength / Increasing Frequency)
 
-| Radiation Band | Wavelength Range ($\lambda$) | Frequency Range ($
-u$) | Discoverer | Key Technological & Practical Applications |
+| Radiation Band | Wavelength Range ($\lambda$) | Frequency Range ($ u$) | Discoverer | Key Technological & Practical Applications |
 |---|---|---|---|---|
 | **Radio Waves** | $>0.1	ext{ m}$ ($10	ext{ cm}$ to $>10^4	ext{ m}$)| $<3 	imes 10^9	ext{ Hz}$ | Heinrich Hertz (1887) | Radio, television broadcasting, mobile telephony, RFID |
 | **Microwaves** | $1	ext{ mm} to 0.1	ext{ m}$ | $3 	imes 10^9 to 3 	imes 10^{11}	ext{ Hz}$| J. C. Bose / Marconi | **RADAR**, microwave ovens ($2.45	ext{ GHz}$ water resonance), Wi-Fi, satellite communication |

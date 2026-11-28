@@ -173,8 +173,7 @@ c. 618 CE  ── Battle of Narmada: Pulakeshin II decisively repulses Harshavar
 | Kingdom / Dynasty | Core Geographical Region | Capital City | Founder / Key Ruler | Key Historical Fact |
 |---|---|---|---|---|
 | **Maukharis** | Doab & Eastern UP | **Kannauj (Kanyakubja)** | Harivarman / **Ishanavarman** | First to establish Kannauj as the imperial capital; defeated Hunas |
-| **Pushyabhutis (Vardhanas)**| Haryana & Northern India | **Thanesar $
-ightarrow$ Kannauj** | Pushyabhuti / **Harsha** | Unified northern India; convened Kannauj and Prayag assemblies |
+| **Pushyabhutis (Vardhanas)**| Haryana & Northern India | **Thanesar  →  Kannauj** | Pushyabhuti / **Harsha** | Unified northern India; convened Kannauj and Prayag assemblies |
 | **Maitrakas** | Saurashtra / Gujarat | **Vallabhi** | Bhatarka / Dhruvasena II | Vallabhi University; 2nd Jain Council; commercial maritime port |
 | **Gaudas** | Bengal & coastal Odisha | **Karnasuvarna** (Murshidabad) | **Shashanka** | Staunch Shaivite; felled Bodhi Tree; killed Rajyavardhana |
 | **Later Guptas** | Malwa and Magadha | Ujjain / Pataliputra | Krishna Gupta / **Deva Gupta** | Allied with Shashanka against Maukharis; killed Grahavarman |
@@ -216,10 +215,7 @@ ightarrow$ Kannauj** | Pushyabhuti / **Harsha** | Unified northern India; conven
    - **Poet:** Composed by **Ravikirti** (who claims fame equal to **Kalidasa & Bharavi**).
 3. **Foreign Pilgrims Sequential Order:**
    - **Mnemonic:** **F - S - X - I**
-   - **F**a-Hien (399 CE) $
-ightarrow$ **S**ong Yun (518 CE) $
-ightarrow$ **X**uanzang (630 CE) $
-ightarrow$ **I**-tsing (671 CE).
+   - **F**a-Hien (399 CE)  →  **S**ong Yun (518 CE)  →  **X**uanzang (630 CE)  →  **I**-tsing (671 CE).
 4. **Vatapikonda Anchor:**
    - **Narasimhavarman I** = **Vatapikonda** (*Conqueror of Vatapi*).
    - He defeated **Pulakeshin II** and burned **Vatapi** in **642 CE**.

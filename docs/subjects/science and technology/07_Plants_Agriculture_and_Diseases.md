@@ -28,7 +28,7 @@ Plant Taxonomy & Hierarchy (Kingdom to Species, A.P. de Candolle *Vasculares/Cel
 <details class="st-chapter-toggle st-toggle-facts" markdown="1">
 <summary><strong>🎯 Consolidated — 50 Must-Score Facts</strong> <span class="st-toggle-hint">(Click to Expand)</span></summary>
 
-1. **Plant Taxonomy Hierarchy**: Categorized from higher to lower: **Kingdom $\rightarrow$ Phylum (Division) $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\rightarrow$ Species**. **Species** is the basic taxonomic unit consisting of individuals with fundamental morphological similarities capable of interbreeding.
+1. **Plant Taxonomy Hierarchy**: Categorized from higher to lower: **Kingdom $→$ Phylum (Division) $→$ Class $→$ Order $→$ Family $→$ Genus $→$ Species**. **Species** is the basic taxonomic unit consisting of individuals with fundamental morphological similarities capable of interbreeding.
 2. **Augustin Pyramus de Candolle (A.P. de Candolle)**: Swiss botanist who **first coined the term "Taxonomy" (1813)** and first used internal **vascular tissue characteristics** to divide plants into *Vasculares* (with vascular bundles) and *Cellulares* (without vascular bundles). (Linnaeus is the "Father of Modern Taxonomy").
 3. **Plant Tissues**: **Apical Meristem** (vertical height / primary growth); **Intercalary Meristem** (internode bases, re-growth of grazed grasses); **Lateral Meristem / Cambium** (secondary growth, increases **girth / diameter** of stems).
 4. **Simple Permanent Tissues**: **Parenchyma** (living packing tissue, modified into **Aerenchyma** with large air chambers in aquatic hydrophytes for buoyancy); **Collenchyma** (living with pectin corner thickenings, provides mechanical flexibility); **Sclerenchyma** (dead, heavily lignified; commercial jute/hemp fibres and gritty sclereids/stone cells of guava and pear).
@@ -48,7 +48,7 @@ Plant Taxonomy & Hierarchy (Kingdom to Species, A.P. de Candolle *Vasculares/Cel
 18. **Epiphytes & Velamen Tissue**: **Epiphytes** are space-parasites that grow physically supported upon branches of other trees for sunlight without drawing nutrition or water from the host (e.g., **Vanda, Orchids**); they absorb moisture directly from humid atmospheric air using specialized spongy, hygroscopic aerial root tissue called **Velamen**.
 19. **Forensic Utility of Diatoms**: **Diatoms** are unicellular photosynthetic algae with indestructible silica shells (*frustules*); inhalation of water during drowning draws diatoms into the bloodstream and internal organs (bone marrow, liver); **presence of diatoms in closed organs is a definitive forensic test confirming death by drowning**.
 20. **Insectivorous & Carnivorous Plants**: Grow in acidic, waterlogged bogs **severely deficient in nitrates/nitrogen**; photosynthesise carbohydrates normally, but trap and digest small insects using proteases to fulfill nitrogen demands: **Pitcher Plant (*Nepenthes*)** (leaf lamina modified into hollow pitcher, leaf apex into lid), **Venus Flytrap (*Dionaea*)**, **Sundew (*Drosera*)**, and **Bladderwort (*Utricularia*)**.
-21. **Photosynthesis Light Reactions (Photochemical Phase)**: Occurs in the **Thylakoid membranes / Grana** of chloroplasts; light energy absorbed by chlorophyll pigments excites electrons in Photosystems II and I; driven by the **Hill Reaction / Photolysis of Water**: water molecules are split into protons, electrons, and **Oxygen gas ($O_2$)**: $$2H_2O \rightarrow 4H^+ + 4e^- + O_2\uparrow$$; **all oxygen liberated during photosynthesis originates from water ($H_2O$), NOT from carbon dioxide ($CO_2$)** (proven by Ruben and Kamen using heavy oxygen isotope $^{18}O$); generates assimilatory power in the form of **ATP and NADPH**.
+21. **Photosynthesis Light Reactions (Photochemical Phase)**: Occurs in the **Thylakoid membranes / Grana** of chloroplasts; light energy absorbed by chlorophyll pigments excites electrons in Photosystems II and I; driven by the **Hill Reaction / Photolysis of Water**: water molecules are split into protons, electrons, and **Oxygen gas ($O_2$)**: $$2H_2O → 4H^+ + 4e^- + O_2\uparrow$$; **all oxygen liberated during photosynthesis originates from water ($H_2O$), NOT from carbon dioxide ($CO_2$)** (proven by Ruben and Kamen using heavy oxygen isotope $^{18}O$); generates assimilatory power in the form of **ATP and NADPH**.
 22. **Photosynthesis Dark Reactions (Calvin Cycle / Biosynthetic Phase)**: Occurs in the **Stroma** of chloroplasts; does not directly require light, but uses ATP and NADPH produced during light reactions; atmospheric $CO_2$ is fixed by the primary carboxylating enzyme **RuBisCO (Ribulose-1,5-bisphosphate carboxylase-oxygenase)**, the most abundant protein on Earth; primary stable product is 3-phosphoglyceric acid (3-PGA, a 3-carbon compound, hence **$C_3$ pathway**).
 23. **$C_3$ vs $C_4$ vs CAM Pathways**: **$C_3$ Plants**: Moderate climates (e.g., Wheat, Rice, Barley, Soybean); suffer from wasteful **Photorespiration** under high temperature; **$C_4$ Plants**: Tropical grasses (e.g., **Maize, Sugarcane, Sorghum / Jowar, Bajra**); exhibit specialized **Kranz Anatomy** (bundle sheath cells surrounded by mesophyll); fix $CO_2$ initially using **PEP Carboxylase** into 4-carbon Oxaloacetic Acid (OAA); show **zero photorespiration** and high water-use efficiency; **CAM Plants**: Succulents and epiphytes (e.g., **Pineapple, Agave, Cactus, Opuntia**); open stomata at night (**Scotoactive stomata**) to fix $CO_2$ into malic acid, keeping stomata closed during scorching daylight to conserve water.
 24. **Action Spectrum of Photosynthesis**: Photosynthesis absorbs light in the Photosynthetically Active Radiation (PAR) spectrum ($400–700\text{ nm}$); maximal photosynthetic rate occurs under **Red Light** ($\sim 660\text{ nm}$) followed by **Blue Light**; **Green Light** is reflected by chlorophyll and is least effective for photosynthesis.
@@ -172,7 +172,7 @@ Plant Taxonomy & Hierarchy (Kingdom to Species, A.P. de Candolle *Vasculares/Cel
 | **Chilli Peppers** | Burning heat / Pungency | **Capsaicin** ($C_{18}H_{27}NO_3$) | Lipophilic alkaloid / capsaicinoid | Binds TRPV1 receptors; Scoville scale |
 | **Crushed Garlic** | Sharp pungent odour | **Allicin** (diallyl thiosulfinate) | Organosulfur compound | Formed from alliin by alliinase; antibacterial |
 | **Garlic / Onion Breath**| Persistent body odour | **Allyl methyl sulphide (AMS)** | Volatile organosulfur compound | Absorbed into blood; exhaled via lungs & sweat |
-| **Cut Onion** | Tear induction (crying) | **(Z)-propanethial S-oxide** | Lachrymatory factor (LF) gas | 1-propenyl sulfenic acid $\rightarrow$ tears |
+| **Cut Onion** | Tear induction (crying) | **(Z)-propanethial S-oxide** | Lachrymatory factor (LF) gas | 1-propenyl sulfenic acid $→$ tears |
 | **Ripe Fruits** | Natural sweet taste | **Fructose (Fruit Sugar)** | Monosaccharide ketohexose | Sweetest natural sugar; low glycemic index |
 
 ### Ecological Plant Groups & Specialized Morphological Adaptations
@@ -246,7 +246,7 @@ Plant Taxonomy & Hierarchy (Kingdom to Species, A.P. de Candolle *Vasculares/Cel
 |----------------------|---------------------------------------|------------------------------------------------------|
 | **Primary Site** | **Grana (Thylakoid membranes)** of chloroplast | **Stroma (fluid matrix)** of chloroplast |
 | **Light Requirement** | Strictly light-dependent | Light-independent (utilizes chemical energy products of light phase) |
-| **Key Biochemical Events**| Photolysis of water: $2\text{H}_2\text{O} \rightarrow 4\text{H}^+ + 4e^- + \text{O}_2$; Electron transport across photosystems I & II; Photophosphorylation | Carbon fixation / carbon assimilation: atmospheric $\text{CO}_2$ reduced into 3-carbon sugars and polymerized into glucose |
+| **Key Biochemical Events**| Photolysis of water: $2\text{H}_2\text{O} → 4\text{H}^+ + 4e^- + \text{O}_2$; Electron transport across photosystems I & II; Photophosphorylation | Carbon fixation / carbon assimilation: atmospheric $\text{CO}_2$ reduced into 3-carbon sugars and polymerized into glucose |
 | **Key Enzymes** | Oxygen-Evolving Complex (OEC containing $\text{Mn}$ and $\text{Cl}$), ATP Synthase | **RubisCO** (Ribulose-1,5-bisphosphate carboxylase/oxygenase) |
 | **Energetic Currency** | Generates **ATP** and **NADPH** across transmembrane proton gradient | Consumes **18 ATP** and **12 NADPH** per single molecule of glucose synthesized |
 
@@ -289,7 +289,7 @@ Plant Taxonomy & Hierarchy (Kingdom to Species, A.P. de Candolle *Vasculares/Cel
 - **Transpiration Pull**: Evaporative water loss through stomata creates a severe negative pressure (suction pull) in the xylem conduits. Supported by water's cohesion, adhesion, and surface tension (**Cohesion-Tension Theory of Dixon and Joly**), this pull lifts continuous water columns to heights exceeding 100 metres in tall redwood trees.
 - **Xylem (Water Conduction)**:
   - Formed of dead lignified cells (tracheids, vessel elements, xylem fibres) with living xylem parenchyma.
-  - Transports water and dissolved soil mineral nutrients **unidirectionally upward** (roots $\rightarrow$ stems $\rightarrow$ leaves).
+  - Transports water and dissolved soil mineral nutrients **unidirectionally upward** (roots $→$ stems $→$ leaves).
   - Permanent internal trunk tissue: A metal nail hammered 1 metre above ground into a tree trunk **remains at exactly the same 1-metre height after years** because vertical elongation occurs strictly at apical meristems, while trunk girth expands via lateral vascular cambium outward around the nail.
 - **Phloem / Bast (Organic Nutrient Conduction)**:
   - Composed of living cells (**sieve tubes, companion cells**, phloem parenchyma) and dead sclerenchymatous phloem fibres.
@@ -317,7 +317,7 @@ Plant Taxonomy & Hierarchy (Kingdom to Species, A.P. de Candolle *Vasculares/Cel
 ### Commercial Fruit Ripening: Ethylene vs Acetylene
 - **Ethrel / Ethephon (2-Chloroethylphosphonic Acid)**: Water-soluble liquid chemical widely approved for commercial fruit ripening. Once absorbed into plant tissues, it breaks down to release **natural ethylene gas** uniformly and safely without toxic residues.
 - **Calcium Carbide ($\text{CaC}_2$)**: Cheap industrial agent that reacts with moisture to liberate **Acetylene gas ($\text{C}_2\text{H}_2$)**:
-  $$\text{CaC}_2 + 2\text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2 + \text{C}_2\text{H}_2\uparrow$$
+  $$\text{CaC}_2 + 2\text{H}_2\text{O} → \text{Ca(OH)}_2 + \text{C}_2\text{H}_2\uparrow$$
   - Acetylene acts as an analog to ethylene but is far less potent and **strictly prohibited under the Food Safety and Standards Act (FSSAI)** because commercial calcium carbide contains hazardous traces of **Arsenic hydride ($\text{AsH}_3$)** and **Phosphorus hydride ($\text{PH}_3$)**, posing severe neurological and carcinogenic hazards.
 
 ---
@@ -589,7 +589,7 @@ D. Plant Kingdom – Phylum – Class – Order
 <details>
 <summary>Show answer</summary>
 
-**Logic:** The standard hierarchical order of biological classification from broadest to most specific is: Kingdom $\rightarrow$ Phylum (Division) $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\…
+**Logic:** The standard hierarchical order of biological classification from broadest to most specific is: Kingdom $→$ Phylum (Division) $→$ Class $→$ Order $→$ Family $→$ Genus $\…
 
 **Ans: D.** Plant Kingdom – Phylum – Class – Order
 </details>
@@ -4858,7 +4858,7 @@ D. Genus – Family – Class – Order – Species
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Within plant classification, the hierarchical order is: Kingdom $\rightarrow$ Phylum/Division $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\rightarrow$ Species.
+**Logic:** Within plant classification, the hierarchical order is: Kingdom $→$ Phylum/Division $→$ Class $→$ Order $→$ Family $→$ Genus $→$ Species.
 
 **Ans: A.** Class – Order – Family – Genus – Species
 </details>
@@ -5521,4 +5521,3 @@ D. Phosphorus for nucleic acids
 10. **Photoperiodism**: Flowering depends on day/night length — short-day and long-day plants differ.
 
 ---
-

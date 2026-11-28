@@ -1,348 +1,42 @@
----
-hide:
-  - toc
----
+# Topic 7 — Industry, MSME & Infrastructure — High-Yield Tables
 
-# Economy Topic 7 — Industry, Manufacturing, MSME and Infrastructure — High-Yield Tables
+## Table 1: Revised MSME Composite Classification Criteria (Effective July 1, 2020)
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">📈 Economy &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Economy Topic 7 — Industry, Manufacturing, MSME and Infrastructure</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
+| Enterprise Category | Composite Criterion 1: Investment in Plant & Machinery / Equipment | Composite Criterion 2: Annual Turnover | Distinguishing Features & Benefit Scope |
+|---|---|---|---|
+| **Micro Enterprise** | **Not more than ₹1 Crore** | **Not more than ₹5 Crore** | Both criteria must be satisfied; export turnover excluded from calculation |
+| **Small Enterprise** | **Not more than ₹10 Crore** | **Not more than ₹50 Crore** | Eliminates distinction between manufacturing and services sectors |
+| **Medium Enterprise** | **Not more than ₹50 Crore** | **Not more than ₹250 Crore** | Revised upwards under Aatmanirbhar Bharat Package 2020 to promote scaling up |
 
-## 📊 Master High-Yield Comparison Tables
+## Table 2: CPSE Navratna & Maharatna Criteria and Financial Autonomy
 
-## Current Affairs
-
-| Year | Fact | Why it matters |
-|------|------|----------------|
-| **2024** | **Singapore** as top FDI source in 2023–24 teaching; **India–Mauritius tax treaty** change shifted routing away from Mauritius. | A true + R explains A. |
-| **2023** | **PM Gati Shakti** seven engines correct; launch year is **2021**, not 2022. | Date trap. |
-| **2022** | **Make in India** launched **2014**; aims to encourage manufacturing in India and facilitate investment. | Both statements. |
-| **2021 (UKPCS)** | Latest MSME classification revision effective **2020** (1 July 2020). | Composite investment + turnover. |
-| **2025** | MSME investment / turnover ceilings raised again (**w.e.f. 1 April 2025**) — 2.5× investment and 2× turnover over the 2020 bands. | Stem year decides which ceiling set. |
-| **SSI committees** | Keyed order **Karve → Abid Hussain → Nayak → Kohli** (IV, II, I, III) — middle pair is contested vs some date lists; carry Karve first / Kohli last as safe anchors. | Chronology stem. |
-| **CSR / companies** | CSR statute depth lives in **Topic 11**; labour codes / Act chronology deepen in **Topic 12**. | Topic border. |
-
----
-
-
-### High-Yield Data: Distinguishing Fact
-
-| A | B | Distinguishing fact |
+| CPSE Category | Minimum Criteria for Grant of Status | Financial Autonomy & Investment Limit |
 |---|---|---|
-| **Make in India 2014** | **Gati Shakti 2021** | Manufacturing mission vs infra master plan |
-| **Gati Shakti 2021** | **“Launched 2022” trap** | Oct 2021 correct |
-| **MSME 2020 composite** | **Old plant & machinery-only split** | Investment + turnover; mfg = services |
-| **MSME 2020 ceilings** | **MSME Apr 2025 ceilings** | Stem year picks the band |
-| **FDI** | **FPI** | Lasting control interest vs portfolio |
-| **Disinvestment** | **Privatisation / strategic sale** | Equity sale vs control transfer |
-| **Cottage** | **MSME factory unit** | Household artisan vs enterprise thresholds |
-| **IIP (mining–mfg–electricity)** | **Construction / gas–water in IIP** | Construction is NOT in IIP |
-| **Eight Core Industries** | **Chemical / textile as “core”** | Chemical & textile not in the eight |
-| **Bharatmala** | **Sagarmala** | Roads vs ports/coastal |
-| **NIP FY 2019–25** | **“NIP 2020–30” trap** | Period in A is wrong in UPPCS 2020 key |
-| **NIIF** | **NITI Aayog organ** | Finance Ministry infra fund — not NITI |
-| **Make in India / Startup / EoDB** | **Digital India** | Industrial facilitation vs digital society |
-| **PNGRB** | **“First Indian regulator”** | 2006 board; older regulators exist |
-| **Stand-Up India (SC/ST/women)** | **MUDRA (micro enterprise credit)** | Identity-targeted greenfield vs micro loan bands |
-| **Karve (1955)** | **Kohli (latest of four)** | Oldest vs newest in the set |
-| **Singapore FDI source** | **Mauritius historic routing** | Recent top source vs treaty-shift story |
-| **Seven engines** | **Sixteen ministries on GIS** | Engine list vs portal integration count |
-| **Bhilai–Russia** | **Rourkela–Germany** | Steel collaboration countries |
-
----
-
-## Must-score drill — missions and MSME
-
-| Item | Tag |
-|---|---|
-| Make in India | 25 Sep 2014; lion logo; manufacture + investment |
-| Gati Shakti | 13 Oct 2021; seven engines |
-| MSME new definition | 1 July 2020; ceilings revised 1 Apr 2025 |
-| Micro / Small / Medium (2020) | 1&5 / 10&50 / 50&250 (₹ crore) |
-| MUDRA bands | Shishu / Kishore / Tarun / Tarun Plus (to ₹20 lakh) |
-| Stand-Up India | SC/ST + women; ₹10 lakh–₹1 crore |
-| NMP | 4 Nov 2011; 25% GDP / 100 mn jobs |
-| Eight Core | Coal–oil–gas–refinery–fertiliser–steel–cement–electricity |
-| IIP sectors | Mining, manufacturing, electricity only |
-| NIIF | Not NITI; ~₹40,000 crore corpus teaching |
-| Bharatmala | Road infrastructure |
-| DMIC partner | Japan |
-| Top FDI sector (classic) | Services |
-| SSI chronology key | Karve → Abid Hussain → Nayak → Kohli |
-| SIDBI | MSME apex DFI |
-| IIP | Industrial production index |
-| Disinvestment | Govt sells PSU equity |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Industrialisation raises manufacturing’s share of output and employment and deepens capital goods capacity.
-- **Exam Anchor:** Large-scale industry uses heavy capital and organised labour; SSI / MSME and cottage units are smaller, more labour-intensive and dispersed.
-- **Exam Anchor:** Cottage industries are household / artisan-based with little separation of dwelling and workplace.
-- **Exam Anchor:** MSME classification (from 1 July 2020) uses a composite investment + turnover criterion for manufacturing and services together — no separate mfg/services formula.
-- **Exam Anchor:** 2020 bands (still keyed in many stems): Micro ≤ ₹1 crore / ≤ ₹5 crore; Small ≤ ₹10 crore / ≤ ₹50 crore; Medium ≤ ₹50 crore / ≤ ₹250 crore.
-- **Exam Anchor:** From 1 April 2025: Micro ≤ ₹2.5 crore / ≤ ₹10 crore; Small ≤ ₹25 crore / ≤ ₹100 crore; Medium ≤ ₹125 crore / ≤ ₹500 crore — read the stem year before picking a ceiling.
-- **Exam Anchor:** Karve Committee (1955) is the early Village and Small-Scale Industries committee of the plan era.
-- **Exam Anchor:** Make in India (25 September 2014) encourages companies to manufacture in India and facilitates investment; logo is a lion of cogs.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-According to Fortune India List of 500 Companies, the biggest Company/Corporation in 2019 was:
-A. Indian Oil Corporation Ltd.
-B. Oil and Natural Gas Corporation
-C. Reliance Industries Ltd.
-D. State Bank of India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Reliance Industries Ltd.
-
-**Ans: C.** RIL topped Fortune India 500 in 2019 and subsequent recent years.
-
-</details>
-
-**Q2.**
-Which company became the first Indian company to cross the 200 billion USD market capitalization?
-A. Infosys
-B. HDFC Bank
-C. TCS
-D. Reliance Industries
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Reliance Industries (Sep 2020 teaching).
-
-**Ans: D.** TCS later crossed briefly; RIL sustained above USD 200 bn in later teaching.
-
-</details>
-
-**Q3.**
-Consider the following about PNGRB:
-1. PNGRB is the first regulatory body set up by the Government of India.
-2. One task of PNGRB is to ensure competitive markets for gas.
-3. Appeals against PNGRB decisions go before the Appellate Tribunal for Electricity.
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** 2 and 3 only.
-
-**Ans: B.** PNGRB (2006) is not India’s first regulator; appeals use Electricity Appellate Tribunal.
-
-</details>
-
-**Q4.**
-Which of the following is the full form of PCRA?
-A. Partial Counting of Remaining Amendment
-B. Public Conservations Research Association
-C. Petroleum Conservation Research Association
-D. Public Council of Research Association
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Petroleum Conservation Research Association.
-
-**Ans: C.** MoPNG aegis energy-efficiency body.
-
-</details>
-
-**Q5.**
-With reference to Indian Railways, which is/are correct?
-1. Achieving 100 percent electrification by 2023.
-2. A net zero carbon emission network by 2030.
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Both (as per the keyed mission statements).
-
-**Ans: C.** Electrification mission + net-zero 2030 green-railway target.
-
-</details>
-
-**Q6.**
-Where in India is the first rubber-based tyre Metro being built?
-A. Ahmednagar
-B. Surat
-C. Vadodara
-D. Nashik
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Nashik (Metro Neo).
-
-**Ans: D.** Rubber-tyred rapid transit teaching.
-
-</details>
-
-**Q7.**
-The first showroom in India of retail furniture giant IKEA was opened in which city in 2018?
-A. Bengaluru
-B. Hyderabad
-C. New Delhi
-D. Mumbai
-E. None of the above/More than one of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Hyderabad (9 Aug 2018).
-
-**Ans: B.** Later stores in other metros — first was Hyderabad.
-
-</details>
-
-**Q8.**
-Who was the chairman of the committee on revisiting and revitalizing the PPP model of infrastructure development?
-A. Rakesh Mohan
-B. V. Kelkar
-C. Arjun Sengupta
-D. Bibek Debroy
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Vijay Kelkar.
-
-**Ans: B.** Budget 2015–16 announcement → Kelkar PPP committee.
-
-</details>
-
-**Q9.**
-Which infrastructure sector is related with Bharatmala Project?
-A. Telecom sector
-B. Railways
-C. Road infrastructure
-D. Port sector
-E. None of the above / More than one of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Road infrastructure.
-
-**Ans: C.** Bharatmala = highways/roads; Sagarmala = ports.
-
-</details>
-
-**Q10.**
-Assertion (A): Government has launched the National Infrastructure Pipeline (NIP) for period of 2020–30.
-Reason (R): The objective of NIP is to provide equitable access to infrastructure for all.
-A. Both true and R explains A
-B. Both true but R not explanation
-C. A true R false
-D. A false but R true
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key: A false but R true.
-
-**Ans: D.** A false but R true
-</details>
-
-**Q11.**
-Which industrial/economic corridor of India is being developed in collaboration with Japan?
-A. Chennai–Vizag
-B. Mumbai–Bengaluru
-C. Delhi–Mumbai
-D. Amritsar–Kolkata
-E. None of the above/More than one of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Delhi–Mumbai Industrial Corridor (DMIC).
-
-**Ans: C.** Japan MoU 2006 teaching; Japan also assists CBIC.
-
-</details>
-
-**Q12.**
-Among other things, what was the purpose for which the Deepak Parekh Committee was constituted?
-A. Socio-economic conditions of certain minority communities
-B. To suggest measures for financing the development of infrastructure
-C. Policy on production of GMOs
-D. Measures to reduce fiscal deficit
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Financing infrastructure development.
-
-**Ans: B.** Finance Ministry committee, Dec 2006.
-
-</details>
-
-**Q13.**
-According to Indian Cellular Association data, India acquired what position in the world in producing mobile phones?
-A. First
-B. Second
-C. Third
-D. Fourth
-E. None of the above/More than one of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Second (after China).
-
-**Ans: B.** 2017 ICA teaching; retained in later years.
-
-</details>
-
-**Q14.**
-Assertion (A): India is the second largest mobile gaming market in the world.
-Reason (R): There are more than 950 million internet users in India.
-A. Both true, R not explanation
-B. A false, R true
-C. A true, R false
-D. Both true and R explains A
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches A false, R true.
-
-**Ans: B.** A false, R true
-</details>
-
-**Q15.**
-With reference to National Investment and Infrastructure Fund, which is/are correct?
-1. It is an organ of NITI Aayog.
-2. It has a corpus of Rs. 4,00,000 crore at present.
-A. 1 only
-B. 2 only
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Neither — not NITI; proposed corpus ≈ ₹40,000 crore teaching.
-
-**Ans: D.** NIIF = Finance Ministry infra fund.
-
-</details>
+| **Maharatna Status** (13 CPSEs) | 1. Having Navratna status<br>2. Listed on Indian stock exchange with minimum prescribed public shareholding<br>3. Average annual net profit > ₹5,000 Cr during last 3 years<br>4. Average annual Net Worth > ₹15,000 Cr during last 3 years<br>5. Average annual Turnover > ₹25,000 Cr during last 3 years | Board can make capital investments in joint ventures/subsidiaries up to **15% of net worth** (subject to ceiling of ₹5,000 Crore in one project) without central approval |
+| **Navratna Status** (16+ CPSEs) | 1. Miniratna Category-I and Schedule 'A' CPSE<br>2. Obtained 'excellent' or 'very good' MoU rating in 3 of last 5 years<br>3. Composite score of 60 or above in 6 performance parameters | Board can invest up to **₹1,000 Crore** or 15% of net worth on a single project without prior government approval |
+| **Miniratna Category-I** | Continuous profit in last 3 years and pre-tax profit of ₹30 Crore or more in at least one of the 3 years; positive net worth | Board can incur capital expenditure up to **₹500 Crore** or net worth, whichever is less |
+| **Miniratna Category-II** | Continuous profit for last 3 years; positive net worth | Board can incur capital expenditure up to **₹300 Crore** or up to 50% of net worth |
+
+## Table 3: Index of Eight Core Industries (ICI) & Individual Weightages
+
+| Core Industry | Weightage in ICI (%) | Core Industrial Importance & Product Scope |
+|---|---|---|
+| **Petroleum Refinery Products** | **28.04%** (Highest Weight) | Liquefied Petroleum Gas (LPG), Petrol (Motor Spirit), Diesel, Kerosene, ATF, Naphtha |
+| **Electricity Generation** | **19.85%** (Rank 2) | Thermal, Nuclear, Hydro, and Renewable grid-connected power generation |
+| **Steel (Finished Steel)** | **17.92%** (Rank 3) | Production of hot-rolled, cold-rolled, and alloy non-alloy finished steel |
+| **Coal (excl. Lignite)** | **10.33%** (Rank 4) | Coking and non-coking coal production; feedstock for thermal power stations |
+| **Crude Oil** | **8.98%** (Rank 5) | Domestic extraction from onshore (Assam, Gujarat, Rajasthan) and offshore (Bombay High) fields |
+| **Natural Gas** | **6.88%** (Rank 6) | Off-shore and on-shore gas extraction; feedstock for fertilizers and city gas distribution |
+| **Cement** | **5.37%** (Rank 7) | Production of Portland, Pozzolana, and Slag cement; infrastructure building indicator |
+| **Fertilizers** | **2.63%** (Lowest Weight) | Nitrogenous (Urea) and Phosphatic fertilizer production; highly seasonal demand |
+| **Combined Weight in IIP** | **40.27%** | The 8 core industries account for 40.27% of the total **Index of Industrial Production (IIP)** |
+
+## Table 4: Chronology of Industrial Policy Resolutions in Independent India
+
+| Industrial Policy | Year | Prime Minister / Minister | Landmark Structural Reforms & Ideological Paradigm |
+|---|---|---|---|
+| **Industrial Policy Resolution (IPR)** | 1948 (April 6) | Jawaharlal Nehru / S.P. Mukherjee | First industrial policy; declared India as a **Mixed Economy**; 4-fold classification of industries |
+| **Industrial Policy Resolution (IPR)** | **1956** (April 30) | Jawaharlal Nehru | Regarded as the **Economic Constitution of India**; based on Mahalanobis socialist model; Schedule A (17 state monopoly), B (12 mixed), C (private) |
+| **Industrial Policy Statement** | 1977 | Morarji Desai / George Fernandes | Prioritized small-scale, cottage, and village industries; introduced **District Industries Centres (DICs)** |
+| **Industrial Policy Statement** | 1980 | Indira Gandhi | Focused on economic efficiency, modernization, liberalizing import of capital goods, balanced regional development |
+| **New Industrial Policy (NIP)** | **1991** (July 24) | P.V. Narasimha Rao / Dr. Manmohan Singh | Dismantled *License Raj*; abolished industrial licensing for all except 18 (now only 4); automatic FDI approvals; disinvested public sector |\n

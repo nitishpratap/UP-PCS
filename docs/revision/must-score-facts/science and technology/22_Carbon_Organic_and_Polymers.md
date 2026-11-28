@@ -15,7 +15,7 @@ hide:
 | **2025–2026** | **Biodegradable Plastics & Biopolymers** | Mandatory phase-out of single-use petroleum-based plastics in India under Plastic Waste Management Rules. Accelerated adoption of **PLA (Polylactic Acid)** derived from fermented corn starch and **PHBV (Poly-$\beta$-hydroxybutyrate-co-$\beta$-hydroxyvalerate)**, which degrade into natural bio-assimilable $CO_2$ and $H_2O$ via bacterial action within 180 days. |
 | **2024** | **UPPCS Prelims 2024** | Direct question on **Rayon Origin**: Keyed that Rayon is a **regenerated cellulose fibre** obtained by chemically treating natural wood pulp or cotton linters. Rayon is a regenerated cellulose polymer. |
 | **2022** | **UPPCS Prelims 2022** | Polymer Class Matching: Identified **Neoprene** strictly as a synthetic **elastomer** (synthetic rubber), not a thermoplastic. Confirmed **Fibroin** is the natural structural protein of silk, not a synthetic polymer. |
-| **2020** | **UPPCS Prelims 2020** | Tested the **Chronological Discovery Order of Carbon & Synthetic Materials**: **Kevlar (1965)** $\to$ **Fullerenes ($C_{60}$, 1985)** $\to$ **Carbon Nanotubes (1991)** $\to$ **Graphene (2004)** $\to$ **Black Gold (2019)**. |
+| **2020** | **UPPCS Prelims 2020** | Tested the **Chronological Discovery Order of Carbon & Synthetic Materials**: **Kevlar (1965)** $→$ **Fullerenes ($C_{60}$, 1985)** $→$ **Carbon Nanotubes (1991)** $→$ **Graphene (2004)** $→$ **Black Gold (2019)**. |
 | **2019** | **UPPCS Prelims 2019** | Highlighted **Kevlar** as a high-strength aromatic polyamide (aramid fibre) utilized in bulletproof vests and lightweight armor due to its high tensile strength-to-weight ratio ($5\times$ steel). |
 
 ## 🎯 Consolidated Must-Score Facts
@@ -39,7 +39,7 @@ hide:
 
 8. **Acetylene / Ethyne ($C_2H_2$)**: Burns in pure oxygen to produce an intensely hot **Oxy-acetylene flame ($\approx 3200^\circ\text{C}$)** used for industrial cutting and welding of steel.
 
-9. **Artificial Fruit Ripening**: Industrial ripening often uses **Calcium Carbide ($CaC_2$)**, which reacts with atmospheric moisture to release acetylene gas ($CaC_2 + 2H_2O \to Ca(OH)_2 + C_2H_2 \uparrow$). *Must-Score*: Commercial calcium carbide typically contains toxic trace impurities of arsenic hydride (arsine, $AsH_3$) and phosphorus hydride (phosphine, $PH_3$), leading FSSAI to ban its use in food trade.
+9. **Artificial Fruit Ripening**: Industrial ripening often uses **Calcium Carbide ($CaC_2$)**, which reacts with atmospheric moisture to release acetylene gas ($CaC_2 + 2H_2O → Ca(OH)_2 + C_2H_2 \uparrow$). *Must-Score*: Commercial calcium carbide typically contains toxic trace impurities of arsenic hydride (arsine, $AsH_3$) and phosphorus hydride (phosphine, $PH_3$), leading FSSAI to ban its use in food trade.
 
 10. **Benzene ($C_6H_6$)**: The archetypal aromatic hydrocarbon. Proposed by August Kekulé in 1865 as a planar hexagonal ring of 6 $sp^2$ carbon atoms with alternating double bonds. Thermodynamically stabilized by resonance with a delocalized cloud of $6\pi$ electrons complying with **Hückel's Rule ($4n+2$ $\pi$-electrons, where $n=1$)**.
 
@@ -60,7 +60,7 @@ hide:
 18. **Black Gold**: Synthesized in 2019 by scientists at the Tata Institute of Fundamental Research (TIFR, Mumbai) by rearranging the inter-nanoparticle spacing of gold nanoparticles; absorbs visible and near-infrared solar light, acting as a solar water desalination absorber and $CO_2$ conversion catalyst.
 
 19. **Chronology of Landmark Advanced Materials**:
-    $$\text{Kevlar (1965)} \to \text{Fullerenes (1985)} \to \text{Carbon Nanotubes (1991)} \to \text{Graphene (2004)} \to \text{Black Gold (2019)}$$
+    $$\text{Kevlar (1965)} → \text{Fullerenes (1985)} → \text{Carbon Nanotubes (1991)} → \text{Graphene (2004)} → \text{Black Gold (2019)}$$
 
 20. **Polymer**: A high-molecular-weight macromolecule formed by the repetitive chemical linkage of small, reactive monomer molecules ($M_w \approx 10^3\text{ to }10^7\text{ u}$).
 
@@ -81,7 +81,7 @@ hide:
 25. **Polyvinyl Chloride (PVC)**: Formed by the addition polymerization of **Vinyl Chloride ($CH_2=CHCl$)**. An electrical insulator used for drainage pipes, electrical wire coatings, raincoats, and vinyl flooring.
 
 26. **Teflon (PTFE, Polytetrafluoroethylene)**: Formed by the addition polymerization of **Tetrafluoroethylene ($CF_2=CF_2$)** under high pressure with persulphate catalyst:
-    $$n(CF_2=CF_2) \to [-CF_2-CF_2-]_n$$
+    $$n(CF_2=CF_2) → [-CF_2-CF_2-]_n$$
     Possesses high thermal stability (operating range up to $260^\circ\text{C}$), chemical inertness against boiling aqua regia and strong alkalis, and an exceptionally low coefficient of friction; used as a **non-stick coating on kitchen cookware**, low-friction machinery bearings, and chemical valve gaskets.
 
 27. **Bakelite (Phenol-Formaldehyde Resin)**: The first fully synthetic commercial plastic, invented in 1907 by Belgian-American chemist **Leo Baekeland**:
@@ -101,7 +101,7 @@ hide:
 31. **Nylon-6,6**:
     - The first fully synthetic commercial textile fibre, synthesized in 1935 by **Wallace Carothers** at DuPont.
     - A **condensation polyamide** formed by the reaction of **Adipic Acid** ($6\text{ carbons}$, $HOOC-(CH_2)_4-COOH$) with **Hexamethylenediamine** ($6\text{ carbons}$, $H_2N-(CH_2)_6-NH_2$) at $280^\circ\text{C}$ under pressure:
-      $$n HOOC(CH_2)_4COOH + n H_2N(CH_2)_6NH_2 \to [-CO(CH_2)_4CONH(CH_2)_6NH-]_n + 2n H_2O$$
+      $$n HOOC(CH_2)_4COOH + n H_2N(CH_2)_6NH_2 → [-CO(CH_2)_4CONH(CH_2)_6NH-]_n + 2n H_2O$$
     - Joined by peptide-like **amide linkages ($-CO-NH-$)**. High tensile strength, elasticity, and abrasion resistance; used for toothbrush bristles, tyre cords, ropes, climbing gear, and parachutes.
 
 32. **Nylon-6 (Perlon)**: Formed by the ring-opening polymerization of the cyclic monomer **Caprolactam** (a 7-membered ring containing 6 carbon atoms) when heated with water at $260^\circ\text{C}$.
@@ -125,7 +125,7 @@ hide:
 38. **Natural Rubber**:
     - A natural addition polymer extracted from the milky latex of the rubber tree (*Hevea brasiliensis*).
     - Chemically, it is strictly **cis-1,4-polyisoprene**:
-      $$n(CH_2=C(CH_3)-CH=CH_2) \to [-CH_2-C(CH_3)=CH-CH_2-]_n$$
+      $$n(CH_2=C(CH_3)-CH=CH_2) → [-CH_2-C(CH_3)=CH-CH_2-]_n$$
     - Monomer: **Isoprene (2-methyl-1,3-butadiene)**.
     - Because of its all-*cis* stereochemical configuration, polymer chains cannot pack closely and remain coiled, conferring high elasticity. In contrast, the all-*trans* isomer is **Gutta-percha**, which is non-elastic, hard, and crystalline.
 
@@ -139,7 +139,7 @@ hide:
 40. **Neoprene (Polychloroprene)**:
     - The first synthetic commercial elastomer (invented at DuPont, 1930).
     - Monomer: **Chloroprene (2-chloro-1,3-butadiene)**:
-      $$n(CH_2=C(Cl)-CH=CH_2) \to [-CH_2-C(Cl)=CH-CH_2-]_n$$
+      $$n(CH_2=C(Cl)-CH=CH_2) → [-CH_2-C(Cl)=CH-CH_2-]_n$$
     - Highly resistant to petroleum oils, greases, gasoline, and atmospheric ozone oxidation; widely used for manufacturing fuel delivery hoses, automotive engine gaskets, conveyor belts, and diving wetsuits.
 
 41. **Buna-S (SBR, Styrene-Butadiene Rubber)**:

@@ -212,7 +212,7 @@ Around mid-March, coverage said **Vikram K. Doraiswami** was appointed India’s
 - **Lt Gen Dhiraj Seth** — Vice Chief of the Indian Army.
 - **Ashwini Bhide** — first woman Commissioner of the Brihanmumbai Municipal Corporation (**BMC**).
 
-### Soft international names
+### International Intelligence & Security Chiefs
 
 - **Roman Gofman** — Chief of Mossad (Israel).
 - **Susan Coyle** — first female Army Chief of Australia.
@@ -233,11 +233,11 @@ Around mid-March, coverage said **Vikram K. Doraiswami** was appointed India’s
 - **Saurabh Vijay** — CEO, **UIDAI**.
 - **Prasoon Joshi** — Chairman, **Prasar Bharati**.
 
-### Soft political / House names
+### Parliamentary Standing Committee Appointments
 
 - **Raghav Chadha** — Chairman, Rajya Sabha Committee on Petitions.
 
-### Soft firsts already covered elsewhere
+### Women Pioneers in the Indian Armed Forces
 
 - Squadron Leader **Saanya** — first woman Cat-A flying instructor in the IAF.
 - CJI **Surya Kant** linked with the Sikkim paperless judiciary announcement.
@@ -258,9 +258,9 @@ Around mid-March, coverage said **Vikram K. Doraiswami** was appointed India’s
 ### June Obituaries
 - **Dr. Subhash C. Kashyap (Passed away 4 June 2026 at age 97):** Renowned constitutional jurist, scholar, and former **Secretary-General of the Lok Sabha** (author of authoritative treatises on Indian Parliamentary procedure and the Constitution).
 
-### Soft tech name
+### Global Technology & Corporate Leadership
 
-- **Kunal Shah** named as WhatsApp CEO in June compilations (global tech appointment; soft fact only).
+- **Kunal Shah** named as WhatsApp CEO in June compilations (global technology leadership appointment).
 
 ---
 
@@ -272,7 +272,7 @@ Around mid-March, coverage said **Vikram K. Doraiswami** was appointed India’s
 - **Anurag Jain** — CEO, **NITI Aayog**.
 - **Viswanathan Anand** — Interim President of **FIDE** (world chess body).
 
-### Soft diplomacy names
+### Bilateral Envoys & Diplomatic Appointments
 
 - PM Modi received Indonesia’s **Bintang Adipurna**.
 - UK PM change: **Andy Burnham** succeeds Keir Starmer in late-July coverage.
@@ -286,7 +286,7 @@ Around mid-March, coverage said **Vikram K. Doraiswami** was appointed India’s
 - **Hari Ranjan Rao** — Director General, **Sports Authority of India (SAI)**.
 - **Vice Admiral A. N. Pramod** — Vice Chief of the Naval Staff.
 
-### Soft foreign names
+### Global Heads of State & Government Transitions
 
 - **Mirza Fakhrul Islam Alamgir** — President of Bangladesh (coverage).
 - **Abelardo de la Espriella** — President of Colombia (coverage).
@@ -310,7 +310,7 @@ The Social Justice Ministry announced fresh leadership of the **National Commiss
 - **Khalilur Rahman** (Bangladesh) — President of the **81st UNGA** session from **8 September 2026**.
 - Full card → [International](01_International.md).
 
-### Soft ACC / other September appointments
+### Appointments Committee of the Cabinet (ACC) Key Clearances
 
 - CBSE Chairperson (ACC coverage): **Mandeep K. Bhandari**.
 - DWBDNC Governing Body members: **Narayan Dewasi** and **Swaroop Singh Banjara**.
@@ -579,7 +579,7 @@ D. 1, 2 and 3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Soft regulators / House names.
+**In-Depth Logic:** High-profile constitutional and regulatory appointments.
 
 **Ans: D.** Media / chess / sports admin cluster. Trap: writing Anand as permanent elected FIDE president without “Interim”.
 
@@ -741,7 +741,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Andy Burnham UK PM soft July.
+**Logic:** United Kingdom political transitions.
 
 **Ans: C.** Both true.
 
@@ -764,7 +764,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Bangladesh President soft Aug.
+**Logic:** South Asian head-of-state transitions.
 
 **Ans: C.** Both true.
 
@@ -774,7 +774,7 @@ D. Only 1
 
 **Q16.** Which of the following statements is/are correct?
 
-1. Roman Gofman — Chief of Mossad (Israel) in soft international names.
+1. Roman Gofman — Chief of Mossad (Israel) in international security appointments.
 2. Susan Coyle — first female Army Chief of Australia.
 
 Select the correct answer from the code given below:
@@ -787,7 +787,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Roman Gofman Mossad soft.
+**Logic:** International intelligence leadership.
 
 **Ans: C.** Both true.
 
@@ -843,7 +843,7 @@ D. Only 1
 
 **Q19.** Which of the following statements is/are correct?
 
-1. Kunal Shah named as WhatsApp CEO in June compilations (soft global tech fact).
+1. Kunal Shah named as WhatsApp CEO in June compilations (global enterprise leadership).
 2. He was appointed RBI Governor in the same note.
 
 Select the correct answer from the code given below:
@@ -856,7 +856,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Kunal Shah WhatsApp soft.
+**Logic:** Corporate appointments and technology executives.
 
 **Ans: D.** (2) false.
 

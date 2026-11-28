@@ -210,14 +210,10 @@ hide:
     - **Rta** represented the inviolable cosmic rhythm, seasonal cycle, and moral order governing nature and human conduct, guarded by **Varuna** (*Rtasyagopa*).
 
 47. **Upavedas (Auxiliary Vedas)**:
-    - Rigveda $
-ightarrow$ **Ayurveda** (Medicine).
-    - Samaveda $
-ightarrow$ **Gandharvaveda** (Music, dance, fine arts).
-    - Yajurveda $
-ightarrow$ **Dhanurveda** (Archery and warfare).
-    - Atharvaveda $
-ightarrow$ **Shilpaveda / Arthashastra** (Architecture, mechanics, statecraft).
+    - Rigveda  →  **Ayurveda** (Medicine).
+    - Samaveda  →  **Gandharvaveda** (Music, dance, fine arts).
+    - Yajurveda  →  **Dhanurveda** (Archery and warfare).
+    - Atharvaveda  →  **Shilpaveda / Arthashastra** (Architecture, mechanics, statecraft).
 
 48. **Aranyakas (Forest Texts)**:
     - Transitional esoteric texts between ritualistic Brahmanas and philosophical Upanishads; intended for hermits and students meditating in forests; emphasize mental interpretation of sacrifices (*Prana-vidya*).
@@ -303,30 +299,20 @@ c. 700–500 BCE   ── Upanishadic Age / Philosophical Awakening
 ## 🧠 Memory Anchors & Mnemonics
 
 1. **The Four Priests of the Four Vedas:**
-   - **R - S - Y - A** $
-ightarrow$ **H - U - A - B**
+   - **R - S - Y - A**  →  **H - U - A - B**
    - **R**igveda = **H**otri (*"Hot Rigveda"*)
    - **S**amaveda = **U**dgatri (*"Udgatri sings Sama"*)
    - **Y**ajurveda = **A**dhvaryu (*"Adhvaryu performs Yajna"*)
    - **A**tharvaveda = **B**rahma (*"Brahma oversees All"*)
 2. **Sabha vs Samiti Functions:**
-   - **Sabha** = **S - E - J** $
-ightarrow$ **S**elect **E**lders dispensing **J**ustice (Judicial).
-   - **Samiti** = **S - M - E** $
-ightarrow$ **S**overeign **M**asses **E**lecting the King (Electoral).
+   - **Sabha** = **S - E - J**  →  **S**elect **E**lders dispensing **J**ustice (Judicial).
+   - **Samiti** = **S - M - E**  →  **S**overeign **M**asses **E**lecting the King (Electoral).
 3. **Rigvedic Rivers Sequence (North to South in Punjab):**
    - **I - J - C - R - B - S**
-   - **I**ndus (Sindhu) $
-ightarrow$ **J**helum (Vitasta) $
-ightarrow$ **C**henab (Asikni) $
-ightarrow$ **R**avi (Parushni) $
-ightarrow$ **B**eas (Vipas) $
-ightarrow$ **S**utlej (Sutudri).
+   - **I**ndus (Sindhu)  →  **J**helum (Vitasta)  →  **C**henab (Asikni)  →  **R**avi (Parushni)  →  **B**eas (Vipas)  →  **S**utlej (Sutudri).
 4. **The Akshavapa Trap Buster:**
-   - **Aksha (अक्ष)** = **Dice** $
-ightarrow$ Superintendent of dice and gambling!
-   - **Bhaga (भाग)** = **Tax Share** $
-ightarrow$ Bhagadugha collects the tax share!
+   - **Aksha (अक्ष)** = **Dice**  →  Superintendent of dice and gambling!
+   - **Bhaga (भाग)** = **Tax Share**  →  Bhagadugha collects the tax share!
 5. **Mundaka vs Mandukya:**
    - **Mundaka** (3 syllables) = **Truth** (*Satyam Eva Jayate*).
    - **Mandukya** (Frog / Manduka) = Leaps through the 4 states of consciousness & AUM.

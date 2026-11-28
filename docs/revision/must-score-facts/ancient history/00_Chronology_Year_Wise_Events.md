@@ -192,22 +192,22 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron / PGW age; Kuru-Panchala real
 
 1. **Magadhan Imperial Succession:**
    - **Mnemonic:** **H - S - N - M - S - K** (*"HaSiN MaSuK"* — हसीन मासुक)
-   - **Order:** **H**aryanka $\rightarrow$ **S**hishunaga $\rightarrow$ **N**anda $\rightarrow$ **M**aurya $\rightarrow$ **S**hunga $\rightarrow$ **K**anva.
+   - **Order:** **H**aryanka $→$ **S**hishunaga $→$ **N**anda $→$ **M**aurya $→$ **S**hunga $→$ **K**anva.
 2. **Four Buddhist Councils (Places):**
    - **Mnemonic:** **R - V - P - K** (*"Ravana Visits Patna Kashmir"*)
-   - **Order:** **R**ajagriha (1st) $\rightarrow$ **V**aishali (2nd) $\rightarrow$ **P**ataliputra (3rd) $\rightarrow$ **K**undalvana (4th).
+   - **Order:** **R**ajagriha (1st) $→$ **V**aishali (2nd) $→$ **P**ataliputra (3rd) $→$ **K**undalvana (4th).
 3. **Four Buddhist Councils (Patron Kings):**
    - **Mnemonic:** **A - K - A - K**
-   - **Order:** **A**jatashatru (1st) $\rightarrow$ **K**alashoka (2nd) $\rightarrow$ **A**shoka (3rd) $\rightarrow$ **K**anishka (4th).
+   - **Order:** **A**jatashatru (1st) $→$ **K**alashoka (2nd) $→$ **A**shoka (3rd) $→$ **K**anishka (4th).
 4. **Foreign Travellers Arrival Order:**
    - **Mnemonic:** **M - F - X - I** (*"Modern Friends Xeroxed India"*)
-   - **Order:** **M**egasthenes (c. 302 BCE) $\rightarrow$ **F**a-Hien (399 CE) $\rightarrow$ **X**uanzang (630 CE) $\rightarrow$ **I**-tsing (671 CE).
+   - **Order:** **M**egasthenes (c. 302 BCE) $→$ **F**a-Hien (399 CE) $→$ **X**uanzang (630 CE) $→$ **I**-tsing (671 CE).
 5. **Major Indian Eras Sequential Order:**
    - **Mnemonic:** **V - S - G - H**
-   - **Order:** **V**ikrama (57 BCE) $\rightarrow$ **S**aka (78 CE) $\rightarrow$ **G**upta (319 CE) $\rightarrow$ **H**arsha (606 CE).
+   - **Order:** **V**ikrama (57 BCE) $→$ **S**aka (78 CE) $→$ **G**upta (319 CE) $→$ **H**arsha (606 CE).
 6. **North-Western Foreign Invaders:**
    - **Mnemonic:** **G - S - P - K** (*"Great Scholars Prefer Knowledge"*)
-   - **Order:** Indo-**G**reeks $\rightarrow$ **S**hakas $\rightarrow$ **P**arthians $\rightarrow$ **K**ushanas.
+   - **Order:** Indo-**G**reeks $→$ **S**hakas $→$ **P**arthians $→$ **K**ushanas.
 
 ## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)
 

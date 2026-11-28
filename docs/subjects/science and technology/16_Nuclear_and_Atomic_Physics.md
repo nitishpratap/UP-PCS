@@ -83,8 +83,8 @@
 40. **Enriched Uranium** refers to natural uranium that has undergone isotopic separation (via gas centrifuges or gaseous diffusion) to artificially elevate the concentration of fissile U-235 above its natural $0.7\%$.
 41. Nuclear power reactors operating in India: **Tarapur (Maharashtra), Rawatbhata (Rajasthan), Kalpakkam (Tamil Nadu), Narora (Uttar Pradesh), Kakrapar (Gujarat), Kaiga (Karnataka), Kudankulam (Tamil Nadu)**.
 42. **Kudankulam Nuclear Power Plant** utilizes Russian-designed **VVER-1000** light-water pressurized water reactors (PWRs), using enriched uranium and light water.
-43. **Alpha decay ($\alpha$):** Atomic number decreases by 2 ($Z \to Z - 2$) and mass number decreases by 4 ($A \to A - 4$).
-44. **Beta-minus decay ($\beta^-$):** A nuclear neutron converts into a proton, emitting an electron and an antineutrino; atomic number increases by 1 ($Z \to Z + 1$), mass number $A$ remains constant (produces **isobars**).
+43. **Alpha decay ($\alpha$):** Atomic number decreases by 2 ($Z → Z - 2$) and mass number decreases by 4 ($A → A - 4$).
+44. **Beta-minus decay ($\beta^-$):** A nuclear neutron converts into a proton, emitting an electron and an antineutrino; atomic number increases by 1 ($Z → Z + 1$), mass number $A$ remains constant (produces **isobars**).
 45. **Gamma emission ($\gamma$):** High-energy electromagnetic photon emitted when an excited nucleus de-excites to ground state; $Z$ and $A$ remain completely unchanged.
 46. Penetrating power sequence: **$\gamma$ (Gamma) > $\beta$ (Beta) > $\alpha$ (Alpha)**. Ionizing power sequence: **$\alpha$ > $\beta$ > $\gamma$**.
 47. **Radioactive Half-Life ($T_{1/2}$):** Time required for half of the radioactive nuclei in a sample to disintegrate: $T_{1/2} = \frac{\ln 2}{\lambda} = \frac{0.693}{\lambda}$.
@@ -101,7 +101,7 @@
 | :--- | :--- | :--- |
 | **Nuclear Fission** | **Nuclear Fusion** | Fission splits heavy nuclei (U-235) into smaller fragments (commercial reactors, A-bomb). Fusion combines light nuclei (deuterium/tritium) at extreme temperature (Sun, H-bomb). |
 | **Moderator** | **Control Rods** | Moderator **slows down fast neutrons** without absorbing them (heavy water, graphite). Control rods **absorb neutrons** to regulate/stop the reaction (Cadmium, Boron). |
-| **Fissile Material** | **Fertile Material** | Fissile isotopes undergo fission with slow thermal neutrons (U-235, Pu-239, U-233). Fertile isotopes are non-fissile but transmute into fissile fuel upon neutron capture (U-238 $\to$ Pu-239, Th-232 $\to$ U-233). |
+| **Fissile Material** | **Fertile Material** | Fissile isotopes undergo fission with slow thermal neutrons (U-235, Pu-239, U-233). Fertile isotopes are non-fissile but transmute into fissile fuel upon neutron capture (U-238 $→$ Pu-239, Th-232 $→$ U-233). |
 | **LEU ($3 - 5\%$)** | **HEU ($> 20\%$)** | Low Enriched Uranium (LEU) fuels civil commercial reactors. Highly Enriched Uranium (HEU) fuels naval reactors ($>50\%$) and nuclear weapons (weapons-grade $\ge 90\%$). |
 | **NPT (1968)** | **CTBT (1996)** | NPT prevents weapon proliferation and divides world into 5 NWS and NNWS (India did not sign). CTBT bans all nuclear test explosions in all environments (not yet in force). |
 | **Atom Bomb** | **Hydrogen Bomb** | Atom bomb is based on **uncontrolled fission** of uranium/plutonium. Hydrogen bomb is based on **uncontrolled fusion** of hydrogen isotopes, triggered by an atomic bomb. |
@@ -164,7 +164,7 @@
    - Nuclear Binding Energy: $\Delta E = \Delta m \cdot c^2$. A mass defect of $1\text{ amu} = 931.5\text{ MeV}$.
 2. **Mechanism of Fission:**
    - When a slow thermal neutron strikes a $^{235}_{92}\text{U}$ nucleus, a compound nucleus $^{236}_{92}\text{U}^*$ forms in an excited state, oscillates, and undergoes asymmetric fission:
-   $$^{235}_{92}\text{U} + ^1_0n \to ^{236}_{92}\text{U}^* \to ^{141}_{56}\text{Ba} + ^{92}_{36}\text{Kr} + 3 ^1_0n + 200\text{ MeV}$$
+   $$^{235}_{92}\text{U} + ^1_0n → ^{236}_{92}\text{U}^* → ^{141}_{56}\text{Ba} + ^{92}_{36}\text{Kr} + 3 ^1_0n + 200\text{ MeV}$$
    - Fast neutrons emitted have kinetic energy $\sim 2\text{ MeV}$. Thermal reactors require a moderator to slow them down to $0.025\text{ eV}$ (where the fission cross-section of U-235 is 1000 times higher).
 
 ### 8.2 Reactor Components and Safety Engineering
@@ -182,7 +182,7 @@
 1. **Thermonuclear Conditions:**
    - Overcoming electrostatic Coulomb repulsion between two positively charged nuclei requires kinetic energies corresponding to temperatures of $10^7 - 10^8\text{ K}$.
 2. **Proton-Proton Chain in the Sun:**
-   $$4 ^1_1\text{H} \to ^4_2\text{He} + 2 e^+ + 2 \nu_e + 26.7\text{ MeV}$$
+   $$4 ^1_1\text{H} → ^4_2\text{He} + 2 e^+ + 2 \nu_e + 26.7\text{ MeV}$$
 3. **Tokamak Magnetic Confinement:**
    - Plasma at $10^8\text{ K}$ cannot touch any material container. Tokamaks use powerful superconducting magnetic coils to suspend plasma in a toroidal vacuum vessel.
 
@@ -190,7 +190,7 @@
 1. **Thorium Exploitation:**
    - India possesses $25\%$ of the world's thorium reserves.
    - In Stage 2 FBRs, fast neutrons transmute non-fissile Thorium into fissile U-233:
-   $$^{232}_{90}\text{Th} + ^1_0n \to ^{233}_{90}\text{Th} \xrightarrow{\beta^-} ^{233}_{91}\text{Pa} \xrightarrow{\beta^-} ^{233}_{92}\text{U}$$
+   $$^{232}_{90}\text{Th} + ^1_0n → ^{233}_{90}\text{Th} \xrightarrow{\beta^-} ^{233}_{91}\text{Pa} \xrightarrow{\beta^-} ^{233}_{92}\text{U}$$
 2. **Statutory Control:**
    - Under the Atomic Energy Act, 1962, all exploration, extraction, processing, and export of uranium and thorium are exclusively reserved for Central Government statutory bodies.
 
@@ -1584,4 +1584,3 @@ In India, which entity possesses exclusive statutory authorization to process mo
    - A cyclotron relies on the electromagnetic Lorentz force ($\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})$). Because neutrons have **zero electric charge ($q=0$)**, they **cannot be accelerated by a cyclotron**.
 
 ---
-

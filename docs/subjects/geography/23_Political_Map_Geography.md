@@ -6098,4 +6098,3 @@ has been found outside the Denisova Cave.
 </details>
 
 ---
-

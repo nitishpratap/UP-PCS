@@ -897,4 +897,3 @@ D. 5,000 persons
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

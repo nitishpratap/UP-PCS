@@ -2819,4 +2819,3 @@ D. Only 2 and 3
 28. **Mahogany = Himalayan species** — FALSE. Tropical evergreen; Himalayan set = juniper, fir, spruce, deodar, birch.
 29. **Cinchona grows in Chhattisgarh** — FALSE. Assam / Kerala / West Bengal evergreen belts.
 30. **Birch = Nilgiris / Aravallis / Vindhyas** — FALSE. **Himalayas**.
-

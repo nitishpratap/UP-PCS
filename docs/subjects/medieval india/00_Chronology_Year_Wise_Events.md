@@ -268,7 +268,7 @@ D. 4, 2, 1, 3
 - **3. Lodi dynasty (1451–1526):** Founded by Bahlol Lodi as the first Afghan dynasty in India; ended at the First Battle of Panipat (1526).
 
 **Key Exam Takeaway / Trap:**
-- Mnemonic for Delhi Sultanate dynasties: **S-K-T-S-L** $\rightarrow$ **Slave $\rightarrow$ Khalji $\rightarrow$ Tughlaq $\rightarrow$ Sayyid $\rightarrow$ Lodi**. Longest reigning = Tughlaqs (94 yrs); Shortest reigning = Khaljis (30 yrs).
+- Mnemonic for Delhi Sultanate dynasties: **S-K-T-S-L** $→$ **Slave $→$ Khalji $→$ Tughlaq $→$ Sayyid $→$ Lodi**. Longest reigning = Tughlaqs (94 yrs); Shortest reigning = Khaljis (30 yrs).
 
 </details>
 
@@ -298,7 +298,7 @@ D. 2, 3, 1, 4
 - **4. Timur's sack of Delhi (1398):** The Central Asian conqueror Amir Timur invaded India during the reign of Nasir-ud-din Mahmud Tughlaq, pillaging Delhi and dealing a fatal blow to the Tughlaq dynasty.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Tarain I (1191) $\rightarrow$ Tarain II (1192) $\rightarrow$ Sultanate founded (1206) $\rightarrow$ Timur's invasion (1398)**.
+- Chronological anchor: **Tarain I (1191) $→$ Tarain II (1192) $→$ Sultanate founded (1206) $→$ Timur's invasion (1398)**.
 
 </details>
 
@@ -328,7 +328,7 @@ D. 2, 1, 4, 3
 - **4. Coronation of Shivaji at Raigad (6 June 1674):** Formal Vedic coronation of Shivaji as Chhatrapati by Gaga Bhatt of Varanasi.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Panipat I (1526) $\rightarrow$ Panipat II (1556) $\rightarrow$ Haldighati (1576) $\rightarrow$ Raigad Coronation (1674)**.
+- Chronological anchor: **Panipat I (1526) $→$ Panipat II (1556) $→$ Haldighati (1576) $→$ Raigad Coronation (1674)**.
 
 </details>
 
@@ -358,7 +358,7 @@ D. 2, 3, 4, 1
 - **4. Second Battle of Panipat (November 1556):** Fought months after Humayun's death, establishing Akbar's reign against Hemu.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Chausa (1539) $\rightarrow$ Sur Empire peak (1540–45) $\rightarrow$ Mughal restoration (1555) $\rightarrow$ Panipat II (1556)**.
+- Chronological anchor: **Chausa (1539) $→$ Sur Empire peak (1540–45) $→$ Mughal restoration (1555) $→$ Panipat II (1556)**.
 
 </details>
 
@@ -388,7 +388,7 @@ D. 4, 2, 3, 1
 - **1. Promulgation of Din-i-Ilahi (1582):** Following the *Mahzar* (Infallibility Decree) of 1579, Akbar promulgated his syncretic ethical code **Din-i-Ilahi** (Tauhid-i-Ilahi) in **1582**.
 
 **Key Exam Takeaway / Trap:**
-- Akbar chronology anchors: **Panipat II (1556) $\rightarrow$ Abolition of Pilgrimage Tax (1563) & Jizya (1564) $\rightarrow$ Ibadat Khana (1575) $\rightarrow$ Haldighati (1576) $\rightarrow$ Mahzar (1579) $\rightarrow$ Din-i-Ilahi (1582)**.
+- Akbar chronology anchors: **Panipat II (1556) $→$ Abolition of Pilgrimage Tax (1563) & Jizya (1564) $→$ Ibadat Khana (1575) $→$ Haldighati (1576) $→$ Mahzar (1579) $→$ Din-i-Ilahi (1582)**.
 
 </details>
 
@@ -418,7 +418,7 @@ D. 3, 4, 1, 2
 - **1. Death of Aurangzeb (3 March 1707):** Passed away at Ahmadnagar in the Deccan after a 49-year reign, inaugurating the decline of the Mughal Empire.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Shivaji Coronation (1674) $\rightarrow$ Jizya reimposed (1679) $\rightarrow$ Khalsa founded (1699) $\rightarrow$ Aurangzeb dies (1707)**.
+- Chronological anchor: **Shivaji Coronation (1674) $→$ Jizya reimposed (1679) $→$ Khalsa founded (1699) $→$ Aurangzeb dies (1707)**.
 
 </details>
 
@@ -478,7 +478,7 @@ D. 3, 2, 1, 4
 - **1. Ghiyasuddin Balban (1266–1286):** Member of the Chahalgani who seized the throne; implemented the policy of "Blood and Iron", introduced Persian court etiquette (Sijda and Paibos), and celebrated Nauroz.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Aibak (1206–10) $\rightarrow$ Iltutmish (1211–36) $\rightarrow$ Razia (1236–40) $\rightarrow$ Balban (1266–86)**.
+- Chronological anchor: **Aibak (1206–10) $→$ Iltutmish (1211–36) $→$ Razia (1236–40) $→$ Balban (1266–86)**.
 
 </details>
 
@@ -538,7 +538,7 @@ D. 2, 1, 4, 3
 - **4. Accession of Shah Jahan (January 1628):** Ascended the Mughal throne after the death of Jahangir (1627) and defeating rival claimants.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **1600 $\rightarrow$ 1605 $\rightarrow$ 1615 $\rightarrow$ 1628**.
+- Chronological anchor: **1600 $→$ 1605 $→$ 1615 $→$ 1628**.
 
 </details>
 
@@ -568,7 +568,7 @@ D. 2, 3, 4, 1
 - **4. End of Khalji dynasty (1320):** Khusrau Khan murdered the last Khalji Sultan Mubarak Shah, before being overthrown by Ghiyasuddin Tughlaq in late 1320.
 
 **Key Exam Takeaway / Trap:**
-- Alauddin's campaigns followed a deliberate geographical progression: Northern Rajput forts first (**Ranthambore 1301 $\rightarrow$ Chittor 1303 $\rightarrow$ Malwa 1305**), followed by Southern trans-Vindhyan expeditions (**1307–1311**).
+- Alauddin's campaigns followed a deliberate geographical progression: Northern Rajput forts first (**Ranthambore 1301 $→$ Chittor 1303 $→$ Malwa 1305**), followed by Southern trans-Vindhyan expeditions (**1307–1311**).
 
 </details>
 
@@ -636,7 +636,7 @@ D. 2, 4, 1, 3
 - **1. Timur's invasion of India (1398):** Plundered Delhi during the reign of the last Tughlaq ruler, Nasir-ud-din Mahmud.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Accession of MBT (1325) $\rightarrow$ Vijayanagara founded (1336) $\rightarrow$ Firoz Shah Tughlaq (1351) $\rightarrow$ Timur (1398)**.
+- Chronological anchor: **Accession of MBT (1325) $→$ Vijayanagara founded (1336) $→$ Firoz Shah Tughlaq (1351) $→$ Timur (1398)**.
 
 </details>
 
@@ -666,7 +666,7 @@ D. 2, 1, 3, 4
 - **4. Execution of Sambhaji (March 1689):** Captured at Sangameshwar and executed by Aurangzeb at Tulapur.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Purandar (1665) $\rightarrow$ Shivaji Coronation (1674) $\rightarrow$ Bijapur annexed (1686) $\rightarrow$ Golconda annexed (1687) $\rightarrow$ Sambhaji executed (1689)**.
+- Chronological anchor: **Purandar (1665) $→$ Shivaji Coronation (1674) $→$ Bijapur annexed (1686) $→$ Golconda annexed (1687) $→$ Sambhaji executed (1689)**.
 
 </details>
 

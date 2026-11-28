@@ -7540,4 +7540,3 @@ equator and revolves in
 </details>
 
 ---
-

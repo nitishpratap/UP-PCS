@@ -956,4 +956,3 @@ D. 13 April 1919
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

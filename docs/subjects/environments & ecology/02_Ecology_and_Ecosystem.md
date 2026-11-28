@@ -557,8 +557,8 @@ D. Only 1
     - *Primary Succession*: Initiates on newly exposed barren surfaces where no previous soil or life existed (bare volcanic rock, cooled lava, newly formed sand dune).
     - *Secondary Succession*: Occurs on previously vegetated lands where pre-existing communities were destroyed by disturbance (forest fires, abandoned agricultural fields, floods), having pre-existing soil; proceeds substantially faster than primary succession.
   - **Hydrosere vs Xerosere**:
-    - *Hydrosere*: Succession sequence starting in an open body of fresh water (Phytoplankton $\to$ Submerged macrophyte $\to$ Floating $\to$ Reed-swamp $\to$ Marsh-meadow $\to$ Woodland $\to$ Forest).
-    - *Xerosere (Lithosere)*: Succession sequence starting on dry, bare rock (Crustose lichen $\to$ Foliose lichen $\to$ Moss $\to$ Herbaceous $\to$ Shrub $\to$ Forest).
+    - *Hydrosere*: Succession sequence starting in an open body of fresh water (Phytoplankton $→$ Submerged macrophyte $→$ Floating $→$ Reed-swamp $→$ Marsh-meadow $→$ Woodland $→$ Forest).
+    - *Xerosere (Lithosere)*: Succession sequence starting on dry, bare rock (Crustose lichen $→$ Foliose lichen $→$ Moss $→$ Herbaceous $→$ Shrub $→$ Forest).
 - **Biogeochemical Cycles (Nutrient Cycling)**:
   - Circulation of chemical elements (carbon, nitrogen, phosphorus, sulphur, water) through biotic and abiotic components.
   - *Gaseous Cycles*: Reservoir in atmosphere or hydrosphere (e.g., Nitrogen, Carbon, Oxygen).

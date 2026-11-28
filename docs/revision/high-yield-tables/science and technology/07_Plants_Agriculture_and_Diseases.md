@@ -1,54 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 7 — Plants, Agriculture and Plant Diseases — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🔬 Science & Technology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 7 — Plants, Agriculture and Plant Diseases</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs
-
-| Year | Event / Fact | Must-Score Fact |
-|------|-------------|----------------------|
-| **10 February** | **World Pulses Day** observed annually on **10 February** by the UN FAO. | Pulses belong to **Fabaceae (Pea family)**; host symbiotic *Rhizobium* in root nodules to fix atmospheric nitrogen and enrich soil. |
-| **Discovery** | ***Musa indandamanensis*** discovered in Little Andaman Island by BSI scientists. | Wild banana attaining **11 metres height** with unique green flowers and orange-coloured fruit pulp thrice the size of regular banana species. |
-| **Still Current** | FSSAI ban on **Calcium Carbide ($\mathbf{CaC_2}$)** for artificial fruit ripening; promotes safe ripening using **Ethylene gas ($\mathbf{C_2H_4}$)**. | Calcium carbide reacts with moisture to release hazardous **Acetylene gas ($\mathbf{C_2H_2}$)** contaminated with carcinogenic arsenic and phosphorus hydride. |
-| **Still Current** | **Irish Potato Famine (1845)**: Historical cornerstone of plant pathology caused by **Late Blight of Potato (***Phytophthora infestans***)**, which destroyed Ireland's staple potato crop, leading to mass starvation. |
-
----
-
-
-### Comparative Matrix: Concept A ↔ Concept B ↔ Core Distinguishing Fact
-
-| Concept A | Concept B | Core Distinguishing Fact | Hindi Key |
-|-----------|-----------|-------------------------------|-----------|
-| **Rhizome (Ginger/Turmeric)** | **Tuber (Potato)** | Underground stem growing horizontally with nodes/internodes vs swollen stem tip with axillary eyes | प्रकंद / स्तंभ कंद |
-| **Stem Storage (Potato/Ginger)**| **Root Storage (Sweet Potato/Carrot)** | Derived from shoot/stem, has nodes/buds vs derived from radicle/root, lacks nodes and buds | तना संचय / जड़ संचय |
-| **True Fruit (Mango/Grape)** | **False Fruit (Apple/Pear/Cashew)** | Developed exclusively from ovary vs developed from thalamus (apple/pome), peduncle (cashew), or inflorescence (jackfruit) | सत्य फल / असत्य (आभासी) फल |
-| **Pome (Apple/Pear)** | **Drupe (Mango/Peach/Lychee)** | Fleshy edible thalamus enclosing seed core vs fleshy mesocarp around a stony endocarp (or fleshy aril in lychee) | सेब (पोम) / अष्ठिल (ड्रूप) |
-| **Sorosis (Mulberry/Pineapple)**| **Pepo (Melon/Cucumber)** | Composite fruit from entire inflorescence vs fleshy berry with hard rind from inferior ovary | सोरोसिस / पेपो |
-| **Lycopene (Tomato)** | **Caricaxanthin (Papaya)** | Carotenoid giving red colour to tomato vs xanthophyll giving yellow colour to papaya (with papain enzyme) | लाइकोपीन / कैरिकाजैनथिन |
-| **Anthocyanin (Apple Skin)** | **$\beta$-Carotene (Carrot)** | Water-soluble flavonoid giving red blush to apples vs lipid-soluble pigment giving orange colour to carrots | एंथोसायनिन / कैरोटीन |
-| **Allicin (Garlic)** | **Propanethial S-oxide (Onion)**| Sulphur compound giving garlic pungent antimicrobial smell vs lachrymatory factor gas triggering eye tears | एलिसिन / अश्रु-कारक यौगिक |
-| **Capsaicin** | **Curcumin** | Alkaloid ($C_{18}H_{27}NO_3$) producing heat/burning in chillies vs polyphenol producing yellow antioxidant in turmeric | कैप्साइसिन / करक्यूमिन |
-| **Seed Fibre (Cotton)** | **Bast Fibre (Jute/Hemp/Sunn)**| Epidermal seed hairs, pure cellulose, zero nitrogen vs phloem sclerenchyma fibres extracted by retting | कपास (बीज रेशा) / पटसन (स्तंभ रेशा) |
-| **Phreatophyte** | **Xerophyte** | Deep-rooted desert plant with 20–30 m taproots reaching groundwater vs general arid plant with succulent stems/sunken stomata | वात जल पादप / मरुद्भिद |
-| **Halophyte** | **Hydrophyte** | Salt-tolerant plant of saline swamps with pneumatophores vs freshwater plant with buoyant aerenchyma | लवणोद्भिद / जलोद्भिद |
-| **Lithophyte** | **Epiphyte** | Plant growing on bare rocks without soil (moss, lichen) vs plant growing on trees strictly for mechanical support (orchid) | शैल-पादप / अधिपादप |
-| **Eurythermal** | **Stenothermal** | Tolerates wide temperature variations vs restricted to narrow temperature range | पृथुतापी / तनुतापी |
-| ***Cuscuta* (Amarbel)** | ***Nepenthes* (Pitcher Plant)**| Total stem parasite extracting food via haustoria vs photosynthetic plant trapping insects for nitrogen in Meghalaya | अमरबेल (परजीवी) / घटपर्णी (कीटभक्षी) |
-| **Triticale** | **Common Wheat** | First man-made cereal hybrid (Wheat $\times$ Rye) vs naturally evolved hexaploid cereal crop | ट्रिटिकेल / सामान्य गेहूँ |
-
----
-
-### Master Edible Parts & Commercial Products Table
+## Table 1: Master Edible Parts & Commercial Products Table
 
 | Commercial Product / Plant | Botanical Name | Plant Family | Morphological Nature / Edible Part | High-Yield Chemistry / Note |
 |----------------------------|----------------|--------------|------------------------------------|-----------------------------|
@@ -76,7 +28,7 @@ hide:
 
 ---
 
-### Master Plant Underground Modifications: Stems vs Roots
+## Table 2: Master Plant Underground Modifications: Stems vs Roots
 
 | Botanical Classification | Specialized Structure | Distinctive Anatomical Signature | Commercial Plant Examples | Must-Score Fact |
 |--------------------------|----------------------|-----------------------------------|---------------------------|----------------------|
@@ -91,7 +43,7 @@ hide:
 
 ---
 
-### Botanical Classification of Fruits: True vs False & Structural Types
+## Table 3: Botanical Classification of Fruits: True vs False & Structural Types
 
 | Fruit Category | Botanical Definition | Morphological Fruit Type | Key Plant Examples | Edible Part / Must-Score |
 |----------------|----------------------|--------------------------|---------------------|-------------------------|
@@ -105,7 +57,7 @@ hide:
 
 ---
 
-### Master Plant Pigments, Flavours & Volatile Chemistry
+## Table 4: Master Plant Pigments, Flavours & Volatile Chemistry
 
 | Commercial Crop / Organ | Visual Colour / Sensory Trait | Active Chemical / Pigment Responsible | Chemical Class / Mechanism | Must-Score Fact |
 |-------------------------|------------------------------|--------------------------------------|-----------------------------|----------------------|
@@ -118,12 +70,12 @@ hide:
 | **Chilli Peppers** | Burning heat / Pungency | **Capsaicin** ($C_{18}H_{27}NO_3$) | Lipophilic alkaloid / capsaicinoid | Binds TRPV1 receptors; Scoville scale |
 | **Crushed Garlic** | Sharp pungent odour | **Allicin** (diallyl thiosulfinate) | Organosulfur compound | Formed from alliin by alliinase; antibacterial |
 | **Garlic / Onion Breath**| Persistent body odour | **Allyl methyl sulphide (AMS)** | Volatile organosulfur compound | Absorbed into blood; exhaled via lungs & sweat |
-| **Cut Onion** | Tear induction (crying) | **(Z)-propanethial S-oxide** | Lachrymatory factor (LF) gas | 1-propenyl sulfenic acid $\rightarrow$ tears |
+| **Cut Onion** | Tear induction (crying) | **(Z)-propanethial S-oxide** | Lachrymatory factor (LF) gas | 1-propenyl sulfenic acid $→$ tears |
 | **Ripe Fruits** | Natural sweet taste | **Fructose (Fruit Sugar)** | Monosaccharide ketohexose | Sweetest natural sugar; low glycemic index |
 
 ---
 
-### Ecological Plant Groups & Specialized Morphological Adaptations
+## Table 5: Ecological Plant Groups & Specialized Morphological Adaptations
 
 | Ecological Class | Primary Habitat / Environmental Stress | Diagnostic Morphological / Anatomical Adaptation | Classical Plant Representatives | Distinctive Must-Score |
 |------------------|----------------------------------------|--------------------------------------------------|---------------------------------|-----------------------|
@@ -137,7 +89,7 @@ hide:
 
 ---
 
-### Phytohormone Functions & Commercial Applications
+## Table 6: Phytohormone Functions & Commercial Applications
 
 | Hormone Class | Primary Discovery Background | Key Physiological Roles | Commercial Agricultural Use |
 |---------------|------------------------------|-------------------------|-----------------------------|
@@ -149,7 +101,7 @@ hide:
 
 ---
 
-### Master Reference: Biofertilizers, Nitrogen Fixation & Microbial Agricultural Inputs
+## Table 7: Master Reference: Biofertilizers, Nitrogen Fixation & Microbial Agricultural Inputs
 
 | Biofertilizer Category | Specific Microorganism / Vector | Target Crops & Target Soil Ecosystem | Biological Mechanism & Must-Score |
 |------------------------|---------------------------------|--------------------------------------|-----------------------------------|
@@ -165,19 +117,19 @@ hide:
 
 ---
 
-### Light Reactions (Hill Reaction) vs Dark Reactions (Calvin Cycle)
+## Table 8: Light Reactions (Hill Reaction) vs Dark Reactions (Calvin Cycle)
 
 | Diagnostic Parameter | Light-Dependent Phase (Hill Reaction) | Light-Independent Phase (Calvin / Blackman Reaction) |
 |----------------------|---------------------------------------|------------------------------------------------------|
 | **Primary Site** | **Grana (Thylakoid membranes)** of chloroplast | **Stroma (fluid matrix)** of chloroplast |
 | **Light Requirement** | Strictly light-dependent | Light-independent (utilizes chemical energy products of light phase) |
-| **Key Biochemical Events**| Photolysis of water: $2\text{H}_2\text{O} \rightarrow 4\text{H}^+ + 4e^- + \text{O}_2$; Electron transport across photosystems I & II; Photophosphorylation | Carbon fixation / carbon assimilation: atmospheric $\text{CO}_2$ reduced into 3-carbon sugars and polymerized into glucose |
+| **Key Biochemical Events**| Photolysis of water: $2\text{H}_2\text{O} → 4\text{H}^+ + 4e^- + \text{O}_2$; Electron transport across photosystems I & II; Photophosphorylation | Carbon fixation / carbon assimilation: atmospheric $\text{CO}_2$ reduced into 3-carbon sugars and polymerized into glucose |
 | **Key Enzymes** | Oxygen-Evolving Complex (OEC containing $\text{Mn}$ and $\text{Cl}$), ATP Synthase | **RubisCO** (Ribulose-1,5-bisphosphate carboxylase/oxygenase) |
 | **Energetic Currency** | Generates **ATP** and **NADPH** across transmembrane proton gradient | Consumes **18 ATP** and **12 NADPH** per single molecule of glucose synthesized |
 
 ---
 
-### Master Physiological Roles & Deficiency Pathology
+## Table 9: Master Physiological Roles & Deficiency Pathology
 
 | Element | Uptake Chemical Form | Physiological Functions | Deficiency Symptoms & Must-Score Pathology |
 |---------|----------------------|-------------------------|---------------------------------------|
@@ -195,7 +147,7 @@ hide:
 
 ---
 
-### Comparative Spectrum: Endogenous Plant Growth Regulators
+## Table 10: Comparative Spectrum: Endogenous Plant Growth Regulators
 
 | Hormone Class | Chemical Representative | Primary Sites of Synthesis | Physiological Functions & Agronomic Applications |
 |---------------|-------------------------|----------------------------|---------------------------------------------------|
@@ -207,7 +159,7 @@ hide:
 
 ---
 
-### Master Reference Table: Biotic Plant Diseases & Causative Pathogens
+## Table 11: Master Reference Table: Biotic Plant Diseases & Causative Pathogens
 
 | Crop Host | Disease Common Name | Causative Pathogen / Class | Vector / Transmission Mode | Landmark Pathology & Agronomic Symptoms |
 |-----------|---------------------|----------------------------|----------------------------|-----------------------------------------|
@@ -237,244 +189,3 @@ hide:
 | **Mango (Alphonso)**| **Spongy Tissue** | **Physiological Ripening Breakdown** | Peculiar to coastal Maharashtra/South India | Inactivation of ripening enzymes; internal mesocarp turns white, spongy, acidic and corky. |
 
 ---
-
-## Bilingual Terminology -- Plants, Agriculture and Diseases
-
-| English Term | Hindi Term | Key Anchor |
-|---|---|---|
-| **Photosynthesis** (प्रकाश संश्लेषण) | प्रकाश-संश्लेषण | Light energy -> chemical energy; CO2 + H2O -> glucose + O2 |
-| **Chlorophyll** (पर्णहरिम) | क्लोरोफिल | Green pigment in plants; absorbs red and blue light |
-| **Transpiration** (वाष्पोत्सर्जन) | वाष्पोत्सर्जन | Evaporation of water from stomata; cooling + mineral transport |
-| **Stomata** (रन्ध्र) | रन्ध्र | Pores on leaf surface; controlled by guard cells; CO2 in, O2 out |
-| **Root** (जड़) | जड़ / मूल | Anchors plant; absorbs water and minerals; some store food |
-| **Xylem** (जाइलम / दारु) | जाइलम | Conducts water and minerals from roots to leaves (upward) |
-| **Phloem** (फ्लोएम / पोषवाह) | फ्लोएम | Conducts food (sucrose) from leaves to all parts (downward + upward) |
-| **Pollination** (परागण) | परागण | Transfer of pollen from anther to stigma |
-| **Fertilisation in Plants** (पुष्प निषेचन) | निषेचन | Fusion of pollen nucleus with egg nucleus in ovule |
-| **Seed** (बीज) | बीज | Ripened ovule; contains embryo + endosperm |
-| **Fruit** (फल) | फल | Ripened ovary; protects seeds; aids dispersal |
-| **Nitrogen Fixation** (नाइट्रोजन स्थिरीकरण) | नाइट्रोजन स्थिरीकरण | Atmospheric N2 converted to NH3/NH4+; by bacteria/lightning |
-| **Legume** (फलीदार पौधा) | फली वाला पौधा | Plant with root nodules containing Rhizobium bacteria (N-fixation) |
-| **Rhizobium** (राइजोबियम) | राइजोबियम | Nitrogen-fixing bacteria in root nodules of legumes |
-| **Mycorrhiza** (माइकोराइज़ा) | कवक-मूल | Symbiotic fungi-root association; improves phosphate absorption |
-| **Plant Hormone** (पादप हार्मोन) | पादप हार्मोन | Chemical regulator in plants; auxin, gibberellin, cytokinin, etc. |
-| **Auxin** (ऑक्सिन) | ऑक्सिन | Plant hormone; promotes cell elongation; phototropism |
-| **HYV Seeds** (उच्च उपज वाली किस्में) | उच्च उपज किस्में | High Yielding Variety seeds; basis of Green Revolution |
-| **Green Revolution** (हरित क्रांति) | हरित क्रान्ति | 1960s; HYV + fertiliser + irrigation; M.S. Swaminathan (India) |
-
----
-
-## One-Liner Revision -- Plants, Agriculture and Diseases
-
-| # | Fast Fact |
-|---|---|
-| 1 | Photosynthesis equation: 6CO2 + 6H2O + light -> C6H12O6 + 6O2 |
-| 2 | Chlorophyll absorbs **red** and **blue-violet** light; reflects **green** (hence green colour) |
-| 3 | Light reactions occur in **thylakoid** membranes (grana of chloroplast) |
-| 4 | Dark reactions (Calvin cycle) occur in **stroma** of chloroplast |
-| 5 | Transpiration = evaporation of water through stomata; creates suction for water uptake |
-| 6 | Xylem = water + minerals transport (root to leaves); dead cells; one-way |
-| 7 | Phloem = food (sucrose) transport; living cells; bidirectional |
-| 8 | Rhizobium = nitrogen-fixing bacteria in legume root nodules; mutualistic |
-| 9 | Azotobacter = free-living nitrogen-fixing bacteria in soil |
-| 10 | Cyanobacteria (blue-green algae) = nitrogen fixers; e.g., Anabaena in rice fields |
-| 11 | Auxin = phototropism (bending towards light); produced at shoot tip |
-| 12 | Gibberellin = promotes stem elongation; used to break seed dormancy |
-| 13 | Ethylene = fruit ripening gas; only gaseous plant hormone |
-| 14 | Abscisic acid = stress hormone ("stress hormone of plant"); causes wilting + dormancy |
-| 15 | Green Revolution: M.S. Swaminathan (India) + Norman Borlaug (Mexico; Nobel 1970) |
-| 16 | HYV wheat = Sonalika, Kalyan Sona; HYV rice = IR8 ("Miracle Rice") |
-| 17 | Vermiculture = use of earthworms to decompose organic waste (vermicompost) |
-| 18 | Algal bloom = excessive algae growth due to eutrophication (excess nitrate/phosphate) |
-| 19 | Eutrophication = excess nutrients in water -> algae bloom -> O2 depletion -> fish death |
-| 20 | Most common plant disease agent = **Fungi** (then bacteria, then viruses) |
-| 21 | Rust of wheat = *Puccinia graminis* (fungus) |
-| 22 | Blast of rice = *Pyricularia oryzae* (fungus) -- most destructive rice disease |
-| 23 | Smut of wheat = *Ustilago tritici* (fungus) |
-| 24 | Citrus canker = *Xanthomonas citri* (bacteria) |
-| 25 | Tobacco Mosaic Virus (TMV) = first virus discovered (Dmitri Ivanovsky, 1892) |
-| 26 | Potato virus = causes "late blight of potato" (*Phytophthora infestans*) = Irish Famine |
-| 27 | Hardwood (dicot wood) = Teak, Sal, Rosewood; Softwood (conifer) = Pine, Spruce, Deodar |
-| 28 | Bryophytes = "amphibians of plant kingdom" (e.g., moss, liverwort); no vascular tissue |
-| 29 | Gymnosperms = naked seeds (no fruit); e.g., Pine, Cycas, Ginkgo |
-| 30 | Angiosperms = enclosed seeds in fruit; most advanced; ~2.5 lakh species |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Plant Taxonomy Hierarchy: Categorized from higher to lower: Kingdom $\rightarrow$ Phylum (Division) $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\rightarrow$ Species. Species is the basic taxonomic unit consisting of individuals with fundamental morphological similarities capable of interbreeding.
-- **Exam Anchor:** Augustin Pyramus de Candolle (A.P. de Candolle): Swiss botanist who first coined the term "Taxonomy" (1813) and first used internal vascular tissue characteristics to divide plants into Vasculares (with vascular bundles) and Cellulares (without vascular bundles). (Linnaeus is the "Father of Modern Taxonomy").
-- **Exam Anchor:** Plant Tissues: Apical Meristem (vertical height / primary growth); Intercalary Meristem (internode bases, re-growth of grazed grasses); Lateral Meristem / Cambium (secondary growth, increases girth / diameter of stems).
-- **Exam Anchor:** Simple Permanent Tissues: Parenchyma (living packing tissue, modified into Aerenchyma with large air chambers in aquatic hydrophytes for buoyancy); Collenchyma (living with pectin corner thickenings, provides mechanical flexibility); Sclerenchyma (dead, heavily lignified; commercial jute/hemp fibres and gritty sclereids/stone cells of guava and pear).
-- **Exam Anchor:** Complex Vascular Tissues:
-- **Exam Anchor:** Ascent of Sap: Driven by Transpiration Pull based on the Cohesion-Tension Theory of Dixon and Joly (1894). Positive Root Pressure causes Guttation through marginal leaf Hydathodes in moist early mornings.
-- **Exam Anchor:** Modified Underground Stems (Food Storage):
-- **Exam Anchor:** Modified Storage Roots (NOT Stems):
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Which plant hormone promotes "bolting" (rapid internodal elongation and flowering in rosette plants like cabbage)?
-A. Auxin  
-B. Gibberellin  
-C. Abscisic acid  
-D. Cytokinin  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Gibberellins induce rapid stem elongation and bolting in cabbage and beet before flowering.
-
-**Ans: B.** Gibberellin
-</details>
-
-**Q2.**
-
-Which of the following is a total stem parasite that lacks chlorophyll and extracts nutrients from host plants via haustoria?
-A. *Nepenthes*  
-B. *Cuscuta* (Dodder / Amarbel)  
-C. *Drosera*  
-D. *Utricularia*  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Cuscuta is a total stem holoparasite with no functional chlorophyll, relying entirely on host vascular haustoria.
-
-**Ans: B.** Cuscuta / Amarbel
-</details>
-
-**Q3.**
-
-The development of seedless fruits without prior fertilisation is biologically designated as:
-A. Parthenogenesis  
-B. Parthenocarpy  
-C. Apomixis  
-D. Polyembryony  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Parthenocarpy is the production of seedless fruits without fertilisation (e.g.
-
-**Ans: B.** Parthenocarpy
-</details>
-
-**Q4.**
-
-"Whiptail" disorder in cauliflower is caused by the nutritional deficiency of:
-A. Zinc  
-B. Molybdenum  
-C. Copper  
-D. Iron  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Molybdenum deficiency in acidic soils causes whiptail in cauliflower, reducing leaf blades to narrow ribbons.
-
-**Ans: B.** Molybdenum
-</details>
-
-**Q5.**
-
-Red rot disease, which destroys the pith and vascular bundles of commercial crops, affects:
-A. Wheat  
-B. Rice  
-C. Sugarcane  
-D. Groundnut  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Red rot of sugarcane is caused by the fungus Colletotrichum falcatum.
-
-**Ans: C.** Sugarcane
-</details>
-
-**Q6.**
-
-Which enzyme fixes carbon dioxide ($CO_2$) in the Calvin cycle and is considered the most abundant enzyme on Earth?
-A. PEP carboxylase  
-B. RuBisCO  
-C. Carbonic anhydrase  
-D. Nitrogenase  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches RuBisCO.
-
-**Ans: B.** RuBisCO
-</details>
-
-**Q7.**
-
-Pneumatophores (breathing roots) with lenticels are characteristic adaptations of which ecological plant group?
-A. Hydrophytes  
-B. Xerophytes  
-C. Halophytic Mangroves (*Rhizophora*)  
-D. Epiphytes  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Pneumatophores grow vertically upward out of hypoxic coastal mud to absorb oxygen through lenticels in mangroves.
-
-**Ans: C.** Halophytic Mangroves / Rhizophora
-</details>
-
-**Q8.**
-
-Which of the following is a non-caloric natural sweetener extracted from plant leaves, safe for consumption by diabetic individuals?
-A. Aspartame  
-B. Saccharin  
-C. Stevia (Stevioside)  
-D. Sucralose  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Stevia is a zero-calorie natural glycoside extracted from the leaves of Stevia rebaudiana.
-
-**Ans: C.** Stevia / Stevioside
-</details>
-
-**Q9.**
-
-The Richmond-Lang effect, which delays leaf yellowing and senescence in cut foliage, is mediated by:
-A. Abscisic acid  
-B. Cytokinins  
-C. Ethylene  
-D. Auxins  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Cytokinins mobilize nutrients and delay chlorophyll degradation, retarding senescence (Richmond-Lang effect).
-
-**Ans: B.** Cytokinins
-</details>
-
-**Q10.**
-
-Pitcher plants (*Nepenthes* / Ghatparni) capture and digest insects primarily to obtain:
-A. Carbohydrates for cellular energy  
-B. Nitrogen for protein synthesis  
-C. Water in arid environments  
-D. Phosphorus for nucleic acids  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Carnivorous plants grow in nitrogen-deficient bogs and digest insects with proteases to acquire essential nitrogen.
-
-**Ans: B.** Nitrogen for protein synthesis
-</details>

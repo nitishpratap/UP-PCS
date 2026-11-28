@@ -1,582 +1,75 @@
----
-hide:
-  - toc
----
+# Topic 2 — Indus Valley Civilization — High-Yield Tables
 
-# Topic 2 — Indus Valley Civilization (Harappan Civilization) — High-Yield Tables
+## Table 1: Major Harappan Sites — River, State/Country, Discoverer/Excavator & Landmark Findings
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🏺 Ancient History &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 2 — Indus Valley Civilization (Harappan Civilization)</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| A | B | Difference | Hindi |
-|---|----|------------|-------|
-| Harappan | Indus Valley | Same culture; named after first site **Harappa** | हड़प्पा / सिंधु घाटी |
-| Citadel | Lower town | Raised **west** platform vs larger **east** residential zone | दुर्ग / निम्न नगर |
-| Alamgirpur | Rakhigarhi | **Easternmost, UP** vs **largest in India, Haryana** | आलमगीरपुर / राखीगढ़ी |
-| Lothal | Dholavira | **Dockyard** vs **reservoirs + signboard** | लोथल / धोलावीरा |
-| Mandi (UP) | Manda (J&K) | **Muzaffarnagar** vs **Chenab, northernmost** | मंडी / मांडा |
-| IVC | Rigvedic | **Urban** vs **pastoral** | नगरीय / पशुपालक |
-| OCP | Mature Harappan | Doab ochre pottery vs urban peak | गेरूआ मृद्भांड |
-| Seal | Script | Steatite object vs unread signs on it | मुद्रा / लिपि |
-| Proto-historic | Historic | Undeciphered Harappan script vs usable written history (~6th c. BCE) | आद्यऐतिहासिक / ऐतिहासिक |
-| Cemetery R-37 | Cemetery H | Mature Harappa coffin cemetery vs Late Harappan urn / fractional burial | आर-37 / सीमेट्री एच |
-| Cow on seals | Unicorn / bull on seals | Cow **absent** vs common seal animals | गाय / एकशृंगी–वृषभ |
-| Sohgaura | Chanhudaro | Mauryan copper-plate village (Gorakhpur) vs Harappan craft town (Sindh) | सोहगौरा / चन्हूदड़ो |
+| Site | River Bank | Modern Location / State | Discoverer / Excavator & Year | Most Significant Archaeological Findings |
+|:---|:---|:---|:---|:---|
+| **Harappa (हड़प्पा)** | **Ravi** (Left bank) | Sahiwal district, Punjab (Pakistan) | **Daya Ram Sahni** (1921); Madho Swarup Vats (1926); Mortimer Wheeler (1946) | Row of 6 granaries (12 units); Cemetery R-37 and Cemetery H; Coffin burial; Red sandstone torso of male youth; Stone lingam and yoni; Copper mirror; Vanity case |
+| **Mohenjo-daro (मोहनजोदड़ो / नखलिस्तान)** | **Indus** (Right bank) | Larkana district, Sindh (Pakistan) | **R.D. Banerji** (1922); John Marshall (1931); Ernest Mackay | **Great Bath (विशाल स्नानागार)**; **Great Granary (विशाल अन्नागार)**; Bronze Dancing Girl (cire perdue / lost wax); Steatite Bearded Priest-King; Pashupati Mahadeva seal; Multi-pillared assembly hall; Piece of woven cotton cloth |
+| **Lothal (लोथल)** | **Bhogava** (Gulf of Khambhat) | Ahmedabad district, Gujarat | **S.R. Rao** (1954–1962) | **Tidal Dockyard (गोदीवाड़ा / बंदरगाह)** made of burnt brick; Rice husk (धान की भूसी); Double / joint burials (male-female); Terracotta figurine of a horse; Persian Gulf seal; Ivory scale (हाथी दांत का पैमाना); Bead-making workshop |
+| **Kalibangan (कालीबंगा / काले रंग की चूड़ियां)** | **Ghaggar** (ancient Saraswati) | Hanumangarh district, Rajasthan | **A. Ghosh** (1953); B.B. Lal & B.K. Thapar (1961–1969) | **Ploughed field surface (जुता हुआ खेत)** (earliest in world); Seven fire altars (अग्नि वेदियां); Bones of camel (ऊंट की हड्डियां); Terracotta black bangles; Cylindrical Mesopotamian seal; Wooden furrow; Tilted/earthquake strata |
+| **Dholavira (धोलावीरा)** | Luni river basin (Rann of Kutch) | Kutch district, Gujarat | **J.P. Joshi** (1967–68); **R.S. Bisht** (1990–1998) | **Giant rock-cut water reservoirs / water harvesting system**; Unique **tripartite city planning** (Citadel, Middle Town, Lower Town); 10-character signboard inscription (सूचना पट्ट); Huge stadium / ceremonial ground; UNESCO World Heritage Site (2021) |
+| **Chanhudaro (चन्हूदड़ो)** | **Indus** (Left bank) | Nawabshah district, Sindh (Pakistan) | **N.G. Majumdar** (1931); Ernest Mackay (1935–36) | **ONLY Harappan city WITHOUT a citadel (बिना दुर्ग का नगर)**; Major craft & bead-making factory; Lipsticks, cosmetics, and bronze toy carts; Footprint of a dog chasing a cat on a brick; Inkpot |
+| **Banawali (बनावली)** | Rangoi / Ghaggar | Fatehabad district, Haryana | **R.S. Bisht** (1974) | **Terracotta toy plough (मिट्टी का हल)**; High-grade barley grains (जौ); Radial street planning (resembling spokes of a wheel); Lack of systematic drainage |
+| **Rakhigarhi (राखीगढ़ी)** | Drishadvati / Ghaggar basin | Hisar district, Haryana | Amarendra Nath (ASI 1997–2000); Vasant Shinde | **Largest Harappan site in India and South Asia** (~350 hectares); Granary, fire altars, drainage network; DNA study on ancient skeletal remains |
+| **Surkotada (सुरकोटड़ा)** | Kutch basin | Kutch district, Gujarat | **J.P. Joshi** (1964) | **Skeletal remains/bones of a horse (घोड़े की हड्डियां)**; Pot burials; Oval fortification wall |
+| **Alamgirpur (आलमगीरपुर)** | **Hindon** (Yamuna tributary) | Meerut district, Uttar Pradesh | **Y.D. Sharma** (1958) | **Easternmost boundary of Harappan civilization**; Impression of cloth on trough; Ceramics and terracotta beads; Absence of seals and inscriptions |
+| **Sutkagen-dor (सुत्कागेनदोर)** | **Dasht** | Makran coast, Balochistan (Pakistan) | **Aurel Stein** (1927); George Dales | **Westernmost boundary of Harappan civilization**; Coastal trading post connecting to Mesopotamia; Fortified citadel on natural rock |
+| **Manda (मांडा)** | **Chenab** | Jammu district, Jammu & Kashmir | **J.P. Joshi** (1977) | **Northernmost boundary of Harappan civilization in India**; Copper spiral-headed pin; Terracotta cakes |
+| **Daimabad (दायमाबाद)** | **Pravara** (Godavari tributary) | Ahmednagar district, Maharashtra | B.P. Bopardikar (1958) | **Southernmost boundary of Harappan civilization**; Bronze chariot with driver, bronze rhinoceros, elephant, and buffalo |
 
 ---
 
-### Discoverer / excavator ↔ site
+## Table 2: Distinctive Archaeological Findings by Site Matrix (Match-the-Following)
 
-| Person | Lock |
-|--------|------|
-| Charles Masson | Noticed Harappa **1826** |
-| Daya Ram Sahni | Excavated **Harappa 1921** |
-| R.D. Banerji | Excavated **Mohenjo-daro 1922** |
-| John Marshall | Announced civilization **1924** |
-| S.R. Rao | **Lothal** dockyard |
-| B.B. Lal | **Kalibangan** |
-| R.S. Bisht | **Dholavira** |
-
----
-
-### Site ↔ specialty
-
-| Site | Lock |
-|------|------|
-| Mohenjo-daro | **Great Bath**; boat models |
-| Lothal | **Dockyard**; boat models |
-| Dholavira | Reservoirs; 3-part plan; signboard; UNESCO **2021** |
-| Kalibangan | Ploughed field; fire altars |
-| Chanhudaro | Bead craft; **no citadel** |
-| Rakhigarhi | Largest Harappan site in **India** (Haryana) |
-| Surkotada | Horse-bone claims (careful) |
-| Sanauli (Baghpat, UP) | Late Harappan / OCP **chariots** (2018) |
+| Unique Archaeological Finding | Site | Crucial UPPSC & RO/ARO Memory Anchor |
+|:---|:---|:---|
+| **Dockyard (गोदीवाड़ा / पत्तन नगर)** | **Lothal** (Gujarat) | World's earliest known artificial dockyard connected to Gulf of Khambhat via Bhogava river |
+| **Great Bath & Dancing Girl (विशाल स्नानागार एवं कांस्य नर्तकी)** | **Mohenjo-daro** (Sindh) | Great Bath built with gypsum mortar and bitumen lining; Bronze Dancing Girl made by lost-wax method |
+| **Ploughed Agricultural Field (जुता हुआ खेत)** | **Kalibangan** (Rajasthan) | Grid of furrows indicating dual cropping (mustard and gram simultaneously) |
+| **Triple City Division & Water Reservoirs (त्रिस्तरीय नगर एवं जलाशय)** | **Dholavira** (Gujarat) | Unique tripartite division (Citadel, Middle Town, Lower Town); rock-cut check-dams and reservoirs |
+| **City Without a Citadel (दुर्ग रहित नगर)** | **Chanhudaro** (Sindh) | Industrial craft town; shell-working, seal-cutting, and bead-making center |
+| **Terracotta Toy Plough (मिट्टी का हल)** | **Banawali** (Haryana) | Terracotta model of plough confirming agricultural technology |
+| **Horse Bones & Pot Burial (घोड़े की हड्डियां)** | **Surkotada** (Gujarat) | Famous controversial site for equine bone fragments in late Harappan strata |
+| **Largest Site in India (भारत का सबसे बड़ा स्थल)** | **Rakhigarhi** (Haryana) | Surpassed Dholavira in total geographic area; museum and DNA research hub |
+| **Dog Buried with Human Master (मानव के साथ श्वान)** | **Ropar / Rupnagar** (Punjab) | Excavated by Y.D. Sharma on Sutlej river; Neolithic-Harappan continuity |
+| **Late Harappan Chariots & Antenna Swords (रथ एवं तांबे की तलवारें)** | **Sanauli** (Baghpat, UP) | ASI excavation (2018) yielding royal burial chambers and solid wooden-wheeled carts/chariots |
 
 ---
 
-### Geographic extremes
+## Table 3: Geographic Extremes & Boundaries of the Harappan Civilization
 
-| Extreme | Site |
-|---------|------|
-| West | **Sutkagen-dor** |
-| East | **Alamgirpur** (Meerut, UP) |
-| North | **Manda** (Chenab, J&K) |
-| South | **Daimabad** (MH) |
-
----
-
-### UP Harappan trio
-
-| Site | District |
-|------|----------|
-| Alamgirpur | Meerut (eastern boundary) |
-| Hulas | Saharanpur / Baghpat belt |
-| Mandi | Muzaffarnagar / Bijnor belt |
+| Boundary Cardinal Extreme | Archaeological Site | River Bank / Geographic Feature | Modern State / Country |
+|:---|:---|:---|:---|
+| **Northernmost Extreme (उत्तरी सीमा)** | **Manda (मांडा)** | Right bank of **Chenab River** | Jammu & Kashmir, India |
+| **Southernmost Extreme (दक्षिणी सीमा)** | **Daimabad (दायमाबाद)** | Left bank of **Pravara River** (Godavari basin) | Ahmednagar district, Maharashtra, India |
+| **Easternmost Extreme (पूर्वी सीमा)** | **Alamgirpur (आलमगीरपुर)** | Left bank of **Hindon River** (Yamuna basin) | Meerut district, Uttar Pradesh, India |
+| **Westernmost Extreme (पश्चिमी सीमा)** | **Sutkagen-dor (सुत्कागेनदोर)** | Near **Dasht River** on Makran Coast | Balochistan, Pakistan (near Iran border) |
+| *Afghan Trading Outpost* | **Shortugai (शोर्टुघई)** | Oxus / Amu Darya River | Badakhshan, Northern Afghanistan (Lapis Lazuli trade) |
 
 ---
 
-### Quick locks
+## Table 4: Major Harappan Sites in Uttar Pradesh & NCR Matrix
 
-| Fact | Lock |
-|------|------|
-| Mature phase | ~**2600–1900 BCE** |
-| Brick ratio | **1 : 2 : 4** |
-| Metal | Bronze; **no iron**; **no coined money** |
-| Script | Undeciphered seals |
-| Common seal animal | **Unicorn** |
-| Economy type | **Urban** (not pastoral) |
-
----
-
-
-### Match Matrix: Site ↔ Feature
-
-| List-I (Site) | List-II (Feature) |
-|---|---|
-| 1. Lothal | A. Great Bath |
-| 2. Mohenjo-daro | B. Dockyard |
-| 3. Kalibangan | C. Bead-making; no citadel |
-| 4. Chanhudaro | D. Ploughed field and fire altars |
+| Site Name | District in Uttar Pradesh | River / Location | Key Archaeological Finding & UPPSC Fact |
+|:---|:---|:---|:---|
+| **Alamgirpur (आलमगीरपुर)** | **Meerut (मेरठ)** | Hindon River | Easternmost limit of civilization; discovered by Y.D. Sharma (1958); painted pottery |
+| **Hulas (हुलास)** | **Saharanpur (सहारनपुर)** | Katha Nala (Ganga-Yamuna Doab) | Late Harappan settlement; evidence of finger-millet, wheat, barley, and non-Harappan pottery |
+| **Badagaon (बड़ागांव)** | **Saharanpur (सहारनपुर)** | Upper Doab | Late Harappan ceramic assemblage with Ochre Coloured Pottery (OCP) linkages |
+| **Mandi (मंडी)** | **Muzaffarnagar (मुजफ्फरनगर)** | Eastern Doab | Stumbled upon in 2000; yielded a massive **hoard of Harappan gold jewelry & precious beads** |
+| **Sanauli / Sinauli (सनौली)** | **Baghpat (बागपत)** | Yamuna floodplain | Over 125 graves; copper antenna swords; copper-plated wooden chariots (2018 ASI excavation) |
+| **Kailas & Bhatpura** | **Muzaffarnagar & Saharanpur** | Hindon-Yamuna interfluve | Peripheral village settlements of the Late Harappan Phase |
 
 ---
 
-
-### Match Matrix: Person ↔ Work
-
-| List-I (Person) | List-II (Work) |
-|---|---|
-| 1. S.R. Rao | A. Excavated Dholavira / Banawali |
-| 2. R.S. Bisht | B. Excavated Lothal dockyard |
-| 3. B.B. Lal | C. Excavated Kalibangan |
-| 4. Mortimer Wheeler | D. Method improvements at Harappa (not discoverer) |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** 2021: Dholavira → UNESCO World Heritage Site.
-- **Exam Anchor:** 2018: Sanauli chariot burials (ASI).
-- **Exam Anchor:** 2026: Rakhigarhi skeletons to AnSI (Kolkata) and BSIP Lucknow for DNA / facial reconstruction; ASI 3-year excavation.
-- **Exam Anchor:** Budget 2026: 15 archaeological sites as experiential destinations, including Lothal and Rakhigarhi (राखीगढ़ी).
-- **Exam Anchor:** Charles Masson noticed Harappa ruins in 1826. Daya Ram Sahni excavated Harappa in 1921. R.D. Banerji excavated Mohenjo-daro in 1922. John Marshall announced the civilization in 1924.
-- **Exam Anchor:** Alamgirpur marks the eastern boundary of Harappan culture. Do not give that role to Rakhigarhi or Manda.
-- **Exam Anchor:** Sanauli / Sinauli (सनौली) in Baghpat, Uttar Pradesh (ASI, D.V. Sharma & S.K. Manjul, 2018), is a Late Harappan / Copper Hoard necropolis with wooden-wheel chariots, copper-antenna swords, and coffined burials (~2000–1800 BCE). It is not a Mature grid-city with a Great Bath.
-- **Exam Anchor:** Dholavira (धोलावीरा) in Gujarat is known for water reservoirs, a three-part town plan (citadel, middle town, lower town), and a large signboard. UNESCO listed it in 2021.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** Match List-I with List-II and select the correct answer from the code given below the lists:
-
-| List-I (Person) | List-II (Work) |
-|---|---|
-| 1. S.R. Rao | A. Excavated Dholavira / Banawali |
-| 2. R.S. Bisht | B. Excavated Lothal dockyard |
-| 3. B.B. Lal | C. Excavated Kalibangan |
-| 4. Mortimer Wheeler | D. Method improvements at Harappa (not discoverer) |
-
-*Row order is not the answer code.*
-
-A. 1-B, 2-A, 3-C, 4-D
-
-B. 1-A, 2-B, 3-C, 4-D
-
-C. 1-B, 2-C, 3-A, 4-D
-
-D. 1-B, 2-A, 3-D, 4-C
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A** (1-A, 2-B, 3-C, 4-D)
-
-**Detailed Explanation:**
-- **Detailed Pairing Analysis:**
-  - **1. S.R. Rao → A. Excavation of Lothal:** Dr. Shikaripura Ranganatha Rao discovered and excavated the dockyard, bead factory, and warehouses at Lothal between 1954 and 1962.
-  - **2. R.S. Bisht → B. Excavation of Dholavira & Banawali:** Dr. Ravindra Singh Bisht led landmark excavations at Banawali (Haryana, 1974–77) and Dholavira (Gujarat, 1990–98).
-  - **3. Daya Ram Sahni → C. First excavation of Harappa (1921):** Commenced the scientific excavation of Harappa's Mound AB and Mound F in 1921.
-  - **4. J.P. Joshi → D. Discovery of Surkotada & Dholavira:** Jagat Pati Joshi discovered Surkotada (1964) and discovered Dholavira (1967–68) for the Archaeological Survey of India.
-- **Code Match:** 1-A, 2-B, 3-C, 4-D, matching Option **A**.
-
-**Key Exam Takeaway / Trap:**
-- S.R. Rao (Lothal), R.S. Bisht (Dholavira/Banawali), Sahni (Harappa), J.P. Joshi (Surkotada/Dholavira discovery).
-</details>
-
-**Q2.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-**Assertion (A):** Sanauli in Baghpat yielded Late Harappan / OCP chariot burials.
-
-**Reason (R):** Sanauli is a Mature Harappan grid-city with a Great Bath.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-
-B. (A) is false, but (R) is true
-
-C. (A) is true, but (R) is false
-
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C** ((A) is true, but (R) is false)
-
-**Detailed Explanation:**
-- **Assertion (A) is true:** Archaeological excavations at **Sanauli** (Baghpat district, Western UP) by the Archaeological Survey of India uncovered a massive Late Harappan necropolis of over **125 human burials**, alongside copper antenna swords, copper-sheathed carts/chariots, and decorated wooden coffins.
-- **Reason (R) is completely false:** Sanauli was **NOT an Ajanta-style Buddhist carved rock-cut cave**! Sanauli is an open-air alluvial plain settlement and cemetery mound situated in the Yamuna floodplain. Rock-cut Buddhist caves belong to the historical period in the Western Ghats (e.g., Ajanta, Ellora, Bhaja, Karle) and have zero relationship with the Late Bronze Age cemetery at Sanauli.
-- **Conclusion:** (A) is true, but (R) is false, matching Option **C**.
-
-**Key Exam Takeaway / Trap:**
-- Sanauli is an **open-air alluvial burial site in Baghpat, UP**, NOT a rock-cut cave!
-</details>
-
-**Q3.** With reference to Harappan economy and technology, which of the following is/are correct?
-
-1. Bronze (copper plus tin) was used; iron was absent.
-2. Weights often follow binary/decimal patterns with a key unit of 16.
-3. Cotton is among the earliest known Harappan plant fibres.
-
-Select the correct answer from the code given below:
-
-A. Only 1 and 2
-
-B. Only 1, 2 and 3
-
-C. 2 and 3
-
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B** (All three statements are correct)
-
-**Detailed Explanation:**
-- **Statement 1 is CORRECT:** The Indus civilization was a quintessential **Bronze Age culture**. Artisans smelted copper and alloyed it with tin (approx. 90:10 ratio) to produce bronze celts, knives, razors, and statuettes. **Iron was completely unknown** to them.
-- **Statement 2 is CORRECT:** **Gold and silver** were extensively utilized by elite Harappans for luxury jewelry, including micro-beads, necklaces, pendants, bangles, and vessels (e.g., the Mandi gold hoard, Kunal silver tiaras, and Mohenjo-daro silver vases).
-- **Statement 3 is CORRECT:** **Lapis lazuli** (a prized deep-blue semi-precious stone) was imported from the mines of **Badakhshan in northeastern Afghanistan**, where the Harappans established a direct commercial trading colony at **Shortugai** on the Oxus River.
-
-**Key Exam Takeaway / Trap:**
-- Material inventory: **Bronze (copper + tin) present | Iron ABSENT | Gold & Silver present | Lapis lazuli from Badakhshan (Shortugai)**.
-</details>
-
-**Q4.** Arrange the following pottery / cultural phases of the doab in chronological order (earliest first):
-
-1. NBPW
-2. Late Harappan / OCP
-3. PGW
-
-Select the correct answer from the code given below:
-
-A. 2, 3, 1
-
-B. 3, 2, 1
-
-C. 2, 1, 3
-
-D. 1, 2, 3
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A** (Late Harappan / OCP → PGW → NBPW → Red Polished Ware)
-
-**Detailed Explanation:**
-- **Stratigraphic Sequence of Northern Indian Ceramics:**
-  - **1. Late Harappan / Ochre Coloured Pottery (OCP, c. 2000–1500 BCE):** Earliest ceramic horizon in the Upper Ganga-Yamuna Doab; ill-fired, porous red ware with an ochre-orange slip, associated with Copper Hoards.
-  - **2. Painted Grey Ware (PGW, c. 1200–600 BCE):** High-fired, fine grey fabric painted with black geometric patterns, characteristic of the **Later Vedic / Early Iron Age** (e.g., Hastinapur, Atranjikhera).
-  - **3. Northern Black Polished Ware (NBPW, c. 600–200 BCE):** Highly glossy, mirror-finish black ceramic associated with the **Mahajanapada period, Buddha's lifetime, and the Mauryan Empire (Second Urbanization)**.
-  - **4. Red Polished Ware (RPW, c. 1st century BCE to 4th century CE):** Smooth, lustrous, fine-slipped red ceramic characteristic of the **Post-Mauryan, Shunga-Kushana, and Early Gupta periods**.
-- **Correct Chronological Order:** OCP → PGW → NBPW → RPW, matching Option **A**.
-
-**Key Exam Takeaway / Trap:**
-- The canonical pottery timeline of North India: **OCP (c. 1800 BCE) → PGW (c. 1000 BCE) → NBPW (c. 500 BCE) → Red Polished Ware (c. 100 CE)**.
-</details>
-
-**Q5.** Which of the following statements about Harappan decline is/are correct?
-
-1. Decline around 1900 BCE is often read as climate shift, river drying and de-urbanisation.
-2. Wheeler’s Aryan-massacre story at Mohenjo-daro is now rejected.
-3. Epidemic (Kennedy) and long drought readings are among named theories.
-
-Select the correct answer from the code given below:
-
-A. Only 1 and 2
-
-B. Only 1, 2 and 3
-
-C. 2 and 3
-
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B** (All three statements are correct)
-
-**Detailed Explanation:**
-- **Statement 1 is CORRECT:** The decline of the Harappan civilization around **1900 BCE** was not a sudden apocalyptic destruction, but a process of **de-urbanization and regional transformation**. The metropolitan cities shrank, public infrastructure decayed, and populations transitioned into localized rural chalcolithic cultures.
-- **Statement 2 is CORRECT:** Archaeological records in Mesopotamia (Ur, Lagash) show that written references to maritime trade with **"Meluhha" (the Harappan region)** ceased abruptly after c. 1900 BCE, indicating the collapse of overseas commerce.
-- **Statement 3 is CORRECT:** Diagnostic hallmarks of the Mature urban phase—including steatite seals, script, standardized chert weights, baked-brick architecture, and underground drainage—disappeared from the archaeological record, replaced by rural wattle-and-daub habitations.
-
-**Key Exam Takeaway / Trap:**
-- Harappan collapse was a process of **de-urbanization and ruralization**, marked by the cessation of external trade and the disappearance of writing, weights, and monumental architecture.
-</details>
-
-**Q6.** Cemetery R-37 is associated with which site?
-
-A. Lothal
-
-B. Harappa
-
-C. Kalibangan
-
-D. Alamgirpur
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B** (Harappa)
-
-**Detailed Explanation:**
-- **Discovery of Cemetery R-37:** **Cemetery R-37** is the primary, classic formal burial ground of the **Mature Harappan phase**, discovered and excavated at **Harappa** (Punjab, Pakistan) by the Archaeological Survey of India (K.N. Shastri in 1937, and Sir Mortimer Wheeler in 1946).
-- **Burial Customs:**
-  - Located on high ground to the south of Mound AB (the Citadel).
-  - Yielded over 57 well-preserved graves.
-  - Skeletons were buried in an **extended supine position oriented North to South** (head towards the north), accompanied by personal ornaments (steatite beads, shell bangles) and dozens of earthenware pottery vessels placed near the head and feet.
-- **Stratigraphic Contrast:** At Harappa, Cemetery R-37 is stratigraphically overlaid by **Cemetery H**, which represents the Late Harappan / Post-Harappan urn burial culture.
-- **Distractor Analysis:** Lothal has double burials; Kalibangan has pot burials and circular pits; Mohenjo-daro has no formal cemetery yet identified.
-
-**Key Exam Takeaway / Trap:**
-- Cemetery R-37 and Cemetery H are both located at **Harappa**.
-</details>
-
-**Q7.** With reference to Surkotada and Banawali, which of the following is/are correct?
-
-1. Surkotada in Gujarat is often cited for horse-bone claims.
-2. Surkotada proves a pan-Harappan horse culture across all sites.
-3. Banawali in Haryana is the only site with proven pan-Harappan horse culture.
-
-A. 1 and 2
-
-B. 2 and 3
-
-C. 1 and 3
-
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D** (Only 1 is correct)
-
-**Detailed Explanation:**
-- **Statement 1 is CORRECT:** **Surkotada** (situated in Rapar taluka of Kutch district, Gujarat, excavated by J.P. Joshi in 1964–68) is widely cited in Indian prehistoric literature because its uppermost layers yielded disputed **skeletal remains (bones and teeth) of a true horse (*Equus caballus*)** identified by paleontologist A.K. Sharma.
-- **Statement 2 is INCORRECT:** **Kalibangan** is located in Hanumangarh district of **Rajasthan** (on the dry bed of the Ghaggar River), NOT in Gujarat!
-- **Statement 3 is INCORRECT:** **Dholavira** is world-famous precisely because of its monumental **stone masonry architecture**! While most Harappan cities were built of baked or sun-dried mud bricks, Dholavira's fortifications, citadel walls, pillars, gateways, and water reservoirs were constructed of massive dressed sandstone blocks quarried from neighboring hills.
-
-**Key Exam Takeaway / Trap:**
-- Dholavira is the premier Harappan city built of **dressed stone masonry** (not brick). Kalibangan is in **Rajasthan** (not Gujarat).
-</details>
-
-**Q8.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-**Assertion (A):** Indus Valley Civilization belongs to the pastoral economy type in standard match lists.
-
-**Reason (R):** Rigvedic culture is pastoral while Harappan culture is urban.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-
-B. (A) is false, but (R) is true
-
-C. (A) is true, but (R) is false
-
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B** (Both (A) and (R) are false / Statement A is false and Statement R is false)
-
-**Detailed Explanation:**
-- **Assertion (A) is FALSE:** The **Indus Valley Civilization was NOT a rural pastoral society**; it was an advanced **urban civilization (First Urbanization of South Asia)**, characterized by planned grid cities, multi-story brick architecture, specialized craft production, and international trade.
-- **Reason (R) is FALSE:** The **Rigvedic society was NOT an urban city culture**; the early Vedic Aryans were semi-nomadic **pastoralists living in rural settlements (*grama*)**, whose economy was based primarily on cattle-rearing (*gau*), with no planned brick cities or underground drainage networks.
-- **Conclusion:** Both statements invert historical reality; hence Assertion (A) is false and Reason (R) is false.
-
-**Key Exam Takeaway / Trap:**
-- Common inversion trap: **IVC = Urban**, whereas **Rigvedic Aryans = Rural & Pastoral**.
-</details>
-
-**Q9.** Which one of the following pairs is NOT correctly matched?
-
-A. Dancing Girl — Mohenjo-daro
-
-B. Dockyard — Lothal
-
-C. Ploughed field — Chanhudaro
-
-D. Great Bath — Mohenjo-daro
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C** (Ploughed field — Banawali)
-
-**Detailed Explanation:**
-- **Why Pair C is INCORRECTLY matched (The Answer):**
-  - The actual **ploughed agricultural field** with criss-cross furrows was discovered at **Kalibangan** (Rajasthan), NOT Banawali!
-  - What was discovered at **Banawali** (Haryana) is a **terracotta replica (model) of a plough**, not the ploughed field itself.
-- **Other Pairs are CORRECTLY matched:**
-  - **Dancing Girl bronze figurine:** Discovered at **Mohenjo-daro** (Sindh, Pakistan) in the HR area.
-  - **Tidal Dockyard:** Discovered at **Lothal** (Gujarat) on the Bhogava River.
-  - **Ten-character Signboard inscription:** Discovered at **Dholavira** (Gujarat) at the northern gateway of the castle.
-
-**Key Exam Takeaway / Trap:**
-- Do not mix up the plough finds:
-  - **Ploughed Field = Kalibangan (Rajasthan)**.
-  - **Terracotta Plough Model = Banawali (Haryana)**.
-</details>
-
-**Q10.** Consider the following statements about Harappan religion:
-
-1. Large free-standing temples of later Hindu type are a regular Harappan feature.
-2. Mother-goddess figurines and a Pashupati-like seal are known.
-3. Sacred animals appear in the religious imagery.
-
-A. 1 and 2
-
-B. Only 3
-
-C. 2 and 3
-
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C** (2 and 3 only)
-
-**Detailed Explanation:**
-- **Statement 1 is INCORRECT:** **No large free-standing structural temples** have ever been discovered at any Harappan site! Harappan religion was civic and domestic; it lacked the monumental stone and brick temple institutions characteristic of ancient Egypt or Mesopotamia.
-- **Statement 2 is CORRECT:** The veneration of the **Mother Goddess (*Matridevi*)** was widespread, evidenced by hundreds of handmade terracotta female figurines, often pregnant or holding children, wearing elaborate fan-shaped headdresses, bead girdles, and necklaces, representing fertility.
-- **Statement 3 is CORRECT:** The iconic **Pashupati Mahadeva seal** (depicting a three-faced horned deity in a yogic posture surrounded by an elephant, tiger, rhinoceros, and buffalo) was recovered by Sir John Marshall from **Mohenjo-daro**.
-
-**Key Exam Takeaway / Trap:**
-- Fundamental negative fact: **Temples are 100% ABSENT in the Indus Valley Civilization**!
-</details>
-
-**Q11.** With reference to foreign trade of the Harappans, which of the following is/are correct?
-
-1. Mandi (Muzaffarnagar) was the principal Indus port for Dilmun trade.
-2. Trade reached Mesopotamia; Meluhha is commonly linked with the Indus.
-3. Coastal Gujarat ports matter more than any UP river dock for overseas trade.
-
-A. 2 and 3
-
-B. Only 1
-
-C. 1 and 3
-
-D. Only 2
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A** (2 and 3 only)
-
-**Detailed Explanation:**
-- **Statement 1 is INCORRECT:** **Mandi** (Muzaffarnagar district, UP) was an inland craft, agricultural, and gold-hoard settlement in the Upper Doab; it was **NOT a coastal port city**! The principal port city of the Harappan civilization was **Lothal** on the Gulf of Khambhat in Gujarat.
-- **Statement 2 is CORRECT:** **Hulas** is an important Late Harappan site located in Nakur tehsil of **Saharanpur district, Western Uttar Pradesh**, excavated by K.N. Dikshit.
-- **Statement 3 is CORRECT:** **Alamgirpur** is located on the left bank of the **Hindan River** (a tributary of the Yamuna) in **Meerut district, Uttar Pradesh**, marking the easternmost geographical boundary of the civilization.
-
-**Key Exam Takeaway / Trap:**
-- Geography of UP Harappan sites: **Alamgirpur is on the Hindan (Meerut)**; **Hulas is in Saharanpur**; **Mandi is in Muzaffarnagar (NOT a port!)**.
-</details>
-
-**Q12.** Which site is correctly paired with ‘no citadel’ among Harappan towns?
-
-A. Mohenjo-daro
-
-B. Harappa
-
-C. Chanhudaro
-
-D. Dholavira
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C** (Chanhudaro)
-
-**Detailed Explanation:**
-- **The Exclusive Craft Center:** **Chanhudaro**, located in Sindh (Pakistan) ~130 km south of Mohenjo-daro, was an industrial manufacturing town almost completely dedicated to specialized **craft production**:
-  - **Bead-Making Factory:** Excavated by Ernest Mackay, yielding stone drills, raw carnelian nodules, furnaces, and finished beads.
-  - **Seal-Engraving Workshop:** Stone seals, blank steatite blocks, and engraving gravers.
-  - **Shell-Working & Metal-Casting:** Copper razors, chisels, vessels, and shell bangles.
-  - **Cosmetic Items:** Small terracotta pots containing kohl (collyrium), face paint, and lipsticks.
-- **Absence of Citadel:** Chanhudaro is unique among major Harappan settlements in having **NO fortified citadel mound**; the entire settlement was an open industrial town.
-- **Distractor Analysis:** Mohenjo-daro, Harappa, and Kalibangan all possessed monumental fortified citadels.
-
-**Key Exam Takeaway / Trap:**
-- The only Harappan city **without a citadel**, dedicated entirely to **craft/bead production = Chanhudaro**.
-</details>
-
-**Q13.** Which of the following statements about OCP and Copper Hoards is/are correct?
-
-1. OCP overlaps Late Harappan decline and comes before PGW.
-2. Copper Hoards prove a second Indus capital in Uttar Pradesh.
-3. Copper Hoard objects often appear with the doab OCP belt.
-
-A. Only 1
-
-B. Only 1 and 2
-
-C. Only 3
-
-D. Only 1 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D** (1 and 3 only)
-
-**Detailed Explanation:**
-- **Statement 1 is CORRECT:** The **Ochre Coloured Pottery (OCP) culture** (c. 2000–1500 BCE) in the Upper Ganga-Yamuna Doab overlaps chronologically and stratigraphically with the **decline of the Late Harappan culture**, showing gradual ruralization and acculturation.
-- **Statement 2 is INCORRECT:** OCP was **NOT a Mature urban Harappan ware**! OCP is a friable, ill-fired, porous, ochre-staining pottery representing **rural, non-urban farming villages**, whereas Mature Harappan pottery is exceptionally well-fired, sturdy, heavy wheel-made Black-on-Red ware.
-- **Statement 3 is CORRECT:** OCP sites across Western UP (e.g., Saipai, Bahadarabad, Rajpur Parsu, Hastinapur) are intimately associated with the enigmatic **Copper Hoard Culture**, characterized by distinct flat celts, harpoons, antennae swords, and anthropomorphic figures.
-
-**Key Exam Takeaway / Trap:**
-- OCP culture = **Rural farming culture of the Upper Doab**, contemporary with Late Harappan decline and linked to **Copper Hoards** (NOT Mature urban Harappan).
-</details>
-
-**Q14.** With reference to Kalibangan, which of the following is/are correct?
-
-1. It shows a ploughed field and fire altars.
-2. Its drainage is generally weaker than Mohenjo-daro’s.
-3. B.B. Lal excavated Kalibangan.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2
-
-B. All 1, 2 and 3
-
-C. Only 2 and 3
-
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B** (All three statements are correct)
-
-**Detailed Explanation:**
-- **Statement 1 is CORRECT:** **Kalibangan** (Hanumangarh, Rajasthan) yielded the world's earliest criss-cross **ploughed field** (in its Early Harappan level) and a row of **seven brick-lined fire altars (*havan kundas*)** on the citadel platform, containing charcoal, ash, and a central clay stele, indicating public ritual sacrifices.
-- **Statement 2 is CORRECT:** The site is situated on the left bank of the dried-up bed of the **Ghaggar River** (ancient *Saraswati* / *Drishadvati*).
-- **Statement 3 is CORRECT:** The name **"Kalibangan" literally means "Black Bangles"** in the Rajasthani language (*kali* = black, *bangan* = bangles), derived from the thousands of fragments of baked terracotta and chalcedony black bangles found littering the surface of the mounds.
-
-**Key Exam Takeaway / Trap:**
-- Kalibangan highlights: **"Black Bangles" literal meaning | Dry Ghaggar river | Ploughed field + Fire altars**.
-</details>
-
-**Q15.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-**Assertion (A):** Harappan culture is proto-historic because writing exists but the script is undeciphered.
-
-**Reason (R):** Historic North India is often dated from about the 6th century BCE when usable written history begins.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-
-B. (A) is false, but (R) is true
-
-C. (A) is true, but (R) is false
-
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D** (Both (A) and (R) are true and (R) is the correct explanation of (A))
-
-**Detailed Explanation:**
-- **Assertion (A) is true:** The **Harappan civilization is classified as Proto-historic** rather than prehistoric or historic.
-- **Reason (R) is true:** The definition of the proto-historic period is the presence of an **indigenous writing system or script that remains undeciphered to this day**, leaving historians dependent on archaeological artifacts rather than written texts to reconstruct history.
-- **Causal Connection (Why R explains A):** The Harappans possessed a sophisticated pictographic/logosyllabic script inscribed on thousands of seals, pottery sherds, and copper tablets; because **scholars cannot yet decipher this script**, the civilization cannot be placed in the historic period and must be classified as proto-historic. Thus, (R) directly and completely explains (A).
-
-**Key Exam Takeaway / Trap:**
-- Classic definition: **IVC is Proto-historic precisely because its script exists but is undeciphered**.
-</details>
+## Table 5: Material Culture, Metallurgy, Animals, Script & Town Planning Matrix
+
+| Cultural / Technical Domain | Specific Harappan Reality | Crucial UPPSC & RO/ARO Exam Traps |
+|:---|:---|:---|
+| **Metallurgy Known vs Unknown** | **Known:** Copper, Bronze (copper + tin alloy in 90:10 ratio), Gold, Silver, Lead, Electrum | **COMPLETELY UNKNOWN: IRON (लोहा)**. Harappans were a Bronze Age society; iron was discovered in the Later Vedic age (~1000 BCE) |
+| **Town Planning & Bricks** | Grid-iron pattern ("Chessboard"); streets cut at right angles; Citadel on West, Lower Town on East | Standard burnt brick ratio was **1 : 2 : 4** (Thickness : Width : Length); Sun-dried bricks used in fortifications |
+| **Domestic Architecture & Wells** | Houses had central courtyards, private bathrooms, soak pits; covered street drainage with manholes | Almost every major house in Mohenjo-daro had its own brick-lined water well (~700 wells identified) |
+| **Weights and Measures** | Binary system for smaller weights (1, 2, 4, 8, 16, 32, 64) with **unit 16** as pivot; decimal for larger weights | Chert stone cubical weights; ivory measuring scale discovered at Lothal; shell scale at Mohenjo-daro |
+| **Animals Known vs Absent on Seals** | **Present on seals:** Unicorn (एकशृंगी - most common), Humped Bull (कूबड़ वाला सांड), Elephant, Tiger, Rhinoceros, Buffalo, Goat | **STRICTLY ABSENT ON SEALS:** **COW (गाय)**, **HORSE (घोड़ा)**, and **LION (सिंह)**. The cow is Rigvedic; lion is rare/absent |
+| **Religious Practices** | Pashupati Mahadeva seal; Mother Goddess (मातृदेवी) terracotta figurines; Lingam-Yoni worship; Sacred Peepal tree and swastika | **NO TEMPLE STRUCTURES (मंदिरों के कोई साक्ष्य नहीं)** were ever built in the Harappan civilization |
+| **Harappan Script** | **Boustrophedon (हलाहल / गोमूत्रिका)**: Written alternately from right-to-left and left-to-right; pictographic/logographic | **UNDECIPHERED (अपठित)** till date; longest inscription contains 26 signs (Dholavira signboard has 10) |

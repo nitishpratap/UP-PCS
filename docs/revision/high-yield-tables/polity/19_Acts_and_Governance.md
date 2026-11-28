@@ -1,386 +1,49 @@
----
-hide:
-  - toc
----
+# Topic 19 — Acts and Governance — High-Yield Tables
 
-# Topic 19 — Acts & Governance — High-Yield Tables
+## Table 1: Right to Information (RTI) Act, 2005 — Statutory Blueprint
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">⚖️ Polity & Constitution &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 19 — Acts & Governance</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| Term A | Term B | Core Difference | Hindi Terminology |
-|--------|--------|-----------------|-------------------|
-| **RTI 2005** | **RTE 2009** | Information statute (MKSS) vs Education statute (86th / 21A) | आरटीआई 2005 / आरटीई 2009 |
-| **NFSA 2013** | **RTE 1 Apr 2010** | Food law; **not** 5 Jul 2010 vs School law commencement | खाद्य सुरक्षा 2013 / आरटीई लागू |
-| **PESA 1996** | **73rd 1993** | Extends Part IX to **5th Sch.** vs Constitutional PRI skeleton | पेसा 1996 / 73वां संशोधन |
-| **CPA 1986** | **CPA 2019** | Old COPRA vs CCPA + product liability + e-com | उपभोक्ता संरक्षण (1986 vs 2019) |
-| **AITUC-era labour Acts** | **Labour Codes** | Many old statutes vs **Four** Codes (Wages 2019 + three 2020) | पुराने श्रम कानून / चार श्रम संहिताएं |
-| **POCSO** | **JJ Act** | Sexual offences, child **<18** vs Children in conflict / need of care | पॉक्सो / किशोर न्याय (जेजे) अधिनियम |
-| **PoA 1989** | **PCR 1955** | Atrocities (heavier) vs Civil Rights / untouchability | अत्याचार निवारण / नागरिक अधिकार संरक्षण |
-| **NDMA** | **MHA DM Division** | Authority; **PM** chairs vs Nodal **division** in Home | आपदा प्राधिकरण / गृह मंत्रालय प्रभाग |
-| **NDRF (force)** | **NDRF (fund)** | Battalions under MHA vs National Disaster **Response Fund** (DM Act) | एनडीआरएफ बल / राष्ट्रीय आपदा प्रतिक्रिया कोष |
-| **RPA 1950** | **RPA 1951** | Rolls / seats vs Conduct / petitions / 29A | जनप्रतिनिधित्व (1950 vs 1951) |
-| **EPA 1986** | **NGT 2010** | Umbrella environment statute vs Green tribunal | पर्यावरण संरक्षण 1986 / एनजीटी 2010 |
-| **POSH 2013** | **POCSO 2012** | Workplace; ICC if **≥10** workers vs Child **<18** sexual offences | कार्यस्थल यौन उत्पीड़न (पॉश) / पॉक्सो |
-| **NeGP 2006** | **Digital India 2015** | 27→ MMPs plan vs Umbrella; **e-Kranti** is pillar **5** | राष्ट्रीय ई-शासन / डिजिटल इंडिया |
-| **Citizen Charter** | **Sevottam** | Promise document (1997) vs 2006 **3-module** delivery model that *uses* the Charter | नागरिक अधिकार-पत्र / सेवोत्तम मॉडल |
-| **Code of Conduct** | **Code of Ethics** | CCS Rules **1964** — enforceable vs Values / Nolan; 2nd ARC wanted a separate ethics code | आचरण नियमावली / नैतिक संहिता |
-| **Mission Karmayogi** | **Adi Karmayogi 2025** | DoPT / iGOT / CBC vs **MoTA** tribal responsive-governance drive | मिशन कर्मयोगी / आदि कर्मयोगी |
-| **Social audit** | **CAG audit** | Gram Sabha / MGNREGA s.17 vs Constitutional auditor (Art. **148**) | सामाजिक अंकेक्षण / कैग लेखापरीक्षा |
-| **1st ARC** | **2nd ARC** | Morarji **1966–70**, **20** reports vs Moily **2005–09**, **15** reports | प्रथम एआरसी / द्वितीय एआरसी |
-| **G2C** | **G2G** | Citizen services (UMANG, DigiLocker) vs Intra-government (e-Office, PFMS) | जी2सी (नागरिक) / जी2जी (अंतर-सरकारी) |
-| **Citizen Charter** | **RTS / Janhit Guarantee** | DARPG promise, not a Union Act vs **State statute** (MP **2010**, UP **2011**) with officer-penalty | नागरिक चार्टर / जनहित गारंटी कानून |
-| **CPGRAMS** | **DPG** | DARPG portal for all ministries vs Cabinet Secretariat **1988** residual window | सीपीजीआरएएमएस / लोक शिकायत निदेशालय |
-| **PRAGATI** | **Digital India** | PMO monthly ICT review (**2015**) vs MeitY programme, **9 pillars** | प्रगति (समीक्षा मंच) / डिजिटल इंडिया |
-| **Conduct 1964** | **CCA 1965** | Behaviour / gifts / politics vs How to punish | आचरण नियम / अनुशासनात्मक नियम |
+| Dimension | Statutory Reality under RTI Act, 2005 | High-Yield UPPSC Anchor |
+|:---|:---|:---|
+| **Constitutional Pedigree** | Derived from **Article 19(1)(a)** (freedom of speech & expression); affirmed in *State of UP v. Raj Narain (1975)* and *SP Gupta (1982)* | Enacted June 15, 2005; fully came into force on **October 12, 2005** |
+| **Information Delivery Timelines** | • Standard request: Within **30 DAYS** of receipt <br>• If information concerns **life or liberty of a person: Within 48 HOURS** <br>• Application routed via Assistant PIO (APIO): Add **5 DAYS** (35 days total) <br>• Third-party information notice: Within **40 DAYS** | 48 hours for life and liberty is the most frequently tested timeline |
+| **Exemptions from Disclosure** | **Section 8(1)**: 10 categories (national security, sovereignty, contempt of court, commercial confidence, trade secrets, fiduciary relationship, foreign relations, personal privacy) | Public interest overrides exemption if larger public interest served |
+| **Exempted Intelligence & Security Agencies** | **Section 24 (Second Schedule)**: 26+ intelligence/security bodies (IB, RAW, DRI, ED, etc.) are exempt EXCEPT on allegations of **corruption and human rights violations** | Human rights violation information requires Central/State Commission approval |
+| **Penalty Provisions (Section 20)** | Central / State Commission can impose penalty on errant PIO of **₹250 per day** up to a maximum ceiling of **₹25,000** | Commission can also recommend disciplinary action under service rules |
+| **Central Information Commission (CIC)** | Chief Information Commissioner + max **10 Information Commissioners** appointed by President on recommendation of committee: PM (Chair), LoP, and Union Cabinet Minister | 2019 RTI Amendment: Tenure and salaries prescribed by Central Government |
 
 ---
 
-### Act ↔ lock
+## Table 2: Lokpal and Lokayuktas Act, 2013 — Architecture & Jurisdiction
 
-| Act | Lock |
-|-----|------|
-| DM Act 2005 | NDMA = **PM**; SDMA = CM; NDRF ≠ Response **Fund** |
-| RTI 2005 (आरटीआई 2005) | Assent 15 Jun; force **12 Oct 2005**; s.22 overrides OSA to that extent |
-| RTE 2009 (आरटीई 2009) | Force **1 Apr 2010**; ages **6–14** |
-| NFSA 2013 (खाद्य सुरक्षा 2013) | Up to **75%** rural / **50%** urban |
-| FRA 2006 | Starts at **Gram Sabha** |
-| PHRA 1993 | NHRC; **1-year** complaint limit |
-| Lokpal Act 2013 | Statutory anti-corruption apex |
-| CAA 2019 | Selected minorities; cut-off **31 Dec 2014** |
+| Component | Statutory Provision & Composition | High-Yield UPPSC Examination Focus |
+|:---|:---|:---|
+| **Enactment History** | Passed in December 2013; came into force on **January 16, 2014**; first Lokpal of India appointed in March 2019 (**Pinaki Chandra Ghose**) | Term 'Lokpal' and 'Lokayukta' coined by **Dr. L.M. Singhvi (1963)** |
+| **Composition of Lokpal** | **Chairperson + maximum 8 Members** ($50\%$ Judicial Members; minimum $50\%$ from SC/ST/OBC/Minorities/Women) | Judicial member must be former SC Judge or HC Chief Justice |
+| **Selection Committee (5 Members)** | 1. **Prime Minister** (Chairperson) <br>2. **Speaker of Lok Sabha** <br>3. **Leader of Opposition in Lok Sabha** <br>4. **Chief Justice of India** (or SC Judge nominated by CJI) <br>5. **Eminent Jurist** nominated by President on recommendations of above four | 5-member high-level selection committee structure |
+| **Tenure & Age Cap** | **5 Years or 70 Years of age**, whichever is earlier | Age cap of 70 years is higher than constitutional bodies (65) |
+| **Jurisdiction over Prime Minister** | Covers Prime Minister **with exceptions**: Allegations relating to international relations, external/internal security, public order, atomic energy, and space cannot be inquired into | Full bench inquiry & $2/3$ majority approval required in-camera |
+| **Jurisdiction over Other Public Servants** | Covers Union Ministers, MPs (except votes cast/speeches in Parliament under Art. 105), and Group A, B, C, D Central Govt officers | Submits annual report to the **President** (laid before Parliament) |
 
 ---
 
-### Governance tags
+## Table 3: Central Vigilance Commission (CVC) & Whistle Blowers Act
 
-| Item | Lock |
-|------|------|
-| NITI (नीति) Aayog (नीति आयोग) | 2015; think-tank; replaced Planning Commission (योजना आयोग) |
-| GST (वस्तु एवं सेवा कर) | 101st Amd; GST Council (जीएसटी परिषद) |
-
----
-
-
-### Comparative Matrix: Act ↔ Owns
-
-| Act | Owns |
-|-----|------|
-| **RPA 1950** | Electoral **rolls** · allocation of **seats** · delimitation machinery · voter qualifications |
-| **RPA 1951** | **Conduct** of elections · nominations · **corrupt practices (s.123)** · election petitions · **s.29A** party registration · **s.8** disqualification |
-| Trap | Do **not** write 1950 as the campaign / petition statute |
+| Statutory Feature | Central Vigilance Commission (CVC Act, 2003) | Whistle Blowers Protection Act, 2014 |
+|:---|:---|:---|
+| **Genesis & Status** | Set up on recommendation of **Santhanam Committee (1962–64)** by executive resolution in 1964; granted **Statutory Status via CVC Act, 2003** following *Vineet Narain case (1997)* | Enacted in 2014 to establish mechanism to receive complaints relating to corruption or wilful misuse of power |
+| **Composition** | Central Vigilance Commissioner (Chairperson) + not more than **2 Vigilance Commissioners** | Designated authority to receive disclosures is the **Central Vigilance Commission (CVC)** |
+| **Appointment Committee** | Appointed by President by warrant on recommendation of 3-member committee: <br>1. **Prime Minister** (Chairperson) <br>2. **Union Home Minister** <br>3. **Leader of Opposition in Lok Sabha** | Safeguards whistleblower identity; provides protection against victimization |
+| **Tenure & Age Limit** | **4 Years or 65 Years of age**, whichever is earlier (Unique 4-year tenure!) | Ineligible for further employment under Central or State Government |
+| **Superintendence over CBI** | Exercises superintendence over the Delhi Special Police Establishment (CBI) **in respect of investigation of offences under Prevention of Corruption Act, 1988** | CVC cannot direct CBI on how to investigate or decide final outcomes |
 
 ---
 
-## Code of Conduct vs Code of Ethics
-
-| | **Conduct** | **Ethics** |
-|--|-------------|------------|
-| What | Do’s / don’ts | Values / moral compass |
-| India text | CCS Conduct **1964** (AIS **1968**) | No single enforceable “Ethics Act”. **2nd ARC 4th report** wanted a **Code of Ethics** |
-| Teeth | Disciplinary action | Aspirational unless a Conduct Rule is also broken |
-| UK | — | **Nolan 1994** seven principles |
-
----
-
-## Second ARC (and the neighbours)
-
-| | **1st ARC** (प्रथम एआरसी) | **2nd ARC** |
-|--|-------------|-------------|
-| Chair | **Morarji Desai** (1966), later **K. Hanumanthaiah** | **Veerappa Moily** |
-| When | **1966–70** | Constituted **31 Aug 2005** · reports till **2009** |
-| Volume | **20** reports | **15** reports |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** 2025: "Accountability" is not a food-security dimension under NFSA. Consumers can bargain below the MRP. Adi Karmayogi (launched June) belongs to the Ministry of Tribal (आदिवासी) Affairs, not Mission Karmayogi.
-- **Exam Anchor:** 2024: NFSA covers 75%/50% (rural/urban (नगरीय)), and was not enforced on 5 July 2010. ICT-based e-governance reduces cost and increases citizen input — it does not cut transparency or add red-tape.
-- **Exam Anchor:** 2022: PESA was passed in 1996.
-- **Exam Anchor:** 2021: The NDMA (आपदा प्राधिकरण) is chaired by the PM. The ECO Mark denotes environment-safe goods. The Wages Code does not include Contract Labour.
-- **Exam Anchor:** 2019: MKSS is linked to RTI. NFSA's woman-head provision was also tested.
-- **Exam Anchor:** 2019–24 (running themes): the CPA, 2019; the RTI Amendment; the CAA's 2024 upholding; Mission Karmayogi (2020); the CBC (2021); and the lateral-entry debate (2018–24).
-- **Exam Anchor:** NDRF as a force is not the same as the National Disaster Response Fund. Do not swap the two.
-- **Exam Anchor:** PESA 1996 (पेसा) (notified 24 December) extends Part IX (भाग IX) to Fifth Schedule (5वीं अनुसूची) areas in ten States. It strengthens Gram Sabha control over land, minor forest produce, minerals, and intoxicants. It does not apply where there is no Fifth Schedule area.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-All the punishable offences under the Protection of Civil Rights Act, 1955 are :
-
-A. Cognizable and Triable Summarily
-B. Cognizable and Non-Compoundable
-C. Non-Cognizable and Bailable
-D. Non-Cognizable and Compoundable
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Booklet dual key. PCR offences are cognizable and triable summarily, and they are also non-compoundable — both (a) and (b) fit the statute.
-
-**Ans: A and B. PCR offences are cognizable and triable summarily, and non-compoundable.**
-
-</details>
-
-**Q2.**
-
-Under the Protection of Civil Rights Act, 1955, All offences are –
-
-A. Cognizable
-B. Bailable
-C. Compoundable
-D. Punishment with imprisonment and fine both
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Booklet dual key. Section 15(1) makes PCR offences cognizable, and the Act also provides imprisonment with fine — both (a) and (d). The provisional key briefly pointed at (c); the revised key treated it as bonus.
-
-**Ans: A and D. Cognizable, and punishable with imprisonment and fine.**
-
-</details>
-
-**Q3.**
-
-If any person refuses admission to any person to any hospital, dispensary or educational institution on the ground of untouchability, then under which section of the Protection of Civil Rights Act, 1955 he shall be punishable?
-
-A. Section - 4
-B. Section - 5
-C. Section - 6
-D. Section - 7
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Section - 5 - Whoever on the ground of 'untouchability' - refuses admission to any person to any hospital, dispensary, educational institution, if such hospital, dispensary, educational institution is established or maintained for the benefits of the general public or any section thereof shall be punishable with imprisonment for a term of not less than one month and not more than six months and also with fine which shall be not less than one hundred rupees and not more than five hundred rupees.
-
-**Ans: B. Section - 5**
-
-</details>
-
-**Q4.**
-
-Under which one of the following Sections of the Protection of Civil Rights Act, 1955 has ‘power of State Government to impose collective fine’ been provided?
-
-A. Section 10
-B. Section 10 A
-C. Section 14
-D. Section 14 A
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Under section 10A of the Protection of Civil Rights Act 1955, the power is vested in the State Government to impose collective fine.
-
-**Ans: B. Section 10 A**
-
-</details>
-
-**Q5.**
-
-The Protection of Civil Rights Act extends to:
-
-A. The whole of India
-B. The whole of India except the Scheduled areas
-C. The whole of India except the State of Jammu and Kashmir
-D. The whole of India except the Union Territories of Goa, Daman, and Diu
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** According to Section 1(2) of the Protection of Civil Rights Act, 1955, it extends to the whole of India.
-
-**Ans: A. The whole of India**
-
-</details>
-
-**Q6.**
-
-The Protection of Civil Rights Act, 1955 extends to ?
-
-A. Whole of India
-B. Whole of India except the State of Jammu and Kashmir
-C. Union Territories
-D. Only the State of Jammu and Kashmir
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The Protection of Civil Rights Act, 1955 prescribes punishment for the (Preaching and Practice of Untouchability) enforcement of any disability arising from there and for matters connected therewith.
-
-**Ans: A. Whole of India**
-
-</details>
-
-**Q7.**
-
-Under which of the following Sections of the Protection of Civil Rights Act, 1955 has ‘offences by companies’ been provided?
-
-A. Section 10
-B. Section 12
-C. Section 14
-D. Section 16
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** (A public servant who wilfully neglects the investigation of any offence punishable under this Act shall be deemed to have abetted an offence punishable under this Act) Section 12 - Presumption by courts in certain cases.
-
-**Ans: C. Section 14**
-
-</details>
-
-**Q8.**
-
-Who is held responsible for the offences committed by Companies, under the Protection of Civil Rights Act, 1955?
-
-A. Director
-B. Manager
-C. Secretary
-D. All of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** In case of any offence committed by companies under the Protection of Civil Rights Act,1955, the person responsible for the company affairs at the time of the incident, whether Director, Manager or Secretary, shall be deemed to be guilty of that offence and shall be prosecuted and punished accordingly.
-
-**Ans: D. All of the above**
-
-</details>
-
-**Q9.**
-
-When the court, under section 12 of the Protection of Civil Rights Act, 1955, shall presume that the offence is committed on the ground of "untouchability"?
-
-A. When it relates to member of Scheduled Castes only
-B. When it relates to member of Scheduled Tribes only
-C. When it relates to members of Scheduled Castes and Scheduled Tribes both
-D. None of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Section 12 - Presumption by courts in certain cases: Where any act constituting an offence under this Act is committed in relation to a member of a scheduled caste, the court shall presume, unless the contrary is proved, that such act was committed on the ground of 'untouchability'.
-
-**Ans: A. When it relates to member of Scheduled Castes only**
-
-</details>
-
-**Q10.**
-
-Untouchability will not constitute an offence when -
-
-A. The act of accused with regard to the enjoyment of benefit under a charitable trust created for the benefit of any section of the general public
-B. The act of accused is with regard to the use of finery
-C. As accused is not being competent to commit an offence
-D. The accused and complainant victim belong to the same social group
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Untouchability would not constitute an offence if the accused and the victim belong to the same social group.
-
-**Ans: D. The accused and complainant victim belong to the same social group**
-
-</details>
-
-**Q11.**
-
-A court can presume that any act constituting offence was committed on the ground of untouchabilliy - if such offence is committed in relation to -
-
-A. a member of Scheduled Castes
-B. a member of Scheduled Tribes
-C. a member of any community
-D. None of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Section 12 of the Protection of Civil Rights Act, 1955 defines that a court can presume that any act constituting an offence was committed on the ground of untouchability if such an offence is committed in relation to a member of the scheduled castes.
-
-**Ans: A. a member of Scheduled Castes**
-
-</details>
-
-**Q12.**
-
-Under which one of the following Sections of the Protection of Civil Rights Act, 1955 has 'protection of action taken in good faith' been provided?
-
-A. Section 16 A
-B. Section 15 A
-C. Section 16 B
-D. Section 14 A
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Section 14 A - protection of action taken in good faith.
-
-**Ans: D. Section 14 A**
-
-</details>
-
-**Q13.**
-
-Which of the following Central Ministries are responsible for the implementation of Protection of Civil Right Rules, 1977 ? 1. Ministry of Home Affairs 2. Ministry of Social Justice & Empowerment 3. Ministry of Minority Affairs 4. Ministry of Tribal Affairs
-
-A. 1 and 2
-B. 1, 2 and 3
-C. 1, 2 and 4
-D. 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The primary responsibility for implementation of the Protection of Civil Rights (PCR) Act/Rules, in practice, rests with the State Governments/Union Territory Administrations.
-
-**Ans: C. 1, 2 and 4**
-
-</details>
-
-**Q14.**
-
-Match List-I with List-II and select the correct answer from the codes given below. List-I List-II A. Indian Arms Act 1. 1876 B. Royal Title Act 2. 1878 C. Indian High Court Act 3. 1869 D. Indian Divorce Act 4. 1861 Codes : A B C D
-
-A. 2 3 1 4
-B. 3 1 2 4
-C. 1 2 3 4
-D. 2 1 4 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The correct matched order is as follows: List-I List-II A.
-
-**Ans: D. 2 1 4 3**
-
-</details>
-
-**Q15.**
-
-The Protection of Women from Domestic Violence Act came into force on –
-
-A. 20th September, 2005
-B. 30th September, 2006
-C. 10th October, 2006
-D. 26th October, 2006
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The Protection of Women from Domestic Violence Act, 2005 was enacted by the Parliament of India to protect women from domestic violence.
-
-**Ans: D. 26th October, 2006**
-
-</details>
+## Table 4: Key Governance Frameworks & Citizens' Charter Concepts
+
+| Governance Concept / Model | Origin & Structural Core | Key High-Yield UPPSC Dimension |
+|:---|:---|:---|
+| **Citizen's Charter** | Originated in the **United Kingdom (1991)** under Prime Minister John Major; introduced in India in 1997 | Non-justiciable voluntary declaration of standards, service delivery timelines, and grievance redress |
+| **Six Principles of Citizen's Charter** | 1. Quality; 2. Choice; 3. Standards; 4. Value; 5. Accountability; 6. Transparency | Focuses on citizen-centric administration and accountability |
+| **Sevottam Model** | Quality management framework developed by DARPG in 2006 for public service delivery assessment | **Three Pillars**: 1. Citizen's Charter; 2. Public Grievance Redress; 3. Service Delivery Capability |
+| **Second Administrative Reforms Commission (2005)** | Chaired initially by **Veerappa Moily** (later V. Ramachandran); submitted **15 comprehensive reports** | Report 1: RTI; Report 4: Ethics in Governance; Report 6: Local Governance; Report 12: Citizen-Centric Governance |
+| **Good Governance Day** | Observed annually on **December 25** commemorating the birth anniversary of former PM Atal Bihari Vajpayee | Established in 2014; focuses on transparent, responsive administration |

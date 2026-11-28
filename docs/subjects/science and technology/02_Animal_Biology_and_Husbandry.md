@@ -2181,4 +2181,3 @@ D. Kaziranga National Park
 10. **Ruminant stomach**: Four chambers — rumen, reticulum, omasum, abomasum; **abomasum** is the true glandular stomach.
 
 ---
-

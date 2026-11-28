@@ -191,7 +191,7 @@ hide:
 | **Jaribana (जरीबाना)** | **2.5% cess** | Survey fee paid by peasant to fund official land measurement parties |
 | **Mahasilana (महाशिलाना)** | **5.0% cess** | Collection tax paid by peasant to maintain the state tax collection machinery |
 
-### 3. Highways (*Sadak-i-Azam*) & Sarais Network
+### 3. Highways (Sadak-i-Azam) & Sarais Network
 
 | Highway Route | Starting Point → Terminal Point | Key Intermediate Cities |
 |---|---|---|

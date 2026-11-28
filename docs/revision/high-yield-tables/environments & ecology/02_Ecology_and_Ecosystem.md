@@ -1,63 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 2 — Ecology (पारिस्थितिकी) & Ecosystem (पारिस्थितिकी तंत्र) — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🌿 Environment & Ecology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 2 — Ecology (पारिस्थितिकी) & Ecosystem (पारिस्थितिकी तंत्र)</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| A | B | Distinguishing Fact / Correct Match | Hindi Terminology |
-|---|---|-------------------------------------|-------------------|
-| **Ecology (Haeckel 1866)** | **Ecosystem (Tansley 1935)** | Scientific academic study of organism-environment interactions vs concrete structural-functional unit of nature combining biotic and abiotic components | पारिस्थितिकी / पारिस्थितिक तंत्र |
-| **Habitat** | **Ecological Niche** | Physical place or environmental zone where a species resides vs unique functional role, trophic position, and resource utilization pattern (Grinnell) | वास स्थान / पारिस्थितिक निकेत |
-| **Population** | **Ecological Community** | Group of interbreeding individuals of the *same* species in an area vs assemblage of populations of *different* interacting species in an area | जनसंख्या (समष्टि) / जैविक समुदाय |
-| **Gross Primary Productivity (GPP)** | **Net Primary Productivity (NPP)** | Total rate of organic matter synthesized by producers via photosynthesis vs actual biomass available to consumers after plant respiration losses (NPP = GPP - R) | सकल प्राथमिक उत्पादकता (GPP) / शुद्ध प्राथमिक उत्पादकता (NPP) |
-| **Fundamental Niche** | **Realized Niche** | Full theoretical potential range of environmental conditions and resources a species can use without competition vs actual restricted niche occupied due to biotic competition | मूल (मौलिक) निकेत / वास्तविक निकेत |
-| **Primary Succession** | **Secondary Succession** | Ecological succession beginning on barren, lifeless substrate with no pre-existing soil (cooled lava, bare rock) vs succession on disturbed areas where soil already exists (after forest fire, flood) | प्राथमिक अनुक्रमण / द्वितीयक अनुक्रमण |
-| **r-Selected Species** | **K-Selected Species** | High reproductive rate, small body, short lifespan, little parental care (insects, rodents, weeds) vs low reproductive rate, large body, long lifespan, high parental care (elephants, whales, humans) | r-रणनीतिकारी / K-रणनीतिकारी प्रजाति |
-| **Ecotone** | **Ecotype** | Sharp transition boundary zone between two distinct ecological communities (mangroves, forest-grassland edge) vs genetically distinct geographic variety or sub-population within a species | इकोटोन (संक्रमण क्षेत्र) / इकोटाइप |
-| **Sere** | **Climax Community** | Entire chronological transitional sequence of developmental communities during ecological succession vs final, stable, self-perpetuating terminal community in equilibrium with regional climate | क्रमक (Sere) / चरम समुदाय |
-| **Bionomics** | **Ecology** | Historical 19th-century synonym of ecology meaning "laws of life" (UPPCS trap: bionomics is NOT management of life) vs modern ecology | बायोनॉमिक्स / पारिस्थितिकी |
-
----
-
-### Founders / levels
-
-| Item | Lock |
-|------|------|
-| Ecology term / Indian ecology | Haeckel **1866** / Ramdeo Misra |
-| Ecosystem term | Tansley **1935**; normally **open** system |
-| Levels (short) | Population → Community → Ecosystem → Landscape |
-| Niche coined | Grinnell **1917** (role ≠ place) |
-| Lindeman | **10%** energy transfer (**1942**) |
-| NPP | GPP − plant respiration; plants ~**1%** of sunlight |
-
----
-
-### Succession / services
-
-| Item | Lock |
-|------|------|
-| Primary vs secondary | Lifeless substrate / soil already present |
-| Sere phases | Nudation → Migration → Ecesis → Reaction → Stabilisation |
-| Monoclimax | F.E. Clements |
-| r vs K | Many offspring–short life / few–long life |
-| MEA 2005 services | Provisioning · regulating · supporting · cultural |
-| Eutrophication | Nutrient overload → bloom → DO crash |
-| Energy vs nutrients | Energy **one-way**; nutrients **cycle** |
-| Ecotone / Deep ecology | Transition zone / Arne Næss **1973** |
-
----
-
-
-### Comparative Matrix: Level ↔ Example
+## Table 1: Level — Example
 
 | Level | example |
 |-------|--------------|
@@ -70,8 +13,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Basis ↔ Categories
+## Table 2: Basis — Categories
 
 | Basis | Categories |
 |-------|------------|
@@ -82,7 +24,7 @@ hide:
 
 ---
 
-### Pond and lake zonation (lentic)
+## Table 3: Pond and lake zonation (lentic)
 
 | Zone | Location | Key fact |
 |------|----------|-----------|
@@ -92,7 +34,7 @@ hide:
 
 ---
 
-### Four functions of an ecosystem
+## Table 4: Four functions of an ecosystem
 
 | Function | What it means |
 |----------|---------------|
@@ -103,7 +45,7 @@ hide:
 
 ---
 
-### Phases of biotic succession (full sequence)
+## Table 5: Phases of biotic succession (full sequence)
 
 | Phase | What happens |
 |-------|--------------|
@@ -115,8 +57,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Category ↔ What Humans Get ↔ Example
+## Table 6: Category — What Humans Get — Example
 
 | Category | What humans get | Example |
 |----------|-----------------|---------|
@@ -128,8 +69,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Term ↔ Meaning
+## Table 7: Term — Meaning
 
 | Term | Meaning |
 |------|---------|
@@ -141,8 +81,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Interaction ↔ What Happens ↔ Example
+## Table 8: Interaction — What Happens — Example
 
 | Interaction | What happens | Example |
 |-------------|--------------|---------|
@@ -154,8 +93,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Term ↔ Fact
+## Table 9: Term — Fact
 
 | Term | fact |
 |------|------|
@@ -164,316 +102,3 @@ hide:
 | 3. Community | Populations of different species in an area |
 
 ---
-
-
-## Common Traps — Don't Fall For These
-
-| Trap | Correct fact |
-|------|----------------|
-| Odum coined "ecosystem" | **Tansley 1935** coined ecosystem |
-| Ecosystem is a closed system | Ecosystem is normally **open** |
-| Ecesis before Migration | Full: **Nudation → Migration → Ecesis → Reaction → Stabilisation** |
-| Sere = nutrient cycle | **Sere** = succession community **sequence** |
-| Lichens thrive in polluted air | Lichens are **sensitive** indicators |
-| 1% and 10% cannot both be true | **Both true** in different stages |
-| Energy increases up food chain | Energy **decreases** (~10% transfer) |
-| Coral reefs = most stable ecosystem | Coral reefs = high **diversity**; marine = high **stability** |
-| Primary succession has soil already | Primary = **no soil**; secondary = soil present |
-| Bionomics = management of life | Bionomics = **ecology** |
-| Niche coined by Odum | Niche concept linked to **Grinnell (1917)** |
-| Ecological Transition = Ratzel | **John W. Bennett** |
-| ESZ under WPA 1972 / total human ban | ESZ under **EPA 1986**; activities regulated, not all banned |
-| Eucalyptus is eco-friendly | Often treated as **groundwater hazard** |
-| Productivity: oceans first | Decreasing order **Mangroves > grasslands > lakes > oceans** |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Ecology is the study of organism–environment (पर्यावरण) interactions. Haeckel (1866) coined the term. Ramdeo Misra is called the father of Indian ecology. Bionomics (बायोनॉमिक्स) is synonymous with ecology; it does not mean “management of life.”
-- **Exam Anchor:** Gause’s competitive exclusion says two species with identical niches cannot stably coexist when resources are limited.
-- **Exam Anchor:** Liebig = limiting factor; Shelford = tolerance range; Lindeman (1942) ≈ 10% energy transfer between trophic levels.
-- **Exam Anchor:** NPP = GPP − plant respiration. Plants capture only about 1% of incident sunlight on leaves.
-- **Exam Anchor:** Primary succession (प्राथमिक अनुक्रमण) starts on a lifeless substrate. Secondary succession (द्वितीयक अनुक्रमण) starts where soil already exists after disturbance.
-- **Exam Anchor:** Eutrophication (सुपोषण) is nutrient overload that drives algal bloom and a dissolved-oxygen crash.
-- **Exam Anchor:** Upwelling brings cold, nutrient-rich water to the surface and raises marine productivity.
-- **Exam Anchor:** Eucalyptus is often treated as an environmental hazard because it draws heavy groundwater and can lower the water table.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Movement of nutrient elements through the various components of an ecosystem is called:
-
-A. Bio-geo-chemical cycle
-
-B. Bio-geological cycle
-
-C. Ecological succession
-
-D. Biological cycle
-
-<details><summary>Show answer</summary>
-
-**Ans: A**
-
-</details>
-
-**Q2.**
-
-Entire sequence of communities that successively change in a given area are called:
-
-A. Ecological succession
-
-B. Sere
-
-C. Community dynamics
-
-D. Pyramid of biomass
-
-<details><summary>Show answer</summary>
-
-**Ans: B**
-
-</details>
-
-**Q3.**
-
-The concept of 'Ecological Transition' was first used by:
-
-A. Elton
-
-B. Bennett
-
-C. Berkeley
-
-D. Ratzel
-
-<details><summary>Show answer</summary>
-
-**Ans: D**
-
-</details>
-
-**Q4.**
-
-Nitrogen fixing bacteria make combination with cells of the roots of:
-
-A. Pulses
-
-B. Rice
-
-C. Wheat
-
-D. Sugarcane
-
-<details><summary>Show answer</summary>
-
-**Ans: A**
-
-</details>
-
-**Q5.**
-
-What is true about ecosystem?
-
-A. Primary consumers are least dependent upon producer
-
-B. Primary consumers are out-number producers
-
-C. Producers are more than primary consumers
-
-D. Secondary consumers are the largest and most powerful
-
-<details><summary>Show answer</summary>
-
-**Ans: C**
-
-</details>
-
-**Q6.**
-
-With reference to Eutrophication, which statements is/are correct?
-
-1. It is a phenomenon of nutrient enrichment of a water body.
-2. It depletes dissolved oxygen of the water.
-
-A. 1 only
-
-B. 2 only
-
-C. Both 1 and 2
-
-D. Neither 1 nor 2
-
-<details><summary>Show answer</summary>
-
-**Ans: C**
-
-</details>
-
-**Q7.**
-
-The environment modified by human activities is called:
-
-A. Natural environment
-
-B. Anthropogenic environment
-
-C. Urban environment
-
-D. Modern environment
-
-<details><summary>Show answer</summary>
-
-**Ans: B**
-
-</details>
-
-**Q8.**
-
-Well-known bioindicator of air pollution:
-
-A. Lichens
-
-B. Methyl mercury
-
-C. Rose
-
-D. Sunflower
-
-<details><summary>Show answer</summary>
-
-**Ans: A**
-
-</details>
-
-**Q9.**
-
-Energy during transfer from one trophic level to another in an ecosystem:
-
-A. Increases
-
-B. Decreases
-
-C. Remains constant
-
-D. May increase or decrease
-
-<details><summary>Show answer</summary>
-
-**Ans: B**
-
-</details>
-
-**Q10.**
-
-Associated with biological nitrogen fixation:
-
-A. Red algae
-
-B. Brown algae
-
-C. Green algae
-
-D. Blue-green algae
-
-<details><summary>Show answer</summary>
-
-**Ans: D**
-
-</details>
-
-**Q11.**
-
-Which of the following is an example of anthropogenic biome?
-
-A. Fresh water
-
-B. Grassland
-
-C. Rain forest
-
-D. Cropland
-
-<details><summary>Show answer</summary>
-
-**Ans: D**
-
-</details>
-
-**Q12.**
-
-Which of the following is concerned with soil?
-
-A. Edaphic
-
-B. Climatic
-
-C. Biotic
-
-D. Topography
-
-<details><summary>Show answer</summary>
-
-**Ans: A**
-
-</details>
-
-**Q13.**
-
-In which ecosystem is species diversity relatively higher?
-
-A. Deep sea
-
-B. Tropical rain forest
-
-C. Coral reefs
-
-D. Desert
-
-<details><summary>Show answer</summary>
-
-**Ans: C**
-
-</details>
-
-**Q14.**
-
-Which is the most stable ecosystem?
-
-A. Marine (ocean)
-
-B. Forest
-
-C. Mountain
-
-D. Desert
-
-<details><summary>Show answer</summary>
-
-**Ans: A**
-
-</details>
-
-**Q15.**
-
-In food chains, energy at successive trophic levels:
-
-A. Increases
-
-B. Decreases; ~10% transfers
-
-C. Stays same
-
-D. Becomes cyclic
-
-<details><summary>Show answer</summary>
-
-**Ans: B** — Lindeman rule. Energy decreases at each higher trophic level.
-
-</details>

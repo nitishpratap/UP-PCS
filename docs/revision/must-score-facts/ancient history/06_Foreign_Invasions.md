@@ -58,10 +58,7 @@ hide:
     - Chandragupta Maurya presenting **500 war elephants** to Seleucus, which proved decisive in the Battle of Ipsus (301 BCE) in Greece.
     - Seleucus dispatching his ambassador **Megasthenes** to reside permanently at the Mauryan court in Pataliputra, who authored the landmark book **Indica**.
 
-17. The chronological order of post-Mauryan foreign invader waves into northwestern India: **Indo-Greeks (Bactrian Greeks) $
-ightarrow$ Shakas (Scythians) $
-ightarrow$ Indo-Parthians (Pahlavas) $
-ightarrow$ Kushanas (Yueh-chi)**.
+17. The chronological order of post-Mauryan foreign invader waves into northwestern India: **Indo-Greeks (Bactrian Greeks)  →  Shakas (Scythians)  →  Indo-Parthians (Pahlavas)  →  Kushanas (Yueh-chi)**.
 
 18. Famous Indo-Greek kings:
     - **Demetrius I**: Invaded Punjab around 180 BCE, establishing Indo-Greek rule with capital at **Sakala (Sialkot)**.
@@ -145,10 +142,7 @@ ightarrow$ Kushanas (Yueh-chi)**.
 
 44. **Mat Inscription (Mathura)**: The dynastic shrine (*Devakula*) at Mat near Mathura yielded life-size portrait sculptures of Vima Kadphises, Kanishka, and Chashtana, illustrating divine kingship.
 
-45. **Rabatak Inscription (Baghlan, Afghanistan)**: Discovered in 1993; written in the **Bactrian language and Greek script**; conclusively establishes the royal genealogy of Kanishka: Kujula Kadphises (great-grandfather) $
-ightarrow$ Vima Taktu (grandfather) $
-ightarrow$ Vima Kadphises (father) $
-ightarrow$ **Kanishka I**.
+45. **Rabatak Inscription (Baghlan, Afghanistan)**: Discovered in 1993; written in the **Bactrian language and Greek script**; conclusively establishes the royal genealogy of Kanishka: Kujula Kadphises (great-grandfather)  →  Vima Taktu (grandfather)  →  Vima Kadphises (father)  →  **Kanishka I**.
 
 46. **Kanishka's Casket**: A gilded copper reliquary casket found inside the Shah-ji-ki-Dheri stupa near Peshawar, inscribed with Kanishka's name and containing authentic bone relics of the Buddha.
 
@@ -240,15 +234,10 @@ c. 90 BCE  ── Shakas (Scythians) enter India; displace Indo-Greeks; Northern
 
 1. **Chronological Succession of Foreign Invaders:**
    - **Mnemonic:** **G - S - P - K** (*"Great Scholars Prefer Knowledge"*)
-   - **Order:** Indo-**G**reeks $
-ightarrow$ **S**hakas $
-ightarrow$ **P**arthians $
-ightarrow$ **K**ushanas.
+   - **Order:** Indo-**G**reeks  →  **S**hakas  →  **P**arthians  →  **K**ushanas.
 2. **The Two Hyd Rivers Alexander Distinction:**
-   - **Hydaspes** = **H - J** $
-ightarrow$ **H**ydaspes is **J**helum (Battle fought).
-   - **Hyphasis** = **H - B** $
-ightarrow$ **H**yphasis is **B**eas (Army mutinied & halted).
+   - **Hydaspes** = **H - J**  →  **H**ydaspes is **J**helum (Battle fought).
+   - **Hyphasis** = **H - B**  →  **H**yphasis is **B**eas (Army mutinied & halted).
 3. **Gandhara vs Mathura Sculptural Stones:**
    - **G**andhara = **G**rey schist stone (*Greco-Roman*).
    - **M**athura = **M**ottled red sandstone (*Made in India*).
@@ -258,10 +247,7 @@ ightarrow$ **H**yphasis is **B**eas (Army mutinied & halted).
    - **Vima** = Gold coins (*Vima has the Gold Value*).
 5. **The Three Sudarshana Lake Restorers:**
    - **P - T - S - C**
-   - **P**ushyagupta (Chandragupta Maurya builds it) $
-ightarrow$ **T**ushaspha (Ashoka adds canals) $
-ightarrow$ **S**uvisakha (Rudradaman I repairs it 150 CE) $
-ightarrow$ **C**hakrapalita (Skandagupta restores it 456 CE).
+   - **P**ushyagupta (Chandragupta Maurya builds it)  →  **T**ushaspha (Ashoka adds canals)  →  **S**uvisakha (Rudradaman I repairs it 150 CE)  →  **C**hakrapalita (Skandagupta restores it 456 CE).
 
 
 ## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)

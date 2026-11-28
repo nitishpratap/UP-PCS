@@ -351,7 +351,7 @@ hide:
 - **4. Madhav Rao I (1761–1772):** Orchestrated the remarkable post-Panipat recovery, subduing the Nizam, Hyder Ali, and re-establishing Maratha supremacy in Delhi (1771).
 
 **Key Revision Point:**
-- The foundation quartet of the Peshwaship follows the exact sequence: **Balaji Vishwanath $\rightarrow$ Bajirao I $\rightarrow$ Balaji Bajirao $\rightarrow$ Madhav Rao I**.</div>
+- The foundation quartet of the Peshwaship follows the exact sequence: **Balaji Vishwanath $→$ Bajirao I $→$ Balaji Bajirao $→$ Madhav Rao I**.</div>
   </div>
 </div>
 
@@ -508,7 +508,7 @@ hide:
 - **4. Coronation at Raigad (6 June 1674):** Formal Vedic coronation of Shivaji as Chhatrapati by Gaga Bhatt.
 
 **Key Revision Point:**
-- Chronological anchor: **Pratapgad (1659) $\rightarrow$ Purandar (1665) $\rightarrow$ Salher (1672) $\rightarrow$ Raigad Coronation (1674)**.</div>
+- Chronological anchor: **Pratapgad (1659) $→$ Purandar (1665) $→$ Salher (1672) $→$ Raigad Coronation (1674)**.</div>
   </div>
 </div>
 

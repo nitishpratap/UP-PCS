@@ -104,9 +104,9 @@ hide:
 
 41. **Kudankulam Nuclear Power Plant** utilizes Russian-designed **VVER-1000** light-water pressurized water reactors (PWRs), using enriched uranium and light water.
 
-42. **Alpha decay ($\alpha$):** Atomic number decreases by 2 ($Z \to Z - 2$) and mass number decreases by 4 ($A \to A - 4$).
+42. **Alpha decay ($\alpha$):** Atomic number decreases by 2 ($Z → Z - 2$) and mass number decreases by 4 ($A → A - 4$).
 
-43. **Beta-minus decay ($\beta^-$):** A nuclear neutron converts into a proton, emitting an electron and an antineutrino; atomic number increases by 1 ($Z \to Z + 1$), mass number $A$ remains constant (produces **isobars**).
+43. **Beta-minus decay ($\beta^-$):** A nuclear neutron converts into a proton, emitting an electron and an antineutrino; atomic number increases by 1 ($Z → Z + 1$), mass number $A$ remains constant (produces **isobars**).
 
 44. **Gamma emission ($\gamma$):** High-energy electromagnetic photon emitted when an excited nucleus de-excites to ground state; $Z$ and $A$ remain completely unchanged.
 

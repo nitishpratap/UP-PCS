@@ -68,7 +68,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
 37. **Chargaff's Rule**: In double-stranded DNA, the ratio of Adenine to Thymine and Guanine to Cytosine is equal, i.e., $A + G = T + C$ or $(A+G)/(T+C) = 1$.
 38. **RNA** is typically single-stranded, contains **Ribose sugar**, and replaces Thymine with **Uracil**; three functional types: mRNA (messenger), tRNA (transfer / soluble adaptor with cloverleaf secondary structure), and rRNA (ribosomal, structural and catalytic).
 39. Nitrogen is an essential constituent of **DNA, RNA, proteins, and chlorophyll**, but is **not** an essential constituent of ordinary **carbohydrates** (composed solely of C, H, and O).
-40. The **Cell Cycle** consists of Interphase ($G_1 \rightarrow S \rightarrow G_2$) and M-Phase; **DNA replication and centriole duplication occur strictly during the S (Synthesis) phase**; chromosome number remains $2n$ while DNA content doubles from $2C$ to $4C$.
+40. The **Cell Cycle** consists of Interphase ($G_1 → S → G_2$) and M-Phase; **DNA replication and centriole duplication occur strictly during the S (Synthesis) phase**; chromosome number remains $2n$ while DNA content doubles from $2C$ to $4C$.
 41. **Mitosis** (equational division) occurs in somatic cells, yielding 2 genetically identical diploid ($2n$) daughter cells; metaphase is the best stage to study chromosome morphology and count; anaphase is the stage where sister chromatids separate.
 42. **Colchicine** (alkaloid from *Colchicum autumnale*) inhibits mitotic spindle microtubule formation, arresting cell division at **metaphase**; widely used to induce artificial **polyploidy** in plant breeding.
 43. **Meiosis** (reductional division) occurs in germ cells, producing 4 genetically diverse haploid ($n$) daughter cells; chromosome number is halved during **Anaphase-I**.
@@ -77,7 +77,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
 46. Mendel's phenotypic ratios: Monohybrid = **3:1** (genotypic **1:2:1**); Dihybrid = **9:3:3:1**; Test cross ratios = **1:1** (monohybrid) and **1:1:1:1** (dihybrid).
 47. **Non-Mendelian inheritance**: **Incomplete dominance** gives an intermediate phenotype (e.g., pink 4 o'clock plant *Mirabilis jalapa* and snapdragon *Antirrhinum* with 1:2:1 phenotypic ratio); **Codominance** expresses both alleles fully (e.g., ABO blood group $I^A I^B$ producing AB blood); **Multiple alleles** (ABO system has 3 alleles $I^A, I^B, i$, yielding 6 genotypes and 4 phenotypes).
 48. **Pleiotropy** is when a single gene influences multiple phenotypic traits (e.g., Phenylketonuria, Sickle-cell anaemia); **Polygenic inheritance** is when a single trait is controlled by three or more genes (e.g., human skin colour, human height).
-49. **Sickle-cell anaemia** is an autosomal recessive point mutation on chromosome 11: substitution of **Glutamic acid by Valine** at position 6 of the $\beta$-globin chain ($GAG \rightarrow GUG$).
+49. **Sickle-cell anaemia** is an autosomal recessive point mutation on chromosome 11: substitution of **Glutamic acid by Valine** at position 6 of the $\beta$-globin chain ($GAG → GUG$).
 50. Sex-linked recessive disorders carried on the X chromosome include **Haemophilia** (bleeder's / royal disease, factor VIII or IX deficiency) and **Red-Green Colour Blindness** (Daltonism); males are affected far more frequently ($XY$) while females are usually carriers ($X^h X$).
 
 </details>
@@ -288,7 +288,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
   - **Cyanobacteria (Blue-Green Algae)** evolved oxygenic photosynthesis, releasing free oxygen that reacted with dissolved iron and gradually converted the reducing atmosphere into an **oxidizing atmosphere** (the Great Oxidation Event).
   - **Eukaryotic cells** with true membrane-bound nuclei evolved approximately **$1.7\text{ to }1.9\text{ billion years ago}$**.
 - **Geological Chronology of Cenozoic Epochs (Oldest to Most Recent)**:
-  $$\mathbf{Paleocene \rightarrow Eocene \rightarrow Oligocene \rightarrow Miocene \rightarrow Pliocene \rightarrow Pleistocene \rightarrow Holocene\text{ (Current)}}$$
+  $$\mathbf{Paleocene → Eocene → Oligocene → Miocene → Pliocene → Pleistocene → Holocene\text{ (Current)}}$$
   *(Must-Score: Tested in Chhattisgarh PCS Pre 2021 — Eocene precedes Miocene, Pliocene, Pleistocene, and Holocene).*
 - **Earth's Magnetic Field Reversals**:
   - Earth's geomagnetic field has inverted polarity periodically every few hundred thousand years (over 20 times in the last 5 million years; the last major reversal was the Brunhes-Matuyama reversal ~780,000 years ago).
@@ -391,7 +391,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
   - Remains radiocarbon dated to **30,000–45,000 years ago**; regarded as the **last direct ancestor of modern humans**.
   - **Anatomical Facts**: Robust muscular build (height 1.7–1.8 m); high, straight vertical forehead; short, wide face with a **prominent modern chin**; large cranial capacity averaging **$\mathbf{1,600\text{ cc}}$** (slightly larger than modern average humans ~1,350 cc).
 - **Vertebrate Evolutionary Sequence**:
-  $$\mathbf{Salamander\text{ (tailed amphibian, }\sim 360\text{ mya)} \rightarrow Python\text{ (squamate reptile, }\sim 300\text{ mya)} \rightarrow Kangaroo\text{ (marsupial mammal, }\sim 145\text{ mya)}}$$
+  $$\mathbf{Salamander\text{ (tailed amphibian, }\sim 360\text{ mya)} → Python\text{ (squamate reptile, }\sim 300\text{ mya)} → Kangaroo\text{ (marsupial mammal, }\sim 145\text{ mya)}}$$
   *(Must-Score: Tested in IAS Pre 2009).*
 
 ---
@@ -547,7 +547,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
   - Ultrastructure: $9+0$ cartwheel symmetry consisting of 9 peripheral triplets of tubulin microtubules with no central microtubule.
   - **Function**: Organises the mitotic spindle apparatus during animal cell division; forms the **basal body** (kinetosome) that anchors cilia and flagella.
 - **Microbodies (Single-Membrane Enzyme Sacs)**:
-  - **Peroxisomes**: Contain **Catalase** and peroxidase; decomposes cytotoxic hydrogen peroxide ($2H_2O_2 \rightarrow 2H_2O + O_2$); performs **photorespiration (C2 cycle)** in photosynthetic plant cells in coordination with chloroplasts and mitochondria; breaks down long-chain fatty acids via $\beta$-oxidation.
+  - **Peroxisomes**: Contain **Catalase** and peroxidase; decomposes cytotoxic hydrogen peroxide ($2H_2O_2 → 2H_2O + O_2$); performs **photorespiration (C2 cycle)** in photosynthetic plant cells in coordination with chloroplasts and mitochondria; breaks down long-chain fatty acids via $\beta$-oxidation.
   - **Glyoxysomes**: Specialized plant microbodies found in germinating fatty seeds (castor, flax, groundnut); carry enzymes of the **glyoxylate cycle** to convert stored lipids into soluble carbohydrates (gluconeogenesis) before photosynthesis begins.
 - **Vacuoles & Plant Turgor**:
   - Non-cytoplasmic sac bounded by a single selectively permeable membrane called the **Tonoplast**.
@@ -599,7 +599,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
 - **DNA (Deoxyribonucleic Acid) Structure**:
   - **Watson & Crick Double Helix Model (1953)**:
     - Based on X-ray diffraction data of B-DNA captured by **Rosalind Franklin** (Photograph 51) and Maurice Wilkins.
-    - Two anti-parallel polynucleotide chains: one runs $5' \rightarrow 3'$, the other runs $3' \rightarrow 5'$.
+    - Two anti-parallel polynucleotide chains: one runs $5' → 3'$, the other runs $3' → 5'$.
     - Backbone consists of alternating **deoxyribose sugars** and **phosphate groups** linked by covalent **$3'-5'$ phosphodiester bonds**.
     - Hydrophobic nitrogenous bases face inward, perpendicular to the helix axis, linked by weak **hydrogen bonds**.
     - **Purines** (double-ring: **Adenine [A]** and **Guanine [G]**) pair strictly with **Pyrimidines** (single-ring: **Thymine [T]** and **Cytosine [C]**):
@@ -644,11 +644,11 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
   - **Phases of Interphase**:
     1. **$G_1$ Phase (Gap 1 / Post-mitotic gap)**: Rapid synthesis of RNA, enzymes, and structural proteins; cell volume increases; chromosome remains single-stranded ($2n, 2C$).
     2. **$G_0$ Phase (Quiescent Stage)**: Cells withdraw from the cell cycle and cease to divide while remaining metabolically active (e.g. adult human neurons, cardiac myocytes).
-    3. **S Phase (Synthetic Phase)**: **DNA replication** occurs strictly in this phase; nuclear DNA content doubles from **$2C \rightarrow 4C$**, while chromosome number remains unchanged at **$2n$**; centrioles duplicate in the cytoplasm of animal cells.
+    3. **S Phase (Synthetic Phase)**: **DNA replication** occurs strictly in this phase; nuclear DNA content doubles from **$2C → 4C$**, while chromosome number remains unchanged at **$2n$**; centrioles duplicate in the cytoplasm of animal cells.
     4. **$G_2$ Phase (Gap 2 / Pre-mitotic gap)**: Synthesis of spindle tubulin proteins and ATP; cell prepares to enter mitosis.
 - **Mitosis (Equational Division / समसूत्री विभाजन)**:
   - First observed by Strasburger (1870) in plants; term coined by German anatomist **Walther Flemming (1882)** from animal cells.
-  - Occurs in **somatic cells** for vegetative growth, tissue repair, and asexual reproduction. Chromosome number in daughter cells remains identical to the parent cell ($2n \rightarrow 2n$).
+  - Occurs in **somatic cells** for vegetative growth, tissue repair, and asexual reproduction. Chromosome number in daughter cells remains identical to the parent cell ($2n → 2n$).
   - **Karyokinesis (Nuclear Division Stages)**:
     1. **Prophase**: Chromatin condenses into distinct chromosomes; nucleolus and nuclear membrane disintegrate; centrosomes move to opposite poles.
     2. **Metaphase**: Nuclear envelope completely disappears; chromosomes are shortest and thickest; align at the equatorial plane (**Metaphase plate**); spindle fibers attach to the **kinetochores** of centromeres.
@@ -660,7 +660,7 @@ Introduction to Biology | Subdivisions & Branches of Biology | Biological Cultur
     - Animal cells: **Cleavage furrow** method (plasma membrane constricts from outside inward, centripetal).
     - Plant cells: **Cell plate** method (phragmoplast formed by Golgi vesicles grows from centre outward, centrifugal, forming middle lamella of calcium/magnesium pectate).
   - **Mitotic Inhibitors & Polyploidy**:
-    - **Colchicine**: Alkaloid extracted from the corms of meadow saffron (*Colchicum autumnale*); binds to tubulin dimers and completely inhibits spindle fiber formation, preventing anaphase separation and arresting dividing cells at **metaphase**; induces artificial **polyploidy** ($2n \rightarrow 4n, 8n$).
+    - **Colchicine**: Alkaloid extracted from the corms of meadow saffron (*Colchicum autumnale*); binds to tubulin dimers and completely inhibits spindle fiber formation, preventing anaphase separation and arresting dividing cells at **metaphase**; induces artificial **polyploidy** ($2n → 4n, 8n$).
 
 ```
 Meiosis-I: Prophase-I Detailed Sub-Stages (Mnemonic: Lazy Zebras Paint Dirty Dirt)
@@ -674,8 +674,8 @@ Leptotene ──► Zygotene ──────────► Pachytene ──�
   - Term coined by **J. B. Farmer and J. E. S. Moore (1905)**.
   - Occurs strictly in diploid reproductive cells (**gametocytes / meiocytes**) during gametogenesis (spermatogenesis and oogenesis), yielding **4 genetically distinct haploid ($n$) daughter cells**.
   - Comprises two sequential nuclear divisions with only a single cycle of DNA replication:
-    - **Meiosis-I**: Heterotypic / **Reductional division** (homologous chromosome pairs separate; chromosome number is halved from $2n \rightarrow n$).
-    - **Meiosis-II**: Homotypic / **Equational division** (identical to mitosis; sister chromatids separate; chromosome number remains $n \rightarrow n$).
+    - **Meiosis-I**: Heterotypic / **Reductional division** (homologous chromosome pairs separate; chromosome number is halved from $2n → n$).
+    - **Meiosis-II**: Homotypic / **Equational division** (identical to mitosis; sister chromatids separate; chromosome number remains $n → n$).
   - **Detailed Sub-stages of Prophase-I (Longest and Most Complex Phase)**:
     1. **Leptotene (लेप्टोटीन)**: Chromatin condenses into long, slender visible threads; chromosomes show a "bouquet stage" as telomeres converge toward the centrosome.
     2. **Zygotene (जाइगोटीन)**: Homologous chromosomes find each other and pair up gene-for-gene — this pairing process is called **Synapsis**; a tripartite protein ladder structure called the **Synaptonemal Complex** forms between them; paired unit is called a **Bivalent** or **Tetrad**.
@@ -744,7 +744,7 @@ Leptotene ──► Zygotene ──────────► Pachytene ──�
     - Dihybrid test cross ratio = **$1:1:1:1$**.
 - **Non-Mendelian Genetics & Extensions**:
   - **Incomplete Dominance (अपूर्ण प्रभाविता)**: Discovered by **Carl Correns (1903)** in 4 o'clock plant (*Mirabilis jalapa*) and snapdragon (*Antirrhinum majus*). Neither allele is fully dominant; the heterozygous $F_1$ shows an intermediate blended phenotype:
-    - Pure Red ($RR$) $\times$ Pure White ($rr$) $\rightarrow$ All **Pink ($Rr$)**.
+    - Pure Red ($RR$) $\times$ Pure White ($rr$) $→$ All **Pink ($Rr$)**.
     - $F_2$ Phenotypic ratio = **$1:2:1$** (1 Red : 2 Pink : 1 White) — **Phenotypic and genotypic ratios are identical**.
   - **Codominance (सह-प्रभाविता)**: Both alleles of a gene express themselves simultaneously and fully in the heterozygote without blending:
     - Classic example: **Human ABO Blood Groups**. Allele $I^A$ produces A-antigen; allele $I^B$ produces B-antigen. When both are present ($I^A I^B$), the individual has **Type AB blood** expressing both antigens.
@@ -808,7 +808,7 @@ Leptotene ──► Zygotene ──────────► Pachytene ──�
 
 | Disorder | Inheritance Pattern | Molecular Cause / Biochemical Defect | Clinical Symptoms |
 |----------|-------------------|--------------------------------------|-------------------|
-| **Sickle-cell Anaemia** | Autosomal Recessive (Chromosome 11) | Point mutation replacing **Glutamic acid with Valine** at position 6 of $\beta$-globin chain ($GAG \rightarrow GUG$) | RBCs become sickle-shaped under low $O_2$, block capillaries; heterozygotes ($Hb^A Hb^S$) are resistant to Falciparum malaria |
+| **Sickle-cell Anaemia** | Autosomal Recessive (Chromosome 11) | Point mutation replacing **Glutamic acid with Valine** at position 6 of $\beta$-globin chain ($GAG → GUG$) | RBCs become sickle-shaped under low $O_2$, block capillaries; heterozygotes ($Hb^A Hb^S$) are resistant to Falciparum malaria |
 | **Haemophilia (Bleeder's Disease)** | X-linked Recessive | Deficiency of blood clotting **Factor VIII** (Haemophilia A, 80%) or **Factor IX** (Haemophilia B / Christmas disease) | Prolonged, non-stop bleeding from minor cuts; famous in European royal families tracing to Queen Victoria |
 | **Colour Blindness (Daltonism)** | X-linked Recessive | Defect in red or green cone photopigments of the retina | Inability to distinguish red and green; affects ~8% of human males and only ~0.4% of females |
 | **Phenylketonuria (PKU)** | Autosomal Recessive (Chromosome 12) | Lack of the hepatic enzyme **Phenylalanine Hydroxylase**, causing phenylalanine accumulation | Phenylalanine converts to phenylpyruvic acid; accumulates in brain causing severe mental retardation; excreted in urine |
@@ -848,7 +848,7 @@ Leptotene ──► Zygotene ──────────► Pachytene ──�
   1. **Restriction Endonucleases (Molecular Scissors / आणविक कैंची)**:
      - Discovered by **Stewart Linn, Werner Arber, Hamilton Smith, and Daniel Nathans** (Nobel Prize in 1978).
      - Enzymes that recognise specific palindromic nucleotide sequences ($4-8$ bp) in double-stranded DNA and cleave both strands at specific phosphodiester backbone points:
-     - **Palindromic sequence**: Reads identical forward ($5' \rightarrow 3'$) and backward ($3' \rightarrow 5'$), e.g. **$5'-\text{GAATTC}-3'$** for the enzyme ***EcoRI*** (isolated from *Escherichia coli* strain RY13).
+     - **Palindromic sequence**: Reads identical forward ($5' → 3'$) and backward ($3' → 5'$), e.g. **$5'-\text{GAATTC}-3'$** for the enzyme ***EcoRI*** (isolated from *Escherichia coli* strain RY13).
      - First discovered restriction endonuclease was ***HindII*** (cleaves at a specific 6 bp recognition site).
      - Can produce sticky / cohesive staggered ends (*EcoRI*, *BamHI*) or blunt ends (*SmaI*, *HaeIII*).
   2. **DNA Ligase (Molecular Glue / आणविक गोंद)**:
@@ -1138,7 +1138,7 @@ D. A-2, B-4, C-1, D-3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Birds $\rightarrow$ Ornithology (scientific study of birds).
+**Logic:** Birds $→$ Ornithology (scientific study of birds).
 
 **Ans: B.** A-3, B-4, C-2, D-1
 </details>
@@ -1346,7 +1346,7 @@ D. Plant Kingdom – Phylum – Class – Order
 <details>
 <summary>Show answer</summary>
 
-**Logic:** In the Linnaean taxonomic hierarchy from highest (broadest) to lowest (most specific): Kingdom $\rightarrow$ Phylum / Division $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\rightarro…
+**Logic:** In the Linnaean taxonomic hierarchy from highest (broadest) to lowest (most specific): Kingdom $→$ Phylum / Division $→$ Class $→$ Order $→$ Family $→$ Genus $\rightarro…
 
 **Ans: D.** Plant Kingdom – Phylum – Class – Order
 </details>
@@ -2336,7 +2336,7 @@ D. Genus – Family – Class – Order – Species
 <details>
 <summary>Show answer</summary>
 
-**Logic:** The standard descending hierarchy of taxonomic categories is: Kingdom $\rightarrow$ Division/Phylum $\rightarrow$ Class $\rightarrow$ Order $\rightarrow$ Family $\rightarrow$ Genus $\rightarrow$ Species.
+**Logic:** The standard descending hierarchy of taxonomic categories is: Kingdom $→$ Division/Phylum $→$ Class $→$ Order $→$ Family $→$ Genus $→$ Species.
 
 **Ans: A.** Class – Order – Family – Genus – Species
 </details>
@@ -2532,7 +2532,7 @@ D. Holocene > Pliocene > Pleistocene > Miocene > Eocene
 <details>
 <summary>Show answer</summary>
 
-**Logic:** The standard chronological order of Cenozoic epochs (from oldest to most recent) is: Paleocene $\rightarrow$ Eocene $\rightarrow$ Oligocene $\rightarrow$ Miocene $\rightarrow$ Pliocene $\rightarrow$ Pleistocene $\righta…
+**Logic:** The standard chronological order of Cenozoic epochs (from oldest to most recent) is: Paleocene $→$ Eocene $→$ Oligocene $→$ Miocene $→$ Pliocene $→$ Pleistocene $\righta…
 
 **Ans: B.** Eocene > Miocene > Pliocene > Pleistocene > Holocene
 </details>
@@ -2621,7 +2621,7 @@ D. A-3, B-4, C-2, D-1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Theory of mutation $\rightarrow$ Hugo de Vries (1901)
+**Logic:** Theory of mutation $→$ Hugo de Vries (1901)
 
 **Ans: B.** A-4, B-3, C-1, D-2
 </details>
@@ -4674,7 +4674,7 @@ D. Leucine by Proline
 <details>
 <summary>Show answer</summary>
 
-**Logic:** In sickle-cell anaemia, a transversion mutation ($GAG \rightarrow GUG$) substitutes hydrophilic Glutamic acid with hydrophobic Valine at position 6 of the $\beta$-globin polypeptide chain.
+**Logic:** In sickle-cell anaemia, a transversion mutation ($GAG → GUG$) substitutes hydrophilic Glutamic acid with hydrophobic Valine at position 6 of the $\beta$-globin polypeptide chain.
 
 **Ans: B.** Glutamic acid by Valine
 </details>
@@ -4869,4 +4869,3 @@ D. *Agrobacterium tumefaciens*
 10. **Clone vs transgenic**: A clone is a genetic copy; a transgenic organism carries a **foreign inserted gene**.
 
 ---
-

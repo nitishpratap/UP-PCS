@@ -317,7 +317,7 @@ Maratha (मराठा) Empire | Shivaji (शिवाजी) | Administrative
 
 | Domain / Concept | Canonical Historical Specifics & Facts | Official Exam Focus |
 |---|---|---|
-| **Shivaji's Birth, Coronation & Capital** | • Born at the hill fort of **Shivneri** in **1627 CE** (or 1630 CE); died in **1680 CE** at age 53.<br>• Crowned as ***Chhatrapati*** at **Raigad Fort** in **June 1674 CE** by the renowned Banaras theologian **Pandit Vishweshwar (Gaga Bhatt)**, who formally invested him with the sacred thread and proclaimed him a Kshatriya of the Sisodia Rajput lineage.<br>• Made **Raigad** his imperial capital.<br>• **Early Military Sequence:** Fort of Chakan (1648) $\rightarrow$ First clash with Mughals (1657) $\rightarrow$ Slaying of Bijapuri general Afzal Khan with tiger claws (*bagh nakh*) at Pratapgad (1659) $\rightarrow$ Night raid on Shaista Khan at Pune (1663) $\rightarrow$ First sack of Surat (1664) $\rightarrow$ Battle of Salher (1672, decisive Maratha victory over imperial Mughal field army). | Genesis of Maratha Swarajya |
+| **Shivaji's Birth, Coronation & Capital** | • Born at the hill fort of **Shivneri** in **1627 CE** (or 1630 CE); died in **1680 CE** at age 53.<br>• Crowned as ***Chhatrapati*** at **Raigad Fort** in **June 1674 CE** by the renowned Banaras theologian **Pandit Vishweshwar (Gaga Bhatt)**, who formally invested him with the sacred thread and proclaimed him a Kshatriya of the Sisodia Rajput lineage.<br>• Made **Raigad** his imperial capital.<br>• **Early Military Sequence:** Fort of Chakan (1648) $→$ First clash with Mughals (1657) $→$ Slaying of Bijapuri general Afzal Khan with tiger claws (*bagh nakh*) at Pratapgad (1659) $→$ Night raid on Shaista Khan at Pune (1663) $→$ First sack of Surat (1664) $→$ Battle of Salher (1672, decisive Maratha victory over imperial Mughal field army). | Genesis of Maratha Swarajya |
 | **Purandar & Agra Escape** | • **Treaty of Purandar (June 1665 CE):** Signed between Shivaji and Mughal general **Raja Jai Singh I of Amber**; Shivaji surrendered 23 out of 35 forts (yielding 4 lakh huns revenue), retaining 12 forts (1 lakh huns).<br>• **Agra Captivity (1666 CE):** Imprisoned in **Jaipur Bhawan at Agra** by Aurangzeb; made a dramatic escape inside large fruit and sweet baskets on 17 August 1666. | Diplomatic & strategic landmarks |
 | **Ashtapradhan Council of Eight Ministers** | Not a cabinet with collective responsibility, but eight departmental heads acting as personal advisors/secretaries to Shivaji (the Chhatrapati could accept or reject any advice):<br>1. **Peshwa (Mukhya Pradhan):** Prime Minister; general administration, royal welfare.<br>2. **Amatya (Majumdar):** Finance and Revenue Minister; audited imperial receipts and accounts.<br>3. **Waqianavis (Mantri):** Interior Minister; intelligence, espionage, court daily proceedings.<br>4. **Sachiv (Surnavis / Shuru-Nawis):** In-charge of royal correspondence, checked draft firmans.<br>5. **Sumant (Dabir):** Foreign Minister; diplomatic relations, foreign envoys.<br>6. **Senapati (Sar-i-Naubat):** Commander-in-Chief; military recruitment, organization, food supply.<br>7. **Pandit Rao (Danadhyaksha):** High Priest; religious grants, moral conduct, social disputes.<br>8. **Nyayadhish:** Chief Justice; judicial civil and criminal administration according to Hindu Shastras.<br>*(Note: All ministers except Pandit Rao and Nyayadhish were required to command troops in the field).* | Complete 8-portfolio administrative lock |
 | **Currency & Maritime Systems** | • Silver coins: **Rupaya**, **Lari** (fish-hook shaped silver wire coin from Persian Gulf / Bijapuri coast), and **Taka**.<br>• **Ruka:** Bronze / copper coin of the South Indian **Kakatiya dynasty**, NOT a Maratha silver coin. | Numismatic distinctions |
@@ -1575,7 +1575,7 @@ D. 1, 3, 4, 2
 - **4. Madhav Rao I (1761–1772):** Son of Balaji Bajirao; assumed power at age 16 and successfully restored the shattered Maratha power in northern India.
 
 **Key Exam Takeaway / Trap:**
-- Do not confuse father and son: **Bajirao I** (father, 1720–1740) vs **Balaji Bajirao** (son, 1740–1761). The chronology always alternates: Balaji Vishwanath $\rightarrow$ Bajirao I $\rightarrow$ Balaji Bajirao $\rightarrow$ Madhav Rao I.
+- Do not confuse father and son: **Bajirao I** (father, 1720–1740) vs **Balaji Bajirao** (son, 1740–1761). The chronology always alternates: Balaji Vishwanath $→$ Bajirao I $→$ Balaji Bajirao $→$ Madhav Rao I.
 
 </details>
 
@@ -1721,7 +1721,7 @@ D. 3, 1, 2, 4
 - **4. Madhav Rao I (1761–1772):** Orchestrated the remarkable post-Panipat recovery, subduing the Nizam, Hyder Ali, and re-establishing Maratha supremacy in Delhi (1771).
 
 **Key Exam Takeaway / Trap:**
-- The foundation quartet of the Peshwaship follows the exact sequence: **Balaji Vishwanath $\rightarrow$ Bajirao I $\rightarrow$ Balaji Bajirao $\rightarrow$ Madhav Rao I**.
+- The foundation quartet of the Peshwaship follows the exact sequence: **Balaji Vishwanath $→$ Bajirao I $→$ Balaji Bajirao $→$ Madhav Rao I**.
 
 </details>
 
@@ -1893,7 +1893,7 @@ D. 3, 1, 2, 4
 - **4. Coronation at Raigad (6 June 1674):** Formal Vedic coronation of Shivaji as Chhatrapati by Gaga Bhatt.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Pratapgad (1659) $\rightarrow$ Purandar (1665) $\rightarrow$ Salher (1672) $\rightarrow$ Raigad Coronation (1674)**.
+- Chronological anchor: **Pratapgad (1659) $→$ Purandar (1665) $→$ Salher (1672) $→$ Raigad Coronation (1674)**.
 
 </details>
 
@@ -2094,7 +2094,7 @@ D. 3, 1, 2, 4
 - **4. Abolition of Peshwaship (1818):** Following the defeat of Peshwa Baji Rao II in the Third Anglo-Maratha War (1817–1818), the British East India Company abolished the office of the Peshwa and exiled Baji Rao II to Bithoor near Kanpur on a pension.
 
 **Key Exam Takeaway / Trap:**
-- Chronological anchor: **Nadir Shah (1739) $\rightarrow$ Sangola (1750) $\rightarrow$ Panipat III (1761) $\rightarrow$ End of Peshwaship (1818)**.
+- Chronological anchor: **Nadir Shah (1739) $→$ Sangola (1750) $→$ Panipat III (1761) $→$ End of Peshwaship (1818)**.
 
 </details>
 
@@ -2147,10 +2147,10 @@ D. Both (A) and (R) are true and (R) is the correct explanation of (A)
 
 **Key Exam Takeaway / Trap:**
 - Do not mix the confederacy seats:
-  - Scindia $\rightarrow$ **Gwalior**
-  - Gaekwad $\rightarrow$ **Baroda**
-  - Holkar $\rightarrow$ **Indore**
-  - Bhonsle $\rightarrow$ **Nagpur**
+  - Scindia $→$ **Gwalior**
+  - Gaekwad $→$ **Baroda**
+  - Holkar $→$ **Indore**
+  - Bhonsle $→$ **Nagpur**
 
 </details>
 
@@ -2307,7 +2307,7 @@ D. 3, 1, 2, 4
 - **4. Raghunath Rao (Raghoba, 1773–1774):** Usurped the Peshwaship after Narayan Rao's assassination before being ousted by Nana Fadnavis and the Barbhai council.
 
 **Key Exam Takeaway / Trap:**
-- Master this post-1761 sequence: **Balaji Bajirao (1740–61) $\rightarrow$ Madhav Rao I (1761–72) $\rightarrow$ Narayan Rao (1772–73) $\rightarrow$ Raghunath Rao (1773–74) $\rightarrow$ Sawai Madhav Rao (1774–95)**.
+- Master this post-1761 sequence: **Balaji Bajirao (1740–61) $→$ Madhav Rao I (1761–72) $→$ Narayan Rao (1772–73) $→$ Raghunath Rao (1773–74) $→$ Sawai Madhav Rao (1774–95)**.
 
 </details>
 

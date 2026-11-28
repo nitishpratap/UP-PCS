@@ -154,8 +154,11 @@ hide:
 
 | Temperature Scale | Freezing Point of Water | Boiling Point of Water | Number of Divisions | Mathematical Conversion Formula |
 |---|---|---|---|---|
-| **Celsius ($^\circ	ext{C}$)** | **$0^\circ	ext{C}$** | **$100^\circ	ext{C}$** | 100 | $\mathbf{rac{C}{5} = rac{F - 32}{9} = rac{K - 273.15}{5}}$ |
-| **Fahrenheit ($^\circ	ext{F}$)** | **$32^\circ	ext{F}$** | **$212^\circ	ext{F}$** | 180 | $F = rac{9}{5}C + 32$ |
+| **Celsius ($^\circ	ext{C}$)** | **$0^\circ	ext{C}$** | **$100^\circ	ext{C}$** | 100 | $\mathbf{
+rac{C}{5} = 
+rac{F - 32}{9} = 
+rac{K - 273.15}{5}}$ |
+| **Fahrenheit ($^\circ	ext{F}$)** | **$32^\circ	ext{F}$** | **$212^\circ	ext{F}$** | 180 | $F = rac{9}{5}C + 32$ |
 | **Kelvin ($	ext{K}$)** | **$273.15	ext{ K}$** | **$373.15	ext{ K}$** | 100 (SI unit; no $^\circ$ symbol)| $K = C + 273.15$ |
 | **Absolute Zero** | **$-273.15^\circ	ext{C}$** | **$-459.67^\circ	ext{F}$** | **$0	ext{ K}$** (Molecular motion ceases)| Lowest possible theoretical temperature |
 | **Celsius = Fahrenheit** | **$-40^\circ	ext{C} = -40^\circ	ext{F}$** | Unique intersection point | $C = F = -40$ | Solved via $C/5 = (C-32)/9$ |
@@ -197,7 +200,10 @@ hide:
 ## 🧠 Memory Anchors & Mnemonics
 
 ### 1. Temperature Conversion Anchor:
-$$\mathbf{rac{C}{5} = rac{F - 32}{9} = rac{K - 273.15}{5}}$$
+$$\mathbf{
+rac{C}{5} = 
+rac{F - 32}{9} = 
+rac{K - 273.15}{5}}$$
 - **Equal Point**: $\mathbf{-40^\circ	ext{C} = -40^\circ	ext{F}}$.
 - **Normal Body**: $37^\circ	ext{C} = 98.6^\circ	ext{F} = 310.15	ext{ K}$.
 

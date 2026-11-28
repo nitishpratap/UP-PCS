@@ -307,4 +307,3 @@ To qualify as an international biodiversity hotspot, a biogeographic region must
 | **4. Sundaland Hotspot** | Covers the **Nicobar Islands** of India (Great Nicobar, Little Nicobar). | Indonesia (Sumatra, Java, Borneo), Malaysia, Singapore, Brunei, and Southern Thailand | Nicobar Megapode (mound-building bird), Nicobar Tree Shrew, Saltwater Crocodile; rich coastal coral reefs and dense tropical rainforests. |
 
 > **Crucial Exam Trap:** Andaman Islands fall under **Indo-Burma Hotspot**, while Nicobar Islands fall under **Sundaland Hotspot**!
-

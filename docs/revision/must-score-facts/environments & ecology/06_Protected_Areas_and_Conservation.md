@@ -77,7 +77,7 @@ hide:
 
 32. **Sathyamangalam TR (TN)** is a classic ecological link between Eastern and Western Ghats (पश्चिमी घाट).
 
-33. **UP teaching row:** Dudhwa NP / TR, Pilibhit TR, Ranipur TR, **12 Ramsar**, Terai corridors, **no marine PA**, **no biosphere reserve** inside present UP.
+33. **UP teaching row:** Dudhwa NP / TR, Pilibhit TR, Ranipur TR, **14 Ramsar Sites**, Terai corridors, **no marine PA**, **no biosphere reserve** inside present UP.
 
 34. **Three UNESCO instruments:** World Heritage · Biosphere (MAB / WNBR) · Intangible Cultural Heritage — do not force one site into all three without checking the list.
 
@@ -93,7 +93,7 @@ hide:
 
 40. **World Wetlands Day** (विश्व आर्द्रभूमि दिवस) is **2 February** (रामसर).
 
-41. **Uttar Pradesh has 12 Ramsar sites**.
+41. **Uttar Pradesh has 14 Ramsar sites** (second-highest in India after Tamil Nadu's 16).
 
 42. **Rudrasagar Lake** is in **Tripura**, not UP.
 

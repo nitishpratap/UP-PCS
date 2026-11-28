@@ -222,7 +222,7 @@ Saudi Arabia became the **26th** member of the India-led **International Big Cat
 
 First international conference on transitioning away from fossil fuels at **Santa Marta, Colombia**. Full card → [International](01_International.md).
 
-### Soft Whitley Awards note
+### Whitley Awards ('Green Oscar') Recognition
 
 May conservation coverage named Indian / regional winners such as **Parveen Shaikh** and **Barkha Subba** for Whitley Awards work. Keep names only if a stem needs them.
 
@@ -304,11 +304,11 @@ First IBCA Summit planned for early June in Delhi was postponed. Details → [In
 
 - **Securing the future of Tigers with Indigenous Peoples and Local Communities at the heart.**
 
-### Soft biodiversity repository note
+### National Biodiversity Data Repository Initiative
 
 Mizoram’s **Natural History Museum** was notified as India’s **21st Designated Repository** under the Biological Diversity Act, 2002. It sits in the Indo-Burma biodiversity hotspot.
 
-### Soft desertification follow-up
+### UNCCD Desertification & Drought Resilience Actions
 
 Keep June’s Desertification Day theme ready if a July stem recycles rangelands language.
 
@@ -328,7 +328,7 @@ Keep June’s Desertification Day theme ready if a July stem recycles rangelands
 - India total: **101**.
 - Location setting: inside **Kamlang Tiger Reserve** and Wildlife Sanctuary (**Lohit** district in detailed notes).
 - Type: freshwater lake in the **Eastern Himalayas**.
-- Soft ecology: many tree and orchid species recorded in catchment coverage.
+- Forest ecology: Many tree and orchid species recorded in catchment coverage.
 
 | Step | Site | Place | India # |
 |------|------|-------|---------|
@@ -351,7 +351,7 @@ Full board → [Master tables](00_Master_Tables.md).
 - **23 August** — Towards Viksit Bharat: Innovating, Collaborating and Aspiring to Global Space Leadership.
 - Full space card → [Science / Defence](03_Science_Space_Defence.md).
 
-### Soft open ecosystems guide
+### Open Natural Ecosystems (ONE) Conservation Framework
 
 First national guide to India’s grasslands and open natural ecosystems launched at **UNCCD COP17**, **Ulaanbaatar**.
 
@@ -1159,7 +1159,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** India Ramsar global rank soft.
+**Logic:** Global Ramsar wetland network rankings.
 
 **Ans: C.** Both true.
 
@@ -1277,7 +1277,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Ek Ped Maa Ke Naam soft WED UP.
+**Logic:** State plantation and environmental campaigns.
 
 **Ans: C.** Both true.
 

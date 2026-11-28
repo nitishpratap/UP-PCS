@@ -1,601 +1,81 @@
----
-hide:
-  - toc
----
+# Topic 4 — Union and its Territory & Citizenship — High-Yield Tables
 
-# Topic 4 — Union & Territory — High-Yield Tables
+## Table 1: Articles 1 to 4 — Union and its Territory Master Matrix
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">⚖️ Polity & Constitution &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 4 — Union & Territory</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| A | B | Correct Distinction | Hindi Terminology |
-|---|----|------|-------|
-| **Art. 2** | **Art. 3** | Admit/establish **new** States (foreign) vs form/alter **existing** States (domestic) | प्रवेश/स्थापना (2) vs निर्माण/सीमा परिवर्तन (3) |
-| **Art. 3** | **Art. 368** | Simple majority + Art. 4 ≠ constitutional amendment under 368 | साधारण बहुमत (Simple) |
-| **Acquisition** | **Cession** | Parliament by ordinary law vs **constitutional amendment** (*Berubari*, 1960) | अर्जन vs समर्पण |
-| **Zonal Council** | **Inter-State Council** | **Statutory** (SRA 1956, Home Minister chairs) vs **Constitutional** (Art 263, PM chairs) | क्षेत्रीय परिषद् vs अंतर-राज्यीय परिषद् |
-| **NCT (Delhi)** | **NCR** | 69th Amd **Territory** (Constitution) vs statutory planning region (1985 Act) | राष्ट्रीय राजधानी राज्यक्षेत्र |
-| **LG (Delhi)** | **Governor (State)** | Delhi LG holds reserved powers (police/land/public order) on behalf of Centre | उपराज्यपाल vs राज्यपाल |
-| **OCI** | **Dual citizenship** | OCI ≠ dual citizen; no vote / no constitutional office / no agricultural land | समुद्रपारीय नागरिक |
-| **NRI** | **OCI** | Indian **citizen** living abroad vs foreign citizen of Indian origin | आप्रवासी भारतीय vs OCI |
-| **SRC (Fazl Ali)** | **JVP / Dhar** | 1953: Linguistic-friendly but not 1 language=1 state vs 1948: Rejected language strictly | फजल अली आयोग |
-| **Renunciation** | **Deprivation** | Voluntary by citizen vs Centre’s order against regd/naturalised | त्याग vs से वंचित करना |
+| Constitutional Article | Constitutional Text & Marginal Heading | Scope, Mechanism & Empowered Authority | Crucial UPPSC Distinction Lock |
+|:---|:---|:---|:---|
+| **Article 1** | **Name and territory of the Union** | (1) *"India, that is Bharat, shall be a Union of States."* <br>(2) Territory of India comprises: (a) Territories of States; (b) Union Territories; (c) Such other territories as may be acquired | Phrase **"Union of States"** preferred over "Federation of States" (Dr. B.R. Ambedkar: Federation is not an agreement; no state has the right to secede; indestructible Union) |
+| **Article 2** | **Admission or establishment of new States** | Empowers **Parliament by law** to admit into the Union, or establish, **new States** on such terms and conditions as it thinks fit | Refers to the admission or establishment of **territories NOT previously part of India** (e.g., admission of Sikkim in 1975) |
+| **Article 3** | **Formation of new States and alteration of areas, boundaries or names of existing States** | Parliament may by law: (a) form a new State by separation or uniting territories; (b) increase the area of any State; (c) diminish the area of any State; (d) alter the boundaries of any State; (e) alter the name of any State | Refers to internal reorganisation of **existing States already within India**. Two mandatory conditions: (1) Prior recommendation of President; (2) Bill referred to State Legislature for views |
+| **Article 3 Proviso (State Assembly Role)** | Reference of Bill to affected State Legislature | President refers bill to State Legislature for expressing its views within a specified period | **State Assembly views are STRICTLY NON-BINDING on Parliament or President**. Parliament can reject or accept state views; India is an *"Indestructible Union of destructible States"* |
+| **Article 4** | **Laws made under Articles 2 and 3 to provide for amendment of First & Fourth Schedules** | Laws made under Art. 2 or 3 shall not be deemed to be an **amendment of the Constitution for the purposes of Article 368** | Passed by a **SIMPLE MAJORITY** and ordinary legislative procedure like any ordinary bill |
+| ***Berubari Union Case (1960)*** | Cession of Indian territory to foreign state | Supreme Court ruled that Parliament's power under Art. 3 to diminish area does **NOT include power to cede Indian territory to a foreign state** | Cession of Indian territory requires a **Constitutional Amendment under Article 368** (e.g. 9th CAA 1960 for Berubari, 100th CAA 2015 for Indo-Bangladesh enclave exchange) |
 
 ---
 
-### Article & Constitutional Tags
+## Table 2: Linguistic Reorganisation Committees Matrix
 
-| Entity | Core Lock |
-|---------|------|
-| **Art. 1** | India = Union of States; Territory = States + UTs + Acquired |
-| **Art. 2** | Admit / establish **new** States (e.g., Sikkim entry) |
-| **Art. 3** | Form / alter **existing** States; President’s recommendation mandatory; State views **not binding** |
-| **Art. 4** | Changes to 1st & 4th Schedules not deemed Art. 368 amendment |
-| **Art. 5–11** | Citizenship (Part II); Single citizenship |
-| **Art. 239** | UT administered via Administrator / LG |
-| **Art. 239AA** | NCT Delhi (69th Amd) — public order / police / land strictly with Centre |
+| Commission / Committee | Appointed / Constituted | Members | Core Recommendations & Principle Adopted | Historical Outcome / Impact |
+|:---|:---:|:---|:---|:---|
+| **S.K. Dhar Commission (Linguistic Provinces Commission)** | **June 1948** (Appointed by Constituent Assembly President Dr. Rajendra Prasad) | **Justice S.K. Dhar** (Chairman), J.N. Lal, Panna Lall | **REJECTED the creation of provinces on linguistic basis**; Recommended reorganization based on: (1) Geographical contiguity; (2) Financial self-reliance; (3) Administrative convenience | Report submitted in **December 1948**; created immense public dissatisfaction in South India |
+| **JVP Committee** | **December 1948** (Appointed by Congress at Jaipur Session) | **Jawaharlal Nehru, Vallabhbhai Patel, and Pattabhi Sitaramayya** | **Formally REJECTED language as the basis for reorganization of states**; advocated delaying reorganization to prioritize national security and unity | Report submitted in **April 1949**; endorsed Dhar Commission's cautious approach |
+| **Death of Potti Sreeramulu** | **15 December 1952** | Veteran Gandhian leader | Undertook a **56-day hunger strike** demanding a separate Telugu-speaking state from Madras Presidency; died on 15 Dec 1952 | Forced Central Government to create **Andhra State on 1 October 1953** (Capital: Kurnool; HC: Guntur) — **FIRST LINGUISTIC STATE IN INDIA** |
+| **States Reorganisation Commission (Fazal Ali Commission)** | **December 1953** (Appointed by Central Government) | **Justice Fazal Ali** (Chairman), **H.N. Kunzru (हृदयनाथ कुंजरू)**, and **K.M. Panikkar (के.एम. पणिक्कर)** | **BROADLY ACCEPTED language as the basis of state reorganization**, but strictly **REJECTED the theory of "One Language, One State"**; Emphasized unity and security of India | Submitted report in **September 1955**; recommended abolishing Part A, B, C, D states and creating 16 States and 3 UTs |
+| **States Reorganisation Act, 1956 & 7th Amendment Act, 1956** | **November 1956** | Parliament of India | Abolished the 4-tier classification (Parts A, B, C, D); **Created 14 STATES and 6 UNION TERRITORIES** on **1 November 1956** | Original 14 States: Andhra, Assam, Bihar, Bombay, J&K, Kerala, MP, Madras, Mysore, Orissa, Punjab, Rajasthan, UP, WB; 6 UTs: Delhi, HP, Manipur, Tripura, A&N, Laccadive |
 
 ---
 
-### Quick Chronology & Committees
+## Table 3: Chronology of Creation of New States in India (1953 to 2019)
 
-| Item | Core Lock |
-|------|------|
-| **Dhar & JVP (1948)** | Rejected immediate linguistic States; focus on unity |
-| **Andhra (1953)** | First linguistic State (**1 Oct 1953**); capital **Kurnool** |
-| **SRC (1953)** | Fazl Ali (Chair), K.M. Panikkar, H.N. Kunzru (Sitaramayya NOT a member) |
-| **SRA (1956) + 7th Amd** | **1 Nov 1956** — 14 States + 6 UTs scheme |
-| **Sikkim** | 35th Amd (Associate State), 36th Amd 1975 (Full State) |
-| **Uttarakhand (UP focus)** | Carved from UP on **9 Nov 2000** (27th State) |
-
----
-
-### Citizenship Locks
-
-| Item | Core Lock |
-|------|------|
-| **Statute & Power** | Citizenship Act **1955**; Parliament’s absolute (निरपेक्ष) power (**Art. 11**) |
-| **Citizen-only FRs** | Arts. **15, 16, 19, 29, 30** |
-| **Acquisition (5 modes)**| Birth, descent, registration, naturalisation, incorporation of territory |
-| **Loss (3 modes)** | Renunciation, termination (automatic on foreign passport), deprivation (Central order) |
-| **Pravasi Bh. Divas** | **9 Jan**; L.M. Singhvi Committee (2000) recommendation |
-| **CAA 2019** | 6 minority religions from Pak, Afghan, Bangladesh entering before **31 Dec 2014** |
-
----
-
-
-### Comparative Matrix: Art. ↔ Subject ↔ Elaboration
-
-| Art. | Subject | Elaboration |
-|------|---------|-------------|
-| **1** | Name and territory | India, that is Bharat, shall be a **Union of States**. First Schedule = names & territorial extent of States/UTs. |
-| **2** | Admission / establishment of new States | Parliament may by law **admit** into the Union, or **establish**, new States on such terms as it thinks fit. Used for territory that was **not already a State of the Union** (classic path: **Sikkim**). |
-| **3** | Formation / alteration of States | Five powers: (a) form a new State (b) increase area (c) diminish area (d) alter boundaries (e) **alter name**. Can also form a **UT** from a State / merge UTs (as done for J&K 2019 / DNH–DD 2020). |
-| **4** | Laws under 2 and 3 | May amend **First & Fourth** Schedules (and supplemental/incidental provisions). Such a law is **not** an amendment under **Art. 368** — **simple majority** of Parliament is enough. |
+| # | State / Union Territory Created | Year | Carved Out From / Preceding Entity | High-Yield UPPSC & RO/ARO Memory Anchor |
+|:---:|:---|:---:|:---|:---|
+| **1** | **Andhra State (आंध्र प्रदेश)** | **1 October 1953** | Carved out of **Madras Presidency** for Telugu speakers | **First linguistic state created in independent India**; merged with Hyderabad State in 1956 |
+| **2** | **Kerala (केरल)** | **1 November 1956** | Formed by merging Travancore-Cochin with Malabar district of Madras | Formed under States Reorganisation Act, 1956 |
+| **3** | **Karnataka (Mysore / कर्नाटक)** | **1 November 1956** | Mysore State expanded; renamed **Karnataka in 1973** | Created by merging Kannada-speaking areas of Bombay, Madras, and Hyderabad |
+| **4** | **Gujarat & Maharashtra (महाराष्ट्र एवं गुजरात)** | **1 May 1960** | **Bifurcation of the bilingual Bombay State** | 15th State was **Gujarat** (for Gujarati speakers); Maharashtra retained Bombay city |
+| **5** | **Dadra and Nagar Haveli** | **1961** (10th CAA) | Liberated from Portuguese rule in 1954; administered as UT | Integrated into Indian Union as a Union Territory |
+| **6** | **Goa, Daman and Diu** | **1961** (12th CAA) | Liberated from **Portuguese rule in Dec 1961 via Operation Vijay** | Integrated as UT; Goa elevated to full Statehood in 1987 (25th State) |
+| **7** | **Puducherry (पुडुचेरी)** | **1962** (14th CAA) | Transferred by the **French Government** (treaty ceded 1954; ratified 1962) | Comprises Puducherry, Karaikal, Mahe (Kerala), and Yanam (Andhra Pradesh) |
+| **8** | **Nagaland (नागालैंड)** | **1 December 1963** | Carved out of **Assam** (Naga Hills-Tuensang Area); 16th State | Created to placate hostile Naga tribes after agreement with Naga People's Convention |
+| **9** | **Haryana (हरियाणा) & Chandigarh** | **1 November 1966** | **Carved out of Punjab** on recommendation of **Shah Commission** | 17th State was **Haryana** (Hindi-speaking); Chandigarh made UT and joint capital |
+| **10** | **Himachal Pradesh (हिमाचल प्रदेश)** | **25 January 1971** | Elevated from Union Territory status to full statehood; 18th State | State of Himachal Pradesh Act, 1970 |
+| **11** | **Manipur, Meghalaya & Tripura** | **21 January 1972** | Reorganisation of North-Eastern Region (NEFA); 19th, 20th, 21st States | **Manipur (19th)**, **Tripura (20th)**, and **Meghalaya (21st - autonomous state inside Assam)** |
+| **12** | **Sikkim (सिक्किम)** | **1974 & 1975** | Chogyal monarchy; 35th CAA (1974) made it **"Associate State"**; **36th CAA (1975) made it full 22nd State** | Added Article 2A (associate state) by 35th CAA; repealed by 36th CAA making it full State |
+| **13** | **Mizoram (मिजोरम)** | **20 February 1987** | Elevated from UT to full statehood; **23rd State** | Result of historic **Mizo Peace Accord (1986)** signed between Rajiv Gandhi & Laldenga |
+| **14** | **Arunachal Pradesh (अरुणाचल प्रदेश)** | **20 February 1987** | Elevated from Union Territory (NEFA) to full statehood; **24th State** | Strategic border state bordering China, Bhutan, and Myanmar |
+| **15** | **Goa (गोवा)** | **30 May 1987** | Separated from Daman and Diu; elevated to full statehood; **25th State** | Daman and Diu remained a separate Union Territory |
+| **16** | **Chhattisgarh (छत्तीसगढ़)** | **1 November 2000** | **Carved out of Madhya Pradesh**; **26th State** | Madhya Pradesh Reorganisation Act, 2000 |
+| **17** | **Uttarakhand (Uttaranchal / उत्तराखंड)** | **9 November 2000** | **Carved out of Uttar Pradesh** (13 hill districts); **27th State** | Uttar Pradesh Reorganisation Act, 2000; Renamed Uttarakhand on **1 January 2007** |
+| **18** | **Jharkhand (झारखंड)** | **15 November 2000** | **Carved out of Bihar** (Chota Nagpur region); **28th State** | Bihar Reorganisation Act, 2000; Born on tribal leader Birsa Munda's birth anniversary |
+| **19** | **Telangana (तेलंगाना)** | **2 June 2014** | **Bifurcation of Andhra Pradesh**; **29th State** | Andhra Pradesh Reorganisation Act, 2014; Hyderabad made common capital for up to 10 years |
+| **20** | **Jammu & Kashmir & Ladakh (UTs)** | **31 October 2019** | Bifurcation of State of Jammu and Kashmir into **2 Union Territories** | J&K Reorganisation Act, 2019; J&K is UT with Legislature; Ladakh is UT without Legislature |
+| **21** | **Dadra & Nagar Haveli and Daman & Diu** | **26 January 2020** | Merger of two adjacent Union Territories into a single UT | Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Act, 2019 |
 
 ---
 
-## Acquisition vs Cession of Territory
+## Table 4: Citizenship under the Constitution (Articles 5 to 11) Master Matrix
 
-| | Acquisition (add) | Cession (give away) |
-|--|-------------------|---------------------|
-| Meaning | Foreign / other territory becomes part of India (Art. 1(3)(c)) | Indian territory transferred to a foreign State |
-| Method | Parliament may provide by **ordinary law**; citizens of the area notified under Citizenship Act | **Constitutional amendment** — SC advisory *Berubari Union* (**1960**): Preamble (प्रस्तावना) + Art. 1 / First Schedule cannot be used to cede land by ordinary law |
-| Not the same as | — | Mere **boundary identification** / survey of an already agreed line may not need amendment |
-
----
-
-## After 1956 — State / UT chronology (spine)
-
-| Year | What happened |
-|------|----------------|
-| **1960** | Bombay split → **Maharashtra + Gujarat** |
-| **1961** | Goa, Daman & Diu liberated (**19 Dec**, Operation Vijay); 12th Amd 1962 (UT); DNH already UT |
-| **1963** | **Nagaland** 16th State |
-| **1966** | Punjab Reorganisation → **Punjab + Haryana**; **Chandigarh** UT; HP enlarged |
-| **1971** | **Himachal Pradesh** State |
-| **1972** | **Manipur, Tripura, Meghalaya** States; Mizoram & Arunachal become UTs |
-| **1975** | **Sikkim** 22nd State (**36th Amendment**; 35th had made it associate State, 1974) |
-| **1987** | **Goa, Mizoram, Arunachal Pradesh** States (Goa 30 May; Daman & Diu remained UT) |
-| **2000** | **Chhattisgarh** 1 Nov · **Uttarakhand** (then Uttaranchal) **9 Nov** · **Jharkhand** 15 Nov |
-| **2014** | **Telangana** 2 June (AP Reorganisation Act, 2014) |
-| **2019** | J&K Reorganisation Act — **J&K UT** (with legislature) + **Ladakh UT** (no legislature) from **31 Oct 2019** |
-| **2020** | **Dadra & Nagar Haveli and Daman & Diu** merged into **one UT** (26 Jan 2020) |
+| Article | Category of Persons Covered | Qualifications & Constitutional Conditions Precedent | Temporal Scope & Limit |
+|:---|:---|:---|:---|
+| **Article 5** | **Citizenship at the commencement of the Constitution** | Domiciled in India on 26 Jan 1950 AND satisfies any ONE condition: (a) Born in India; (b) Either parent born in India; (c) Ordinarily resident in India for $\ge$ 5 years immediately preceding 26 Jan 1950 | Operates strictly as on **26 January 1950** |
+| **Article 6** | **Citizenship rights of persons who migrated to India from Pakistan** | Migrated from Pakistan; he or either parent/grandparent born in undivided India; AND: <br>• If migrated **before 19 July 1948**: ordinarily resident since migration <br>• If migrated **on or after 19 July 1948**: registered by an officer after 6 months residence | **19 July 1948** is the crucial permit system cut-off date |
+| **Article 7** | **Citizenship rights of migrants to Pakistan who later returned** | A person who migrated to Pakistan after **1 March 1947**, but subsequently returned to India under a permit for resettlement, could become an Indian citizen | **1 March 1947** is the cut-off date for migration to Pakistan |
+| **Article 8** | **Citizenship rights of persons of Indian origin residing outside India** | Any person who or either of whose parents/grandparents was born in undivided India, and who is ordinarily residing outside India, registered as a citizen by Indian diplomatic/consular representative | Covers overseas Indians (PIOs) abroad at commencement |
+| **Article 9** | **Persons voluntarily acquiring foreign citizenship to lose Indian citizenship** | If any person voluntarily acquires the citizenship of any foreign State, they shall **NOT be an Indian citizen** under Articles 5, 6, or 8 | Codifies the strict doctrine of **SINGLE CITIZENSHIP (एकल नागरिकता)**; no dual citizenship |
+| **Article 10** | **Continuance of the rights of citizenship** | Every person who is or is deemed to be a citizen of India under the preceding articles shall continue to be such citizen, subject to any law made by Parliament | Citizens enjoy constitutional protection against arbitrary executive deprivation |
+| **Article 11** | **Parliament to regulate the right of citizenship by law** | **Vests exclusive and plenary power in Parliament** to make any provision with respect to the acquisition and termination of citizenship and all matters relating thereto | Constitutional fountainhead for the enactment of the **Citizenship Act, 1955** |
 
 ---
 
-
-### Comparative Matrix: Ut Type ↔ Uts ↔ Political Executive
-
-| UT type | UTs | Political executive |
-|---------|-----|---------------------|
-| **No** legislature | Andaman & Nicobar; Chandigarh; DNH & DD; Lakshadweep; **Ladakh** | President → Administrator / LG only |
-| Legislature + CoM | **Delhi (239AA)**; **Puducherry (239A)**; **J&K** (J&K Reorganisation Act, **2019**) | Elected Assembly + CM; LG remains the Centre’s appointee |
-
----
-
-## Lieutenant Governor (vs Administrator / Governor)
-
-| Point | Lieutenant Governor / Administrator (UT) | Governor (State) |
-|-------|------------------------------------------|------------------|
-| Source | **Art. 239** (President’s appointee; may be titled LG) | **Art. 155** |
-| Tenure | Pleasure of the **President** | Pleasure of the President; normally 5 years |
-| Aid & advice | Only where a CoM exists (Delhi / Puducherry / J&K) — and even then **discretion / reference to President** is wider | Art. 163 — aid & advice except constitutional discretion |
-| Delhi special | Public order, police, land with Centre; difference of opinion → **President** | No such Union-reserve triplet |
-| Same person | One person may administer **two UTs** (or a Governor may be Administrator of a UT — **Chandigarh** often the Punjab Governor) | One person may be Governor of two or more States (Art. 153) |
-
----
-
-### Delhi vs Puducherry vs J&K (UT-with-legislature)
-
-| Point | Delhi (NCT) | Puducherry | J&K (from 31 Oct 2019) |
-|-------|-------------|------------|------------------------|
-| Article / law | **239AA** (69th Amd) | **239A** (14th Amd) | **J&K Reorganisation Act, 2019** (not 239AA) |
-| Reserve subjects | Public order, police, **land** with Centre | No 239AA-style triplet | Police, public order, All-India Services etc. with LG / Centre (as in the Act) |
-| Assembly size (order) | **70** | **30** elected (+ nominated) | **90** elected (24 PoK seats remain vacant as provided) |
-| Presidential college | Yes (70th) | Yes (70th) | No Assembly vote in Art. 54 college in the Delhi/Puducherry way |
-| Statehood | Never a full State after 1956 | Never a State | **Was a State** till 2019; Centre has said restoration is intended — **still UT (Aug 2026)** |
-
----
-
-
-### Comparative Matrix: Art. ↔ Subject ↔ Elaboration
-
-| Art. | Subject | Elaboration |
-|------|---------|-------------|
-| **5** | Citizenship at commencement | Domiciled in India + (born in India **or** either parent born in India **or** ordinarily resident **5 years** before commencement). |
-| **6** | Migrants from Pakistan | Rights of citizenship of certain persons who migrated from Pakistan. Cut-off **19 July 1948** (after that: registration). |
-| **7** | Migrants to Pakistan | Persons who migrated to Pakistan after 1 Mar 1947 generally **not** citizens; returning permit-holders may register. |
-| **8** | Indians residing abroad | Persons of Indian origin abroad may register as citizens with Indian diplomatic/consular post. |
-| **9** | Voluntary foreign citizenship | If a person voluntarily acquires citizenship of a foreign State, Arts. 5–8 **do not apply**. |
-| **10** | Continuance | Citizenship continues subject to any law made by Parliament. |
-| **11** | Parliament’s power | Parliament may make **any** provision on acquisition / termination / other matters of citizenship. |
-
----
-
-### 1. By birth (s. 3) — three clocks
-
-| Born in India | Rule |
-|---------------|------|
-| **26 Jan 1950 – 1 Jul 1987** | Citizen by birth **irrespective of parents** (except children of enemy aliens / foreign diplomats as provided) |
-| **1 Jul 1987 – 2 Dec 2004** | Citizen if **either parent** was an Indian citizen at birth (**1986** amendment) |
-| **On/after 3 Dec 2004** | Citizen only if **both parents** are Indian citizens, **or** one is Indian and the other is **not an illegal migrant** (**2003** amendment) |
-
----
-
-
-### Comparative Matrix: Mode ↔ Who / How ↔ Fact
-
-| Mode | Who / how | Fact |
-|------|-----------|------|
-| **Renunciation (s. 8)** | Voluntary declaration by an Indian citizen of **full age and capacity** who is also a citizen of another country | Minor children **also lose**; child may **resume** Indian citizenship within **1 year of turning 18** |
-| **Termination (s. 9)** | **Automatic** when an Indian citizen **voluntarily acquires** citizenship of another country | Mirrors **Art. 9**. Question of *when* foreign citizenship was acquired is decided as provided in the Act |
-| **Deprivation (s. 10)** | **Central Government order** — only against citizenship obtained by **registration or naturalisation** | Grounds: fraud/false representation; disloyalty; unlawfully traded/communicated with the enemy in war; ordinary residence **outside India for 7 years** without the prescribed annual declaration |
-
----
-
-## NRI / PIO / OCI (basic)
-
-| Label | Who | Passport | Vote / office | Other fact |
-|-------|-----|----------|---------------|------------|
-| **NRI** | **Indian citizen** residing outside India | **Indian** | **Can vote** (in person in the Indian constituency; postal/proxy as law provides) | FEMA/tax resident rules are separate |
-| **PIO** | Foreign citizen of Indian origin | Foreign | No | PIO **card scheme withdrawn**; merged into **OCI from 9 Jan 2015** |
-| **OCI** | Foreign citizen registered as Overseas Citizen of India (2005 scheme; s. 7A) | Foreign | **No** vote; **no** LS/RS/Assembly; **no** constitutional posts (President, VP, Judge, etc.); **no** public employment as of right | **Not dual citizenship.** Lifelong multi-entry visa; parity with NRIs in specified economic/education matters. Eligible to **register as citizen** after 5 years OCI + 1 year residence |
-
----
-
-
-### Comparative Matrix: Cue ↔ Fact
-
-| Cue | Fact |
-|------|------|
-| Religions | **Hindu, Sikh, Buddhist, Jain, Parsi, Christian** (six) |
-| Countries | **Pakistan, Afghanistan, Bangladesh** (three) |
-| Entry cut-off | **On or before 31 December 2014** |
-| What it does | They shall **not** be treated as illegal migrants; naturalisation residence relaxed (**11 years → 5 years** in the Third Schedule, as provided) |
-| What it does **not** | Does **not** take away anyone’s existing Indian citizenship. Does **not** apply to Indian Muslims / any Indian citizen. Does **not** cover Sri Lanka / Myanmar Rohingya / Nepal |
-| Exclusions often asked | Does not apply to **Sixth Schedule** (6वीं अनुसूची) tribal areas of Assam, Meghalaya, Tripura, Mizoram, and to **Inner Line** notified areas (as in the Act) |
-| Court | **SC, 17 Oct 2024** — CAA **upheld** |
-
----
-
-### Current Affairs (this topic)
-
-| Fact | Fact (as of Aug 2026) |
-|------|------------------------|
-| Map | **28 States + 8 UTs** unchanged |
-| J&K | Still a **UT with legislature** (elections 2024). SC (Dec 2023) upheld 370 abrogation; statehood “at the earliest” — **not restored** |
-| Ladakh | UT **without** legislature |
-| Delhi services | SC May 2023 (elected govt) vs **GNCTD 2023** (NCCSA + LG final say, now in 1991 Act) |
-| CAA | In force; SC 2024 upheld |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| A | Article 239 |
-| B | Article 239A |
-| C | Article 239AA |
-| D | Article 1 |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| 1 | NCT Delhi special provisions |
-| 2 | Union of States |
-| 3 | UT administration via Administrator/LG |
-| 4 | Puducherry legislature enabling |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| A | 9th Amendment |
-| B | 100th Amendment |
-| C | 7th Amendment |
-| D | 69th Amendment |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| 1 | States + UT scheme / end of A-B-C-D Parts |
-| 2 | Berubari cession |
-| 3 | NCT Delhi |
-| 4 | India–Bangladesh LBA / enclave exchange |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| A | Dhar Commission |
-| B | JVP Committee |
-| C | SRC |
-| D | Sikkim special provision |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| 1 | 371F |
-| 2 | Rejected immediate linguistic States (1948) |
-| 3 | Rejected language basis (Nehru–Patel–Sitaramayya) |
-| 4 | Fazl Ali, Panikkar, Kunzru |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Part I (Articles 1–4): India, that is Bharat, is a Union of States. The term "Federation" is nowhere used. Names and territorial extent are in the First Schedule.
-- **Exam Anchor:** Article 2 vs Article 3: Art 2 allows Parliament to admit or establish new States (foreign territory, e.g., Sikkim). Art 3 allows forming/altering existing States (boundary/name changes).
-- **Exam Anchor:** Article 4: Laws under Art 2 & 3 amend the First and Fourth Schedules by a simple majority; they are not constitutional amendments under Article 368 (अनुच्छेद 368).
-- **Exam Anchor:** Article 3 Procedure (प्रक्रिया): Bill needs prior President's recommendation. The concerned State Legislature's views are sought but are not binding. The State Legislature cannot itself change its name.
-- **Exam Anchor:** Acquisition vs Cession: Acquisition requires ordinary law. Cession of Indian territory requires a Constitutional Amendment (Berubari Union case, 1960).
-- **Exam Anchor:** Cession Amendments: 9th Amendment (9वां संशोधन) (1960) ceded Berubari to Pakistan. 100th Amendment (2015) executed India–Bangladesh Land Boundary Agreement (exchange of 162 enclaves).
-- **Exam Anchor:** Dhar Commission (June 1948) and JVP Committee (Dec 1948) both purely rejected immediate linguistic reorganisation, prioritizing national unity.
-- **Exam Anchor:** Andhra State: Formed on 1 Oct 1953 following Potti Sriramulu's fast unto death. It was the first linguistic State. First capital was Kurnool (not Hyderabad (हैदराबाद)).
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Who among the following has the executive power to admit a State in the Union or establish new States?
-
-A. Parliament
-B. Lok Sabha
-C. Political Parties
-D. Central Government
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Art. 2 admission power.
-
-**Ans: A.** **Parliament** admits or establishes new States under **Article 2**. Trap: Central Government as a non-legislative shortcut.
-
-</details>
-
-**Q2.**
-
-Power to include or admit any State into Union of India is given to-
-
-A. President of India
-B. Prime Minister
-C. Parliament
-D. Supreme Court
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Art. 2 again.
-
-**Ans: C.** **Parliament** under **Article 2**. Trap: President or PM as the admitting authority.
-
-</details>
-
-**Q3.**
-
-Which one of the following is not correct in the matter of formation of new States?
-
-(a) Parliament may by law form a new State.
-(b) Such law shall contain provisions for the amendment of the First Schedule and the Fourth Schedule of the Constitution.
-(c) Such law shall be deemed to be an amendment of the Constitution for the purpose of Article 368.
-(d) No Bill for enacting such law shall be introduced in the Parliament unless it has been referred to the Legislature of the States, whose areas, boundaries or name is affected.
-
-A. Parliament may by law form a new State.
-B. Such law shall contain provisions for the amendment of the First Schedule and the Fourth Schedule of the Constitution.
-C. Such law shall be deemed to be an amendment of the Constitution for the purpose of Article 368.
-D. No Bill for enacting such law shall be introduced in the Parliament unless it has been referred to the Legislature of the States, whose areas, boundaries or name is affected.
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Art. 4 — not an Art. 368 amendment.
-
-**Ans: C.** A law under Arts. 2/3 is **not** deemed an amendment under **Article 368**. Simple majority suffices. Trap: treating First/Fourth Schedule changes as a 368 special-majority amendment.
-
-</details>
-
-**Q4.**
-
-Creation of a new state requires a ....... majority for Constitutional Amendment.
-
-A. Simple
-B. Two-third
-C. Three-fourth
-D. Two-third plus ratification by half of all states
-E. None of the above/More than one of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Simple majority; not Art. 368.
-
-**Ans: A.** Parliament forms new States by **simple majority** under Arts. 2–4. Such a law is **not** an Art. 368 amendment. Trap: demanding special majority or State ratification.
-
-</details>
-
-**Q5.**
-
-A Bill for the purpose of creating a new State in India must be passed by
-
-A. A simple majority in Parliament and ratification by not less than two-third of the States
-B. A simple majority in Parliament
-C. A two-third majority in Parliament and ratification by not less than two-third of the States
-D. None of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Simple majority only.
-
-**Ans: B.** **Simple majority in Parliament** is enough. No State ratification. Trap: grafting Art. 368 ratification onto Art. 3 Bills.
-
-</details>
-
-**Q6.**
-
-Assertion (A) : India is not a Union.
-Reason (R) : Union Parliament has the power to alter the area, boundary, and name of any State even without its consent.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, and (R) is the correct explanation of (A).
-B. Both (A) and (R) are true, but (R) is not the correct explanation of (A).
-C. (A) is true, but (R) is false.
-D. (A) is false, but (R) is true.
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** A/R: Art. 1 Union vs Art. 3 power.
-
-**Ans: D.** **A is false** — Art. 1 says India **is** a Union of States. **R is true** — Parliament may alter area/boundary/name without State consent. Trap: reading (रीडिंग) “Union” as denying Art. 3 flexibility.
-
-</details>
-
-**Q7.**
-
-The consent of .......... required for alternating its boundaries according to the Constitutional provisions.
-
-A. the State Legislatures under house is
-B. the Chief Minister is
-C. the state is
-D. the state is not
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** State consent not required under Art. 3.
-
-**Ans: D.** State **consent is not required**. Parliament may alter boundaries after seeking **views**, which are non-binding. Trap: treating referral as veto.
-
-</details>
-
-**Q8.**
-
-Given below are two statements, one is labelled as Assertion (A) and other as Reason (R) :
-
-Assertion (A) : The President can recommend (सिफारिश) to the Parliament to change the boundary of any state after seeking views of the concerned Legislature of that state on the subject within specified period.
-Reason (R) : It is not mandatory for the President to accept the proposal of the concerned State Legislature.
-
-Select the correct answer using the code given below :
-
-A. (A) is true, but (R) is false.
-B. Both (A) and (R) are true, but (R) is not correct explanation of (A).
-C. (A) is false, but (R) is true.
-D. Both (A) and (R) are true, and (R) is correct explanation of (A).
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** A/R: referral for views; President not bound.
-
-**Ans: B.** Both A and R are true. R states a related fact but does **not** explain why the President seeks views before recommending. Trap: picking “R explains A” because both sound correct.
-
-</details>
-
-**Q9.**
-
-Which among the following is not a ‘constitutional provision for the formation of new States?
-
-A. Increase the area of any State.
-B. Diminish the area of any State.
-C. Alter the name of any State.
-D. A State may include a Union territory.
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** What Art. 3 does / does not say.
-
-**Ans: D.** Art. 3 lists increase/diminish area, alter boundaries/name, form States. A State **cannot itself** include a UT. Trap: reading Explanation I/II loosely as a State power.
-
-</details>
-
-**Q10.**
-
-Which of the following is NOT possible by a law of Parliament under Article 3 of the Constitution?
-
-A. Formation of new States
-B. Alteration of areas of States
-C. Alteration of boundaries of States
-D. Admission of new States
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Admission = Art. 2.
-
-**Ans: D.** **Admission** of new States is **Article 2**, not Article 3. Trap: packing admission into Art. 3’s list.
-
-</details>
-
-**Q11.**
-
-Consider the following statement and answer using codes given below:
-
-1. The term ‘Union of States’ has been used in the constitution because Indian States have no right of separation.
-2. S.K. Dhar Commission had given preference to administrative convenience rather language for re-organisation of States.
-3. Congress Committee including Jawaharlal Nehru, Sardar Patel (सरदार पटेल), and Pattabhi Sitaramayya was not in favour of reorganisation of States on the basis of language.
-
-Which of the following statement is/are correct?
-
-A. Only 1
-B. Only 1 and 2
-C. Only 1 and 3
-D. All of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Union + Dhar + JVP trio.
-
-**Ans: D.** All three are correct. Ambedkar’s Union logic; Dhar preferred administration over language; **JVP** rejected linguistic reorganisation. Trap: parking Sitaramayya in the SRC.
-
-</details>
-
-**Q12.**
-
-With reference to the federal system in India, which of the Statements is/are correct?
-
-1. States have no right to secede from the Union under the constitution of India.
-2. Just advocacy of secession will have the protection of freedom of expression.
-
-Select the correct answer from the codes given below:
-
-A. 1 only
-B. 2 only
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** No secession; advocacy not protected.
-
-**Ans: A.** Statement 1 is correct. Statement 2 is incorrect — even advocacy of secession can face reasonable restriction under Art. 19. Trap: treating secession talk as absolute free speech.
-
-</details>
-
-**Q13.**
-
-How many States and UTs did the States Reorganisation Commission create in 1956?
-
-A. 14 States and 6 UTs
-B. 17 States and 6 UTs
-C. 14 States and 8 UTs
-D. 17 States and 8 UTs
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** 1956 implemented map.
-
-**Ans: A.** From **1 November 1956**: **14 States and 6 UTs**. SRC had recommended 16 States and 3 UTs. Trap: quoting the recommendation instead of the Act’s result.
-
-</details>
-
-**Q14.**
-
-How many States and Union Territories were established by the 1956, State Restructuring Act?
-
-A. 14 States, 6 Union Territories
-B. 18 States, 9 Union Territories
-C. 22 States, 8 Union Territories
-D. 21 States, 7 Union Territories
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Same 1956 count.
-
-**Ans: A.** **14 + 6** under the States Reorganisation Act, 1956. Trap: later maps (28/8) back-projected to 1956.
-
-</details>
-
-**Q15.**
-
-How many States and Union Territories are there in India?
-
-A. 25 States and 7 Union Territories
-B. 28 States and 7 Union Territories (including national capital territory-1)
-C. 24 States and 6 Union Territory
-D. None of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Stem year-sensitive; none matched then.
-
-**Ans: D.** At the time of the stem (2002), none of A–C matched the then map (**28 States and 7 UTs**). Today the living count is **28 States and 8 UTs**. Trap: forcing a “present” key onto a 2002 stem.
-
-</details>
+## Table 5: Modes of Acquisition and Loss of Indian Citizenship (Citizenship Act, 1955)
+
+| Mode Category | Statutory Method / Route | Specific Legal Conditions & Prerequisites | Disqualification / Revocation Grounds |
+|:---|:---|:---|:---|
+| **1. Acquisition: By Birth (जन्म से)** | Section 3, Citizenship Act, 1955 | Born in India on or after 26 Jan 1950; Post-3 Dec 2004: Both parents citizens, or one parent citizen and other not an illegal migrant | Children of foreign diplomats and enemy aliens do not acquire citizenship by birth |
+| **2. Acquisition: By Descent (वंशानुक्रम से)** | Section 4, Citizenship Act, 1955 | Born outside India; Father/parent citizen of India at birth; Post-2004: Birth must be registered at Indian consulate within 1 year | Must not hold a passport of another country |
+| **3. Acquisition: By Registration (पंजीकरण से)** | Section 5, Citizenship Act, 1955 | Person of Indian Origin (PIO) resident in India for **7 years** before applying; Person married to an Indian citizen and resident for 7 years | Does not apply to illegal migrants |
+| **4. Acquisition: By Naturalisation (देशीकरण से)** | Section 6, Citizenship Act, 1955 | Third Schedule: Resident in India for 12 months immediately preceding application + resident for 11 out of 14 preceding years; Adequate knowledge of an **Eighth Schedule language**; Good character | Fast-tracked to 5 years for persecuted minorities (Hindu, Sikh, Buddhist, Jain, Parsi, Christian) from Pakistan, Bangladesh, Afghanistan arriving before **31 Dec 2014** (CAA 2019) |
+| **5. Acquisition: By Incorporation of Territory** | Section 7, Citizenship Act, 1955 | When any foreign territory becomes part of India (e.g. Goa, Pondicherry, Sikkim), Central Govt specifies the persons who become citizens | Automatic statutory conferment via notification |
+| **6. Loss: Renunciation (त्याग)** | Section 8, Citizenship Act, 1955 | Any citizen of full age and capacity can make a declaration renouncing Indian citizenship; their minor child also loses citizenship (regains within 1 yr of age 18) | Withheld if declaration made during a war in which India is engaged |
+| **7. Loss: Termination (समाप्ति)** | Section 9, Citizenship Act, 1955 | When an Indian citizen voluntarily acquires citizenship of another country, Indian citizenship terminates **automatically by operation of law** | Automatic termination does not apply during wartime |
+| **8. Loss: Deprivation (वंचन द्वारा)** | Section 10, Citizenship Act, 1955 | Compulsory termination by Central Govt on grounds of: (a) Fraud/false representation; (b) Disloyalty to Constitution; (c) Unlawfully trading with enemy during war; (d) Imprisoned in any country for $\ge$ 2 years within 5 years of registration; (e) Continuously resident out of India for 7 years | Applicable strictly to citizens by registration or naturalisation; does not apply to citizens by birth |

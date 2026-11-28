@@ -124,7 +124,7 @@ The Gujarat Assembly passed the **Gujarat Uniform Civil Code, 2026** after a lon
 
 These Cabinet decisions are explained under [Schemes](02_Schemes_Policies.md). They matter for national infrastructure and border/visa systems.
 
-### Passive euthanasia case note (soft polity–CA hybrid)
+### Passive Euthanasia & End-of-Life Dignity Jurisprudence
 
 March coverage discussed a Supreme Court order allowing withdrawal of life support in a long vegetative-state case, linked to the right to die with dignity under **Article 21** and the earlier **Common Cause** judgment on living wills. Keep this as a careful polity fact, not a casual one-liner.
 
@@ -167,7 +167,7 @@ Meghalaya approved an ordinance giving **Khasi** and **Garo** full official stat
 ### Parliament murals book note
 
 - Vice President **C. P. Radhakrishnan** unveiled coverage of **Tides of Time: Bharat’s History through Murals in Parliament**, linked with author **Sudha Murty**.
-- Full soft culture card → [Books](12_Books_Culture_CA.md).
+- Detailed cultural dossier → [Books](12_Books_Culture_CA.md).
 
 ---
 
@@ -239,7 +239,7 @@ Approval coverage advanced for India’s first **offshore airport** off the **Pa
 **Easy meaning**
 
 - An offshore airport sits over the sea on an artificial island or platforms.
-- Soft world comparison often used: Japan’s **Kansai** airport on reclaimed land.
+- Global maritime comparison: Japan’s **Kansai** airport on reclaimed land.
 
 ### Mumbai International Film Festival (MIFF)
 
@@ -258,14 +258,14 @@ Coverage said the Central Vista redevelopment area should be called the **Kartav
 
 ### Education reforms task force | Nandan Nilekani
 
-A high-powered task force on examination reforms will be led by **Nandan Nilekani**. Full soft card → [Schemes](02_Schemes_Policies.md).
+A high-powered task force on examination reforms will be led by **Nandan Nilekani**. Comprehensive scheme analysis → [Schemes](02_Schemes_Policies.md).
 
-### Soft port and AI university notes
+### Kamarajar Port Deep-Draft Infrastructure & Maritime Logistics
 
 - **Kamarajar Port** (Tamil Nadu) coverage claimed **18-metre draft** capability for fully laden Capesize vessels.
 - Karnataka announced plans for India’s first government-driven **AI University** plus an AI Hub incubation centre.
 
-### Soft Nepal freight rail
+### India–Nepal Direct Cross-Border Rail Cargo Operations
 
 India’s first direct commercial container freight train to **Nepal** reached **Biratnagar** from the Kolkata Port route under the revised India–Nepal Rail Transit Protocol (canola consignment in coverage).
 
@@ -289,11 +289,11 @@ India celebrated its **80th** Independence Day. Dual themes: **150 years of Vand
 **What happened**
 A Bench of the High Court of Jammu and Kashmir and Ladakh was established for **Ladakh** to improve access to justice in remote areas.
 
-**Soft fact**
+**Statutory High Court Benchmark:**
 
 - Total High Courts in India remain **25** (bench is not a new High Court).
 
-### Soft culture days
+### National Observances & Handloom Milestone
 
 - **National Handloom Day:** **7 August**.
 ---
@@ -885,7 +885,7 @@ D. Only 1
 **Q4.** With reference to Independence Day 2026 messaging, which of the following statements is/are correct?
 
 1. Dual themes included 150 years of Vande Mataram and Yuva Shakti for Viksit Bharat @2047.
-2. Shakti Ki Saptadhara refers to seven streams including manufacturing, agri-food, tech, Gati Shakti, defence, green–blue economy and soft power.
+2. Shakti Ki Saptadhara refers to seven streams including manufacturing, agri-food, tech, Gati Shakti, defence, green–blue economy and diplomatic and cultural soft power.
 3. The long-term nuclear power aim locked in I-Day coverage was 100 GW by 2047.
 
 Select the correct answer from the code given below:
@@ -1236,7 +1236,7 @@ D. Only 1
 
 **Q19.** Which of the following statements is/are correct?
 
-1. Odisha’s GO-EAST investment facilitation push appeared in schemes/national soft notes.
+1. Odisha’s GO-EAST investment facilitation push appeared in state industrial promotion dossiers.
 2. GO-EAST replaces the Union Budget.
 
 Select the correct answer from the code given below:
@@ -1249,9 +1249,9 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** GO-EAST Odisha soft.
+**Logic:** Eastern India industrial promotion initiatives.
 
-**Ans: D.** Soft state investment note.
+**Ans: D.** State industrial investment dynamics.
 
 </details>
 

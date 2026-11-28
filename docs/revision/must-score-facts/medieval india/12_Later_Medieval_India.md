@@ -330,7 +330,7 @@ hide:
 - **3. First Anglo-Sikh War (1845–1846):** Fought following the death of Maharaja Ranjit Singh; concluded with British victory at Sobraon and the Treaty of Lahore (1846) under Lord Hardinge.
 
 **Key Exam Takeaway / Key Distinction: **
-- Chronology anchor: **Second Carnatic (1749–54) $\rightarrow$ First Anglo-Mysore (1767–69) $\rightarrow$ First Anglo-Afghan (1839–42) $\rightarrow$ First Anglo-Sikh (1845–46)**.</div>
+- Chronology anchor: **Second Carnatic (1749–54) $→$ First Anglo-Mysore (1767–69) $→$ First Anglo-Afghan (1839–42) $→$ First Anglo-Sikh (1845–46)**.</div>
   </div>
 </div>
 
@@ -354,7 +354,7 @@ hide:
 - **2. Ilbert Bill Controversy (1883–1884):** Legislative storm during Lord Ripon's viceroyalty over Sir Courtenay Ilbert's bill seeking to empower Indian district magistrates and sessions judges to try European British subjects in criminal cases.
 
 **Key Exam Takeaway / Key Distinction: **
-- Chronology anchor: **Awadh Annexation (1856) $\rightarrow$ Indigo Revolt (1859) $\rightarrow$ Second Afghan War (1878) $\rightarrow$ Ilbert Bill (1883)**.</div>
+- Chronology anchor: **Awadh Annexation (1856) $→$ Indigo Revolt (1859) $→$ Second Afghan War (1878) $→$ Ilbert Bill (1883)**.</div>
   </div>
 </div>
 
@@ -523,16 +523,11 @@ hide:
 
 **Key Exam Takeaway / Key Distinction: **
 - Bengal European settlements cheat-sheet:
-  - Portuguese $
-ightarrow$ **Hooghly & Bandel**
-  - Dutch $
-ightarrow$ **Chinsurah**
-  - Danes $
-ightarrow$ **Serampore (Sriramapur)**
-  - French $
-ightarrow$ **Chandernagore**
-  - English $
-ightarrow$ **Calcutta (Sutanuti)</div>
+  - Portuguese  →  **Hooghly & Bandel**
+  - Dutch  →  **Chinsurah**
+  - Danes  →  **Serampore (Sriramapur)**
+  - French  →  **Chandernagore**
+  - English  →  **Calcutta (Sutanuti)</div>
   </div>
 </div>
 

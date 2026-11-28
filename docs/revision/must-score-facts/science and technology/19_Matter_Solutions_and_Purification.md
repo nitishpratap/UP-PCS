@@ -34,7 +34,7 @@ hide:
 
 7. **Bose-Einstein Condensate (BEC)** (the fifth state) forms when integer-spin boson gases of extremely low density (about one-hundred-thousandth the density of normal air) are cooled to ultra-low temperatures near absolute zero ($0\text{ K}$ or $-273.15^\circ\text{C}$).
 
-8. **Phase Transitions**: Melting (Solid $\to$ Liquid), Freezing (Liquid $\to$ Solid), Vaporization/Boiling (Liquid $\to$ Gas), Condensation (Gas $\to$ Liquid), Sublimation (Solid $\to$ Gas directly), Deposition (Gas $\to$ Solid directly).
+8. **Phase Transitions**: Melting (Solid $→$ Liquid), Freezing (Liquid $→$ Solid), Vaporization/Boiling (Liquid $→$ Gas), Condensation (Gas $→$ Liquid), Sublimation (Solid $→$ Gas directly), Deposition (Gas $→$ Solid directly).
 
 9. During any phase change, **temperature remains strictly constant** because absorbed/released thermal energy functions entirely as **Latent Heat** (breaking or establishing intermolecular lattice bonds without increasing particle kinetic energy).
 
@@ -214,8 +214,8 @@ hide:
 - **I**odine crystals
 
 ### 2. Concentration & Temperature Rule:
-- **Molarity ($M$)**: Uses Volume ($L$) $\implies$ **Varies with Temperature**!
-- **Molality ($m$)**: Uses Mass ($kg$) $\implies$ **Immune to Temperature**!
+- **Molarity ($M$)**: Uses Volume ($L$) $⇒$ **Varies with Temperature**!
+- **Molality ($m$)**: Uses Mass ($kg$) $⇒$ **Immune to Temperature**!
 
 ### 3. Colloidal Twins:
 - **Emulsion**: Liquid in Liquid (Milk, Cold Cream).

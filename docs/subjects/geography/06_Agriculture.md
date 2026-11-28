@@ -11473,4 +11473,3 @@ D. I, II, III and IV
 33. **Contract farming pioneer = Haryana** — FALSE. Classic pioneer is **Punjab**.
 34. **FAO safe grain moisture = 18%** — FALSE. About **14%**.
 35. **Seed Village = ban buying seed** — FALSE. It trains farmers to produce quality seed for self-use and neighbours at affordable cost.
-

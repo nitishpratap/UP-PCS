@@ -35,7 +35,7 @@ Saponification & Detergent Chemistry (Micelle Dynamics, Hard Water Scum vs Synth
 4. **Salting Out of Soap**: Common salt (**$NaCl$**) is added to the saponification mixture to decrease the solubility product of soap, precipitating it out as a curdled solid through the common-ion effect.
 5. **Micelle Cleansing Action**: A soap molecule consists of a long non-polar hydrophobic (water-repelling / oil-soluble) hydrocarbon tail and a polar hydrophilic (water-loving) ionic carboxylate head ($-COO^-Na^+$). In water, soap molecules assemble into spherical aggregates called **micelles**: the hydrophobic hydrocarbon tails point inward to trap non-polar oil/grease dirt droplets, while the hydrophilic polar heads face outward into water. Agitation forms an emulsion that is rinsed away.
 6. **Why Soap Fails in Hard Water**: Hard water contains dissolved calcium ($Ca^{2+}$) and magnesium ($Mg^{2+}$) ions. These cations react with soluble sodium soap molecules to precipitate an insoluble, sticky white curd called **Scum** (calcium/magnesium stearate):
-   $$2C_{17}H_{35}COONa + Ca^{2+} \to (C_{17}H_{35}COO)_2Ca\downarrow\text{ (Insoluble Scum)} + 2Na^+$$
+   $$2C_{17}H_{35}COONa + Ca^{2+} → (C_{17}H_{35}COO)_2Ca\downarrow\text{ (Insoluble Scum)} + 2Na^+$$
    Scum adheres to fabrics, dulls garments, and wastes large amounts of soap before lathering can begin.
 7. **Synthetic Detergents (Syndets)**: Sodium salts of long-chain alkyl hydrogen sulphates or alkylbenzene sulphonic acids (e.g., **Sodium Lauryl Sulphate**, **Sodium Dodecylbenzene Sulphonate**).
 8. **Why Detergents Work in Hard Water**: The calcium and magnesium salts of alkyl sulphates and sulphonates are **completely soluble in water**; hence, synthetic detergents form abundant rich lather in both soft and hard water without producing insoluble scum.
@@ -78,7 +78,7 @@ Saponification & Detergent Chemistry (Micelle Dynamics, Hard Water Scum vs Synth
     - **Cadmium Sulphide ($CdS$)**: Brilliant Lemon Yellow
 35. **Portland Cement**:
     - Patented in 1824 by British bricklayer **Joseph Aspdin**, named for its visual resemblance to Portland limestone building stone in Dorset, England.
-    - Raw materials: Calcareous materials (Limestone, chalk, $CaCO_3 \to \mathbf{CaO, 60–65\%}$) and Argillaceous materials (Clay, shale, $\mathbf{SiO_2, 20–25\%}$; $\mathbf{Al_2O_3, 5–10\%}$; $\mathbf{Fe_2O_3, 2–3\%}$).
+    - Raw materials: Calcareous materials (Limestone, chalk, $CaCO_3 → \mathbf{CaO, 60–65\%}$) and Argillaceous materials (Clay, shale, $\mathbf{SiO_2, 20–25\%}$; $\mathbf{Al_2O_3, 5–10\%}$; $\mathbf{Fe_2O_3, 2–3\%}$).
 36. **Role of Gypsum ($CaSO_4 \cdot 2H_2O$) in Cement**:
     - Tricalcium aluminate ($C_3A, 3CaO \cdot Al_2O_3$) reacts rapidly with water, causing premature flash setting within minutes.
     - Intergrinding **$2–3\%\text{ Gypsum}$** with clinker reacts with $C_3A$ to form an insoluble coating of calcium sulphoaluminate (ettringite), which **retards the initial setting time of cement** to 30–45 minutes, providing masons sufficient working time.
@@ -90,14 +90,14 @@ Saponification & Detergent Chemistry (Micelle Dynamics, Hard Water Scum vs Synth
 38. **Urea ($NH_2CONH_2$)**:
     - The most widely utilized solid nitrogenous fertilizer in India.
     - Contains **$46\%\text{ Nitrogen (N)}$** by weight (the highest nitrogen concentration among all solid nitrogen fertilizers).
-    - Synthesized by reacting anhydrous ammonia with carbon dioxide under high pressure ($2NH_3 + CO_2 \to NH_2CONH_2 + H_2O$).
+    - Synthesized by reacting anhydrous ammonia with carbon dioxide under high pressure ($2NH_3 + CO_2 → NH_2CONH_2 + H_2O$).
     - In soil, urea is hydrolyzed by the enzyme **urease** into ammonium carbamate, which converts into ammonium ($NH_4^+$) and nitrate ($NO_3^-$) ions that are absorbed by plant roots.
 39. **Neem-Coated Urea (NCU)**:
     - Mandatory in India since 2015. Urea prills are coated with a thin film of natural **Neem oil ($0.05\%$)**.
     - **Nitrification Inhibition**: Active triterpenoids in neem (nimbin, azadirachtin) inhibit soil nitrifying bacteria (*Nitrosomonas*, *Nitrobacter*), slowing the conversion of ammonium to nitrate.
     - **Benefits**: Reduces nitrogen leaching into groundwater, prevents nitrous oxide greenhouse gas emissions, boosts Nitrogen Use Efficiency (NUE) by $10–15\%$, and completely halts the illegal diversion of subsidized agricultural urea to chemical resin factories.
 40. **Phosphatic Fertilizers**:
-    - **Single Superphosphate (SSP)**: Contains **$16\%\text{ available } P_2O_5$**, plus $11\%$ Sulphur and $19\%$ Calcium; manufactured by treating rock phosphate with sulphuric acid ($Ca_3(PO_4)_2 + 2H_2SO_4 \to Ca(H_2PO_4)_2 + 2CaSO_4$).
+    - **Single Superphosphate (SSP)**: Contains **$16\%\text{ available } P_2O_5$**, plus $11\%$ Sulphur and $19\%$ Calcium; manufactured by treating rock phosphate with sulphuric acid ($Ca_3(PO_4)_2 + 2H_2SO_4 → Ca(H_2PO_4)_2 + 2CaSO_4$).
     - **Triple Superphosphate (TSP)**: Contains **$46–48\%\text{ } P_2O_5$**; made by treating rock phosphate with phosphoric acid.
     - **Diammonium Phosphate (DAP)**: High-analysis complex fertilizer containing **$18\%\text{ Nitrogen (N)}$** and **$46\%\text{ Phosphorus (P}_2\text{O}_5\text{)}$**.
 41. **Potassic Fertilizers**:
@@ -106,11 +106,11 @@ Saponification & Detergent Chemistry (Micelle Dynamics, Hard Water Scum vs Synth
 42. **Soil pH Remediation**:
     - **Acidic Soils ($\text{pH} < 6.0$)**: Contain excess $H^+$ and toxic soluble $Al^{3+}$ and $Mn^{2+}$. Corrected by **Liming**: applying agricultural **Slaked Lime ($Ca(OH)_2$)**, Quicklime ($CaO$), or powdered **Limestone ($CaCO_3$)**, which neutralizes soil acidity.
     - **Alkaline / Sodic / Usar Soils ($\text{pH} > 8.5$)**: Contain high exchangeable sodium ($Na^+$) that deflocculates soil structure. Corrected by applying **Gypsum ($CaSO_4 \cdot 2H_2O$)** or **Iron Pyrites ($FeS_2$)**:
-      $$2\text{Na-Clay} + CaSO_4 \to \text{Ca-Clay} + Na_2SO_4\text{ (leached out by irrigation)}$$
+      $$2\text{Na-Clay} + CaSO_4 → \text{Ca-Clay} + Na_2SO_4\text{ (leached out by irrigation)}$$
 43. **DDT (Dichlorodiphenyltrichloroethane)**:
     - A chlorinated organic insecticide synthesized in 1874 by Othmar Zeidler; its insecticidal properties were discovered in 1939 by Swiss chemist Paul Hermann Müller (Nobel Prize in Medicine, 1948).
     - Extremely persistent, lipophilic, and **non-biodegradable**.
-    - Undergoes **Biomagnification**: accumulates in the fatty tissues of organisms and concentrates across ascending trophic levels of food webs (phytoplankton $\to$ zooplankton $\to$ fish $\to$ fish-eating raptors). Causes reproductive failure in birds by disrupting calcium metabolism, leading to fragile, eggshell thinning. Banned globally under the UN Stockholm Convention on Persistent Organic Pollutants (POPs).
+    - Undergoes **Biomagnification**: accumulates in the fatty tissues of organisms and concentrates across ascending trophic levels of food webs (phytoplankton $→$ zooplankton $→$ fish $→$ fish-eating raptors). Causes reproductive failure in birds by disrupting calcium metabolism, leading to fragile, eggshell thinning. Banned globally under the UN Stockholm Convention on Persistent Organic Pollutants (POPs).
 44. **BHC / Gammaxene / Lindane**:
     - Benzene Hexachloride / Hexachlorocyclohexane ($C_6H_6Cl_6$); formed by the addition of chlorine to benzene under UV light. The $\gamma$-isomer (**Lindane**) is an active agricultural and anti-lice insecticide.
 45. **Herbicides / Weedicides**: Chemical agents used to selectively or non-selectively destroy unwanted invasive weeds:
@@ -119,7 +119,7 @@ Saponification & Detergent Chemistry (Micelle Dynamics, Hard Water Scum vs Synth
     - **Glyphosate**: Widely used systemic non-selective broad-spectrum herbicide that inhibits the plant EPSPS shikimate enzyme pathway.
 46. **Rodenticides (Rat Poisons)**: Chemical poisons deployed to eliminate rodent agricultural pests:
     - **Zinc Phosphide ($Zn_3P_2$)**: Ingested rat poison; reacts with gastric hydrochloric acid in the rodent's stomach to liberate lethal, toxic **Phosphine gas ($PH_3$)**, causing heart failure and organ collapse:
-      $$Zn_3P_2 + 6HCl \to 3ZnCl_2 + 2PH_3 \uparrow$$
+      $$Zn_3P_2 + 6HCl → 3ZnCl_2 + 2PH_3 \uparrow$$
     - **Warfarin**: Anticoagulant rodenticide; inhibits vitamin K epoxide reductase, triggering internal hemorrhaging.
 47. **Artificial Rain (Cloud Seeding)**:
     - Discovered in 1946 by Bernard Vonnegut and Vincent Schaefer.
@@ -130,7 +130,7 @@ Saponification & Detergent Chemistry (Micelle Dynamics, Hard Water Scum vs Synth
     - **Light-Sensitive Salt**: Photographic film is coated with a gelatin emulsion containing microscopic crystals of **Silver Bromide ($AgBr$)** (and some $AgI$). When exposed to light, photons reduce trace silver ions to metallic silver nuclei, creating a latent image ($Ag^+ + e^- \xrightarrow{h\nu} Ag$).
     - **Developer**: Hydroquinone (quinol) reduces light-exposed silver bromide grains into black metallic silver.
     - **Fixer (Hypo Solution)**: Sodium Thiosulphate Pentahydrate (**$Na_2S_2O_3 \cdot 5H_2O$**). Dissolves unexposed, unreduced $AgBr$ crystals as a soluble thiosulphato-argentate complex, preventing the film from darkening further in sunlight:
-      $$AgBr + 2Na_2S_2O_3 \to Na_3[Ag(S_2O_3)_2]\text{ (Soluble complex)} + NaBr$$
+      $$AgBr + 2Na_2S_2O_3 → Na_3[Ag(S_2O_3)_2]\text{ (Soluble complex)} + NaBr$$
 49. **Aspartame Alert**: The artificial sweetener Aspartame decomposes into phenylalanine, aspartic acid, and methanol; products containing aspartame must carry a mandatory warning label for individuals with the rare genetic disorder **Phenylketonuria (PKU)**.
 50. **Liquid Bleach**: An aqueous solution of **Sodium Hypochlorite ($NaOCl, \approx 5\%$)**; acts as a powerful disinfectant and textile stain remover via oxidation.
 
@@ -230,7 +230,7 @@ CH₂ - O - CO - C₁₇H₃₅                      CH₂ - OH
 #### 1. Analgesics & Antipyretics
 - **Aspirin (Acetylsalicylic Acid)**:
   - Synthesized by acetylating salicylic acid with acetic anhydride in the presence of sulphuric acid:
-    $$C_6H_4(OH)COOH + (CH_3CO)_2O \to C_6H_4(OCOCH_3)COOH + CH_3COOH$$
+    $$C_6H_4(OH)COOH + (CH_3CO)_2O → C_6H_4(OCOCH_3)COOH + CH_3COOH$$
   - Inhibits the enzyme cyclooxygenase (COX), blocking the biosynthesis of **prostaglandins** (pain and fever mediators) and **thromboxanes** (blood clotting agents).
   - Used in low doses ($75–150\text{ mg/day}$) as an antiplatelet prophylactic to prevent coronary thrombosis and secondary strokes.
 
@@ -248,7 +248,7 @@ CH₂ - O - CO - C₁₇H₃₅                      CH₂ - OH
 
 #### 2. Portland Cement Hydration & Setting
 - When cement is mixed with water, hydration reactions form interlocking needle-like crystals of calcium silicate hydrate (C-S-H gel) and calcium hydroxide ($Ca(OH)_2$):
-  $$2(3CaO \cdot SiO_2) + 6H_2O \to 3CaO \cdot 2SiO_2 \cdot 3H_2O\text{ (C-S-H gel)} + 3Ca(OH)_2$$
+  $$2(3CaO \cdot SiO_2) + 6H_2O → 3CaO \cdot 2SiO_2 \cdot 3H_2O\text{ (C-S-H gel)} + 3Ca(OH)_2$$
 - Gypsum ($CaSO_4 \cdot 2H_2O$) retards hydration of tricalcium aluminate ($C_3A$), ensuring a controlled setting profile.
 
 ---
@@ -266,9 +266,9 @@ CH₂ - O - CO - C₁₇H₃₅                      CH₂ - OH
 
 #### 2. Remediation of Problem Soils
 - **Acidic Soils**: High rainfall leaches basic cations ($Ca^{2+}, Mg^{2+}, K^+$), leaving soil dominated by $H^+$ and $Al^{3+}$. Corrected by liming with $CaCO_3$ or $Ca(OH)_2$:
-  $$Al^{3+}\text{-Clay} + 3Ca(OH)_2 \to Ca^{2+}\text{-Clay} + Al(OH)_3\downarrow$$
+  $$Al^{3+}\text{-Clay} + 3Ca(OH)_2 → Ca^{2+}\text{-Clay} + Al(OH)_3\downarrow$$
 - **Alkaline / Sodic (Usar) Soils**: Arid evaporation concentrates exchangeable sodium ($Na^+$) on clay particles, causing soil swelling and poor drainage ($\text{pH} > 8.5$). Corrected with Gypsum ($CaSO_4 \cdot 2H_2O$):
-  $$2Na^+\text{-Clay} + CaSO_4 \to Ca^{2+}\text{-Clay} + Na_2SO_4\text{ (soluble, flushed out by irrigation)}$$
+  $$2Na^+\text{-Clay} + CaSO_4 → Ca^{2+}\text{-Clay} + Na_2SO_4\text{ (soluble, flushed out by irrigation)}$$
 
 ---
 
@@ -1528,4 +1528,3 @@ What is the primary role of Bithionol in toilet soaps?
 | **Soap in Hard Water** | Assuming detergents form scum like soap. | Soaps form insoluble scum in hard water; **synthetic detergents lather and clean effectively in hard water**. |
 
 ---
-

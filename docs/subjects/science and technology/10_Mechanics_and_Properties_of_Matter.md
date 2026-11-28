@@ -11,9 +11,9 @@
   - **Jupiter**: **101 confirmed moons** (Ganymede, Callisto, Io, Europa).
   - **Uranus**: 29 moons; **Neptune**: 16 moons; **Mars**: 2 moons (Phobos & Deimos); **Earth**: 1 moon; **Mercury & Venus**: 0 moons; Dwarf planet **Pluto**: 5 moons.
 - **71st BPSC (Pre 2025) Mechanics & Fluid Facts**:
-  - *Marginal Kinetic Friction*: Pushing a wooden box with $200\text{ N}$ force at constant velocity ($a = 0$) $\implies$ Marginal frictional force = **$200\text{ N}$** (net force is zero).
-  - *Truck Force*: A 7-ton truck ($7,000\text{ kg}$) covers $400\text{ m}$ from rest in $20\text{ s} \implies a = 2\text{ m/s}^2 \implies F = ma =$ **$14,000\text{ N}$**.
-  - *Oxen Work*: A pair of oxen exerts $140\text{ N}$ over a $15\text{ m}$ field $\implies W = 140 \times 15 =$ **$2100\text{ Joules}$**.
+  - *Marginal Kinetic Friction*: Pushing a wooden box with $200\text{ N}$ force at constant velocity ($a = 0$) $⇒$ Marginal frictional force = **$200\text{ N}$** (net force is zero).
+  - *Truck Force*: A 7-ton truck ($7,000\text{ kg}$) covers $400\text{ m}$ from rest in $20\text{ s} ⇒ a = 2\text{ m/s}^2 ⇒ F = ma =$ **$14,000\text{ N}$**.
+  - *Oxen Work*: A pair of oxen exerts $140\text{ N}$ over a $15\text{ m}$ field $⇒ W = 140 \times 15 =$ **$2100\text{ Joules}$**.
   - *Energy Conservation in Free Fall*: Potential energy decreases while kinetic energy increases; total mechanical energy is strictly conserved.
 - **UKPCS (Pre 2025) Elasticity & Thermal Facts**:
   - *Bulk Modulus for Perfectly Rigid Body*: **Infinite ($\infty$)**. Since volumetric strain is zero ($\Delta V = 0$), $K = -\Delta P / (\Delta V / V) = \infty$.
@@ -43,7 +43,7 @@
 12. **Friction Hierarchy**: **Static Friction $>$ Kinetic (Sliding) Friction $>$ Rolling Friction**.
 13. **Loaded Cart Principle**: Harder to start moving than to keep rolling because limiting static friction exceeds dynamic kinetic friction.
 14. **Ball Bearings**: Convert sliding/static friction into **rolling friction** by drastically minimizing contact surface area.
-15. **Marginal Friction at Constant Speed**: $a = 0 \implies F_{\text{applied}} = f_{\text{friction}}$ ($200\text{ N} \implies 200\text{ N}$).
+15. **Marginal Friction at Constant Speed**: $a = 0 ⇒ F_{\text{applied}} = f_{\text{friction}}$ ($200\text{ N} ⇒ 200\text{ N}$).
 16. **Energy in Friction**: Moving against friction irreversibly dissipates **kinetic energy into heat energy**.
 17. **Simple Machines**: Enable doing the **same amount of work with lesser effort force**; they never save total energy.
 18. **Centripetal Force**: Inward radial force ($F_c = mv^2/r$) required for circular paths (gravity for orbits, tire friction for curves).
@@ -58,7 +58,7 @@
 27. **Universal Gravitational Constant**: $G = 6.67430 \times 10^{-11}\text{ N}\cdot m^2/kg^2$ (measured by Henry Cavendish).
 28. **Acceleration due to Gravity ($g$)**: $g = GM_e/R_e^2$. Independent of falling object's mass! Maximum at poles, minimum at equator.
 29. **Free Fall in Vacuum**: Feather, rubber ball, and iron ball fall with identical acceleration $g$ and strike ground simultaneously ($v = \sqrt{2gh}$).
-30. **Apparent Weight in Elevator**: Upward acceleration $\implies m(g+a)$ (heavier); Downward acceleration $\implies m(g-a)$ (lighter); Free fall $\implies 0$ (weightlessness).
+30. **Apparent Weight in Elevator**: Upward acceleration $⇒ m(g+a)$ (heavier); Downward acceleration $⇒ m(g-a)$ (lighter); Free fall $⇒ 0$ (weightlessness).
 31. **Moon Surface Gravity**: $g_{\text{moon}} = \frac{1}{6} g_{\text{earth}}$. Mass of $100\text{ kg}$ body on Earth remains **$100\text{ kg}$ on the Moon**, but weight is only $100/6\text{ kgf} \approx 163.3\text{ N}$.
 32. **No Atmosphere on Moon**: Lunar escape velocity ($2.38\text{ km/s}$) is **lower than the root-mean-square (RMS) thermal velocity of gas molecules**.
 33. **Orbital & Escape Velocities**: $V_o = \sqrt{g R_e} \approx 7.92\text{ km/s}$; $V_e = \sqrt{2g R_e} \approx 11.2\text{ km/s} = \sqrt{2} V_o$. Projectile launched at $8\text{ km/s}$ falls back to Earth.
@@ -68,7 +68,7 @@
 37. **Hooke's Law**: Within proportional elastic limit, $\text{Stress} \propto \text{Strain}$. Modulus of elasticity $E = \text{Stress}/\text{Strain}$.
 38. **Stress vs Strain**: Stress is internal restoring force per unit area ($F/A$, SI unit Pascal or $N/m^2$). Strain is fractional dimensional change ($\Delta L/L$, dimensionless and unitless).
 39. **Steel is More Elastic Than Rubber**: For identical tensile strain, steel requires a much greater restoring stress than rubber ($Y_{\text{steel}} \gg Y_{\text{rubber}}$).
-40. **Bulk Modulus of Rigid Body**: For an ideal perfectly rigid body, $\Delta V = 0 \implies$ Bulk Modulus $K = -\Delta P / 0 = \mathbf{\infty}$ (**Infinite**).
+40. **Bulk Modulus of Rigid Body**: For an ideal perfectly rigid body, $\Delta V = 0 ⇒$ Bulk Modulus $K = -\Delta P / 0 = \mathbf{\infty}$ (**Infinite**).
 41. **Stretching a Spring**: Determined by **Shear Modulus (Modulus of Rigidity)**, as pulling a coil subjects the wire to shear/torsional deformation.
 42. **Wire Elongation Ratio**: Extension $\Delta l = \frac{F L}{A Y} = \frac{F L}{\pi r^2 Y} \propto \frac{L}{d^2}$. A wire of $3\text{ m}$ length and $1.5\text{ mm}$ diameter stretches the most among equal-load wires.
 43. **Surface Tension**: Elastic property of liquid surface contracting to minimum surface area ($T = F/L$, SI unit $N/m$). Drops and bubbles assume **spherical shapes** to minimize surface area and surface energy.
@@ -90,7 +90,7 @@
 | **Steel vs Rubber Elasticity** | In physics, **Steel is more elastic than rubber** because steel has a higher Young's Modulus and offers greater restoring force per unit strain. |
 | **Cohesion vs Adhesion** | **Cohesion** is attraction between *like* molecules (water-water, mercury-mercury). **Adhesion** is attraction between *unlike* molecules (water-glass, ink-paper). |
 | **Viscosity of Liquid vs Gas** | With increasing temperature, liquid viscosity **decreases**, but gas viscosity **increases** due to greater molecular momentum exchange. |
-| **Capillary Rise vs Depression** | Water wets glass (acute angle) $\implies$ **capillary rise** with concave meniscus. Mercury does not wet glass (obtuse angle) $\implies$ **capillary depression** with convex meniscus. |
+| **Capillary Rise vs Depression** | Water wets glass (acute angle) $⇒$ **capillary rise** with concave meniscus. Mercury does not wet glass (obtuse angle) $⇒$ **capillary depression** with convex meniscus. |
 | **Excess Pressure: Drop vs Bubble** | Liquid drop (one surface): $\Delta P = \frac{2T}{R}$. Soap bubble (two surfaces, inner & outer): $\Delta P = \frac{4T}{R}$. |
 | **Iron Ball in Water vs Mercury** | Iron ball sinks in water ($\text{density } 7.8 > 1.0\text{ g/cm}^3$) but floats in mercury ($\text{density } 7.8 < 13.6\text{ g/cm}^3$). |
 | **Iceberg in Freshwater vs Seawater** | In freshwater, $1/10\text{th}$ is above surface ($90\%$ submerged). In denser seawater, $\approx 1/9\text{th}$ is above surface. |
@@ -261,11 +261,11 @@
 | **Hooke's Law** | $\text{Stress} = E \times \text{Strain}$ | $N/m^2$ or $Pa$ | Valid within proportional elastic limit. |
 | **Young's Modulus ($Y$)** | $Y = \frac{F/A}{\Delta L/L} = \frac{F L}{A \Delta L}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | Longitudinal elasticity; $Y_{\text{steel}} > Y_{\text{rubber}}$. |
 | **Shear Modulus ($\eta$)** | $\eta = \frac{\text{Shear Stress}}{\text{Shear Strain}} = \frac{F/A}{\theta}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | Determines stretching and twisting of helical springs. |
-| **Bulk Modulus ($K$)** | $K = -\frac{\Delta P}{\Delta V/V}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | For perfectly rigid solid, $\Delta V = 0 \implies K = \mathbf{\infty}$. Compressibility $\beta = 1/K$. |
+| **Bulk Modulus ($K$)** | $K = -\frac{\Delta P}{\Delta V/V}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | For perfectly rigid solid, $\Delta V = 0 ⇒ K = \mathbf{\infty}$. Compressibility $\beta = 1/K$. |
 | **Thermal Expansion** | $\Delta L = \alpha L \Delta T$; $\Delta V = \gamma V \Delta T$ | $\alpha, \beta, \gamma$ have unit $K^{-1}$ | $[M^0 L^0 T^0 K^{-1}]$; $\alpha : \beta : \gamma = 1 : 2 : 3$. |
 | **Surface Tension ($T$)** | $T = \frac{F}{L} = \frac{\Delta W}{\Delta A}$ | $N/m$ or $J/m^2$ ($[M^1 L^0 T^{-2}]$) | Decreases with temperature; zero at critical point. |
 | **Excess Pressure (Bubble)** | $\Delta P = \frac{4T}{R}$ | $Pa$ or $N/m^2$ | Smaller bubble has higher internal pressure. |
-| **Capillary Rise ($h$)** | $h = \frac{2 T \cos\theta}{\rho g r}$ | Metres ($m$) | Jurin's Law ($h \propto 1/r$); acute $\theta \implies$ rise; obtuse $\theta \implies$ fall. |
+| **Capillary Rise ($h$)** | $h = \frac{2 T \cos\theta}{\rho g r}$ | Metres ($m$) | Jurin's Law ($h \propto 1/r$); acute $\theta ⇒$ rise; obtuse $\theta ⇒$ fall. |
 | **Viscous Force ($F$)** | $F = -\eta A \frac{dv}{dx}$ (Newton's Law) | $\eta$ in $Pa\cdot s$ or $Poise$ | $1\text{ Pa}\cdot s = 10\text{ Poise}$. Poiseuille's formula for pipe flow. |
 | **Torricelli's Efflux** | $v = \sqrt{2gh}$ | $m/s$ | Velocity of liquid flowing out of an orifice at depth $h$. |
 | **Hydrostatic Pressure** | $P = P_0 + \rho g h$ | $N/m^2$ or $Pa$ | Increases linearly with liquid depth; independent of container shape. |
@@ -280,7 +280,7 @@
 | **Iron nail sinks, iron ship floats** | Ship hull encloses vast air volume, lowering overall average density below water; displaced water weight equals ship weight. | Archimedes' Principle; solid iron density ($7.8\text{ g/cm}^3$) $>$ water ($1.0\text{ g/cm}^3$). |
 | **Iron ball on Mercury vs Water** | Density hierarchy: $\rho_{\text{water}} (1.0) < \rho_{\text{iron}} (7.8) < \rho_{\text{mercury}} (13.6)$. | Iron sinks in water but floats on mercury. |
 | **Melting floating ice in a glass** | Ice displaces water equal to its mass ($m = \rho_w V_w = \rho_i V_i$). When melted, it turns into exact volume $V_w$. | Water level remains completely unchanged. |
-| **Ship moving from river to ocean** | Sea water has dissolved salts $\implies$ higher density ($1.025\text{ g/cm}^3$) $\implies$ higher buoyant upthrust. | Ship rises slightly when entering the sea. |
+| **Ship moving from river to ocean** | Sea water has dissolved salts $⇒$ higher density ($1.025\text{ g/cm}^3$) $⇒$ higher buoyant upthrust. | Ship rises slightly when entering the sea. |
 | **Swimming in sea vs river** | Higher density of sea water provides greater buoyant force per unit submerged volume. | Much easier to swim and stay afloat in sea water. |
 | **Iceberg in ocean water** | Density of pure ice $\approx 0.917\text{ g/cm}^3$; ocean water $\approx 1.025\text{ g/cm}^3$. | $\approx 1/9\text{th}$ of iceberg is above sea surface ($89\%$ submerged). |
 | **Needle resting on water surface** | Upward component of surface tension along boundary of surface film supports the small weight. | Surface tension (NOT buoyancy; if pushed below surface, needle sinks). |
@@ -561,7 +561,7 @@ What is the correct equation for finding the acceleration?
 (d) $a = \frac{v + u}{t}$  
 <details><summary>Show answer</summary>
 
-**Logic:** From first equation of motion: $v = u + at \implies at = v - u \implies a = \frac{v - u}{t}$.
+**Logic:** From first equation of motion: $v = u + at ⇒ at = v - u ⇒ a = \frac{v - u}{t}$.
 
 **Ans: A.** $a = \frac{v - u}{t}$
 </details>
@@ -835,7 +835,7 @@ Consider the following statements:
 (d) Both 1 and 2 are wrong  
 <details><summary>Show answer</summary>
 
-**Logic:** Linear expansion: $\alpha = \frac{\Delta L}{L \Delta T} \implies$ Dimension $[M^0 L^0 T^0 K^{-1}]$.
+**Logic:** Linear expansion: $\alpha = \frac{\Delta L}{L \Delta T} ⇒$ Dimension $[M^0 L^0 T^0 K^{-1}]$.
 
 **Ans: A.** Both 1 and 2 are correct
 </details>
@@ -906,7 +906,7 @@ A truck starts from rest down a hill with a constant acceleration. It achieves $
 (d) $14,000\text{ Newtons}$  
 <details><summary>Show answer</summary>
 
-**Logic:** From kinematics equation $s = ut + \frac{1}{2}at^2$, with $u = 0$: $$400 = 0 + \frac{1}{2} a (20)^2 = 200 a \implies a = \frac{400}{200} = 2\text{ m/s}^2$$ Mass of truck $m = 7\text{ tons} = 7,000\text{ kg}$.
+**Logic:** From kinematics equation $s = ut + \frac{1}{2}at^2$, with $u = 0$: $$400 = 0 + \frac{1}{2} a (20)^2 = 200 a ⇒ a = \frac{400}{200} = 2\text{ m/s}^2$$ Mass of truck $m = 7\text{ tons} = 7,000\text{ kg}$.
 
 **Ans: D.** $14,000\text{ Newtons}$
 </details>
@@ -1234,7 +1234,7 @@ A man jumped at a speed of $5\text{ m/s}$ from a stationary boat and the boat mo
 (d) $10\text{ times}$  
 <details><summary>Show answer</summary>
 
-**Logic:** By conservation of momentum: $M{\text{man}} v{\text{man}} = M{\text{boat}} v{\text{boat}} \implies M{\text{boat}} = M{\text{man}} \frac{5}{0.5} = 10 M{\text{man}}$.
+**Logic:** By conservation of momentum: $M{\text{man}} v{\text{man}} = M{\text{boat}} v{\text{boat}} ⇒ M{\text{boat}} = M{\text{man}} \frac{5}{0.5} = 10 M{\text{man}}$.
 
 **Ans: D.** $10\text{ times}$
 </details>
@@ -1558,9 +1558,9 @@ In which of the following conditions will the distance between molecules of carb
 <details>
 <summary>Show answer</summary>
 
-**Ans:** **C** (Incompressible $\implies \Delta V = 0 \implies K = \infty$).
+**Ans:** **C** (Incompressible $⇒ \Delta V = 0 ⇒ K = \infty$).
 
-**Logic:** (Incompressible $\implies \Delta V = 0 \implies K = \infty$).
+**Logic:** (Incompressible $⇒ \Delta V = 0 ⇒ K = \infty$).
 
 </details>
 
@@ -1957,4 +1957,3 @@ In which of the following conditions will the distance between molecules of carb
 10. **Iron Needle Floatation**: An iron needle floats on water due to **surface tension**, NOT Archimedes' buoyant force!
 
 ---
-

@@ -222,7 +222,7 @@ India developed a layered public digital infrastructure to unify health data sys
 - Date fact: **24 March** every year.
 - Keep the year’s official theme only after locking a WHO or MoHFW note.
 
-### Soft health–law hybrid
+### Bioethics, Passive Euthanasia & Article 21 Jurisprudence
 
 Supreme Court coverage on withdrawing life support in a long vegetative-state case links to dignity under **Article 21**. Details sit under [National Events](06_National_Events_Infrastructure.md).
 
@@ -352,7 +352,7 @@ The **Office of the Registrar General of India (ORGI)**, Ministry of Home Affair
 
 - **Yoga for Healthy Ageing.**
 
-### Soft health–environment link
+### One Health Paradigm & Environmental Linkages
 
 World Environment Day and Surha Tal’s Ramsar tag sit under [Environment](05_Environment_Days.md). Keep June focused on Yoga theme for health stems.
 
@@ -381,7 +381,7 @@ On **17 June 2026**, ICMR confirmed that technology for **AdFalciVax**, a novel 
 
 - **One World, One Health: Prevent Zoonoses.**
 
-### Soft skills / youth health-adjacent days
+### World Youth Skills Day (15 July)
 
 - **World Youth Skills Day (15 July):** Skills for a Shared Future.
 - Keep One Health language linked with April’s World Health Day theme if a stem mixes them.
@@ -390,11 +390,11 @@ On **17 June 2026**, ICMR confirmed that technology for **AdFalciVax**, a novel 
 
 ## August 2026
 
-### Soft I-Day health note
+### Ayushman Bharat Senior Citizen (70+) Universal Health Coverage
 
 Independence Day speeches also spoke about wider free hospital cover under **Ayushman Bharat** for older citizens. Before a mock, fact the exact age cut-off and rupee cover from an official note.
 
-### Soft youth day
+### International Youth Day (12 August)
 
 **International Youth Day** falls on **12 August**. The 2026 theme was **Different Contexts, Common Aspirations**.
 
@@ -540,7 +540,7 @@ D. 1, 2 and 3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** WHO Health Day vs Ebola emergency (May soft health).
+**Logic:** WHO Health Day vs Ebola emergency (international health emergencies).
 
 **Ans: A.** (3) false — Health Day is **7 April**; 22 April is Earth Day. Trap: day collision.
 
@@ -564,7 +564,7 @@ D. 1, 2 and 3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** WHO / Ayush soft health from Budget.
+**Logic:** Traditional medicine budgetary allocations.
 
 **Ans: D.** Health CA is thin post-COVID but Budget clusters still appear. Trap: putting NIMHANS-2 in Bengaluru only by habit.
 
@@ -589,7 +589,7 @@ D. 1, 2 and 3
 
 **Logic:** NIMHANS-2 / Ayurveda institutes / Jamnagar WHO centre.
 
-**Ans: D.** Soft health cluster. Trap: putting NIMHANS-2 only in Bengaluru by habit.
+**Ans: D.** National health institutes and psychiatric centres. Trap: putting NIMHANS-2 only in Bengaluru by habit.
 
 </details>
 
@@ -866,7 +866,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Ayush Anudan Portal soft.
+**Logic:** Digital platforms for traditional medicine funding.
 
 **Ans: D.** (2) false.
 

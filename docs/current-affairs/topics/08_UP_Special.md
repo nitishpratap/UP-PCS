@@ -210,7 +210,7 @@ State Finance Minister **Suresh Khanna** presented the UP Budget for **2026–27
 
 - Semiconductor unit narrative in **Greater Noida (Gautam Buddh Nagar)** as North India’s first — confirm status before using “commissioned”.
 - Farmer helpline from Lucknow: **0522-2317003**, Monday to Friday, for scheme information.
-- Magh Mela 2026 management may appear as a soft culture question.
+- Magh Mela 2026 management may appear as a state cultural governance topic.
 
 ---
 
@@ -235,7 +235,7 @@ The Uttar Pradesh Government announced a substantial increase in the prize money
 - **Previous Prize Money:** ₹3.11 lakh each.
 - **Revised Prize Money:** **₹10 lakh each** (along with a bronze statue and citation).
 
-### Soft follow-ups for later months
+### Key State Policy Follow-Ups
 
 - Fresh Ramsar count after Sheikha Jheel / Surha Tal
 - Jewar airport or expressway headlines with clear dates
@@ -348,7 +348,7 @@ April coverage had targeted commercial flights around **late May**. Operations a
 - **Shekha Jheel** — Aligarh; India **99** / UP **12** (April).
 - **Surha Tal / Jai Prakash Narayan Bird Sanctuary** — Ballia; India **100** / UP **13** (June World Environment Day window).
 
-### Soft UP follow-ups
+### Uttar Pradesh Environmental & Agro Updates
 
 - Keep Dhanauri wetland near Jewar as a **policy conflict** story (Ramsar push vs airport bird-safety / biodiversity-park talk), not as a new Ramsar tag.
 - Sarus crane remains the **state bird**.
@@ -382,7 +382,7 @@ On the same World Environment Day stage in Lucknow, UP launched the **Uttar Prad
 - Outlay: about **₹2,741 crore**.
 - Support partner often named: **World Bank**.
 - Coverage called it India’s **first airshed-based** clean-air initiative.
-- Soft same-day package: **Ek Ped Maa Ke Naam** plantation drive 2026 and a docket on UP wetlands / Ramsar sites.
+- State plantation drive: **Ek Ped Maa Ke Naam** plantation drive 2026 and a docket on UP wetlands / Ramsar sites.
 
 !!! trap "Easy wrong options"
  Writing UP CAMP as a Central NCAP rename only. Putting the ₹2,741 crore figure on Surha Tal tourism instead of clean air.
@@ -403,7 +403,7 @@ On the same World Environment Day stage in Lucknow, UP launched the **Uttar Prad
 - Early schedule aim: about **12** daily flights in June, rising toward about **40** in July.
 - International flights targeted later in **2026**.
 
-### Soft YEIDA electronics note
+### YEIDA Electronics Manufacturing Cluster
 
 YEIDA’s proposed **Electronics Manufacturing Cluster** in Sector 10 (about **206 acres**) received environmental clearance from UP SEIAA in June coverage.
 
@@ -419,11 +419,11 @@ July’s national spine was VB-G RAM G, India–UK CETA, Kusha, Vikram-1, and Wo
 - **Jewar Airport** commercial start — **15 June**, IndiGo from Lucknow
 - Confused pair: Etah (Patna) → Aligarh (Shekha / 99) → Ballia (Surha / 100)
 
-### Soft July UP follow-ups
+### Infrastructure & Industrial Node Developments
 
 - Watch for any state notification adopting **VB-G RAM G** wage rates / Gramin Rozgar Guarantee Cards.
 - Jewar daily-flight ramp toward about **40** flights and later international services.
-- Keep Dhanauri wetland vs airport safety as a soft environment–infra conflict, not a Ramsar tag.
+- Keep Dhanauri wetland vs airport safety as a regional conservation consideration.
 
 ---
 
@@ -440,9 +440,9 @@ The first fully indigenous AK-203 rifle **Sher** was made and test-fired at **Ko
 - Company: **IRRPL** (Indo-Russian JV).
 - Full defence card → [Science / Defence](03_Science_Space_Defence.md).
 
-### Soft women welfare note
+### Women Welfare & Matrushakti Initiatives
 
-UP coverage also flagged the **Lokmata Ahilyabai Matrushakti Yatra** idea and free bus travel for women aged **60+** in state messaging around the same window. Keep only as a soft state scheme fact until a full PIB-style card is needed.
+UP coverage also flagged the **Lokmata Ahilyabai Matrushakti Yatra** idea and free bus travel for women aged **60+** in state messaging around the same window. Noted as a prominent state social welfare initiative.
 
 ### Keep ready from older months
 
@@ -1211,9 +1211,9 @@ D. 1, 2 and 3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** UP soft industry — CCSU Meerut AI; Pharma Conclave; sarus.
+**Logic:** Uttar Pradesh industrial and higher education milestones.
 
-**Ans: D.** Soft UP cluster — still -useful with Ramsar / Jewar.
+**Ans: D.** Key Uttar Pradesh conservation and civil aviation milestones.
 
 </details>
 
@@ -1260,7 +1260,7 @@ D. Only 1
 
 **Logic:** YEIDA electronics cluster Sector 10.
 
-**Ans: D.** Soft industry note.
+**Ans: D.** State industrial and agricultural processing hubs.
 
 </details>
 
@@ -1281,7 +1281,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Dhanauri wetland conflict soft.
+**Logic:** Eco-sensitive wetland conservation around infrastructure corridors.
 
 **Ans: D.** 100th is Surha Tal.
 
@@ -1422,7 +1422,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Sarus census soft.
+**Logic:** State bird census and wetland habitat conservation.
 
 **Ans: D.** Glaw is Arunachal.
 

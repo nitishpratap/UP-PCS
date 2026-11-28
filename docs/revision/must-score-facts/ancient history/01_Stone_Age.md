@@ -108,7 +108,7 @@ hide:
 
 43. **Burzahom** Neolithic culture features coarse grey pottery, bone harpoons, needles, and distinct **trepanned human skulls** (primitive cranial surgery).
 
-44. **Gufkral** (Pulwama, Kashmir) shows a three-phase transition: Aceramic Neolithic $\rightarrow$ Ceramic Neolithic $\rightarrow$ Megalithic culture.
+44. **Gufkral** (Pulwama, Kashmir) shows a three-phase transition: Aceramic Neolithic $→$ Ceramic Neolithic $→$ Megalithic culture.
 
 45. **Piklihal** (Karnataka) is celebrated for its Neolithic **ash mounds**, representing seasonal accumulation and ritual burning of cattle dung by pastoral camps.
 
@@ -183,7 +183,7 @@ c. 1,000 BCE   ── Iron Age Megalithic Culture (South India & Deccan: Stone c
 | **Lahuradewa** | UP (Sant Kabir Nagar) | R. Tewari (ASI) | **Earliest cultivated rice (~7000–8000 BCE)**; lake-edge farming |
 | **Koldihwa** | UP (Belan Valley) | G.R. Sharma | **Rice-husk impressions** in cord-marked handmade pottery |
 | **Mahagara** | UP (Belan Valley) | G.R. Sharma | Neolithic **cattle pen with distinct animal hoof prints** |
-| **Chopani Mando** | UP (Belan Valley) | G.R. Sharma | Continuous sequence: Paleolithic $\rightarrow$ Mesolithic $\rightarrow$ Early Neolithic wild rice |
+| **Chopani Mando** | UP (Belan Valley) | G.R. Sharma | Continuous sequence: Paleolithic $→$ Mesolithic $→$ Early Neolithic wild rice |
 | **Burzahom** | J&K (Srinagar) | De Terra & Paterson (1935)| Neolithic **pit-dwellings**, **dog buried with master**, coarse grey pottery |
 | **Gufkral** | J&K (Pulwama) | K.D. Banerjee (ASI) | "Cave of the potter"; bone needles, polished stone celts, agriculture |
 | **Chirand** | Bihar (Saran) | B.S. Verma | Gangetic Neolithic site rich in **antler and bone implements** |
@@ -195,7 +195,7 @@ c. 1,000 BCE   ── Iron Age Megalithic Culture (South India & Deccan: Stone c
 
 | Sub-Region | Key Excavated Sites | Cultural Phase | High-Yield Exam Takeaway |
 |---|---|---|---|
-| **Belan Valley** (Prayagraj/Mirzapur) | Chopani Mando, Koldihwa, Mahagara | Upper Paleo $\rightarrow$ Meso $\rightarrow$ Neolithic | Koldihwa = rice husk; Mahagara = cattle pen; Chopani Mando = continuity |
+| **Belan Valley** (Prayagraj/Mirzapur) | Chopani Mando, Koldihwa, Mahagara | Upper Paleo $→$ Meso $→$ Neolithic | Koldihwa = rice husk; Mahagara = cattle pen; Chopani Mando = continuity |
 | **Ganga Plain** (Pratapgarh) | Sarai Nahar Rai, Mahadaha, Damdama | Mesolithic cemeteries | Damdama = triple burial; SNR = 4 skeletons; Mahadaha = bone ornaments |
 | **Eastern Plain** (Sant Kabir Nagar) | Lahuradewa | Early Neolithic | Earliest domesticated rice in Ganga plain (~7000 BCE) |
 | **Vindhyan / Kaimur** (Mirzapur/Sonbhadra) | Lekhahia, Morhana Pahar, Bhaghai Khor | Mesolithic rock art & burials | Lekhahia = 17 human skeletons; Morhana Pahar = rock art |
@@ -205,8 +205,7 @@ c. 1,000 BCE   ── Iron Age Megalithic Culture (South India & Deccan: Stone c
 
 1. **Prehistoric Cultural Sequence:**
    - **Mnemonic:** **P - M - N - C - I**
-   - **Order:** **P**aleolithic $\rightarrow$ **M**esolithic $\rightarrow$ **N**eolithic $\rightarrow$ **C**halcolithic $
-ightarrow$ **I**ron Age.
+   - **Order:** **P**aleolithic $→$ **M**esolithic $→$ **N**eolithic $→$ **C**halcolithic  →  **I**ron Age.
 2. **Pratapgarh (UP) Mesolithic Trio:**
    - **Mnemonic:** **S - M - D**
    - **S**arai Nahar Rai (4 skeletons in 1 grave, earliest microliths in UP)

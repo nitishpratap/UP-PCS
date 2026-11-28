@@ -1,61 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 8 — Microbiology, Environment and Applied Science — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🔬 Science & Technology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 8 — Microbiology, Environment and Applied Science</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs
-
-| Year / Date | Event / Discovery | Must-Score Fact |
-|-------------|-------------------|----------------------|
-| **28 February** | **National Science Day** observed nationwide across India. | Celebrated to commemorate the landmark discovery of the **Raman Effect (inelastic scattering of light)** by **Sir C. V. Raman on 28 February 1928** (awarded Nobel Prize in Physics in 1930). It does **not** mark Raman's birthday, Fleming's penicillin, or World Environment Day. |
-| **26 November** | **National Milk Day** observed annually in India. | Commemorates the birth anniversary of **Dr. Verghese Kurien**, the "Father of the White Revolution" in India and mastermind of **Operation Flood** (launched in 1970 by NDDB, Anand). Coincides with Constitution Day (*Samvidhan Diwas*). |
-| **Still Current** | **WHO Global Smallpox Eradication (1980)**. | Smallpox remains the **only human infectious disease officially certified as completely eradicated globally from nature** through mass worldwide vaccination initiated by **Edward Jenner's** cowpox inoculation (1796). |
-| **Still Current** | **Antimicrobial Resistance (AMR) & "Superbugs"**. | Indiscriminate and incomplete courses of antibiotics induce selective pressure, promoting plasmid-mediated horizontal gene transfer (via conjugation) and bacterial multidrug resistance (e.g., MRSA — *Methicillin-Resistant Staphylococcus aureus*, NDM-1 — *New Delhi Metallo-beta-lactamase-1*). |
-
----
-
-
-### Comparative Matrix: Concept A ↔ Concept B ↔ Razor-Sharp Distinguishing Fact
-
-| Concept A | Concept B | Razor-Sharp Distinguishing Fact |
-|-----------|-----------|----------------------------------|
-| **Bacterium** | **Virus** | Unicellular prokaryote with peptidoglycan wall, 70S ribosomes, binary fission, killed by antibiotics vs acellular nucleoprotein (DNA or RNA inside capsid), obligate parasite, totally unaffected by antibiotics. |
-| **Synthetic Medium Culturing** | **Viral Culturing** | Bacteria and fungi can be cultured in cell-free artificial nutrient media (agar/broth) vs viruses strictly require living host cells (*in vivo* or cell culture *in vitro*) due to lack of metabolic machinery. |
-| ***Haemophilus influenzae*** | **Influenza Virus** | Bacterium causing pediatric meningitis, epiglottitis, and pneumonia (prevented by Hib vaccine) vs Orthomyxovirus causing true epidemic influenza (flu). |
-| ***Haemophilus influenzae*** | ***Bordetella pertussis*** | Bacterium of pediatric meningitis/pneumonia vs bacterium of Whooping Cough (Pertussis, the 'P' in DPT). |
-| **Lactic Acid** | **Acetic Acid** | Organic acid produced by *Lactobacillus* in curd vs organic acid produced by *Acetobacter aceti* in vinegar. |
-| **Biodegradable** | **Recyclable** | Can be broken down into simple minerals by microbial enzymes (e.g., wool, paper, dung) vs can be melted and remanufactured physically (e.g., glass, aluminium); glass is 100% recyclable, but 0% biodegradable. |
-| **Bioaccumulation** | **Biomagnification** | Toxicant build-up inside a single organism over its lifetime vs progressive exponential concentration increase of a fat-soluble toxicant (DDT) across successive trophic levels of a food chain. |
-| **BOD** | **COD** | Oxygen required by living aerobic bacteria to biologically oxidize organic waste vs oxygen required to chemically oxidize all organic matter (both biodegradable and recalcitrant) using strong chemical oxidant ($K_2Cr_2O_7$). |
-| **Mutualism (+/+)** | **Commensalism (+/0)** | Both interacting species benefit (Lichens, Mycorrhiza, Fig & Fig wasp) vs one benefits while host is unaffected (Barnacles on whale, Remora on shark, Cattle egret). |
-| **Parasitism (+/-)** | **Hyperparasitism** | Parasite harms host (*Herpes simplex* virus in humans) vs a parasite that parasitizes another parasite (parasitoid wasps/flies attacking parasitic hosts). |
-| **Mycorrhiza** | **Lichen** | Symbiosis of fungi with roots of higher plants (for phosphorus/mineral uptake & root protection) vs symbiosis of fungi with algae/cyanobacteria (composite dual organism on rocks/bark). |
-| **Gucchi (*Morchella*)** | **Death Cap (*Amanita phalloides*)** | Edible, highly expensive wild Ascomycete fungus of Himalayan conifer forests (non-cultivable) vs extremely lethal poisonous Basidiomycete mushroom containing amanitins. |
-| **Cyanobacteria** | **True Algae** | Prokaryotic Monera with peptidoglycan wall and bacteriochlorophyll/chlorophyll-a (no chloroplasts) vs eukaryotic Plantae/Protista with membrane-bound chloroplasts. |
-| **Oceanic Producers (Diatoms)** | **Oceanic Consumers (Copepods)** | Microscopic photosynthetic algae generating ~45% of marine biomass vs small crustaceans that act as primary consumers feeding on phytoplankton. |
-| **Alexander Fleming** | **Robert Hooke** | Discovered penicillin from mould *Penicillium* in 1928 vs discovered and named dead "cells" in bottle cork in 1665. |
-| **Edward Jenner** | **Louis Pasteur** | Developed smallpox vaccine using cowpox pus in 1796 ("Father of Immunology") vs invented pasteurisation and rabies/anthrax vaccines in late 19th century. |
-| **Jonas Salk** | **Albert Sabin** | Developed the injectable killed/inactivated polio vaccine (IPV) in 1954 vs developed the oral live-attenuated polio drops (OPV) in 1961. |
-| **ICAR (New Delhi)** | **ICMR (New Delhi)** | Indian Council of Agricultural Research vs Indian Council of Medical Research. |
-| **IVRI (Bareilly)** | **NDRI (Karnal)** | Indian Veterinary Research Institute (Izatnagar, Bareilly, UP) vs National Dairy Research Institute (Karnal, Haryana). |
-| **CDRI (Lucknow)** | **CCMB (Hyderabad)** | Central Drug Research Institute (drugs, *Saheli*) vs Centre for Cellular and Molecular Biology. |
-| **WHO (Geneva)** | **FAO (Rome)** | World Health Organization (Geneva, Switzerland) vs Food and Agriculture Organization (Rome, Italy). |
-| **Varsha (Monsoon)** | **Shishira (Winter)** | Sowing of Kharif crops, monsoon rains, mosquito breeding vs biting cold, morning frost/fog, growth of winter wheat. |
-| **National Science Day (28 Feb)** | **World Environment Day (5 June)** | Celebrates Raman Effect discovery (1928) vs commemorates 1972 Stockholm Conference on Human Environment. |
-
----
-
-### 1. Master Table of Microbes & Industrial Products
+## Table 1: 1. Master Table of Microbes & Industrial Products
 
 | Commercial Product | Producing Microorganism | Microbial Class | Major Application / Mechanism |
 |--------------------|------------------------|-----------------|-------------------------------|
@@ -75,7 +20,7 @@ hide:
 
 ---
 
-### 2. Waste Classification Master Matrix
+## Table 2: 2. Waste Classification Master Matrix
 
 | Material | Biodegradable? | Recyclable? | Environmental Fate / Safe Disposal Method |
 |----------|:--------------:|:-----------:|-------------------------------------------|
@@ -91,7 +36,7 @@ hide:
 
 ---
 
-### 3. Shad Ritus (The Six Indian Seasons)
+## Table 3: 3. Shad Ritus (The Six Indian Seasons)
 
 | Ritu (Season) | Hindu Lunar Months | Gregorian Calendar Period | Meteorological Features | Ecological & Agricultural Linkages |
 |---------------|-------------------|---------------------------|-------------------------|-----------------------------------|
@@ -104,7 +49,7 @@ hide:
 
 ---
 
-### 4. Master Matrix of Biological Interactions & Symbiosis
+## Table 4: 4. Master Matrix of Biological Interactions & Symbiosis
 
 | Interaction Type | Species A | Species B | Biological Mechanism | Classic Must-Score Examples |
 |------------------|:---------:|:---------:|----------------------|-----------------------|
@@ -116,7 +61,7 @@ hide:
 
 ---
 
-### 5. Master Matrix of Fungi, Lichens & Microbial Ecological Roles
+## Table 5: 5. Master Matrix of Fungi, Lichens & Microbial Ecological Roles
 
 | Entity / Group | Kingdom / Phylum | Key Biochemical & Cellular Features | Ecological / Economic Significance & Common Traps |
 |----------------|------------------|-------------------------------------|--------------------------------------------------|
@@ -132,7 +77,7 @@ hide:
 
 ---
 
-### Bacterial vs Viral Diseases (The Essential Distinctions)
+## Table 6: Bacterial vs Viral Diseases (The Essential Distinctions)
 
 | Disease | Causative Pathogen | Pathogen Class | Mode of Transmission | Major Clinical Features & Diagnostic Tests |
 |---------|-------------------|----------------|----------------------|-------------------------------------------|
@@ -153,7 +98,7 @@ hide:
 
 ---
 
-### Premier Research Institutions of India (High-Yield Match-Pairs)
+## Table 7: Premier Research Institutions of India (High-Yield Match-Pairs)
 
 | UP hub | Institutes |
 |---|---|
@@ -167,8 +112,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Order ↔ Season ↔ Approx. Window
+## Table 8: Order — Season — Approx. Window
 
 | Order | Season (*Ritu*) | Approx. window |
 |---|---|---|
@@ -181,7 +125,7 @@ hide:
 
 ---
 
-### 18. Comprehensive Directory of National & International Science, Agricultural & Medical Institutes
+## Table 9: 18. Comprehensive Directory of National & International Science, Agricultural & Medical Institutes
 
 | Institute Name | Hindi / Acronym | Exact Location | Administrative Jurisdiction & High-Frequency Must-Score Focus |
 | :--- | :--- | :--- | :--- |
@@ -230,7 +174,7 @@ hide:
 
 ---
 
-### 19. Medical Diagnostic Devices, Clinical Instrumentation & Biomedical Technologies
+## Table 10: 19. Medical Diagnostic Devices, Clinical Instrumentation & Biomedical Technologies
 
 | Diagnostic Tool / Instrument | Operational Physics & Physiological Principle | Primary Clinical Application & Diagnostic Utility | High-Yield UP-PCS Must-Score |
 | :--- | :--- | :--- | :--- |
@@ -254,7 +198,7 @@ hide:
 
 ---
 
-### 20. Important Observance Days in Health, Science & Environment
+## Table 11: 20. Important Observance Days in Health, Science & Environment
 
 | Date | International / National Observance Day | Significance, Landmark Theme & UP-PCS Focus |
 | :--- | :--- | :--- |
@@ -286,7 +230,7 @@ hide:
 
 ---
 
-### 21. Major Agricultural & Production Revolutions in India
+## Table 12: 21. Major Agricultural & Production Revolutions in India
 
 | Agricultural / Industrial Revolution | Commodity / Product Field | Key Pioneers / Leadership & Core Strategy |
 | :--- | :--- | :--- |
@@ -306,337 +250,3 @@ hide:
 | **Silver Fibre Revolution (रजत रेशा क्रांति)** | **Cotton Production** | Adoption of Bt cotton hybrids, integrated pest management, and expanding long-staple cotton spinning. |
 
 ---
-
-## Bilingual Terminology -- Microbiology, Environment and Applied Science
-
-| English Term | Hindi Term | Key Anchor |
-|---|---|---|
-| **Bacteria** (जीवाणु) | जीवाणु / बैक्टीरिया | Prokaryotic unicellular; most ancient; both helpful and harmful |
-| **Virus** (विषाणु) | विषाणु | Acellular; DNA or RNA + protein coat; obligate intracellular parasite |
-| **Fungi** (कवक) | कवक | Eukaryotic; heterotrophic; chitin cell wall; includes moulds, yeasts |
-| **Protozoa** (प्रोटोजोआ) | एककोशिकीय प्राणी | Unicellular eukaryotes; some are pathogens (Plasmodium, Entamoeba) |
-| **Algae** (शैवाल) | शैवाल | Photosynthetic; mostly aquatic; no true roots/stems/leaves |
-| **Fermentation** (किण्वन) | किण्वन | Anaerobic breakdown of sugars by yeast/bacteria; produces alcohol/acid |
-| **Pasteurisation** (पास्चुरीकरण) | पास्चुरीकरण | Heating food to kill pathogens without destroying nutritional value; Pasteur |
-| **Sterilisation** (निर्जर्मीकरण) | निर्जर्मीकरण | Complete destruction of all microorganisms including spores |
-| **Antibiotic** (प्रतिजैविक) | प्रतिजैविक | Kills/inhibits bacteria; from microorganisms (fungi, bacteria) |
-| **Vaccine** (टीका) | टीका | Immunisation preparation; stimulates immune memory |
-| **Biodegradable** (जैव-अपघटनीय) | जैव-अपघटनीय | Can be broken down by microorganisms; e.g., paper, food waste |
-| **Non-Biodegradable** (अजैव-अपघटनीय) | अजैव-अपघटनीय | Cannot be broken down biologically; e.g., plastics, glass, DDT |
-| **Bioremediation** (जैव उपचारण) | जैव उपचारण | Using microorganisms to clean up pollutants |
-| **Nitrogen Cycle** (नाइट्रोजन चक्र) | नाइट्रोजन चक्र | Cycling of nitrogen through atmosphere, soil, plants, animals |
-| **Carbon Cycle** (कार्बन चक्र) | कार्बन चक्र | Cycling of carbon through photosynthesis, respiration, decomposition |
-| **Food Web** (आहार जाल) | आहार जाल | Complex network of food chains in an ecosystem |
-| **Biogas** (बायोगैस) | बायोगैस | Methane (55-75%) + CO2; produced by anaerobic digestion of organic matter |
-| **Composting** (खाद बनाना) | कम्पोस्टिंग | Aerobic decomposition of organic matter to make compost/manure |
-| **Ecosystem** (पारितंत्र) | पारितंत्र | Community of living organisms + their physical environment |
-| **Biodiversity** (जैव विविधता) | जैव विविधता | Variety of life on Earth at genetic, species, and ecosystem levels |
-
----
-
-## One-Liner Revision -- Microbiology, Environment and Applied Science
-
-| # | Fast Fact |
-|---|---|
-| 1 | Bacteria discovered by = **Antonie van Leeuwenhoek** (1676, using microscope) |
-| 2 | Germ Theory of Disease = **Louis Pasteur** (France) and Robert Koch (Germany) |
-| 3 | Koch's Postulates = rules to establish pathogen causes a specific disease |
-| 4 | Penicillin = from *Penicillium notatum*; discovered by **Alexander Fleming (1928)** |
-| 5 | Streptomycin = discovered by **Selman Waksman (1943)**; Nobel 1952; treats TB |
-| 6 | Pasteurisation (milk) = 72°C for 15 seconds (HTST) OR 63°C for 30 min (LTST) |
-| 7 | Virus = DNA OR RNA (never both) + protein coat (capsid); no metabolism outside host |
-| 8 | Largest virus = Mimivirus / Pandoravirus; Smallest virus = Parvovirus |
-| 9 | Prions = misfolded proteins; cause Creutzfeldt-Jakob Disease (CJD) / mad cow disease |
-| 10 | Viroids = smallest known infectious agents; only RNA, no protein coat; infect plants |
-| 11 | Mycology = study of fungi; Bacteriology = study of bacteria; Virology = study of viruses |
-| 12 | Yeast = unicellular fungus; used in baking (CO2) and brewing (ethanol) |
-| 13 | Biogas composition = **Methane (55-75%)** + CO2 (25-45%) + trace gases |
-| 14 | Biogas plants = use cow dung + water; anaerobic fermentation; produces CH4 |
-| 15 | Composting = aerobic breakdown; humus-rich dark material; improves soil fertility |
-| 16 | Vermicomposting = earthworm-based composting; best compost quality |
-| 17 | Nitrogen cycle steps: Fixation -> Nitrification -> Assimilation -> Ammonification -> Denitrification |
-| 18 | Denitrification = conversion of nitrates back to N2 gas; by Pseudomonas denitrificans |
-| 19 | Biodiversity hotspots globally = **36** (CI criteria: >1,500 endemic plants + >70% habitat lost) |
-| 20 | India's biodiversity hotspots = **4**: Western Ghats, Eastern Himalayas, Indo-Burma, Sundaland |
-| 21 | IUCN Red List categories: Extinct > EW > Critical > Endangered > Vulnerable > NT > LC |
-| 22 | Project Tiger (1973) = conservation of Bengal Tiger; 53 tiger reserves in India |
-| 23 | Convention on Biological Diversity (CBD) = **1992**, Rio de Janeiro; India ratified 1994 |
-| 24 | Ramsar Convention (1971) = protection of **wetlands**; Ramsar, Iran |
-| 25 | India's Ramsar sites = **75+** (largest number of wetland sites in South Asia) |
-| 26 | Biopesticide example: **Bacillus thuringiensis (Bt)** toxin against Lepidoptera larvae |
-| 27 | Biofertiliser = Rhizobium, Azotobacter, Blue-Green Algae (BGA/Anabaena), Azolla |
-| 28 | Eutrophication = excess N + P in water -> algae bloom -> hypoxia -> dead zone |
-| 29 | BOD (Biochemical Oxygen Demand) = measures organic pollution in water; high BOD = more pollution |
-| 30 | One-Health concept = human health, animal health, and environment are interconnected |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** The Four Microbial Groups:
-- **Exam Anchor:** Bacterial Morphology & Gram Staining:
-- **Exam Anchor:** Endospores & Archaebacteria:
-- **Exam Anchor:** Viruses, Bacteriophages & Sub-Viral Agents:
-- **Exam Anchor:** Fungi: Yeasts, Moulds & Lichens:
-- **Exam Anchor:** Industrial Microbiology & Microbes in Human Welfare (NCERT Class 12 Master Pairs):
-- **Exam Anchor:** Microbial Organic Acids & Industrial Enzymes:
-- **Exam Anchor:** Bioactive Molecules & Wonder Drugs (High-Yield UPPCS Match-Pairs):
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-With reference to Indian scientific pioneers, which of the following pairs is **not** correctly matched?
-
-A. Sir C. V. Raman — Discovery of Raman Effect (1928), Nobel Prize in Physics (1930)  
-B. Acharya J. C. Bose — Invented Crescograph, demonstrated plant irritability  
-C. P. C. Ray — Synthesized Mercurous Nitrite, Bengal Chemicals  
-D. Dr. Verghese Kurien — Father of the Green Revolution in India  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Decide from the stem options; keyed answer is Dr..
-
-**Ans: D.** Dr.
-</details>
-
-**Q2.**
-
-What is the primary role of Potash Alum added during municipal water purification?
-
-A. Kills viral and bacterial pathogens directly  
-B. Neutralizes charges on colloidal clay particles, causing rapid coagulation and settling  
-C. Removes excess fluoride and arsenic through ion exchange  
-D. Adjusts water hardness by dissolving calcium carbonate  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Neutralizes charges on colloidal clay particles, causing rapid coagulation and settling.
-
-**Logic:** Potash alum releases trivalent $Al^{3+}$ ions that neutralize negative surface charges on suspended colloidal silt particles, aggregating them into heavy flocs that settle out rapidly.
-
-</details>
-
-**Q3.**
-
-Lichens are regarded as the most sensitive bio-indicators of atmospheric pollution caused by:
-
-A. Carbon monoxide  
-B. Sulfur dioxide ($\text{SO}_2$)  
-C. Ozone  
-D. Methane  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Sulfur dioxide ($\text{SO}_2$).
-
-**Logic:** The symbiotic fungal-algal association of lichens is exceptionally vulnerable to sulfur dioxide ($\text{SO}_2$) pollution, which degrades chlorophyll; lichens quickly disappear from polluted industrial areas.
-
-</details>
-
-**Q4.**
-
-World Tuberculosis Day is observed globally every year on:
-
-A. 24 March  
-B. 7 April  
-C. 25 April  
-D. 5 June  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches 24 March.
-
-**Ans: A.** 24 March
-</details>
-
-**Q5.**
-
-Consider the following statements regarding the traditional season of **Varsha**:
-
-1. It corresponds to the Hindu months of Shravana and Bhadrapada.
-2. It coincides with the arrival of the South-West Monsoon.
-3. Major Rabi crops like wheat and mustard are sown during this season.
-
-Which of the statements given above are correct?
-
-A. 1 and 2 only  
-B. 2 and 3 only  
-C. 1 and 3 only  
-D. 1, 2 and 3  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Statements 1 and 2 are correct.
-
-**Logic:** Varsha is the monsoon season (mid-June to mid-August, Shravana–Bhadrapada). Statement 3 is incorrect because **Kharif** crops (paddy, maize, soybean) are sown during Varsha; Rabi crops (wheat, mustard) are sown in Hemanta (pre-winter).
-
-</details>
-
-**Q6.**
-
-Which color-coded bin is mandated under Biomedical Waste Management Rules for disposing of human anatomical waste and soiled dressings?
-
-A. Red  
-B. Yellow  
-C. Blue  
-D. Black  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Yellow.
-
-**Ans: B.** Yellow
-</details>
-
-**Q7.**
-
-Which of the following is an acellular infectious agent composed solely of abnormally folded proteins lacking nucleic acids?
-
-A. Viroid  
-B. Bacteriophage  
-C. Prion  
-D. Mycoplasma  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Prion.
-
-**Ans: C.** Prion
-</details>
-
-**Q8.**
-
-The standard biological indicator organism used to confirm faecal sewage contamination in municipal drinking water supplies is:
-
-A. *Lactobacillus*  
-B. *Escherichia coli*  
-C. *Bacillus subtilis*  
-D. *Spirillum*  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** *Escherichia coli*.
-
-**Logic:** *E. coli* is a normal coliform inhabitant of mammalian intestines. Its presence in potable water confirms faecal contamination; safe municipal drinking water must have zero coliforms per 100 mL.
-
-</details>
-
-**Q9.**
-
-Match List-I (Apex National Institute) with List-II (Headquarters / City) and select the correct answer using the code given below:
-
-| List-I (Institute) | List-II (Headquarters City) |
-|---|---|
-| A. National Institute of Virology (NIV) | 1. Karnal, Haryana |
-| B. National Dairy Research Institute (NDRI) | 2. Pune, Maharashtra |
-| C. Central Food Technological Research Institute (CFTRI) | 3. Nagpur, Maharashtra |
-| D. National Environmental Engineering Research Inst. (NEERI) | 4. Mysuru, Karnataka |
-
-Code:
-
-A. A-2, B-1, C-4, D-3  
-B. A-1, B-2, C-4, D-3  
-C. A-2, B-4, C-1, D-3  
-D. A-3, B-1, C-4, D-2  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** A-2, B-1, C-4, D-3.
-
-**Logic:** NIV is in Pune, NDRI is in Karnal, CFTRI is in Mysuru, and NEERI is in Nagpur.
-
-</details>
-
-**Q10.**
-
-With reference to traditional seasons and agricultural practices in northern India, consider the following statements:
-
-1. **Zaid crops** like watermelon, muskmelon, and cucumber are grown in the hot summer months (*Grishma*).
-2. Light winter rainfall brought by Western Disturbances during *Shishira* is called **Mahawat**, which is highly beneficial for wheat.
-3. *Hemanta* is the hottest season of the year characterized by *Loo* winds.
-
-Which of the statements given above are correct?
-
-A. 1 and 2 only  
-B. 2 and 3 only  
-C. 1 and 3 only  
-D. 1, 2 and 3  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Statements 1 and 2 are correct.
-
-**Logic:** Zaid crops are grown in Grishma (summer). Winter rainfall from Western Disturbances is Mahawat, aiding Rabi crops. Statement 3 is false because Hemanta is pre-winter (cool); Grishma is the hot season with *Loo* winds.
-
-</details>
-
-**Q11.**
-
-Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Wool, silk, and cotton textiles are biodegradable, whereas polyester and nylon fabrics are non-biodegradable.  
-Reason (R): Natural fibres are composed of biopolymers (proteins and cellulose) for which saprophytic decomposers possess specific hydrolytic enzymes, whereas synthetic petrochemical polymers lack these recognition linkages.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, and (R) is the correct explanation of (A)  
-B. Both (A) and (R) are true, but (R) is not the correct explanation of (A)  
-C. (A) is true, but (R) is false  
-D. (A) is false, but (R) is true  
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Both (A) and (R) are true, and (R) correctly explains (A).
-
-**Logic:** Wool and silk are keratin/fibroin proteins, and cotton is cellulose; decomposer bacteria and fungi secrete proteases and cellulases to break them down. Synthetic fabrics (polyester, nylon) resist microbial enzymatic breakdown.
-
-</details>
-
-**Q12.**
-Match List-I with List-II and select the correct answer using the code given below the lists:
-
-**Research Institute ↔ City In Up**
-
-| List-I (Research Institute) | List-II (City in UP) |
-|---|---|
-| A. Central Drug Research Institute (CDRI) | 1. Izatnagar, Bareilly |
-| B. Indian Veterinary Research Institute (IVRI) | 2. Varanasi |
-| C. Indian Institute of Vegetable Research (IIVR) | 3. Lucknow |
-| D. Indian Grassland and Fodder Research Institute (IGFRI) | 4. Jhansi |
-
-*Row order is not the answer code.*
-
-A. 3 1 2 4
-
-B. 1 3 2 4
-
-C. 3 2 1 4
-
-D. 3 1 4 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Code **3 1 2 4**.
-
-**Logic:** A → 3 (Central Drug Research Institute (CDRI) ↔ Lucknow) B → 1 (Indian Veterinary Research Institute (IVRI) ↔ Izatnagar, Bareilly) C → 2 (Indian Institute of Vegetable Research (IIVR) ↔ Varanasi) D → 4 (Indian Grassland and Fodder Research Institute (IGFRI) ↔ Jhansi). Trap: treating table row order as the answer code.
-
-</details>
-

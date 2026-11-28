@@ -31,7 +31,7 @@ hide:
 
 6. **Tesla ($T$)**: SI unit of magnetic flux density ($B$-field). $1\text{ T} = 1\text{ Wb/m}^2 = 1\text{ N}/(A\cdot m) = 1\text{ kg}\cdot s^{-2}\cdot A^{-1} = 10^4\text{ Gauss}$.
 
-7. **Electrical Resistivity ($\rho$)**: SI unit is **Ohm-metre** ($\Omega\cdot m$), from $R = \rho l / A \implies \rho = RA/l$.
+7. **Electrical Resistivity ($\rho$)**: SI unit is **Ohm-metre** ($\Omega\cdot m$), from $R = \rho l / A ⇒ \rho = RA/l$.
 
 8. **Capacitance**: SI unit is Farad ($F = C/V$). (Note: Faraday is a unit of electric charge: $1\text{ Faraday} \approx 96,485\text{ C}$).
 
@@ -53,7 +53,7 @@ hide:
     - Nanometre ($nm$): $10^{-9}\text{ m} = 10^{-7}\text{ cm} = 10\text{ \AA}$. $1\text{ metre} = 10^9\text{ nm}$.
     - Micron (Micrometre, $\mu m$): $10^{-6}\text{ m} = 10^{-4}\text{ cm} = 10^{-3}\text{ mm} = 1/1000\text{ mm}$ (cell dimensions).
 
-16. **Height of a 6-foot tall person**: $1\text{ ft} = 0.3048\text{ m} \approx 30.5 \times 10^7\text{ nm} \implies 6\text{ ft} = 6 \times 30.5 \times 10^7\text{ nm} = 183 \times 10^7\text{ nm}$.
+16. **Height of a 6-foot tall person**: $1\text{ ft} = 0.3048\text{ m} \approx 30.5 \times 10^7\text{ nm} ⇒ 6\text{ ft} = 6 \times 30.5 \times 10^7\text{ nm} = 183 \times 10^7\text{ nm}$.
 
 17. **Mass Units Conversion**: $1\text{ kg} = 10^3\text{ g}$; $1\text{ mg} = 10^{-3}\text{ g}$; $1\text{ }\mu g = 10^{-6}\text{ g}$; $1\text{ ng} = 10^{-9}\text{ g}$; $1\text{ pg (picogram)} = 10^{-12}\text{ g}$; $1\text{ fg (femtogram)} = 10^{-15}\text{ g}$.
 
@@ -153,8 +153,7 @@ hide:
 | **1795** | French Metric System | Established base-10 decimal measurement; defined metre as 1/10,000,000 of Earth's quadrant. |
 | **1875** | Treaty of the Metre | Signed by 17 nations in Paris; established BIPM at Sèvres to maintain world reference standards. |
 | **1960** | 11th CGPM (Paris) | Formally adopted the **SI System of Units** replacing the older CGS and FPS systems. |
-| **1967** | 13th CGPM | Defined the **Second** based on $\Delta 
-u_{	ext{Cs}} = 9,192,631,770	ext{ Hz}$ of Caesium-133. |
+| **1967** | 13th CGPM | Defined the **Second** based on $\Delta u_{	ext{Cs}} = 9,192,631,770	ext{ Hz}$ of Caesium-133. |
 | **1983** | 17th CGPM | Locked the **Metre** to the universal speed of light ($c = 299,792,458	ext{ m/s}$). |
 | **2019** | 26th CGPM | Terminated reliance on physical artifacts; locked Kilogram, Ampere, Kelvin, and Mole to constants. |
 

@@ -1,36 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 9 — Scientists, Discoveries, Defence & Space Technology, and Applications of Physics — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🔬 Science & Technology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 9 — Scientists, Discoveries, Defence & Space Technology, and Applications of Physics</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| Concept A | Concept B | Razor-Sharp Distinguishing Criteria & Common Traps |
-| :--- | :--- | :--- |
-| **Ballistic Missile** | **Cruise Missile** | Ballistic missiles (e.g., Prithvi, Agni) are rocket-powered during initial boost phase only, leave the atmosphere, and follow an unpowered arcing gravitational trajectory. Cruise missiles (e.g., BrahMos, Nirbhay) are jet-propelled continuously throughout flight, remain within the atmosphere, and fly at low altitudes following terrain contours. |
-| **BrahMos** | **Nirbhay** | BrahMos is a **supersonic** cruise missile (Mach 2.8–3.0, range 290–500 km) using a liquid ramjet engine. Nirbhay is a **subsonic** cruise missile (Mach 0.7, range 1,000 km) using a turbofan engine. |
-| **Endo-atmospheric** | **Exo-atmospheric** | Endo-atmospheric refers to interceptions occurring **inside Earth's atmosphere** (altitude < 30 km, e.g., AAD / Ashwin). Exo-atmospheric refers to interceptions occurring **outside the sensible atmosphere** in space (altitude > 50 km, e.g., PAD / Prithvi Air Defence). |
-| **MTCR** | **HCoC** | MTCR (1987, 35 partners) is an informal export control cartel targeting delivery systems carrying $\ge 500\text{ kg}$ payload over $\ge 300\text{ km}$. HCoC (2002, 145 states) is a multilateral transparency code requiring pre-launch notifications of ballistic missiles and space rockets. |
-| **Australia Group** | **Wassenaar Arrangement** | Australia Group (1985, 43 members) controls exports of **chemical and biological agents** and dual-use equipment. Wassenaar Arrangement (1996, 42 states) controls exports of **conventional arms and dual-use technologies**. |
-| **Homi Bhabha** | **Vikram Sarabhai** | Dr. Homi J. Bhabha = Father of the **Indian Nuclear Program** (TIFR, BARC). Dr. Vikram Sarabhai = Father of the **Indian Space Program** (PRL, TERLS, ISRO). |
-| **A.P.J. Abdul Kalam** | **Satish Dhawan** | Kalam = Project Director of **SLV-3**; Chief Architect of **IGMDP** (Prithvi, Agni, Trishul, Akash, Nag); 11th President. Dhawan = Longest-serving ISRO Chairman; built satellite communications; spaceport **SDSC SHAR** named in his honor. |
-| **Discovery** | **Invention** | Discovery uncovers a pre-existing natural phenomenon or law (e.g., Röntgen discovered X-rays; Fleming discovered Penicillin; Raman discovered Raman scattering). Invention creates a man-made machine or synthetic device that does not exist in nature (e.g., Bell invented the telephone; Maiman invented the laser; Edison invented the light bulb). |
-| **Einstein's Nobel Prize** | **Theory of Relativity** | Einstein won the 1921 Nobel Prize in Physics **strictly for the Law of the Photoelectric Effect**, *not* for the Theory of Relativity. |
-| **Ramjet** | **Scramjet** | Ramjet decelerates air to **subsonic** velocities inside the combustion chamber (optimal at Mach 2–5). Scramjet maintains **supersonic** airflow throughout the entire combustor (optimal at **> Mach 6**). |
-| **NavIC** | **GPS / Galileo** | NavIC is a **regional** navigation system (7 satellites covering India + 1,500 km). GPS and Galileo are **global** navigation constellations (24+ satellites in Medium Earth Orbit). |
-| **Comet Orbit** | **Asteroid Orbit** | Asteroids have relatively circular orbits primarily in the Asteroid Belt between Mars and Jupiter. Comets follow **highly elongated, eccentric elliptical orbits**; comet tails always point **away from the Sun** due to solar wind and radiation pressure. |
-
----
-
-### Table 1: India's Missile Arsenal & Strategic Delivery Fleet
+## Table 1: India's Missile Arsenal & Strategic Delivery Fleet
 
 | Missile System | Type / Category | Propulsion & Stages | Operational Range | Warhead Capacity | Strategic Highlights & Induction Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -53,7 +23,7 @@ hide:
 
 ---
 
-### Table 2: Multilateral Export Control Regimes & Disarmament Treaties
+## Table 2: Multilateral Export Control Regimes & Disarmament Treaties
 
 | Regime / Treaty | Established | Core Mandate & Control Focus | Total Members | India's Status & Crucial Key Points |
 | :--- | :--- | :--- | :--- | :--- |
@@ -69,7 +39,7 @@ hide:
 
 ---
 
-### Table 3: Landmark Bilateral & Multilateral Military Exercises
+## Table 3: Landmark Bilateral & Multilateral Military Exercises
 
 | Exercise Name | Partner Nation(s) | Service Branch | Typical Locations & Must-Score Significance |
 | :--- | :--- | :--- | :--- |
@@ -89,7 +59,7 @@ hide:
 
 ---
 
-### Table 4: Key Inventions, Inventors, Years & Operating Principles
+## Table 4: Key Inventions, Inventors, Years & Operating Principles
 
 | Invention | Inventor(s) | Year / Origin | Underlying Scientific Principle / Operating Law | Key Must-Score Angle |
 | :--- | :--- | :--- | :--- | :--- |
@@ -112,7 +82,7 @@ hide:
 
 ---
 
-### Table 5: India's Polar & Deep Ocean Exploration Stations & Missions
+## Table 5: India's Polar & Deep Ocean Exploration Stations & Missions
 
 | Station / Mission | Region / Sea | Year Commissioned | Coordinating Body / Location | Key Mandate & Features |
 | :--- | :--- | :--- | :--- | :--- |
@@ -126,7 +96,7 @@ hide:
 
 ---
 
-### Table 6: Nanotechnology Dimensions, Confinements & 4 Generations
+## Table 6: Nanotechnology Dimensions, Confinements & 4 Generations
 
 | Generation / Category | Dimensional Confinement | Examples & Materials | Core Mechanical / Physical Feature |
 | :--- | :--- | :--- | :--- |
@@ -140,7 +110,7 @@ hide:
 
 ---
 
-### Table 7: Premier National Research Institutions, Locations & Mandates
+## Table 7: Premier National Research Institutions, Locations & Mandates
 
 | Institution Name | Acronym | Headquarters / Location | Founding Architect / Key Milestone | Primary Mandate |
 | :--- | :--- | :--- | :--- | :--- |
@@ -159,7 +129,7 @@ hide:
 
 ---
 
-### Table 8: Interdisciplinary Scientific Disciplines & Core Principles
+## Table 8: Interdisciplinary Scientific Disciplines & Core Principles
 
 | Discipline | Defining Pioneer / Year | Core Subject Matter & Domain | Must-Score Importance / Real-World Application |
 | :--- | :--- | :--- | :--- |
@@ -171,432 +141,3 @@ hide:
 | **Degenerate Astronomy** | R.H. Fowler / S. Chandrasekhar | White dwarfs supported by electron degeneracy pressure ($M < 1.44 M_\odot$). | Final evolutionary stage of low-to-intermediate mass stars. |
 
 ---
-
-## Bilingual Terminology -- Scientists, Discoveries and Applications
-
-| English Term | Hindi Term | Key Anchor |
-|---|---|---|
-| **Discovery** (खोज) | खोज | First observation/finding of a natural phenomenon |
-| **Invention** (आविष्कार) | आविष्कार | Creation of a new device, method or process |
-| **Nobel Prize** (नोबेल पुरस्कार) | नोबेल पुरस्कार | Highest international prize in Physics, Chemistry, Medicine, Literature, Peace, Economics |
-| **Scientific Theory** (वैज्ञानिक सिद्धांत) | वैज्ञानिक सिद्धांत | Well-tested explanation supported by experimental evidence |
-| **Scientific Law** (वैज्ञानिक नियम) | वैज्ञानिक नियम | Statement describing consistent natural phenomenon (e.g., Newton's Laws) |
-| **Telescope** (दूरदर्शी) | दूरबीन / दूरदर्शी | Optical instrument to observe distant objects; Galileo (1609) |
-| **Microscope** (सूक्ष्मदर्शी) | सूक्ष्मदर्शी | Optical instrument to view tiny objects; Hans Janssen (1590s) |
-| **Vaccine** (टीका) | टीका | Smallpox vaccine = Edward Jenner (1796); concept of immunisation |
-| **Penicillin** (पेनिसिलिन) | पेनिसिलिन | First antibiotic; Alexander Fleming (1928); *Penicillium notatum* |
-| **X-ray** (एक्स-रे) | एक्स-रे | Discovered by Wilhelm Roentgen (1895); Nobel 1901 |
-| **Electron** (इलेक्ट्रॉन) | इलेक्ट्रॉन | Discovered by J.J. Thomson (1897) |
-| **Proton** (प्रोटॉन) | प्रोटॉन | Discovered by Rutherford (1917) |
-| **Neutron** (न्यूट्रॉन) | न्यूट्रॉन | Discovered by James Chadwick (1932) |
-| **DNA Double Helix** (डीएनए दोहरा कुण्डल) | डीएनए दोहरी कुण्डली | Watson and Crick (1953); Rosalind Franklin's X-ray |
-| **Periodic Table** (आवर्त सारणी) | आवर्त सारणी | Dmitri Mendeleev (1869); arranged elements by atomic mass |
-| **Gravity** (गुरुत्व) | गुरुत्वाकर्षण | Isaac Newton; apple falling story; Universal Law of Gravitation (1687) |
-
----
-
-## One-Liner Revision -- Key Scientists and Their Discoveries
-
-| # | Scientist | Discovery/Invention | Year |
-|---|---|---|---|
-| 1 | **Isaac Newton** | Laws of Motion + Law of Gravitation | 1687 |
-| 2 | **Galileo Galilei** | Telescope (improved); heliocentrism; laws of falling bodies | 1609 |
-| 3 | **Charles Darwin** | Theory of Evolution by Natural Selection | 1859 |
-| 4 | **Wilhelm Roentgen** | X-rays (Nobel 1901) | 1895 |
-| 5 | **Henri Becquerel** | Radioactivity (Nobel 1903) | 1896 |
-| 6 | **Marie Curie** | Polonium + Radium; 2 Nobel prizes (1903, 1911) | 1898 |
-| 7 | **J.J. Thomson** | Electron (Nobel 1906); plum pudding model | 1897 |
-| 8 | **Ernest Rutherford** | Nuclear model of atom; proton (Nobel 1908) | 1911 |
-| 9 | **Niels Bohr** | Atomic model with electron shells (Nobel 1922) | 1913 |
-| 10 | **Albert Einstein** | Special Relativity (E=mc2); Photoelectric effect (Nobel 1921) | 1905 |
-| 11 | **Dmitri Mendeleev** | Periodic Table of Elements (1869) | 1869 |
-| 12 | **James Chadwick** | Neutron (Nobel 1935) | 1932 |
-| 13 | **Enrico Fermi** | First nuclear reactor (Chicago Pile-1, 1942) | 1942 |
-| 14 | **Alexander Fleming** | Penicillin (Nobel 1945 with Chain and Florey) | 1928 |
-| 15 | **Watson and Crick** | DNA double helix structure (Nobel 1962) | 1953 |
-| 16 | **Frederick Sanger** | Insulin protein sequence (Nobel 1958); DNA sequencing (Nobel 1980) | 1953/80 |
-| 17 | **Kary Mullis** | PCR (Polymerase Chain Reaction) (Nobel 1993) | 1983 |
-| 18 | **Tim Berners-Lee** | World Wide Web (WWW) | 1989 |
-| 19 | **C.V. Raman** | Raman Effect (Nobel 1930); first Asian Nobel in Science | 1928 |
-| 20 | **S. Chandrasekhar** | Chandrasekhar limit for white dwarfs (Nobel 1983) | 1930 |
-| 21 | **Homi J. Bhabha** | Founded India's nuclear programme; TIFR, BARC | 1940s-60s |
-| 22 | **Vikram Sarabhai** | Father of Indian Space Programme; ISRO founder | 1969 |
-| 23 | **A.P.J. Abdul Kalam** | IGMDP; Agni/Prithvi missiles; "Missile Man of India" | 1980s-90s |
-| 24 | **M.S. Swaminathan** | Green Revolution in India; HYV seeds; "Father of Green Revolution India" | 1960s |
-| 25 | **Har Gobind Khorana** | Genetic code cracking (Nobel 1968, Medicine) | 1968 |
-| 26 | **Yellapragada SubbaRow** | Folic acid, methotrexate, aureomycin | 1930s-40s |
-| 27 | **Edward Jenner** | Smallpox vaccine (first vaccine) | 1796 |
-| 28 | **Louis Pasteur** | Germ Theory; pasteurisation; rabies vaccine | 1860s-80s |
-| 29 | **Robert Koch** | Identified TB (*Mycobacterium tuberculosis*) (Nobel 1905) | 1882 |
-| 30 | **Gregor Mendel** | Laws of Heredity ("Father of Genetics"); pea plant experiments | 1865 |
-
----
-
-## Common Traps
-
-| Trap Topic | Common Student Confusion / Mistake | Accurate Must-Score Reality & Razor-Sharp Rule |
-| :--- | :--- | :--- |
-| **Einstein's Nobel Prize** | Believing Einstein received the Nobel Prize for the Theory of Relativity. | Einstein was awarded the 1921 Nobel Prize **strictly for the Law of the Photoelectric Effect** ($E_k = h\nu - \phi$). Relativity was omitted due to contemporary committee debates. |
-| **BrahMos Range & Category**| Calling BrahMos a ballistic missile or assuming its range was always 500 km. | BrahMos is a **supersonic cruise missile** (Mach 2.8–3.0). Its range was originally capped at **290 km** under MTCR guidelines, and only extended to **450–500 km** after India's MTCR entry in 2016. |
-| **Agni-V MIRV Test** | Confusing Agni-V's first launch with Mission Divyastra. | Agni-V was first test-fired in 2012. **Mission Divyastra (11 March 2024)** was specifically the maiden test of Agni-V equipped with **Multiple Independently Targetable Re-entry Vehicles (MIRV)**. |
-| **Pralay vs Prithvi** | Confusing Pralay with the older Prithvi missile. | Prithvi is a liquid-fueled ballistic missile developed in the 1980s under IGMDP. Pralay is a modern, solid-fueled **quasi-ballistic battlefield missile** (150–500 km) capable of evasive mid-course maneuvers. |
-| **Mitra Shakti vs Sampriti** | Confusing Mitra Shakti (Sri Lanka) with Sampriti (Bangladesh). | **Mitra Shakti** is strictly with **Sri Lanka**. **Sampriti** is with **Bangladesh**. **Maitree** is with **Thailand**. |
-| **Geostationary Altitude** | Confusing 35,786 km with 22,236 km. | The altitude is **$35,786\text{ km}$**, which equals **$22,236\text{ miles}$**. Must-Score stems deliberately swap units to trap candidates! |
-| **NavIC Orbit Breakdown** | Believing all 7 NavIC satellites are in geostationary orbits. | NavIC comprises **3 in Geostationary Orbit (GEO)** and **4 in inclined Geosynchronous Orbit (GSO)**. |
-| **First Indian Satellite** | Confusing Aryabhata with Rohini or APPLE. | **Aryabhata (1975)** was India's 1st artificial satellite (launched from USSR). **Rohini RS-1 (1980)** was India's 1st satellite launched by an indigenous Indian rocket (SLV-3). **APPLE (1981)** was India's 1st experimental geostationary communication satellite. |
-| **New START Expiry** | Believing New START is still active or valid until 2030. | New START **officially expired on 5 February 2026** without renewal. Russia suspended participation in February 2023. |
-| **NATO Membership Count** | Remembering NATO as having 30 members. | NATO now has **32 members** following Finland's accession (31st in 2023) and Sweden's accession (32nd on 7 March 2024). |
-| **Pycnocline vs Thermocline** | Confusing density gradient with temperature gradient in oceanography. | **Pycnocline** is strictly the zone of rapid **density** change. **Thermocline** is the zone of rapid **temperature** change. |
-| **National Science Day Date** | Assuming National Science Day marks Sir C.V. Raman's birthday. | National Science Day (**28 February**) marks the discovery of the **Raman Effect (1928)**. Raman's birthday was **7 November 1888**! |
-| **Polar Research Station Locations** | Placing Himadri in Antarctica or Bharati in the Arctic. | **Himadri** and **IndARC** are in the **Arctic (Svalbard, Norway)**. **Dakshin Gangotri, Maitri, and Bharati** are in **Antarctica**. |
-| **Nanotechnology in Nature** | Believing nanoparticles are exclusively synthetic and never occur naturally. | Interplanetary cosmic dust, volcanic aerosols, and biological viruses are natural nanoparticles. |
-| **OLED vs LCD Flexibility** | Assuming LCD screens can be woven into flexible clothing. | Only **OLED** can be fabricated on flexible plastic substrates and roll-up textiles; LCD requires rigid glass and backlights. |
-| **Fissile Materials: Hiroshima vs Nagasaki** | Confusing the core fissile materials of the 1945 atomic bombs. | **Little Boy** (Hiroshima) used **Uranium-235**. **Fat Man** (Nagasaki) used **Plutonium-239**. |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Mission Divyastra (Agni-V MIRV Test, 11 March 2024):
-- **Exam Anchor:** Agni Prime (Agni P) Milestones (2024–2025):
-- **Exam Anchor:** Pralay Quasi-Ballistic Missile Salvo Launch (31 December 2025):
-- **Exam Anchor:** RudraM-II Air-to-Surface Anti-Radiation Missile (29 May 2024):
-- **Exam Anchor:** BrahMos Supersonic Cruise Missile Export Milestones (2024–2026):
-- **Exam Anchor:** Phase-II Ballistic Missile Defence (BMD) System (24 July 2024):
-- **Exam Anchor:** Akashteer Air Defence Command & Control System (2024–2025):
-- **Exam Anchor:** VSHORADS (Very Short Range Air Defence System):
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** Ans: A.** Avani Chaturvedi
-</details>
-
-**Q-ST144. U.P.P.C.S (Pre) 2002**
-
-Which of the following statements is not true with
-
-regard to the F-18 Super Hornet?
-
- (a) It is a fighter plane, which is built by U.S. aerospace
-
-company.
-
-(b) It can be used during both night and day.
-
-(c) Worldwide eight countries are using it in Air Force.
-
-(d) It is built by HAL with the help of Boeing company.
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** F-18 Super Hornet is an American fighter plane, which is built by Boeing (a U.S.
-
-**Ans: C.** Worldwide eight countries are using it in Air Force
-</details>
-
-**Q2.** Ans: B.** Joint Naval Exercise Conducted by India and Sri Lanka
-</details>
-
-**Q-ST150. UPPCS (Pre) 2025**
-
-Joint special forces exercise ‘KHANJAR-XII’ was
-
-held in March 2025 between India and which of the
-
-following Countries ?
-
-1. Russia 2. Turkmenistan
-
-3. Kyrgyzstan 4. Mongolia
-
-Select the correct answer from the code given below :
-
-Code :
-
-(a) 2 and 3 (b) 3 and 4
-
-CLICK HERE - JOIN @APNAPDFS
-
-Join @Apnapdfs
-
-G–295 General Studies General Science
-
-(c) Only 3 (d) Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** ‘Khanjar-XII’ was a bilateral joint special forces exercise held from 10-23 March, 2025 in Kyrgyzstan, between India and Kyrgyzstan.
-
-**Ans: C.** Only 3 (d) Only 1
-</details>
-
-**Q3.** Ans: A.** Galileo (b) Gutenberg
-</details>
-
-**Q-ST153. UPPCS (Pre) 2005**
-
-Wilhelm Roentgen invented –
-
-(a) Radio (b) X-Ray Machine
-
-(c) Electric Bulb (d) Electric Motor
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** X-Ray Machine
-</details>
-
-**Q4.** Ans: C.** Daimler (d) Charles
-</details>
-
-**Q-ST155. UPPCS (Pre) 1992**
-
-Match the following in the correct order –
-
-A. Radium 1. Alexander Fleming
-
-B. Penicillin 2. Madam Curie
-
-C. X-Ray 3. Edward Jenner
-
-D. Measles 4. W.C. Roentgen
-
-Code :
-
-A B C D
-
-(a) 2 1 4 3
-
-(b) 2 3 4 1
-
-(c) 3 4 1 2
-
-(d) 4 1 2 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Radium was discovered by Pierre Curie and Madam Curie in 1898.
-
-**Ans: A.** Radium 1.
-</details>
-
-**Q5.** Ans: C.** February, 28 (d) January, 30
-</details>
-
-**Q-ST165. UPPCS (Pre) 1991**
-
-Whose birth centenary was celebrated in the year
-
-1988?
-
-(a) Charles Darwin
-
-(b) Einstein's Theory of Relativity
-
-(c) Mathematician Ramanujan
-
-(d) C.V. Raman
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches C.V.
-
-**Ans: D.** C.V.
-</details>
-
-**Q6.** Ans: B.** Only 2
-</details>
-
-**Q-ST177. Who is the author of 'Nuclear Reactor Time Bomb' :**
-- (A) C.C. Park
-- (B) E. P. Odum
-- (C) S.. Polasky
-- (D) Takashi Hirose
-*[U.P.P.C.S. (Pre) 2011]*
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Takashi Hirose is the author of the Book 'Nuclear Reactor Time Bomb' which he wrote in 2010.
-
-**Ans: D.** Takashi Hirose
-</details>
-
-**Q7.** Ans: D.** 3 1 4 2
-</details>
-
-**Q-ST179. Which of the following pair is used to form the terminals of normal torch cell?**
-- (A) Zinc – Carbon
-- (B) Copper – Zinc
-- (C) Zinc – Cadmium
-- (D) Carbon – Copper
-*[U.P.P.C.S. (Mains) 2010]*
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Generally, dry cells are used in the torch, whose anode is made up of zinc while the cathode is made up of carbon.
-
-**Ans: A.** Zinc – Carbon
-</details>
-
-**Q8.** Ans: B.** Samudrayaan
-</details>
-
-**Q-ST190. Which of the following is not correctly matched –**
-- (A) Isobar – Pressure Air
-- (B) Isoheight – Height
-- (C) Isohaline – Snowfall
-- (D) Isobath – Depth
-*[U.P. U.D.A./L.D.A. (Pre) 2001]*
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Isohaline is a line drawn on a map or chart to indicate connecting points of equal salinity in the ocean.
-
-**Ans: C.** Isohaline – Snowfall
-</details>
-
-**Q9.** Ans: B.** 4 3 2 1
-</details>
-
-**Q-ST203. A carbon microphone is best used in –**
-- (A) Dynamo
-- (B) Telephone
-- (C) Transformer
-- (D) None of these
-*[U.P.P.C.S. (Mains) 2009]*
-<details>
-<summary>Show answer</summary>
-
-**Logic:** A microphone is acoustic to electric transducer or sensor that converts sound into an electrical signal.
-
-**Ans: B.** Telephone
-</details>
-
-**Q10.** Ans: C.** 3 4 2 1
-</details>
-
-**Q-ST211. The principle of atom bomb is based on –**
-- (A) Nuclear fission
-- (B) Nuclear fusion
-- (C) Nuclear spallation
-- (D) None of these
-*[U.P. U.D.A./L.D.A. (Pre) 2007]*
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Nuclear fission.
-
-**Ans: A.** Nuclear fission
-</details>
-
-**Q11.** Ans: B.** 1930
-</details>
-
-**Q-ST3. UKPCS Pre 2016**
-
-Who discovered the laws of planetary motion?
-- (A) Galileo Galilei
-- (B) Johannes Kepler
-- (C) Nicolaus Copernicus
-- (D) Isaac Newton
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** (B) Johannes Kepler
-
-**Ans: B.** Johannes Kepler
-</details>
-
-**Q12.** Ans: C.** Spirit (d) Vanguard
-</details>
-
-**Q-ST20. Uttarakhand P.C.S. (Pre) 2024**
-
-Mission 'Divyastra' is related to which of the following?
-
-(a) MIRV Technology
-
-(b) Prithvi Missile System
-
-(c) Mounted Gun System
-
-(d) Reconnaissance Vehicle (wheeled)
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Mission Divyastra, the first flight test of indigenously developed Agni-V missile with Multiple Independently Targetable Re-entry Vehicle (MIRV) technology was successfully conducted by the Defence Research and Developm…
-
-**Ans: A.** MIRV Technology
-</details>
-
-**Q13.** Ans: B.** India does not support negotiations in the CD on
-</details>
-
-**Q-ST26. Uttarakhand U.D.A./L.D.A. (Pre) 2007**
-
-Who invented Steam Engine?
-
-(a) Robert Watson (b) James Watt
-
-(c) William Harvey (d) None of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The creation of steam engine began in late 17th century.
-
-**Ans: B.** James Watt
-</details>
-
-**Q14.** Ans: B.** 1969
-</details>
-
-**Q-ST9. IAS Pre 2012**
-
-Who among the following proved theoretically that black holes emit thermal radiation?
-- (A) Albert Einstein
-- (B) Stephen Hawking
-- (C) Subrahmanyan Chandrasekhar
-- (D) Roger Penrose
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** (B) Stephen Hawking
-
-**Ans: B.** Stephen Hawking
-</details>
-
-**Q15.** Ans: C.** 1954
-</details>
-
-**Q-ST11. M.P.P.C.S. (Pre) 2019**
-
-Who was the father of Indian Space Programme?
-
-(a) Dr. Vikram Ambalal Sarabhai
-
-(b) Dr. Satish Dhawan
-
-(c) Dr. Homi J. Bhabha
-
-(d) Dr. Krishnaswami Kasturirangan
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Dr.
-
-**Ans: A.** Dr.
-</details>

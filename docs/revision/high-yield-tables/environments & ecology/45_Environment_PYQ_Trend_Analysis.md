@@ -1,47 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 45 — Environment (पर्यावरण) PYQ Trend Analysis — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🌿 Environment & Ecology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 45 — Environment (पर्यावरण) PYQ Trend Analysis</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| A | B | Distinguishing Fact / Correct Match | Hindi Terminology |
-|---|---|-------------------------------------|-------------------|
-| **UPPCS Direct Questions** | **2024–2025 Multi-Statement Format** | Historical single-line factual recall questions vs modern complex Assertion-Reasoning, 4-statement matching, and chronological order puzzles | प्रत्यक्ष स्मृति प्रश्न / बहु-कथनीय कूट प्रारूप |
-| **Dedicated Environment Questions** | **True Environmental Weightage** | Official subject classification (~10–12 questions) vs actual interdisciplinary paper presence (~18–22 questions when counting geography/economy overlaps) | प्रत्यक्ष पर्यावरण प्रश्न / वास्तविक विषय भारांक |
-| **MISHTI Scheme (2023)** | **Mangrove Alliance for Climate (2022)** | Indian Union Budget 2023–24 programme for coastline mangrove plantation via MGNREGA/CAMPA vs international climate initiative launched by UAE and Indonesia at COP27 Sharm el-Sheikh | मिष्टी योजना (बजट 2023) / मैंग्रोव गठबंधन (MAC) |
-| **Nokrek Biosphere Reserve** | **Keibul Lamjao National Park** | Biosphere Reserve located in Garo Hills, **Meghalaya** (zero BRs in UP) vs floating National Park on Loktak Lake, **Manipur** | नोकरेक (मेघालय) / केइबुल लामजाओ (मणिपुर) |
-| **Kigali Amendment (2016)** | **Paris Agreement (2015)** | Binding phase-down of Hydrofluorocarbons (HFCs) under the Montreal Protocol vs global climate framework under UNFCCC capping warming at 1.5°C | किगाली संशोधन (एचएफसी कटौती) / पेरिस समझौता |
-| **Stockholm 1972** | **Stockholm 2001** | First UN global conference on the environment giving birth to UNEP vs binding international treaty banning Persistent Organic Pollutants (POPs) | स्टॉकहोम सम्मेलन (1972) / स्टॉकहोम संधि (2001) |
-| **National Green Tribunal (NGT)** | **Central Pollution Control Board (CPCB)** | Specialized judicial tribunal established under NGT Act 2010 for environmental disputes vs statutory executive regulatory board established under Water Act 1974 | राष्ट्रीय हरित अधिकरण (न्यायिक) / सीपीसीबी (कार्यकारी बोर्ड) |
-
----
-
-### Trend locks
-
-| Item | Lock |
-|------|------|
-| Typical tagged marks | ~**15–20**/year (not 8–10) |
-| Peak / recent strong | **2023** ~25; **2025** ~19 |
-| Hottest clusters | SDGs → pollution → ecology/ecosystem |
-| Also hot | Climate · wildlife · biodiversity · BR · ISFR · Ramsar–UP |
-| 2025 format shift | ~2/3 multi-statement / A/R / Match / NOT |
-| LiFE / MISHTI years | COP26’21→Jun’22 / Budget **2023** |
-| DPAP / Net zero / GEF | **1973** / **2070** / **1991** |
-| UP negatives | Rudrasagar Tripura · Sultanpur Haryana · no UP BR · Nokrek≠Manipur |
-| Montreal / Kyoto–Paris | Ozone / climate |
-
----
-
-## How to Use This File
+## Table 1: How to Use This File
 
 | When | Read what | Time |
 |------|-----------|------|
@@ -52,7 +11,7 @@ hide:
 
 ---
 
-## 45.1 Volume Trend — Environment Weight Over Years
+## Table 2: 45.1 Volume Trend — Environment Weight Over Years
 
 | Year | Env-tagged Qs | ~% of 150 Q paper | Notes |
 |------|---------------|-------------------|-------|
@@ -67,7 +26,7 @@ hide:
 
 ---
 
-### Broad Environment Footprint (Tagged + Cross-Subject)
+## Table 3: Broad Environment Footprint (Tagged + Cross-Subject)
 
 | Year | Tagged Env | + Env-adjacent in other subjects | Broad total |
 |------|------------|----------------------------------|-------------|
@@ -82,7 +41,7 @@ hide:
 
 ---
 
-### Tier 1 — Must Master (highest PYQ hits)
+## Table 4: Tier 1 — Must Master (highest PYQ hits)
 
 | Rank | PYQ hits | Your topic file | What UPPCS keeps asking |
 |------|----------|-----------------|-------------------------|
@@ -94,7 +53,7 @@ hide:
 
 ---
 
-### Tier 2 — Rising Fast (2023–25 surge)
+## Table 5: Tier 2 — Rising Fast (2023–25 surge)
 
 | Topic file | Δ vs 2018–20 | pattern |
 |------------|--------------|--------------|
@@ -109,7 +68,7 @@ hide:
 
 ---
 
-### Tier 3 — Moderate (नरम दल) but Trap-Heavy
+## Table 6: Tier 3 — Moderate (नरम दल) but Trap-Heavy
 
 | Topic file | Trap type |
 |------------|-----------|
@@ -122,7 +81,7 @@ hide:
 
 ---
 
-### All-Time Format Distribution (121 env-tagged Qs)
+## Table 7: All-Time Format Distribution (121 env-tagged Qs)
 
 | Format | Count | Share |
 |--------|-------|-------|
@@ -135,7 +94,7 @@ hide:
 
 ---
 
-### 2025 Environment Paper — Format Breakdown (19 Qs)
+## Table 8: 2025 Environment Paper — Format Breakdown (19 Qs)
 
 | Format | 2025 count | Share |
 |--------|------------|-------|
@@ -147,8 +106,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Scheme/Concept ↔ Correct Year ↔ Common Trap
+## Table 9: Scheme/Concept — Correct Year — Common Trap
 
 | Scheme/Concept | Correct year | Common trap |
 |--------------|--------------|-------------|
@@ -162,8 +120,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Year ↔ Q# ↔ Trap Tested
+## Table 10: Year — Q# — Trap Tested
 
 | Year | Q# | Trap tested |
 |------|-----|-------------|
@@ -177,8 +134,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Year ↔ Q# ↔ Subject
+## Table 11: Year — Q# — Subject
 
 | Year | Q# | Subject | Env concept |
 |------|-----|---------|-------------|
@@ -188,8 +144,7 @@ hide:
 
 ---
 
-
-### Major Seaports & Coastal Trade Hubs
+## Table 12: Major Seaports & Coastal Trade Hubs
 
 | Report / Data | Publisher | PYQ year |
 |---------------|-----------|----------|
@@ -203,8 +158,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Q# ↔ Format ↔ Topic Cluster
+## Table 13: Q# — Format — Topic Cluster
 
 | Q# | Format | Topic cluster | Subtopic / concept |
 |----|--------|---------------|-------------------|
@@ -230,7 +184,7 @@ hide:
 
 ---
 
-### 2025 Cluster Weights
+## Table 14: 2025 Cluster Weights
 
 | Cluster | Qs | Your files |
 |---------|-----|------------|
@@ -246,7 +200,7 @@ hide:
 
 ---
 
-## 45.7 Study ROI — Priority Order (Marks per Hour)
+## Table 15: 45.7 Study ROI — Priority Order (Marks per Hour)
 
 | Priority | Topic # | Why (PYQ evidence) | Time alloc. |
 |----------|---------|----------------------|-------------|
@@ -264,7 +218,7 @@ hide:
 
 ---
 
-## 45.8 What's Cooling vs Heating
+## Table 16: 45.8 What's Cooling vs Heating
 
 | ❄️ Cooling (deprioritise standalone prep) | 🔥 Heating (prioritise now) |
 |------------------------------------------|------------------------------|
@@ -278,7 +232,7 @@ hide:
 
 ---
 
-## Master Trap Checklist — Highest PYQ Strike Rate
+## Table 17: Master Trap Checklist — Highest PYQ Strike Rate
 
 | # | Trap | Correct | PYQ evidence |
 |---|------|---------|--------------|
@@ -301,7 +255,7 @@ hide:
 
 ---
 
-## 45.9 Cross-Reference — PYQ Cluster → Topic File
+## Table 18: 45.9 Cross-Reference — PYQ Cluster → Topic File
 
 | If PYQ asks… | Open this file | Section |
 |--------------|----------------|---------|
@@ -320,373 +274,3 @@ hide:
 | Bio-decomposer / stubble | 02 + 40 crossover | Ecology + land degradation |
 
 ---
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** 2023 was the peak tagged year (25 questions). 2025 stayed strong at 19.
-- **Exam Anchor:** 2020 and 2024 dips in tagged count still hide cross-subject environment leakage in Economy and Geography.
-- **Exam Anchor:** DPAP = 1973. India net zero = 2070. GEF = 1991. Montreal = ozone. Kyoto (क्योटो)/Paris = climate.
-- **Exam Anchor:** Early period (2018–20): average 12 questions per paper.
-- **Exam Anchor:** Recent period (2023–25): average 17.7 questions per paper, +47% increase.
-- **Exam Anchor:**  planning rule: budget 15–20 environment marks in every attempt. Treating env as a 8-question afterthought is outdated.
-- **Exam Anchor:** 2020 and 2024 dips are anomalies. Cross-subject env-adjacent questions (Economy reports, Geography protected areas) keep true environment ROI higher than tagged count alone.
-- **Exam Anchor:** 2-statement correct? — Scheme years, treaty purposes, pollution facts
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** With reference to format formula after 2025, which of the following statements is/are correct?
-
-1. Prepare heavily for multi-statement and Match/NOT-matched.
-2. Smaller share of pure direct MCQ recall.
-3. Only one-line HQ recall is enough.
-
-A. 2 and 3 only
-B. 1 and 2 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Only 1 and 2.
-
-**Logic:** Multi-format heavy.
-
-</details>
-
-**Q2.** Match List-I with List-II:
-
-| List-I | List-II |
-|--------|--------|
-| A. LiFE false date | 1. 2019 |
-| B. MISHTI false date | 2. COP25 Madrid |
-| C. GEF year | 3. 1991 |
-
-Code:
-
-A. A-2, B-3, C-1
-B. A-1, B-2, C-3
-C. A-2, B-1, C-3
-D. A-3, B-1, C-2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** A-2, B-1, C-3.
-
-**Logic:** False dates + GEF.
-
-</details>
-
-**Q3.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): 2025 blueprint clusters cover SDGs, current schemes, UP geography traps, ecology indicators, and international reports/funds.
-
-Reason (R): Practice should mirror those clusters — not only isolated date recall.
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** Both true and R explains how to train.
-
-**A/R logic:** Blueprint → practice design.
-
-</details>
-
-**Q4.** Which of the following pairs is/are correctly matched?
-
-1. Climate, wildlife, biodiversity, BRs, forests/ISFR, Ramsar–UP traps stay hot
-2. Volume formula — budget ~15–20 tagged plus cross-subject hits
-3. Planning only 8–10 tagged is still optimal
-
-A. 1, 2 and 3
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1 and 2 only
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** Only 1 and 2.
-
-**Logic:** 8–10 planning outdated.
-
-</details>
-
-**Q5.** Arrange Emissions Gap in trend sheet:
-
-A. UNEP — cross-subject economy–environment fact
-B. IUCN product
-C. Only CGWB
-D. Only Form V
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** UNEP Gap Report.
-
-**Logic:** Cross-subject.
-
-</details>
-
-**Q6.** With reference to mock self-audit ideas, which of the following statements is/are correct?
-
-1. Check scheme year traps.
-2. Check Montreal vs Kyoto.
-3. Check UP negative geography.
-4. Ignore 2-statement format entirely.
-
-A. 1, 2 and 4 only
-B. 1, 2 and 3 only
-C. 2, 3 and 4 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** 1, 2 and 3 only.
-
-**Logic:** Must handle 2-statement.
-
-</details>
-
-**Q7.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Tagged volume rose from ~12 (2018–20) to ~17.7 (2023–25).
-
-Reason (R): 2023 was the peak tagged year at 25.
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Both true; 2023 peak does not itself compute the 2018–20 average.
-
-**A/R logic:** Average rise vs peak year.
-
-</details>
-
-**Q8.** How many of the following treaty splits are trend-critical?
-
-Montreal≠climate; Kyoto/Paris=climate; GEF=1991
-
-A. Only one
-B. Only two
-C. All three
-D. None
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** All three.
-
-**Logic:** Checklist facts.
-
-</details>
-
-**Q9.** Which one of the following correctly states why Practice Zones were reframed?
-
-A. Only to delete A/R
-B. Only to add more Ans A keys
-C. Only to remove Match List
-D. Match 2024–25 multi-format paper — not only thin one-liner recall
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** Multi-format standard.
-
-**Logic:** Meta purpose of this rewrite.
-
-</details>
-
-**Q10.** With reference to hot vs cool, which of the following statements is/are correct?
-
-1. SDGs heating.
-2. Current schemes heating.
-3. Ignoring UP PA traps is safe because tagged count dipped in some years.
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Only 1 and 2.
-
-**Logic:** UP traps stay high-ROI.
-
-</details>
-
-**Q11.** Match List-I with List-II:
-
-| List-I | List-II |
-|--------|--------|
-| A. 2025 tagged | 1. 25 |
-| B. 2023 peak | 2. 19 |
-| C. Outdated plan | 3. Only 8–10 |
-
-Code:
-
-A. A-1, B-2, C-3
-B. A-2, B-1, C-3
-C. A-2, B-3, C-1
-D. A-3, B-1, C-2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** A-2, B-1, C-3.
-
-**Logic:** 19 / 25 / outdated 8–10.
-
-</details>
-
-**Q12.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Report ↔ organisation matching remains high-yield.
-
-Reason (R): Emissions Gap Report = UNEP is a recurring cross-subject fact.
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Both true; one example does not exhaust all report matches, but both stand.
-
-**A/R logic:** Reports over pure theory trend.
-
-</details>
-
-**Q13.** Arrange next-attempt volume budget:
-
-A. Only 5 tagged
-B. Only 100 tagged guaranteed
-C. About 15–20 tagged plus a few cross-subject hits
-D. Zero environment
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** 15–20 + leakage.
-
-**Logic:** Volume formula.
-
-</details>
-
-**Q14.** With reference to ecology indicators in 2025 blueprint, which of the following statements is/are correct?
-
-1. Sit among blueprint clusters with SDGs and UP traps.
-2. International reports/funds also appear.
-3. Blueprint means only Van Mahotsav July recall.
-
-A. 1, 2 and 3
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1 and 2 only
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** Only 1 and 2.
-
-**Logic:** Broader than one festival.
-
-</details>
-
-**Q15.** Which one of the following best states the post-2025 practice rule from this sheet?
-
-A. Heavy multi-statement / Match / NOT-matched / A/R — not only one-line recall
-B. Only HQ city lists forever
-C. Only single-date MCQs
-D. Skip SDGs entirely
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Format formula.
-
-**Logic:** Closes the Environment Practice rewrite logic.
-
-</details>
-
-**Q16.**
-Match List-I with List-II and select the correct answer using the code given below the lists:
-
-**(List-I ↔ List-II)**
-
-| List-I | List-II |
-|---|---|
-| A. Emissions Gap | 1. 2070 |
-| B. India net zero | 2. UNEP |
-| C. DPAP | 3. 1973 |
-
-*Row order is not the answer code.*
-
-A. 2 1 3
-
-B. 1 2 3 4
-
-C. 2 3 1 4
-
-D. 2 1 4 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Code **2 1 3**.
-
-**Logic:** A → 2 (Emissions Gap ↔ UNEP) B → 1 (India net zero ↔ 2070) C → 3 (DPAP ↔ 1973). Trap: treating table row order as the answer code.
-
-</details>
-
-**Q17.**
-Match List-I with List-II and select the correct answer using the code given below the lists:
-
-**(List-I ↔ List-II)**
-
-| List-I | List-II |
-|---|---|
-| A. LiFE false date | 1. 2019 |
-| B. MISHTI false date | 2. COP25 Madrid |
-| C. GEF year | 3. 1991 |
-
-*Row order is not the answer code.*
-
-A. 1 2 3 4
-
-B. 2 1 3
-
-C. 2 3 1 4
-
-D. 2 1 4 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Code **2 1 3**.
-
-**Logic:** A → 2 (LiFE false date ↔ COP25 Madrid) B → 1 (MISHTI false date ↔ 2019) C → 3 (GEF year ↔ 1991). Trap: treating table row order as the answer code.
-
-</details>
-

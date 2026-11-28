@@ -865,4 +865,3 @@ D. Russia
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

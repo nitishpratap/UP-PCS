@@ -1,468 +1,69 @@
----
-hide:
-  - toc
----
-
 # Topic 3 — Indian Architecture — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🎨 Art & Culture &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 3 — Indian Architecture</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
+## Table 1: Major Styles of Indian Temple Architecture — Nagara vs Dravida vs Vesara
 
-## 📊 Master High-Yield Comparison Tables
-
-| A | B | Correct | Hindi |
-|---|----|------|-------|
-| Nagara | Dravida | Curvilinear shikhara, no gopuram vs pyramidal vimana + tall gopuram | नागर / द्रविड़ |
-| Shikhara | Vimana | Nagara tower over sanctum vs Dravida tower over sanctum | शिखर / विमान |
-| Gopuram | Shikhara | Dravida **gateway** vs Nagara **sanctum** tower — papers swap these | गोपुरम् / शिखर |
-| Vesara | Nagara | Karnataka hybrid / storeyed vs pure north curvilinear | वेसर / नागर |
-| Stupa | Chaitya | Solid relic mound vs congregational hall with apse stupa | स्तूप / चैत्य |
-| Chaitya | Vihara | Prayer hall vs monastic cells | चैत्य / विहार |
-| Rock-cut | Structural | Living rock (Ajanta, rathas) vs dressed blocks (Brihadeeswara, Shore) | शैल-कट / संरचनात्मक |
-| Rekha deul | Pidha deul | Odisha sanctum tower vs jagamohana pyramidal hall | रेखा देउल / पिढ़ा देउल |
-| Charbagh | Panchayatana | Islamic four-part garden vs Hindu five-shrine plan | चारबाग़ / पंचायतन |
-| Indo-Islamic | Mughal | Sultanate arch-dome (Qutub) vs imperial garden-tomb synthesis (Taj) | भारतीय-इस्लामी / मुग़ल |
-| True arch | Corbel | Voussoirs (Indo-Islamic) vs projecting courses (pre-Islamic temples) | सच्चा मेहराब / कॉर्बेल |
-| Squinch | Pendentive | Corner arch to take a dome vs curved triangle (later) | स्क्विंच / पेंडेंटिव |
-| Latina | Phamsana | Curvilinear sanctum tower vs stepped pyramidal mandapa roof | लतिना / फामसन |
-| Khajuraho Chausath Yogini | Morena Chausath Yogini | Chandela hypaethral vs **Kachchhapaghata Devapala** circular | खजुराहो / मुरैना |
-| Virupaksha Hampi | Virupaksha Pattadakal | Vijayanagara living shrine vs Early Chalukya Dravida | हम्पी / पट्टदकल |
-| Ellora | Sakas | Rashtrakuta-age multi-faith caves vs wrong dynasty trap | एलोरा / शक |
-| Meenakshi Madurai | Pallava | Nayaka / Pandya gopuram peak vs Pallava Mamalla–Rajasimha | मीनाक्षी / पल्लव |
-| Mahabalipuram | Rashtrakuta | **Pallava** rock-cut / Shore vs Ellora Kailasa dynasty | महाबलीपुरम / राष्ट्रकूट |
-| Besnagar Heliodorus | Shaiva cave | **Vaishnava Garuda** pillar vs wrong Shaiva label | बेसनगर / शैव |
-| Dilwara marble | Khajuraho sandstone | Mount Abu Jain Solanki vs Chandela Nagara | दिलवाड़ा / खजुराहो |
-| Arasavalli | Omkareshwar | Sun temple (Andhra) vs Shiva jyotirlinga (MP) | अरासवल्ली / ओंकारेश्वर |
-| Konark 24 wheels | “12 wheels” shorthand | Full chariot has **24** wheels (12 pairs) | कोणार्क चक्र |
-| Mandu | Khajuraho / Sanchi / Bhimbetka | Mandu **not** UNESCO vs MP WHS trio | माण्डू / यूनेस्को |
+| Architectural Feature | Nagara Style (नागर शैली / North India) | Dravida Style (द्रविड़ शैली / South India) | Vesara Style (वेसर शैली / Deccan & Central) |
+|:---|:---|:---|:---|
+| **Geographical Distribution** | Region between the **Himalayas and the Vindhyas** | Region between the **Krishna and Cauvery Rivers** (Tamil Nadu/South) | Region between the **Vindhyas and the Krishna River** (Deccan/Karnataka) |
+| **Spire / Tower Structure** | Curvilinear tower termed **Shikhara (शिखर)**; sloping inward gently | Pyramidal stepped tower termed **Vimana (विमान)**; rises in receding tiers | Hybrid/amalgam of Nagara tower and Dravida base; star-shaped / stellate plan |
+| **Crowning Element** | **Amalaka** (fluted disc) topped by a **Kalasha** (water pot) | Octagonal / circular dome-like structure termed **Shikhara** or Stupi | Combines barrel-vaulted or stellate elements with crowning Kalasha |
+| **Gateway / Entrance** | Simple decorated doorway; **NO grand boundary walls or gopurams** | Enclosed within high boundary walls with monumental **Gopurams (गोपुरम)** | Moderate gateway; prominent decorated pillars and detailed outer walls |
+| **Water Reservoir / Tank** | Water tanks not usually inside the main sanctum precinct | **Mandatory temple water tank (कल्याणी / पुष्करिणी)** inside the complex | Present in larger complexes (e.g. Badami, Pattadakal) |
+| **Sanctum (Garbhagriha) Plan** | Square sanctum; **Panchayatana style** (main shrine surrounded by 4 subsidiary shrines) | Sanctum enclosed in square courtyard with pillared circumambulatory path | Stellate (star-shaped) platforms with multiple sanctums (trikuta) |
+| **Prominent Sub-Schools / Dynasties** | Odisha School, Khajuraho/Chandel School, Solanki/Maru-Gurjara School | Pallavas, Cholas, Pandyas, Vijayanagara, Nayakas | Western Chalukyas of Badami, Rashtrakutas, Hoysalas of Halebidu |
 
 ---
 
-### Style
+## Table 2: Landmark Nagara Style Temples — Dynasty, Patron Ruler, Location & Features
 
-| Style | Correct |
-|-------|------|
-| Nagara | Curvilinear **shikhara**; generally **no** monumental gopuram |
-| Dravida | Pyramidal **vimana**; monumental **gopuram** gateway |
-| Sequence | Garbhagriha → antarala → mandapa (plus pradakshina) |
-| Trap | Gopuram is not a shikhara |
-
----
-
-### Temple, dynasty, and place
-
-| Temple / set | Correct |
-|--------------|------|
-| Odisha order | Parasuramesvara → Mukteshvara → Lingaraja → Jagannath → **Konark** |
-| Konark | Stone chariot; **24** wheels, **7** horses; Narasimhadeva I |
-| Khajuraho | **Chandela**, Madhya Pradesh; sandstone Nagara |
-| Modhera / Dilwara | Solanki Gujarat; Dilwara is **marble** at Mount Abu |
-| Pallava phases | Mahendra rock-cut → Mamalla rathas → Rajasimha structural |
-| Chola peaks | Brihadeeswara **1010** · Gangaikonda · Airavatesvara |
-| Aihole / Badami / Pattadakal | Early Chalukya cradle · four caves · mixed styles |
+| Temple Name | Location / District | Dynastic Patron & Ruler | Special Architectural & Sculptural Features |
+|:---|:---|:---|:---|
+| **Dashavatara Temple (दशावतार मंदिर)** | **Deogarh, Lalitpur (UP)** | **Gupta Dynasty** (c. 6th century CE) | **Earliest classic Panchayatana temple in India**; earliest stone temple with a curvilinear Shikhara; famous panel of **Vishnu Sheshashayi** (reclining on Ananta) |
+| **Kandariya Mahadeva Temple (कंदारिया महादेव)** | Khajuraho, Chhatarpur (MP) | **Chandella Dynasty** (King Dhanga / Vidyadhara) | Finest Khajuraho temple; majestic stepped Shikhara representing Mount Kailash; erotic sculptures; UNESCO World Heritage Site |
+| **Lakshmana Temple (लक्ष्मण मंदिर)** | Khajuraho, Chhatarpur (MP) | **Chandella Dynasty** (King Yashovarman, c. 954 CE) | Dedicated to Vaikuntha Vishnu; intact Panchayatana layout; highly ornate plinth friezes depicting war, royal hunts, and daily life |
+| **Sun Temple, Konark (कोणार्क सूर्य मंदिर / Black Pagoda)** | Konark, Puri (Odisha) | **Eastern Ganga Dynasty** (King Narasimhadeva I, 13th c.) | Conceived as a colossal stone chariot of Surya with **24 carved wheels** pulled by 7 horses; Jagamohana intact; UNESCO World Heritage Site |
+| **Jagannath Temple (जगन्नाथ मंदिर / White Pagoda)** | Puri (Odisha) | **Eastern Ganga Dynasty** (King Anantavarman Chodaganga, 12th c.) | Rekha Deula shikhara (65 m); four components: Vimana, Jagamohana, Nata-mandapa, Bhoga-mandapa; famous Rath Yatra |
+| **Lingaraja Temple (लिंगराज मंदिर)** | Bhubaneswar (Odisha) | **Somavamshi Dynasty** (Yayati I / Lalatendu Keshari, 11th c.) | Pinnacle of Kalinga Nagara style; towering 55 m Rekha Deula; dedicated to Harihara (Shiva-Vishnu combined form); red sandstone |
+| **Dilwara Jain Temples (दिलवाड़ा जैन मंदिर)** | Mount Abu (Rajasthan) | **Solanki / Chaulukya Dynasty** (Vimal Shah & Vastupala-Tejpala) | Pure white marble; breathtakingly intricate marble ceiling carvings; Luna Vasahi (Neminatha) & Vimal Vasahi (Rishabhanatha) |
+| **Sun Temple, Modhera (मोढेरा सूर्य मंदिर)** | Mehsana district, Gujarat | **Solanki Dynasty** (King Bhimdev I, 1026 CE) | Designed so the first rays of the sun at equinox hit the sanctum; huge stepped Surya Kund (tank) with 108 miniature shrines |
+| **Bhitargaon Brick Temple (भीतरगांव ईंट मंदिर)** | **Kanpur Nagar (UP)** | **Gupta Period** (c. 5th century CE) | **Oldest surviving terraced brick temple with a shikhara and true arch** in India; terracotta panels of Shiva, Parvati, Vishnu |
 
 ---
 
-### Ashokan pillars
+## Table 3: Landmark Dravida Style Temples — Dynasty, Patron Ruler, Location & Features
 
-| Site | Capital |
-|------|---------|
-| Sarnath | Four lions |
-| Rampurva | Bull / lion |
-| Sankisa | Elephant |
-| Vaishali | Single lion |
-
----
-
-
-### Comparative Matrix: Term ↔ Meaning
-
-| Term | Meaning |
-|------|---------|
-| 1. Stupa | Solid relic mound |
-| 2. Chaitya | Congregational hall with apse stupa |
-| 3. Vihara | Monastic residence |
-| 4. Charbagh | Hindu five-shrine plan |
+| Temple Name | Location / State | Dynastic Patron & Ruler | High-Yield Architectural Innovations |
+|:---|:---|:---|:---|
+| **Shore Temple (तट मंदिर)** | Mahabalipuram (Tamil Nadu) | **Pallava Dynasty** (Narasimhavarman II Rajasimha, 8th c.) | Earliest structural stone temple in South India; 3 shrines (two to Shiva, one to Vishnu Anantashayana); UNESCO Site |
+| **Kailasanatha Temple (कैलाशनाथ मंदिर)** | Kanchipuram (Tamil Nadu) | **Pallava Dynasty** (Narasimhavarman II Rajasimha, 8th c.) | Oldest structural stone temple in Kanchipuram; pyramidal Vimana; Lion pillars; circumambulatory ambulatory cells |
+| **Brihadisvara Temple (बृहदीश्वर मंदिर / Rajarajesvaram)** | Thanjavur (Tamil Nadu) | **Chola Dynasty** (Rajaraja I Chola, completed 1010 CE) | Apex of Dravida architecture; **66 m high Vimana** (Dakshina Meru); monolithic single-block granite dome (Kumbam, ~80 tons); monolithic Nandi |
+| **Gangaikonda Cholapuram (गंगैकोंडचोलपुरम)** | Ariyalur (Tamil Nadu) | **Chola Dynasty** (Rajendra I Chola, c. 1035 CE) | Built to celebrate victory over the Ganga valley; concave curved Vimana (55 m); gigantic Chola sculptures |
+| **Airavatesvara Temple (ऐरावतेश्वर मंदिर)** | Darasuram, Thanjavur (TN) | **Chola Dynasty** (Rajaraja II, 12th century CE) | Mandapa designed as a horse-drawn chariot (Ratha-mandapa); miniature stone carvings; Part of UNESCO "Great Living Chola Temples" |
+| **Meenakshi Amman Temple (मीनाक्षी मंदिर)** | Madurai (Tamil Nadu) | **Pandya & Madurai Nayaka Dynasties** (Thirumalai Nayak) | Famous for **14 towering multi-colored Gopurams** (taller than sanctum); Thousand Pillared Hall (Aayiram Kaal Mandapam); Golden Lotus tank |
+| **Virupaksha Temple (विरुपाक्ष मंदिर)** | Hampi, Bellary (Karnataka) | **Vijayanagara Empire** (Prodan Deva Raya / Krishnadeva Raya) | Towering 50 m eastern Gopuram; Ranga Mandapa built by Krishnadeva Raya (1510 CE); UNESCO World Heritage Site |
 
 ---
 
+## Table 4: Landmark Vesara, Deccan & Rock-Cut Temples — Dynasty, Location & Features
 
-### Comparative Matrix: Monument / Site ↔ Correct Tag
-
-| Monument / site | Correct tag |
-|-----------------|-------------|
-| 1. Sanchi | Stupa with four toranas |
-| 2. Karle | Largest surviving chaitya |
-| 3. Elephanta | Mainly Shaiva Trimurti |
-| 4. Ajanta | Mainly Jain fresco caves only |
-
----
-
-
-### Comparative Matrix: Temple ↔ Dynasty / Region
-
-| Temple | Dynasty / region |
-|--------|------------------|
-| 1. Brihadeeswara | Chola; Thanjavur granite |
-| 2. Meenakshi, Madurai | Pallava Mamalla phase |
-| 3. Shore Temple | Pallava Rajasimha structural |
-| 4. Virupaksha, Hampi | Vijayanagara living shrine |
+| Monument Name | Location / State | Dynasty & Patron Ruler | Architectural Uniqueness & UPPSC Match Point |
+|:---|:---|:---|:---|
+| **Kailash Temple, Cave 16 (कैलाश मंदिर, एलोरा)** | Ellora, Chhatrapati Sambhaji Nagar (MH) | **Rashtrakuta Dynasty** (King Krishna I, c. 756–774 CE) | **World's largest monolithic rock-cut temple**; carved from top-down from a single basalt cliff; Ravana shaking Mount Kailash relief |
+| **Hoysaleswara Temple (होयसलेश्वर मंदिर)** | Halebidu, Hassan (Karnataka) | **Hoysala Dynasty** (King Vishnuvardhana / Ketamalla, 12th c.) | Built of chloritic schist (soapstone); **stellate (star-shaped) platform**; Dvikuta (twin sanctums); UNESCO World Heritage Site (2023) |
+| **Chennakesava Temple (चेन्नाकेशव मंदिर)** | Belur, Hassan (Karnataka) | **Hoysala Dynasty** (King Vishnuvardhana, 1117 CE) | Built to commemorate victory over Cholas; star-shaped plan; exquisite bracket figures (Madanikas / Salabhanjikas) |
+| **Virupaksha Temple, Pattadakal (पट्टदकल)** | Bagalkot district, Karnataka | **Early Chalukyas of Badami** (Queen Lokamahadevi, c. 740 CE) | Built to celebrate victory over Pallavas; modeled on Kanchipuram Kailasanatha; meeting ground of Nagara & Dravida styles |
+| **Durga Temple, Aihole (दुर्गा मंदिर, ऐहोल)** | Bagalkot district, Karnataka | **Early Chalukyas of Badami** (c. 7th–8th c. CE) | **Apsidal plan** (semi-circular Gajaprishtha / elephant back like Buddhist chaityas); dedicated to Surya or Vishnu |
 
 ---
 
-
-### Comparative Matrix: Wrong Claim ↔ Correct
-
-| Wrong claim | Correct |
-|-------------|---------|
-| 1. Mahabalipuram = Rashtrakuta | Pallava |
-| 2. Meenakshi = Pallava | Nayaka / Madurai |
-| 3. Ellora = Sakas | Rashtrakuta-age multi-faith |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Maratha Military Landscapes of India entered the list in 2025 as India’s 44th property. The set covers 12 forts: eleven in Maharashtra and Gingee in Tamil Nadu.
-- **Exam Anchor:** Moidams – the Mound-Burial System of the Ahom Dynasty at Charaideo in Assam entered the list in 2024 as India’s 43rd property.
-- **Exam Anchor:** Nagara (नागर शैली) temples have a curvilinear shikhara (शिखर) and generally no monumental gopuram.
-- **Exam Anchor:** Dravida (द्रविड़ शैली) temples have a pyramidal vimana (विमान) and a tall gopuram (गोपुरम).
-- **Exam Anchor:** Vesara (वेसर शैली) is the Deccan hybrid of Chalukya and Hoysala land.
-- **Exam Anchor:** Konark Sun Temple is a stone chariot of Surya with 24 wheels and 7 horses. Eastern Ganga Narasimhadeva I built it in the 13th century. It is also called the Black Pagoda.
-- **Exam Anchor:** Khajuraho (खजुराहो) is a Chandela sandstone Nagara group in Madhya Pradesh, built in the 10th–12th centuries. About 85 shrines were planned. About 25 still stand. Groups are Hindu and Jain.
-- **Exam Anchor:** Kandariya Mahadeva (कंदरिया महादेव), built by Vidyadhara, is the largest Khajuraho temple. Matangeshvara belongs to Dhanga’s age.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** Arrange the following south Indian temple landmarks in chronological teaching order:
-
-1. Brihadeeswara (Thanjavur)
-2. Shore Temple
-3. Mamalla rathas (Sapt Pagoda phase)
-4. Gangaikonda Cholapuram
-
-Select the correct answer from the code given below:
-
-A. 2–3–1–4
-B. 3–2–1–4
-C. 3–1–2–4
-D. 3–2–4–1
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** The spine is Sapt Pagoda → Shore Temple → Brihadeeswara → Gangaikonda Cholapuram.
-
-**Logic:** Pallava rock-cut and Shore precede the Chola imperial temples.
-
-</details>
-
-**Q2.** With reference to Ellora, which of the following statements is/are correct?
-
-1. Caves 1–12 are Buddhist.
-2. Cave 16 is the Kailasa, a Dravida rock-cut temple under Krishna I.
-3. Caves 30–34 are Jain.
-4. Ellora is primarily a Saka dynastic complex.
-
-Select the correct answer from the code given below:
-
-A. 2, 3 and 4 only
-B. 1 and 4 only
-C. 1, 2 and 3 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Only 1, 2 and 3 are correct.
-
-**Logic:** Ellora is Rashtrakuta-age multi-faith. The Saka label is a trap.
-
-</details>
-
-**Q3.** Consider the following pairs:
-
-| Monument / site | Correct tag |
-|-----------------|-------------|
-| 1. Sanchi | Stupa with four toranas |
-| 2. Karle | Largest surviving chaitya |
-| 3. Elephanta | Mainly Shaiva Trimurti |
-| 4. Ajanta | Mainly Jain fresco caves only |
-
-Which of the pairs given above are correctly matched?
-
-A. 2 and 4 only
-B. 1, 2 and 3 only
-C. 1, 3 and 4 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Pairs 1–3 are correct.
-
-**Logic:** Ajanta is Buddhist. Jain cave shrine often confused here is Sittanavasal.
-
-</details>
-
-**Q4.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Buland Darwaza was built to celebrate Jahangir’s birth.
-
-Reason (R): Buland Darwaza commemorates Akbar’s Gujarat victory.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** A false, R true.
-
-**A/R logic:** Swapped stem so false claim is Assertion; true claim is Reason. Gujarat victory is the correct commemorative tag. Birth-of-Jahangir is a common wrong story.
-
-</details>
-
-**Q5.** With reference to UP World Heritage cultural sites in the chapter spine, which of the following is/are correct?
-
-1. Taj Mahal — 1983
-2. Agra Fort — 1983
-3. Fatehpur Sikri — 1986
-4. Sarnath — listed in the chapter’s 2026 update set
-
-Select the correct answer from the code given below:
-
-A. 1, 2 and 3 only
-B. 1 and 4 only
-C. 2, 3 and 4 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** All four tags follow the chapter’s Must-Score spine.
-
-**Logic:** Do not park Qutub or Humayun’s tomb inside the UP WHS set.
-
-</details>
-
-**Q6.** located in Uttar Pradesh?
-
-A. Bhitargaon Gupta brick temple
-B. Sharqi monuments of Jaunpur
-C. Khajuraho temple group
-D. Garhwa Gupta remains near Prayagraj
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Khajuraho is in Madhya Pradesh.
-
-**Logic:** Qutub, Sanchi, Konark, Ajanta–Ellora and Mahabalipuram are also outside UP.
-
-</details>
-
-**Q7.** With reference to Indo-Islamic and temple construction technique, which of the following statements is/are correct?
-
-1. Indo-Islamic building uses the true arch and dome.
-2. Pre-Islamic temples often used true Roman arches as the standard method.
-3. Panchayatana is an Islamic four-part garden plan.
-
-A. 1 and 2
-B. Only 3
-C. 2 and 3
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** Only 1 is correct.
-
-**Logic:** Pre-Islamic temples often used corbelled courses. Panchayatana is the Hindu five-shrine plan; Charbagh is the four-part garden.
-
-</details>
-
-**Q8.** Consider the following pairs:
-
-| Temple | Dynasty / region |
-|--------|------------------|
-| 1. Brihadeeswara | Chola; Thanjavur granite |
-| 2. Meenakshi, Madurai | Pallava Mamalla phase |
-| 3. Shore Temple | Pallava Rajasimha structural |
-| 4. Virupaksha, Hampi | Vijayanagara living shrine |
-
-Which of the pairs given above are correctly matched?
-
-A. 1, 3 and 4 only
-B. 1 and 2 only
-C. 2, 3 and 4 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Pairs 1, 3 and 4 are correct.
-
-**Logic:** Meenakshi Madurai is Nayaka / Pandya gopuram peak, not Pallava.
-
-</details>
-
-**Q9.** With reference to Morena Chausath Yogini, which of the following statements is/are correct?
-
-1. It is associated with Kachchhapaghata Devapala.
-2. It is a circular hypaethral temple.
-3. It is identical with the Khajuraho Chausath Yogini.
-
-A. 2 and 3
-B. Only 1
-C. Only 1 and 2
-D. Only 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** 1 and 2 only are correct.
-
-**Logic:** Morena and Khajuraho Chausath Yogini temples are different sites.
-
-</details>
-
-**Q10.** Which of the following pairs is correctly matched?
-
-A. Angkor Wat — Suryavarman II; Vishnu; Cambodia
-B. Borobudur — Shaiva temple of Chola Tamil Nadu
-C. Martand Sun Temple — Eastern Ganga Odisha
-D. Arasavalli — Shiva jyotirlinga of Madhya Pradesh
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Angkor Wat was built by Khmer Suryavarman II for Vishnu.
-
-**Logic:** Borobudur is Buddhist Java. Martand is Kashmir (Lalitaditya). Arasavalli is a Sun temple in Andhra.
-
-</details>
-
-**Q11.** Arrange the following Mughal architectural associations in the reign order of the builders named:
-
-1. Taj Mahal / Red Fort phase of Shah Jahan
-2. Humayun’s tomb tradition in Delhi
-3. Fatehpur Sikri red sandstone of Akbar
-4. Bibi ka Maqbara of Aurangzeb’s age
-
-Select the correct answer from the code given below:
-
-A. 2–3–1–4
-B. 3–2–1–4
-C. 2–1–3–4
-D. 2–3–4–1
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** The order is Humayun → Akbar → Shah Jahan → Aurangzeb-age Bibi ka Maqbara.
-
-**Logic:** Builder–place matching is the tested skill, not decorative detail.
-
-</details>
-
-**Q12.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Mandu is one of the three Madhya Pradesh UNESCO cultural sites usually grouped with Khajuraho and Sanchi.
-
-Reason (R): The MP UNESCO trio often tested together is Khajuraho, Bhimbetka and Sanchi.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** (A) is false. (R) is true.
-
-**A/R logic:** Mandu is not a World Heritage Site in that trio.
-
-</details>
-
-**Q13.** With reference to Ashokan pillars, which of the following is/are correctly matched?
-
-1. Sarnath — four lions
-2. Rampurva — bull and lion
-3. Sankisa — elephant
-4. Vaishali — single lion
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 1, 2 and 3 only
-C. 2, 3 and 4 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** All four pillar matches are correct.
-
-**Logic:** Chunar polish is the associated craft tag.
-
-</details>
-
-**Q14.** Consider the following statements:
-
-1. Besnagar Heliodorus pillar is a Vaishnava Garuda pillar.
-2. Teli ka Mandir at Gwalior mixes a Dravida-type tower with northern ornament.
-3. Sonagiri near Datia is a Digambar Jain hill with many temples.
-
-Which of the statements given above are correct?
-
-A. Only 2 and 3
-B. Only 1
-C. 1 and 2
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** All three statements are correct.
-
-**Logic:** Do not label Heliodorus as Shaiva.
-
-</details>
-
-**Q15.** With reference to Pallava architecture phases, which of the following statements is/are correct?
-
-1. Mahendra phase is early rock-cut.
-2. Mamalla phase includes the rathas.
-3. Rajasimha phase includes structural Shore Temple and Kailasanatha.
-4. Draupadi ratha is the largest ratha.
-
-Select the correct answer from the code given below:
-
-A. 1, 2 and 3 only
-B. 1 and 4 only
-C. 2, 3 and 4 only
-D. 1, 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Only 1, 2 and 3 are correct.
-
-**Logic:** Draupadi ratha is the smallest.
-
-</details>
+## Table 5: Major Buddhist Stupas & Rock-Cut Cave Complexes Matrix
+
+| Monument / Site | Location / State | Associated Dynasty / Era | High-Yield Architectural & Historical Reality |
+|:---|:---|:---|:---|
+| **Great Stupa at Sanchi (सांची का महान स्तूप)** | Raisen district, MP | **Mauryan (Ashoka)** & Shunga/Satavahana additions | Oldest stone stupa; four exquisitely carved **Toranas (gateways)** added by Satavahanas; UNESCO Site |
+| **Dhamek Stupa (धमेख स्तूप)** | **Sarnath, Varanasi (UP)** | **Gupta Period** (c. 500 CE) | Built at Deer Park where Buddha preached his **First Sermon (Dharmachakrapravartana)**; cylindrical brick/stone stupa |
+| **Ajanta Caves (अजंता की गुफाएं)** | Chhatrapati Sambhaji Nagar, MH | **Satavahana & Vakataka Dynasties** (Harishena) | **29 Caves; EXCLUSIVELY BUDDHIST** (Hinayana & Mahayana); master fresco/mural paintings (Padmapani, Vajrapani, Dying Princess); UNESCO |
+| **Ellora Caves (एलोरा की गुफाएं)** | Chhatrapati Sambhaji Nagar, MH | **Rashtrakuta & Yadava Dynasties** | **34 Caves; MULTI-RELIGIOUS**: Caves 1–12 (Buddhist), Caves 13–29 (Hindu / Kailash Cave 16), Caves 30–34 (Jain); UNESCO |
+| **Elephanta Caves (एलीफेंटा की गुफाएं)** | Gharapuri Island, Mumbai (MH) | **Rashtrakuta & Kalachuri Dynasties** | Dedicated mainly to Shiva; famous 20-foot colossal **Maheshmurti (Trimurti Shiva: Creator, Preserver, Destroyer)**; UNESCO |
+| **Karle Chaitya (कार्ले चैत्य)** | Pune district, Maharashtra | **Satavahana Dynasty** (c. 1st c. BCE–1st c. CE) | **Largest rock-cut Buddhist Chaitya hall in India**; Ashokan-style lion pillar at entrance; barrel-vaulted wooden roof ribs |
+| **Barabar Caves (बराबर की गुफाएं)** | Jehanabad district, Bihar | **Mauryan Period** (Emperor Ashoka & Dasharatha) | **Oldest surviving rock-cut caves in India** (c. 3rd c. BCE); dedicated to **Ajivika sect** (Lomas Rishi cave, Sudama cave) |

@@ -12,7 +12,7 @@ hide:
 
 | Year/Ref | Key Fact & Significance | Exam Relevance |
 |---|---|---|
-| **2025–2026** | **National Green Hydrogen Mission** | Targeted green hydrogen production capacity of $5\text{ MMT}$ per annum by 2030. Hydrogen ($H_2$) possesses the **highest gravimetric calorific value of all fuels ($150,000\text{ kJ/kg}$)** and burns to produce pure water ($2H_2 + O_2 \to 2H_2O$) with zero greenhouse gas emissions. |
+| **2025–2026** | **National Green Hydrogen Mission** | Targeted green hydrogen production capacity of $5\text{ MMT}$ per annum by 2030. Hydrogen ($H_2$) possesses the **highest gravimetric calorific value of all fuels ($150,000\text{ kJ/kg}$)** and burns to produce pure water ($2H_2 + O_2 → 2H_2O$) with zero greenhouse gas emissions. |
 | **2025** | **UPPCS Prelims 2025** | Direct question on **Biogas Major Constituents**: Keyed strictly as **Methane ($CH_4$, $55–70\%$) + Carbon Dioxide ($CO_2$, $30–45\%$)**. Biogas comprises predominantly Methane (55–70%) and Carbon Dioxide (30–45%). |
 | **2024–2025** | **E20 Ethanol Blending Target** | India successfully rolled out **E20 Fuel** ($20\%$ bio-ethanol blended with $80\%$ motor gasoline/petrol) nationwide across retail fuel pumps, advancing the target date from 2030 to 2025. Ethanol acts as a high-octane oxygenate reducing carbon monoxide tailpipe emissions. |
 | **2022** | **UPPCS Prelims 2022** | Re-tested identity of **CNG** and **Natural Gas**: Both consist predominantly of **Methane ($CH_4$, $>85\%$)**. Mechanical compression to $200\text{ bar}$ does not alter the fundamental chemical identity of the gas. |
@@ -75,7 +75,7 @@ hide:
     - Historically used for municipal street lighting in 19th-century London and Paris before the advent of electricity.
 
 16. **Coal Classification & Ranks** (by increasing geological age, carbon content, and calorific value):
-    $$\text{Peat} \to \text{Lignite} \to \text{Bituminous} \to \text{Anthracite}$$
+    $$\text{Peat} → \text{Lignite} → \text{Bituminous} → \text{Anthracite}$$
 
 17. **Peat**: Earliest geological stage of coal formation; brown fibrous mass containing **$<60\%$ Carbon**, high moisture ($>70\%$), burns with heavy smoke and low calorific value ($10,000–15,000\text{ kJ/kg}$).
 
@@ -131,7 +131,7 @@ hide:
 
 29. **Combustion**: An exothermic redox chemical reaction between a fuel and an oxidant (usually atmospheric oxygen) accompanied by the evolution of heat and light.
     - *Complete Combustion*: Occurs in excess oxygen; hydrocarbons burn with a clean, non-luminous blue flame, yielding exclusively $CO_2$ and $H_2O$:
-      $$CH_4 + 2O_2 \to CO_2 + 2H_2O + 890\text{ kJ/mol}$$
+      $$CH_4 + 2O_2 → CO_2 + 2H_2O + 890\text{ kJ/mol}$$
     - *Incomplete Combustion*: Occurs in restricted/deficient oxygen supply; burns with a yellow, smoky, sooty flame, producing toxic **Carbon Monoxide ($CO$)** and unburnt carbon particulate soot.
 
 30. **Carbon Monoxide ($CO$) Toxicity**: Known as the **"Silent Killer"**; a colorless, odorless, non-irritating toxic gas. When inhaled, $CO$ binds to human hemoglobin with an affinity **$\approx 200–250\text{ times}$ greater than oxygen**, forming stable **Carboxyhemoglobin ($CO-Hb$)**. This halts systemic oxygen transport to brain and heart tissues, causing headache, dizziness, unconsciousness, and asphyxiation within minutes (often occurring when charcoal braziers/angithis are burned inside closed, unventilated bedrooms during winter).
@@ -153,7 +153,7 @@ hide:
     - **Carbon Dioxide ($CO_2$) Extinguishers**: Ideal for electrical and flammable liquid fires. $CO_2$ is $\approx 1.5\text{ times}$ denser than air; it blankets the fire like a heavy gas curtain, cutting off atmospheric oxygen supply, while its rapid expansion from high-pressure cylinders cools the fuel below ignition temperature.
 
 35. **Boyle's Law (Robert Boyle, 1662)**: At constant temperature, the volume ($V$) of a given mass of dry gas is inversely proportional to its pressure ($P$):
-    $$P \propto \frac{1}{V} \implies P_1 V_1 = P_2 V_2 \quad (\text{at constant } T, n)$$
+    $$P \propto \frac{1}{V} ⇒ P_1 V_1 = P_2 V_2 \quad (\text{at constant } T, n)$$
 
 36. **Gay-Lussac's Law (Pressure-Temperature Law)**: At constant volume, the pressure ($P$) of a given mass of gas is directly proportional to its absolute temperature ($T$):
     $$\frac{P_1}{T_1} = \frac{P_2}{T_2} \quad (\text{at constant } V, n)$$
@@ -233,8 +233,8 @@ hide:
 | **CNG (Compressed Natural Gas)**| **Methane ($CH_4, 85–95\%$)** + minor ethane/propane | Odorized with mercaptans; compressed to $200–250\text{ bar}$| **$\approx 50–55\text{ kJ/g}$** | Clean automotive transport fuel; low particulate and carbon emission |
 | **PNG (Piped Natural Gas)**| **Methane ($CH_4, >90\%$)** | Distributed via low-pressure city gas distribution networks| **$\approx 38\text{ MJ/m}^3$** | Piped residential cooking and commercial thermal supply |
 | **Biogas / Gobar Gas** | **Methane ($CH_4, 55–70\%$) + Carbon Dioxide ($CO_2, 30–45\%$)**| Natural rotten odor from trace $H_2S$ | **$\approx 20–25\text{ MJ/m}^3$** | Produced by anaerobic digestion of cattle dung by **methanogens**; residue used as organic manure |
-| **Water Gas (Synthesis Gas)**| **Carbon Monoxide ($CO, \approx 50\%$) + Hydrogen ($H_2, \approx 50\%$)**| Highly toxic (invisible, odorless $CO$) | **$\approx 13\text{ MJ/m}^3$ ($2800\text{ kcal/m}^3$)**| Produced by passing steam over white-hot coke ($C + H_2O \to CO + H_2$); industrial fuel & methanol synthesis |
-| **Producer Gas** | **Carbon Monoxide ($CO, \approx 30\%$) + Nitrogen ($N_2, \approx 60\%$)**| Toxic; high nitrogen dilution | **$\approx 4–5\text{ MJ/m}^3$ (Lowest calorific value!)**| Produced by blowing air over red-hot coke ($2C + O_2 + 4N_2 \to 2CO + 4N_2$); glass and steel furnaces |
+| **Water Gas (Synthesis Gas)**| **Carbon Monoxide ($CO, \approx 50\%$) + Hydrogen ($H_2, \approx 50\%$)**| Highly toxic (invisible, odorless $CO$) | **$\approx 13\text{ MJ/m}^3$ ($2800\text{ kcal/m}^3$)**| Produced by passing steam over white-hot coke ($C + H_2O → CO + H_2$); industrial fuel & methanol synthesis |
+| **Producer Gas** | **Carbon Monoxide ($CO, \approx 30\%$) + Nitrogen ($N_2, \approx 60\%$)**| Toxic; high nitrogen dilution | **$\approx 4–5\text{ MJ/m}^3$ (Lowest calorific value!)**| Produced by blowing air over red-hot coke ($2C + O_2 + 4N_2 → 2CO + 4N_2$); glass and steel furnaces |
 | **Coal Gas** | **Hydrogen ($H_2, 50\%$) + Methane ($CH_4, 35\%$) + $CO$ ($8\%$)**| Distinct coal tar odor | **$\approx 20\text{ MJ/m}^3$** | Destructive distillation of bituminous coal; historic town illumination |
 
 ---
@@ -274,8 +274,8 @@ hide:
 - **Biogas / Gobar Gas**: **Methane** ($CH_4, \approx 65\%$) + $CO_2$.
 
 ### 2. Industrial Gas Twins:
-- **Water Gas**: Has Hydrogen from water $\to$ $\mathbf{CO + H_2}$.
-- **Producer Gas**: Made with air (contains Nitrogen) $\to$ $\mathbf{CO + N_2}$.
+- **Water Gas**: Has Hydrogen from water $→$ $\mathbf{CO + H_2}$.
+- **Producer Gas**: Made with air (contains Nitrogen) $→$ $\mathbf{CO + N_2}$.
 
 ### 3. Coal Quality Ladder: **A-B-L-P**
 > **"A Best Low Peat"**

@@ -143,7 +143,7 @@ Blood Composition (Plasma, Albumin, Globulin, Fibrinogen) | Formed Elements: Ery
 | **Blood Plasma** | **Blood Serum** | Fluid component containing fibrinogen and clotting factors vs fluid component remaining after blood has clotted ($\text{Plasma} - \text{Fibrinogen}$) | रक्त प्लाज्मा / सीरम |
 | **Arteries** | **Veins** | Thick-walled, deep-seated, no valves, high pressure vs thin-walled, superficial, internal semilunar valves, low pressure | धमनी / शिरा |
 | **Blood** | **Lymph** | Contains RBCs, platelets, large proteins, carries $O_2$ vs clear fluid lacking RBCs and platelets, rich in lymphocytes | रक्त / लसीका |
-| **Blue Baby (Methemoglobin)**| **Blue Baby (Heart Defect)** | Nitrate in drinking water oxidizes $Fe^{2+} \rightarrow Fe^{3+}$ vs congenital anatomical defect (Fallot tetralogy / patent foramen ovale) | रासायनिक ब्लू बेबी / जन्मजात हृदय दोष |
+| **Blue Baby (Methemoglobin)**| **Blue Baby (Heart Defect)** | Nitrate in drinking water oxidizes $Fe^{2+} → Fe^{3+}$ vs congenital anatomical defect (Fallot tetralogy / patent foramen ovale) | रासायनिक ब्लू बेबी / जन्मजात हृदय दोष |
 | **Spleen** | **Liver** | Graveyard of RBCs, filters blood and stores RBCs vs produces bile, stores glycogen, synthesises urea and clotting factors | प्लीहा (तिल्ली) / यकृत |
 
 </details>
@@ -155,7 +155,7 @@ Blood Composition (Plasma, Albumin, Globulin, Fibrinogen) | Formed Elements: Ery
 
 | Animal Taxon | Heart Chambers | Structural Separation | Direction of Blood Flow |
 |--------------|----------------|-----------------------|-------------------------|
-| **Fish (Pisces)** | **2 Chambers** (1 Atrium + 1 Ventricle) | Single circuit; no partition | Venous blood only $\rightarrow$ Gills $\rightarrow$ Body tissues |
+| **Fish (Pisces)** | **2 Chambers** (1 Atrium + 1 Ventricle) | Single circuit; no partition | Venous blood only $→$ Gills $→$ Body tissues |
 | **Amphibians (Frogs)** | **3 Chambers** (2 Atria + 1 Ventricle) | Incomplete double circulation | Mixed blood in single ventricle |
 | **Reptiles (Snakes, Lizards)** | **3 Chambers** (Incompletely 4) | Incomplete interventricular septum | Partial mixing of oxygenated/deoxygenated blood |
 | **Crocodiles (Reptile Exception)** | **4 Chambers** (2 Atria + 2 Ventricles) | Complete septum | Complete separation of blood streams |
@@ -203,7 +203,7 @@ Blood Composition (Plasma, Albumin, Globulin, Fibrinogen) | Formed Elements: Ery
 - **Erythrocyte Morphometrics & Haemoglobin Chemistry**:
   - Mature human erythrocytes are non-nucleated biconcave discs ($7.2\text{ microns}$ diameter, $2.2\text{ microns}$ thick); biconcave geometry increases surface-area-to-volume ratio by 30%, maximizing gas diffusion efficiency and allowing flexibility to deform through narrow $5\text{-micron}$ capillary lumens.
   - **Erythropoiesis**: In early embryos, RBCs are formed in the **yolk sac**; from the 2nd to 7th month of gestation, formation shifts to the **liver and spleen**; from the 7th month onward and throughout adult life, formation is restricted exclusively to **red bone marrow** (in vertebrae, ribs, sternum, pelvis, and proximal ends of femur/humerus).
-  - Normal destruction of RBCs: Aged, fragile RBCs are engulfed by reticuloendothelial macrophages of the spleen and liver; the globin protein is degraded into free amino acids; iron is salvaged and stored in the liver as **Ferritin**; the iron-free porphyrin ring is degraded into yellow-green bile pigments: **Biliverdin** $\rightarrow$ **Bilirubin**.
+  - Normal destruction of RBCs: Aged, fragile RBCs are engulfed by reticuloendothelial macrophages of the spleen and liver; the globin protein is degraded into free amino acids; iron is salvaged and stored in the liver as **Ferritin**; the iron-free porphyrin ring is degraded into yellow-green bile pigments: **Biliverdin** $→$ **Bilirubin**.
 - **Leukocyte Differential Count & Diagnostic Signatures**:
   - **Neutrophils (60–65%)**: Nucleus has 3–5 interconnected lobes; cytoplasm has fine neutral-staining granules; motile via amoeboid diapedesis; active phagocytes.
   - **Eosinophils (2–3%)**: Bilobed spectacle-shaped nucleus; coarse spherical granules that stain bright pinkish-red with acidic dyes (Eosin); release histaminase to dampen allergic reactions; attack parasitic worms by secreting cytotoxic major basic protein (MBP).
@@ -245,8 +245,8 @@ Blood Composition (Plasma, Albumin, Globulin, Fibrinogen) | Formed Elements: Ery
   - The right and left atria are separated by the **Interatrial Septum**, which displays an oval shallow depression called the **Fossa Ovalis** (remnant of the embryonic *Foramen Ovale*, through which blood bypassed the unexpanded fetal lungs).
   - The right and left ventricles are separated by the thick, muscular **Interventricular Septum**.
   - **Blood Flow Sequence Through Chambers**:
-    $$\text{Venae Cavae} \rightarrow \text{Right Atrium} \xrightarrow[\text{Valve}]{\text{Tricuspid}} \text{Right Ventricle} \xrightarrow[\text{Semilunar}]{\text{Pulmonary}} \text{Pulmonary Artery} \rightarrow \text{Lungs}$$
-    $$\text{Lungs} \xrightarrow{\text{Pulmonary Veins}} \text{Left Atrium} \xrightarrow[\text{Mitral}]{\text{Bicuspid}} \text{Left Ventricle} \xrightarrow[\text{Semilunar}]{\text{Aortic}} \text{Aorta} \rightarrow \text{Systemic Organs}$$
+    $$\text{Venae Cavae} → \text{Right Atrium} \xrightarrow[\text{Valve}]{\text{Tricuspid}} \text{Right Ventricle} \xrightarrow[\text{Semilunar}]{\text{Pulmonary}} \text{Pulmonary Artery} → \text{Lungs}$$
+    $$\text{Lungs} \xrightarrow{\text{Pulmonary Veins}} \text{Left Atrium} \xrightarrow[\text{Mitral}]{\text{Bicuspid}} \text{Left Ventricle} \xrightarrow[\text{Semilunar}]{\text{Aortic}} \text{Aorta} → \text{Systemic Organs}$$
 - **Electrophysiology of the Cardiac Pacemaker**:
   - Cardiac muscle is **myogenic**: the electrical impulse originates intrinsically within specialized auto-rhythmic nodal cardiac muscle cells without requiring nervous stimulation.
   - **SA Node (Sinoatrial Node / Pacemaker)**: Located in the right atrium; initiates spontaneous rhythmic cardiac impulses at 70–75 beats/minute.
@@ -846,7 +846,7 @@ D. Norway
     - **Leukemia**: Malignant neoplastic proliferation of immature, non-functional white blood cells in bone marrow.
   - **Platelets (Thrombocytes) & Haemostasis**:
     - Enucleated cytoplasmic discs; count = **1.5 to 4.5 lakh/$\mu L$**; lifespan = 8–10 days.
-    - **Clotting Cascade**: Damaged tissue/platelets release thromboplastin $ \rightarrow$ activates prothrombin to **Thrombin** $ \rightarrow$ Thrombin converts soluble **Fibrinogen** into insoluble **Fibrin** meshwork.
+    - **Clotting Cascade**: Damaged tissue/platelets release thromboplastin $ →$ activates prothrombin to **Thrombin** $ →$ Thrombin converts soluble **Fibrinogen** into insoluble **Fibrin** meshwork.
     - **Alum Haemostasis**: Potash alum contains trivalent $Al^{3+}$ ions that rapidly neutralize the electronegative colloidal charges of blood plasma proteins, precipitating them to form an instantaneous physical clot over cuts and wounds.
     - **Artificial Plastic Blood**: Oxygen-carrying biocompatible plastic substitute developed at the **University of Sheffield, Britain**; stored as an easily transportable paste for emergency battlefield resuscitation regardless of blood type.
 - **ABO Blood Groups, Rh Factor & Transfusion Immunology**:
@@ -2226,4 +2226,3 @@ D. Elephant
 10. **ECG waves**: P = atrial depolarisation; QRS = ventricular depolarisation; T = ventricular repolarisation.
 
 ---
-

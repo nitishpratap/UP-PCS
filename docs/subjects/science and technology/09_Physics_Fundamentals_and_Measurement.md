@@ -32,7 +32,7 @@
 5. **Katal ($kat$)**: SI unit of catalytic activity ($1\text{ kat} = 1\text{ mol/s}$ of substrate converted).
 6. **Tesla ($T$)**: SI unit of magnetic flux density ($B$-field). $1\text{ T} = 1\text{ Wb/m}^2 = 1\text{ N}/(A\cdot m) = 1\text{ kg}\cdot s^{-2}\cdot A^{-1} = 10^4\text{ Gauss}$.
 7. **Magnetic Field Strength ($H$) vs Flux Density ($B$)**: Unit of $H$ is Ampere per metre ($A/m$); unit of $B$ is Tesla ($T$).
-8. **Electrical Resistivity ($\rho$)**: SI unit is **Ohm-metre** ($\Omega\cdot m$), from $R = \rho l / A \implies \rho = RA/l$.
+8. **Electrical Resistivity ($\rho$)**: SI unit is **Ohm-metre** ($\Omega\cdot m$), from $R = \rho l / A ⇒ \rho = RA/l$.
 9. **Electrical Conductance ($G$) & Conductivity ($\sigma$)**: Conductance unit is Siemens ($S = \Omega^{-1}$ or Mho); Conductivity unit is Siemens per metre ($S/m$ or $\Omega^{-1}\cdot m^{-1}$).
 10. **Capacitance**: SI unit is Farad ($F = C/V$). (Note: Faraday is a unit of electric charge: $1\text{ Faraday} \approx 96,485\text{ C}$).
 11. **Radioactivity Units**: SI unit is **Becquerel** ($Bq = 1\text{ disintegration/s}$). Historical unit is **Curie** ($Ci = 3.7 \times 10^{10}\text{ Bq}$). Rutherford ($Rd = 10^6\text{ Bq}$).
@@ -46,7 +46,7 @@
     - Angstrom ($\text{\AA}$): $10^{-10}\text{ m} = 0.1\text{ nm} = 10^{-8}\text{ cm}$ (atomic radii, X-ray & optical wavelengths).
     - Nanometre ($nm$): $10^{-9}\text{ m} = 10^{-7}\text{ cm} = 10\text{ \AA}$. $1\text{ metre} = 10^9\text{ nm}$.
     - Micron (Micrometre, $\mu m$): $10^{-6}\text{ m} = 10^{-4}\text{ cm} = 10^{-3}\text{ mm} = 1/1000\text{ mm}$ (cell dimensions).
-18. **Height of a 6-foot tall person**: $1\text{ ft} = 0.3048\text{ m} \approx 30.5 \times 10^7\text{ nm} \implies 6\text{ ft} = 6 \times 30.5 \times 10^7\text{ nm} = 183 \times 10^7\text{ nm}$.
+18. **Height of a 6-foot tall person**: $1\text{ ft} = 0.3048\text{ m} \approx 30.5 \times 10^7\text{ nm} ⇒ 6\text{ ft} = 6 \times 30.5 \times 10^7\text{ nm} = 183 \times 10^7\text{ nm}$.
 19. **Mass Units Conversion**: $1\text{ kg} = 10^3\text{ g}$; $1\text{ mg} = 10^{-3}\text{ g}$; $1\text{ }\mu g = 10^{-6}\text{ g}$; $1\text{ ng} = 10^{-9}\text{ g}$; $1\text{ pg (picogram)} = 10^{-12}\text{ g}$; $1\text{ fg (femtogram)} = 10^{-15}\text{ g}$.
 20. **Pressure SI Unit**: **Pascal** ($Pa$). $1\text{ Pa} = 1\text{ N/m}^2 = 1\text{ kg}\cdot m^{-1}\cdot s^{-2}$.
 21. **Atmospheric Pressure & Conversions**:
@@ -334,7 +334,7 @@
 - **Julian Year in Astronomy**: Time measurement unit defined as exactly **$365.25\text{ days}$ of $86,400\text{ SI seconds}$ each** ($= 31,557,600\text{ s}$). A light-year is the vacuum travel distance of light in one Julian year:
   $$\text{Distance} = c \times t = 299,792,458\text{ m/s} \times 31,557,600\text{ s} = 9.460730472 \times 10^{15}\text{ m} \approx 9.461 \times 10^{15}\text{ m}$$
 - **Parsec Geometry**:
-  $$\text{Angle } \theta = \frac{\text{Arc}}{\text{Radius}} \implies 1\text{ arcsecond} = \frac{1\text{ AU}}{1\text{ Parsec}}$$
+  $$\text{Angle } \theta = \frac{\text{Arc}}{\text{Radius}} ⇒ 1\text{ arcsecond} = \frac{1\text{ AU}}{1\text{ Parsec}}$$
   Since $1\text{ arcsecond} = \frac{1}{3600}^\circ = \frac{\pi}{180 \times 3600}\text{ radians} = \frac{\pi}{648,000}\text{ rad}$:
   $$1\text{ Parsec} = \frac{1\text{ AU}}{\theta} = \frac{648,000}{\pi}\text{ AU} \approx 206,264.8\text{ AU} \approx 3.0857 \times 10^{16}\text{ m} \approx 3.262\text{ light-years}$$
 
@@ -397,7 +397,7 @@
   - Defined as reciprocal of focal length ($f$) measured in metres:
     $$P = \frac{1}{f\text{ (in metres)}}$$
   - **Unit**: Diopter ($D$ or $m^{-1}$).
-  - Sign convention: Convex (converging) lens has positive focal length $\implies +D$; Concave (diverging) lens has negative focal length $\implies -D$.
+  - Sign convention: Convex (converging) lens has positive focal length $⇒ +D$; Concave (diverging) lens has negative focal length $⇒ -D$.
 - **Small Length Unit Conversions in Centimetres ($cm$)**:
   - $1\text{ micron } (\mu m) = 10^{-6}\text{ m} = 10^{-4}\text{ cm} = 10^{-3}\text{ mm}$.
   - $1\text{ nanometre } (nm) = 10^{-9}\text{ m} = 10^{-7}\text{ cm} = 10\text{ \AA}$.
@@ -770,7 +770,7 @@ Which of the following is correct?
 (d) None of the above  
 <details><summary>Show answer</summary>
 
-**Logic:** $1\text{ nanometre} = 10^{-9}\text{ metre} \implies 1\text{ metre} = 10^9\text{ nanometres}$.
+**Logic:** $1\text{ nanometre} = 10^{-9}\text{ metre} ⇒ 1\text{ metre} = 10^9\text{ nanometres}$.
 
 **Ans: C.** $1\text{ metre} = 10^9\text{ nanometre}$
 </details>
@@ -861,7 +861,7 @@ Which unit of measurement is multiplied by 0.39 to convert it to 'inches'?
 (d) Decimetre  
 <details><summary>Show answer</summary>
 
-**Logic:** $1\text{ inch} = 2.54\text{ cm} \implies 1\text{ cm} = \frac{1}{2.54}\text{ inches} \approx 0.3937\text{ inches}$.
+**Logic:** $1\text{ inch} = 2.54\text{ cm} ⇒ 1\text{ cm} = \frac{1}{2.54}\text{ inches} \approx 0.3937\text{ inches}$.
 
 **Ans: B.** Centimetre
 </details>
@@ -999,7 +999,7 @@ Which of the following is equivalent to tesla?
 (d) Newton per ampere-meter  
 <details><summary>Show answer</summary>
 
-**Logic:** From Lorentz magnetic force $F = I L B \sin\theta \implies B = \frac{F}{I L}$, the SI unit is $\frac{\text{Newton}}{\text{Ampere}\cdot\text{metre}}$ ($N/(A\cdot m)$), which equals 1 Tesla.
+**Logic:** From Lorentz magnetic force $F = I L B \sin\theta ⇒ B = \frac{F}{I L}$, the SI unit is $\frac{\text{Newton}}{\text{Ampere}\cdot\text{metre}}$ ($N/(A\cdot m)$), which equals 1 Tesla.
 
 **Ans: D.** Newton per ampere-meter
 </details>
@@ -1077,7 +1077,7 @@ In the following which is fundamental physical quantity?
 (d) Charge  
 <details><summary>Show answer</summary>
 
-**Logic:** $R = \rho \frac{l}{A} \implies \rho = \frac{R A}{l} = \frac{\Omega \cdot m^2}{m} = \Omega\cdot m$.
+**Logic:** $R = \rho \frac{l}{A} ⇒ \rho = \frac{R A}{l} = \frac{\Omega \cdot m^2}{m} = \Omega\cdot m$.
 
 **Ans: C.** Resistivity
 </details>
@@ -1737,4 +1737,3 @@ The instrument, used for measuring angular distances in vertical plane (elevatio
 10. **1 Parsec Value**: $1\text{ pc} = 3.262\text{ ly} = 206,265\text{ AU} = \frac{648,000}{\pi}\text{ AU} = 3.0857 \times 10^{16}\text{ m}$.
 
 ---
-

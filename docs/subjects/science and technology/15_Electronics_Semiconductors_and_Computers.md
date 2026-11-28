@@ -46,7 +46,7 @@
 6. **E-Governance Initiatives (2024–2025 Focus):**
    - **Suvidha 2.0 App:** Upgraded mobile application launched by the **Election Commission of India (ECI)** in October 2024 as a one-stop portal for candidates and political parties to track nominations, schedules, and campaign permissions.
    - **Gartner's 4-Phase Evolution Model of E-Governance (MPPSC Pre 2025 Fact):**
-     $$\mathbf{Information \to Interaction \to Transaction \to Transformation}$$
+     $$\mathbf{Information → Interaction → Transaction → Transformation}$$
    - **Four Pillars of E-Governance:** **People, Process, Technology, Resources** (MPPSC Pre 2024).
 
 7. **Generative AI & Enterprise Breakthroughs:**
@@ -96,7 +96,7 @@
 29. A **Network Switch** connects devices within a LAN and directs data packets specifically to the destination port; a **Router** directs data packets between distinct interconnected computer networks at the Network Layer.
 30. A **Repeater** operates at the Physical Layer to regenerate and amplify electrical or optical signals to overcome cable attenuation without loss of signal strength.
 31. The Internet operates fundamentally on **packet switching** (not circuit switching), breaking messages into discrete packets routed independently using TCP/IP.
-32. In the **OSI 7-Layer Model**, the layers from 1 to 7 are: **1. Physical $\to$ 2. Data Link $\to$ 3. Network $\to$ 4. Transport $\to$ 5. Session $\to$ 6. Presentation $\to$ 7. Application**. The Data Link Layer sits precisely between Physical and Network layers.
+32. In the **OSI 7-Layer Model**, the layers from 1 to 7 are: **1. Physical $→$ 2. Data Link $→$ 3. Network $→$ 4. Transport $→$ 5. Session $→$ 6. Presentation $→$ 7. Application**. The Data Link Layer sits precisely between Physical and Network layers.
 33. **Search Engines:** Google, Bing (Microsoft, 2009), Baidu (China), DuckDuckGo (privacy-focused, no personal profiling), Kurrently (social media real-time search engine). **Orkut was a social networking site, NOT a search engine.**
 34. A **Web Crawler (Spider / Spiderbot):** An automated bot that systematically traverses hyperlinks across the World Wide Web for indexing and search engine optimization.
 35. **VIRUS** stands for **Vital Information Resources Under Siege**; an intentionally destructive computer program that infects executable files and replicates itself across systems.
@@ -255,7 +255,7 @@
    - Flash Memory (NAND) uses floating-gate transistors to trap electrons in insulated potential wells, retaining data for decades without electrical power.
 2. **Optical Disc Data Packing:**
    - CD/DVD/Blu-ray store data as micro-indentations called **pits** separated by flat surfaces called **lands**.
-   - Reducing laser wavelength (Red $650\text{ nm} \to$ Blue-violet $405\text{ nm}$) enables the optical pickup lens to focus on vastly smaller pit tracks, boosting storage from $4.7\text{ GB}$ (DVD) to $25\text{ GB}$ (Blu-ray).
+   - Reducing laser wavelength (Red $650\text{ nm} →$ Blue-violet $405\text{ nm}$) enables the optical pickup lens to focus on vastly smaller pit tracks, boosting storage from $4.7\text{ GB}$ (DVD) to $25\text{ GB}$ (Blu-ray).
 
 ### 7.3 Computer Networks, Switching & Internet Infrastructure
 1. **Packet Switching Mechanics:**
@@ -285,7 +285,7 @@
 2. **Quantum Computing Principles:**
    - Operates with quantum bits (**qubits**) capable of occupying coherent **superposition** states ($|\psi\rangle = \alpha |0\rangle + \beta |1\rangle$), performing massively parallel calculations that solve intractable mathematical problems in polynomial time.
 3. **E-Governance Models:**
-   - **Gartner's 4-Phase Evolution:** 1. Presence (Information) $\to$ 2. Interaction (Intake) $\to$ 3. Transaction (Digital payments) $\to$ 4. Transformation (Unified smart delivery).
+   - **Gartner's 4-Phase Evolution:** 1. Presence (Information) $→$ 2. Interaction (Intake) $→$ 3. Transaction (Digital payments) $→$ 4. Transformation (Unified smart delivery).
    - **Aadhaar Platform:** 12-digit unique ID using open APIs for biometric iris and fingerprint authentication; legally confirmed as proof of identity only (not citizenship or domicile).
 
 ---
@@ -6894,4 +6894,3 @@ In the context of computer security, a software that disguises itself as useful 
    - **MAC addresses ($48\text{ bits}$)** live strictly at **Layer 2 (Data Link Layer)**, while **IP addresses ($32\text{-bit}$ or $128\text{-bit}$)** live at **Layer 3 (Network Layer)**.
 
 ---
-

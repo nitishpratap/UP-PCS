@@ -18,7 +18,7 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
 
 | Year | Event | Core Concept & Must-Score Significance |
 |------|--------------|-----------------------------------|
-| **2025–2026** | **National Green Hydrogen Mission** | Targeted green hydrogen production capacity of $5\text{ MMT}$ per annum by 2030. Hydrogen ($H_2$) possesses the **highest gravimetric calorific value of all fuels ($150,000\text{ kJ/kg}$)** and burns to produce pure water ($2H_2 + O_2 \to 2H_2O$) with zero greenhouse gas emissions. |
+| **2025–2026** | **National Green Hydrogen Mission** | Targeted green hydrogen production capacity of $5\text{ MMT}$ per annum by 2030. Hydrogen ($H_2$) possesses the **highest gravimetric calorific value of all fuels ($150,000\text{ kJ/kg}$)** and burns to produce pure water ($2H_2 + O_2 → 2H_2O$) with zero greenhouse gas emissions. |
 | **2025** | **UPPCS Prelims 2025** | Direct question on **Biogas Major Constituents**: Keyed strictly as **Methane ($CH_4$, $55–70\%$) + Carbon Dioxide ($CO_2$, $30–45\%$)**. Distractors like Butane (LPG) and Carbon Monoxide (Water/Producer gas) were eliminated. |
 | **2024–2025** | **E20 Ethanol Blending Target** | India successfully rolled out **E20 Fuel** ($20\%$ bio-ethanol blended with $80\%$ motor gasoline/petrol) nationwide across retail fuel pumps, advancing the target date from 2030 to 2025. Ethanol acts as a high-octane oxygenate reducing carbon monoxide tailpipe emissions. |
 | **2022** | **UPPCS Prelims 2022** | Re-tested identity of **CNG** and **Natural Gas**: Both consist predominantly of **Methane ($CH_4$, $>85\%$)**. Mechanical compression to $200\text{ bar}$ does not alter the fundamental chemical identity of the gas. |
@@ -69,7 +69,7 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
     - Composition: **Hydrogen ($H_2, \approx 50\%$)**, **Methane ($CH_4, \approx 30–35\%$)**, **Carbon Monoxide ($CO, \approx 8–10\%$)**, with traces of ethylene and nitrogen.
     - Historically used for municipal street lighting in 19th-century London and Paris before the advent of electricity.
 16. **Coal Classification & Ranks** (by increasing geological age, carbon content, and calorific value):
-    $$\text{Peat} \to \text{Lignite} \to \text{Bituminous} \to \text{Anthracite}$$
+    $$\text{Peat} → \text{Lignite} → \text{Bituminous} → \text{Anthracite}$$
 17. **Peat**: Earliest geological stage of coal formation; brown fibrous mass containing **$<60\%$ Carbon**, high moisture ($>70\%$), burns with heavy smoke and low calorific value ($10,000–15,000\text{ kJ/kg}$).
 18. **Lignite ("Brown Coal")**: Soft, crumbly coal containing **$60–70\%$ Carbon** and high residual moisture; lowest commercial rank of coal. In India, massive deposits are mined at **Neyveli (Tamil Nadu)** for thermal power generation.
 19. **Bituminous Coal ("Soft Coal" / Commercial Coal)**: The most abundant and widely used commercial coal; black, dense, contains **$75–85\%$ Carbon** and low moisture; standard fuel for thermal electricity generation and metallurgical coking in blast furnaces.
@@ -112,7 +112,7 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
     - **Transesterification Reaction**: Vegetable oil triglycerides react with methanol ($CH_3OH$) in the presence of a base catalyst ($NaOH$ or $KOH$) to produce **Fatty Acid Methyl Esters (FAME, Biodiesel)** and a commercially valuable byproduct, **Glycerol (Glycerine)**.
 29. **Combustion**: An exothermic redox chemical reaction between a fuel and an oxidant (usually atmospheric oxygen) accompanied by the evolution of heat and light.
     - *Complete Combustion*: Occurs in excess oxygen; hydrocarbons burn with a clean, non-luminous blue flame, yielding exclusively $CO_2$ and $H_2O$:
-      $$CH_4 + 2O_2 \to CO_2 + 2H_2O + 890\text{ kJ/mol}$$
+      $$CH_4 + 2O_2 → CO_2 + 2H_2O + 890\text{ kJ/mol}$$
     - *Incomplete Combustion*: Occurs in restricted/deficient oxygen supply; burns with a yellow, smoky, sooty flame, producing toxic **Carbon Monoxide ($CO$)** and unburnt carbon particulate soot.
 30. **Carbon Monoxide ($CO$) Toxicity**: Known as the **"Silent Killer"**; a colorless, odorless, non-irritating toxic gas. When inhaled, $CO$ binds to human hemoglobin with an affinity **$\approx 200–250\text{ times}$ greater than oxygen**, forming stable **Carboxyhemoglobin ($CO-Hb$)**. This halts systemic oxygen transport to brain and heart tissues, causing headache, dizziness, unconsciousness, and asphyxiation within minutes (often occurring when charcoal braziers/angithis are burned inside closed, unventilated bedrooms during winter).
 31. **Ignition Temperature**: The minimum temperature to which a combustible substance must be heated in air before it catches fire and sustains combustion. A substance cannot catch fire if its temperature is below its ignition temperature.
@@ -128,9 +128,9 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
     - *Why Water Cannot Extinguish Electrical Fires*: Impure tap water conducts electricity due to dissolved mineral ions, creating an electric shock hazard for emergency responders.
     - **Carbon Dioxide ($CO_2$) Extinguishers**: Ideal for electrical and flammable liquid fires. $CO_2$ is $\approx 1.5\text{ times}$ denser than air; it blankets the fire like a heavy gas curtain, cutting off atmospheric oxygen supply, while its rapid expansion from high-pressure cylinders cools the fuel below ignition temperature.
 35. **Boyle's Law (Robert Boyle, 1662)**: At constant temperature, the volume ($V$) of a given mass of dry gas is inversely proportional to its pressure ($P$):
-    $$P \propto \frac{1}{V} \implies P_1 V_1 = P_2 V_2 \quad (\text{at constant } T, n)$$
+    $$P \propto \frac{1}{V} ⇒ P_1 V_1 = P_2 V_2 \quad (\text{at constant } T, n)$$
 36. **Charles's Law (Jacques Charles, 1787)**: At constant pressure, the volume ($V$) of a given mass of dry gas is directly proportional to its absolute thermodynamic temperature ($T$ in Kelvin):
-    $$V \propto T \implies \frac{V_1}{T_1} = \frac{V_2}{T_2} \quad (\text{at constant } P, n)$$
+    $$V \propto T ⇒ \frac{V_1}{T_1} = \frac{V_2}{T_2} \quad (\text{at constant } P, n)$$
 37. **Gay-Lussac's Law (Pressure-Temperature Law)**: At constant volume, the pressure ($P$) of a given mass of gas is directly proportional to its absolute temperature ($T$):
     $$\frac{P_1}{T_1} = \frac{P_2}{T_2} \quad (\text{at constant } V, n)$$
     Explains why vehicle tyre pressure increases noticeably during long, hot summer highway drives.
@@ -188,8 +188,8 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
 | **CNG** | **Methane ($CH_4, >85\%$)** | Natural gas mechanically compressed to $200–250\text{ bar}$ | $\approx 50,000\text{ kJ/kg}$ | Eco-friendly automotive vehicle fuel; reduces urban particulate matter ($PM_{2.5}$). |
 | **LNG** | **Methane ($CH_4, >95\%$)** | Natural gas cryogenically liquefied at $-162^\circ\text{C}$ | $\approx 54,000\text{ kJ/kg}$ | Long-distance trans-oceanic shipping via specialized insulated LNG tankers. |
 | **Biogas (Gobar Gas)**| **Methane ($CH_4, 55–70\%$), $CO_2\text{ (30–45\%)}$** | Anaerobic bacterial fermentation of animal dung/sewage | $\approx 35,000–40,000\text{ kJ/m}^3$ | Rural domestic cooking and lighting; leftover slurry is high-grade N-P fertilizer. |
-| **Water Gas** | **Carbon Monoxide ($CO, \approx 40–50\%$) + Hydrogen ($H_2, \approx 45–50\%$)**| Passing steam over red-hot coke ($C + H_2O \to CO + H_2$) | $\approx 13,000\text{ kJ/m}^3$ | Industrial hydrogen production, syngas for Fischer-Tropsch hydrocarbon synthesis. |
-| **Producer Gas** | **Carbon Monoxide ($CO, \approx 30\%$) + Nitrogen ($N_2, \approx 60\%$)** | Passing air over red-hot coke ($2C + O_2 + 4N_2 \to 2CO + 4N_2$) | $\approx 5,000\text{ kJ/m}^3$ | Industrial furnace heating in steel mills, glass melting, ceramic kilns. |
+| **Water Gas** | **Carbon Monoxide ($CO, \approx 40–50\%$) + Hydrogen ($H_2, \approx 45–50\%$)**| Passing steam over red-hot coke ($C + H_2O → CO + H_2$) | $\approx 13,000\text{ kJ/m}^3$ | Industrial hydrogen production, syngas for Fischer-Tropsch hydrocarbon synthesis. |
+| **Producer Gas** | **Carbon Monoxide ($CO, \approx 30\%$) + Nitrogen ($N_2, \approx 60\%$)** | Passing air over red-hot coke ($2C + O_2 + 4N_2 → 2CO + 4N_2$) | $\approx 5,000\text{ kJ/m}^3$ | Industrial furnace heating in steel mills, glass melting, ceramic kilns. |
 | **Coal Gas** | **Hydrogen ($H_2, 50\%$), Methane ($CH_4, 30\%$), $CO\text{ (10\%)}$**| Destructive distillation (pyrolysis) of coal at $1000^\circ\text{C}$ | $\approx 20,000\text{ kJ/m}^3$ | Metallurgical coke ovens; historical municipal town lighting. |
 | **Hydrogen Gas** | **Pure $H_2$ ($100\%$)** | Electrolysis of water; steam methane reforming | **$150,000\text{ kJ/kg}$** | **Highest calorific value of all fuels**; rocket propellant, clean fuel of the future. |
 
@@ -204,7 +204,7 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
 | **Nitrogen ($N_2$)** | $N_2$ (Triple bond $N\equiv N$, inert) | Forms $78.08\%$ of atmosphere; permanent atmospheric gas; non-combustible | **Inflating aircraft tyres** (prevents wheel fires on landing, maintains pressure); food packaging inert atmosphere. |
 | **Nitrous Oxide ($N_2O$)** | $N_2O$ (Laughing Gas) | Colourless, sweetish odour; produces euphoria, pain relief, and dissociation | Surgical & dental anaesthesia; oxidizer in high-performance rocketry/motorsports. |
 | **Ammonia ($NH_3$)** | $NH_3$ (Polar, pyramidal, pungent) | Highly soluble in water due to extensive hydrogen bonding; alkaline solution | Fertilizer precursor (urea, ammonium nitrate); commercial refrigerant; household surface cleaners. |
-| **Sulfur Dioxide ($SO_2$)** | $SO_2$ (Bent molecule, pungent) | Major acid rain precursor ($SO_2 + H_2O \to H_2SO_3$); reducing and bleaching agent | Precursor for contact process $H_2SO_4$; food preservative in dried fruits & winemaking. |
+| **Sulfur Dioxide ($SO_2$)** | $SO_2$ (Bent molecule, pungent) | Major acid rain precursor ($SO_2 + H_2O → H_2SO_3$); reducing and bleaching agent | Precursor for contact process $H_2SO_4$; food preservative in dried fruits & winemaking. |
 | **Sulfur Hexafluoride ($SF_6$)** | $SF_6$ (Octahedral geometry) | Extremely potent greenhouse gas; hypervalent; non-flammable; high dielectric strength | Gaseous electrical insulator in high-voltage circuit breakers & switchgear. |
 | **Tear Gas (Lacrymatory Agents)** | Alphachloroacetophenone / $CS$ gas | Severe eye and mucous membrane irritation, lacrimation | Riot control agent; chlorine ($Cl_2$) is an essential reagent in synthesis. |
 | **Helium ($He$)** | $He$ (Noble gas, Group 18) | Non-flammable; much lighter than air; low solubility in blood | **Air balloons** (safer than explosive $H_2$); **Heliox** ($He + O_2$) mixture for deep-sea divers (prevents nitrogen narcosis). |
@@ -245,8 +245,8 @@ Fuel Taxonomy (Solid, Liquid, Gaseous) | Calorific Value Hierarchy (Hydrogen Hig
 
 #### 1. Defining Principles
 - The chemical energy stored within covalent bonds of fossil fuels and biofuels is released as thermal kinetic energy when carbon and hydrogen atoms oxidize into $CO_2$ and $H_2O$:
-  $$C + O_2 \to CO_2 + 393.5\text{ kJ/mol}$$
-  $$2H_2 + O_2 \to 2H_2O + 571.6\text{ kJ/mol}$$
+  $$C + O_2 → CO_2 + 393.5\text{ kJ/mol}$$
+  $$2H_2 + O_2 → 2H_2O + 571.6\text{ kJ/mol}$$
 - **Higher Calorific Value (Gross Calorific Value, GCV)**: Total heat released when unit mass of fuel burns completely and combustion products ($H_2O$) are cooled back to standard reference temperature ($25^\circ\text{C}$), condensing steam and capturing its latent heat of vaporization ($L_v$).
 - **Lower Calorific Value (Net Calorific Value, NCV)**: Effective heat liberated when steam produced during combustion escapes into the atmosphere without condensing:
   $$\text{NCV} = \text{GCV} - (\text{Mass of water formed} \times L_v)$$
@@ -272,8 +272,8 @@ Hydrogen (150,000 kJ/kg) >> Methane (55,000) > LPG/CNG (50,000) > Petrol/Diesel 
   2. *Acidogenesis*: Acid-forming bacteria convert monomers into volatile fatty acids (acetic acid, propionic acid, butyric acid), along with $CO_2$ and $H_2$.
   3. *Acetogenesis*: Acetogenic bacteria convert fatty acids into acetic acid ($CH_3COOH$), $CO_2$, and $H_2$.
   4. *Methanogenesis*: Strictly anaerobic methanogenic archaebacteria (*Methanobacterium*, *Methanococcus*) convert acetate and hydrogen into methane:
-     $$CH_3COOH \to CH_4 + CO_2$$
-     $$CO_2 + 4H_2 \to CH_4 + 2H_2O$$
+     $$CH_3COOH → CH_4 + CO_2$$
+     $$CO_2 + 4H_2 → CH_4 + 2H_2O$$
 - The overall biogas output contains **$55–70\%\text{ Methane } (CH_4)$** and **$30–45\%\text{ Carbon Dioxide } (CO_2)$**.
 
 ---
@@ -295,7 +295,7 @@ Industrial Gas Mixes ┤
 
 #### 2. Producer Gas
 - Manufactured by blowing air through a thick bed of red-hot coke in a furnace called a gas producer at $1100^\circ\text{C}$:
-  $$2C\text{ (s)} + O_2\text{ (g)} + 4N_2\text{ (g)} \to 2CO\text{ (g)} + 4N_2\text{ (g)} \quad (\Delta H = -221\text{ kJ/mol})$$
+  $$2C\text{ (s)} + O_2\text{ (g)} + 4N_2\text{ (g)} → 2CO\text{ (g)} + 4N_2\text{ (g)} \quad (\Delta H = -221\text{ kJ/mol})$$
 - The reaction is exothermic, keeping the furnace continuously hot without auxiliary heating.
 - Because it contains roughly $60\%$ non-combustible atmospheric nitrogen, it burns with a low flame temperature, but is economical for firing large metallurgical furnaces.
 
@@ -306,7 +306,7 @@ Industrial Gas Mixes ┤
 #### 1. Coal Metamorphism (Coalification)
 Vegetation buried under ancient swamp sediments underwent slow biochemical decay by anaerobic bacteria, followed by geological compression under immense overburden pressure and geothermal heat over hundreds of millions of years:
 $$\text{Wood} \xrightarrow{\text{bacterial decay}} \text{Peat} \xrightarrow{\Delta, P} \text{Lignite} \xrightarrow{\Delta, P} \text{Bituminous Coal} \xrightarrow{\Delta, P} \text{Anthracite Coal}$$
-With increasing metamorphic rank, carbon percentage increases ($<60\% \to >90\%$), volatile matter and moisture drop, and calorific value climbs from $10\text{ MJ/kg}$ to $33\text{ MJ/kg}$.
+With increasing metamorphic rank, carbon percentage increases ($<60\% → >90\%$), volatile matter and moisture drop, and calorific value climbs from $10\text{ MJ/kg}$ to $33\text{ MJ/kg}$.
 
 #### 2. Octane vs. Cetane Engine Physics
 - **Octane Rating (Spark-Ignition / Petrol Engines)**:
@@ -2167,7 +2167,7 @@ What is the byproduct of pure hydrogen combustion in air?
 <details>
 <summary>Show answer</summary>
 
-**Logic:** $2H2 + O2 \to 2H2O$, yielding water vapor with no carbon emissions.
+**Logic:** $2H2 + O2 → 2H2O$, yielding water vapor with no carbon emissions.
 
 **Ans: B.** Pure water vapor ($H2O$)
 </details>
@@ -2244,4 +2244,3 @@ What is the primary purpose of blending ethanol into motor gasoline under the E2
 | **Bhopal Gas Name** | Writing methyl isocyanide or phosgene for Bhopal. | The disaster was caused by **Methyl Isocyanate (MIC, $CH_3NCO$)**, not isocyanide. |
 
 ---
-

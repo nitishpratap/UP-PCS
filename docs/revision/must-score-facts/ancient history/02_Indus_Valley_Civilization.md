@@ -205,25 +205,16 @@ Archaeological Milestone Ladder:
 ## 🧠 Memory Anchors & Mnemonics
 
 1. **River Banks of the Two Great Capitals:**
-   - **Harappa** = **H - R - L** $
-ightarrow$ **H**arappa on **R**avi's **L**eft bank.
-   - **Mohenjodaro** = **M - I - R** $
-ightarrow$ **M**ohenjodaro on **I**ndus's **R**ight bank.
+   - **Harappa** = **H - R - L**  →  **H**arappa on **R**avi's **L**eft bank.
+   - **Mohenjodaro** = **M - I - R**  →  **M**ohenjodaro on **I**ndus's **R**ight bank.
 2. **Four Geographical Extremes:**
-   - **N - S - E - W** $
-ightarrow$ **M**anda (North) $
-ightarrow$ **D**aimabad (South) $
-ightarrow$ **A**lamgirpur (East) $
-ightarrow$ **S**utkagen Dor (West). (*"My Dear Ancient Subcontinent"*)
+   - **N - S - E - W**  →  **M**anda (North)  →  **D**aimabad (South)  →  **A**lamgirpur (East)  →  **S**utkagen Dor (West). (*"My Dear Ancient Subcontinent"*)
 3. **Dholavira's Triad:**
-   - **DHO - LA - VI - RA** (3 syllables) $
-ightarrow$ **3-tier city division** (Citadel, Middle Town, Lower Town).
+   - **DHO - LA - VI - RA** (3 syllables)  →  **3-tier city division** (Citadel, Middle Town, Lower Town).
 4. **Kalibangan Findings:**
-   - **Bangles, Bones & Burnt Altars** $
-ightarrow$ Black **Bangles** (*Kalibangan*), Camel **Bones**, 7 Fire **Altars**, Ploughed **Bed**.
+   - **Bangles, Bones & Burnt Altars**  →  Black **Bangles** (*Kalibangan*), Camel **Bones**, 7 Fire **Altars**, Ploughed **Bed**.
 5. **Chanhudaro's Beauty Parlor:**
-   - **No Citadel** $
-ightarrow$ Industrial craft city: **Bead** factory, **Lipstick**, **Inkpot**, **Kajal/Cosmetics**.
+   - **No Citadel**  →  Industrial craft city: **Bead** factory, **Lipstick**, **Inkpot**, **Kajal/Cosmetics**.
 6. **Metals: The Iron Exclusion Rule:**
    - Harappans knew **C - B - G - S - L** (**C**opper, **B**ronze, **G**old, **S**ilver, **L**ead).
    - Harappans **NEVER KNEW IRON**! (Any question stating *"Harappans used iron swords"* is automatically **FALSE**).

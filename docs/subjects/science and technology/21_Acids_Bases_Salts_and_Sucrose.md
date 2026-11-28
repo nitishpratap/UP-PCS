@@ -19,7 +19,7 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
 | Year | Event | Core Concept & Must-Score Significance |
 |------|--------------|-----------------------------------|
 | **2025–2026** | **Global Ocean Acidification Monitoring** | Ocean absorption of anthropogenic $CO_2$ produces carbonic acid ($CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-$), dropping surface ocean pH from pre-industrial $8.25$ to $\approx 8.14$. Even this $0.1$ unit drop represents a $\approx 30\%$ increase in $[H^+]$ activity, severely impairing calcium carbonate ($CaCO_3$) calcification by coral reefs and molluscs. |
-| **2025** | **UPPCS Prelims 2025** | Direct question on **pH Scale Inversion & Acid-Base Identification**: Keyed that statements claiming "Acids have pH > 7" or "Bases have pH < 7" are unequivocally false. Re-tested baking soda ($NaHCO_3$) decomposition in soda-acid fire extinguishers ($2NaHCO_3 + H_2SO_4 \to Na_2SO_4 + 2H_2O + 2CO_2 \uparrow$). |
+| **2025** | **UPPCS Prelims 2025** | Direct question on **pH Scale Inversion & Acid-Base Identification**: Keyed that statements claiming "Acids have pH > 7" or "Bases have pH < 7" are unequivocally false. Re-tested baking soda ($NaHCO_3$) decomposition in soda-acid fire extinguishers ($2NaHCO_3 + H_2SO_4 → Na_2SO_4 + 2H_2O + 2CO_2 \uparrow$). |
 | **2024** | **UPPCS Prelims 2024** | Question on **Litmus Paper Response**: Acid turns blue litmus paper red; base turns red litmus blue. Litmus is derived naturally from **Lichens** (symbiotic association of fungus and alga). |
 | **2024** | **UPPCS / UKPCS Trends** | Formula: **Baking Soda is $NaHCO_3$** (Sodium hydrogen carbonate); **Washing Soda is $Na_2CO_3 \cdot 10H_2O$** (Sodium carbonate decahydrate); **Plaster of Paris is $CaSO_4 \cdot \frac{1}{2}H_2O$**; **Gypsum is $CaSO_4 \cdot 2H_2O$**. |
 | **2023** | **Biomolecules & Sweeteners** | Testing of **Relative Sweetness Index**: **Fructose** is the sweetest naturally occurring sugar ($1.7\times$ sweeter than sucrose). Cane sugar (**Sucrose**) is a non-reducing disaccharide composed of $\alpha\text{-D-glucose} + \beta\text{-D-fructose}$, hydrolyzing to yield optically inverted **Invert Sugar**. |
@@ -70,10 +70,10 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
     - **Red Cabbage Extract**: Natural anthocyanin indicator. Turns red/pink in acids, purple at neutral pH, and green-to-yellow in strong bases.
 19. **Olfactory Indicators** are substances whose characteristic odor changes depending on whether they are in an acidic or basic medium. Examples: **Vanilla extract, Onion juice, and Clove oil** completely lose their smell in alkaline solutions ($NaOH$), but retain their scent in acids.
 20. **Neutralization Reaction**: The exothermic chemical reaction between an acid and a base to produce a salt and water:
-    $$\text{Acid} + \text{Base} \to \text{Salt} + \text{Water} + \text{Heat}$$
+    $$\text{Acid} + \text{Base} → \text{Salt} + \text{Water} + \text{Heat}$$
     For any strong acid reacting with a strong base in dilute aqueous solution, the **standard enthalpy of neutralization is constant**:
     $$\Delta H_{\text{neut}}^\circ = -57.1\text{ kJ/mol} \quad (-13.7\text{ kcal/mol})$$
-    because the net reaction is always: $H^+\text{(aq)} + OH^-\text{(aq)} \to H_2O\text{(l)}$.
+    because the net reaction is always: $H^+\text{(aq)} + OH^-\text{(aq)} → H_2O\text{(l)}$.
 21. **Salt Hydrolysis and Solution pH**:
     - *Salt of Strong Acid + Strong Base* ($NaCl, KNO_3$): Neutral solution ($\text{pH} = 7.0$).
     - *Salt of Strong Acid + Weak Base* ($NH_4Cl, CuSO_4$): Acidic solution ($\text{pH} < 7.0$).
@@ -82,7 +82,7 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
 22. **Baking Soda**: Chemically **Sodium Hydrogen Carbonate / Sodium Bicarbonate ($NaHCO_3$)**:
     - Prepared industrially by the **Solvay Process** using brine ($NaCl$), ammonia ($NH_3$), and carbon dioxide ($CO_2$).
     - Mild, non-corrosive basic salt.
-    - Used in medicine as an **antacid** to neutralize hyperacidity in the stomach ($NaHCO_3 + HCl \to NaCl + H_2O + CO_2 \uparrow$).
+    - Used in medicine as an **antacid** to neutralize hyperacidity in the stomach ($NaHCO_3 + HCl → NaCl + H_2O + CO_2 \uparrow$).
     - Used in **soda-acid fire extinguishers**: when inverted, concentrated sulphuric acid mixes with $NaHCO_3$ solution, generating high-pressure $CO_2$ gas that smothers flames.
 23. **Baking Powder**: A dry commercial blend of **Baking Soda ($NaHCO_3$)** and a mild edible solid acid like **Tartaric Acid** or cream of tartar (potassium bitartrate).
     - *Why Tartaric Acid is Added*: When heated or mixed with water, $NaHCO_3$ releases $CO_2$ gas which causes dough to rise and become soft/spongy. However, the residual sodium carbonate ($Na_2CO_3$) would impart an unpleasant, bitter alkaline taste. The tartaric acid neutralizes $Na_2CO_3$ into sodium tartrate, completely eliminating the bitter taste.
@@ -94,9 +94,9 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
     - Widely used in laundry detergents, glass, soap, and paper manufacturing, and for **removing permanent hardness** of water caused by dissolved $CaCl_2$ and $MgSO_4$.
 25. **Bleaching Powder**: Chemically **Calcium Oxychloride / Calcium Hypochlorite ($CaOCl_2$)**:
     - Manufactured by passing chlorine gas over dry slaked lime at $40^\circ\text{C}$:
-      $$Ca(OH)_2 + Cl_2 \to CaOCl_2 + H_2O$$
+      $$Ca(OH)_2 + Cl_2 → CaOCl_2 + H_2O$$
     - Gives off a strong odor of chlorine in air because it reacts with atmospheric $CO_2$:
-      $$CaOCl_2 + CO_2 \to CaCO_3 + Cl_2 \uparrow$$
+      $$CaOCl_2 + CO_2 → CaCO_3 + Cl_2 \uparrow$$
     - Functions as a powerful **oxidizing agent, textile bleach, and bactericide/disinfectant** for municipal drinking water sterilization.
 26. **Plaster of Paris (PoP)**: Chemically **Calcium Sulphate Hemihydrate ($CaSO_4 \cdot \frac{1}{2}H_2O$ or $(CaSO_4)_2 \cdot H_2O$)**:
     - Manufactured by carefully heating mineral Gypsum ($CaSO_4 \cdot 2H_2O$) in a rotary kiln to exactly **$373\text{ K}$ ($100^\circ\text{C}$)**:
@@ -124,7 +124,7 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
 34. **Caustic Soda**: Sodium Hydroxide ($NaOH$). Strong base used in soap making, rayon, petroleum refining.
 35. **Caustic Potash**: Potassium Hydroxide ($KOH$). Used in luxury soft shaving soaps and alkaline storage batteries.
 36. **Slaked Lime**: Calcium Hydroxide ($Ca(OH)_2$). Clear aqueous solution is called **Lime Water**. Reacts with $CO_2$ to turn milky due to insoluble $CaCO_3$ precipitation.
-37. **Quicklime**: Calcium Oxide ($CaO$). Prepared by thermal calcination of limestone. Highly exothermic reaction with water yields slaked lime: $CaO + H_2O \to Ca(OH)_2 + \text{heat}$.
+37. **Quicklime**: Calcium Oxide ($CaO$). Prepared by thermal calcination of limestone. Highly exothermic reaction with water yields slaked lime: $CaO + H_2O → Ca(OH)_2 + \text{heat}$.
 38. **Carbohydrates**: Polyhydroxy aldehydes or polyhydroxy ketones (or compounds that yield them upon hydrolysis), having the general empirical formula $C_x(H_2O)_y$ (though exceptions like rhamnose $C_6H_{12}O_5$ and acetic acid $C_2H_4O_2$ exist).
 39. **Monosaccharides**: Simplest carbohydrate monomers that cannot be hydrolyzed into smaller carbohydrate units.
     - **Glucose ($C_6H_{12}O_6$)**: An aldohexose known as **Dextrose, Grape Sugar, or Blood Sugar**. Chief physiological energy fuel of the human body ($4\text{ kcal/g}$).
@@ -136,13 +136,13 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
     - **Lactose ($C_{12}H_{22}O_{11}$)**: Milk sugar ($\approx 5\%$ in cow milk, $\approx 7\%$ in human milk). Formed by $\beta\text{-D-galactose} + \beta\text{-D-glucose}$ via a $\beta-1,4$ glycosidic bond. Least sweet natural sugar (rating $\approx 16$).
     - **Maltose ($C_{12}H_{22}O_{11}$)**: Malt sugar. Formed by two $\alpha\text{-D-glucose}$ units linked via an $\alpha-1,4$ glycosidic bond. Produced during starch digestion by amylase.
 42. **Reducing vs. Non-Reducing Sugars**:
-    - **Reducing Sugars**: Contain free hemiacetal or hemiketal groups; reduce **Fehling's solution** (blue cupric $\to$ red cuprous oxide $Cu_2O\downarrow$) and **Tollens' reagent** (ammoniacal silver nitrate $\to$ silver mirror).
+    - **Reducing Sugars**: Contain free hemiacetal or hemiketal groups; reduce **Fehling's solution** (blue cupric $→$ red cuprous oxide $Cu_2O\downarrow$) and **Tollens' reagent** (ammoniacal silver nitrate $→$ silver mirror).
     - **All Monosaccharides** (Glucose, Fructose, Galactose) and **Maltose & Lactose** are reducing sugars!
     - **Sucrose is a NON-REDUCING sugar** because both of its anomeric carbons (C-1 of glucose and C-2 of fructose) are mutually locked in the glycosidic bond, leaving no free functional group to reduce Tollens' or Fehling's reagents.
 43. **Invert Sugar**:
     - Sucrose is **dextrorotatory** ($[\alpha]_D = +66.5^\circ$).
     - When sucrose undergoes hydrolysis by dilute acid or the enzyme **invertase**:
-      $$C_{12}H_{22}O_{11}\text{ (Sucrose)} + H_2O \to C_6H_{12}O_6\text{ (D-Glucose)} + C_6H_{12}O_6\text{ (D-Fructose)}$$
+      $$C_{12}H_{22}O_{11}\text{ (Sucrose)} + H_2O → C_6H_{12}O_6\text{ (D-Glucose)} + C_6H_{12}O_6\text{ (D-Fructose)}$$
     - D-Glucose is dextrorotatory ($+52.7^\circ$), but D-Fructose is strongly levorotatory ($-92.4^\circ$).
     - The resulting equimolar mixture has a net negative (levorotatory) specific rotation of **$-19.8^\circ$**.
     - Because the sign of optical rotation **inverts from dextro ($+$) to levo ($-$)**, the hydrolyzed product is called **Invert Sugar** (present naturally in honey).
@@ -172,7 +172,7 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
 | **Reducing Sugar vs. Non-Reducing Sugar** | **Reducing Sugar**: Reduces Tollens' reagent and Fehling's solution. Has free anomeric $-OH$ group. | **Non-Reducing Sugar**: Cannot reduce Fehling's or Tollens' reagents. Anomeric carbons locked in glycosidic bond. | **Sucrose Exception**: Glucose, Fructose, Maltose, and Lactose are **Reducing**; **Sucrose is Non-Reducing**. |
 | **Glucose vs. Fructose** | **Glucose**: Aldohexose (contains aldehyde $-CHO$ functional group at C-1); "Dextrose". | **Fructose**: Ketohexose (contains ketone $>C=O$ group at C-2); "Levulose". | **Sweetness & Functional Group**: Fructose has a ketone group and is the sweetest natural sugar ($1.7\times$ sucrose); Glucose has an aldehyde group ($0.74\times$ sucrose). |
 | **Quicklime vs. Slaked Lime** | **Quicklime**: Calcium Oxide (**$CaO$**). Dry solid produced by calcining limestone. | **Slaked Lime**: Calcium Hydroxide (**$Ca(OH)_2$**). Produced by adding water to quicklime (slaking). | **Hydration State**: Quicklime is anhydrous ($CaO$); Slaked lime contains hydroxide ($Ca(OH)_2$). |
-| **Efflorescence vs. Deliquescence** | **Efflorescence**: Hydrated crystal loses water of crystallization to dry air (e.g., $Na_2CO_3 \cdot 10H_2O \to Na_2CO_3 \cdot H_2O$). | **Deliquescence**: Substance absorbs atmospheric moisture until it completely dissolves into a liquid solution (e.g., $CaCl_2, NaOH$). | **Water Direction**: Efflorescence gives away water molecules into air; Deliquescence sucks in water from air until liquefied. |
+| **Efflorescence vs. Deliquescence** | **Efflorescence**: Hydrated crystal loses water of crystallization to dry air (e.g., $Na_2CO_3 \cdot 10H_2O → Na_2CO_3 \cdot H_2O$). | **Deliquescence**: Substance absorbs atmospheric moisture until it completely dissolves into a liquid solution (e.g., $CaCl_2, NaOH$). | **Water Direction**: Efflorescence gives away water molecules into air; Deliquescence sucks in water from air until liquefied. |
 | **Arrhenius Base vs. Lewis Base** | **Arrhenius Base**: Yields **$OH^-$ ions** when dissolved in aqueous solution. | **Lewis Base**: An **electron-pair donor** ($e^-$ pair donor, e.g., $:NH_3$). | **Scope & Solvent**: Arrhenius is strictly restricted to water solutions yielding $OH^-$; Lewis applies to any solvent or gas phase donating an electron pair. |
 
 </details>
@@ -228,7 +228,7 @@ Acid-Base Theories (Arrhenius, Brønsted-Lowry, Lewis) | pH Scale & Mathematical
 
 | Commercial Name | Systematic Chemical Name | Exact Chemical Formula | Industrial Preparation Method | Primary Uses & Must-Score |
 |---|---|---|---|---|
-| **Baking Soda** | Sodium Hydrogen Carbonate | **$NaHCO_3$** | Solvay Process ($NaCl + H_2O + NH_3 + CO_2 \to NaHCO_3 + NH_4Cl$) | Antacid, baking powder ingredient, soda-acid fire extinguishers. |
+| **Baking Soda** | Sodium Hydrogen Carbonate | **$NaHCO_3$** | Solvay Process ($NaCl + H_2O + NH_3 + CO_2 → NaHCO_3 + NH_4Cl$) | Antacid, baking powder ingredient, soda-acid fire extinguishers. |
 | **Washing Soda** | Sodium Carbonate Decahydrate | **$Na_2CO_3 \cdot 10H_2O$** | Recrystallization of Solvay soda ash | Laundry detergent, glass/paper mills, removes permanent water hardness. |
 | **Bleaching Powder** | Calcium Oxychloride | **$CaOCl_2$** | Chlorination of dry slaked lime ($Ca(OH)_2 + Cl_2 \xrightarrow{40^\circ\text{C}} CaOCl_2 + H_2O$) | Sterilizing municipal drinking water, textile bleaching, oxidizer. |
 | **Plaster of Paris** | Calcium Sulphate Hemihydrate | **$CaSO_4 \cdot \frac{1}{2}H_2O$** | Heating gypsum to $373\text{ K}$ ($100^\circ\text{C}$) in a rotary kiln | Orthopedic fracture casts, false ceilings, statues; expands $\approx 1\%$ on setting. |
@@ -295,12 +295,12 @@ $$HIn\text{ (Color A)} \rightleftharpoons H^+\text{(aq)} + In^-\text{ (Color B)}
 
 #### 1. Baking Soda ($NaHCO_3$) vs. Washing Soda ($Na_2CO_3 \cdot 10H_2O$)
 - **Solvay Industrial Process**:
-  $$NaCl + H_2O + NH_3 + CO_2 \to NaHCO_3\downarrow + NH_4Cl$$
+  $$NaCl + H_2O + NH_3 + CO_2 → NaHCO_3\downarrow + NH_4Cl$$
   Crude sodium hydrogen carbonate precipitates out because of its relatively low solubility in ammonium chloride brine.
 - **Thermal Decomposition into Soda Ash**:
   $$2NaHCO_3 \xrightarrow{\Delta} Na_2CO_3 + H_2O + CO_2 \uparrow$$
 - **Hydration into Washing Soda**:
-  $$Na_2CO_3 + 10H_2O \to Na_2CO_3 \cdot 10H_2O\text{ (Washing Soda Decahydrate)}$$
+  $$Na_2CO_3 + 10H_2O → Na_2CO_3 \cdot 10H_2O\text{ (Washing Soda Decahydrate)}$$
 - **Efflorescence Reaction**: In dry atmospheric conditions, washing soda loses 9 molecules of water spontaneously:
   $$Na_2CO_3 \cdot 10H_2O \xrightarrow{\text{dry air}} Na_2CO_3 \cdot H_2O\text{ (Monohydrate)} + 9H_2O \uparrow$$
 
@@ -2278,4 +2278,3 @@ What is the chemical formula of "White Vitriol"?
 | **Turmeric Color in Base** | Expecting turmeric to turn blue or green in base. | Turmeric turns **reddish-brown in basic solutions** (like soap), and stays yellow in acids. |
 
 ---
-

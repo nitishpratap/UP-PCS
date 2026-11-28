@@ -89,10 +89,10 @@ hide:
 42. **Gupta Administrative Cadres**: **Kumaramatya** (highest imperial civil service class; held multiple portfolios); **Mahabaladhikrita** (Commander-in-Chief); **Sandhivigrahika** (Minister for Foreign Affairs / Peace and War, instituted by Samudragupta); **Mahapratihara** (Chief of Royal Palace Guards); **Uparika** (Provincial Governor of a *Bhukti*); **Vishayapati** (District Officer).
 43. **Chola Local Administration**: **Ur** was general village assembly of non-Brahmana tax-paying peasants; **Sabha / Mahasabha** was assembly of learned Brahmanas in tax-free **Brahmadeya / Agrahara** villages; **Nagaram** was council of merchants in market towns; **Eri-variyam** was the specialized tank and irrigation committee.
 44. **Ancient Eras Chronology**: **Vikrama Era** begins **57 BCE**; **Saka Era** begins **78 CE** (difference between them is **135 years**); **Gupta Era** begins **319–320 CE** (difference between Saka and Gupta era is **241 years**); **Harsha Era** begins **606 CE**.
-45. **Haryanka Dynasty Spines**: **Bimbisara** (Shrenika; annexed Anga; contemporary of Buddha and Mahavira; court physician **Jivaka** sent to treat Avanti king Pradyota's jaundice) $\rightarrow$ **Ajatashatru** (Kunika; fought Vajji confederacy using *Mahashilakantaka* and *Rathamusala*; built Pataligrama; 1st Council) $\rightarrow$ **Udayin** (first transferred capital permanently to **Pataliputra**).
+45. **Haryanka Dynasty Spines**: **Bimbisara** (Shrenika; annexed Anga; contemporary of Buddha and Mahavira; court physician **Jivaka** sent to treat Avanti king Pradyota's jaundice) $→$ **Ajatashatru** (Kunika; fought Vajji confederacy using *Mahashilakantaka* and *Rathamusala*; built Pataligrama; 1st Council) $→$ **Udayin** (first transferred capital permanently to **Pataliputra**).
 46. **Nanda Dynasty**: Founded by **Mahapadma Nanda** (titles: *Ekarat*, *Sarvakshatrantaka*, *Aparoparashurama*); last ruler **Dhana Nanda** (called *Agrammes* or *Xandrames* by Greek writers); ruled vast empire with 200,000 infantry and 20,000 cavalry; overthrown by **Chandragupta Maurya** guided by Chanakya (Vishnugupta / Kautilya).
-47. **Post-Mauryan Dynastic Succession**: Shungas (Pushyamitra Shunga performed 2 Ashvamedha sacrifices recorded at Ayodhya; Patanjali was his priest) $\rightarrow$ Kanvas (Vasudeva Kanva) $\rightarrow$ Satavahanas (Simuka founded; Gautamiputra Satakarni called *Ekabrahmana* and *Trisamudrapitapoyavahana*; ruled from Paithan).
-48. **Foreign Invader Wave**: **Indo-Greeks** (Demetrius, Menander / Milinda converted by Buddhist sage Nagasena in *Milinda Panha*) $\rightarrow$ **Shakas** (Maues, Chashtana, Rudradaman I) $\rightarrow$ **Parthians / Indo-Parthians** (Gondophares; Apostle St. Thomas arrived in India during his reign) $\rightarrow$ **Kushanas** (Kujula Kadphises, Vima Kadphises, Kanishka I).
+47. **Post-Mauryan Dynastic Succession**: Shungas (Pushyamitra Shunga performed 2 Ashvamedha sacrifices recorded at Ayodhya; Patanjali was his priest) $→$ Kanvas (Vasudeva Kanva) $→$ Satavahanas (Simuka founded; Gautamiputra Satakarni called *Ekabrahmana* and *Trisamudrapitapoyavahana*; ruled from Paithan).
+48. **Foreign Invader Wave**: **Indo-Greeks** (Demetrius, Menander / Milinda converted by Buddhist sage Nagasena in *Milinda Panha*) $→$ **Shakas** (Maues, Chashtana, Rudradaman I) $→$ **Parthians / Indo-Parthians** (Gondophares; Apostle St. Thomas arrived in India during his reign) $→$ **Kushanas** (Kujula Kadphises, Vima Kadphises, Kanishka I).
 49. **Imperial Guptas**: **Chandragupta I** adopted *Maharajadhiraja* and started Gupta Era (319 CE); **Samudragupta** called *Napoleon of India* by V.A. Smith and *Kaviraja* (featured playing Veena on gold coins); **Chandragupta II Vikramaditya** adopted title *Sakari* and Navaratnas graced his court (Kalidasa, Amarasimha, Varahamihira, Dhanvantari); **Kumaragupta I** founded **Nalanda University**; **Skandagupta** repelled Huna invasions.
 50. **Harsha and Xuanzang**: **Harshavardhana (606–647 CE)** united Thanesar and Kannauj, authored three Sanskrit plays: *Priyadarsika*, *Ratnavali*, and *Nagananda*; patronized court poet **Banabhatta** (*Harshacharita*, *Kadambari*); Chinese pilgrim **Xuanzang** studied 5 years at Nalanda under chancellor **Shilabhadra**; Harsha was checked at Narmada by Chalukya king **Pulakeshin II**.
 
@@ -245,11 +245,11 @@ c. 1000–600 BCE  ── Later Vedic Period (Iron technology; PGW ware; Taittir
 ## 🧠 Memory Anchors & Mnemonics
 
 1. **Four Buddhist Councils (Places & Kings):**
-   - **Places:** **R - V - P - K** $\rightarrow$ **R**ajagriha $\rightarrow$ **V**aishali $\rightarrow$ **P**ataliputra $\rightarrow$ **K**undalvana.
-   - **Kings:** **A - K - A - K** $\rightarrow$ **A**jatashatru $\rightarrow$ **K**alashoka $\rightarrow$ **A**shoka $\rightarrow$ **K**anishka.
+   - **Places:** **R - V - P - K** $→$ **R**ajagriha $→$ **V**aishali $→$ **P**ataliputra $→$ **K**undalvana.
+   - **Kings:** **A - K - A - K** $→$ **A**jatashatru $→$ **K**alashoka $→$ **A**shoka $→$ **K**anishka.
 2. **Magadhan Imperial Dynasties:**
    - **Mnemonic:** **H - S - N - M - S - K** (*"HaSiN MaSuK"*)
-   - **Order:** **H**aryanka $\rightarrow$ **S**hishunaga $\rightarrow$ **N**anda $\rightarrow$ **M**aurya $\rightarrow$ **S**hunga $\rightarrow$ **K**anva.
+   - **Order:** **H**aryanka $→$ **S**hishunaga $→$ **N**anda $→$ **M**aurya $→$ **S**hunga $→$ **K**anva.
 3. **Six Schools of Philosophy & Founders:**
    - **Samkhya** = **Kapila** (*"Kapil does Samkhya calculations"*)
    - **Yoga** = **Patanjali**

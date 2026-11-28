@@ -36,7 +36,7 @@ States of Matter (Solid, Liquid, Gas, Plasma, Bose-Einstein Condensate) | Phase 
 5. In **gases**, intermolecular attraction is negligible, intermolecular space is maximum, mean free path and particle kinetic energy are highest; gases exhibit neither fixed shape nor fixed volume and expand indefinitely to fill any container.
 6. **Plasma** (the fourth state) consists of superheated, highly ionized gas containing free electrons and positive ions; it conducts electricity, generates magnetic fields, and makes up $>99\%$ of the visible universe (stars, Sun, auroras, lightning, neon sign tubes).
 7. **Bose-Einstein Condensate (BEC)** (the fifth state) forms when integer-spin boson gases of extremely low density (about one-hundred-thousandth the density of normal air) are cooled to ultra-low temperatures near absolute zero ($0\text{ K}$ or $-273.15^\circ\text{C}$).
-8. **Phase Transitions**: Melting (Solid $\to$ Liquid), Freezing (Liquid $\to$ Solid), Vaporization/Boiling (Liquid $\to$ Gas), Condensation (Gas $\to$ Liquid), Sublimation (Solid $\to$ Gas directly), Deposition (Gas $\to$ Solid directly).
+8. **Phase Transitions**: Melting (Solid $→$ Liquid), Freezing (Liquid $→$ Solid), Vaporization/Boiling (Liquid $→$ Gas), Condensation (Gas $→$ Liquid), Sublimation (Solid $→$ Gas directly), Deposition (Gas $→$ Solid directly).
 9. During any phase change, **temperature remains strictly constant** because absorbed/released thermal energy functions entirely as **Latent Heat** (breaking or establishing intermolecular lattice bonds without increasing particle kinetic energy).
 10. **Sublimation** occurs because the substance's vapor pressure exceeds atmospheric pressure before reaching its melting point. Examples: **Camphor, Naphthalene, Anthracene, Ammonium Chloride ($NH_4Cl$), Iodine ($I_2$), Dry Ice (solid $CO_2$)**.
 11. **Triple Point of Water** is the unique thermodynamic coordinate of temperature and pressure at which solid ice, liquid water, and water vapor coexist in stable thermodynamic equilibrium: strictly $273.16\text{ K}$ ($0.01^\circ\text{C}$) and $4.58\text{ mmHg}$ ($611.65\text{ Pa}$ or $0.006\text{ atm}$).
@@ -102,13 +102,13 @@ States of Matter (Solid, Liquid, Gas, Plasma, Bose-Einstein Condensate) | Phase 
 
 | Confused Pair | Concept A | Concept B | Razor-Sharp Distinguishing Line |
 |---|---|---|---|
-| **Physical vs. Chemical Change** | **Physical Change**: No new chemical bonds broken or formed. Retains chemical identity ($H_2O\text{ (ice)} \rightleftharpoons H_2O\text{ (liquid)}$). | **Chemical Change**: New substances formed with altered atomic bonds ($2H_2 + O_2 \to 2H_2O$). | **Reversibility & Identity**: If you can recover the starting material by reversing temperature/pressure without a chemical reaction, it is physical. If mass increases/decreases via chemical binding (e.g., rusting, burning), it is chemical. |
+| **Physical vs. Chemical Change** | **Physical Change**: No new chemical bonds broken or formed. Retains chemical identity ($H_2O\text{ (ice)} \rightleftharpoons H_2O\text{ (liquid)}$). | **Chemical Change**: New substances formed with altered atomic bonds ($2H_2 + O_2 → 2H_2O$). | **Reversibility & Identity**: If you can recover the starting material by reversing temperature/pressure without a chemical reaction, it is physical. If mass increases/decreases via chemical binding (e.g., rusting, burning), it is chemical. |
 | **Homogeneous vs. Heterogeneous Mixture** | **Homogeneous (Solution)**: Single phase throughout; uniform composition; particle size $<1\text{ nm}$. | **Heterogeneous (Colloid/Suspension)**: Multiple phases; non-uniform; distinct physical boundaries. | **Tyndall Scattering**: Homogeneous solutions (salt water, clear air) let light pass invisibly; heterogeneous mixtures (milk, smoky air) scatter light beams. |
 | **Colloid vs. Suspension** | **Colloid**: Particle size $1\text{ to }1000\text{ nm}$. Does not settle under gravity; passes through standard filter paper. | **Suspension**: Particle size $>1000\text{ nm}$ ($>1\text{ }\mu\text{m}$). Settles under gravity upon standing; arrested by standard filter paper. | **Gravitational Stability**: Suspensions (chalk in water, muddy water) precipitate spontaneously on standing; colloids (milk, blood) remain suspended indefinitely unless coagulated. |
-| **Molarity ($M$) vs. Molality ($m$)** | **Molarity**: Moles of solute per **liter of solution** ($\text{mol/L}$). | **Molality**: Moles of solute per **kilogram of solvent** ($\text{mol/kg}$). | **Temperature Sensitivity**: Molarity changes when heated due to liquid thermal expansion ($\Delta V > 0 \implies M \downarrow$); Molality remains invariant because mass does not change with temperature. |
+| **Molarity ($M$) vs. Molality ($m$)** | **Molarity**: Moles of solute per **liter of solution** ($\text{mol/L}$). | **Molality**: Moles of solute per **kilogram of solvent** ($\text{mol/kg}$). | **Temperature Sensitivity**: Molarity changes when heated due to liquid thermal expansion ($\Delta V > 0 ⇒ M \downarrow$); Molality remains invariant because mass does not change with temperature. |
 | **Osmosis vs. Diffusion** | **Osmosis**: Migration of **solvent molecules only** across a selective semi-permeable membrane (SPM) from dilute to concentrated solution. | **Diffusion**: Spontaneous movement of **solute or gas particles** from higher to lower concentration without any intervening membrane. | **Membrane Requirement**: Diffusion requires no barrier (perfume spreading in room); Osmosis strictly requires a semi-permeable membrane allowing only solvent through. |
 | **Aerosol vs. Foam** | **Aerosol**: Dispersion of liquid or solid droplets in a **gaseous medium** (Fog, Smoke). | **Foam**: Dispersion of gas bubbles in a **liquid or solid medium** (Soap lather, Pumice stone). | **Continuous Phase**: In an aerosol, the bulk medium is always a gas; in a foam, the bulk medium is a liquid or solid containing entrapped gas bubbles. |
-| **Sublimation vs. Evaporation** | **Sublimation**: Direct endothermic phase change from **solid $\to$ gas**, completely bypassing the liquid phase. | **Evaporation**: Surface transition from **liquid $\to$ gas** occurring at temperatures below the boiling point. | **Starting State**: Sublimation begins with a solid (camphor, dry ice); evaporation strictly begins with a liquid (water evaporating from a lake). |
+| **Sublimation vs. Evaporation** | **Sublimation**: Direct endothermic phase change from **solid $→$ gas**, completely bypassing the liquid phase. | **Evaporation**: Surface transition from **liquid $→$ gas** occurring at temperatures below the boiling point. | **Starting State**: Sublimation begins with a solid (camphor, dry ice); evaporation strictly begins with a liquid (water evaporating from a lake). |
 | **Distillation vs. Fractional Distillation** | **Simple Distillation**: Used when boiling points of two miscible liquids differ by **$>25^\circ\text{C}$** (e.g., acetone $56^\circ\text{C}$ and water $100^\circ\text{C}$). | **Fractional Distillation**: Used when boiling points differ by **$<25^\circ\text{C}$**; employs a fractionating column filled with glass beads (e.g., crude petroleum fractions, liquid air). | **Boiling Point Gap ($\Delta T$)**: Simple distillation fails if $\Delta T < 25^\circ\text{C}$ due to vapor overlap; a fractionating column provides repeated vaporization-condensation cycles. |
 
 </details>
@@ -136,7 +136,7 @@ States of Matter (Solid, Liquid, Gas, Plasma, Bose-Einstein Condensate) | Phase 
 
 | Separation Method | Fundamental Operating Principle | Real-World & Industrial Applications | Common Traps & Key Details |
 |---|---|---|---|
-| **Sublimation** | One component sublimes (solid $\to$ gas) upon gentle heating; other non-volatile residue remains. | Separating camphor, anthracene, naphthalene, iodine, or ammonium chloride ($NH_4Cl$) from salt ($NaCl$) or sand. | Solid crystals condense directly on the cold inverted funnel walls as a "sublimate". |
+| **Sublimation** | One component sublimes (solid $→$ gas) upon gentle heating; other non-volatile residue remains. | Separating camphor, anthracene, naphthalene, iodine, or ammonium chloride ($NH_4Cl$) from salt ($NaCl$) or sand. | Solid crystals condense directly on the cold inverted funnel walls as a "sublimate". |
 | **Simple Distillation** | Difference in boiling points ($\Delta T > 25^\circ\text{C}$) of two stable, non-decomposing miscible liquids. | Separation of acetone (b.p. $56^\circ\text{C}$) from water (b.p. $100^\circ\text{C}$); production of distilled water. | Uses a Liebig condenser; volatile component distills over first. |
 | **Fractional Distillation** | Fractionating column provides multiple theoretical plates for repeated condensation/vaporization ($\Delta T < 25^\circ\text{C}$). | Refining of crude petroleum into LPG, petrol, kerosene, diesel, and bitumen; fractional liquefaction of atmospheric air into $N_2, Ar, O_2$. | Lowest boiling fraction (petrol/gasoline) vaporizes and exits from the top; highest boiling residue remains at the base. |
 | **Steam Distillation** | Substances volatile in steam, immiscible with water, having high boiling points that decompose near their normal b.p. | Extraction of essential oils (eucalyptus oil, clove oil, rose oil, lavender oil) from aromatic plants; purification of aniline. | Total vapor pressure = $P_{water} + P_{organic} = P_{atm}$; mixture distills at a temperature **below $100^\circ\text{C}$**, preventing thermal decomposition. |
@@ -155,7 +155,7 @@ States of Matter (Solid, Liquid, Gas, Plasma, Bose-Einstein Condensate) | Phase 
 |---|---|---|---|---|
 | **Molarity ($M$)** | $M = \frac{\text{Moles of solute } (n)}{\text{Volume of solution in Liters } (V)}$ | $\text{mol}\cdot\text{L}^{-1}$ or $\text{M}$ | **YES** (Volume expands with $\uparrow T$) | Molarity decreases as solution temperature rises. |
 | **Molality ($m$)** | $m = \frac{\text{Moles of solute } (n)}{\text{Mass of solvent in kg } (W_{solvent})}$ | $\text{mol}\cdot\text{kg}^{-1}$ or $\text{m}$ | **NO** (Mass is invariant with $\Delta T$) | Preferred for colligative calculations ($\Delta T_b, \Delta T_f$) across thermal gradients. |
-| **Normality ($N$)** | $N = \frac{\text{Gram equivalents of solute}}{\text{Volume of solution in Liters}} = M \times n\text{-factor}$ | $\text{eq}\cdot\text{L}^{-1}$ or $\text{N}$ | **YES** | For acids, $n\text{-factor}$ is basicity (for $H_2SO_4$, $n=2 \implies N = 2M$). |
+| **Normality ($N$)** | $N = \frac{\text{Gram equivalents of solute}}{\text{Volume of solution in Liters}} = M \times n\text{-factor}$ | $\text{eq}\cdot\text{L}^{-1}$ or $\text{N}$ | **YES** | For acids, $n\text{-factor}$ is basicity (for $H_2SO_4$, $n=2 ⇒ N = 2M$). |
 | **Mole Fraction ($X_A$)** | $X_A = \frac{n_A}{n_A + n_B}$ | Dimensionless (unitless) | **NO** | Sum of all mole fractions in a mixture always equals $1.0$ ($X_A + X_B = 1$). |
 | **Parts per Million (ppm)** | $\text{ppm} = \frac{\text{Mass of solute}}{\text{Total mass of solution}} \times 10^6$ | Dimensionless ratio | **NO** (if mass/mass) | Standard unit for measuring atmospheric $CO_2$ (420 ppm) and heavy metals ($Pb, As$) in drinking water. |
 
@@ -230,19 +230,19 @@ Changes in Matter ───────┤   (e.g., Melting of ice, glowing of b
 
 #### 2. Key High-Yield Phenomena Analyzed
 1. **Rusting of Iron**:
-   $$4Fe + 3O_2 + 2xH_2O \to 2Fe_2O_3 \cdot xH_2O\text{ (Hydrated Ferric Oxide)}$$
+   $$4Fe + 3O_2 + 2xH_2O → 2Fe_2O_3 \cdot xH_2O\text{ (Hydrated Ferric Oxide)}$$
    - **Nature**: Pure chemical change (electrochemical redox reaction).
    - **Mass Effect**: The weight of an iron article **increases upon rusting** because the iron atoms chemically bind external oxygen and water molecules from the atmosphere into the crystalline rust matrix.
    - **Requirements**: Requires the simultaneous presence of **both oxygen and moisture**. Rusting is accelerated in saline/marine environments (electrolytes enhance ionic conductivity).
 2. **Burning of a Candle**:
    - Paraffin wax consists of higher solid alkanes ($C_{20}H_{42}$ to $C_{30}H_{62}$).
    - **Physical Aspect**: Solid wax melts near the wick into liquid wax, rises by capillary action, and vaporizes into wax vapor (changes of state without chemical transformation).
-   - **Chemical Aspect**: Wax vapor reacts with atmospheric oxygen at flame temperatures to produce carbon dioxide, carbon monoxide, water vapor, and luminous carbon soot ($C_n H_{2n+2} + O_2 \to CO_2 + H_2O + \text{heat} + \text{light}$). Thus, burning of a candle represents **both a physical and a chemical change**.
+   - **Chemical Aspect**: Wax vapor reacts with atmospheric oxygen at flame temperatures to produce carbon dioxide, carbon monoxide, water vapor, and luminous carbon soot ($C_n H_{2n+2} + O_2 → CO_2 + H_2O + \text{heat} + \text{light}$). Thus, burning of a candle represents **both a physical and a chemical change**.
 3. **Curdling of Milk**:
    - Lactic acid bacteria (*Lactobacillus*) ferment lactose sugar ($C_{12}H_{22}O_{11}$) into lactic acid ($CH_3CH(OH)COOH$).
    - The drop in pH below $4.6$ reaches the isoelectric point of **casein protein**, causing casein micelles to denature, coagulate, and precipitate out into curds. This is an **irreversible chemical change**.
 4. **Dissolution of Common Salt or Sugar in Water**:
-   - $NaCl\text{ (solid)} + H_2O \to Na^+\text{(aq)} + Cl^-\text{(aq)}$.
+   - $NaCl\text{ (solid)} + H_2O → Na^+\text{(aq)} + Cl^-\text{(aq)}$.
    - Solute ions are hydrated by polar water molecules. When water is evaporated, pure crystalline $NaCl$ is completely recovered with identical crystal structure and mass. Hence, dissolution of salt/sugar is a **physical change**.
 
 ---
@@ -314,7 +314,7 @@ Colligative Properties ───────┤
    - *Significance*: Brownian motion acts as a stirring mechanism that counteracts gravitational sedimentation, conferring thermodynamic stability on colloidal sols.
 3. **Electrical Property — Zeta Potential & Electrophoresis**:
    - Colloidal particles always carry a net positive or negative electric surface charge due to preferential adsorption of common ions or dissociation of surface groups.
-   - **Electrophoresis**: When an external electric field is applied across a colloidal sol via two electrodes, colloidal particles migrate toward the oppositely charged electrode (positively charged particles migrate to cathode $\to$ cataphoresis; negatively charged to anode $\to$ anaphoresis).
+   - **Electrophoresis**: When an external electric field is applied across a colloidal sol via two electrodes, colloidal particles migrate toward the oppositely charged electrode (positively charged particles migrate to cathode $→$ cataphoresis; negatively charged to anode $→$ anaphoresis).
    - Confirms that colloidal stability is maintained by electrostatic repulsion between similarly charged particles.
 4. **Coagulation (Flocculation) & Hardy-Schulze Rule**:
    - Neutralizing the surface electrical charge of colloidal particles allows van der Waals attractive forces to pull them together into macroscopic aggregates that precipitate out of suspension.
@@ -1667,7 +1667,7 @@ During the process of hemodialysis, the movement of urea from blood into the dia
 | Trap Area | What Students Confuse | Correct Fact |
 |---|---|---|
 | **Milk's Colloid Type** | Confusing milk with a Sol or Foam. | Milk is strictly an **Emulsion** (liquid butterfat droplets dispersed in aqueous liquid phase, stabilized by casein protein). |
-| **Rusting Mass Change** | Thinking an iron nail loses weight because rust flakes off. | Rusting is an oxidation process ($4Fe + 3O_2 + 2xH_2O \to 2Fe_2O_3 \cdot xH_2O$); the total weight of the nail **increases** due to added oxygen and water. |
+| **Rusting Mass Change** | Thinking an iron nail loses weight because rust flakes off. | Rusting is an oxidation process ($4Fe + 3O_2 + 2xH_2O → 2Fe_2O_3 \cdot xH_2O$); the total weight of the nail **increases** due to added oxygen and water. |
 | **Candle Burning** | Categorizing burning of a candle as solely physical or solely chemical. | It is **both**: melting/vaporization of wax is physical; combustion into $CO_2$ and $H_2O$ is chemical. |
 | **Pressure Cooker Physics** | Believing high pressure itself crushes and cooks food. | High chamber pressure **elevates the boiling point of water** to $\approx 120^\circ\text{C}$, allowing food to cook at a higher temperature. |
 | **Molarity vs. Molality** | Assuming Molarity is preferred in temperature-variable experiments. | Molarity changes with temperature because liquid volume expands. **Molality is temperature-independent** (based on mass) and preferred for colligative calculations. |
@@ -1678,4 +1678,3 @@ During the process of hemodialysis, the movement of urea from blood into the dia
 | **Hardy-Schulze Valence** | Thinking higher-mass ions coagulate better regardless of charge. | Coagulation power depends on **ionic charge (valence)**, not atomic weight ($Al^{3+} > Mg^{2+} > Na^+$ for negative sols). |
 
 ---
-

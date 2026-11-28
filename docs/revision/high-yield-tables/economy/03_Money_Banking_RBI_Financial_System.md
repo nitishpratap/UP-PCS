@@ -1,382 +1,62 @@
----
-hide:
-  - toc
----
+# Topic 3 — Money, Banking & Financial System — High-Yield Tables
 
-# Economy Topic 3 — Money, Banking, RBI and Financial System — High-Yield Tables
+## Table 1: Reserve Bank of India (RBI) Institutional Profile & Milestones
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">📈 Economy &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Economy Topic 3 — Money, Banking, RBI and Financial System</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs
-
-| Year | Fact | Why it matters |
-|------|------|----------------|
-| **2025 (UKPCS)** | **One State, one RRB** wave: government announced merger of **26** RRBs (ten States / UTs), taking the national RRB count from **43 → 28**. | Merger arithmetic stem. |
-| **2024** | RBI’s standout Prelims function among distractors: **issue of currency notes** (not income tax, census, or foreign policy). | Simple function stem. |
-| **2024** | Financial inclusion steps keyed together: **bank nationalisation + RRBs + village adoption by branches**. | All three count. |
-| **MPC / FIT** | Flexible inflation targeting: headline **CPI 4% ± 2%**; **6-member MPC**; **RBI Governor** chairs (not Finance Minister). | Toolkit identity vs Topic 4 index depth. |
-| **SDF (2022)** | Standing Deposit Facility absorbs liquidity **without** collateral; sits with LAF corridor teaching. | Floor of the corridor story. |
-
----
-
-
-### High-Yield Data: Distinguishing Fact
-
-| A | B | Distinguishing fact |
+| Milestone / Parameter | Statutory / Historical Fact | UPPSC Core Focus & Exam Data |
 |---|---|---|
-| **M1** | **M3** | Narrow vs broad (adds time deposits) |
-| **Repo** | **Reverse repo / SDF** | RBI lends to banks vs absorbs liquidity |
-| **CRR** | **SLR** | Cash with RBI vs liquid assets with bank |
-| **Bank rate** | **Repo rate** | Older / penal signal vs LAF overnight policy rate |
-| **Payments Bank** | **Small Finance Bank** | No ordinary loans vs full bank with inclusion mandate |
-| **NABARD** | **RRB / commercial bank** | Apex refinance vs retail rural lending |
-| **RBI issues notes** | **Govt ₹1 note** | RBI banknotes vs government ₹1 |
-| **MPC Chair = Governor** | **Chair = Finance Minister** | Statutory MPC design |
-| **Lead Bank Scheme** | **Loan Banking Scheme** | Official LBS expansion |
-| **Nationalisation 1969** | **1980 second round** | 14 banks vs 6 more |
-| **Appreciation** | **Depreciation** | Currency rises vs falls vs another |
-| **NPA** | **PSL** | Bad loan classification vs mandated lending sectors |
-| **Narasimham** | **Raghuram Rajan FSR** | 1991/98 banking reforms vs 2008 next-gen financial reforms |
-| **FSDC Chair = FM** | **NITI organ** | Finance Minister apex council — not NITI |
-| **CRA regulator = SEBI** | **RBI regulates CRAs** | SEBI (Credit Rating Agencies) Regulations |
-| **SHG pioneer = NABARD** | **SHG pioneer = SBI alone** | NABARD designed SHG–BLP; banks finance |
-| **Plastic / smart money** | **Paper currency** | Credit/debit cards vs notes |
-| **KCC consumption + investment** | **Only investment credit** | Both farm household needs covered |
-
----
-
-## Must-score drill — RBI tools and rural credit
-
-| Item | Tag |
-|---|---|
-| RBI start / nationalisation | 1935 / 1949 |
-| Note issue | RBI (except ₹1 Govt) |
-| MPC | 6 members; Governor chairs; CPI 4% ± 2% |
-| Repo / CRR / SLR / MSF / OMO | Inject-tighten map |
-| Nationalisation | 1969 (14) + 1980 (6) |
-| RRBs | 1975 |
-| NABARD | 1982; apex agri refinance |
-| Chronology | RRB → NABARD → SHG (1992) → KCC (1998) |
-| Lead Bank Scheme | 1969; district lead bank |
-| Payments Bank | Deposits + payments; no loans / credit cards |
-| UPI | Unified Payments Interface; real-time rail |
-| Narasimham | Banking / financial reforms; cut SLR & CRR |
-| Bhandari | RRB restructuring (1994) |
-| FSDC | Finance Minister chairs; 2010 |
-| Swabhimaan | Rural banking inclusion (2011) |
-| CRA regulator | SEBI (CRISIL → ICRA → CARE) |
-| Plastic / smart money | Credit card teaching tag |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Money is anything generally accepted as a medium of exchange, a unit of account, a store of value and a standard of deferred payment.
-- **Exam Anchor:** Narrow money (M1) in Indian teaching centres on currency with the public + demand deposits + other deposits with RBI (classic list).
-- **Exam Anchor:** Broad money (M3) adds time deposits of banks to the narrow base — the most-watched aggregate in school keys.
-- **Exam Anchor:** Commercial banks accept deposits, give loans and create credit within reserve rules.
-- **Exam Anchor:** Bank nationalisation: 14 major banks on 19 July 1969; 6 more in 1980 — directed credit, branch expansion and priority lending followed.
-- **Exam Anchor:** Regional Rural Banks (1975) combine local feel with commercial-bank discipline for small / marginal farmers, artisans and rural labour.
-- **Exam Anchor:** NABARD (12 July 1982) is the apex refinance and development bank for agriculture and rural credit — not the day-to-day retail lender of first resort in the usual key.
-- **Exam Anchor:** Lead Bank Scheme (1969) assigns one bank lead responsibility for a district (area approach after Gadgil / Nariman teaching).
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-The largest public sector commercial bank of India is the:
-
-A. Bank of India
-B. Reserve Bank of India
-C. State Bank of India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Money and Banking — State Bank of India
-
-**Ans: C.** State Bank of India
-</details>
-
-**Q2.**
-
-Since April, 2011, the SBI's Chairman has been:
-
-A. Pratip Chaudhuri
-B. D. Subha Rao
-C. Amiya Bagachi
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** He assumed office in August, 2024
-
-**Ans: A.** a Sreenivasulu Setty is the Chairman of SBI.
-
-</details>
-
-**Q3.**
-
-Which bank became the first bank to open its branch in China?
-
-A. IDBI Bank
-B. HDFC Bank
-C. State Bank of India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Money and Banking — State Bank of India
-
-**Ans: C.** State Bank of India
-</details>
-
-**Q4.**
-
-Which of the following Private Bank for the first time did set up its branch in China?
-
-A. ICICI Bank
-B. HDFC Bank
-C. Axis Bank
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The Shanghai branch was opened four months after the Axis Bank received permission to start banking operations from the China Banking Regulatory Commission in September, 2013
-
-**Ans: C.** to accept deposits in the Chinese mainland.
-
-</details>
-
-**Q5.**
-
-Which one of the following is not the objective offinancial inclusion?
-
-A. To extend financial services to poor population
-B. To unlock the door of growth potential of weakersection
-C. Shrinking of banking infrastructure
-D. To extend financial sector into rural areas
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The objective of financial inclusionincludes expanding the banking infras
-
-**Ans: C.** Extending financial services to poor population, unlockingthe door of growth potential of weaker section of the society and extending financial sector into rural areas are objectives of financial inclusion.
-
-</details>
-
-**Q6.**
-
-RBI had set up a committee to study and give suggestions on the microfinance sector. Its Chairman was :
-
-A. Y.H. Malegam
-B. Abid Hussain
-C. Bimal Jalan
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Money and Banking — Y.H
-
-**Ans: A.** Y.H.
-</details>
-
-**Q7.**
-
-Which among the following is an asset for a Commercial Bank?
-
-A. Credit to farmers
-B. Deposits of public
-C. Borrowings from R.B.I
-D. Demand deposits of Industries
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Liabilities and assets of commercial banks are as follows: A.
-
-**Ans: A.** Among the given options, credit to farmers is an asset for a commercial bank.
-
-</details>
-
-**Q8.**
-
-Which of the following is the most important component of the liabilities of commercial banks in India?
-
-A. Demand deposits
-B. Time deposits
-C. Inter-bank liabilities
-D. Other borrowings
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** , 2009 Time Deposits are the most important component of the liabilities of commercial banks and after that Saving deposits and Demands deposits are the important component of the liabilities of commercial banks in Indi…
-
-**Ans: B.** Time deposits
-</details>
-
-**Q9.**
-
-Which one of the following banks is under the control of the Reserve Bank of India?
-
-A. Exim Bank
-B. IDBI
-C. NABARD
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** based on the Government of India notification on September 16, 2010 The RBI divested its residual stake in NABARD and entare stake in NHB amounting to Rs.
-
-**Ans: *.** Option *.
-</details>
-
-**Q10.**
-
-Treasury bills are sold in India by :
-
-A. Reserve Bank of India
-B. State Governments
-C. Commercial Banks
-D. SEBI
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Treasury bills were first issued in 1917 in India.
-
-**Ans: A.** Treasury bills or T-bills, which are money market instruments, are short-term debt instruments issued by the Government of India.
-
-</details>
-
-**Q11.**
-
-Which one of the following statements is not correct?
-
-A. RBI is the Central Bank of the country
-B. RBI is the banker of the Central and the StateGovernments
-C. RBI is the custodian of the country's Foreign ExchangeReserve
-D. RBI was established in 1949
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The central office (headquarter) of the RBI was initially established in Kolkata but was permanently shifted to Mumbai in 1937.
-
-**Ans: D.** The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act of 1934.
-
-</details>
-
-**Q12.**
-
-Where is the headquarters of RBI located? (c) 2 and 3 (b) Kolkata
-
-A. Delhi
-B. Kolkata
-C. 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Money and Banking — Kolkata
-
-**Ans: B.** Kolkata
-</details>
-
-**Q13.**
-
-Which of the following statements is not correct regarding the Reserve Bank of India?
-
-A. It issues all types of currency notes
-C. It is banker's bank
-D. It exchanges foreign currency
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** One rupee note was issued by the Government of India bearing the signature of the Finance Secretary while other notes bear the signature of RBI G
-
-**Ans: A.** The Reserve Bank of India does not issue one rupee notes and coins, while currency notes of other denominations are issued by the RBI.
-
-</details>
-
-**Q14.**
-
-Which one of the following is not a function of Reserve Bank of India ?
-
-A. Credit control
-B. As apex body of Scheduled Commercial Banks
-C. Formulation of monetary policy
-D. Credit creation
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Monetary policy is formulated by the Monetary Policy Committee (MPC) of RBI constituted by the Central Government and the RBI is vested with the reponsibility of c
-
-**Ans: D.** Credit creation is the function of the commercial banks and RBI controls the credit creation by its monetary policy.
-
-</details>
-
-**Q15.**
-
-Which one of the following is not an objective of Monetary Policy?
-
-A. Price Stability
-B. Economic Stability
-C. Equitable Distribution of Income and Assets
-D. Foreign Exchange Rate Stability
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Rest three are the objectives of monetary policy
-
-**Ans: C.** Equitable distribution of income and assets is not an objective of monetary policy.
-
-</details>
-
-**Q16.**
-Match List-I with List-II and select the correct answer using the code given below the lists:
-
-**(List-I ↔ List-II)**
-
-| List-I | List-II |
-|---|---|
-| A. RBI established | 1. 1949 |
-| B. RBI nationalised | 2. 1935 |
-| C. First bank nationalisation wave | 3. 1969 |
-| D. Second bank nationalisation wave | 4. 1980 |
-
-*Row order is not the answer code.*
-
-A. 1 2 3 4
-
-B. 2 1 3 4
-
-C. 1 3 2 4
-
-D. 1 2 4 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Code **1 2 3 4**.
-
-**Logic:** A → 1 (RBI established ↔ 1949) B → 2 (RBI nationalised ↔ 1935) C → 3 (First bank nationalisation wave ↔ 1969) D → 4 (Second bank nationalisation wave ↔ 1980). Trap: treating table row order as the answer code.
-
-</details>
-
+| **Statutory Foundation** | RBI Act, 1934 | Established on **April 1, 1935** upon recommendations of the **Hilton Young Commission** (1926) |
+| **Initial Capital & Shareholding** | ₹5 Crore | Started as a private shareholders' bank; Central Office shifted from Calcutta to **Bombay in 1937** |
+| **Nationalisation** | RBI (Transfer to Public Ownership) Act, 1948 | Nationalised on **January 1, 1949**; fully owned by the Government of India |
+| **First Governor** | Sir Osborne Smith (1935–37) | Australian banker; resigned due to disagreements with the Viceroy |
+| **First Indian Governor** | Sir C.D. Deshmukh (1943–49) | Represented India at Bretton Woods Conference (1944); later Union Finance Minister |
+| **Monetary Policy Committee (MPC)** | Section 45ZB of amended RBI Act (2016) | 6-member committee (3 RBI + 3 External); Governor has casting vote; inflation target **4% ± 2%** |
+| **Currency Issuing Authority** | Section 22 of RBI Act 1934 | Sole right to issue bank notes (₹2 to ₹10,000); **₹1 note and coins issued by Ministry of Finance** (signed by Finance Secretary) |
+| **Reserve System** | Minimum Reserve System (MRS) since 1956 | Backed by minimum **₹200 Crore** reserve (at least **₹115 Crore in Gold** and ₹85 Crore in foreign securities) |
+
+## Table 2: Quantitative vs Qualitative Monetary Policy Tools
+
+| Tool Category | Policy Instrument | Operational Definition & Mechanism | Impact of Increase on Economy |
+|---|---|---|---|
+| **Quantitative (General)** | **Cash Reserve Ratio (CRR)** | Percentage of Net Demand and Time Liabilities (NDTL) banks must park as cash with RBI; no interest paid by RBI | Decreases bank liquidity; raises lending rates; contracts money supply |
+| | **Statutory Liquidity Ratio (SLR)** | Percentage of NDTL banks must maintain in liquid assets (Gold, cash, approved G-Secs) with themselves | Reduces credit-creation capacity of banks; channels funds into government borrowing |
+| | **Repo Rate** | Rate at which RBI lends short-term money to commercial banks against government securities (under LAF) | Benchmark policy rate; increase raises borrowing cost across banking system |
+| | **Reverse Repo / SDF** | Rate at which RBI absorbs liquidity; SDF (Standing Deposit Facility, 2022) absorbs liquidity without collateral | Sucks out excess liquidity; sets floor of the Liquidity Adjustment Facility (LAF) corridor |
+| | **Marginal Standing Facility (MSF)** | Overnight borrowing window for banks to borrow above SLR against penal rate (Repo + 25 bps) | Sets ceiling of the LAF corridor; emergency liquidity window |
+| | **Open Market Operations (OMO)** | Outright sale or purchase of government securities by RBI in the open market | Sale of G-Secs absorbs liquidity; Purchase of G-Secs injects liquidity |
+| **Qualitative (Selective)** | **Margin Requirements** | Difference between market value of collateral and the loan amount sanctioned | Raising margin reduces loan eligibility for speculative assets (shares, commodities) |
+| | **Moral Suasion** | Informal persuasion, requests, and directives by RBI Governor to commercial bank chiefs | Directs credit flow to priority sectors without legal force |
+| | **Credit Rationing** | Fixing maximum credit quota limits for specific commercial sectors | Prevents over-lending to sensitive or speculative sectors |
+
+## Table 3: Measures of Money Supply in India (RBI Monetary Aggregates)
+
+| Money Aggregate | Standard Definition & Components | Liquidity Ranking & Classification |
+|---|---|---|
+| **M0 (Reserve Money / High-Powered Money)** | Currency in Circulation + Bankers' Deposits with RBI + 'Other' Deposits with RBI | Base money (*Monetary Base*); multiplier determined by $M_3 / M_0$ |
+| **M1 (Narrow Money)** | Currency with Public + Demand Deposits with Banking System (Current/Savings demand component) + 'Other' Deposits with RBI | **Most Liquid** measure of money supply; transactional money |
+| **M2** | M1 + Post Office Savings Bank Deposits | Narrow money inclusive of non-commercial post office savings |
+| **M3 (Broad Money)** | M1 + Time Deposits with the Banking System (Fixed Deposits / Term Deposits) | **Most commonly used** official aggregate for money supply and policy planning |
+| **M4** | M3 + Total Post Office Deposits (excluding National Savings Certificates / NSC) | Least liquid traditional aggregate; broad measure including all postal savings |
+
+## Table 4: Chronology of Bank Nationalisation & Banking Reforms
+
+| Year / Phase | Landmark Event | Prime Minister / Committee | Key Policy Facts & Numbers |
+|---|---|---|---|
+| **1955** | Imperial Bank of India nationalised | A.D. Gorwala Committee | Renamed **State Bank of India (SBI)** on July 1, 1955 under SBI Act 1955 |
+| **1969** (July 19) | First Major Bank Nationalisation | Indira Gandhi | **14 Major Commercial Banks** nationalised (deposit base > ₹50 Crore) |
+| **1975** (Oct 2) | Regional Rural Banks (RRBs) Founded | M. Narasimham Working Group | First RRB: **Prathama Bank** (Moradabad, UP; sponsored by Syndicate Bank); Ownership: Centre 50%, Sponsor 35%, State 15% |
+| **1980** (April 15) | Second Bank Nationalisation | Indira Gandhi | **6 Commercial Banks** nationalised (deposit base > ₹200 Crore); public sector share reached 91% |
+| **1991** & **1998** | Narasimham Committee I & II | M. Narasimham | Laid foundation for banking reforms: phased reduction of CRR/SLR, prudential norms, Basel capital adequacy (CRAR), SARFAESI |
+| **2016** | Insolvency and Bankruptcy Code (IBC) | T.K. Viswanathan Committee | Single consolidated framework for time-bound resolution of stressed assets and NPAs; IBBI regulator |
+| **2019–20** | Mega Bank Mergers | Nirmala Sitharaman | Consolidated 10 public sector banks into 4 anchor banks; reduced total PSBs in India to **12** |
+
+## Table 5: Apex Financial Institutions & Statutory Regulators
+
+| Financial Institution | Year Set Up | Statutory Act / Committee | Headquarters | Core Development / Regulatory Mandate |
+|---|---|---|---|---|
+| **NABARD** | July 12, 1982 | B. Sivaraman Committee (CRAFICARD); NABARD Act 1981 | Mumbai | Apex institution for agriculture and rural development financing; took over ACD and RPCD of RBI |
+| **SIDBI** | April 2, 1990 | Small Industries Development Bank of India Act 1989 | **Lucknow (UP)** | Principal financial institution for promotion, financing, and development of MSME sector |
+| **EXIM Bank** | January 1, 1982 | Export-Import Bank of India Act 1981 | Mumbai | Financing, facilitating, and promoting foreign trade of India |
+| **National Housing Bank (NHB)** | July 9, 1988 | National Housing Bank Act 1987 | New Delhi | Apex financial institution for housing finance; 100% government owned (divested by RBI in 2019) |
+| **SEBI** | 1988 (Statutory 1992) | SEBI Act 1992 (following Harshad Mehta scam) | Mumbai | Statutory regulator of securities and capital markets; protecting interests of retail investors |
+| **IRDAI** | 1999 (Statutory 2000) | Malhotra Committee; IRDA Act 1999 | **Hyderabad** | Statutory regulator of the insurance and reinsurance industry in India |
+| **PFRDA** | 2003 (Statutory 2013) | PFRDA Act 2013 | New Delhi | Statutory regulator of the National Pension System (NPS) and Atal Pension Yojana (APY) |\n

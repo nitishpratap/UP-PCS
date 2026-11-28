@@ -1,490 +1,57 @@
----
-hide:
-  - toc
----
+# Topic 23 — Constitutional and Legal Offices — High-Yield Tables
 
-# Topic 23 — Constitutional & Legal Offices — High-Yield Tables
+## Table 1: Comprehensive Comparison of Union Constitutional Offices
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">⚖️ Polity & Constitution &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 23 — Constitutional & Legal Offices</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| Year | What happened | What you mark |
-|------|-----------------|---------------|
-| **2023** | **CEC Act**: selection = PM + LoP LS + Cabinet Minister (कैबिनेट मंत्री) | **CJI not on the panel** (*Anoop Baranwal* had put CJI there *until a law*) |
-| **2023** | SC judge resignation paper | Address = **President**, not CJI |
-| **2023** | Paper asks AG qualify-as-SC-judge **and** impeachment | Only qualify is true. **Pleasure**, not 124(4) |
-| **2022** | JPSC how created | **Parliament**, if the States request |
-| **2022** | CAG (भारत के नियंत्रक-महालेखापरीक्षक) report examined by? | **PAC** (लोक लेखा समिति), not Estimates (प्राकलन समिति), not “COPU for everything” |
-| **2021** | SPSC member removal | **President** after **SC** inquiry — not Governor, not HC |
-| **2021** | First CEC / first woman CEC | **Sukumar Sen** · **Ramadevi 1990** |
-| **2021** | UPPSC (उत्तर प्रदेश लोक सेवा आयोग) functions extended by | **UP Legislature** (321), not President |
-| **2020** | AG matched to Part XIII | **Wrong.** Part **V** |
-| **2024** | Body–article “correctly matched” | **ECI ≠ 165**. 165 = AdvG. ECI = **324** |
-| **2024** | CAG in a match-list | **148** (with 266 / 280 / 360) |
-| **2023** | 324 / 315 / 280 / 338 match | EC / PSC / FC / NCSC (राष्ट्रीय अनुसूचित जाति आयोग) |
-| **2018** | CJI when PIL “introduced” | **P.N. Bhagwati** (colour). epistolary / continuing mandamus (परमादेश) |
-| **1976** | Accounts compilation taken off CAG | CAG = **auditor only** (2019) |
-| **1971** | CAG DPC Act | Duties live in **statute**, Art. 149 |
+| Constitutional Office | Article & Part | Minimum Age | Oath Administered By | Tenure & Retirement Age | Removal / Termination Procedure | Post-Retirement Bar |
+|:---|:---:|:---:|:---|:---|:---|:---|
+| **President of India** | **Art. 52** (Part V) | **35 Years** | **Chief Justice of India** (Art. 60) | **5 Years**; eligible for re-election | **Impeachment (Art. 61)**: 2/3rd majority of total membership of each House | Eligible for any office; can be re-elected indefinitely |
+| **Vice-President of India** | **Art. 63** (Part V) | **35 Years** | **President of India** (Art. 69) | **5 Years**; eligible for re-election | Resolution passed by **effective majority of Rajya Sabha** and agreed by simple majority of Lok Sabha (Art. 67(b)) | Eligible for re-election; eligible for President |
+| **Prime Minister of India** | **Art. 75** (Part V) | **25 Years** (LS) / **30 Years** (RS) | **President of India** (Third Schedule) | Pleasure of President (during Lok Sabha majority) | Dismissed by President on loss of majority in Lok Sabha | No bar |
+| **Speaker of Lok Sabha** | **Art. 93** (Part V) | **25 Years** | Takes oath as **ordinary MP** (No special Speaker oath) | From date of election till immediately before first meeting of next LS | Resolution passed by **effective majority of Lok Sabha** (14 days advance notice, Art. 94(c)) | Eligible for re-election; no government employment bar |
+| **Comptroller & Auditor General (CAG)** | **Art. 148** (Part V) | No minimum age | **President of India** (Third Schedule) | **6 Years or 65 Years** of age | Removed **ONLY like an SC Judge** (Art. 124(4), special majority address) | **Completely BARRED from any further office** under Central or State Government (Art. 148(4)) |
+| **Attorney General for India** | **Art. 76** (Part V) | Qualified as SC Judge | No special oath in Third Schedule | **No fixed tenure**; holds office during **pleasure of President** | Removed by President at pleasure; convention resigns with Ministry | **NO bar** on private legal practice; not a whole-time government servant |
+| **Chief Election Commissioner (CEC)** | **Art. 324** (Part XV) | No minimum age | No special oath in Third Schedule | **6 Years or 65 Years** of age | Removed **ONLY like an SC Judge** on grounds of proven misbehaviour/incapacity | **No constitutional bar** on post-retirement government employment |
+| **Chairman, UPSC** | **Art. 316** (Part XIV) | No minimum age | **President of India** | **6 Years or 65 Years** of age | Removed by **President on SC inquiry report under Art. 317** (binding advice) | **Completely INELIGIBLE for any further employment** under Central or State Government |
 
 ---
 
-### Union law officers
+## Table 2: Comprehensive Comparison of State Constitutional Offices
 
-| Office | Lock |
-|--------|------|
-| Attorney General | Art. **76**; SC-judge qualification |
-| Art. 88 | Speak in both Houses / committees; **no vote** |
-| AG oath / pay | Not Third Schedule; pay fixed by President |
-| Solicitor General | **Not** in Constitution; assists AG; no Art. 88 |
-
----
-
-### State / audit
-
-| Office | Lock |
-|--------|------|
-| Advocate General | Art. **165**; HC-judge qualification |
-| “AdvG of India” | **Does not exist** |
-| CAG | Arts. **148–151**; 6 yrs / age 65 |
-| CAG oath / salary | Third Schedule; Second Schedule; charged |
+| Constitutional Office | Article & Part | Appointed By | Minimum Age | Oath Administered By | Tenure & Removal Authority | Resignation Submitted To |
+|:---|:---:|:---|:---:|:---|:---|:---|
+| **Governor of the State** | **Art. 153** (Part VI) | **President of India** by warrant | **35 Years** | **Chief Justice of High Court** (Art. 159) | 5 Years; holds office during **pleasure of President** (Can be removed anytime without cause) | **President of India** |
+| **Chief Minister of the State** | **Art. 164** (Part VI) | **Governor of the State** | **25 Years** (VS) / **30 Years** (VP) | **Governor of the State** | Pleasure of Governor (so long as enjoys majority in Assembly) | **Governor of the State** |
+| **Advocate General for the State** | **Art. 165** (Part VI) | **Governor of the State** | Qualified as HC Judge | No special oath in Third Schedule | **No fixed tenure**; holds office during **pleasure of Governor** | **Governor of the State** |
+| **Speaker, Legislative Assembly** | **Art. 178** (Part VI) | Elected by Assembly | **25 Years** | Takes oath as **ordinary MLA** | Effective majority resolution of Assembly (14 days notice, Art. 179(c)) | **Deputy Speaker of Legislative Assembly** |
+| **Chairman, Legislative Council** | **Art. 182** (Part VI) | Elected by Council | **30 Years** | Takes oath as **ordinary MLC** | Effective majority resolution of Council (14 days notice, Art. 183(c)) | **Deputy Chairman of Legislative Council** |
+| **Chairman, State PSC (SPSC)** | **Art. 316** (Part XIV) | **Governor of the State** | No minimum age | **Governor of the State** | 6 Years or **62 Years of age**; **REMOVED ONLY BY PRESIDENT** under Art. 317 | **Governor of the State** |
+| **State Election Commissioner** | **Art. 243K** (Part IX) | **Governor of the State** | As per State law | As per State law | Removed **ONLY like a High Court Judge** (Governor CANNOT remove SEC!) | **Governor of the State** |
 
 ---
 
-## Office snapshot — law officers & CAG
+## Table 3: Statutory Heads & Regulatory Authorities Matrix
 
-| Office | Appoints | Qualify as | Removal | Oath | Resign to | Further office |
-|--------|----------|------------|---------|------|-----------|----------------|
-| **AG** | President | **SC judge** | **Pleasure** | not 3rd Sch. | President | not barred by 76 |
-| **SG** | Executive | (no Art.) | Pleasure / contract | not 3rd Sch. | Government | not 148(4) |
-| **AdvG** | Governor | **HC judge** | **Pleasure** | not 3rd Sch. | Governor | not 148(4) |
-| **CAG** | President | (law, not 76-clone) | **Like SC judge** | **3rd Sch. / President** | President | **148(4) barred** |
-
----
-
-
-### Comparative Matrix: Dimension ↔ Cec ↔ Other Ecs
-
-| Dimension | **CEC** | **Other ECs** |
-|-----------|---------|----------------|
-| **Article** | **324** — CEC + such other ECs as the President may fix | Same Commission; **equal vote** in decisions |
-| **Appointment** | **President**. *Anoop Baranwal* **2023**: until a law, panel = PM + LoP + **CJI**. Then **CEC and Other ECs Act, 2023**: **Search** Committee = **Cabinet Secretary + 2 Secretaries** (shortlist **5**). **Selection** Committee = **PM (chair) + LoP in LS + a Union Cabinet Minister**. **CJI is not on the 2023 panel** (contrast **Lokpal** (लोकपाल): CJI *is* on that panel) | Same 2023 Act |
-| **Tenure** | **6 years or 65** (2023 Act) | Same |
-| **Removal** | **Like an SC judge** (324(5)) | **Not** removed except on **CEC’s recommendation** |
-| **Resignation** | To the **President** | To the **President** |
-| **Oath** | **Not** a Third Schedule named form | Same |
-| **Pay (2023 Act)** | Aligned with **Cabinet Secretary**, not SC judge | Same |
-| **Conditions** | Not varied to disadvantage after appointment | — |
+| Statutory Body / Head | Governing Statute | Appointment Committee Composition | Tenure & Age Ceiling | Special Status / Removal Protection |
+|:---|:---|:---|:---|:---|
+| **Chairperson, NHRC** | Protection of Human Rights Act, 1993 | 6-Member Committee: PM, Speaker LS, Deputy Chairman RS, Leaders of Opposition in LS & RS, Home Minister | **3 Years or 70 Years** of age (eligible for re-appointment) | Must be former Chief Justice of India OR former Supreme Court Judge |
+| **Central Information Commissioner (CIC)** | Right to Information Act, 2005 | 3-Member Committee: PM, Leader of Opposition in LS, Union Cabinet Minister nominated by PM | **3 Years or 65 Years** (as prescribed by Central Govt rules 2019) | Ineligible for re-appointment; removed by President on SC inquiry |
+| **Central Vigilance Commissioner (CVC)** | Central Vigilance Commission Act, 2003 | 3-Member Committee: PM, Home Minister, Leader of Opposition in LS | **4 Years or 65 Years** of age (Unique 4-year tenure) | Removed by President on SC inquiry report on misbehaviour |
+| **Chairperson, Lokpal** | Lokpal & Lokayuktas Act, 2013 | 5-Member Committee: PM, Speaker LS, LoP in LS, CJI (or nominee), Eminent Jurist | **5 Years or 70 Years** of age | Removed by President on SC inquiry initiated on petition signed by 100 MPs |
+| **Chairperson, NGT** | National Green Tribunal Act, 2010 | CJI-headed Selection Committee | **5 Years** (Ineligible for re-appointment); age ceiling **70 (SC Judge) / 67 (HC CJ)** | Must be retired SC Judge or retired Chief Justice of High Court |
 
 ---
 
-
-### Comparative Matrix: Ceases To Be ↔ May Later Be ↔ May Not
-
-| Ceases to be | May later be | May **not** |
-|--------------|--------------|-------------|
-| **UPSC Chairman** | — | **Any** further Union **or** State office |
-| **UPSC member** | UPSC **Chair** or an **SPSC Chair** | Other Union/State office |
-| **SPSC Chairman** | UPSC Chair **or** Chair of **another** SPSC | Other Union/State office |
-| **SPSC member** | UPSC Chair / UPSC member / SPSC Chair (same or another) | Other Union/State office |
-
----
-
-## Office snapshot — CEC / PSC / Chief Justices
-
-| Office | Appoints | Age / term | Removal | Oath before | Resign to |
-|--------|----------|------------|---------|-------------|-----------|
-| **CEC** | President (2023 panel **sans CJI**) | 6y / **65** | **Like SC judge** | not 3rd Sch. | President |
-| **Other EC** | same | 6y / 65 | **CEC’s recommendation** | not 3rd Sch. | President |
-| **UPSC Chair** | President | 6y / **65** | President after **SC** inquiry | not 3rd Sch. | President |
-| **SPSC Chair** | **Governor** | 6y / **62** | **President** after SC inquiry | not 3rd Sch. | **Governor** |
-| **CJI** | President | **65** | 124(4) | **President** | **President** |
-| **CJ HC** | President | **62** | 124(4) via 218 | **Governor** | **President** |
-
----
-
-## Common Traps
-
-| Trap | Correct |
-|------|------|
-| AG removed like an SC judge | **Pleasure of the President** (2023) |
-| AG = Part XIII | **Part V.** XIII = trade |
-| AG must be an MP / minister | **Neither** |
-| SG is in Article 76 | **Only AG** is |
-| SG has Art. 88 | **AG only** |
-| AdvG = SC-judge qualification | **HC judge** |
-| AdvG removed like HC judge | **Pleasure of the Governor** |
-| Art. 88 in the Vidhan Sabha | **Art. 177** |
-| Advocate General = Accountant General | Law officer vs CAG’s **accounts** officer |
-| CAG = pleasure | **SC-judge removal** |
-| CAG = 3rd Schedule? No | **Yes** he is. AG is the one who is **not** |
-| CAG may take a State governorship later | **148(4)** bars further Union **or** State office |
-| Indian CAG blocks payments in advance | **After** spend |
-| PAC *is* the CAG | PAC **examines** the report |
-| Estimates Committee uses CAG | **No CAG link** |
-| AG’s pay is 2nd Schedule | **Judges + CAG.** AG = President fixes |
-| President’s oath is 3rd Schedule | **Art. 60** |
-| Other ECs removed like the CEC | Only on **CEC’s recommendation** |
-| 2023 Act keeps CJI on the CEC panel | **CJI is out** |
-| SPSC member removed by Governor | **President**, after **SC** inquiry (2021) |
-| SPSC functions extended by President | **State Legislature** (321) |
-| UPSC Chair may become Governor | **319** total bar |
-| UPSC and SPSC retire at the same age | UPSC **65** · SPSC **62** |
-| HC CJ resigns to the Governor | Oath = Governor. Resign = **President** |
-| SC judge resigns to the CJI | **President** (2023) |
-| CJI takes oath under Art. 60 | Art. 60 is the **President’s** oath, *administered by* the CJI |
-| HC CJ sits to 65 | **62** |
-| JPSC is set up by UPSC | **Parliament**, on the States’ request |
-| CEC pay = SC judge (after 2023 Act) | **Cabinet Secretary** alignment |
-| Election Commission = Art. 165 | **324**. 165 = **Advocate General** (2024) |
-| Advocate General of India | **Does not exist.** Union = AG + SG |
-| President resigns to the CJI / PM | To the **Vice-President** (56) |
-| Governor resigns to the CM | To the **President** (156) |
-| Speaker LS resigns to the President | To the **Deputy Speaker** (94) |
-| UPSC Chair and UPSC member have the same 319 bar | Chair = **total** bar. Member may become **Chair** |
-| SEC = CEC | **243K** vs **324** |
-| Regional Commissioners = same removal as CEC | Only on **CEC’s recommendation** |
-| EC can never become CEC | **May**, combined tenure **≤ 6 years** |
-| AG is the Law Minister / a Cabinet member | **Neither.** Law officer, not political executive |
-| RS Chairman resigns to Deputy Chairman | RS Chairman **is the VP** → **President** (67). Deputy Chairman RS → Chairman (**90**) |
-| CJI is on the 2023 CEC panel *and* the Lokpal panel | **Lokpal yes. CEC 2023 no.** Search Committee ≠ Selection Committee |
-| PSC Chair removed only after SC inquiry, always | Misbehaviour → **SC**. Insolvency / paid job / infirmity → President **without** SC (317) |
-| CJI can never take Art. 60 | Only when **acting President** (1969 Act) |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Article:76 (office) · 88 (Houses) · 105 privileges while performing
-- **Exam Anchor:** Appointment:President. Qualification: same as a Supreme Court judge (Art. 124): citizen + 5y HC judge / 10y HC advocate / distinguished jurist
-- **Exam Anchor:** Tenure:none fixed in the text. Removal:pleasure of the President. Not the SC-judge impeachment path
-- **Exam Anchor:** Resignation: to the President. Oath:not a Third Schedule form
-- **Exam Anchor:** Powers: advise GoI on legal matters the President refers · appear for the Union in SC/HC · right of audience in all Indian courts (76(3)) · other duties the President assigns / law confers · Contempt of Courts Act s.15 — AG’s (or SG’s) consent is used for some criminal-contempt motions; that does not make him a judge
-- **Exam Anchor:** Parliament: Art. 88 — take part in both Houses and their committees; no vote. Not a minister / Cabinet member by this office
-- **Exam Anchor:** Practice:not a government servant. Private briefs OK except against the Government of India / in a matter he has advised on
-- **Exam Anchor:** Pay: fixed by the President. Not 2nd Schedule / not CFI-charged as a judge/CAG
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** With reference to Article 319 rows, which of the following is/are correct?
-
-1. UPSC Chair — no further Union/State office.
-2. UPSC member may become UPSC Chair or an SPSC Chair.
-3. SPSC Chair may become UPSC Chair or another SPSC Chair.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 1 and 2
-C. 1, 2 and 3
-D. Only 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** All three statements are correct.
-
-**Logic:** Article 319 further-office matrix is a frequent prelims trap.
-
-</details>
-
-**Q2.** Arrange chronologically: I. CAG DPC Act duties statute line (1971 teaching) II. Accounts compilation taken off CAG (1976 teaching) III. NJAC struck (2015) IV. CEC Act selection panel without CJI (2023)
-
-Select the correct answer:
-
-A. I–II–III–IV
-B. II–I–III–IV
-C. I–III–II–IV
-D. I–II–IV–III
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** 1971 → 1976 → 2015 → 2023.
-
-**Logic:** CAG becomes auditor-only after compilation shift; NJAC then CEC Act later.
-
-</details>
-
-**Q3.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Estimates Committee is the only parliamentary committee that examines CAG reports.
-
-Select the correct answer from the code given below:
-
-Reason (R): Public Accounts Committee examines CAG reports.
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** A false, R true.
-
-**A/R logic:** Swapped stem so false claim is Assertion; true claim is Reason. PAC is the CAG-report committee; Estimates is a different control tool.
-
-</details>
-
-**Q4.** With reference to Solicitor General, which of the following is/are correct?
-
-1. SG is not mentioned in Article 76.
-2. SG has no Article 88 speaking right by constitutional text.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Both 1 and 2
-C. Only 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Both 1 and 2 are correct.
-
-**Logic:** SG is the favourite “not in the Constitution” office among law officers.
-
-</details>
-
-**Q5.** With reference to HC judge oath vs resignation, which of the following is/are correct?
-
-1. High Court judge oath is before the Governor.
-2. High Court judge resignation is addressed to the President.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Both 1 and 2
-C. Only 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Both 1 and 2 are correct.
-
-**Logic:** Oath and resign-to-whom are different axes.
-
-</details>
-
-**Q6.** Which of the following statements about AG practice is/are correct?
-
-1. AG is a minister in the Union Cabinet by virtue of Article 76.
-
-Select the correct answer from the code given below:
-2. Private practice is allowed except against the Government of India or in a matter already advised on.
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Only 2 is correct.
-
-**Logic:** AG is not a minister by this office.
-
-</details>
-
-**Q7.** Match List-I with List-II and select the correct answer using the code given below the lists:
-
-| List-I | List-II |
-|--------|--------|
-| A. President resigns | 1. To President |
-| B. Vice-President resigns | 2. To Vice-President |
-| C. Governor resigns | 3. To President |
-| D. CJI resigns | 4. To President |
-
-> Note: Row order is **not** the answer. (B and D share the same addressee type.)
-
-Select the correct answer using the code given below:
-
-A. A-2, B-1, C-3, D-4
-B. A-1, B-2, C-3, D-4
-C. A-2, B-3, C-1, D-4
-D. A-2, B-1, C-4, D-3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** A-2, B-1, C-3, D-4.
-
-**Logic:** President→VP; VP→President; Governor→President; CJI→President.
-
-</details>
-
-**Q8.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Regional Commissioners under Article 324 share the “removal only on CEC recommendation” fact with other Election Commissioners.
-
-Reason (R): Therefore Regional Commissioners have stronger removal protection than the CEC.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** (A) is true; (R) is false.
-
-**A/R logic:** CEC has SC-judge-like removal; others need CEC recommendation — not stronger than CEC.
-
-</details>
-
-**Q9.** With reference to NJAC, which of the following is/are correct?
-
-1. 99th Amendment’s NJAC was struck on 16 October 2015.
-2. SC Collegium is CJI+4; HC Collegium is CJI+2.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Both 1 and 2
-C. Only 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Both 1 and 2 are correct.
-
-**Logic:** Judicial independence is Basic Structure; Collegium is judge-made.
-
-</details>
-
-**Q10.** correctly matched?
-
-A. CAG form of accounts advice — Article 150
-B. Union CAG reports path — President → Parliament
-C. Advocate General — State’s accounts officer
-D. Accountant General — CAG’s field officer
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Advocate General is the State’s law officer; Accountant General is accounts.
-
-**Logic:** AdvG ≠ AG (accounts).
-
-</details>
-
-**Q11.** With reference to LS Speaker vs RS Chairman resignation, which of the following is/are correct?
-
-1. Lok Sabha Speaker resigns to the Deputy Speaker (Art. 94).
-2. Rajya Sabha Chairman is the Vice-President and resigns to the President (Art. 67).
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Both 1 and 2 are correct.
-
-**Logic:** Speaker does not resign to the President.
-
-</details>
-
-**Q12.** With reference to CEC tenure, which of the following is/are correct?
-
-1. Tenure is six years or age 65.
-2. An Election Commissioner may become CEC with combined service capped at six years.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Both 1 and 2 are correct.
-
-**Logic:** Standard CEC tenure teaching.
-
-</details>
-
-**Q13.** Arrange offices by retirement age (highest first) among typical teaching values: CJI/SC judges, HC judges, UPSC Chair, SPSC Chair (62).
-
-Which statement is correct?
-
-A. CJI/SC/UPSC Chair (65) exceed HC/SPSC (62)
-B. HC judges retire later than SC judges
-C. SPSC Chair retires at 65 like UPSC Chair
-D. UPSC Chair retires at 62
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** 65-track for CJI/SC/UPSC Chair; 62-track for HC/SPSC.
-
-**Logic:** Age axes are a classic confused pair.
-
-</details>
-
-**Q14.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): If President and Vice-President are both vacant, the CJI can act as President and then takes the Article 60 oath.
-
-Reason (R): The CJI’s ordinary judicial oath under the Third Schedule is identical to the Article 60 presidential oath for all purposes.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** (A) is true; (R) is false.
-
-**A/R logic:** Acting President takes Art. 60 oath; it is not the same as the ordinary judicial oath story.
-
-</details>
-
-**Q15.** With reference to AG’s Part location, which of the following is/are correct?
-
-1. Attorney General sits in Part V teaching, not Part XIII.
-2. Part XIII concerns trade, commerce and intercourse.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Both 1 and 2 are correct.
-
-**Logic:** 2020-style “AG — Part XIII” pair is the false match.
-
-</details>
+## Table 4: Warrant of Precedence (Official Order of Dignitaries in India)
+
+| Rank / Precedence | Dignitaries Included in the Rank | High-Yield UPPSC Comparison Lock |
+|:---:|:---|:---|
+| **Rank 1** | **President of India** | First Citizen of India |
+| **Rank 2** | **Vice-President of India** | Second Dignitary |
+| **Rank 3** | **Prime Minister of India** | Head of Government |
+| **Rank 4** | **Governors of States** (within their respective States) | Governors outrank former Presidents within their own States |
+| **Rank 5** | **Former Presidents of India** | (Note: Rank 5A is Deputy Prime Minister, if any) |
+| **Rank 6** | **Chief Justice of India** AND **Speaker of Lok Sabha** | CJI and Speaker hold equal precedence in Rank 6 |
+| **Rank 7** | • Cabinet Ministers of the Union <br>• Chief Ministers of States (within their respective States) <br>• Deputy Chairman, NITI Aayog <br>• Former Prime Ministers <br>• Leaders of Opposition in Rajya Sabha & Lok Sabha | CMs within their own States hold Rank 7; outside state hold Rank 8 |
+| **Rank 7A** | **Holders of Bharat Ratna decoration** | Inserted as a distinct precedence slot |
+| **Rank 8** | • Ambassadors Extraordinary & Plenipotentiary <br>• Chief Ministers of States (outside their respective States) <br>• Governors of States (outside their respective States) | Governors outside their States drop to Rank 8 |
+| **Rank 9** | **Judges of the Supreme Court of India** | (Rank 9A: Chairperson, UPSC; CEC; CAG) |

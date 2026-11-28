@@ -463,4 +463,3 @@ Magadha spine (do not skip a rung): **Haryanka → Shishunaga → Nanda → Maur
 | **Marudam** (मरुदम) | **Fertile Agricultural Plains** | **Vendan** (Indra - God of Rain) | Wet-paddy agriculture, farming |
 | **Neydal** (नेयदाल) | **Coastal / Littoral Belt** | **Varunan** (God of the Sea) | Fishing, boat building, salt manufacturing |
 | **Palai** (पालै) | **Arid / Desert / Parched Land** | **Korravai** (Goddess of Victory/War) | Highway robbery, raiding, military plunder |
-

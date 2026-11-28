@@ -1,20 +1,9 @@
-# UP-PCS Prelims 2026: 450 Most Expected High-Yield Master Question Bank
-### Complete Comprehensive Revision Compilation (Questions 001 to 450)
-**Target Exam:** UP-PCS (Combined State/Upper Subordinate Services) Prelims GS Paper 1  
-**Curated Strictly According to UPPSC 2024–2025 Standard Pattern**  
-*(Assertion-Reason, Match List-I & II, Multi-Statement Traps, Chronology, UP Special, Census, Environment & Science)*
+# UP-PCS Prelims 2026: Master 450 Most Expected Questions
+## Complete 450-Question Examination Vault with Full Topic Solutions
 
 ---
 
-
-
-# ========================================================
-# Part 1: Questions 001 to 075
-# ========================================================
-
-# UPPCS Prelims 2026 Expected Questions — Part 1 (Q001 to Q075)
-**Subject Distribution:** Randomized Full-Spectrum GS (History, Geography, Polity, Science, Environment, Economy, UP Special, Current Affairs)  
-**Exam Standard:** Multi-statement, Assertion-Reason, Match Lists & Direct Factual Traps as per UPPSC 2024–2025 Trends  
+# PART 1 (Q001 to Q075)
 
 ---
 
@@ -460,7 +449,7 @@ D. A-2, B-4, C-3, D-1
 **Explanation:**
 - **Core Fact & Solution:**
   - **Total Internal Reflection (TIR):** Occurs when light travels from denser to rarer medium at an angle greater than the critical angle. Explains mirages, brilliance of diamonds, and light propagation through optical fibres and endoscopes.
-  - **Scattering of Light:** Rayleigh's scattering law states scattering intensity is inversely proportional to $\lambda^4$. Shorter wavelengths (blue/violet) scatter much more than longer ones, giving the sky its blue color.
+  - **Scattering of Light:** Rayleigh's scattering law states scattering intensity is inversely proportional to $λ^4$. Shorter wavelengths (blue/violet) scatter much more than longer ones, giving the sky its blue color.
   - **Rainbow:** Composite optical phenomenon involving dispersion, refraction, and internal reflection within water droplets.
   - **Twinkling of Stars:** Caused by atmospheric refraction through layers of air with continuously varying refractive indices.
 - **आयोग का Trap / Ratta Point:** In space or on the Moon (where there is no atmosphere), the sky appears black because there is no scattering of light!
@@ -719,11 +708,11 @@ D. A-4, B-2, C-3, D-1
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Insulin:** Peptide hormone secreted by Beta ($eta$) cells of the Islets of Langerhans in the pancreas; lowers blood glucose by promoting glycogenesis.
+  - **Insulin:** Peptide hormone secreted by Beta ($β$) cells of the Islets of Langerhans in the pancreas; lowers blood glucose by promoting glycogenesis.
   - **Thyroxine ($T_4$):** Secreted by the thyroid gland; regulates basal metabolic rate (BMR); iodine deficiency leads to Goitre.
   - **Adrenaline (Epinephrine):** Secreted by the adrenal medulla; known as the "Emergency / 3F Hormone" (Fight, Flight, Fright); elevates heart rate and blood pressure.
   - **Oxytocin:** Synthesized in the hypothalamus and released by the posterior pituitary gland; stimulates uterine contractions during childbirth and milk ejection from mammary glands ("Love / Bonding hormone").
-- **आयोग का Trap / Ratta Point:** Glucagon is secreted by Alpha ($lpha$) cells of pancreas (raises blood sugar). Oxytocin is synthesized in Hypothalamus, but STORED and RELEASED by Posterior Pituitary (Neurohypophysis).
+- **आयोग का Trap / Ratta Point:** Glucagon is secreted by Alpha ($α$) cells of pancreas (raises blood sugar). Oxytocin is synthesized in Hypothalamus, but STORED and RELEASED by Posterior Pituitary (Neurohypophysis).
 
 ---
 
@@ -1006,7 +995,8 @@ D. Bleaching Powder
 1. $Na_2CO_3 \cdot 10H_2O$  
 2. $NaHCO_3$  
 3. $CaOCl_2$  
-4. $CaSO_4 \cdot rac{1}{2}H_2O$  
+4. $CaSO_4 \cdot 
+rac{1}{2}H_2O$  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -1020,9 +1010,11 @@ D. A-3, B-1, C-4, D-2
 - **Core Fact & Solution:**
   - **Baking Soda:** Sodium Hydrogen Carbonate ($NaHCO_3$); releases $CO_2$ upon heating, causing dough to rise.
   - **Washing Soda:** Sodium Carbonate Decahydrate ($Na_2CO_3 \cdot 10H_2O$); used for removing permanent hardness of water.
-  - **Plaster of Paris:** Calcium Sulphate Hemihydrate ($CaSO_4 \cdot rac{1}{2}H_2O$); prepared by heating Gypsum ($CaSO_4 \cdot 2H_2O$) at 373 K.
+  - **Plaster of Paris:** Calcium Sulphate Hemihydrate ($CaSO_4 \cdot 
+rac{1}{2}H_2O$); prepared by heating Gypsum ($CaSO_4 \cdot 2H_2O$) at 373 K.
   - **Bleaching Powder:** Calcium Hypochlorite / Oxychloride ($CaOCl_2$); prepared by the action of chlorine gas on dry slaked lime $Ca(OH)_2$.
-- **आयोग का Trap / Ratta Point:** Plaster of Paris has HALF a water molecule ($rac{1}{2}H_2O$), while Gypsum has TWO water molecules ($2H_2O$).
+- **आयोग का Trap / Ratta Point:** Plaster of Paris has HALF a water molecule ($
+rac{1}{2}H_2O$), while Gypsum has TWO water molecules ($2H_2O$).
 
 ---
 
@@ -1217,9 +1209,10 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three statements are correct:
     - **GNP = GDP + NFIA:** Where NFIA = Factor income earned by residents abroad minus Factor income paid to non-residents within the domestic territory.
-    - **National Income = NNP at Factor Cost ($NNP_{FC}$):** $NNP_{FC} = GNP - 	ext{Depreciation} - 	ext{Net Indirect Taxes}$.
+    - **National Income = NNP at Factor Cost ($NNP_{FC}$):** $NNP_{FC} = GNP - Depreciation - Net Indirect Taxes$.
     - **Real GDP vs Nominal GDP:** Nominal GDP evaluates output at current prevailing market prices; Real GDP evaluates output at constant base year prices (current base year 2011–12), isolating pure volume growth.
-- **आयोग का Trap / Ratta Point:** GDP Deflator formula: $	ext{GDP Deflator} = rac{	ext{Nominal GDP}}{	ext{Real GDP}} 	imes 100$. Unlike CPI or WPI which use a fixed basket, the GDP Deflator reflects the price changes of all goods and services produced domestically!
+- **आयोग का Trap / Ratta Point:** GDP Deflator formula: $GDP Deflator = 
+rac{Nominal GDP}{Real GDP}  ×  100$. Unlike CPI or WPI which use a fixed basket, the GDP Deflator reflects the price changes of all goods and services produced domestically!
 
 ---
 
@@ -2189,7 +2182,7 @@ C. Radioactivity
 D. Power of a Lens  
 
 **List-II (Unit)**
-1. Angstrom ($	ext{\AA}$)  
+1. Angstrom ($\AA$)  
 2. Parsec  
 3. Dioptre (D)  
 4. Becquerel (Bq) / Curie  
@@ -2204,11 +2197,12 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Parsec (Parallactic Second):** Largest practical unit of astronomical distance. $1 	ext{ Parsec} pprox 3.26 	ext{ light-years} pprox 3.08 	imes 10^{16} 	ext{ metres}$.
-  - **Angstrom ($	ext{\AA}$):** Unit of length used to measure atomic dimensions and light wavelengths. $1 	ext{ \AA} = 10^{-10} 	ext{ m} = 0.1 	ext{ nm}$.
-  - **Becquerel (Bq):** SI unit of radioactivity (1 decay per second); traditional non-SI unit is Curie ($1 	ext{ Ci} = 3.7 	imes 10^{10} 	ext{ Bq}$).
-  - **Dioptre (D):** Unit of optical power of a lens ($P = rac{1}{f 	ext{ (in metres)}}$).
-- **आयोग का Trap / Ratta Point:** Light-year is a unit of DISTANCE, not time! (Distance travelled by light in vacuum in one Julian year $pprox 9.46 	imes 10^{15} 	ext{ metres}$).
+  - **Parsec (Parallactic Second):** Largest practical unit of astronomical distance. $1  Parsec pprox 3.26  light-years pprox 3.08  ×  10^{16}  metres$.
+  - **Angstrom ($\AA$):** Unit of length used to measure atomic dimensions and light wavelengths. $1  \AA = 10^{-10}  m = 0.1  nm$.
+  - **Becquerel (Bq):** SI unit of radioactivity (1 decay per second); traditional non-SI unit is Curie ($1  Ci = 3.7  ×  10^{10}  Bq$).
+  - **Dioptre (D):** Unit of optical power of a lens ($P = 
+rac{1}{f  (in metres)}$).
+- **आयोग का Trap / Ratta Point:** Light-year is a unit of DISTANCE, not time! (Distance travelled by light in vacuum in one Julian year $pprox 9.46  ×  10^{15}  metres$).
 
 ---
 
@@ -2439,14 +2433,9 @@ D. 1, 2 and 3
     - **Booker Prize 2024:** Won by Samantha Harvey for *Orbital*, a compact novel set over 24 hours aboard the International Space Station (first space-themed novel to win the Booker Prize).
 - **आयोग का Trap / Ratta Point:** 33rd Vyas Samman was awarded to renowned Hindi writer **Pushpa Bharati** for her memoir *Yaadein, Yaadein aur Yaadein*! International Booker Prize 2024 was won by German writer **Jenny Erpenbeck** for *Kairos* (translated by Michael Hofmann).
 
+---
 
-# ========================================================
-# Part 2: Questions 076 to 150
-# ========================================================
-
-# UPPCS Prelims 2026 Expected Questions — Part 2 (Q076 to Q150)
-**Subject Distribution:** Randomized Full-Spectrum GS (History, Geography, Polity, Science, Environment, Economy, UP Special, Current Affairs)  
-**Exam Standard:** Multi-statement, Assertion-Reason, Match Lists & Direct Factual Traps as per UPPSC 2024–2025 Trends  
+# PART 2 (Q076 to Q150)
 
 ---
 
@@ -3108,8 +3097,9 @@ D. A-1, B-2, C-3, D-4
   - **Infrasonic (<20 Hz):** Inaudible to humans; elephants, rhinoceroses, and earthquakes generate infrasound.
   - **Audible (20 Hz – 20,000 Hz):** Normal human hearing range.
   - **Ultrasonic (>20,000 Hz):** Produced by bats and dolphins for echolocation; applied in SONAR (Sound Navigation and Ranging) to map ocean depth and ultrasonography (USG).
-  - **Mach Number:** $	ext{Mach} = rac{v_{	ext{object}}}{v_{	ext{sound}}}$. Mach > 1 is Supersonic; Mach > 5 is Hypersonic.
-- **आयोग का Trap / Ratta Point:** Sound CANNOT travel in vacuum (requires a material medium). Speed of sound is fastest in Solids (Steel $pprox 5,960 	ext{ m/s}$), slower in Liquids (Water $pprox 1,480 	ext{ m/s}$), and slowest in Gases (Air $pprox 343 	ext{ m/s}$).
+  - **Mach Number:** $Mach = 
+rac{v_{object}}{v_{sound}}$. Mach > 1 is Supersonic; Mach > 5 is Hypersonic.
+- **आयोग का Trap / Ratta Point:** Sound CANNOT travel in vacuum (requires a material medium). Speed of sound is fastest in Solids (Steel $pprox 5,960  m/s$), slower in Liquids (Water $pprox 1,480  m/s$), and slowest in Gases (Air $pprox 343  m/s$).
 
 ---
 
@@ -3195,10 +3185,16 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - Statements 1 and 2 are correct: GST came into effect on July 1, 2017 (101st CAA 2016). Article 279A empowered the President to constitute the GST Council within 60 days (chaired by the Union Finance Minister).
   - Statement 3 is incorrect: In the voting mechanism of the GST Council:
-    - The vote of the **Central Government has a weightage of one-third ($rac{1}{3}$)** of total votes cast.
-    - The votes of all **State Governments combined have a weightage of two-thirds ($rac{2}{3}$)** of total votes cast.
-    - Every decision requires a majority of not less than **three-fourths ($rac{3}{4}$ / 75%)** of the weighted votes of members present and voting.
-- **आयोग का Trap / Ratta Point:** Voting weights trap: Central Govt = $rac{1}{3}$, State Govts = $rac{2}{3}$, Approval threshold = $rac{3}{4}$!
+    - The vote of the **Central Government has a weightage of one-third ($
+rac{1}{3}$)** of total votes cast.
+    - The votes of all **State Governments combined have a weightage of two-thirds ($
+rac{2}{3}$)** of total votes cast.
+    - Every decision requires a majority of not less than **three-fourths ($
+rac{3}{4}$ / 75%)** of the weighted votes of members present and voting.
+- **आयोग का Trap / Ratta Point:** Voting weights trap: Central Govt = $
+rac{1}{3}$, State Govts = $
+rac{2}{3}$, Approval threshold = $
+rac{3}{4}$!
 
 ---
 
@@ -3455,15 +3451,14 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - Normal unpolluted rainwater is slightly acidic ($	ext{pH} pprox 5.6$) due to dissolved atmospheric $CO_2$ forming weak carbonic acid. Any precipitation with $	ext{pH} < 5.6$ is classified as **Acid Rain**.
+    - Normal unpolluted rainwater is slightly acidic ($pH pprox 5.6$) due to dissolved atmospheric $CO_2$ forming weak carbonic acid. Any precipitation with $pH < 5.6$ is classified as **Acid Rain**.
     - $SO_2$ and $NO_x$ emitted from coal thermal plants, refineries (like Mathura Refinery near Agra), and automobiles react with water vapor:
-      $$SO_2 + rac{1}{2}O_2 + H_2O 
-ightarrow H_2SO_4 	ext{ (Sulphuric Acid)}$$
-      $$2NO_2 + rac{1}{2}O_2 + H_2O 
-ightarrow 2HNO_3 	ext{ (Nitric Acid)}$$
+      $$SO_2 + 
+rac{1}{2}O_2 + H_2O  →  H_2SO_4  (Sulphuric Acid)$$
+      $$2NO_2 + 
+rac{1}{2}O_2 + H_2O  →  2HNO_3  (Nitric Acid)$$
     - Reaction with marble ($CaCO_3$):
-      $$CaCO_3 + H_2SO_4 
-ightarrow CaSO_4 + H_2O + CO_2$$
+      $$CaCO_3 + H_2SO_4  →  CaSO_4 + H_2O + CO_2$$
       Resulting calcium sulphate flakes away, corroding the monuments ("Marble Cancer").
 - **आयोग का Trap / Ratta Point:** Acid rain produces sulphuric acid (~60–70%) and nitric acid (~30–40%). Hydrochloric acid is NOT a major component of typical acid rain.
 
@@ -3679,7 +3674,7 @@ D. Luminous Intensity
 1. Tesla (T)  
 2. Weber (Wb)  
 3. Candela (cd)  
-4. Fermi (Femtometre, $10^{-15} 	ext{ m}$)  
+4. Fermi (Femtometre, $10^{-15}  m$)  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -3691,11 +3686,11 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Magnetic Flux ($\Phi$):** Measured in **Weber (Wb)**. $1 	ext{ Wb} = 1 	ext{ V} \cdot 	ext{s} = 1 	ext{ T} \cdot 	ext{m}^2$.
-  - **Magnetic Field ($B$):** Measured in **Tesla (T)** in SI system (in CGS, it is Gauss; $1 	ext{ Tesla} = 10^4 	ext{ Gauss}$).
-  - **Nuclear Radius:** Measured in **Fermi (fm)**, where $1 	ext{ Fermi} = 10^{-15} 	ext{ metres}$.
+  - **Magnetic Flux ($\Phi$):** Measured in **Weber (Wb)**. $1  Wb = 1  V \cdot s = 1  T \cdot m^2$.
+  - **Magnetic Field ($B$):** Measured in **Tesla (T)** in SI system (in CGS, it is Gauss; $1  Tesla = 10^4  Gauss$).
+  - **Nuclear Radius:** Measured in **Fermi (fm)**, where $1  Fermi = 10^{-15}  metres$.
   - **Luminous Intensity:** One of the 7 base SI units, measured in **Candela (cd)**.
-- **आयोग का Trap / Ratta Point:** Do not confuse Magnetic Flux (Weber) with Magnetic Field / Flux Density (Tesla). Magnetic Flux = Field $	imes$ Area!
+- **आयोग का Trap / Ratta Point:** Do not confuse Magnetic Flux (Weber) with Magnetic Field / Flux Density (Tesla). Magnetic Flux = Field $ × $ Area!
 
 ---
 
@@ -3908,7 +3903,8 @@ D. 1, 2 and 3
     - Enacted in 2003 to curb jumbo cabinets and horse-trading:
       - **15% Ceiling:** Union Council of Ministers cannot exceed 15% of Lok Sabha membership (Article 75(1A)).
       - **State Ceiling:** State Council of Ministers cannot exceed 15% of Legislative Assembly strength, but cannot be less than 12 ministers (Article 164(1A)).
-      - **Anti-Defection:** Removed the "split" defense (former paragraph 3 of Tenth Schedule); now only a **merger** of not less than two-thirds ($rac{2}{3}$) of the members of a legislative party protects them from disqualification.
+      - **Anti-Defection:** Removed the "split" defense (former paragraph 3 of Tenth Schedule); now only a **merger** of not less than two-thirds ($
+rac{2}{3}$) of the members of a legislative party protects them from disqualification.
 - **आयोग का Trap / Ratta Point:** In Delhi (NCT), under Article 239AA, the Council of Ministers cannot exceed **10%** of the Legislative Assembly (maximum 7 ministers including CM)!
 
 ---
@@ -3972,7 +3968,7 @@ D. 1, 2 and 3
   - All three statements are correct:
     - **Anomalous Expansion:** Unlike other liquids which contract uniformly upon cooling, water contracts until 4°C, where it reaches **maximum density (1 g/cm³ or 1000 kg/m³)** and minimum volume. Below 4°C, it expands.
     - **Aquatic Survival:** In winter, surface water cools to 4°C and sinks; when surface reaches 0°C, it freezes into ice. Since ice is a poor conductor of heat and less dense than water, bottom water remains liquid at 4°C, allowing aquatic animals to survive.
-    - **Latent Heat:** Steam contains latent heat of vaporization ($2.26 	imes 10^6 	ext{ J/kg}$ or $pprox 540 	ext{ cal/g}$); when condensing on skin, it releases this enormous latent heat at constant temperature before cooling as water.
+    - **Latent Heat:** Steam contains latent heat of vaporization ($2.26  ×  10^6  J/kg$ or $pprox 540  cal/g$); when condensing on skin, it releases this enormous latent heat at constant temperature before cooling as water.
 - **आयोग का Trap / Ratta Point:** At 4°C, water has MAXIMUM density and MINIMUM volume!
 
 ---
@@ -4008,7 +4004,7 @@ D. 1, 2 and 3
       5. Balrampur
       6. Siddharthnagar
       7. Maharajganj
-      (Total Indo-Nepal border length in UP $pprox 579 	ext{ km}$).
+      (Total Indo-Nepal border length in UP $pprox 579  km$).
 - **आयोग का Trap / Ratta Point:** Mnemonic for 7 UP districts touching Nepal: **P-L-B-S-B-S-M** (Pilibhit, Lakhimpur, Bahraich, Shravasti, Balrampur, Siddharthnagar, Maharajganj).
 
 ---
@@ -4216,7 +4212,8 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - **Approval & Majority:** Article 352 proclamation must be approved within 1 month by a special majority (majority of total membership and $\ge rac{2}{3}$ of members present and voting) in each House; valid for 6 months.
+    - **Approval & Majority:** Article 352 proclamation must be approved within 1 month by a special majority (majority of total membership and $\ge 
+rac{2}{3}$ of members present and voting) in each House; valid for 6 months.
     - **44th CAA 1978 Safeguards:**
       - Replaced ambiguous "internal disturbance" with "armed rebellion".
       - Mandated written advice of the Union Cabinet (only place "Cabinet" is mentioned in Constitution: Article 352(3)).
@@ -4667,7 +4664,10 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - **Dimensions & Weights:** 3 equally weighted dimensions (Health $rac{1}{3}$, Education $rac{1}{3}$, Standard of Living $rac{1}{3}$).
+    - **Dimensions & Weights:** 3 equally weighted dimensions (Health $
+rac{1}{3}$, Education $
+rac{1}{3}$, Standard of Living $
+rac{1}{3}$).
     - **12 Indicators:** Health (Nutrition, Child & Adolescent Mortality, Maternal Health); Education (Years of Schooling, School Attendance); Standard of Living (Cooking Fuel, Sanitation, Drinking Water, Electricity, Housing, Assets, Bank Accounts).
     - **State Progress:** As per NITI Aayog's discussion paper (2024), ~24.82 crore people escaped multidimensional poverty in India between 2013–14 and 2022–23. **Uttar Pradesh recorded the largest escape from poverty (approx. 5.94 crore people)**, followed by Bihar and Madhya Pradesh.
 - **आयोग का Trap / Ratta Point:** Highest multidimensionally poor population by percentage remains Bihar, but the **largest absolute reduction** occurred in Uttar Pradesh!
@@ -4758,8 +4758,10 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - **Creation/Abolition (Article 169):** State Assembly must pass resolution by a special majority ($\ge rac{2}{3}$ present & voting and majority of total membership). Parliament then passes an ordinary law by simple majority (not deemed an amendment under Article 368).
-    - **Composition (Article 171):** Maximum strength = $rac{1}{3}$ of Legislative Assembly; Minimum strength = 40. UP Legislative Council has the highest strength with **100 seats**.
+    - **Creation/Abolition (Article 169):** State Assembly must pass resolution by a special majority ($\ge 
+rac{2}{3}$ present & voting and majority of total membership). Parliament then passes an ordinary law by simple majority (not deemed an amendment under Article 368).
+    - **Composition (Article 171):** Maximum strength = $
+rac{1}{3}$ of Legislative Assembly; Minimum strength = 40. UP Legislative Council has the highest strength with **100 seats**.
     - **6 Bicameral States:** **Uttar Pradesh, Bihar, Maharashtra, Karnataka, Andhra Pradesh, and Telangana** (Jammu & Kashmir had a council until its bifurcation in 2019).
 - **आयोग का Trap / Ratta Point:** Mnemonic for 6 states with Legislative Councils: **KUMBAT** (Karnataka, UP, Maharashtra, Bihar, Andhra Pradesh, Telangana)!
 
@@ -4797,14 +4799,9 @@ D. 1, 2 and 3
       - **Eastern Yamuna Canal:** Oldest canal in UP (originating 1830 from Faizabad, Saharanpur).
 - **आयोग का Trap / Ratta Point:** Tubewells account for nearly three-fourths of all irrigation in UP; canals account for only about one-seventh!
 
+---
 
-# ========================================================
-# Part 3: Questions 151 to 225
-# ========================================================
-
-# UPPCS Prelims 2026 Expected Questions — Part 3 (Q151 to Q225)
-**Subject Distribution:** Randomized Full-Spectrum GS (History, Geography, Polity, Science, Environment, Economy, UP Special, Current Affairs)  
-**Exam Standard:** Multi-statement, Assertion-Reason, Match Lists & Direct Factual Traps as per UPPSC 2024–2025 Trends  
+# PART 3 (Q151 to Q225)
 
 ---
 
@@ -4862,7 +4859,7 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three statements are correct:
     - **73rd CAA 1992 (effective 24 April 1993 - National Panchayati Raj Day):** Added Part IX (Articles 243 to 243-O) and **11th Schedule containing 29 functional items**.
-    - **Article 243D(3):** Mandates not less than $\frac{1}{3}$ (33%) reservation for women among seats and chairpersons (many states like Bihar, MP, Uttarakhand have raised this to 50%).
+    - **Article 243D(3):** Mandates not less than ${1}{3}$ (33%) reservation for women among seats and chairpersons (many states like Bihar, MP, Uttarakhand have raised this to 50%).
     - **Article 243K:** State Election Commissioner appointed by Governor, removed only in like manner as a High Court judge.
     - **Article 243I:** State Finance Commission constituted every 5 years by the Governor.
 - **आयोग का Trap / Ratta Point:** 11th Schedule (Panchayats) has **29 items**; 12th Schedule (Municipalities) has **18 items**! Gram Sabha is defined under Article 243(b) and established under Article 243A.
@@ -5183,8 +5180,8 @@ D. Khams
 
 **List-II (Nature)**
 1. Poll tax levied on non-Muslim protected subjects (*Zimmis*) in lieu of military service  
-2. Land revenue tax levied on agricultural produce (usually $\frac{1}{3}\text{rd}$ to $\frac{1}{2}$)  
-3. State's share ($\frac{1}{5}\text{th}$) of the spoils of war and booty  
+2. Land revenue tax levied on agricultural produce (usually ${1}{3}\text{rd}$ to ${1}{2}$)  
+3. State's share (${1}{5}\text{th}$) of the spoils of war and booty  
 4. Religious tax of 2.5% levied exclusively on well-off Muslims for charitable purposes  
 
 **Options:**
@@ -5200,7 +5197,7 @@ D. A-3, B-1, C-4, D-2
   - **Kharaj:** Agricultural land tax on cultivable lands (Alauddin Khalji raised Kharaj to 50% of gross produce based on measurement / *Masaht*).
   - **Jizya:** Capitation/poll tax paid by non-Muslims; Firoz Shah Tughlaq was the first Sultan to levy Jizya on Brahmins as a separate tax.
   - **Zakat:** Obligatory wealth tax (2.5%) payable only by wealthy Muslims, deposited in *Bait-ul-Mal* for poor relief.
-  - **Khams:** One-fifth ($\frac{1}{5}$ or 20%) of the war spoils (*Ghanimah*) went to the State, and $\frac{4}{5}$ was distributed among soldiers. (Alauddin Khalji and Muhammad bin Tughlaq reversed this rule: the State took $\frac{4}{5}$ and left only $\frac{1}{5}$ to soldiers!).
+  - **Khams:** One-fifth (${1}{5}$ or 20%) of the war spoils (*Ghanimah*) went to the State, and ${4}{5}$ was distributed among soldiers. (Alauddin Khalji and Muhammad bin Tughlaq reversed this rule: the State took ${4}{5}$ and left only ${1}{5}$ to soldiers!).
 - **आयोग का Trap / Ratta Point:** Sharb was an irrigation tax levied by **Firoz Shah Tughlaq** at the rate of 10% of produce from lands irrigated by royal canals!
 
 ---
@@ -5754,14 +5751,14 @@ D. 4 — 3 — 2 — 1
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - In the Electromagnetic Spectrum, energy and frequency are inversely proportional to wavelength ($E = h\nu = \frac{hc}{\lambda}$):
-    - **Gamma rays:** Shortest wavelength ($\lambda < 10^{-12} \text{ m}$), highest frequency/energy.
-    - **X-rays:** $\lambda \approx 10^{-10} \text{ m}$ (discovered by W.C. Roentgen).
-    - **Ultraviolet (UV):** $\lambda \approx 10^{-8} \text{ m}$.
-    - **Visible light:** $\lambda \approx 400 \text{ nm}$ (violet) to $700 \text{ nm}$ (red).
-    - **Infrared (IR):** $\lambda \approx 10^{-5} \text{ m}$ (heat radiation; used in night-vision and TV remotes).
-    - **Microwaves:** $\lambda \approx 10^{-2} \text{ m}$ (used in RADAR and microwave ovens).
-    - **Radio waves:** Longest wavelength ($\lambda > 1 \text{ m}$), lowest frequency/energy.
+  - In the Electromagnetic Spectrum, energy and frequency are inversely proportional to wavelength ($E = h\nu = {hc}{λ}$):
+    - **Gamma rays:** Shortest wavelength ($λ < 10^{-12} \text{ m}$), highest frequency/energy.
+    - **X-rays:** $λ  ≈  10^{-10} \text{ m}$ (discovered by W.C. Roentgen).
+    - **Ultraviolet (UV):** $λ  ≈  10^{-8} \text{ m}$.
+    - **Visible light:** $λ  ≈  400 \text{ nm}$ (violet) to $700 \text{ nm}$ (red).
+    - **Infrared (IR):** $λ  ≈  10^{-5} \text{ m}$ (heat radiation; used in night-vision and TV remotes).
+    - **Microwaves:** $λ  ≈  10^{-2} \text{ m}$ (used in RADAR and microwave ovens).
+    - **Radio waves:** Longest wavelength ($λ > 1 \text{ m}$), lowest frequency/energy.
 - **आयोग का Trap / Ratta Point:** Increasing order of Wavelength: **Gamma < X-rays < UV < Visible < Infrared < Microwaves < Radio waves**! (Energy and frequency follow the exact opposite order).
 
 ---
@@ -5973,9 +5970,9 @@ D. A-3, B-1, C-4, D-2
 Match List-I (Channel / Water Passage) with List-II (Islands Separated) and select the correct answer:
 
 **List-I (Passage)**
-A. 8 Degree ($8^\circ \text{ N}$) Channel  
-B. 9 Degree ($9^\circ \text{ N}$) Channel  
-C. 10 Degree ($10^\circ \text{ N}$) Channel  
+A. 8 Degree ($8° \text{ N}$) Channel  
+B. 9 Degree ($9° \text{ N}$) Channel  
+C. 10 Degree ($10° \text{ N}$) Channel  
 D. Duncan Passage  
 
 **List-II (Separation)**
@@ -6236,9 +6233,9 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three statements are correct:
     - **4 Indicators across 3 Dimensions:**
-      - *Inadequate food supply:* Undernourishment (share of population with insufficient caloric intake, weight $\frac{1}{3}$).
-      - *Child undernutrition:* Child Wasting (low weight-for-height under age 5, acute undernutrition, weight $\frac{1}{6}$) and Child Stunting (low height-for-age under age 5, chronic undernutrition, weight $\frac{1}{6}$).
-      - *Child mortality:* Under-five mortality rate (weight $\frac{1}{3}$).
+      - *Inadequate food supply:* Undernourishment (share of population with insufficient caloric intake, weight ${1}{3}$).
+      - *Child undernutrition:* Child Wasting (low weight-for-height under age 5, acute undernutrition, weight ${1}{6}$) and Child Stunting (low height-for-age under age 5, chronic undernutrition, weight ${1}{6}$).
+      - *Child mortality:* Under-five mortality rate (weight ${1}{3}$).
     - **India in GHI 2024:** Ranked **105th out of 127 countries** with a score of 27.3, categorizing its hunger level as "Serious". India recorded the world's highest child wasting rate (~18.7%).
 - **आयोग का Trap / Ratta Point:** In GHI scoring: **0 is the best score (No hunger)** and **100 is the worst score**!
 
@@ -6356,7 +6353,7 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three statements are correct:
     - **Chlorophyll:** Green photosynthetic pigment; contains a **Magnesium ($Mg^{2+}$)** ion in a tetrapyrrole porphyrin ring (similar to Iron in hemoglobin).
-    - **Light Reaction:** Photolysis of water ($2H_2O \rightarrow 4H^+ + 4e^- + O_2$) occurs on the inner side of thylakoid membrane in PS-II; oxygen gas is released; ATP and NADPH are synthesized (Assimilatory Power).
+    - **Light Reaction:** Photolysis of water ($2H_2O  →  4H^+ + 4e^- + O_2$) occurs on the inner side of thylakoid membrane in PS-II; oxygen gas is released; ATP and NADPH are synthesized (Assimilatory Power).
     - **Dark Reaction (Calvin Cycle):** Occurs in the **Stroma**; catalyzed by the enzyme **RuBisCO** (most abundant enzyme on Earth); fixes atmospheric $CO_2$ into glucose using ATP and NADPH.
 - **आयोग का Trap / Ratta Point:** The Oxygen ($O_2$) evolved during photosynthesis comes from **WATER ($H_2O$)**, NOT from Carbon Dioxide ($CO_2$)! (Proven by Cornelius van Niel and Ruben & Kamen using oxygen isotope $^{18}O$).
 
@@ -6635,7 +6632,7 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three phenomena are governed by surface tension:
     - **Spherical Droplets:** Liquid surfaces tend to minimize surface energy and contract to the minimum possible surface area for a given volume, which is a **Sphere**.
-    - **Lamp Wick (Capillarity):** Driven by surface tension and adhesive forces between liquid molecules and narrow pores of the fabric ($h = \frac{2T \cos\theta}{r\rho g}$).
+    - **Lamp Wick (Capillarity):** Driven by surface tension and adhesive forces between liquid molecules and narrow pores of the fabric ($h = {2T \cos\theta}{r\rho g}$).
     - **Detergents & Soaps:** Surfactants significantly **lower the surface tension** of water, increasing its wetting power so it can penetrate microscopic pores in fabrics and emulsify grease.
 - **आयोग का Trap / Ratta Point:** As temperature increases, surface tension of liquids **DECREASES** (and becomes zero at the critical temperature)!
 
@@ -7181,14 +7178,9 @@ D. 1, 2 and 3
     - **Provisional Government:** Proclaimed on October 21, 1943, at Cathay Cinema in Singapore; recognized by 9 Axis powers. Japan handed over Andaman and Nicobar Islands to INA, renamed by Bose as **Shaheed Dweep** and **Swaraj Dweep**.
 - **आयोग का Trap / Ratta Point:** Famous slogan *"Dilli Chalo"* and *"Tum Mujhe Khoon Do, Main Tumhe Azadi Doonga"* were given in Burma/Singapore! INA Red Fort trials (1945) defended by Bhulabhai Desai, Tej Bahadur Sapru, and Jawaharlal Nehru.
 
+---
 
-# ========================================================
-# Part 4: Questions 226 to 300
-# ========================================================
-
-# UPPCS Prelims 2026 Expected Questions — Part 4 (Q226 to Q300)
-**Subject Distribution:** Randomized Full-Spectrum GS (History, Geography, Polity, Science, Environment, Economy, UP Special, Current Affairs)  
-**Exam Standard:** Multi-statement, Assertion-Reason, Match Lists & Direct Factual Traps as per UPPSC 2024–2025 Trends  
+# PART 4 (Q226 to Q300)
 
 ---
 
@@ -7552,7 +7544,8 @@ D. 1, 2 and 3
     - **Adjournment:** Suspends work of the sitting for a specified time (hours, days); exercised by Speaker/Chairman.
     - **Adjournment Sine Die:** Terminating sitting of Parliament without naming a day for reassembly; exercised by Presiding Officer.
     - **Prorogation:** President issues notification under Article 85(2)(a) ending the entire session (usually done days after adjournment sine die).
-    - **Quorum (Article 100):** Minimum presence required is **$rac{1}{10}	ext{th}$ of total membership** (55 members in Lok Sabha, 25 members in Rajya Sabha).
+    - **Quorum (Article 100):** Minimum presence required is **$
+rac{1}{10}th$ of total membership** (55 members in Lok Sabha, 25 members in Rajya Sabha).
 - **आयोग का Trap / Ratta Point:** Prorogation does NOT cause pending bills to lapse! A bill lapses ONLY upon the **Dissolution** of the Lok Sabha under specific conditions governed by Article 107.
 
 ---
@@ -7579,10 +7572,10 @@ D. 4 — 3 — 2 — 1
 **Explanation:**
 - **Core Fact & Solution:**
   - Global Warming Potential (GWP) measures how much heat a greenhouse gas traps in the atmosphere relative to $CO_2$ (which has a baseline GWP = 1):
-    1. **Sulphur Hexafluoride ($SF_6$):** Highest GWP known; $	ext{GWP} pprox 23,500$ (used as an electrical insulator in circuit breakers).
-    2. **Nitrous Oxide ($N_2O$):** $	ext{GWP} pprox 273$ to $298$ times higher than $CO_2$.
-    3. **Methane ($CH_4$):** $	ext{GWP} pprox 28$ to $32$ times higher than $CO_2$ over 100 years.
-    4. **Carbon Dioxide ($CO_2$):** Baseline reference ($	ext{GWP} = 1$).
+    1. **Sulphur Hexafluoride ($SF_6$):** Highest GWP known; $GWP pprox 23,500$ (used as an electrical insulator in circuit breakers).
+    2. **Nitrous Oxide ($N_2O$):** $GWP pprox 273$ to $298$ times higher than $CO_2$.
+    3. **Methane ($CH_4$):** $GWP pprox 28$ to $32$ times higher than $CO_2$ over 100 years.
+    4. **Carbon Dioxide ($CO_2$):** Baseline reference ($GWP = 1$).
 - **आयोग का Trap / Ratta Point:** Even though $SF_6$ has the HIGHEST GWP, $CO_2$ is responsible for the largest share of human-induced global warming because its emission VOLUME is millions of times greater!
 
 ---
@@ -8146,9 +8139,9 @@ D. (A) is false, but (R) is true
 **Explanation:**
 - **Core Fact & Solution:**
   - By definition:
-    $$	ext{Primary Deficit} = 	ext{Fiscal Deficit} - 	ext{Interest Payments}$$
-  - If $	ext{Primary Deficit} = 0$:
-    $$0 = 	ext{Fiscal Deficit} - 	ext{Interest Payments} \implies 	ext{Fiscal Deficit} = 	ext{Interest Payments}$$
+    $$Primary Deficit = Fiscal Deficit - Interest Payments$$
+  - If $Primary Deficit = 0$:
+    $$0 = Fiscal Deficit - Interest Payments \implies Fiscal Deficit = Interest Payments$$
   - This indicates that the current year's fiscal operations are in balance, and the entire government borrowing is merely servicing the interest liability of historical loans!
 - **आयोग का Trap / Ratta Point:** Zero Primary Deficit does NOT mean zero fiscal deficit! It simply means new borrowings are equal to interest payments.
 
@@ -8309,15 +8302,16 @@ D. 1, 2 and 3
 Match List-I (Radioactive Emission) with List-II (Physical Nature & Properties) and select the correct answer:
 
 **List-I (Emission)**
-A. Alpha ($lpha$) Particles  
-B. Beta ($eta^-$) Particles  
+A. Alpha ($α$) Particles  
+B. Beta ($β^-$) Particles  
 C. Gamma ($\gamma$) Rays  
 D. Half-Life ($T_{1/2}$)  
 
 **List-II (Nature & Property)**
 1. High-energy electromagnetic radiation; highest penetration power; zero charge and zero mass  
 2. Doubly charged Helium nuclei ($^4_2He^{2+}$); highest ionizing power; stopped by a single sheet of paper  
-3. Time required for half of the radioactive nuclei in a sample to undergo decay ($T_{1/2} = rac{0.693}{\lambda}$)  
+3. Time required for half of the radioactive nuclei in a sample to undergo decay ($T_{1/2} = 
+rac{0.693}{λ}$)  
 4. High-speed electrons ($e^-$); moderate ionizing and penetration power; stopped by thin aluminium sheet  
 
 **Options:**
@@ -8330,11 +8324,13 @@ D. A-3, B-4, C-1, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **$lpha$-particles:** Identical to Helium nuclei ($^4_2He$); charge $+2e$, mass $4 	ext{ amu}$; **Highest ionizing power**, lowest penetration.
-  - **$eta$-particles:** High-velocity electrons ($_{-1}^0e$); charge $-e$, negligible mass; intermediate penetration.
+  - **$α$-particles:** Identical to Helium nuclei ($^4_2He$); charge $+2e$, mass $4  amu$; **Highest ionizing power**, lowest penetration.
+  - **$β$-particles:** High-velocity electrons ($_{-1}^0e$); charge $-e$, negligible mass; intermediate penetration.
   - **$\gamma$-rays:** Electromagnetic photons of extremely short wavelength; uncharged; **Highest penetration power** (requires thick lead/concrete shields).
-  - **Half-Life ($T_{1/2}$):** Characteristic constant for every radioactive isotope ($T_{1/2} = rac{\ln 2}{\lambda} pprox rac{0.693}{\lambda}$); independent of temperature, pressure, or physical state.
-- **आयोग का Trap / Ratta Point:** Penetration power order: **$\gamma > eta > lpha$**! Ionizing power order is the exact reverse: **$lpha > eta > \gamma$**!
+  - **Half-Life ($T_{1/2}$):** Characteristic constant for every radioactive isotope ($T_{1/2} = 
+rac{\ln 2}{λ} pprox 
+rac{0.693}{λ}$); independent of temperature, pressure, or physical state.
+- **आयोग का Trap / Ratta Point:** Penetration power order: **$\gamma > β > α$**! Ionizing power order is the exact reverse: **$α > β > \gamma$**!
 
 ---
 
@@ -9110,7 +9106,7 @@ D. (A) is false, but (R) is true
 **Subject:** General Science (Physics) | **Topic:** Mechanical Properties of Solids (Elasticity)
 
 Consider the following statements regarding elasticity and Hooke's Law:
-1. Hooke's Law states that within the elastic limit, stress is directly proportional to strain ($	ext{Stress} = E 	imes 	ext{Strain}$).
+1. Hooke's Law states that within the elastic limit, stress is directly proportional to strain ($Stress = E  ×  Strain$).
 2. Young's Modulus of elasticity ($Y$) applies to tensile/compressive deformation of solids along length.
 3. Steel is more elastic than rubber because steel requires a much greater deforming force to produce the same strain.
 
@@ -9128,8 +9124,9 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three statements are correct:
     - **Hooke's Law:** Formulated by Robert Hooke in 1676; ratio of stress to strain is constant (Modulus of Elasticity).
-    - **Young's Modulus ($Y = rac{F/A}{\Delta L/L}$):** Measures resistance of a material to longitudinal stretching.
-    - **Steel vs Rubber:** In everyday language, people think rubber is more elastic because it stretches easily. But scientifically, **Elasticity is the property by virtue of which a body resists deformation and restores its original shape**. Since steel requires an enormous stress to produce even a minute strain ($Y_{	ext{steel}} \gg Y_{	ext{rubber}}$), **Steel is far more elastic than rubber**!
+    - **Young's Modulus ($Y = 
+rac{F/A}{Δ L/L}$):** Measures resistance of a material to longitudinal stretching.
+    - **Steel vs Rubber:** In everyday language, people think rubber is more elastic because it stretches easily. But scientifically, **Elasticity is the property by virtue of which a body resists deformation and restores its original shape**. Since steel requires an enormous stress to produce even a minute strain ($Y_{steel} \gg Y_{rubber}$), **Steel is far more elastic than rubber**!
 - **आयोग का Trap / Ratta Point:** Common UPPSC science question: "Which is more elastic: Steel or Rubber?" The scientific answer is unequivocally **STEEL**!
 
 ---
@@ -9413,7 +9410,9 @@ D. A-3, B-4, C-1, D-2
 Consider the following statements regarding population growth models:
 1. In the exponential growth model (J-shaped curve), population grows unchecked when resources (food and space) are unlimited ($dN/dt = rN$).
 2. In the logistic growth model (Verhulst-Pearl Logistic curve), population growth levels off as it approaches the Carrying Capacity ($K$), forming an S-shaped (sigmoid) curve.
-3. The logistic growth rate is represented by the differential equation: $rac{dN}{dt} = rN \left(rac{K - N}{K}
+3. The logistic growth rate is represented by the differential equation: $
+rac{dN}{dt} = rN \left(
+rac{K - N}{K}
 ight)$.
 
 Which of the statements given above are correct?
@@ -9435,7 +9434,9 @@ D. 1, 2 and 3
       - *Log / Exponential phase* (rapid acceleration).
       - *Deceleration phase* (environmental resistance increases).
       - *Asymptote* (population reaches stationary equilibrium at **Carrying Capacity $K$**).
-- **आयोग का Trap / Ratta Point:** When $N = K$ (population size equals carrying capacity), $rac{K - N}{K} = 0$, meaning population growth rate $rac{dN}{dt}$ drops to **ZERO**!
+- **आयोग का Trap / Ratta Point:** When $N = K$ (population size equals carrying capacity), $
+rac{K - N}{K} = 0$, meaning population growth rate $
+rac{dN}{dt}$ drops to **ZERO**!
 
 ---
 
@@ -9450,9 +9451,9 @@ B. Small Enterprise
 C. Medium Enterprise  
 
 **List-II (Investment in Plant & Machinery AND Turnover Limits)**
-1. Investment $\le 	ext{₹10 Crore}$ AND Annual Turnover $\le 	ext{₹50 Crore}$  
-2. Investment $\le 	ext{₹1 Crore}$ AND Annual Turnover $\le 	ext{₹5 Crore}$  
-3. Investment $\le 	ext{₹50 Crore}$ AND Annual Turnover $\le 	ext{₹250 Crore}$  
+1. Investment $\le ₹10 Crore$ AND Annual Turnover $\le ₹50 Crore$  
+2. Investment $\le ₹1 Crore$ AND Annual Turnover $\le ₹5 Crore$  
+3. Investment $\le ₹50 Crore$ AND Annual Turnover $\le ₹250 Crore$  
 
 **Options:**
 A. A-2, B-1, C-3  
@@ -9465,9 +9466,9 @@ D. A-3, B-1, C-2
 **Explanation:**
 - **Core Fact & Solution:**
   - Effective July 1, 2020 (under Aatmanirbhar Bharat Abhiyan), the distinction between manufacturing and services was abolished, adopting a **composite criterion of Investment and Turnover**:
-    - **Micro:** Investment $\le ₹1 	ext{ Crore}$ AND Turnover $\le ₹5 	ext{ Crore}$ (1:5 ratio).
-    - **Small:** Investment $\le ₹10 	ext{ Crore}$ AND Turnover $\le ₹50 	ext{ Crore}$.
-    - **Medium:** Investment $\le ₹50 	ext{ Crore}$ AND Turnover $\le ₹250 	ext{ Crore}$.
+    - **Micro:** Investment $\le ₹1  Crore$ AND Turnover $\le ₹5  Crore$ (1:5 ratio).
+    - **Small:** Investment $\le ₹10  Crore$ AND Turnover $\le ₹50  Crore$.
+    - **Medium:** Investment $\le ₹50  Crore$ AND Turnover $\le ₹250  Crore$.
 - **आयोग का Trap / Ratta Point:** Export turnover is COMPLETELY EXCLUDED while calculating the annual turnover threshold for all MSMEs!
 
 ---
@@ -9523,14 +9524,9 @@ D. 1, 2 and 3
     - Mahatma Gandhi famously rejected it as a *"post-dated cheque on a crashing bank"*.
 - **आयोग का Trap / Ratta Point:** Jawaharlal Nehru and Maulana Abul Kalam Azad were the official negotiators appointed by the Congress Working Committee to talk with Sir Stafford Cripps!
 
+---
 
-# ========================================================
-# Part 5: Questions 301 to 375
-# ========================================================
-
-# UPPCS Prelims 2026 Expected Questions — Part 5 (Q301 to Q375)
-**Subject Distribution:** Randomized Full-Spectrum GS (History, Geography, Polity, Science, Environment, Economy, UP Special, Current Affairs)  
-**Exam Standard:** Multi-statement, Assertion-Reason, Match Lists & Direct Factual Traps as per UPPSC 2024–2025 Trends  
+# PART 5 (Q301 to Q375)
 
 ---
 
@@ -10003,12 +9999,8 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - **GFC:** Living Plants $
-ightarrow$ Herbivores $
-ightarrow$ Primary Carnivores $
-ightarrow$ Top Carnivores. In aquatic ecosystems (oceans/lakes), GFC is the major conduit for energy flow.
-    - **DFC:** Dead Plant/Animal Matter $
-ightarrow$ Decomposers (bacteria/fungi) / Detritivores (earthworms, millipedes). Decomposers secrete extracellular digestive enzymes to break down organic matter into inorganic nutrients (*Mineralization*).
+    - **GFC:** Living Plants  →  Herbivores  →  Primary Carnivores  →  Top Carnivores. In aquatic ecosystems (oceans/lakes), GFC is the major conduit for energy flow.
+    - **DFC:** Dead Plant/Animal Matter  →  Decomposers (bacteria/fungi) / Detritivores (earthworms, millipedes). Decomposers secrete extracellular digestive enzymes to break down organic matter into inorganic nutrients (*Mineralization*).
     - **Terrestrial Energy Flow:** In forests and grasslands, only ~10% of plant biomass is consumed while green by herbivores; the remaining **~90% dies and enters the Detritus Food Chain**, making DFC the dominant pathway for energy and nutrient cycling on land.
 - **आयोग का Trap / Ratta Point:** In Aquatic ecosystems, GFC is dominant; in Terrestrial ecosystems, DFC is dominant!
 
@@ -10307,7 +10299,7 @@ D. 1, 2, 3 and 4
     - **Botanical Gardens**
     - **Zoological Parks / Aquariums**
     - **Seed Banks / Gene Banks**
-    - **Cryopreservation** (storing gametes in liquid nitrogen at $-196^\circ 	ext{C}$).
+    - **Cryopreservation** (storing gametes in liquid nitrogen at $-196° C$).
 - **आयोग का Trap / Ratta Point:** Sacred Groves are IN-SITU conservation, NOT ex-situ! Botanical Gardens and Seed Banks are EX-SITU.
 
 ---
@@ -10333,14 +10325,8 @@ D. (A) is false, but (R) is true
 **Explanation:**
 - **Core Fact & Solution:**
   - Open Market Operations (OMOs) are outright purchases and sales of Government Securities (G-Secs) by the RBI under Section 17(8) of the RBI Act 1934:
-    - **To Absorb Liquidity (Fight Inflation):** RBI **SELLS** government securities $
-ightarrow$ Commercial banks buy them and pay money to RBI $
-ightarrow$ Cash reserves of commercial banks contract $
-ightarrow$ Money supply falls $
-ightarrow$ Interest rates rise.
-    - **To Inject Liquidity (Fight Recession):** RBI **BUYS** government securities $
-ightarrow$ RBI injects cash into banking system $
-ightarrow$ Banks' lending capacity expands.
+    - **To Absorb Liquidity (Fight Inflation):** RBI **SELLS** government securities  →  Commercial banks buy them and pay money to RBI  →  Cash reserves of commercial banks contract  →  Money supply falls  →  Interest rates rise.
+    - **To Inject Liquidity (Fight Recession):** RBI **BUYS** government securities  →  RBI injects cash into banking system  →  Banks' lending capacity expands.
 - **आयोग का Trap / Ratta Point:** Sale of G-Secs by RBI = CONTRACTS liquidity. Purchase of G-Secs by RBI = EXPANDS liquidity!
 
 ---
@@ -10488,7 +10474,8 @@ D. Polarization of light
 - **Core Fact & Solution:**
   - **Interference of Light:** The redistribution of wave energy caused by the superposition of two or more coherent light waves.
   - **Thin Film Interference (Soap bubbles and Oil films):** When white light strikes a thin film of soap or oil, reflections occur from both the top and bottom surfaces of the film. These reflected waves interfere with each other constructively for certain wavelengths and destructively for others depending on film thickness and angle of incidence, producing brilliant rainbow colors.
-  - **Young's Double Slit Experiment (1801):** Conclusively established the wave nature of light by generating constructive (bright) and destructive (dark) interference fringes on a screen ($y = rac{n\lambda D}{d}$).
+  - **Young's Double Slit Experiment (1801):** Conclusively established the wave nature of light by generating constructive (bright) and destructive (dark) interference fringes on a screen ($y = 
+rac{nλ D}{d}$).
 - **आयोग का Trap / Ratta Point:** A rainbow in the sky is formed by **Dispersion, Refraction, and Internal Reflection** in water droplets; but colors on a soap bubble or oil film are caused by **INTERFERENCE**!
 
 ---
@@ -10551,7 +10538,7 @@ D. 1, 2 and 3
   - All three statements are correct:
     - **Launch:** January 2019; first comprehensive pan-India framework for air quality improvement.
     - **Non-Attainment Cities:** Cities that consistently failed to meet the National Ambient Air Quality Standards (NAAQS) for 5 consecutive years. Initially 102 cities, later expanded to **131 cities** (including 17 cities in Uttar Pradesh such as Lucknow, Kanpur, Agra, Varanasi, Prayagraj, Ghaziabad, Noida).
-    - **Targets:** In September 2022, the Central Government upgraded the target to achieve **up to 40% reduction or meet national standards (60 $\mu g/m^3$ for $PM_{10}$) by 2025–26**.
+    - **Targets:** In September 2022, the Central Government upgraded the target to achieve **up to 40% reduction or meet national standards (60 $µ g/m^3$ for $PM_{10}$) by 2025–26**.
 - **आयोग का Trap / Ratta Point:** PRANA (Portal for Regulation of Air-pollution in Non-Attainment cities) is the official monitoring portal under NCAP!
 
 ---
@@ -10702,7 +10689,7 @@ D. 1, 2 and 3
 - **Core Fact & Solution:**
   - All three statements are correct:
     - **Sabarmati:** Originates in Aravallis (Udaipur); flows through Rajasthan and Gujarat; Gandhinagar and Ahmedabad are situated on its banks; drains into Gulf of Khambhat.
-    - **Mahi:** Originates in Vindhyas (Dhar, MP); flows through MP, Rajasthan, and Gujarat; is the **only Indian river that crosses the Tropic of Cancer ($23.5^\circ 	ext{ N}$) twice**.
+    - **Mahi:** Originates in Vindhyas (Dhar, MP); flows through MP, Rajasthan, and Gujarat; is the **only Indian river that crosses the Tropic of Cancer ($23.5°  N$) twice**.
     - **Luni (Salt River / Lavanavari):** Originates in Pushkar valley near Ajmer; flows through Thar Desert; water is fresh up to Balotra (Barmer) and becomes saline downstream; classic example of **Inland / Ephemeral Drainage**, disappearing into the Great Rann of Kutch.
 - **आयोग का Trap / Ratta Point:** Ghaggar in the north and Luni in Rajasthan are India's two most prominent rivers of **Inland Drainage**!
 
@@ -10764,9 +10751,9 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **RBCs:** Most abundant ($5–5.5 	ext{ million/mm}^3$); lack nucleus, mitochondria, and Golgi apparatus in mammals (to maximize space for hemoglobin); destroyed in the **Spleen ("Graveyard of RBCs")** after ~120 days.
-  - **WBCs:** $6,000–8,000/	ext{mm}^3$; combat infection; Neutrophils are the most numerous (~60–65%); Basophils secrete histamine and heparin; Eosinophils combat allergic reactions.
-  - **Platelets:** $1.5–3.5 	ext{ lakh/mm}^3$; pinched off from bone marrow megakaryocytes; release platelet factor 3 for coagulation (dengue causes thrombocytopenia).
+  - **RBCs:** Most abundant ($5–5.5  million/mm^3$); lack nucleus, mitochondria, and Golgi apparatus in mammals (to maximize space for hemoglobin); destroyed in the **Spleen ("Graveyard of RBCs")** after ~120 days.
+  - **WBCs:** $6,000–8,000/mm^3$; combat infection; Neutrophils are the most numerous (~60–65%); Basophils secrete histamine and heparin; Eosinophils combat allergic reactions.
+  - **Platelets:** $1.5–3.5  lakh/mm^3$; pinched off from bone marrow megakaryocytes; release platelet factor 3 for coagulation (dengue causes thrombocytopenia).
   - **Monocytes:** Largest WBCs (6–8%); phagocytic.
 - **आयोग का Trap / Ratta Point:** Camels and Llamas are the only mammals that have nucleated, oval RBCs! All other mammals have enucleated circular biconcave RBCs.
 
@@ -10809,7 +10796,7 @@ D. 1, 2, 3 and 4
 Consider the following statements regarding Biochemical Oxygen Demand (BOD) and Chemical Oxygen Demand (COD):
 1. BOD measures the amount of dissolved oxygen consumed by aerobic microorganisms to decompose biologically degradable organic matter in water.
 2. COD measures the amount of oxygen required for the chemical oxidation of BOTH biodegradable and non-biodegradable organic pollutants using a strong chemical oxidant like potassium dichromate ($K_2Cr_2O_7$).
-3. In any polluted water sample, the COD value is always greater than the BOD value ($	ext{COD} > 	ext{BOD}$).
+3. In any polluted water sample, the COD value is always greater than the BOD value ($COD > BOD$).
 
 Which of the statements given above are correct?
 
@@ -10826,7 +10813,7 @@ D. 1, 2 and 3
   - All three statements are correct:
     - **BOD ($BOD_5$ at 20°C):** Measures biological decomposition over 5 days; reflects organic sewage pollution; cannot oxidize toxic or biologically inert compounds (cellulose, lignin, detergents).
     - **COD:** Determined chemically within 2–3 hours using acidified potassium dichromate ($K_2Cr_2O_7$) and sulphuric acid; oxidizes virtually all organic matter.
-    - **Mathematical Rule:** Because COD oxidizes everything that BOD oxidizes PLUS recalcitrant non-biodegradable pollutants, **COD is ALWAYS greater than or equal to BOD** ($	ext{COD} \ge 	ext{BOD}$).
+    - **Mathematical Rule:** Because COD oxidizes everything that BOD oxidizes PLUS recalcitrant non-biodegradable pollutants, **COD is ALWAYS greater than or equal to BOD** ($COD \ge BOD$).
 - **आयोग का Trap / Ratta Point:** A low BOD/COD ratio indicates that the wastewater contains a high proportion of toxic or non-biodegradable chemicals that cannot be treated by biological methods alone!
 
 ---
@@ -10889,7 +10876,8 @@ D. 1, 2 and 3
   - All three statements are correct:
     - **Lorenz Curve (Max O. Lorenz, 1905):** Plots cumulative percentage of population against cumulative percentage of income received. A 45° diagonal represents the "Line of Perfect Equality".
     - **Gini Coefficient (Corrado Gini, 1912):**
-      $$G = rac{	ext{Area between Line of Equality and Lorenz Curve}}{	ext{Total Area under Line of Equality}}$$
+      $$G = 
+rac{Area between Line of Equality and Lorenz Curve}{Total Area under Line of Equality}$$
     - **Range:** $0 \le G \le 1$:
       - **$G = 0$:** Complete equality (everyone has identical income).
       - **$G = 1$:** Complete inequality (one individual has all income, others zero).
@@ -11117,9 +11105,7 @@ D. 3 — 1 — 2 — 4
       3. **Critically Endangered (CR):** Extremely high risk of extinction in the wild (e.g. Great Indian Bustard, Gharial, Hangul, Pygmy Hog).
     - Extinct in the Wild (EW)
     - Extinct (EX).
-- **आयोग का Trap / Ratta Point:** The three official "Threatened" categories of IUCN are strictly: **Vulnerable $
-ightarrow$ Endangered $
-ightarrow$ Critically Endangered**!
+- **आयोग का Trap / Ratta Point:** The three official "Threatened" categories of IUCN are strictly: **Vulnerable  →  Endangered  →  Critically Endangered**!
 
 ---
 
@@ -11151,11 +11137,10 @@ D. A-2, B-1, C-4, D-3
 **Explanation:**
 - **Core Fact & Solution:**
   - **Disinflation:** Inflation is still positive, but the *rate* of price increase is decelerating (e.g., prices rise at 3% instead of 6%).
-  - **Deflation:** General price level actually drops ($	ext{Inflation} < 0\%$); harmful because it prompts consumers to delay purchases, triggering economic depression.
+  - **Deflation:** General price level actually drops ($Inflation < 0\%$); harmful because it prompts consumers to delay purchases, triggering economic depression.
   - **Reflation:** Policy designed to expand output and curb deflation through monetary easing or deficit spending.
   - **Shrinkflation:** Stealth inflation where the pack size or weight is reduced (e.g. chocolate bar shrunk from 100g to 80g) while the price remains unchanged.
-- **आयोग का Trap / Ratta Point:** Disinflation $
-eq$ Deflation! In Disinflation, prices are STILL RISING, just at a slower speed. In Deflation, prices are FALLING.
+- **आयोग का Trap / Ratta Point:** Disinflation  ≠  Deflation! In Disinflation, prices are STILL RISING, just at a slower speed. In Deflation, prices are FALLING.
 
 ---
 
@@ -11278,8 +11263,7 @@ D. 1, 2 and 3
     - **Formation:** Intense capillary action under hot dry climate draws dissolved sodium and magnesium salts to the surface, leaving white saline crusts (*Reh*).
     - **Geographical Extent:** Extensive in southwestern and central UP (Aligarh, Mainpuri, Etawah, Kanpur, Unnao, Rae Bareli) due to excessive canal flooding without sub-surface drainage.
     - **Reclamation:** **Gypsum ($CaSO_4 \cdot 2H_2O$)** supplies calcium ions that displace sodium ions from the clay complex:
-      $$	ext{Clay-Na} + CaSO_4 
-ightarrow 	ext{Clay-Ca} + Na_2SO_4 	ext{ (leached out)}$$
+      $$Clay-Na + CaSO_4  →  Clay-Ca + Na_2SO_4  (leached out)$$
       Cultivation of acid-tolerant salt-absorbing crops (*Dhaincha*, sugarbeet, barley) restores organic humus.
 - **आयोग का Trap / Ratta Point:** To reclaim ACIDIC soil, add **LIME / Limestone ($CaCO_3$)**; to reclaim ALKALINE / USAR soil, add **GYPSUM ($CaSO_4 \cdot 2H_2O$)**!
 
@@ -11338,8 +11322,8 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - **Early Sunrise & Delayed Sunset:** As light from the Sun enters from vacuum into progressively denser layers of the atmosphere, it bends towards the normal. When the Sun is slightly below the actual horizon ($~0.5^\circ$), its refracted rays reach the observer's eye, causing the Sun to appear already above the horizon ~2 minutes early. The same occurs at sunset.
-    - **Total Extra Daylight:** $2 	ext{ minutes (sunrise)} + 2 	ext{ minutes (sunset)} = \mathbf{4 	ext{ minutes}}$.
+    - **Early Sunrise & Delayed Sunset:** As light from the Sun enters from vacuum into progressively denser layers of the atmosphere, it bends towards the normal. When the Sun is slightly below the actual horizon ($~0.5°$), its refracted rays reach the observer's eye, causing the Sun to appear already above the horizon ~2 minutes early. The same occurs at sunset.
+    - **Total Extra Daylight:** $2  minutes (sunrise) + 2  minutes (sunset) = **4  minutes**$.
     - **Oval Shape:** Rays from the lower rim of the Sun's disc bend more than rays from the upper rim due to the density gradient of air, compressing the vertical diameter and giving it an oval appearance.
 - **आयोग का Trap / Ratta Point:** The blue color of the sky is due to SCATTERING; but early sunrise/delayed sunset is due to **REFRACTION**!
 
@@ -11591,12 +11575,8 @@ D. 1, 2, 3 and 4
   - All four statements are correct:
     - **Chromosomal Constitution:** Females = $44 + XX$; Males = $44 + XY$.
     - **Sex Determination:** Since the mother can only donate an $X$ chromosome, the genetic sex is determined at fertilization by which sperm fertilizes the ovum:
-      - If an $X$-bearing sperm fertilizes $
-ightarrow 44 + XX 
-ightarrow$ **Female child**.
-      - If a $Y$-bearing sperm fertilizes $
-ightarrow 44 + XY 
-ightarrow$ **Male child**.
+      - If an $X$-bearing sperm fertilizes $ →  44 + XX  → $ **Female child**.
+      - If a $Y$-bearing sperm fertilizes $ →  44 + XY  → $ **Male child**.
     - The biological father is 100% responsible for the genetic sex of the offspring (debunking social taboos blaming women for female children).
 - **आयोग का Trap / Ratta Point:** Turner's Syndrome is monosomy ($44 + X0$, 45 chromosomes, sterile female); Klinefelter's Syndrome is trisomy ($44 + XXY$, 47 chromosomes, sterile male with gynecomastia); Down's Syndrome is trisomy of **Chromosome 21**!
 
@@ -11704,7 +11684,7 @@ D. A-4, B-1, C-3, D-2
 
 Consider the following statements regarding the national income accounting methodology adopted in India since 2015:
 1. Headline economic growth is measured in terms of Real GDP at constant market prices, rather than GDP at factor cost.
-2. The relationship between GDP at market prices and Gross Value Added (GVA) at basic prices is given by: $	ext{GDP}_{	ext{Market Prices}} = 	ext{GVA}_{	ext{Basic Prices}} + 	ext{Product Taxes} - 	ext{Product Subsidies}$.
+2. The relationship between GDP at market prices and Gross Value Added (GVA) at basic prices is given by: $GDP_{Market Prices} = GVA_{Basic Prices} + Product Taxes - Product Subsidies$.
 3. The base year for national income calculation is currently 2011–12.
 
 Which of the statements given above are correct?
@@ -11724,7 +11704,7 @@ D. 1, 2 and 3
       - Shifted headline GDP from Factor Cost to **Market Prices**.
       - Shifted sectoral production analysis from Factor Cost to **GVA at Basic Prices**.
       - Equation:
-        $$	ext{GDP at Market Prices} = 	ext{GVA at Basic Prices} + 	ext{Net Product Taxes (Taxes - Subsidies)}$$
+        $$GDP at Market Prices = GVA at Basic Prices + Net Product Taxes (Taxes - Subsidies)$$
       - Base year updated from 2004–05 to **2011–12**.
 - **आयोग का Trap / Ratta Point:** GVA captures the SUPPLY side (income earned by factors of production + net production taxes); GDP captures the DEMAND side (final expenditure on goods and services)!
 
@@ -11885,12 +11865,8 @@ D. 1, 2 and 3
     - Formulated by Christian Doppler in 1842:
       - **Sound Waves:** When a train approaches an observer blowing its horn, apparent pitch/frequency is **HIGHER** ($f' > f$). When receding, apparent pitch is **LOWER** ($f' < f$).
       - **Light Waves:**
-        - Source moving away $
-ightarrow$ Wavelength increases $
-ightarrow$ **Redshift** (Edwin Hubble used redshift of distant galaxies in 1929 to prove the Universe is expanding).
-        - Source moving closer $
-ightarrow$ Wavelength decreases $
-ightarrow$ **Blueshift**.
+        - Source moving away  →  Wavelength increases  →  **Redshift** (Edwin Hubble used redshift of distant galaxies in 1929 to prove the Universe is expanding).
+        - Source moving closer  →  Wavelength decreases  →  **Blueshift**.
     - **Applications:** Police traffic RADAR guns, Doppler Weather Radar (cyclone tracking), Medical Doppler Ultrasonography (blood flow measurement).
 - **आयोग का Trap / Ratta Point:** Redshift means wave is moving AWAY; Blueshift means wave is moving CLOSER!
 
@@ -11930,14 +11906,9 @@ D. A-3, B-1, C-4, D-2
   - **UPSIDA (UP State Industrial Development Authority):** Headquartered at **Kanpur**, managing industrial estates across UP.
 - **आयोग का Trap / Ratta Point:** BIDA (Bundelkhand Industrial Development Authority) was notified in **2023 with headquarters at Jhansi**, modeled after NOIDA to develop Bundelkhand!
 
+---
 
-# ========================================================
-# Part 6: Questions 376 to 450
-# ========================================================
-
-# UPPCS Prelims 2026 Expected Questions — Part 6 (Q376 to Q450)
-**Subject Distribution:** Randomized Full-Spectrum GS (History, Geography, Polity, Science, Environment, Economy, UP Special, Current Affairs)  
-**Exam Standard:** Multi-statement, Assertion-Reason, Match Lists & Direct Factual Traps as per UPPSC 2024–2025 Trends  
+# PART 6 (Q376 to Q450)
 
 ---
 
@@ -11991,7 +11962,8 @@ D. 1, 2, 3 and 4
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Under Article 368(2), federal provisions can be amended ONLY by a **Special Majority of Parliament** (majority of total membership of each House and $\ge rac{2}{3}$ of members present & voting) **PLUS Ratification by the legislatures of at least 50% of the States** by simple majority.
+  - Under Article 368(2), federal provisions can be amended ONLY by a **Special Majority of Parliament** (majority of total membership of each House and $\ge 
+rac{2}{3}$ of members present & voting) **PLUS Ratification by the legislatures of at least 50% of the States** by simple majority.
   - **Entrenched Federal Provisions:**
     - Election of President and manner (Articles 54, 55).
     - Extent of executive power of Union and States (Articles 73, 162).
@@ -12120,13 +12092,11 @@ D. (A) is false, but (R) is true
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Antarctic Winter (June–August):** Circum-polar vortex isolates Antarctic air; temperatures plunge below $-80^\circ 	ext{C}$, forming Type-I (nitric acid trihydrate) and Type-II (water ice) **Polar Stratospheric Clouds (PSCs / Nacreous clouds)**.
+  - **Antarctic Winter (June–August):** Circum-polar vortex isolates Antarctic air; temperatures plunge below $-80° C$, forming Type-I (nitric acid trihydrate) and Type-II (water ice) **Polar Stratospheric Clouds (PSCs / Nacreous clouds)**.
   - Inactive chlorine reservoirs ($HCl$ and $ClONO_2$) react on PSC ice crystal surfaces to release molecular chlorine ($Cl_2$) and $HOCl$.
   - **Spring (September–October):** Sunlight returns; UV photolyzes $Cl_2$ into free **Chlorine free radicals ($Cl^ullet$)**. A single chlorine radical can catalytically destroy over **100,000 ozone molecules**:
-    $$Cl^ullet + O_3 
-ightarrow ClO^ullet + O_2$$
-    $$ClO^ullet + O 
-ightarrow Cl^ullet + O_2$$
+    $$Cl^ullet + O_3  →  ClO^ullet + O_2$$
+    $$ClO^ullet + O  →  Cl^ullet + O_2$$
 - **आयोग का Trap / Ratta Point:** Ozone hole forms primarily over **ANTARCTICA** (South Pole) rather than the Arctic because Antarctica has much colder winter temperatures and a stable, isolated circumpolar vortex!
 
 ---
@@ -12206,7 +12176,8 @@ D. A-3, B-1, C-4, D-2
 Consider the following statements regarding the Rummindei Pillar Inscription of Ashoka:
 1. It is located in the Rupandehi district of Nepal near Lumbini.
 2. It conclusively identifies Lumbini as the historical birthplace of the Gautama Buddha (*Hida Budhe Jate Sakyamuniti*).
-3. Ashoka exempted the village of Lumbini from religious tax (*Bali*) and reduced the land revenue tax (*Bhaga*) to one-eighth ($rac{1}{8}	ext{th}$).
+3. Ashoka exempted the village of Lumbini from religious tax (*Bali*) and reduced the land revenue tax (*Bhaga*) to one-eighth ($
+rac{1}{8}th$).
 
 Which of the statements given above are correct?
 
@@ -12225,7 +12196,9 @@ D. 1, 2 and 3
     - **Inscriptional Text:** States: *"King Devanampiya Piyadasi visited in person and worshipped this stone because the Buddha, the sage of the Sakyas, was born here."*
     - **Economic Concession (Only direct Ashokan record on taxation):**
       - **Bali (religious tribute):** Completely abolished / exempted.
-      - **Bhaga (regular land revenue share):** Reduced from standard $rac{1}{6}	ext{th}$ to **one-eighth ($rac{1}{8}	ext{th}$)** (*Athabhagiya*).
+      - **Bhaga (regular land revenue share):** Reduced from standard $
+rac{1}{6}th$ to **one-eighth ($
+rac{1}{8}th$)** (*Athabhagiya*).
 - **आयोग का Trap / Ratta Point:** Rummindei is the ONLY Ashokan inscription that explicitly records the **exact rates of Mauryan taxation**!
 
 ---
@@ -12657,8 +12630,7 @@ D. 1, 2 and 3
 **Explanation:**
 - **Core Fact & Solution:**
   - All three statements are correct:
-    - **Archimedes' Principle:** Buoyant Force $F_B = 
-ho_{	ext{fluid}} 	imes V_{	ext{submerged}} 	imes g$.
+    - **Archimedes' Principle:** Buoyant Force $F_B = ρ_{fluid}  ×  V_{submerged}  ×  g$.
     - **Law of Floatation:** A floating body displaces fluid whose weight equals the total weight of the body ($W = F_B$).
     - **Hydrometer & Lactometer:** Both instruments are sealed glass tubes weighted at the bottom; sink deeper in less dense liquids and rise higher in denser liquids; calibrate density based on displaced liquid volume.
     - **Submarines and Ships:** Iron nail sinks because iron density > water density, but a massive steel ship floats because its hollow hull displaces a volume of water whose weight is far greater than the ship's weight.
@@ -12814,7 +12786,8 @@ D. A-1, B-2, C-4, D-3
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Zabti (Dahsala, 1580):** Devised by Raja Todar Mal; land measured using *Ilahi Gaz* and *Tanab* (bamboo jarib with iron rings); average yields of preceding 10 years (1570–1580) calculated, State share fixed at $rac{1}{3}	ext{rd}$ in cash (*Dastur*).
+  - **Zabti (Dahsala, 1580):** Devised by Raja Todar Mal; land measured using *Ilahi Gaz* and *Tanab* (bamboo jarib with iron rings); average yields of preceding 10 years (1570–1580) calculated, State share fixed at $
+rac{1}{3}rd$ in cash (*Dastur*).
   - **Batai / Ghalla-Bakhshi:** Simple crop-sharing; 3 methods: *Khet-batai* (dividing fields after sowing), *Lang-batai* (dividing sheaves after reaping), *Rasi-batai* (dividing grain heaps after threshing).
   - **Kankut:** Rough ocular estimate of produce based on inspecting standing crop.
   - **Nasaq:** Quick summary assessment based on previous years' revenue records.
@@ -13113,7 +13086,7 @@ D. A-4, B-3, C-1, D-2
 ### Question 412
 **Subject:** World Geography | **Topic:** African Great Lakes and the Equator
 
-Through which of the following Great Lakes of Africa does the **Equator ($0^\circ$)** pass directly?
+Through which of the following Great Lakes of Africa does the **Equator ($0°$)** pass directly?
 
 **Options:**
 A. Lake Tanganyika  
@@ -13178,9 +13151,9 @@ D. Quicker cooking of food in a pressure cooker
 
 **List-II (Principle)**
 1. Anomalous volume expansion of water upon freezing from 4°C to 0°C  
-2. Latent heat of vaporization ($~540 	ext{ cal/g}$)  
+2. Latent heat of vaporization ($~540  cal/g$)  
 3. Cooling caused by continuous evaporation through microscopic clay pores  
-4. Elevated boiling point of water under increased chamber pressure ($> 100^\circ 	ext{C}$)  
+4. Elevated boiling point of water under increased chamber pressure ($> 100° C$)  
 
 **Options:**
 A. A-3, B-2, C-1, D-4  
@@ -13193,7 +13166,7 @@ D. A-4, B-2, C-1, D-3
 **Explanation:**
 - **Core Fact & Solution:**
   - **Matka Cooling:** Water seeps through unglazed pores; evaporates by taking latent heat of vaporization from the remaining water, cooling it down.
-  - **Steam Burns:** Steam at 100°C contains an extra $2.26 	imes 10^6 	ext{ J/kg}$ of latent heat compared to water at 100°C.
+  - **Steam Burns:** Steam at 100°C contains an extra $2.26  ×  10^6  J/kg$ of latent heat compared to water at 100°C.
   - **Bursting Pipes:** Water expands by ~9% upon freezing into ice; in enclosed pipes, this expansion exerts immense hydrostatic pressure.
   - **Pressure Cooker:** Increases internal pressure to ~2 atmospheres, raising the boiling point of water from 100°C to **~120°C**, allowing food to cook much faster.
 - **आयोग का Trap / Ratta Point:** At high altitudes (mountains), atmospheric pressure is low, so water boils at LESS than 100°C, making cooking slower!
@@ -13717,21 +13690,21 @@ D. 1, 2 and 3
 ---
 
 ### Question 431
-**Subject:** General Science (Physics) | **Topic:** Daily Optical Phenomena
+**Subject:** General Science (Physics) | **Topic:** Daily Optical Phenomena & Principles
 
-Match List-I (Optical Phenomenon) with List-II (Core Physics Principle) and select the correct answer:
+Match List-I (Optical Phenomenon in Daily Life) with List-II (Core Physics Principle) and select the correct answer:
 
 **List-I (Phenomenon)**
-A. Mirage in hot deserts  
-B. Blue appearance of the clear sky  
-C. Primary Rainbow  
-D. Colors in soap bubbles  
+A. Mirage formation in hot deserts  
+B. Blue appearance of the clear daytime sky  
+C. Formation of a primary rainbow  
+D. Vivid shimmering colors observed in thin soap bubbles  
 
-**List-II (Principle)**
-1. Rayleigh Scattering of light inversely proportional to $\lambda^4$  
-2. Total Internal Reflection (TIR)  
-3. Interference of light waves in thin films  
-4. Dispersion, Refraction, and Internal Reflection in water droplets  
+**List-II (Core Principle)**
+1. Rayleigh Scattering of light (intensity inversely proportional to $λ^4$)  
+2. Total Internal Reflection (TIR) with continuous atmospheric refraction  
+3. Interference of light waves reflected from thin dielectric films  
+4. Dispersion combined with refraction and one internal reflection  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -13743,30 +13716,43 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Mirage:** Total Internal Reflection.
-  - **Blue Sky:** Rayleigh Scattering ($\propto rac{1}{\lambda^4}$).
-  - **Rainbow:** Dispersion, Refraction, and Internal Reflection.
-  - **Soap Bubble Colors:** Thin Film Interference.
-- **आयोग का Trap / Ratta Point:** Blue sky is Scattering; Rainbow is Dispersion/Refraction; Soap bubble is Interference!
+  - **Mirage (A-2):** Caused by Total Internal Reflection (TIR) as light travels through layers of air of rapidly changing optical density near the scorching ground.
+  - **Blue Sky (B-1):** Caused by Rayleigh Scattering ($I \propto 1/λ^4$), where shorter wavelengths (blue/violet) are scattered far more strongly by gas molecules than longer wavelengths (red).
+  - **Primary Rainbow (C-4):** Formed by sunlight undergoing **dispersion, refraction, and ONE internal reflection** inside spherical raindrops (emerging at an angle of ~40°–42°). Secondary rainbow involves TWO internal reflections (emerges at ~50°–53° and has inverted colors).
+  - **Soap Bubble Colors (D-3):** Caused by the **Interference of light waves** reflected from the top and bottom surfaces of the thin soap film.
+- **Complete Optical Phenomena Master Matrix (UPPCS Revision Vault):**
+  | Phenomenon | Underlying Physical Principle |
+  | :--- | :--- |
+  | **Mirage in deserts / Looming in cold seas** | Total Internal Reflection (TIR) |
+  | **Sparkling brilliance of cut diamond** | Total Internal Reflection (Critical angle ~24.4°) |
+  | **Optical Fiber / Medical Endoscope** | Total Internal Reflection (TIR) |
+  | **Blue sky / Red sunrise & sunset** | Rayleigh Scattering of light |
+  | **White color of clouds** | Mie Scattering (particles > wavelength of light) |
+  | **Colors in thin soap bubbles / oil on water** | Thin-Film Wave Interference |
+  | **Colors on compact disc (CD/DVD)** | Diffraction and Interference |
+  | **Twinkling of stars** | Atmospheric Refraction through fluctuating air layers |
+  | **Advanced sunrise (2 min) & Delayed sunset (2 min)** | Atmospheric Refraction (apparent flattening of the sun) |
+  | **Bent appearance of pencil in water** | Refraction of light at water-air interface |
+- **आयोग का Trap / Ratta Point:** Danger trap: The colors in a soap bubble or oil film are due to **INTERFERENCE**, NOT dispersion! In contrast, a rainbow is primarily due to **DISPERSION + Refraction + Internal Reflection**.
 
 ---
 
 ### Question 432
-**Subject:** Uttar Pradesh Special | **Topic:** UP ODOP Core Pairs
+**Subject:** Uttar Pradesh Special | **Topic:** UP ODOP (One District One Product) Master Matrix
 
-Match List-I (UP District) with List-II (ODOP Product) and select the correct answer:
+Match List-I (UP District) with List-II (Notified ODOP Product) and select the correct answer:
 
 **List-I (District)**
-A. Bhadohi  
+A. Bhadohi (Sant Ravidas Nagar)  
 B. Kannauj  
 C. Firozabad  
 D. Siddharthnagar  
 
-**List-II (Product)**
-1. Glassware and Bangles  
-2. Handmade Carpets (Dhurries)  
-3. Kalanamak Scented Rice  
-4. Attar (Perfume) and Essential Oils  
+**List-II (ODOP Product)**
+1. Glassware and Bangles (*Suhag Nagari*)  
+2. Handmade Carpets (Dhurries / Woolen Rugs)  
+3. Kalanamak Scented Rice (*Buddha ka Prasad*)  
+4. Attar (Perfume), Rose Water, and Essential Oils  
 
 **Options:**
 A. A-2, B-4, C-1, D-3  
@@ -13778,8 +13764,28 @@ D. A-3, B-4, C-1, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Bhadohi = Carpets; Kannauj = Attar; Firozabad = Glass bangles; Siddharthnagar = Kalanamak rice.
-- **आयोग का Trap / Ratta Point:** Bhadohi = Carpet; Kannauj = Perfume; Firozabad = Bangles; Siddharthnagar = Kalanamak rice!
+  - Bhadohi is world-famous for hand-knotted woolen Carpets; Kannauj is the historic perfume capital; Firozabad is the bangle and glass hub; Siddharthnagar produces aroma-rich Kalanamak Rice.
+- **Complete UP ODOP High-Yield Revision Vault (Top Tested Districts):**
+  | District | Notified ODOP Product | Key Exam Distinction |
+  | :--- | :--- | :--- |
+  | **Bhadohi** | Carpet (Handmade Durries) | GI Tagged; largest carpet exporter |
+  | **Kannauj** | Attar (Perfume) & Essential Oils | Uses traditional Deg-Bhapka distillation |
+  | **Firozabad** | Glassware & Bangles | Known as *Suhag Nagari* |
+  | **Siddharthnagar** | Kalanamak Rice | Scented black husk rice; *Buddha's gift* |
+  | **Aligarh** | Locks and Hardware | *Tala Nagari* |
+  | **Moradabad** | Metal Craft / Brassware | *Peetal Nagari* |
+  | **Saharanpur** | Wood Carving | Sheesham wood carving craft |
+  | **Gorakhpur** | Terracotta Craft | Clay pottery, horse figures; GI tagged |
+  | **Varanasi** | Banarasi Silk Saree & Pink Meenakari | World-renowned textile heritage |
+  | **Lucknow** | Chikankari & Zardozi embroidery | Traditional shadow work needlecraft |
+  | **Agra & Kanpur Nagar** | Leather Products & Footwear | Major footwear tanning clusters |
+  | **Meerut** | Sports Goods | Cricket bats, sports equipment |
+  | **Muzaffarnagar** | Jaggery (*Gud*) | Largest sugarcane jaggery market |
+  | **Jhansi** | Soft Toys | Machine & handmade plush toys |
+  | **Prayagraj** | Moonj Craft & Guava processing | Wild reed baskets and woven crafts |
+  | **Mirzapur** | Handmade Carpets & Dari | Metal utensils & durries |
+  | **Amroha** | Musical Instruments (Dholak) | Wood percussion instruments |
+- **आयोग का Trap / Ratta Point:** Both Bhadohi AND Mirzapur are associated with carpets, but Bhadohi is the primary global hub. For locks, Aligarh; for brass, Moradabad; for wood carving, Saharanpur!
 
 ---
 
@@ -13816,34 +13822,44 @@ D. A-3, B-1, C-4, D-2
 ---
 
 ### Question 434
-**Subject:** Indian Economy | **Topic:** Types of Unemployment Definitions
+**Subject:** Indian Economy | **Topic:** Types of Unemployment Definitions & Features
 
-Match List-I (Unemployment Type) with List-II (Core Feature) and select the correct answer:
+Match List-I (Type of Unemployment) with List-II (Core Economic Characteristic) and select the correct answer:
 
-**List-I (Type)**
+**List-I (Type of Unemployment)**
 A. Disguised Unemployment  
 B. Structural Unemployment  
 C. Frictional Unemployment  
 D. Cyclical Unemployment  
 
-**List-II (Feature)**
-1. Mismatch between job requirements and workers' skill sets due to structural technological change  
-2. Marginal physical productivity of labor is zero; common in Indian agriculture  
-3. Results from periodic trade cycles and macro-economic demand recessions  
-4. Temporary phase while a person is searching for a job or transitioning between jobs  
+**List-II (Economic Characteristic)**
+1. Mismatch between workers' skills and employer requirements due to long-term technological or industrial changes  
+2. Marginal physical productivity of labor is zero; surplus workers can be removed without reducing total output  
+3. Temporary joblessness occurring when workers transition between jobs or search for first-time employment  
+4. Joblessness caused by economic downturns, demand deficiency, and business cycle recessions  
 
 **Options:**
-A. A-2, B-1, C-4, D-3  
-B. A-1, B-2, C-4, D-3  
-C. A-2, B-4, C-1, D-3  
-D. A-3, B-1, C-4, D-2  
+A. A-2, B-1, C-3, D-4  
+B. A-1, B-2, C-3, D-4  
+C. A-2, B-4, C-3, D-1  
+D. A-3, B-1, C-2, D-4  
 
 **Answer:** A
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Disguised = Marginal productivity zero (Agriculture); Structural = Skill mismatch; Frictional = Search time; Cyclical = Demand slump.
-- **आयोग का Trap / Ratta Point:** In agriculture, withdrawing workers without reducing output is the hallmark of **Disguised Unemployment**!
+  - Disguised unemployment has zero marginal productivity; structural is due to technological/skill shifts; frictional is transitional search time; cyclical is caused by demand recession.
+- **Complete Unemployment Classifications Master Matrix (UPPCS Revision Vault):**
+  | Unemployment Type | Core Mechanism | Indian Context & Exam Clue |
+  | :--- | :--- | :--- |
+  | **Disguised Unemployment** | Marginal Productivity of Labor ($MP_L$) = 0. More people working than required. | Dominant in Indian Agriculture & unorganized sector. |
+  | **Structural Unemployment** | Skill mismatch between available workforce and modern technology requirements. | Long-term; arises from technological obsolescence and capital scarcity. |
+  | **Frictional Unemployment** | Voluntary transitional gap when a worker leaves one job to find a better one. | Also called 'search unemployment'; natural in healthy dynamic economies. |
+  | **Cyclical Unemployment** | Caused by deficiency of aggregate demand during economic recession/downturn. | Follows Keynesian business cycles; common in capitalist market economies. |
+  | **Seasonal Unemployment** | Occurs during specific seasons of the year when work is unavailable. | Prevalent in agriculture (between sowing/harvesting) and ice/sugar mills. |
+  | **Open / Chronic Unemployment** | Individuals willing and able to work at prevailing wages cannot find any employment. | Measured by Usual Principal and Subsidiary Status (UPSS) by NSSO/PLFS. |
+  | **Underemployment** | Individuals forced to work in jobs far below their educational qualifications. | Highly prevalent among educated Indian youth. |
+- **आयोग का Trap / Ratta Point:** When UPPSC asks: *"In which type of unemployment is the marginal productivity of labor zero?"* The answer is strictly **DISGUISED UNEMPLOYMENT** (*Prachchhanna Berozgari*).
 
 ---
 
@@ -13869,20 +13885,20 @@ D. Egypt, Qatar, South Africa, and Brazil
 ---
 
 ### Question 436
-**Subject:** Medieval Indian History | **Topic:** Bhakti Philosophies Master Review
+**Subject:** Medieval Indian History | **Topic:** Bhakti Philosophies & Vedantic Schools Master Matrix
 
-Match List-I (Bhakti Philosopher) with List-II (Vedantic Doctrine) and select the correct answer:
+Match List-I (Bhakti Philosopher / Acharya) with List-II (Vedantic Philosophical Doctrine) and select the correct answer:
 
 **List-I (Acharya)**
-A. Shankaracharya  
-B. Ramanujacharya  
-C. Madhvacharya  
-D. Vallabhacharya  
+A. Adi Shankaracharya (8th Century CE)  
+B. Ramanujacharya (11th Century CE)  
+C. Madhvacharya (13th Century CE)  
+D. Vallabhacharya (15th–16th Century CE)  
 
 **List-II (Doctrine)**
 1. Vishishtadvaita (Qualified Non-Dualism)  
-2. Advaita (Absolute Non-Dualism)  
-3. Shuddhadvaita (Pure Non-Dualism / Pushtimarg)  
+2. Advaita (Absolute Non-Dualism / Monism)  
+3. Shuddhadvaita (Pure Non-Dualism & Pushtimarg)  
 4. Dvaita (Strict Dualism)  
 
 **Options:**
@@ -13895,20 +13911,29 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Shankara = Advaita; Ramanuja = Vishishtadvaita; Madhva = Dvaita; Vallabha = Shuddhadvaita; Nimbarka = Dvaitadvaita.
-- **आयोग का Trap / Ratta Point:** Vallabhacharya propounded Shuddhadvaita (Pushtimarg); Nimbarka propounded Dvaitadvaita (Bhedabheda)!
+  - Shankaracharya established Advaita; Ramanuja established Vishishtadvaita; Madhva established Dvaita; Vallabha established Shuddhadvaita.
+- **Complete Bhakti Philosophies Master Matrix (UPPCS Revision Vault):**
+  | Philosopher / Acharya | Philosophical Doctrine | Core Tenet & Key Milestone |
+  | :--- | :--- | :--- |
+  | **Adi Shankaracharya** (788–820 CE) | **Advaita** (Absolute Monism) | *Brahman* alone is real; world is *Maya* (illusion); established 4 Mathas at Badrinath (North), Dwarka (West), Puri (East), Sringeri (South). |
+  | **Ramanujacharya** (1017–1137 CE) | **Vishishtadvaita** (Qualified Non-Dualism) | Qualified monism; *Brahman* has internal attributes; supreme soul is saguna Vishnu; devotion (*Bhakti*) is path to liberation. |
+  | **Madhvacharya** (1238–1317 CE) | **Dvaita** (Strict Dualism) | World and individual souls (*Jiva*) are eternally distinct from God (*Brahman* / Vishnu). |
+  | **Nimbarkacharya** (13th Century CE) | **Dvaitadvaita** (Dualistic Non-Dualism / Bhedabheda) | God, soul, and world are both identical and different; Sanakadi Sampradaya; worship of Radha-Krishna. |
+  | **Vallabhacharya** (1479–1531 CE) | **Shuddhadvaita** (Pure Non-Dualism) | World is real (not Maya); founded *Pushtimarg* (Path of Divine Grace); Krishna worship centered at Srinathji. |
+  | **Chaitanya Mahaprabhu** (1486–1534 CE) | **Achintya Bhedabheda** (Inconceivable Oneness and Difference) | Gaudiya Vaishnavism; Sankirtana movement; ecstatic love and chanting of Radha-Krishna. |
+- **आयोग का Trap / Ratta Point:** UPPSC frequently pairs Nimbarka with Shuddhadvaita to deceive candidates. Remember: **Nimbarka = Dvaitadvaita**; **Vallabha = Shuddhadvaita**; **Ramanuja = Vishishtadvaita**; **Madhva = Dvaita**!
 
 ---
 
 ### Question 437
-**Subject:** Geography of India | **Topic:** Highest Mountain Peaks of India
+**Subject:** Geography of India | **Topic:** Highest Mountain Peaks of Indian Mountain Ranges
 
-Match List-I (Mountain System) with List-II (Highest Peak) and select the correct answer:
+Match List-I (Mountain Range / Physiographic Region) with List-II (Highest Mountain Peak) and select the correct answer:
 
-**List-I (Range)**
+**List-I (Mountain System)**
 A. Aravalli Range  
 B. Satpura Range  
-C. Western Ghats / South India  
+C. Western Ghats (Sahyadri) & Entire South India  
 D. Nilgiri Hills  
 
 **List-II (Highest Peak)**
@@ -13927,15 +13952,31 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Aravalli = Guru Shikhar (Mt Abu); Satpura = Dhupgarh (Pachmarhi); Western Ghats & South India = Anaimudi (Anaimalai hills); Nilgiris = Dodabetta.
-- **आयोग का Trap / Ratta Point:** Anaimudi is the HIGHEST peak in all of South India!
+  - Aravalli's highest peak is Guru Shikhar (Mount Abu, Rajasthan); Satpura's highest peak is Dhupgarh (Pachmarhi, MP); South India and Western Ghats' highest peak is Anaimudi (Anamalai Hills, Kerala); Nilgiris' highest peak is Dodabetta (Tamil Nadu).
+- **Complete Mountain Peaks of India Master Matrix (UPPCS Revision Vault):**
+  | Mountain System / Region | Highest Peak | Elevation | Location / Key Fact |
+  | :--- | :--- | :--- | :--- |
+  | **Entire India (Sovereign territory)** | **K2 (Mount Godwin-Austen)** | 8,611 m | Karakoram Range (in Pak-occupied Kashmir) |
+  | **Highest Peak in Indian Administered Territory** | **Kanchenjunga** | 8,586 m | Sikkim–Nepal border; 3rd highest peak in the world |
+  | **Highest Peak Entirely within India** | **Nanda Devi** | 7,816 m | Chamoli, Uttarakhand; Garhwal Himalayas |
+  | **Western Ghats & Entire South India** | **Anaimudi** | 2,695 m | Anamalai Hills, Idukki, Kerala; *"Everest of South India"* |
+  | **Nilgiri Hills** | **Dodabetta** | 2,637 m | Tamil Nadu; tri-junction of Western and Eastern Ghats |
+  | **Aravalli Range** | **Guru Shikhar** | 1,722 m | Mount Abu, Sirohi district, Rajasthan |
+  | **Satpura Range** | **Dhupgarh** | 1,350 m | Mahadeo Hills, Pachmarhi, Hoshangabad, MP |
+  | **Vindhya Range** | **Sadbhawna Shikhar (Kalumar Peak)** | 752 m | Damoh district, Madhya Pradesh |
+  | **Eastern Ghats** | **Jindhagada / Arma Konda** | 1,690 m | Araku Valley, Visakhapatnam, Andhra Pradesh |
+  | **Naga Hills** | **Saramati** | 3,841 m | Nagaland–Myanmar border |
+  | **Mizo (Lushai) Hills** | **Phawngpui (Blue Mountain)** | 2,157 m | Mizoram |
+  | **Meghalaya (Shillong) Plateau** | **Shillong Peak** | 1,965 m | Khasi Hills, Meghalaya |
+  | **Andaman & Nicobar Islands** | **Saddle Peak** | 732 m | North Andaman Island |
+- **आयोग का Trap / Ratta Point:** Common trap: Anaimudi (2,695 m) is in the **Anamalai Hills**, NOT Nilgiris! The highest peak of the Nilgiris is **Dodabetta** (2,637 m).
 
 ---
 
 ### Question 438
-**Subject:** Indian Polity | **Topic:** Constitutional Schedules Master Match
+**Subject:** Indian Polity | **Topic:** Schedules of the Indian Constitution Master Matrix
 
-Match List-I (Schedule) with List-II (Core Subject) and select the correct answer:
+Match List-I (Schedule of Constitution) with List-II (Core Subject Matter) and select the correct answer:
 
 **List-I (Schedule)**
 A. Fourth Schedule  
@@ -13943,11 +13984,11 @@ B. Seventh Schedule
 C. Eighth Schedule  
 D. Tenth Schedule  
 
-**List-II (Subject)**
-1. Three Legislative Lists (Union, State, Concurrent)  
-2. Allocation of seats in Rajya Sabha to States/UTs  
-3. Anti-Defection Law  
-4. 22 Languages recognized by Constitution  
+**List-II (Subject Matter)**
+1. Three Legislative Lists (Union List, State List, Concurrent List)  
+2. Allocation of seats in the Council of States (Rajya Sabha) to States and UTs  
+3. Disqualification of members on grounds of defection (Anti-Defection Law)  
+4. 22 Officially Recognized Languages of India  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -13959,15 +14000,30 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - 4th = Rajya Sabha seats; 7th = 3 Lists; 8th = 22 Languages; 10th = Anti-defection (52nd CAA).
-- **आयोग का Trap / Ratta Point:** 11th Schedule has 29 items (Panchayats); 12th Schedule has 18 items (Municipalities)!
+  - 4th = Rajya Sabha seats; 7th = Union/State/Concurrent Lists; 8th = 22 Official Languages; 10th = Anti-Defection Law (added by 52nd Amendment 1985).
+- **Complete 12 Schedules of Indian Constitution Master Matrix (UPPCS Revision Vault):**
+  | Schedule | Subject Matter | Key Constitutional Articles & Amendments |
+  | :--- | :--- | :--- |
+  | **1st Schedule** | Names and territorial extent of States and Union Territories | Articles 1 and 4 |
+  | **2nd Schedule** | Salaries, allowances, and emoluments of President, Governors, Judges, CAG | Articles 59, 65, 75, 97, 125, 148, 158, 164, 186, 221 |
+  | **3rd Schedule** | Forms of Oaths and Affirmations for Union Ministers, MPs, Judges, CAG | Articles 75, 84, 99, 124, 146, 173, 188, 219 (Note: President's oath is under Art 60, NOT 3rd Sch!) |
+  | **4th Schedule** | Allocation of seats in Rajya Sabha to States and Union Territories | Articles 4(1) and 80(2) (UP has highest: 31 seats) |
+  | **5th Schedule** | Administration and control of Scheduled Areas and Scheduled Tribes | Article 244(1) (Governs 10 States; excludes AMTM) |
+  | **6th Schedule** | Administration of Tribal Areas in **Assam, Meghalaya, Tripura, Mizoram (AMTM)** | Articles 244(2) and 275(1) (Autonomous District Councils) |
+  | **7th Schedule** | Division of legislative powers: **Union List (100), State List (61), Concurrent List (52)** | Article 246 (42nd Amd transferred 5 subjects from State to Concurrent) |
+  | **8th Schedule** | **22 Recognized Languages** (Originally 14; Sindhi added by 21st Amd 1967; Konkani, Manipuri, Nepali by 71st Amd 1992; Bodo, Dogri, Maithili, Santhali by 92nd Amd 2003) | Articles 344(1) and 351 |
+  | **9th Schedule** | Validation of certain Acts and Regulations (Land Reforms); originally immune from judicial review | Added by **1st Amendment Act, 1951**; *I.R. Coelho (2007)* held post-1973 laws subject to judicial review |
+  | **10th Schedule** | **Anti-Defection Law** (Disqualification on grounds of defection) | Added by **52nd Amendment Act, 1985** (strengthened by 91st Amd 2003) |
+  | **11th Schedule** | Powers, authority, and responsibilities of **Panchayats (29 Functional Items)** | Added by **73rd Constitutional Amendment Act, 1992** (Article 243G) |
+  | **12th Schedule** | Powers, authority, and responsibilities of **Municipalities (18 Functional Items)** | Added by **74th Constitutional Amendment Act, 1992** (Article 243W) |
+- **आयोग का Trap / Ratta Point:** Critical trap: The oath of the **President of India is in Article 60**, and the oath of the Governor is in **Article 159**—neither is included in the Third Schedule! Also: 6th Schedule covers **Assam, Meghalaya, Tripura, Mizoram (AMTM)**—NOT Manipur or Nagaland!
 
 ---
 
 ### Question 439
-**Subject:** General Science (Biology) | **Topic:** Vitamin Deficiencies Quick Recall
+**Subject:** General Science (Biology) | **Topic:** Vitamins, Scientific Names & Deficiency Diseases
 
-Match List-I (Vitamin) with List-II (Deficiency Disease / Feature) and select the correct answer:
+Match List-I (Vitamin & Scientific Name) with List-II (Classic Deficiency Disorder / Characteristic) and select the correct answer:
 
 **List-I (Vitamin)**
 A. Vitamin B1 (Thiamine)  
@@ -13975,15 +14031,15 @@ B. Vitamin B3 (Niacin)
 C. Vitamin B12 (Cyanocobalamin)  
 D. Vitamin D (Calciferol)  
 
-**List-II (Disease / Feature)**
+**List-II (Deficiency / Feature)**
 1. Pellagra (Dermatitis, Diarrhea, Dementia)  
-2. Beri-Beri (Cardiovascular & nerve weakness)  
-3. Rickets in children & Osteomalacia in adults  
-4. Pernicious Anemia; contains Cobalt  
+2. Beri-Beri (Cardiovascular & peripheral nervous weakness)  
+3. Pernicious Anemia; contains metallic Cobalt element  
+4. Rickets in growing children & Osteomalacia in adults  
 
 **Options:**
-A. A-2, B-1, C-4, D-3  
-B. A-1, B-2, C-4, D-3  
+A. A-2, B-1, C-3, D-4  
+B. A-1, B-2, C-3, D-4  
 C. A-2, B-4, C-1, D-3  
 D. A-3, B-1, C-4, D-2  
 
@@ -13991,27 +14047,46 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - B1 Thiamine = Beri-Beri; B3 Niacin = Pellagra; B12 Cyanocobalamin = Pernicious Anemia + Cobalt; Vitamin D = Rickets.
-- **आयोग का Trap / Ratta Point:** Cobalt is present in Vitamin B12!
+  - B1 (Thiamine) deficiency causes Beri-Beri; B3 (Niacin) deficiency causes Pellagra; B12 (Cyanocobalamin) contains Cobalt and causes Pernicious Anemia; Vitamin D causes Rickets/Osteomalacia.
+- **Complete Vitamins Master Matrix (UPPCS Revision Vault):**
+  | Vitamin & Chemical Name | Solubility | Primary Deficiency Disease / Clinical Sign | Key Biological Role & Sources |
+  | :--- | :--- | :--- | :--- |
+  | **Vitamin A (Retinol)** | Fat-soluble | **Night Blindness (Nyctalopia)**, Xerophthalmia, Bitot's spots | Rhodopsin pigment in retina; carrots, papaya, fish liver oil |
+  | **Vitamin B1 (Thiamine)** | Water-soluble | **Beri-Beri** (Dry & Wet), Wernicke-Korsakoff syndrome | Carbohydrate metabolism; lost in polished white rice |
+  | **Vitamin B2 (Riboflavin)** | Water-soluble | **Ariboflavinosis, Cheilosis** (cracking of corners of mouth), Glossitis | Coenzymes FAD & FMN; yellow color of cow milk |
+  | **Vitamin B3 (Niacin / Nicotinic acid)** | Water-soluble | **Pellagra** (The 4Ds: Dermatitis, Diarrhea, Dementia, Death) | NAD/NADP coenzymes; common in maize/corn-dependent diets |
+  | **Vitamin B5 (Pantothenic acid)** | Water-soluble | Burning feet syndrome, fatigue | Part of Coenzyme A (CoA) |
+  | **Vitamin B6 (Pyridoxine)** | Water-soluble | Peripheral neuropathy, microcytic anemia, convulsions in infants | Amino acid & protein metabolism |
+  | **Vitamin B7 (Biotin)** | Water-soluble | Dermatitis, hair loss, muscular pain | Carboxylation reactions; raw egg white contains avidin which binds biotin |
+  | **Vitamin B9 (Folic Acid / Folate)** | Water-soluble | **Megaloblastic Anemia**, Neural Tube Defects in fetus (Spina bifida) | DNA synthesis & cell division; green leafy vegetables |
+  | **Vitamin B12 (Cyanocobalamin)** | Water-soluble | **Pernicious Anemia**, neurological demyelination | **Contains metallic COBALT**; absent in plant foods; synthesized by intestinal flora |
+  | **Vitamin C (Ascorbic Acid)** | Water-soluble | **Scurvy** (bleeding gums, delayed wound healing), capillary fragility | Collagen synthesis; antioxidant; **destroyed by heat/cooking**; citrus fruits, Amla |
+  | **Vitamin D (Calciferol)** | Fat-soluble | **Rickets** (children: bow legs, pigeon chest), **Osteomalacia** (adults: bone softening) | Calcium & phosphorus absorption; synthesized in skin by sunlight UV rays |
+  | **Vitamin E (Tocopherol)** | Fat-soluble | Hemolytic anemia, neurological deficits, reproductive impairment | Powerful antioxidant; *"Beauty Vitamin"*; wheat germ oil |
+  | **Vitamin K (Phylloquinone)** | Fat-soluble | **Defective Blood Clotting**, hemorrhagic disease in newborns | Hepatic synthesis of clotting factors (II, VII, IX, X / Prothrombin) |
+- **आयोग का Trap / Ratta Point:** High-frequency traps:
+  1. Fat-soluble vitamins: **K, E, D, A (KEDA)**. Water-soluble: **B-complex & C**.
+  2. Vitamin containing Cobalt: **B12 (Cyanocobalamin)**.
+  3. Heat-sensitive vitamin lost on cooking: **Vitamin C (Ascorbic Acid)**.
 
 ---
 
 ### Question 440
-**Subject:** Uttar Pradesh Special | **Topic:** UP Census 2011 Extremes Master Card
+**Subject:** Uttar Pradesh Special | **Topic:** UP Census 2011 Demographic Extremes Master Matrix
 
-Match List-I (Demographic Indicator) with List-II (Extremes in Uttar Pradesh) and select the correct answer:
+Match List-I (Demographic Indicator in UP) with List-II (District Extremes as per Census 2011) and select the correct answer:
 
-**List-I (Indicator)**
+**List-I (Demographic Indicator)**
 A. Highest Sex Ratio  
 B. Lowest Sex Ratio  
 C. Highest Population Density  
 D. Lowest Population Density  
 
 **List-II (District in UP)**
-1. Gautam Buddha Nagar (851)  
-2. Jaunpur (1,024)  
-3. Lalitpur (242 persons/sq km)  
-4. Ghaziabad (3,971 persons/sq km)  
+1. Gautam Buddha Nagar (851 females per 1,000 males)  
+2. Jaunpur (1,024 females per 1,000 males)  
+3. Lalitpur (242 persons per sq km)  
+4. Ghaziabad (3,971 persons per sq km)  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -14023,8 +14098,25 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Highest Sex Ratio = Jaunpur (1024); Lowest Sex Ratio = GB Nagar (851); Highest Density = Ghaziabad (3971); Lowest Density = Lalitpur (242).
-- **आयोग का Trap / Ratta Point:** Highest Literacy = GB Nagar (80.1%); Lowest Literacy = Shravasti (46.7%)!
+  - Highest sex ratio = Jaunpur (1024); lowest sex ratio = Gautam Buddha Nagar (851); highest population density = Ghaziabad (3971/sq km); lowest density = Lalitpur (242/sq km).
+- **Complete Uttar Pradesh Census 2011 Extremes Master Matrix (UPPCS Revision Vault):**
+  | Census Indicator | Top District / Highest | Bottom District / Lowest | State Average |
+  | :--- | :--- | :--- | :--- |
+  | **Total Population** | **Prayagraj (59.5 lakh)** > Azamgarh > Muzaffarnagar | **Mahoba (8.7 lakh)** < Chitrakoot < Hamirpur | 19.98 Crore (16.51% of India) |
+  | **Decadal Growth (2001–11)** | **Gautam Buddha Nagar (49.1%)** > Ghaziabad (41.3%) | **Kanpur Nagar (9.9%)** < Hamirpur (11.1%) | 20.22% (National: 17.7%) |
+  | **Population Density** | **Ghaziabad (3,971/sq km)** > Varanasi (2,395) | **Lalitpur (242/sq km)** < Sonbhadra (270) | 829/sq km (National: 382) |
+  | **Sex Ratio (Overall)** | **Jaunpur (1,024)** > Azamgarh (1,019) > Deoria (1,017) | **Gautam Buddha Nagar (851)** = Kanpur Dehat / Hardoi | 912 / 1,000 (National: 943) |
+  | **Child Sex Ratio (0–6 yr)** | **Balrampur (950)** > Sant Kabir Nagar (942) | **Baghpat (841)** < Gautam Buddha Nagar (843) | 902 / 1,000 (National: 919) |
+  | **Total Literacy Rate** | **Gautam Buddha Nagar (80.1%)** > Kanpur Nagar (79.7%) | **Shravasti (46.7%)** < Bahraich (49.4%) | 67.72% (National: 73.0%) |
+  | **Male Literacy Rate** | **Gautam Buddha Nagar (88.1%)** > Auraiya (86.1%) | **Shravasti (57.2%)** < Bahraich (58.3%) | 77.28% (National: 80.9%) |
+  | **Female Literacy Rate** | **Kanpur Nagar (75.1%)** > Lucknow (71.5%) | **Shravasti (34.8%)** < Bahraich (38.3%) | 57.18% (National: 64.6%) |
+  | **Scheduled Caste (SC) Pop** | **Sitapur (highest count)** / **Kaushambi (highest %)** | **Baghpat (lowest count & %)** | 20.69% of UP population |
+  | **Scheduled Tribe (ST) Pop** | **Sonbhadra (highest count & %)** | **Baghpat (lowest count)** / Ayodhya & Jalaun (0 ST) | 0.57% of UP population |
+  | **Urbanization Rate** | **Ghaziabad (67.6% urban)** > Lucknow (66.2%) | **Shravasti (3.5% urban)** < Kushinagar (4.7%) | 22.3% of UP is urban (India: 31.2%) |
+- **आयोग का Trap / Ratta Point:**
+  1. Gautam Buddha Nagar has the **HIGHEST literacy** (80.1%) but the **LOWEST sex ratio** (851)!
+  2. For Female Literacy: **Kanpur Nagar is highest (75.1%)**, NOT Gautam Buddha Nagar!
+  3. **Shravasti** is lowest across Total Literacy, Male Literacy, Female Literacy, and Urbanization!
 
 ---
 
@@ -14091,21 +14183,21 @@ D. A-3, B-1, C-4, D-2
 ---
 
 ### Question 443
-**Subject:** Indian Economy | **Topic:** Five-Year Plans & Architecture
+**Subject:** Indian Economy | **Topic:** Five-Year Plans & Economic Architecture Master Matrix
 
-Match List-I (Five-Year Plan) with List-II (Core Model / Main Objective) and select the correct answer:
+Match List-I (Five-Year Plan) with List-II (Underlying Model / Core Strategy) and select the correct answer:
 
-**List-I (Plan)**
-A. First Plan (1951–56)  
-B. Second Plan (1956–61)  
-C. Third Plan (1961–66)  
-D. Twelfth Plan (2012–17)  
+**List-I (Five-Year Plan)**
+A. First Five-Year Plan (1951–56)  
+B. Second Five-Year Plan (1956–61)  
+C. Third Five-Year Plan (1961–66)  
+D. Twelfth Five-Year Plan (2012–17)  
 
-**List-II (Model / Objective)**
-1. P.C. Mahalanobis Model; rapid heavy industrialization  
-2. Harrod-Domar Model; agriculture and price stability  
-3. Faster, Sustainable, and More Inclusive Growth  
-4. Gadgil Yojana; self-reliant and self-generating growth  
+**List-II (Underlying Model / Core Strategy)**
+1. P.C. Mahalanobis Four-Sector Model; rapid development of heavy and capital goods industries  
+2. Harrod-Domar Growth Model; focus on agriculture, irrigation, power, and price stability  
+3. *"Faster, Sustainable, and More Inclusive Growth"* with 8% GDP growth target  
+4. John Sandy and Sukhamoy Chakravarty Model (*Gadgil Yojana*); self-reliant and self-generating economy  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -14117,48 +14209,91 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - 1st Plan = Harrod-Domar; 2nd Plan = Mahalanobis; 3rd Plan = Gadgil; 12th Plan = Faster, Sustainable, More Inclusive Growth.
-- **आयोग का Trap / Ratta Point:** Plan Holidays occurred between **1966 and 1969** following the 3rd Plan failure!
+  - 1st Plan = Harrod-Domar (agriculture); 2nd Plan = Mahalanobis (heavy industry); 3rd Plan = Gadgil Yojana; 12th Plan = Faster, Sustainable, More Inclusive Growth.
+- **Complete Five-Year Plans Architecture Master Matrix (UPPCS Revision Vault):**
+  | Five-Year Plan | Duration | Core Economic Model / Slogan | Key Milestones & Exam Focus |
+  | :--- | :--- | :--- | :--- |
+  | **1st Plan** | 1951–56 | **Harrod-Domar Model** | Focus on agriculture, price stability, Community Development Program (1952), Bhakra-Nangal, Hirakud, Damodar Valley dams. Target: 2.1%, Achieved: 3.6%. |
+  | **2nd Plan** | 1956–61 | **P.C. Mahalanobis Model** | Focus on basic & heavy industries; 1956 Industrial Policy; establishment of Rourkela (Germany), Bhilai (USSR), Durgapur (UK) steel plants; Atomic Energy Commission (1957). |
+  | **3rd Plan** | 1961–66 | **Gadgil Yojana** (Chakravarty & Sandy) | Aimed for self-reliant growth; Bokaro steel plant (1964); severely failed due to 1962 China War, 1965 Pak War, and 1965–66 severe drought. Target: 5.6%, Achieved: 2.8%. |
+  | **Plan Holidays** | **1966–69** | **Three Annual Plans** | Shift to Green Revolution (HYV seeds by M.S. Swaminathan), devaluation of Rupee (1966) due to inflation and food crisis. |
+  | **4th Plan** | 1969–74 | **Ashok Rudra & A.S. Manne** (*Gadgil formula*) | Growth with stability & progressive self-reliance; **Nationalization of 14 Commercial Banks (1969)**; Pokhran-I nuclear test (*Smiling Buddha*, 1974); 1971 Indo-Pak War. |
+  | **5th Plan** | 1974–79 | **D.D. Dhar Model** | Slogan: ***"Garibi Hatao"*** (Poverty Eradication) and Self-Reliance; Minimum Needs Program (1974); 20-Point Program (1975); terminated a year early in 1978 by Janata Party government. |
+  | **Rolling Plan** | **1978–80** | **Gunnar Myrdal Model** | Introduced by Janata Party (Morarji Desai); rejected by Congress government in 1980. |
+  | **6th Plan** | 1980–85 | Direct attack on poverty | Establishment of **NABARD (12 July 1982)** and EXIM Bank (1982); IRDP, NREP programs. |
+  | **7th Plan** | 1985–90 | **Pranab Mukherjee Model** | *"Food, Work and Productivity"*; SEBI established (1988); Jawahar Rozgar Yojana (1989). |
+  | **Annual Plans** | **1990–92** | Balance of Payments crisis | Fast-track transition period before structural reforms. |
+  | **8th Plan** | 1992–97 | **John W. Miller Model** | Launch of **LPG Reforms (Liberalization, Privatization, Globalization)** under Rao-Manmohan; WTO membership (1995); PMRY (1993). |
+  | **9th Plan** | 1997–02 | Quality of life & social justice | *"Growth with Social Justice and Equality"*; Golden Jubilee of Independence; impacted by 1997 East Asian Financial Crisis. |
+  | **10th Plan** | 2002–07 | 8% GDP growth target | Focus on primary education (Sarva Shiksha Abhiyan), doubling per capita income in 10 years. |
+  | **11th Plan** | 2007–12 | C. Rangarajan / Montek Ahluwalia | Slogan: ***"Towards Faster and More Inclusive Growth"***; Right to Education Act 2009. |
+  | **12th Plan** | 2012–17 | Final Five-Year Plan | Slogan: ***"Faster, Sustainable and More Inclusive Growth"***; NITI Aayog replaced Planning Commission on **1 January 2015**. |
+- **आयोग का Trap / Ratta Point:**
+  1. The slogan *"Garibi Hatao"* was given during the **Fourth Plan (1971 elections)**, but officially implemented as a core objective in the **Fifth Plan (1974–79)**!
+  2. Plan Holidays occurred between **1966 and 1969**, NOT after the 4th Plan!
 
 ---
 
 ### Question 444
-**Subject:** Current Affairs | **Topic:** Nobel Prize in Literature 2024
+**Subject:** Current Affairs | **Topic:** Nobel Prizes 2024 Master Matrix
 
-South Korean novelist Han Kang, awarded the 2024 Nobel Prize in Literature, is best known internationally for which acclaimed novel?
+Match List-I (Nobel Prize Category 2024) with List-II (Laureate & Groundbreaking Contribution) and select the correct answer:
+
+**List-I (Nobel Category 2024)**
+A. Physiology or Medicine  
+B. Physics  
+C. Chemistry  
+D. Peace  
+
+**List-II (Laureate & Contribution)**
+1. John J. Hopfield & Geoffrey E. Hinton; foundational discoveries enabling Artificial Neural Networks and Machine Learning  
+2. Victor Ambros & Gary Ruvkun; discovery of microRNA and its role in post-transcriptional gene regulation  
+3. Nihon Hidankyo (Japan); grassroots movement of atomic bomb survivors (*Hibakusha*) working for a world free of nuclear weapons  
+4. David Baker (computational protein design) & Demis Hassabis and John M. Jumper (protein structure prediction via AlphaFold2)  
 
 **Options:**
-A. *The Vegetarian*  
-B. *Pachinko*  
-C. *Please Look After Mom*  
-D. *Kim Jiyoung, Born 1982*  
+A. A-2, B-1, C-4, D-3  
+B. A-1, B-2, C-4, D-3  
+C. A-2, B-4, C-1, D-3  
+D. A-3, B-1, C-4, D-2  
 
 **Answer:** A
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - **Han Kang** won the 2016 International Booker Prize and global fame for her novel ***The Vegetarian*** (translated into English by Deborah Smith).
-  - Awarded the Nobel Prize in Literature in October 2024 for her intense poetic prose confronting historical traumas.
-- **आयोग का Trap / Ratta Point:** *Pachinko* was written by Min Jin Lee; *The Vegetarian* is by Han Kang!
+  - Medicine = Ambros & Ruvkun (microRNA); Physics = Hopfield & Hinton (ANN/Machine Learning); Chemistry = Baker, Hassabis & Jumper (Proteins & AlphaFold); Peace = Nihon Hidankyo (anti-nuclear).
+- **Complete Nobel Prizes 2024 Master Matrix (UPPCS Revision Vault):**
+  | Category | Laureate(s) | Country / Affiliation | Core Research / Achievement |
+  | :--- | :--- | :--- | :--- |
+  | **Physiology or Medicine** | **Victor Ambros** & **Gary Ruvkun** | USA | Discovery of **microRNA** and its role in post-transcriptional gene regulation in *C. elegans*. |
+  | **Physics** | **John J. Hopfield** & **Geoffrey E. Hinton** | USA / UK-Canada | Foundational discoveries and inventions that enable **machine learning with artificial neural networks** (Hopfield Network & Boltzmann machine). |
+  | **Chemistry** | **David Baker** (1/2) & **Demis Hassabis** & **John M. Jumper** (1/2) | USA / UK (Google DeepMind) | Baker: **Computational protein design**; Hassabis & Jumper: **Protein structure prediction** using AI (*AlphaFold2*). |
+  | **Literature** | **Han Kang** | South Korea | *"For her intense poetic prose that confronts historical traumas and exposes the fragility of human life"* (First Asian woman laureate; author of *The Vegetarian*). |
+  | **Peace** | **Nihon Hidankyo** | Japan | Grassroots organization of atomic bomb survivors from Hiroshima and Nagasaki (*Hibakusha*) for demonstrating that nuclear weapons must never be used again. |
+  | **Economic Sciences** (Sveriges Riksbank) | **Daron Acemoglu**, **Simon Johnson**, and **James A. Robinson** | USA (MIT / Univ of Chicago) | Groundbreaking studies on **how institutions are formed and affect prosperity** (inclusive vs extractive institutions). |
+- **आयोग का Trap / Ratta Point:**
+  1. Peace Prize went to an **organization (Nihon Hidankyo)**, NOT an individual!
+  2. First South Korean & first Asian woman to win Literature Nobel: **Han Kang**.
+  3. First time Artificial Intelligence (Neural Networks / AlphaFold) swept both the **Physics AND Chemistry** Nobel prizes in the same year!
 
 ---
 
 ### Question 445
-**Subject:** Ancient Indian History | **Topic:** Buddhist Councils Master Sequence
+**Subject:** Ancient Indian History | **Topic:** Buddhist Councils Master Sequence & Canons
 
-Match List-I (Buddhist Council) with List-II (Patron King & Venue) and select the correct answer:
+Match List-I (Buddhist Council) with List-II (Patron Monarch, Presiding Monk & Historical Milestone) and select the correct answer:
 
-**List-I (Council)**
+**List-I (Buddhist Council)**
 A. First Council (483 BCE)  
 B. Second Council (383 BCE)  
 C. Third Council (250 BCE)  
 D. Fourth Council (72 CE)  
 
-**List-II (King & City)**
-1. Kalashoka; Vaishali  
-2. Ajatashatru; Rajgriha (Sattapanni Cave)  
-3. Kanishka; Kundalvana (Kashmir)  
-4. Ashoka; Pataliputra  
+**List-II (Patron, Chairman & Milestone)**
+1. Kalashoka (Shishunaga); Presided by Sabakami at Vaishali; First schism into *Sthaviravadins* (Elders) and *Mahasanghikas* (Great Community)  
+2. Ajatashatru (Haryanka); Presided by Mahakassapa at Sattapanni Cave, Rajgriha; Compilation of *Vinaya Pitaka* (Upali) and *Sutta Pitaka* (Ananda)  
+3. Kanishka (Kushan); Presided by Vasumitra (Vice-chairman Ashvaghosha) at Kundalvana, Kashmir; Final split into *Hinayana* and *Mahayana*  
+4. Ashoka (Maurya); Presided by Moggaliputta Tissa at Pataliputra; Compilation of *Abhidhamma Pitaka* and dispatch of Buddhist missionaries overseas  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -14170,27 +14305,37 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - 1st: Ajatashatru at Rajgriha; 2nd: Kalashoka at Vaishali; 3rd: Ashoka at Pataliputra; 4th: Kanishka in Kashmir.
-- **आयोग का Trap / Ratta Point:** Kings mnemonic: **AK-AK** (Ajatashatru -> Kalashoka -> Ashoka -> Kanishka)! Places mnemonic: **R-V-P-K** (Rajgriha -> Vaishali -> Pataliputra -> Kashmir).
+  - 1st = Ajatashatru / Rajgriha / Mahakassapa; 2nd = Kalashoka / Vaishali / Sabakami; 3rd = Ashoka / Pataliputra / Moggaliputta Tissa; 4th = Kanishka / Kashmir / Vasumitra.
+- **Complete Four Buddhist Councils Master Matrix (UPPCS Revision Vault):**
+  | Council | Year & Venue | Patron King & Dynasty | Presiding Monk | Canonical Literature & Outcome |
+  | :--- | :--- | :--- | :--- | :--- |
+  | **First Council** | **483 BCE**<br>Sattapanni Cave, **Rajgriha** | **Ajatashatru**<br>(Haryanka Dynasty) | **Mahakassapa** | Convened shortly after Buddha's Mahaparinirvana. **Vinaya Pitaka** (Monastic rules recited by Upali) and **Sutta Pitaka** (Dhamma sermons recited by Ananda) were compiled. |
+  | **Second Council** | **383 BCE** (100 yrs later)<br>**Vaishali** | **Kalashoka (Kakavarna)**<br>(Shishunaga Dynasty) | **Sabakami** | Convened to settle disputes over 10 monastic relaxation points by Vajjian monks. Resulted in the **First Great Schism**: orthodox *Theravada / Sthaviravadins* vs liberal *Mahasanghikas*. |
+  | **Third Council** | **250 BCE**<br>Ashokarama, **Pataliputra** | **Emperor Ashoka**<br>(Mauryan Dynasty) | **Moggaliputta Tissa** | Philosophical expositions codified into the **Abhidhamma Pitaka** (*Kathavatthu* written by Tissa). Completing the *Tripitakas*. Missionaries sent to Sri Lanka (Mahinda & Sanghamitta), Greece, Burma. |
+  | **Fourth Council** | **72 CE**<br>Kundalvana, **Kashmir** | **Kanishka**<br>(Kushan Dynasty) | **Vasumitra**<br>(Deputy: Ashvaghosha) | Buddhist texts translated from Prakrit into classical Sanskrit (*Mahavibhasha Shastra*). Irrevocable formal split of Buddhism into **Hinayana** (Lesser Vehicle / Theravada) and **Mahayana** (Greater Vehicle). |
+- **आयोग का Trap / Ratta Point:**
+  1. Kings Mnemonic: **AK-AK** (Ajatashatru -> Kalashoka -> Ashoka -> Kanishka).
+  2. Venues Mnemonic: **R-V-P-K** (Rajgriha -> Vaishali -> Pataliputra -> Kashmir).
+  3. Abhidhamma Pitaka was compiled in the **THIRD Council under Ashoka**, NOT the First Council!
 
 ---
 
 ### Question 446
-**Subject:** World Geography | **Topic:** Local Winds Character
+**Subject:** World Geography | **Topic:** Local Winds of the World (Warm vs Cold)
 
-Match List-I (Local Wind) with List-II (Distinct Meteorological Trait) and select the correct answer:
+Match List-I (Local Wind) with List-II (Region & Distinct Meteorological Feature) and select the correct answer:
 
-**List-I (Wind)**
+**List-I (Local Wind)**
 A. Chinook  
 B. Sirocco  
 C. Harmattan  
 D. Loo  
 
-**List-II (Trait)**
-1. Hot, dry summer wind of the northern Indian Gangetic plains causing heat strokes  
-2. Warm, dry katabatic wind of Rocky Mountains known as "Snow Eater"  
-3. Dry, dust-laden trade wind on the Guinea Coast of Africa known as "The Doctor"  
-4. Hot, humid, dust-bearing wind from Sahara blowing towards Italy causing "Blood Rain"  
+**List-II (Region & Characteristic)**
+1. Hot, dry, dust-laden summer wind blowing across the northern Gangetic plains of India and Pakistan, causing severe heatwaves  
+2. Warm, dry katabatic foehn-type wind descending the eastern slopes of the Rocky Mountains (USA/Canada), famously nicknamed *"Snow Eater"*  
+3. Dry, dusty, cool trade wind blowing from the Sahara Desert across the Gulf of Guinea, offering relief from tropical humidity (*"The Doctor"*)  
+4. Hot, dry, dust-laden southerly wind originating in the Sahara and crossing the Mediterranean Sea into southern Italy/Spain, causing *"Blood Rain"*  
 
 **Options:**
 A. A-2, B-4, C-3, D-1  
@@ -14202,19 +14347,38 @@ D. A-4, B-2, C-3, D-1
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Chinook = Rockies "Snow Eater"; Sirocco = Italy "Blood Rain"; Harmattan = Guinea Coast "The Doctor"; Loo = North India summer heat wind.
-- **आयोग का Trap / Ratta Point:** Foehn is in the European Alps; Chinook is in the North American Rockies!
+  - Chinook = Rockies "Snow Eater"; Sirocco = Sahara-to-Italy "Blood Rain"; Harmattan = Guinea Coast "The Doctor"; Loo = North India heatwave.
+- **Complete Local Winds of the World Master Matrix (UPPCS Revision Vault):**
+  | Wind Name | Thermal Nature | Geographic Region | Distinct Exam Trait |
+  | :--- | :--- | :--- | :--- |
+  | **Chinook** | Warm & Dry | Eastern slopes of Rocky Mountains (USA/Canada) | Nicknamed *"Snow Eater"*; raises winter temp by 15°C in hours; melts snow for cattle grazing. |
+  | **Foehn** | Warm & Dry | Northern slopes of the Alps (Switzerland/Austria) | Leeward katabatic wind; helps ripen grapes in winter. |
+  | **Sirocco** | Hot, Dry & Dusty | Sahara Desert blowing north into Southern Europe | Carries red Saharan sand into Italy/Spain, causing reddish precipitation called ***"Blood Rain"***. |
+  | **Harmattan** | Dry & Dusty | Sahara Desert blowing south towards Guinea Coast | Known as ***"The Doctor"*** because its extreme dryness brings relief from oppressive coastal malaria humidity. |
+  | **Khamsin** | Hot, Dry & Dusty | Egypt (blows for ~50 days in spring) | Desert storm wind. |
+  | **Loo** | Extremely Hot & Dry | Northern Indian Plains (UP, Bihar, Rajasthan) | Blows during May–June afternoons; causes heat stroke. |
+  | **Brickfielder** | Hot & Dry | Southern Australia deserts blowing toward coast | Dust storm wind. |
+  | **Berg** | Hot & Dry | Interior plateau of South Africa descending to coast | Katabatic desert wind. |
+  | **Mistral** | **Cold & Dry** | Rhone Valley (France) blowing into Gulf of Lion | Fierce northwesterly katabatic wind; drops winter temps below freezing. |
+  | **Bora** | **Extremely Cold & Gusty** | Dinaric Alps blowing over the Adriatic Sea coast | Violent northeasterly wind affecting Croatia and Italy. |
+  | **Pampero** | **Cold & Violent** | Pampas grasslands of Argentina and Uruguay | Polar squall accompanied by thunderstorms. |
+  | **Blizzard** | **Freezing Polar Wind** | Northern Tundra/Taiga of USA, Canada, Russia | Carries blinding snow; sub-zero temperatures. |
+  | **Buran / Purga** | **Violent Cold** | Siberia and Central Asia | Severe blizzard wind. |
+- **आयोग का Trap / Ratta Point:**
+  1. Blood Rain in southern Italy is caused by the **SIROCCO**, which carries red dust from the Sahara across the Mediterranean!
+  2. *"The Doctor"* wind of the West African Guinea Coast is the **HARMATTAN**!
+  3. Mistral and Bora are **COLD** winds, while Foehn and Chinook are **WARM** winds!
 
 ---
 
 ### Question 447
-**Subject:** Indian Polity | **Topic:** Constitutional Offices & Articles Final Review
+**Subject:** Indian Polity | **Topic:** Constitutional Authorities & Articles Master Matrix
 
-Match List-I (Constitutional Authority) with List-II (Article) and select the correct answer:
+Match List-I (Constitutional Authority / Commission) with List-II (Corresponding Article of the Constitution) and select the correct answer:
 
-**List-I (Authority)**
-A. Comptroller and Auditor General (CAG)  
-B. Finance Commission  
+**List-I (Authority / Commission)**
+A. Comptroller and Auditor General of India (CAG)  
+B. Finance Commission of India  
 C. Election Commission of India  
 D. Attorney General for India  
 
@@ -14234,27 +14398,44 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - CAG = Art 148; Finance Commission = Art 280; Election Commission = Art 324; Attorney General = Art 76.
-- **आयोग का Trap / Ratta Point:** Advocate General of the State is under **Article 165**!
+  - CAG = Article 148; Finance Commission = Article 280; Election Commission = Article 324; Attorney General = Article 76.
+- **Complete Constitutional vs Statutory Bodies Master Matrix (UPPCS Revision Vault):**
+  | Constitutional Office / Commission | Article | Appointing Authority | Tenure / Age Limit | Major Function / Distinction |
+  | :--- | :--- | :--- | :--- | :--- |
+  | **Comptroller & Auditor General (CAG)** | **Article 148** | President | 6 yrs or 65 yrs of age | *"Guardian of the Public Purse"*; audits accounts of Union, States, and PSUs. Submits reports under Art 151 to President/Governor. |
+  | **Finance Commission** | **Article 280** | President (every 5 yrs) | Determined by President | Quasi-judicial body; recommends distribution of net tax proceeds between Union & States (Horizontal & Vertical Devolution). |
+  | **Election Commission of India (ECI)** | **Article 324** | President | 6 yrs or 65 yrs of age | Conducts elections to Parliament, State Legislatures, and offices of President and Vice-President. Removed like a Supreme Court judge. |
+  | **Attorney General for India** | **Article 76** | President | Pleasure of President (no fixed tenure) | Highest law officer of the country; has right of audience in all Indian courts; under **Article 88**, has right to speak in both Houses of Parliament but **NO right to vote**. |
+  | **Advocate General of the State** | **Article 165** | Governor | Pleasure of Governor | Highest law officer of the state; right to speak in State Legislature under **Article 177** without right to vote. |
+  | **Union Public Service Commission (UPSC)** | **Article 315 to 323** | President | 6 yrs or 65 yrs of age | Conducts examinations for recruitment to All-India Services and Central Services. Independent watchdog of merit system. |
+  | **Inter-State Council** | **Article 263** | President | Ex-officio | Chaired by the **Prime Minister**; investigates and discusses subjects of common interest between Union and States. |
+  | **Goods and Services Tax (GST) Council** | **Article 279A** | President (101st Amd 2016) | Constitutional body | Chaired by **Union Finance Minister**; makes recommendations on GST rates, exemptions, and dispute mechanisms. |
+  | **National Commission for SCs (NCSC)** | **Article 338** | President | 3 yrs tenure | Investigates and monitors all matters relating to safeguards for Scheduled Castes. |
+  | **National Commission for STs (NCST)** | **Article 338A** | President (89th Amd 2003) | 3 yrs tenure | Separate commission for Scheduled Tribes. |
+  | **National Commission for BCs (NCBC)** | **Article 338B** | President (102nd Amd 2018) | 3 yrs tenure | Granted full constitutional status by 102nd Constitutional Amendment Act 2018. |
+  | **Special Officer for Linguistic Minorities** | **Article 350B** | President (7th Amd 1956) | Constitutional office | Investigates all matters relating to safeguards provided for linguistic minorities. |
+- **आयोग का Trap / Ratta Point:**
+  1. Attorney General = **Article 76**; Advocate General = **Article 165**.
+  2. NITI Aayog, NHRC, Central Vigilance Commission (CVC), Central Information Commission (CIC), and Lokpal are **STATUTORY or EXECUTIVE** bodies, NOT Constitutional bodies!
 
 ---
 
 ### Question 448
-**Subject:** General Science (Chemistry) | **Topic:** Commercial Polymers Final Match
+**Subject:** General Science (Chemistry) | **Topic:** Commercial Polymers, Monomers & Applications
 
-Match List-I (Commercial Polymer) with List-II (Distinct Property / Application) and select the correct answer:
+Match List-I (Commercial Polymer) with List-II (Monomer / Unique Chemical Application) and select the correct answer:
 
 **List-I (Polymer)**
 A. Teflon  
 B. Bakelite  
-C. PVC  
+C. Polyvinyl Chloride (PVC)  
 D. Natural Rubber  
 
-**List-II (Application / Property)**
-1. Thermosetting plastic of Phenol-Formaldehyde; electrical switches and appliance handles  
-2. Polytetrafluoroethylene; non-stick coating for cookware  
-3. Polymer of Isoprene; vulcanized with sulfur for elasticity  
-4. Polyvinyl chloride; pipes, conduit tubing, and raincoats  
+**List-II (Monomer / Application)**
+1. Thermosetting cross-linked polymer of Phenol and Formaldehyde; used in electrical switches and heat-resistant cookware handles  
+2. Polytetrafluoroethylene ($CF_2=CF_2$); chemically inert, high thermal stability; used in non-stick cookware coatings  
+3. Linear polymer of Isoprene (cis-1,4-polyisoprene); vulcanized with sulfur to impart elasticity and structural stiffness  
+4. Addition polymer of Vinyl Chloride ($CH_2=CHCl$); used in water supply pipes, electrical cable insulation, and raincoats  
 
 **Options:**
 A. A-2, B-1, C-4, D-3  
@@ -14266,8 +14447,25 @@ D. A-3, B-1, C-4, D-2
 
 **Explanation:**
 - **Core Fact & Solution:**
-  - Teflon = Non-stick cookware; Bakelite = Thermosetting switches; PVC = Pipes; Natural Rubber = Isoprene.
-- **आयोग का Trap / Ratta Point:** Bakelite is THERMOSETTING (irreversible); PVC is THERMOPLASTIC (recyclable)!
+  - Teflon = Polytetrafluoroethylene (non-stick); Bakelite = Phenol-Formaldehyde thermosetting plastic (switches); PVC = Vinyl Chloride (pipes); Natural Rubber = cis-1,4-polyisoprene (vulcanized with sulfur).
+- **Complete Commercial Polymers & Synthetic Fibers Master Matrix (UPPCS Revision Vault):**
+  | Polymer / Synthetic Material | Monomer Unit(s) | Polymerization Type & Class | Real-World Application & Exam Clue |
+  | :--- | :--- | :--- | :--- |
+  | **Teflon (PTFE)** | Tetrafluoroethylene ($CF_2=CF_2$) | Addition polymer; Thermoplastic | Non-stick coating on frying pans; chemically inert to almost all acids; gasket seals. |
+  | **Bakelite** | **Phenol + Formaldehyde** | Condensation polymer; **Thermosetting** | Electrical switches, plugs, telephone casings, and saucepan handles; cannot be remelted once set. |
+  | **PVC (Polyvinyl Chloride)** | Vinyl Chloride ($CH_2=CHCl$) | Addition polymer; Thermoplastic | Sewage and drainage pipes, vinyl flooring, cable insulation, raincoats, blood bags. |
+  | **Natural Rubber** | **Isoprene** (2-methyl-1,3-butadiene) | Natural elastomer; *cis*-polyisoprene | Tapped from *Hevea brasiliensis* tree; soft and sticky; vulcanized by heating with **Sulfur** to form disulfide cross-links. |
+  | **Neoprene** | **Chloroprene** (2-chloro-1,3-butadiene) | Synthetic elastomer | Superior resistance to oils, gasoline, and ozone; used in wetsuits, automotive belts, gaskets. |
+  | **Nylon-6,6** | **Adipic Acid + Hexamethylenediamine** | Condensation polyamide | First fully synthetic fiber (1935); high tensile strength; bristles for toothbrushes, parachutes, climbing ropes. |
+  | **Nylon-6** | **Caprolactam** | Ring-opening condensation polymer | Tyre cords, industrial fabrics, ropes. |
+  | **Terylene / Dacron (Polyester)** | **Ethylene Glycol + Terephthalic Acid** | Condensation polyester | Crease-resistant textile fiber; blended with cotton (*Polycot*) or wool (*Polywool*). |
+  | **Rayon (Artificial Silk)** | Regenerated Cellulose (wood pulp) | Semi-synthetic fiber | Reconstituted natural polymer; moisture-absorbent apparel, surgical dressings. |
+  | **Kevlar** | Para-phenylenediamine + Terephthaloyl chloride | Aromatic polyamide (Aramid) | 5× stronger than steel on equal weight basis; **bulletproof vests**, aerospace components. |
+  | **Polystyrene (Styrofoam)** | Styrene ($C_6H_5CH=CH_2$) | Addition polymer; Thermoplastic | Thermal insulation, disposable coffee cups, packaging shock absorbers. |
+- **आयोग का Trap / Ratta Point:**
+  1. Bakelite and Melamine are **THERMOSETTING** (irreversible cross-linked networks that harden on heating and cannot be recycled).
+  2. Polythene, PVC, and Polystyrene are **THERMOPLASTIC** (can be repeatedly softened by heating and reshaped).
+  3. Natural rubber is the ***cis*-isomer of isoprene**; its *trans*-isomer is brittle and known as *Gutta-percha*!
 
 ---
 
@@ -14320,3 +14518,6 @@ D. 1, 2 and 3
     - **33rd Saraswati Samman:** Malayalam poet **Prabha Varma** for verse novel *Roudrasathwikam*.
     - **Booker Prize 2024:** British author **Samantha Harvey** for her space-themed novel *Orbital*.
 - **आयोग का Trap / Ratta Point:** All 450 questions have covered the complete high-yield syllabus matrix across History, Geography, Polity, Science, Environment, Economy, UP Special, and Current Affairs with maximum recurrence probability for UPPSC Prelims!
+
+---
+

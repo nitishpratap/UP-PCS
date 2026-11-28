@@ -33,7 +33,7 @@ hide:
 12. **Friction Hierarchy**: **Static Friction $>$ Kinetic (Sliding) Friction $>$ Rolling Friction**.
 13. **Loaded Cart Principle**: Harder to start moving than to keep rolling because limiting static friction exceeds dynamic kinetic friction.
 14. **Ball Bearings**: Convert sliding/static friction into **rolling friction** by drastically minimizing contact surface area.
-15. **Marginal Friction at Constant Speed**: $a = 0 \implies F_{\text{applied}} = f_{\text{friction}}$ ($200\text{ N} \implies 200\text{ N}$).
+15. **Marginal Friction at Constant Speed**: $a = 0 ⇒ F_{\text{applied}} = f_{\text{friction}}$ ($200\text{ N} ⇒ 200\text{ N}$).
 16. **Energy in Friction**: Moving against friction irreversibly dissipates **kinetic energy into heat energy**.
 17. **Simple Machines**: Enable doing the **same amount of work with lesser effort force**; they never save total energy.
 18. **Centripetal Force**: Inward radial force ($F_c = mv^2/r$) required for circular paths (gravity for orbits, tire friction for curves).
@@ -48,7 +48,7 @@ hide:
 27. **Universal Gravitational Constant**: $G = 6.67430 \times 10^{-11}\text{ N}\cdot m^2/kg^2$ (measured by Henry Cavendish).
 28. **Acceleration due to Gravity ($g$)**: $g = GM_e/R_e^2$. Independent of falling object's mass! Maximum at poles, minimum at equator.
 29. **Free Fall in Vacuum**: Feather, rubber ball, and iron ball fall with identical acceleration $g$ and strike ground simultaneously ($v = \sqrt{2gh}$).
-30. **Apparent Weight in Elevator**: Upward acceleration $\implies m(g+a)$ (heavier); Downward acceleration $\implies m(g-a)$ (lighter); Free fall $\implies 0$ (weightlessness).
+30. **Apparent Weight in Elevator**: Upward acceleration $⇒ m(g+a)$ (heavier); Downward acceleration $⇒ m(g-a)$ (lighter); Free fall $⇒ 0$ (weightlessness).
 31. **Moon Surface Gravity**: $g_{\text{moon}} = \frac{1}{6} g_{\text{earth}}$. Mass of $100\text{ kg}$ body on Earth remains **$100\text{ kg}$ on the Moon**, but weight is only $100/6\text{ kgf} \approx 163.3\text{ N}$.
 32. **No Atmosphere on Moon**: Lunar escape velocity ($2.38\text{ km/s}$) is **lower than the root-mean-square (RMS) thermal velocity of gas molecules**.
 33. **Orbital & Escape Velocities**: $V_o = \sqrt{g R_e} \approx 7.92\text{ km/s}$; $V_e = \sqrt{2g R_e} \approx 11.2\text{ km/s} = \sqrt{2} V_o$. Projectile launched at $8\text{ km/s}$ falls back to Earth.
@@ -58,7 +58,7 @@ hide:
 37. **Hooke's Law**: Within proportional elastic limit, $\text{Stress} \propto \text{Strain}$. Modulus of elasticity $E = \text{Stress}/\text{Strain}$.
 38. **Stress vs Strain**: Stress is internal restoring force per unit area ($F/A$, SI unit Pascal or $N/m^2$). Strain is fractional dimensional change ($\Delta L/L$, dimensionless and unitless).
 39. **Steel is More Elastic Than Rubber**: For identical tensile strain, steel requires a much greater restoring stress than rubber ($Y_{\text{steel}} \gg Y_{\text{rubber}}$).
-40. **Bulk Modulus of Rigid Body**: For an ideal perfectly rigid body, $\Delta V = 0 \implies$ Bulk Modulus $K = -\Delta P / 0 = \mathbf{\infty}$ (**Infinite**).
+40. **Bulk Modulus of Rigid Body**: For an ideal perfectly rigid body, $\Delta V = 0 ⇒$ Bulk Modulus $K = -\Delta P / 0 = \mathbf{\infty}$ (**Infinite**).
 41. **Stretching a Spring**: Determined by **Shear Modulus (Modulus of Rigidity)**, as pulling a coil subjects the wire to shear/torsional deformation.
 42. **Wire Elongation Ratio**: Extension $\Delta l = \frac{F L}{A Y} = \frac{F L}{\pi r^2 Y} \propto \frac{L}{d^2}$. A wire of $3\text{ m}$ length and $1.5\text{ mm}$ diameter stretches the most among equal-load wires.
 43. **Surface Tension**: Elastic property of liquid surface contracting to minimum surface area ($T = F/L$, SI unit $N/m$). Drops and bubbles assume **spherical shapes** to minimize surface area and surface energy.
@@ -93,7 +93,8 @@ hide:
 | **1609 / 1619**| Johannes Kepler | Formulated 3 Laws of Planetary Motion (Elliptical orbits, Equal areas in equal time, $T^2 \propto a^3$). |
 | **1638** | Galileo Galilei | Demonstrated that all objects in vacuum fall with identical gravitational acceleration regardless of mass. |
 | **1687** | Sir Isaac Newton | Established the **Three Laws of Motion** and the **Universal Law of Gravitation** ($F = G m_1 m_2 / r^2$). |
-| **1738** | Daniel Bernoulli | Formulated **Bernoulli's Principle** ($P + rac{1}{2}
+| **1738** | Daniel Bernoulli | Formulated **Bernoulli's Principle** ($P + 
+rac{1}{2}
 ho v^2 + 
 ho gh = 	ext{constant}$); explains dynamic lift. |
 | **1798** | Henry Cavendish | Experimentally determined $G = 6.67 	imes 10^{-11}	ext{ N}\cdot	ext{m}^2/	ext{kg}^2$ ("weighed the Earth"). |
@@ -105,9 +106,17 @@ ho gh = 	ext{constant}$); explains dynamic lift. |
 
 | Law of Motion | Formal Physical Statement | Mathematical Formula | Real-Life Prelims Applications |
 |---|---|---|---|
-| **Newton's First Law** (Law of Inertia)| An object remains at rest or in uniform motion unless acted upon by an external net force | $\sum ec{F} = 0 \implies ec{v} = 	ext{constant}$ | Passenger jerks backward when bus starts suddenly; shaking tree branch detaches ripe fruit; dust beaten from rug |
-| **Newton's Second Law** (Law of Momentum)| Rate of change of linear momentum is directly proportional to applied force and occurs in force's direction | $ec{F} = rac{dec{p}}{dt} = mec{a}$ | Cricketer pulls hands backward while catching ball (increases $\Delta t$, reduces impact force); car crumple zones |
-| **Newton's Third Law** (Action & Reaction)| To every action there is always an equal and opposite reaction | $ec{F}_{AB} = -ec{F}_{BA}$ | Rocket propulsion (exhaust gas thrust); recoil of firing gun; swimmer pushing water backward; walking on ground |
+| **Newton's First Law** (Law of Inertia)| An object remains at rest or in uniform motion unless acted upon by an external net force | $\sum 
+ec{F} = 0 ⇒ 
+ec{v} = 	ext{constant}$ | Passenger jerks backward when bus starts suddenly; shaking tree branch detaches ripe fruit; dust beaten from rug |
+| **Newton's Second Law** (Law of Momentum)| Rate of change of linear momentum is directly proportional to applied force and occurs in force's direction | $
+ec{F} = 
+rac{d
+ec{p}}{dt} = m
+ec{a}$ | Cricketer pulls hands backward while catching ball (increases $\Delta t$, reduces impact force); car crumple zones |
+| **Newton's Third Law** (Action & Reaction)| To every action there is always an equal and opposite reaction | $
+ec{F}_{AB} = -
+ec{F}_{BA}$ | Rocket propulsion (exhaust gas thrust); recoil of firing gun; swimmer pushing water backward; walking on ground |
 
 ---
 
@@ -185,9 +194,9 @@ ho gh = 	ext{constant}$); explains dynamic lift. |
   </div>
   <div class="pyq-ans-box">
     <span class="ans-tag">Correct Answer: (C)</span>
-    <div class="ans-expl"><strong>Core Memory Fact:</strong> C** (Incompressible $\implies \Delta V = 0 \implies K = \infty$).
+    <div class="ans-expl"><strong>Core Memory Fact:</strong> C** (Incompressible $⇒ \Delta V = 0 ⇒ K = \infty$).
 
-**Logic:** (Incompressible $\implies \Delta V = 0 \implies K = \infty$).</div>
+**Logic:** (Incompressible $⇒ \Delta V = 0 ⇒ K = \infty$).</div>
   </div>
 </div>
 

@@ -465,4 +465,3 @@
 | ***Bahishkrit Bharat*** | Marathi | **1927**, Bombay | **Dr. B.R. Ambedkar** | Organ of the Bahishkrit Hitakarini Sabha; crusade for Mahad Satyagraha |
 | ***Karmyogi*** | Hindi | Allahabad (UP) | **Pandit Sundarlal** | Nationalist publication in UP |
 | ***Kudi Arasu* (*Republic*)** | Tamil | **1925**, Erode | **E.V. Ramasamy Naicker (Periyar)** | Mouthpiece of the **Self-Respect Movement** in Tamil Nadu |
-

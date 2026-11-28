@@ -63,7 +63,7 @@ Digestive System Anatomy (Mouth, Teeth, Salivary Glands, Stomach, Liver, Gall Bl
 31. **Bohr Effect**: Lowering of blood pH (acidosis) or elevated carbon dioxide tension ($pCO_2$) shifts the oxyhaemoglobin dissociation curve to the **right**, decreasing haemoglobin's oxygen affinity and promoting rapid unloading of oxygen to respiring tissues.
 32. **Carbon Monoxide ($CO$) Poisoning**: Carbon monoxide has an affinity for haemoglobin **$\mathbf{200–250\text{ times greater}}$ than oxygen**; forms extremely stable **Carboxyhaemoglobin ($COHb$)**, permanently blocking oxygen binding sites, causing severe cellular asphyxiation, tissue hypoxia, and cherry-red skin discoloration.
 33. **Regulation of Respiration**: Primary respiratory rhythm centre is located in the **Medulla Oblongata** of the brain stem; **Pneumotaxic centre** is in the **Pons Varolii**; central chemoreceptors are exquisitely sensitive to arterial **excess of $\mathbf{CO_2}$ and Hydrogen ions ($\mathbf{H^+}$)**, **not to low oxygen**.
-34. Aerobic cellular respiration yields **36 or 38 molecules of ATP** per oxidized glucose molecule: Glycolysis in cytoplasm (net 2 ATP + 2 NADH) $\rightarrow$ Link reaction in mitochondrial matrix (2 NADH) $\rightarrow$ Krebs Cycle in mitochondrial matrix (2 ATP + 6 NADH + 2 FADH2) $\rightarrow$ Electron Transport System (ETS) on inner mitochondrial cristae.
+34. Aerobic cellular respiration yields **36 or 38 molecules of ATP** per oxidized glucose molecule: Glycolysis in cytoplasm (net 2 ATP + 2 NADH) $→$ Link reaction in mitochondrial matrix (2 NADH) $→$ Krebs Cycle in mitochondrial matrix (2 ATP + 6 NADH + 2 FADH2) $→$ Electron Transport System (ETS) on inner mitochondrial cristae.
 35. Anaerobic glycolysis in over-exerted skeletal muscles produces **Lactic Acid**; accumulation causes acute muscle fatigue and cramp; lactic acid is transported via bloodstream to the liver and resynthesised into glucose via the **Cori Cycle**.
 36. Nitrogenous excretion types:
     - **Ammonotelic**: Excrete highly toxic **Ammonia** requiring copious water ($300–500\text{ mL/g}$); e.g. bony fish, aquatic amphibians (tadpoles), aquatic invertebrates.
@@ -76,7 +76,7 @@ Digestive System Anatomy (Mouth, Teeth, Salivary Glands, Stomach, Liver, Gall Bl
 41. **Loop of Henle & Counter-Current Multiplier**: Hairpin loop maintaining high osmotic medullary gradient; descending limb is permeable to water and impermeable to salts; ascending limb is impermeable to water and actively pumps out NaCl; operates alongside **Vasa Recta** to produce concentrated hypertonic urine.
 42. **Hormonal Regulation of Excretion**:
     - **Antidiuretic Hormone (ADH / Vasopressin)**: Secreted by posterior pituitary; acts on DCT and collecting ducts to insert aquaporins, promoting water reabsorption; deficiency causes **Diabetes Insipidus** (profuse dilute urine).
-    - **Renin-Angiotensin-Aldosterone System (RAAS)**: Juxtaglomerular apparatus (JGA) releases **Renin** in response to low blood pressure; renin converts angiotensinogen $\rightarrow$ angiotensin-I $\rightarrow$ angiotensin-II (powerful vasoconstrictor); stimulates adrenal cortex to release **Aldosterone**, increasing $Na^+$ and water reabsorption.
+    - **Renin-Angiotensin-Aldosterone System (RAAS)**: Juxtaglomerular apparatus (JGA) releases **Renin** in response to low blood pressure; renin converts angiotensinogen $→$ angiotensin-I $→$ angiotensin-II (powerful vasoconstrictor); stimulates adrenal cortex to release **Aldosterone**, increasing $Na^+$ and water reabsorption.
     - **Atrial Natriuretic Factor (ANF)**: Secreted by heart atria in response to high blood pressure; promotes sodium excretion (natriuresis) and vasodilation, antagonising RAAS.
 43. Normal human urine is slightly acidic (**pH $\mathbf{\sim 6.0}$**); pale yellow colour is due to the pigment **Urochrome** (derived from the metabolic breakdown of haemoglobin).
 44. **Renal Calculi (Kidney Stones)**: Solid crystalline deposits formed inside renal pelvis and calyces, primarily composed of insoluble **Calcium Oxalate ($CaC_2O_4$)** crystals.
@@ -165,7 +165,7 @@ Digestive System Anatomy (Mouth, Teeth, Salivary Glands, Stomach, Liver, Gall Bl
     - **Diphyodont**: Two sets of teeth during lifetime: deciduous / milk teeth (20 teeth) replaced by permanent adult teeth (32 teeth).
     - **Heterodont**: Four morphologically and functionally distinct types of teeth:
       - **Incisors ($I$)**: Chisel-shaped, for biting and cutting food.
-      - **Canines ($C$)**: Dagger-shaped, sharp, for tearing meat (prominent in carnivores; absent in rodents $\rightarrow$ toothless gap termed **Diastema**).
+      - **Canines ($C$)**: Dagger-shaped, sharp, for tearing meat (prominent in carnivores; absent in rodents $→$ toothless gap termed **Diastema**).
       - **Premolars ($PM$)**: Bicuspid, for grinding and chewing food (absent in milk dentition).
       - **Molars ($M$)**: Broad, multicuspid, for crushing and grinding food; the 3rd molar on each side is the **Wisdom Tooth** (erupts at age 17–25; vestigial).
   - **Salivary Glands**: Three pairs of exocrine salivary glands secrete 1.0–1.5 litres of saliva per day:
@@ -765,7 +765,7 @@ D. Sodium benzoate
 ## 4.2 Respiratory Mechanics & Gas Transport Dynamics
 
 - **The Respiratory Pathway Anatomy**:
-  - External nostrils $\rightarrow$ Nasal cavity (lined by vascular pseudostratified ciliated columnar epithelium and olfactory Schneiderian membrane) $\rightarrow$ Pharynx (common passage for food and air) $\rightarrow$ Larynx (guarded by the elastic cartilaginous Epiglottis) $\rightarrow$ Trachea (C-shaped cartilage rings) $\rightarrow$ Primary Bronchi $\rightarrow$ Secondary/Tertiary Bronchi $\rightarrow$ Terminal Bronchioles $\rightarrow$ Respiratory Bronchioles $\rightarrow$ Alveolar Ducts $\rightarrow$ **Alveoli**.
+  - External nostrils $→$ Nasal cavity (lined by vascular pseudostratified ciliated columnar epithelium and olfactory Schneiderian membrane) $→$ Pharynx (common passage for food and air) $→$ Larynx (guarded by the elastic cartilaginous Epiglottis) $→$ Trachea (C-shaped cartilage rings) $→$ Primary Bronchi $→$ Secondary/Tertiary Bronchi $→$ Terminal Bronchioles $→$ Respiratory Bronchioles $→$ Alveolar Ducts $→$ **Alveoli**.
   - **The Alveolar Respiratory Membrane**:
     - Ultra-thin diffusion barrier ($<0.5\text{ microns}$ thick) composed of: (a) Alveolar type-I squamous epithelium, (b) Epithelial basement membrane, (c) Capillary basement membrane, and (d) Capillary endothelial wall.
     - Alveolar type-II cells secrete **Pulmonary Surfactant (Dipalmitoyl lecithin)**; lowers surface tension of alveolar fluid, preventing lung collapse during expiration; premature neonates lacking surfactant develop fatal **Infant Respiratory Distress Syndrome (IRDS)**.
@@ -820,10 +820,10 @@ D. Sodium benzoate
   - **Hypoxemia** (low blood $PaO_2$) triggers peripheral chemoreceptors in carotid and aortic bodies, causing the **rate of breathing to increase**.
   - **Thermoregulation via Lungs**: Evaporation of water vapour through the alveolar surface during expiration dissipates internal metabolic heat, assisting in bodily temperature regulation.
 - **Cellular Respiration Pathways & RQ**:
-  - **Glycolysis (EMP Pathway)**: Occurs in **cytoplasm** without oxygen; 1 glucose $ \rightarrow$ 2 Pyruvate ($CH_3COCOO^-$: a 3-carbon molecule) + net **2 ATP** (4 generated minus 2 invested).
+  - **Glycolysis (EMP Pathway)**: Occurs in **cytoplasm** without oxygen; 1 glucose $ →$ 2 Pyruvate ($CH_3COCOO^-$: a 3-carbon molecule) + net **2 ATP** (4 generated minus 2 invested).
   - **Krebs Citric Acid Cycle**: Occurs in mitochondrial matrix in presence of $O_2$; complete oxidation of 2 pyruvates yields $CO_2, H_2O$, and **36 ATP**. Total aerobic net yield = **38 ATP**.
   - **Anaerobic Respiration / Fermentation**: Produces ethanol + $CO_2$ (yeast) or **lactic acid** (fatigued skeletal muscle cells).
-  - **High-Energy Biotransformation**: Maximum usable cellular energy is liberated by the hydrolysis of **$ATP  \rightarrow ADP + P_i$**.
+  - **High-Energy Biotransformation**: Maximum usable cellular energy is liberated by the hydrolysis of **$ATP  → ADP + P_i$**.
   - **Respiratory Quotient (RQ)**: Ratio of $CO_2$ evolved to $O_2$ consumed, measured via **Ganong's respirometer**:
     - Carbohydrates: **1.0** | Proteins: **0.8** | Fats / Lipids: **0.7**
 
@@ -859,8 +859,8 @@ D. Sodium benzoate
   - **Renin-Angiotensin-Aldosterone System (RAAS)**:
     - Trigger: Drop in GFR, renal blood flow, or arterial pressure.
     - **Juxtaglomerular Cells (JG Cells)** of afferent arterioles secrete the proteolytic enzyme **Renin**.
-    - Renin cleaves plasma **Angiotensinogen** (made by liver) $\rightarrow$ **Angiotensin-I**.
-    - **Angiotensin Converting Enzyme (ACE)** in lung capillaries converts Angiotensin-I $\rightarrow$ **Angiotensin-II**.
+    - Renin cleaves plasma **Angiotensinogen** (made by liver) $→$ **Angiotensin-I**.
+    - **Angiotensin Converting Enzyme (ACE)** in lung capillaries converts Angiotensin-I $→$ **Angiotensin-II**.
     - Angiotensin-II is a potent arterial vasoconstrictor that elevates blood pressure and stimulates the adrenal cortex to secrete **Aldosterone**.
     - Aldosterone stimulates active $Na^+$ and water reabsorption in the DCT and collecting duct, restoring blood volume.
   - **Antidiuretic Hormone (ADH / Vasopressin)**:
@@ -2130,4 +2130,3 @@ D. Thrombin
 10. **HCl role**: Activates pepsinogen and kills microbes — protein digestion enzyme is pepsin, not HCl itself.
 
 ---
-

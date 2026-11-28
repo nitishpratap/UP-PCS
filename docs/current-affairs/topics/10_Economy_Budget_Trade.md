@@ -416,7 +416,7 @@ India around **rank 78**; Singapore at the top. Details → [Indices](07_Indices
 - Commercial ops from **15 June 2026**.
 - Full UP card → [UP Special](08_UP_Special.md).
 
-### Soft MSME day
+### World MSME Day (27 June)
 
 **World MSME Day** is **27 June**. Theme in coverage: Empowering MSMEs through Innovation and Sustainable Industrial Development.
 
@@ -1118,7 +1118,7 @@ India–UK trade deal **CETA** and companion **DCC** both started. Full card →
 - Most states share: **40%**.
 - Full card → [Schemes](02_Schemes_Policies.md).
 
-### Soft GST Day
+### GST Day (1 July) & Indirect Tax Milestones
 
 **1 July** is **GST Day** in India. GST started on **1 July 2017**.
 
@@ -1139,7 +1139,7 @@ Full easy cards → [Schemes](02_Schemes_Policies.md).
 ### I-Day economy facts
 
 - Semiconductor push: about **7–8** new plants in one–two years.
-- Soft link: Semicon 2.0 outlay **₹1,27,500 crore** (Cabinet July; guidelines notified around end-August) — full card → [Schemes](02_Schemes_Policies.md).
+- Policy synergy: India Semiconductor Mission 2.0 outlay **₹1,27,500 crore** (Cabinet July; guidelines notified around end-August) — full card → [Schemes](02_Schemes_Policies.md).
 - Nuclear capacity aim: **100 GW by 2047**.
 - AI skilling for **1 crore** youth.
 - Lakhpati Didi target: **6 crore**.
@@ -1155,12 +1155,12 @@ Parliament’s **Mines and Minerals (Development and Regulation) Amendment Act, 
 - Parent Act being amended: **MMDR Act, 1957**.
 - Core idea: States cannot levy fresh taxes/cess on mineral rights / mineral-bearing land except under conditions set by the **Centre**.
 - Aim in PIB-style notes: stable mineral taxation, support for critical minerals, lower input-cost uncertainty.
-- Soft link: National Critical Mineral Mission (approved earlier, outlay about **₹16,300 crore** to FY31) remains a related minerals push — do not merge the two names.
+- Upstream mining link: National Critical Minerals Mission (approved earlier, outlay about **₹16,300 crore** to FY31) remains a related minerals push — do not merge the two names.
 
 !!! trap "Easy wrong options"
  Saying states gained unlimited new mineral-tax power under the 2026 amendment. Calling MMDR a labour law.
 
-### Soft SVAMITVA memory from the speech
+### SVAMITVA Drone Survey & Rural Land Titling Milestones
 
 I-Day coverage recalled about **3.25 crore** families helped and assets worth about **₹140 lakh crore** unlocked under **SVAMITVA** using drones.
 
@@ -1176,7 +1176,7 @@ The **57th GST Council** meeting, earlier linked to mid-September, was moved to 
 - Chair: Union Finance Minister (**GST Council Chairperson**).
 - October agenda stress in official messaging: **process reforms** under **GST 2.0** (e-invoicing, invoice matching, input-tax-credit issues) — **not** a fresh broad rate-cut round.
 - Rate rationalisation was the earlier big slab story (teaching: simplified principal slabs after the 2025 rate exercise).
-- Soft forward link: Officers’ meetings before the Council (early October window in coverage).
+- Institutional timeline: GST Council agenda discussions before the Council (early October window in coverage).
 
 !!! trap
 Do not say the Council met on **12 September 2026** and cut rates again. That date was BRICS week; the Council moved to **October**.
@@ -1333,7 +1333,7 @@ D. Only 1
 
 **Logic:** Sugar export ban window.
 
-**Ans: C.** Economy CA soft fact. Trap: shifting end date to 31 March.
+**Ans: C.** Fiscal and economic timeline precision. Trap: shifting end date to 31 March.
 
 </details>
 
@@ -1592,7 +1592,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** SVAMITVA I-Day soft numbers.
+**Logic:** Official rural land titling and survey statistics.
 
 **Ans: C.** Both true.
 
@@ -1685,7 +1685,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Critical Mineral Mission soft link with MMDR.
+**Logic:** Critical mineral exploration and mining statutory linkages.
 
 **Ans: D.** Related but not same.
 

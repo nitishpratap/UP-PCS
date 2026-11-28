@@ -270,23 +270,13 @@ hide:
 
 1. **The Four Buddhist Councils Master Peg:**
    - **Places:** **R - V - P - K** (*"Raja Vaishali Ke Patliputra Ka Kashmir"*)
-     - **R**ajagriha $
-ightarrow$ **V**aishali $
-ightarrow$ **P**ataliputra $
-ightarrow$ **K**undalvana.
+     - **R**ajagriha  →  **V**aishali  →  **P**ataliputra  →  **K**undalvana.
    - **Kings:** **A - K - A - K**
-     - **A**jatashatru $
-ightarrow$ **K**alashoka $
-ightarrow$ **A**shoka $
-ightarrow$ **K**anishka.
+     - **A**jatashatru  →  **K**alashoka  →  **A**shoka  →  **K**anishka.
    - **Presidents:** **M - S - M - V**
-     - **M**ahakassapa $
-ightarrow$ **S**abakami $
-ightarrow$ **M**oggaliputta Tissa $
-ightarrow$ **V**asumitra.
+     - **M**ahakassapa  →  **S**abakami  →  **M**oggaliputta Tissa  →  **V**asumitra.
 2. **Buddha's Five Life Events & Symbols Chronology:**
-   - **B - R - E - S - D** $
-ightarrow$ **L - H - B - W - S**
+   - **B - R - E - S - D**  →  **L - H - B - W - S**
    - **B**irth = **L**otus & Bull
    - **R**enunciation = **H**orse
    - **E**nlightenment = **B**odhi Tree
@@ -294,9 +284,7 @@ ightarrow$ **L - H - B - W - S**
    - **D**eath = **S**tupa / Footprints
 3. **Jain Triratna (Three Jewels):**
    - **Mnemonic:** **K - F - C** (*"Know Faithfully the Conduct"*)
-   - **K**nowledge (Samyag Jnana) $
-ightarrow$ **F**aith (Samyag Darshana) $
-ightarrow$ **C**onduct (Samyag Charitra).
+   - **K**nowledge (Samyag Jnana)  →  **F**aith (Samyag Darshana)  →  **C**onduct (Samyag Charitra).
 4. **Parshvanatha vs Mahavira Vows:**
    - **Parshva (4 letters)** = Propounded **4 vows** (Ahimsa, Satya, Asteya, Aparigraha).
    - **Mahavira (added 1)** = Added **Brahmacharya** as the **5th vow**.

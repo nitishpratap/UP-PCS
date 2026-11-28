@@ -863,4 +863,3 @@ D. Varanasi
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

@@ -78,7 +78,9 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
 | **Highest ST Concentration (%)**: **Mizoram (94.4%)** / Lakshadweep (94.8%) | **Highest ST Absolute Numbers**: **Madhya Pradesh (1.53 Crore)** | **Trap**: MP has the most tribal citizens; Mizoram and Lakshadweep have the highest tribal percentage share. |
 | **Highest Literacy Religious Group**: **Jains (94.9%)** | **Highest Sex Ratio Religious Group**: **Christians (1,023)** | **Trap**: Jains are #1 in literacy; Christians are #1 in sex ratio (1,023 females per 1000 males). Sikhs have lowest sex ratio (903). |
 | **Main Worker**: Worked for $\mathbf{\ge 183	ext{ days}}$ (6 months) in reference year | **Marginal Worker**: Worked for $\mathbf{< 183	ext{ days}}$ in reference year | **Trap**: The exact threshold is 183 days (or 6 months). Working even 182 days classifies a person as a marginal worker. |
-| **Crude Literacy Rate**: $rac{	ext{Literates}}{	ext{Total Population}} 	imes 100$ | **Effective Literacy Rate**: $rac{	ext{Literates (7+)}}{	ext{Population Aged 7+}} 	imes 100$ | **Trap**: Standard official literacy in India is always the *Effective Literacy Rate* (excluding infants 0–6 years). |
+| **Crude Literacy Rate**: $
+rac{	ext{Literates}}{	ext{Total Population}} 	imes 100$ | **Effective Literacy Rate**: $
+rac{	ext{Literates (7+)}}{	ext{Population Aged 7+}} 	imes 100$ | **Trap**: Standard official literacy in India is always the *Effective Literacy Rate* (excluding infants 0–6 years). |
 | **Lowest Female Literacy State**: **Rajasthan (52.1%)** | **Lowest Overall Literacy State**: **Bihar (61.8%)** | **Trap**: Bihar has the lowest overall and male literacy, but Rajasthan has the lowest *female* literacy and widest gender gap (27.1%). |
 | **2nd Most Spoken Language in India**: **Bengali (8.03%)** | **3rd Most Spoken Language in India**: **Marathi (6.86%)** | **Trap**: In 2001, Telugu was 3rd. In 2011, Marathi surpassed Telugu (6.70%) to become the 3rd most spoken language. |
 | **UP Highest Overall Literacy**: **Gautam Buddha Nagar (80.12%)** | **UP Highest Female Literacy**: **Kanpur Nagar (75.05%)** | **Trap**: GB Nagar is highest overall, but Kanpur Nagar is highest in female literacy. |
@@ -163,12 +165,15 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
 
 #### B. Dependency Ratio Formulations
 - **Total Dependency Ratio (TDR)**:
-  $$	ext{TDR} = rac{	ext{Population (0–14)} + 	ext{Population (60+)}}{	ext{Working-Age Population (15–59)}} 	imes 100$$
+  $$	ext{TDR} = 
+rac{	ext{Population (0–14)} + 	ext{Population (60+)}}{	ext{Working-Age Population (15–59)}} 	imes 100$$
   - India's Total Dependency Ratio fell from **75.2%** in 2001 to **65.2%** in 2011, reflecting the expanding demographic dividend.
 - **Young Dependency Ratio (YDR)**:
-  $$	ext{YDR} = rac{	ext{Population (0–14)}}{	ext{Working-Age Population (15–59)}} 	imes 100$$
+  $$	ext{YDR} = 
+rac{	ext{Population (0–14)}}{	ext{Working-Age Population (15–59)}} 	imes 100$$
 - **Old-Age / Elderly Dependency Ratio (ODR)**:
-  $$	ext{ODR} = rac{	ext{Population (60+)}}{	ext{Working-Age Population (15–59)}} 	imes 100$$
+  $$	ext{ODR} = 
+rac{	ext{Population (60+)}}{	ext{Working-Age Population (15–59)}} 	imes 100$$
 
 #### C. Workforce & Economic Activity Classification in Census
 The Census of India classifies the total population into three broad economic categories based on work duration during the reference year:
@@ -187,7 +192,8 @@ The Census of India classifies the total population into three broad economic ca
 
 #### A. Effective Literacy Rate Definition
 In Indian census terminology, a person aged **7 years and above** who can both read and write with understanding in any language is considered **literate**. A person who can only read but cannot write is classified as illiterate.
-$$	ext{Effective Literacy Rate (\%)} = rac{	ext{Total Literate Population Aged 7+}}{	ext{Total Population Aged 7+}} 	imes 100$$
+$$	ext{Effective Literacy Rate (\%)} = 
+rac{	ext{Total Literate Population Aged 7+}}{	ext{Total Population Aged 7+}} 	imes 100$$
 *(Note: Prior to the 1991 Census, literacy was calculated for the population aged 5 years and above).*
 
 #### B. Literacy Disparities & Gender Gap
@@ -772,14 +778,19 @@ D. Mathura
 </details>
 
 20. What is the Total Dependency Ratio formula?
-A. $rac{	ext{Pop}(0-14)}{	ext{Pop}(15-59)} 	imes 100$  
-B. $rac{	ext{Pop}(60+)}{	ext{Pop}(15-59)} 	imes 100$  
-C. $rac{	ext{Pop}(0-14) + 	ext{Pop}(60+)}{	ext{Pop}(15-59)} 	imes 100$  
-D. $rac{	ext{Pop}(15-59)}{	ext{Total Pop}} 	imes 100$  
+A. $
+rac{	ext{Pop}(0-14)}{	ext{Pop}(15-59)} 	imes 100$  
+B. $
+rac{	ext{Pop}(60+)}{	ext{Pop}(15-59)} 	imes 100$  
+C. $
+rac{	ext{Pop}(0-14) + 	ext{Pop}(60+)}{	ext{Pop}(15-59)} 	imes 100$  
+D. $
+rac{	ext{Pop}(15-59)}{	ext{Total Pop}} 	imes 100$  
 <details>
 <summary>Show answer</summary>
 
-**Ans: C. $rac{	ext{Pop}(0-14) + 	ext{Pop}(60+)}{	ext{Pop}(15-59)} 	imes 100$**  
+**Ans: C. $
+rac{	ext{Pop}(0-14) + 	ext{Pop}(60+)}{	ext{Pop}(15-59)} 	imes 100$**  
 **Logic:** Total Dependency Ratio measures the ratio of dependent age groups (children under 15 plus seniors 60+) to the productive working-age population (15–59).
 </details>
 
@@ -866,4 +877,3 @@ D. Jains have the lowest sex ratio among all religious communities in India
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

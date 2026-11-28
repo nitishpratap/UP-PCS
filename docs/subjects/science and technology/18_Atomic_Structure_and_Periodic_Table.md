@@ -20,10 +20,10 @@
 1. **Subatomic Mass & Charge Hierarchy:**
    - **Electron:** Discovered by **J.J. Thomson (1897)** via cathode ray discharge tubes. Charge $= -1.602 \\times 10^{-19}\\text{ C}$; Mass $= 9.109 \\times 10^{-31}\\text{ kg} = 0.000548\\text{ u}$ (approx. **$1/1836\\text{th}$ of proton mass**). Charge-to-mass ratio ($e/m$) $= 1.7588 \\times 10^{11}\\text{ C/kg}$.
    - **Proton:** Observed as canal rays/anode rays by Eugen Goldstein (1886) and identified as the hydrogen nucleus by **Ernest Rutherford (1919)**. Charge $= +1.602 \\times 10^{-19}\\text{ C}$; Mass $= 1.6726 \\times 10^{-27}\\text{ kg} = 1.00727\\text{ u}$.
-   - **Neutron:** Discovered by **James Chadwick in 1932** by bombarding beryllium foils with alpha particles ($^9_4Be + ^4_2He \\to ^{12}_6C + ^1_0n$). Charge $= 0$ (neutral); Mass $= 1.6749 \\times 10^{-27}\\text{ kg} = 1.00866\\text{ u}$. **The neutron is the heaviest subatomic particle in an ordinary atom.**
+   - **Neutron:** Discovered by **James Chadwick in 1932** by bombarding beryllium foils with alpha particles ($^9_4Be + ^4_2He \→ ^{12}_6C + ^1_0n$). Charge $= 0$ (neutral); Mass $= 1.6749 \\times 10^{-27}\\text{ kg} = 1.00866\\text{ u}$. **The neutron is the heaviest subatomic particle in an ordinary atom.**
 2. **Rutherford's Gold Foil $\\alpha$-Scattering Experiment (1911):** Bombarded a thin gold foil ($100\\text{ nm}$ thick) with fast $\\alpha$-particles:
-   - Most $\\alpha$-particles passed straight through undeflected $\\implies$ **most of the atomic volume is empty space**.
-   - A few deflected at large angles, and roughly 1 in 20,000 bounced back ($180^\\circ$) $\\implies$ all positive charge and nearly all atomic mass is concentrated in a tiny central core called the **Nucleus**.
+   - Most $\\alpha$-particles passed straight through undeflected $\⇒$ **most of the atomic volume is empty space**.
+   - A few deflected at large angles, and roughly 1 in 20,000 bounced back ($180^\\circ$) $\⇒$ all positive charge and nearly all atomic mass is concentrated in a tiny central core called the **Nucleus**.
    - Nuclear diameter is $\\approx 10^{-15}\\text{ m}$ ($1\\text{ Fermi}$), whereas atomic diameter is $\\approx 10^{-10}\\text{ m}$ ($1\\text{ \\AA}$). The atom is $100,000\\text{ times larger}$ than its nucleus.
 3. **Bohr's Quantum Postulates (1913):**
    - Electrons revolve around the nucleus only in certain discrete, non-radiating circular orbits called **stationary states**.
@@ -32,7 +32,7 @@
    - Radiation is emitted or absorbed only when an electron jumps from one stationary orbit to another: $\\Delta E = E_2 - E_1 = h\\nu$.
 4. **Four Quantum Numbers:**
    - **Principal Quantum Number ($n = 1, 2, 3, \\dots$ / K, L, M, N):** Dictates main energy level, electron shell, and average distance from nucleus. Max electrons in shell $= 2n^2$.
-   - **Azimuthal / Orbital Angular Momentum ($l = 0\\text{ to } n-1$):** Dictates orbital shape ($l=0 \\to s$ spherical; $l=1 \\to p$ dumbbell; $l=2 \\to d$ double-dumbbell; $l=3 \\to f$ complex).
+   - **Azimuthal / Orbital Angular Momentum ($l = 0\\text{ to } n-1$):** Dictates orbital shape ($l=0 \→ s$ spherical; $l=1 \→ p$ dumbbell; $l=2 \→ d$ double-dumbbell; $l=3 \→ f$ complex).
    - **Magnetic Quantum Number ($m_l = -l\\text{ to } +l$):** Dictates spatial orientation of orbitals in 3D space. Number of orbitals in a subshell $= 2l + 1$.
    - **Spin Quantum Number ($m_s = +1/2\\text{ or } -1/2$):** Dictates intrinsic electron spin orientation (clockwise or counter-clockwise).
 5. **Aufbau Principle:** Electrons occupy orbitals of the **lowest available energy level first** before occupying higher levels. Governed by the **$(n + l)$ rule**:
@@ -52,7 +52,7 @@
     - *Ionic Radius Trend:* Among isoelectronic ions, **ionic radius decreases as positive nuclear charge ($Z$) increases**:
       $$N^{3-} (1.71\\text{ \\AA}) > O^{2-} (1.40\\text{ \\AA}) > F^- (1.33\\text{ \\AA}) > Na^+ (1.02\\text{ \\AA}) > Mg^{2+} (0.72\\text{ \\AA}) > Al^{3+} (0.53\\text{ \\AA})$$
 13. **Dobereiner's Law of Triads (1829):** Arranged elements in groups of three with similar chemical properties. The atomic weight of the middle element is approximately the arithmetic mean of the other two:
-    - Triad 1: Lithium ($7$), Sodium ($23$), Potassium ($39$) $\\to (7+39)/2 = 23$.
+    - Triad 1: Lithium ($7$), Sodium ($23$), Potassium ($39$) $\→ (7+39)/2 = 23$.
     - Triad 2: Calcium ($40$), Strontium ($88$), Barium ($137$).
     - Triad 3: Chlorine ($35.5$), Bromine ($80$), Iodine ($127$).
 14. **Newlands' Law of Octaves (1864):** English chemist John Newlands arranged elements in order of increasing atomic weight; every **eighth element showed properties similar to the first**, analogous to musical musical notes (Sa, Re, Ga, Ma...). **Valid only up to Calcium ($Z=20$)**.
@@ -84,7 +84,7 @@
 21. **Inner Transition Elements ($f$-block):** Placed in two separate rows at the bottom:
     - **Lanthanides (4f series):** 14 elements from Cerium ($Z=58$) to Lutetium ($Z=71$), following Lanthanum ($Z=57$).
     - **Actinides (5f series):** 14 elements from Thorium ($Z=90$) to Lawrencium ($Z=103$), following Actinium ($Z=89$). **All actinides are radioactive.**
-22. **Lanthanide Contraction:** The steady, progressive decrease in atomic and ionic radii of Lanthanide elements ($La^{3+} \\to Lu^{3+}$) with increasing atomic number.
+22. **Lanthanide Contraction:** The steady, progressive decrease in atomic and ionic radii of Lanthanide elements ($La^{3+} \→ Lu^{3+}$) with increasing atomic number.
     - *Cause:* Extremely poor shielding effect of diffused inner $4f$ electrons against increasing nuclear charge ($Z_{\\text{eff}}$), pulling the outer $6s$ shell inward.
     - *Consequence:* Elements of the 2nd and 3rd transition series have virtually identical atomic radii: **Zirconium ($Zr, 1.60\\text{ \\AA}$) and Hafnium ($Hf, 1.59\\text{ \\AA}$)**, and **Niobium ($Nb$) and Tantalum ($Ta$)**, making their chemical separation difficult.
 23. **Atomic Radius Periodic Trend:**
@@ -111,7 +111,7 @@
     - **Down a Group:** **Decreases**.
     - **Most Electronegative Element:** **Fluorine ($EN = 4.0$)**, followed by **Oxygen ($3.5$)**, **Nitrogen ($3.0$)**, and **Chlorine ($3.0$)**.
     - Least Electronegative / Most Electropositive: **Cesium / Francium ($0.7$)**.
-28. **Valency Across a Period:** Valency with respect to hydrogen increases from **$1\\text{ to } 4$ and then decreases back to $0$** ($NaH=1, MgH_2=2, AlH_3=3, SiH_4=4, PH_3=3, H_2S=2, HCl=1, Ar=0$). Valency with respect to oxygen increases from $1\\text{ to } 7$ ($Na_2O \\to Cl_2O_7$). Valency remains constant down a group.
+28. **Valency Across a Period:** Valency with respect to hydrogen increases from **$1\\text{ to } 4$ and then decreases back to $0$** ($NaH=1, MgH_2=2, AlH_3=3, SiH_4=4, PH_3=3, H_2S=2, HCl=1, Ar=0$). Valency with respect to oxygen increases from $1\\text{ to } 7$ ($Na_2O \→ Cl_2O_7$). Valency remains constant down a group.
 29. **Metallic vs Non-Metallic Character:**
     - Metallic character (electropositivity, ability to lose electrons) **decreases across a period** and **increases down a group**.
     - Non-metallic character (electronegativity, ability to gain electrons) **increases across a period** and **decreases down a group**.
@@ -151,7 +151,7 @@
 43. **Liquid Metal at Room Temperature:** **Mercury ($Hg$, atomic number 80)**. Has low melting point ($-38.83^\\circ\\text{C}$) due to relativistic contraction of the filled $6s^2$ shell resisting metallic bonding.
 44. **Best Electrical Conductors:** **Silver ($Ag$) > Copper ($Cu$) > Gold ($Au$) > Aluminum ($Al$)**. Silver is not used for domestic power lines solely due to high cost.
 45. **Poor Conductors Among Metals:** **Lead ($Pb$)** and **Mercury ($Hg$)** are the poorest conductors of heat and electricity among metals.
-46. **Alkali Metals Stored in Liquid:** Sodium ($Na$) and Potassium ($K$) react violently with atmospheric moisture and oxygen ($2Na + 2H_2O \\to 2NaOH + H_2 \\uparrow$ with explosive heat), catching fire. They are preserved by immersing in **kerosene oil**.
+46. **Alkali Metals Stored in Liquid:** Sodium ($Na$) and Potassium ($K$) react violently with atmospheric moisture and oxygen ($2Na + 2H_2O \→ 2NaOH + H_2 \\uparrow$ with explosive heat), catching fire. They are preserved by immersing in **kerosene oil**.
 47. **White Phosphorus Storage:** White phosphorus ($P_4$) has a very low ignition temperature ($30^\\circ\\text{C}$) and undergoes spontaneous combustion in air, emitting dense white smoke. It is **stored submerged under water** (in which it is insoluble).
 48. **Liquid Non-Metal:** **Bromine ($Br_2$, atomic number 35)** is the only non-metallic element that exists as a fuming reddish-brown liquid at room temperature ($25^\\circ\\text{C}$).
 49. **Non-Metal Exhibiting Metallic Luster:** **Iodine ($I_2$)** forms dark violet-black lustrous crystals that sublime upon gentle heating into violet vapors. **Diamond** and **Graphite** also exhibit distinctive luster.
@@ -164,7 +164,7 @@
 
 | Concept A | Concept B | Razor-Sharp Distinguishing Criteria & Common Traps |
 | :--- | :--- | :--- |
-| **Electron Affinity** | **Electronegativity** | Electron affinity is an **absolute thermodynamic energy released** when an electron is added to an isolated neutral gaseous atom ($X + e^- \\to X^-$; unit: $\\text{kJ/mol}$). Electronegativity is a **relative qualitative tendency** of a bonded atom to attract shared electron pairs in a chemical bond (dimensionless Pauling scale). Highest EA = **Chlorine**; Highest EN = **Fluorine**. |
+| **Electron Affinity** | **Electronegativity** | Electron affinity is an **absolute thermodynamic energy released** when an electron is added to an isolated neutral gaseous atom ($X + e^- \→ X^-$; unit: $\\text{kJ/mol}$). Electronegativity is a **relative qualitative tendency** of a bonded atom to attract shared electron pairs in a chemical bond (dimensionless Pauling scale). Highest EA = **Chlorine**; Highest EN = **Fluorine**. |
 | **Atomic Number ($Z$)** | **Mass Number ($A$)** | Atomic number ($Z$) equals the **number of protons** in the nucleus (defines the element; integer without units). Mass number ($A$) equals total count of nucleons (**protons + neutrons**). Atoms with same $Z$ and different $A$ are **Isotopes**; atoms with same $A$ and different $Z$ are **Isobars**. |
 | **Orbits (Bohr)** | **Orbitals (Wave Mechanics)** | Orbit is a deterministic 2D circular planar path of an electron around the nucleus (violates Heisenberg's Uncertainty Principle; max electrons $= 2n^2$). Orbital is a 3D probabilistic spatial region where probability of finding an electron is maximum ($>90\\%$; max electrons $= 2$). |
 | **Mendeleev's Law** | **Modern Periodic Law** | Mendeleev: Properties are periodic functions of **Atomic Weights**. Modern (Moseley): Properties are periodic functions of **Atomic Numbers ($Z$)**. Moseley resolved Mendeleev's cobalt-nickel and tellurium-iodine inversions. |
@@ -230,7 +230,7 @@
 | Milestone / Scientist | Year | Core Principle & Features | Key Examples / Anomalies |
 | :--- | :--- | :--- | :--- |
 | **Prout's Hypothesis** | 1815–16 | William Prout hypothesized that all atomic weights are exact whole-number multiples of hydrogen, considering hydrogen as the only fundamental unit (**protyle**). | Rejected as atomic weights of chlorine ($35.5$), etc., are fractional, though anticipates isotope mass numbers. |
-| **Dobereiner's Law of Triads** | 1829 | Johann Wolfgang Döbereiner arranged chemically similar elements in groups of three (**Triads**); the atomic weight of the middle element was approximately the arithmetic mean of the terminal two. | - Li ($7$), Na ($23$), K ($39$) $\to (7+39)/2 = 23$<br>- Ca ($40$), Sr ($88$), Ba ($137$) $\to (40+137)/2 = 88.5$<br>- Cl ($35.5$), Br ($80$), I ($127$) |
+| **Dobereiner's Law of Triads** | 1829 | Johann Wolfgang Döbereiner arranged chemically similar elements in groups of three (**Triads**); the atomic weight of the middle element was approximately the arithmetic mean of the terminal two. | - Li ($7$), Na ($23$), K ($39$) $→ (7+39)/2 = 23$<br>- Ca ($40$), Sr ($88$), Ba ($137$) $→ (40+137)/2 = 88.5$<br>- Cl ($35.5$), Br ($80$), I ($127$) |
 | **Newlands' Law of Octaves** | 1865 | John Newlands arranged elements by increasing atomic weight; every 8th element exhibited properties similar to the 1st, resembling musical octaves (Sa, Re, Ga, Ma, Pa, Dha, Ni). | Valid only up to **Calcium ($Z=20$)**; broke down for transition elements. |
 | **Lothar Meyer's Curve** | 1870 | Lothar Meyer plotted physical properties (specifically **atomic volume** = molar mass / solid density) against atomic weight; chemically similar elements occupied identical positions on the curve (alkali metals at peaks, halogens on ascending slopes, alkaline earth metals on descending slopes). | Contemporary with Mendeleev, but focused purely on physical curves rather than predictive tabular laws. |
 | **Mendeleev's Periodic Law** | 1869/1871 | Dmitri Mendeleev stated: *"Physical and chemical properties of elements are periodic functions of their **atomic weights**."* Arranged 63 known elements into **6 Periods** and **8 Groups** (subgroups A & B). Left predictive gaps: **Eka-Boron (Scandium)**, **Eka-Aluminium (Gallium)**, **Eka-Silicon (Germanium)**. | Anomalous pairs (deliberately inverted heavier before lighter): **$Co$ ($58.9$) before $Ni$ ($58.7$)**, and **$Te$ ($127.6$) before $I$ ($126.9$)** to keep chemical families aligned. |
@@ -248,7 +248,7 @@
 
 ### Table 3: Summary of Periodic Trends Across Periods and Down Groups
 
-| Periodic Property | Across a Period (Left to Right $\\to$) | Down a Group (Top to Bottom $\\downarrow$) | Physical Reason / Governing Mechanism |
+| Periodic Property | Across a Period (Left to Right $\→$) | Down a Group (Top to Bottom $\\downarrow$) | Physical Reason / Governing Mechanism |
 | :--- | :--- | :--- | :--- |
 | **Atomic Radius** | **Decreases** | **Increases** | $Z_{\\text{eff}}$ pulls shell closer across period; new shells added down group. |
 | **Ionization Energy ($IE$)**| **Increases** (with Be/B & N/O exceptions)| **Decreases** | Valence electrons held more tightly across; shielded further down. |
@@ -256,7 +256,7 @@
 | **Electronegativity ($EN$)**| **Increases** (Fluorine is 4.0) | **Decreases** | Smaller atomic radius exerts stronger pull on shared bonding pairs. |
 | **Metallic Character** | **Decreases** | **Increases** | Ease of losing valence electrons drops across and rises down. |
 | **Non-Metallic Character**| **Increases** | **Decreases** | Tendency to gain electrons rises across and drops down. |
-| **Basic Nature of Oxides**| **Decreases** (Basic $\\to$ Acidic) | **Increases** | Electropositive metals form basic oxides; non-metals form acidic. |
+| **Basic Nature of Oxides**| **Decreases** (Basic $\→$ Acidic) | **Increases** | Electropositive metals form basic oxides; non-metals form acidic. |
 
 ---
 
@@ -328,12 +328,12 @@
 ## 1.5 Master Analysis of Periodic Trends and Anomalies
 
 ### Core Trends Across Period vs Down Group
-- **Atomic Radius:** Decreases across period $\\to$; increases down group $\\downarrow$.
-- **Ionization Energy ($IE$):** Increases across period $\\to$; decreases down group $\\downarrow$.
+- **Atomic Radius:** Decreases across period $\→$; increases down group $\\downarrow$.
+- **Ionization Energy ($IE$):** Increases across period $\→$; decreases down group $\\downarrow$.
   - *Anomalies:* $Be > B$ (full $2s^2$) and $N > O$ (half-filled $2p^3$).
-- **Electron Affinity ($EA$):** Increases across period $\\to$; decreases down group $\\downarrow$.
+- **Electron Affinity ($EA$):** Increases across period $\→$; decreases down group $\\downarrow$.
   - *Anomaly:* **Chlorine has higher affinity than Fluorine** ($Cl > F > Br > I$) due to inter-electronic repulsions in tiny fluorine.
-- **Electronegativity ($EN$):** Increases across period $\\to$; decreases down group $\\downarrow$. Peak is **Fluorine (4.0)**.
+- **Electronegativity ($EN$):** Increases across period $\→$; decreases down group $\\downarrow$. Peak is **Fluorine (4.0)**.
 
 ---
 
@@ -2055,4 +2055,3 @@ Select the correct answer:
 | **Sodium Storage** | Storing sodium in water instead of kerosene. | Chemical safety trap. | Sodium explodes in contact with water; must be stored in **kerosene oil**. |
 
 ---
-

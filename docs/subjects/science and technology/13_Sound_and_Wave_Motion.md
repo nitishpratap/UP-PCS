@@ -211,7 +211,7 @@
 ### 5.4 Reflection, Echo and Reverberation
 1. **Echo Physics:**
    - Persistence of hearing is $0.1\text{ s}$. The reflected wave must return after $\ge 0.1\text{ s}$.
-   - Distance: $2d = v \cdot t \implies d = \frac{v \times 0.1}{2} = \frac{344 \times 0.1}{2} = 17.2\text{ m}$.
+   - Distance: $2d = v \cdot t ⇒ d = \frac{v \times 0.1}{2} = \frac{344 \times 0.1}{2} = 17.2\text{ m}$.
 2. **Reverberation:**
    - Prolongation of sound due to repetitive reflections in enclosed spaces. Controlled using Sabine's formula $T = 0.161 V / A$ by adding absorbent acoustic tiles, heavy drapes, and upholstered seating.
 
@@ -230,7 +230,7 @@
    - **Sky Waves:** Bounded by total internal reflection from the Ionosphere layer ($2 - 30\text{ MHz}$).
    - **Space Waves:** Line of sight; UHF ($300\text{ MHz} - 3\text{ GHz}$) passes through the ionosphere into space; used for satellite and line-of-sight communications.
 3. **Atmospheric Heat Engine:**
-   - Earth is heated from below: Sun emits shortwave radiation $\to$ Earth absorbs $\to$ Earth emits longwave infrared $\to$ Absorbed by greenhouse gases.
+   - Earth is heated from below: Sun emits shortwave radiation $→$ Earth absorbs $→$ Earth emits longwave infrared $→$ Absorbed by greenhouse gases.
 
 ---
 
@@ -2529,4 +2529,3 @@ Which of the following statements regarding FM (Frequency Modulation) is NOT cor
    - Transverse waves can exist on the **surface** of water due to surface tension and gravity, but **inside the bulk of water, only longitudinal waves can propagate**.
 
 ---
-

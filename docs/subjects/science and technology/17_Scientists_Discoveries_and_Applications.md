@@ -434,7 +434,7 @@ When the physical dimensions of a semiconductor or conductor approach the de Bro
   - An incoming photon with energy $h\nu = E_2 - E_1$ stimulates an excited electron to transition to a lower energy state, emitting a second identical photon having the exact same frequency, phase, direction, and polarization.
   - Requires **population inversion** (achieved through optical, electrical, or chemical pumping into a metastable state) within an optical resonant cavity.
 - **Core Beam Characteristics:**
-  1. *High Monochromaticity:* Extremely narrow spectral bandwidth ($\Delta \lambda \to 0$).
+  1. *High Monochromaticity:* Extremely narrow spectral bandwidth ($\Delta \lambda → 0$).
   2. *High Directionality & Collimation:* Negligible divergence over vast propagation distances.
   3. *High Temporal & Spatial Coherence:* All wave packets vibrate strictly in phase.
   4. *High Intensity:* Capability to focus immense optical energy onto diffraction-limited microscopic spots.
@@ -554,7 +554,7 @@ When the physical dimensions of a semiconductor or conductor approach the de Bro
 #### 3. Applied Metrology & Nuclear Technology Milestones
 - **Metric System Adoption in India:** The decimalized metric system was officially enforced on **1 April 1957** (introducing the *"Naya Paisa"* system of 100 paise to one rupee).
 - **Dry Cell (Leclanché Cell) Operation:**
-  - *Anode (Negative Electrode):* Zinc ($Zn$) outer metallic casing ($Zn \to Zn^{2+} + 2e^-$).
+  - *Anode (Negative Electrode):* Zinc ($Zn$) outer metallic casing ($Zn → Zn^{2+} + 2e^-$).
   - *Cathode (Positive Electrode):* Central carbon (graphite) rod surrounded by a porous paste of manganese dioxide ($MnO_2$) and carbon black.
   - *Electrolyte:* Moist paste of ammonium chloride ($NH_4Cl$) and zinc chloride ($ZnCl_2$).
 - **Timekeeping Mechanisms:**
@@ -10998,4 +10998,3 @@ Which of the pairs given above are correctly matched?
 | **Fissile Materials: Hiroshima vs Nagasaki** | Confusing the core fissile materials of the 1945 atomic bombs. | **Little Boy** (Hiroshima) used **Uranium-235**. **Fat Man** (Nagasaki) used **Plutonium-239**. |
 
 ---
-

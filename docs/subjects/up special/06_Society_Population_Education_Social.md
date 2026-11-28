@@ -924,4 +924,3 @@ D. 7
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

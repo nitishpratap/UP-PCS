@@ -530,7 +530,7 @@ D. 1-2-4-3
 - **3. Warangal (1309–1310):** Trans-Vindhyan expedition led by Malik Kafur against Kakatiya King Prataparudra Deva, who surrendered massive indemnity including the Koh-i-Noor diamond.
 
 **Key Exam Takeaway / Trap:**
-- Chronological sequence of Alauddin's campaigns: Northern hill-forts (Jaisalmer 1299 $\rightarrow$ Ranthambore 1301 $\rightarrow$ Chittor 1303 $\rightarrow$ Malwa 1305) always precede Southern trans-Vindhyan raids (Devagiri 1307–08 $\rightarrow$ Warangal 1309–10 $\rightarrow$ Dwarasamudra 1310 $\rightarrow$ Madurai 1311).
+- Chronological sequence of Alauddin's campaigns: Northern hill-forts (Jaisalmer 1299 $→$ Ranthambore 1301 $→$ Chittor 1303 $→$ Malwa 1305) always precede Southern trans-Vindhyan raids (Devagiri 1307–08 $→$ Warangal 1309–10 $→$ Dwarasamudra 1310 $→$ Madurai 1311).
 
 </details>
 

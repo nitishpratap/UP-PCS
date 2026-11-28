@@ -1,58 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 1 — Living World, Cell, Genetics and Biotechnology — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🔬 Science & Technology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 1 — Living World, Cell, Genetics and Biotechnology</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs
-
-| Year | Event / Fact | Must-Score Fact |
-|------|-------------|----------------------|
-| **2024** | Nobel Prize in Physiology or Medicine awarded to **Victor Ambros** and **Gary Ruvkun**. | Discovered **microRNA (miRNA)** and its role in post-transcriptional gene regulation; miRNA silences mRNA after transcription. |
-| **2025** | Nobel Prize in Physiology or Medicine awarded to **Mary E. Brunkow**, **Fred Ramsdell**, and **Shimon Sakaguchi**. | Discovered mechanisms of **peripheral immune tolerance** mediated by regulatory T cells ($T_{reg}$), preventing autoimmune attack. |
-| **2025** | **GenomeIndia Project** completed by Department of Biotechnology (DBT). | Sequenced **10,000 whole genomes** across **83 distinct population groups**; housed at Indian Biological Data Centre (IBDC), Faridabad. |
-| **2025** | Ministry of Agriculture approved commercial release of **two genome-edited rice varieties** developed by ICAR-IARI. | Utilise **SDN-1 / SDN-2** CRISPR edits; exempt from strict GMO transgenic rules under Rule 20 of Environment Protection Act 1989. |
-| **Current Status** | **Bt cotton** remains the **only** transgenic commercial crop approved for cultivation in India (approved by GEAC in **2002**). | Bt brinjal (moratorium 2010) and DMH-11 GM mustard are not cleared for unrestricted farmer-level commercial cultivation. |
-
----
-
-
-### Comparative Matrix: Concept A ↔ Concept B ↔ Core Distinguishing Fact
-
-| Concept A | Concept B | Core Distinguishing Fact | Hindi Key |
-|-----------|-----------|-------------------------------|-----------|
-| **Pedology** | **Edaphology** | Study of soil origin, morphology & pedogenesis vs study of soil's influence on living plants and crops | मृदा विज्ञान / एडाफोलॉजी |
-| **Bionics** | **Bionomics** | Applying biological systems to engineering & technology vs study of organism in its natural habitat (ecology) | बायोनिक्स / बायोनोमिक्स |
-| **Lamarckism** | **Darwinism** | Inheritance of acquired characters via use/disuse vs survival of the fittest via heritable natural selection | लैमार्कवाद / डार्विनवाद |
-| **Archaeopteryx** | **Modern Bird** | Connecting link having teeth, clawed digits and long bony tail vs toothless horny beak and fused tail (pygostyle) | आर्कियोप्टेरिक्स / आधुनिक पक्षी |
-| **Cro-Magnon Man** | **Neanderthal Man** | 1600 cc brain, prominent chin, direct modern ancestor vs robust heavy brow-ridge, extinct archaic human | क्रो-मैग्नॉन / निएंडरथल मानव |
-| **Apiculture** | **Sericulture** | Honeybee rearing for honey, wax and pollination vs silkworm rearing on mulberry for natural silk yarn | मधुमक्खी पालन / रेशम कीट पालन |
-| **Horticulture** | **Olericulture** | Broad cultivation of fruits, vegetables, flowers and plantation vs specific cultivation of non-woody vegetable crops | उद्यान विज्ञान / शाकभाजी विज्ञान |
-| **Prokaryote** | **Eukaryote** | 70S ribosomes, nucleoid, no membrane organelles vs 80S ribosomes, true membrane nucleus | प्रोकैरियोटिक / यूकैरियोटिक |
-| **Plant Cell** | **Animal Cell** | Cellulose cell wall, large central vacuole, plastids vs centrosome/centrioles, lysosomes, no cell wall | पादप कोशिका / जन्तु कोशिका |
-| **Mitosis** | **Meiosis** | Somatic cells, 1 division, 2 diploid daughter cells, no crossing over vs germ cells, 2 divisions, 4 haploid cells, crossing over | समसूत्री / अर्धसूत्री विभाजन |
-| **Pachytene** | **Diplotene** | Crossing over occurs via recombinase enzyme vs Chiasmata become visible, dissolution of synaptonemal complex | पैकाइटीन / डिप्लोटीन |
-| **Incomplete Dominance** | **Codominance** | Phenotypic blending (Red $\times$ White = Pink snapdragon) vs simultaneous distinct expression (AB blood group) | अपूर्ण प्रभाविता / सह-प्रभाविता |
-| **Pleiotropy** | **Polygenic Inheritance** | One single gene controls multiple traits (PKU) vs multiple genes control one single trait (skin colour) | एकप्रभाविता / बहुजीनी वंशागति |
-| **Sickle-cell Anaemia** | **Thalassemia** | Qualitative defect in haemoglobin (Valine replaces Glutamic acid) vs quantitative defect (reduced synthesis of globin chains) | सिकल सेल एनीमिया / थैलेसीमिया |
-| **Turner Syndrome** | **Klinefelter Syndrome** | $45, XO$ (monosomy, phenotypic female, 0 Barr bodies) vs $47, XXY$ (trisomy, phenotypic male, 1 Barr body) | टर्नर / क्लाइनफेल्टर सिंड्रोम |
-| **Restriction Enzyme** | **DNA Ligase** | Molecular scissors (cleaves phosphodiester bonds at palindromes) vs molecular glue (joins DNA fragments) | रेस्ट्रिक्शन एंजाइम / डीएनए लाइगेस |
-| **Southern Blotting** | **Western Blotting** | Detects specific DNA sequences vs detects specific proteins using antibodies (Mnemonic: SNOW DROP) | सदर्न / वेस्टर्न ब्लॉटिंग |
-| **Bt Cotton** | **Golden Rice** | Insect resistance (*cry* genes from *Bacillus thuringiensis*) vs nutritional enrichment ($\beta$-carotene / Vitamin A precursor) | बीटी कपास / गोल्डन राइस |
-| **Exotic Transgenic (Bt)** | **SDN-1 / SDN-2 Gene Editing** | Introduces foreign exogenous DNA from other species vs targeted precise edits without foreign DNA insertion | ट्रांसजेनिक / जीन एडिटिंग |
-
----
-
-### Key Biological Scientists & Landmark Milestones
+## Table 1: Key Biological Scientists & Landmark Milestones
 
 | Scientist | Milestone / Contribution | Direct Must-Score |
 |-----------|--------------------------|------------------|
@@ -79,7 +27,7 @@ hide:
 
 ---
 
-### Master Table: Subdivisions & Specialized Branches of Biology
+## Table 2: Subdivisions & Specialized Branches of Biology
 
 | Branch | Exact Scope & Definition | Key Must-Score / Pioneer |
 |--------|--------------------------|-------------------------|
@@ -139,7 +87,7 @@ hide:
 
 ---
 
-### Master Table: Agricultural, Biological & Culture Terminologies
+## Table 3: Agricultural, Biological & Culture Terminologies
 
 | Terminology / Culture | Target Organism / Commodity | Practical Scope, Key Products & Key Highlights |
 |-----------------------|-----------------------------|-------------------------------------------------|
@@ -172,8 +120,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Historical Theory / Concept ↔ Pioneer Scientist ↔ Landmark Work / Organism Studied
+## Table 4: Historical Theory / Concept — Pioneer Scientist — Landmark Work / Organism Studied
 
 | Historical Theory / Concept | Pioneer Scientist(s) | Landmark Work / Organism Studied |
 |-----------------------------|----------------------|----------------------------------|
@@ -188,8 +135,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Kingdom ↔ Cell Type ↔ Nuclear Envelope
+## Table 5: Kingdom — Cell Type — Nuclear Envelope
 
 | Kingdom | Cell Type | Nuclear Envelope | Cell Wall | Mode of Nutrition | Key Examples |
 |---------|-----------|------------------|-----------|-------------------|--------------|
@@ -201,8 +147,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Feature ↔ Prokaryotic Cell ↔ Eukaryotic Cell
+## Table 6: Feature — Prokaryotic Cell — Eukaryotic Cell
 
 | Feature | Prokaryotic Cell (e.g. Bacteria, BGA) | Eukaryotic Cell (e.g. Plant, Animal, Fungi) |
 |---------|--------------------------------------|---------------------------------------------|
@@ -217,8 +162,7 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Character ↔ Dominant Trait ↔ Recessive Trait
+## Table 7: Character — Dominant Trait — Recessive Trait
 
 | Character | Dominant Trait (प्रभावी) | Recessive Trait (अप्रभावी) | Chromosome Location |
 |-----------|------------------------|---------------------------|---------------------|
@@ -232,12 +176,11 @@ hide:
 
 ---
 
-
-### Comparative Matrix: Disorder ↔ Inheritance Pattern ↔ Molecular Cause / Biochemical Defect
+## Table 8: Disorder — Inheritance Pattern — Molecular Cause / Biochemical Defect
 
 | Disorder | Inheritance Pattern | Molecular Cause / Biochemical Defect | Clinical Symptoms |
 |----------|-------------------|--------------------------------------|-------------------|
-| **Sickle-cell Anaemia** | Autosomal Recessive (Chromosome 11) | Point mutation replacing **Glutamic acid with Valine** at position 6 of $\beta$-globin chain ($GAG \rightarrow GUG$) | RBCs become sickle-shaped under low $O_2$, block capillaries; heterozygotes ($Hb^A Hb^S$) are resistant to Falciparum malaria |
+| **Sickle-cell Anaemia** | Autosomal Recessive (Chromosome 11) | Point mutation replacing **Glutamic acid with Valine** at position 6 of $\beta$-globin chain ($GAG → GUG$) | RBCs become sickle-shaped under low $O_2$, block capillaries; heterozygotes ($Hb^A Hb^S$) are resistant to Falciparum malaria |
 | **Haemophilia (Bleeder's Disease)** | X-linked Recessive | Deficiency of blood clotting **Factor VIII** (Haemophilia A, 80%) or **Factor IX** (Haemophilia B / Christmas disease) | Prolonged, non-stop bleeding from minor cuts; famous in European royal families tracing to Queen Victoria |
 | **Colour Blindness (Daltonism)** | X-linked Recessive | Defect in red or green cone photopigments of the retina | Inability to distinguish red and green; affects ~8% of human males and only ~0.4% of females |
 | **Phenylketonuria (PKU)** | Autosomal Recessive (Chromosome 12) | Lack of the hepatic enzyme **Phenylalanine Hydroxylase**, causing phenylalanine accumulation | Phenylalanine converts to phenylpyruvic acid; accumulates in brain causing severe mental retardation; excreted in urine |
@@ -247,259 +190,3 @@ hide:
 | **Cystic Fibrosis** | Autosomal Recessive (Chromosome 7) | Mutation in CFTR gene (chloride channel) | Thick sticky mucus clogs lungs and pancreatic ducts; chronic respiratory infections |
 
 ---
-
-## Bilingual Terminology -- Cell, Genetics and Biotechnology
-
-| English Term | Hindi Term | Key Anchor |
-|---|---|---|
-| **Cell** (कोशिका) | कोशिका | Basic structural and functional unit of life |
-| **Prokaryotic Cell** (प्रोकैरियोटिक कोशिका) | आदिकोशिकीय | No membrane-bound nucleus; e.g., bacteria, cyanobacteria |
-| **Eukaryotic Cell** (यूकैरियोटिक कोशिका) | सुकोशिकीय | Membrane-bound nucleus; plants, animals, fungi, protists |
-| **Cell Wall** (कोशिका भित्ति) | कोशिका भित्ति | Cellulose (plants), Chitin (fungi), Peptidoglycan (bacteria) |
-| **Cell Membrane** (कोशिका झिल्ली) | कोशिका झिल्ली | Fluid mosaic model; semi-permeable phospholipid bilayer |
-| **Nucleus** (केन्द्रक) | केन्द्रक / नाभिक | Control centre of cell; contains chromosomes and DNA |
-| **Mitochondria** (माइटोकॉन्ड्रिया) | माइटोकॉन्ड्रिया | "Powerhouse of cell"; ATP synthesis via cellular respiration |
-| **Chloroplast** (हरितलवक) | हरितलवक / क्लोरोप्लास्ट | Site of photosynthesis; contains chlorophyll; has own circular DNA |
-| **Ribosome** (राइबोसोम) | राइबोसोम | Site of protein synthesis; 70S (prokaryote), 80S (eukaryote) |
-| **Endoplasmic Reticulum** (अन्तःप्रद्रव्यी जालिका) | अन्तःप्रद्रव्यी जालिका | Rough ER = protein transport; Smooth ER = lipid synthesis |
-| **Golgi Body** (गॉल्जी काय) | गॉल्जी काय | "Post Office of cell"; processes and packages proteins/lipids |
-| **Lysosome** (लाइसोसोम) | लाइसोसोम | "Suicide bag"; contains digestive enzymes; autophagy |
-| **Vacuole** (रिक्तिका) | रिक्तिका | Storage organelle; large central vacuole in plant cells |
-| **Chromosome** (गुणसूत्र) | गुणसूत्र | Thread-like structures carrying genes; DNA + histone proteins |
-| **Gene** (जीन) | जीन | Unit of heredity; segment of DNA encoding a protein |
-| **DNA** (डीऑक्सीराइबोन्यूक्लिक अम्ल) | डीऑक्सीराइबोन्यूक्लिक अम्ल | Double helix; deoxyribose sugar; bases ATGC |
-| **RNA** (राइबोन्यूक्लिक अम्ल) | राइबोन्यूक्लिक अम्ल | Single stranded; ribose sugar; uracil replaces thymine |
-| **Mitosis** (समसूत्री विभाजन) | समसूत्री विभाजन | Cell division for growth; 2 identical daughter cells; PMAT |
-| **Meiosis** (अर्धसूत्री विभाजन) | अर्धसूत्री विभाजन | Reduction division; 4 haploid cells; genetic recombination |
-| **Mutation** (उत्परिवर्तन) | उत्परिवर्तन | Permanent change in DNA sequence; basis of evolution |
-| **Genetic Engineering** (आनुवंशिक अभियांत्रिकी) | आनुवंशिक अभियांत्रिकी | Deliberate modification of organism's genome |
-| **Recombinant DNA** (पुनर्संयोजित डीएनए) | पुनर्संयोजित डीएनए | DNA formed by combining DNA from different sources |
-| **Biotechnology** (जैव-प्रौद्योगिकी) | जैव-प्रौद्योगिकी | Use of living organisms/systems for products and services |
-| **Plasmid** (प्लाज्मिड) | प्लाज्मिड | Small circular DNA in bacteria; used as cloning vector |
-| **Restriction Enzyme** (प्रतिबंध एंजाइम) | प्रतिबंध एंजाइम | "Molecular scissors"; cuts DNA at specific sequences |
-| **PCR** (पॉलीमरेज श्रृंखला अभिक्रिया) | पॉलीमरेज श्रृंखला अभिक्रिया | Amplifies specific DNA segments; invented by Kary Mullis (1983) |
-| **CRISPR-Cas9** (क्रिस्पर-कैस9) | जीनोम संपादन तकनीक | Genome editing tool; 2020 Nobel Chemistry (Charpentier & Doudna) |
-| **Clone** (क्लोन) | क्लोन | Genetically identical organism produced asexually |
-| **Transgenic Organism** (ट्रांसजेनिक जीव) | पारजीनी जीव | Organism with foreign gene inserted into its genome |
-| **Bt Crop** (बीटी फसल) | बीटी फसल | Carries Bacillus thuringiensis gene for insect resistance |
-| **Stem Cell** (मूल कोशिका) | मूल कोशिका / स्टेम सेल | Undifferentiated cell that can become any cell type |
-| **Genome** (जीनोम) | जीनोम | Complete set of genetic information of an organism |
-| **Human Genome Project** (मानव जीनोम परियोजना) | मानव जीनोम परियोजना | Completed 2003; mapped all ~3 billion base pairs of human DNA |
-| **Bioremediation** (जैव-निराकरण) | जैव-उपचारण | Use of microorganisms to clean up pollution |
-
----
-
-## One-Liner Revision -- Cell, Genetics and Biotechnology
-
-| # | Fast Fact |
-|---|---|
-| 1 | Cell theory = Schleiden (1838) + Schwann (1839) + Virchow (1855) |
-| 2 | Smallest cell = Mycoplasma (0.1-0.3 micron); Largest single cell = Ostrich egg |
-| 3 | Prokaryote = **NO nucleus**, NO membrane-bound organelles; e.g., bacteria |
-| 4 | Eukaryote = **TRUE nucleus** + membrane-bound organelles; e.g., plants, animals |
-| 5 | Mitochondria = "Powerhouse of cell" (ATP synthesis) |
-| 6 | Chloroplast = "Kitchen of cell" (photosynthesis); has own DNA + 70S ribosomes |
-| 7 | Ribosome: Prokaryote = **70S** (50S+30S); Eukaryote = **80S** (60S+40S) |
-| 8 | Golgi body = "Post Office / Traffic police" of cell (protein packaging and dispatch) |
-| 9 | Lysosome = "Suicide bag" (autolysis); contains hydrolytic enzymes |
-| 10 | DNA bases: **A-T** (adenine-thymine) and **G-C** (guanine-cytosine) |
-| 11 | RNA has **Uracil** instead of Thymine; ribose sugar instead of deoxyribose |
-| 12 | DNA double helix discovered by **Watson and Crick** (1953); X-ray by Rosalind Franklin |
-| 13 | Human chromosomes = **46** (23 pairs); sex chromosomes = XY (male), XX (female) |
-| 14 | Mitosis = 2 identical daughter cells (diploid); for growth and repair |
-| 15 | Meiosis = 4 haploid daughter cells; for gamete formation; crossing over in Prophase I |
-| 16 | Mutation = permanent change in DNA; caused by radiation, chemicals, viruses |
-| 17 | Restriction enzymes = "Molecular scissors"; EcoRI is most famous (cuts at GAATTC) |
-| 18 | PCR invented by **Kary Mullis (1983)**; Nobel Chemistry 1993 |
-| 19 | First recombinant DNA = Cohen and Boyer (1973); using EcoRI |
-| 20 | First transgenic plant = tobacco (1983); first transgenic animal = mouse |
-| 21 | Dolly the sheep = first cloned mammal from adult somatic cell (Wilmut, 1996, UK) |
-| 22 | Bt gene from **Bacillus thuringiensis**; Bt crops resist Lepidoptera/Coleoptera pests |
-| 23 | Human Genome Project completed = **April 2003** (~3.2 billion base pairs, ~20,000-25,000 genes) |
-| 24 | CRISPR-Cas9 = Nobel Chemistry **2020** (Emmanuelle Charpentier + Jennifer Doudna) |
-| 25 | Golden Rice = transgenic rice with beta-carotene gene; developed to address Vitamin A deficiency |
-| 26 | Insulin produced by GM bacteria = **Humulin** (Eli Lilly, 1982); first biotech drug |
-| 27 | Chakrabarty's superbug (1980) = 1st GMO to get US patent; *Pseudomonas putida* |
-| 28 | RNA interference (RNAi) = Nobel 2006 (Fire and Mello); gene silencing mechanism |
-| 29 | Stem cells: Totipotent (zygote) > Pluripotent (embryo) > Multipotent (adult) |
-| 30 | Bioremediation = microorganisms clean pollutants; Chakrabarty's *Pseudomonas* = oil spill |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Key Specialized Biological Branches:
-- **Exam Anchor:** Key Agricultural & Applied Culture Terminologies:
-- **Exam Anchor:** Origin of Life (Oparin-Haldane Hypothesis):
-- **Exam Anchor:** The Primitive Earth Atmosphere:
-- **Exam Anchor:** The Miller-Urey Experiment (1953):
-- **Exam Anchor:** Geological Chronology of Cenozoic Epochs (Oldest to Most Recent):
-- **Exam Anchor:** Lamarckism (Theory of Inheritance of Acquired Characteristics):
-- **Exam Anchor:** Darwinism (Theory of Natural Selection):
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Which blotting technique is used specifically for the identification and analysis of RNA molecules?
-A. Southern blotting  
-B. Western blotting  
-C. Northern blotting  
-D. Eastern blotting  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Southern blotting is for DNA; Northern blotting is for RNA; Western blotting is for Proteins (Mnemonic: SNOW DROP).
-
-**Ans: C.** Northern blotting
-</details>
-
-**Q2.**
-
-A human female with Turner syndrome exhibits which of the following karyotypic configurations and number of Barr bodies?
-A. $47, XXY$ and 1 Barr body  
-B. $45, XO$ and 0 Barr bodies  
-C. $47, XXX$ and 2 Barr bodies  
-D. $46, XX$ and 1 Barr body  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Turner syndrome is monosomy of the sex chromosome ($45, XO$).
-
-**Ans: B.** $45, XO$ and 0 Barr bodies
-</details>
-
-**Q3.**
-
-Which of the following enzymes is universally referred to as "molecular scissors" in recombinant DNA technology?
-A. DNA Polymerase  
-B. DNA Ligase  
-C. Restriction Endonuclease  
-D. Reverse Transcriptase  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Restriction endonucleases cleave DNA at specific palindromic recognition sites and are termed molecular scissors.
-
-**Ans: C.** Restriction Endonuclease
-</details>
-
-**Q4.**
-
-Golden Rice is a genetically engineered crop developed primarily to combat deficiency of:
-A. Vitamin C  
-B. Vitamin A  
-C. Vitamin D  
-D. Iron  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Golden Rice is genetically modified with genes from daffodil/maize and Erwinia to biosynthesise $\beta$-carotene, a dietary precursor of Vitamin A, combating xerophthalmia and nutritional blindness.
-
-**Ans: B.** Vitamin A
-</details>
-
-**Q5.**
-
-An individual with Klinefelter syndrome possesses which of the following characteristics?
-A. Sterile male with gynaecomastia and $47, XXY$ karyotype  
-B. Sterile female with webbed neck and $45, XO$ karyotype  
-C. Normal fertile male with $47, XYY$ karyotype  
-D. Female with severe mental retardation and $47, 21+1$ karyotype  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Klinefelter syndrome ($47, XXY$) affects males, characterised by testicular atrophy, sterility, tall stature, and breast development (gynaecomastia).
-
-**Ans: A.** Sterile male with gynaecomastia and $47, XXY$ karyotype
-</details>
-
-**Q6.**
-
-The phenomenon wherein a single gene influences multiple unrelated phenotypic traits is called:
-A. Polygenic inheritance  
-B. Epistasis  
-C. Pleiotropy  
-D. Codominance  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Pleiotropy occurs when a single gene mutation produces multiple phenotypic effects, such as in phenylketonuria and sickle-cell disease.
-
-**Ans: C.** Pleiotropy
-</details>
-
-**Q7.**
-
-Which of the following is an example of an organelle lacking any surrounding membrane?
-A. Lysosome  
-B. Peroxisome  
-C. Ribosome  
-D. Vacuole  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Ribosomes and centrioles are non-membranous ribonucleoprotein/protein structures.
-
-**Ans: C.** Ribosome
-</details>
-
-**Q8.**
-
-The red colour of ripe tomatoes and watermelons is primarily due to which plastid pigment?
-A. Chlorophyll $b$  
-B. Lycopene  
-C. Anthocyanin  
-D. Betanin  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Lycopene is a red carotenoid pigment stored in chromoplasts of ripe tomatoes, watermelons, and red guavas.
-
-**Ans: B.** Lycopene
-</details>
-
-**Q9.**
-
-First clinical gene therapy was administered in 1990 to treat a child suffering from:
-A. Cystic fibrosis  
-B. Adenosine Deaminase (ADA) deficiency  
-C. Haemophilia A  
-D. Phenylketonuria  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The first clinical gene therapy was conducted in 1990 by French Anderson and Michael Blaese on 4-year-old Ashanti DeSilva to treat Severe Combined Immunodeficiency (SCID) caused by ADA deficiency.
-
-**Ans: B.** Adenosine Deaminase (ADA
-</details>
-
-**Q10.**
-
-The "Superbug" developed by Dr. Ananda Mohan Chakrabarty for bioremediation of marine oil spills is a genetically modified strain of:
-A. *Bacillus thuringiensis*  
-B. *Escherichia coli*  
-C. *Pseudomonas putida*  
-D. *Agrobacterium tumefaciens*  
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Pseudomonas putida.
-
-**Ans: C.** Pseudomonas putida
-</details>

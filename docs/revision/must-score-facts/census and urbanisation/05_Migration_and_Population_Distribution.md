@@ -134,10 +134,10 @@ hide:
 
 | Density Type | Exact Mathematical Formula | Numerator | Denominator | Real-World Economic & Analytical Purpose |
 | :--- | :--- | :--- | :--- | :--- |
-| **Arithmetic Population Density** | $rac{	ext{Total Population}}{	ext{Total Geographical Area}}$ | Total headcount of people in the territory | Total land area (including barren, forest, urban, and arable land) in km² | Crude, universally reported standard density. (India 2011 = **382 persons / km²**; UP = **829 / km²**). |
-| **Physiological Density (Nutritional Density)** | $rac{	ext{Total Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Total population of the country | Only the net arable / cultivated agricultural land area | Measures true population pressure on food-producing arable land. Crucial for assessing carrying capacity. |
-| **Agricultural Density** | $rac{	ext{Total Agricultural Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Farmers + Cultivators + Agricultural Labourers | Only the net cultivated land area | Measures land-man ratio among farming workers. High agricultural density indicates severe disguised unemployment. |
-| **Economic Density** | $rac{	ext{Total Population}}{	ext{Total Economic Resources / Wealth Index}}$ | Total population | Monetary index of total productive capital and natural resource capacity | Reflects standard of living and resource adequacy relative to population. |
+| **Arithmetic Population Density** | $ rac{	ext{Total Population}}{	ext{Total Geographical Area}}$ | Total headcount of people in the territory | Total land area (including barren, forest, urban, and arable land) in km² | Crude, universally reported standard density. (India 2011 = **382 persons / km²**; UP = **829 / km²**). |
+| **Physiological Density (Nutritional Density)** | $ rac{	ext{Total Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Total population of the country | Only the net arable / cultivated agricultural land area | Measures true population pressure on food-producing arable land. Crucial for assessing carrying capacity. |
+| **Agricultural Density** | $ rac{	ext{Total Agricultural Population}}{	ext{Net Cultivated / Arable Land Area}}$ | Farmers + Cultivators + Agricultural Labourers | Only the net cultivated land area | Measures land-man ratio among farming workers. High agricultural density indicates severe disguised unemployment. |
+| **Economic Density** | $ rac{	ext{Total Population}}{	ext{Total Economic Resources / Wealth Index}}$ | Total population | Monetary index of total productive capital and natural resource capacity | Reflects standard of living and resource adequacy relative to population. |
 
 ---
 

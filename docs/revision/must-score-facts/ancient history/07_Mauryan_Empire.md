@@ -304,9 +304,7 @@ c. 250 BCE ── Third Buddhist Council at Pataliputra (Moggaliputta Tissa; Abh
 
 1. **Mauryan Imperial Big Three Succession:**
    - **Mnemonic:** **C - B - A**
-   - **Order:** **C**handragupta Maurya (321 BCE) $
-ightarrow$ **B**indusara (297 BCE) $
-ightarrow$ **A**shoka (268 BCE).
+   - **Order:** **C**handragupta Maurya (321 BCE)  →  **B**indusara (297 BCE)  →  **A**shoka (268 BCE).
 2. **Kautilya's Saptanga Theory (Seven Limbs of State):**
    - **Mnemonic:** **S - A - J - D - K - D - M**
    - **S**wami (King / Head)
@@ -317,10 +315,8 @@ ightarrow$ **A**shoka (268 BCE).
    - **D**anda (Army & Justice / Brain)
    - **M**itra (Allies / Ears)
 3. **Mauryan Treasury vs Revenue Pair:**
-   - **Samaharta** = **S - R** $
-ightarrow$ **S**ums **R**evenue (Assesses taxes and plans budget).
-   - **Sannidhata** = **S - T** $
-ightarrow$ **S**tores in **T**reasury (Custody of state vaults and granaries).
+   - **Samaharta** = **S - R**  →  **S**ums **R**evenue (Assesses taxes and plans budget).
+   - **Sannidhata** = **S - T**  →  **S**tores in **T**reasury (Custody of state vaults and granaries).
 4. **The Five Hellenistic Kings of Major Rock Edict XIII:**
    - **A - P - A - M - A** (*"All Pious Ashokan Missions Abroad"*)
    - **A**ntiochus II Theos (Syria)
@@ -329,16 +325,11 @@ ightarrow$ **S**tores in **T**reasury (Custody of state vaults and granaries).
    - **M**agas (Cyrene)
    - **A**lexander (Epirus)
 5. **The Five Mauryan Provinces & Capitals:**
-   - North $
-ightarrow$ **Taxila**
-   - West $
-ightarrow$ **Ujjain**
-   - South $
-ightarrow$ **Suvarnagiri**
-   - East $
-ightarrow$ **Tosali**
-   - Central $
-ightarrow$ **Pataliputra**
+   - North  →  **Taxila**
+   - West  →  **Ujjain**
+   - South  →  **Suvarnagiri**
+   - East  →  **Tosali**
+   - Central  →  **Pataliputra**
 
 
 ## 🎯 High-Yield PYQ Drill (UPPCS & UP RO/ARO)

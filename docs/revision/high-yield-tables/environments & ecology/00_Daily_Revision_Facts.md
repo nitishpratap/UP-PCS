@@ -1,19 +1,6 @@
----
-hide:
-  - toc
----
-
 # Daily Read — High-Yield Revision Facts (Environment & Ecology) — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🌿 Environment & Ecology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Daily Read — High-Yield Revision Facts (Environment & Ecology)</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-## 1. Core Environmental Legislation in India (Exact Years & Articles)
+## Table 1: 1. Core Environmental Legislation in India (Exact Years & Articles)
 
 | Legislation / Policy Name | Year of Enactment | Constitutional Backing / Key Mandate | Landmark Institutional Outcome |
 |---|---|---|---|
@@ -32,7 +19,7 @@ hide:
 
 ---
 
-## 2. Environmental Movements in India (Pioneers & Locations)
+## Table 2: 2. Environmental Movements in India (Pioneers & Locations)
 
 | Movement | Year & Place | Key Leaders / Activists | Core Environmental Objective / Strategy |
 |---|---|---|---|
@@ -46,7 +33,7 @@ hide:
 
 ---
 
-## 3. Environmental Research Institutes & Organizations (Match Goldmine)
+## Table 3: 3. Environmental Research Institutes & Organizations (Match Goldmine)
 
 | Institute / Organization | Location / Headquarters | Established Year / Key Function |
 |---|---|---|
@@ -65,7 +52,7 @@ hide:
 
 ---
 
-## 4. Indian Wildlife Conservation Projects (Chronological Ladder)
+## Table 4: 4. Indian Wildlife Conservation Projects (Chronological Ladder)
 
 | Project Name | Year Launched | Launch Location / Nodal Agency | Key Objective / Status / Prelims Fact |
 |---|---|---|---|
@@ -81,7 +68,7 @@ hide:
 
 ---
 
-### 5A. Protected areas of UP & UK — Declared / still in force
+## Table 5: 5A. Protected areas of UP & UK — Declared / still in force
 
 | PA | State | From (year) | High-yield |
 |---|---|---|---|
@@ -99,7 +86,7 @@ hide:
 
 ---
 
-## 7. The 18 Biosphere Reserves of India & 12 UNESCO MAB Reserves
+## Table 6: 7. The 18 Biosphere Reserves of India & 12 UNESCO MAB Reserves
 
 | No. | Biosphere Reserve | Year Set Up | State / Region | Part of UNESCO MAB (WNBR)? |
 |---|---|---|---|---|
@@ -124,7 +111,7 @@ hide:
 
 ---
 
-## 8. International Environmental Conventions & Protocols
+## Table 7: 8. International Environmental Conventions & Protocols
 
 | Year | Convention / Agreement | Place / City | Primary Objective / Regulatory Scope |
 |---|---|---|---|
@@ -150,7 +137,7 @@ hide:
 
 ---
 
-## 10. Important Environmental Days (UPPCS Direct Match)
+## Table 8: 10. Important Environmental Days (UPPCS Direct Match)
 
 | Date | Environmental Observance | Connected Milestone / Significance |
 |---|---|---|
@@ -172,7 +159,7 @@ hide:
 
 ---
 
-## 11. Foundational Ecological Terms & Coining Scientists / Pioneers
+## Table 9: 11. Foundational Ecological Terms & Coining Scientists / Pioneers
 
 | Term / Ecological Concept | Coined By / Pioneer | Year | Core Definition / Exam Relevance |
 |---|---|---|---|
@@ -194,7 +181,7 @@ hide:
 
 ---
 
-## 12. Major Environmental Pollutants, Toxic Heavy Metals & Occupational Diseases
+## Table 10: 12. Major Environmental Pollutants, Toxic Heavy Metals & Occupational Diseases
 
 | Toxic Pollutant / Metal | Source / Environmental Medium | Characteristic Disease / Syndrome | Clinical Pathology / Prelims Highlights |
 |---|---|---|---|
@@ -213,7 +200,7 @@ hide:
 
 ---
 
-### B. The 4 Biodiversity Hotspots Covering India
+## Table 11: B. The 4 Biodiversity Hotspots Covering India
 
 | Hotspot Name | Geographical Extent in India | Adjoining International Regions | Landmark Endemic Species / Key Features |
 |---|---|---|---|
@@ -223,305 +210,3 @@ hide:
 | **4. Sundaland Hotspot** | Covers the **Nicobar Islands** of India (Great Nicobar, Little Nicobar). | Indonesia (Sumatra, Java, Borneo), Malaysia, Singapore, Brunei, and Southern Thailand | Nicobar Megapode (mound-building bird), Nicobar Tree Shrew, Saltwater Crocodile; rich coastal coral reefs and dense tropical rainforests. |
 
 ---
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Asan Conservation Reserve (Dehradun; confluence of Asan and Yamuna; first Ramsar of Uttarakhand, Oct 2020).
-- **Exam Anchor:** Jhilmil Jheel Conservation Reserve (Haridwar, 2005) is the state’s swamp-deer / barasingha wetland — not the Ramsar first (that is Asan).
-- **Exam Anchor:** Uttar Pradesh (12 Ramsar sites) — do not stop at the older list of 10:
-- **Exam Anchor:** Bakhira Wildlife Sanctuary (Sant Kabir Nagar).
-- **Exam Anchor:** Haiderpur Wetland (Muzaffarnagar–Bijnor; Solani / Hastinapur WLS).
-- **Exam Anchor:** Nawabganj Bird Sanctuary (Chandra Shekhar Azad, Unnao).
-- **Exam Anchor:** Parvati Arga Bird Sanctuary (Gonda).
-- **Exam Anchor:** Saman Bird Sanctuary (Mainpuri).
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Asan Conservation Reserve (Dehradun; confluence of Asan and Yamuna; first Ramsar of Uttarakhand, Oct 2020).
-B. Both statements are true and explain the phenomenon
-C. None of the above statements are correct according to official Commission keys.
-D. It was established during the First Five-Year Plan period
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Asan Conservation Reserve** (Dehradun; confluence of Asan and Yamuna; **first Ramsar of Uttarakhand, Oct 2020**).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q2.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Jhilmil applies only to union territories and not state jurisdictions.
-B. Jhilmil Jheel Conservation Reserve (Haridwar, 2005) is the state’s swamp-deer / barasingha wetland — not the Ramsar first (that is Asan).
-C. None of the above statements are correct according to official Commission keys.
-D. Recognized by UNESCO under World Heritage natural criteria
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Jhilmil Jheel Conservation Reserve** (Haridwar, **2005**) is the state’s swamp-deer / barasingha wetland — **not** the Ramsar first (that is Asan).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q3.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Uttar applies only to union territories and not state jurisdictions.
-B. Recognized by UNESCO under World Heritage natural criteria
-C. Uttar Pradesh (12 Ramsar sites) — do not stop at the older list of 10:
-D. Enacted under Article 356 of the Constitution of India
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Uttar Pradesh (12 Ramsar sites)** — do not stop at the older list of 10:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q4.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Bakhira applies only to union territories and not state jurisdictions.
-B. Enacted under Article 356 of the Constitution of India
-C. None of the above statements are correct according to official Commission keys.
-D. Bakhira Wildlife Sanctuary (Sant Kabir Nagar).
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Bakhira Wildlife Sanctuary** (Sant Kabir Nagar).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q5.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Haiderpur Wetland (Muzaffarnagar–Bijnor; Solani / Hastinapur WLS).
-B. Reported by the Law Commission in its 214th consultation paper
-C. None of the above statements are correct according to official Commission keys.
-D. Amended by the 44th Constitutional Amendment Act
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Haiderpur Wetland** (Muzaffarnagar–Bijnor; Solani / Hastinapur WLS).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q6.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Nawabganj applies only to union territories and not state jurisdictions.
-B. Nawabganj Bird Sanctuary (Chandra Shekhar Azad, Unnao).
-C. None of the above statements are correct according to official Commission keys.
-D. Excavated primarily in the Belan and Son River valleys
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Nawabganj Bird Sanctuary** (*Chandra Shekhar Azad*, Unnao).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q7.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Amended by the 44th Constitutional Amendment Act
-B. Excavated primarily in the Belan and Son River valleys
-C. Parvati Arga Bird Sanctuary (Gonda).
-D. Classified under Schedule VII List II (State List)
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Parvati Arga Bird Sanctuary** (Gonda).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q8.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Excavated primarily in the Belan and Son River valleys
-B. Classified under Schedule VII List II (State List)
-C. None of the above statements are correct according to official Commission keys.
-D. Saman Bird Sanctuary (Mainpuri).
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Saman Bird Sanctuary** (Mainpuri).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q9.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Samaspur Bird Sanctuary (Rae Bareli).
-B. Originated during the Later Vedic transitional period
-C. None of the above statements are correct according to official Commission keys.
-D. Statement I is correct but Statement II is incorrect
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Samaspur Bird Sanctuary** (Rae Bareli).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q10.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Originated during the Later Vedic transitional period
-B. Sandi Bird Sanctuary (Hardoi).
-C. None of the above statements are correct according to official Commission keys.
-D. Both statements are true and explain the phenomenon
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Sandi Bird Sanctuary** (Hardoi).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q11.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Sarsai applies only to union territories and not state jurisdictions.
-B. Both statements are true and explain the phenomenon
-C. Sarsai Nawar Jheel (Etawah; Sarus Crane).
-D. It was established during the First Five-Year Plan period
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Sarsai Nawar Jheel** (Etawah; Sarus Crane).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q12.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Both statements are true and explain the phenomenon
-B. It was established during the First Five-Year Plan period
-C. None of the above statements are correct according to official Commission keys.
-D. Sur Sarovar (Keetham Lake) (Agra).
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Sur Sarovar (Keetham Lake)** (Agra).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q13.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Upper Ganga River (Brijghat to Narora).
-B. Recognized by UNESCO under World Heritage natural criteria
-C. None of the above statements are correct according to official Commission keys.
-D. Enacted under Article 356 of the Constitution of India
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Upper Ganga River** (Brijghat to Narora).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q14.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Recognized by UNESCO under World Heritage natural criteria
-B. Patna Bird Sanctuary (Etah).
-C. None of the above statements are correct according to official Commission keys.
-D. Reported by the Law Commission in its 214th consultation paper
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Patna Bird Sanctuary** (Etah).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q15.** in Environment & Ecology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Enacted under Article 356 of the Constitution of India
-B. Reported by the Law Commission in its 214th consultation paper
-C. Shekha Jheel (Aligarh).
-D. Amended by the 44th Constitutional Amendment Act
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Shekha Jheel** (Aligarh).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>

@@ -148,10 +148,10 @@
 | :--- | :--- | :--- | :--- |
 | **Zeroth Law** | If $A = B$ and $B = C$, then $A = C$ | Establishes temperature as a fundamental state property. | Basis of all thermometers. |
 | **First Law** | $\Delta Q = \Delta U + \Delta W$ | Conservation of energy: Heat added equals change in internal energy plus work done. | Adiabatic tire burst causes gas cooling. |
-| **Second Law (Clausius)** | Spontaneous heat flow: Hot $\to$ Cold | Heat will never transfer spontaneously from cooler to hotter body without external work. | Refrigerator requires compressor motor power. |
+| **Second Law (Clausius)** | Spontaneous heat flow: Hot $→$ Cold | Heat will never transfer spontaneously from cooler to hotter body without external work. | Refrigerator requires compressor motor power. |
 | **Second Law (Kelvin-Planck)** | $\eta = W / Q_1 < 1$ | $100\%$ conversion of heat into mechanical work in a cyclic engine is impossible. | Thermal power plants must reject waste heat. |
 | **Entropy Principle** | $\Delta S_{\text{universe}} \ge 0$ | Natural spontaneous processes increase disorder; time has a thermodynamic arrow. | Irreversible degradation of energy. |
-| **Third Law (Nernst)** | $\lim_{T \to 0} S = 0$ | Entropy of a pure crystalline solid approaches zero at absolute zero ($0\text{ K}$). | Absolute zero cannot be attained in finite steps. |
+| **Third Law (Nernst)** | $\lim_{T → 0} S = 0$ | Entropy of a pure crystalline solid approaches zero at absolute zero ($0\text{ K}$). | Absolute zero cannot be attained in finite steps. |
 | **Stefan-Boltzmann Law** | $E = \sigma T^4$ | Total radiant emission per unit area is proportional to fourth power of absolute temperature. | If Sun's surface temperature doubles, radiant flux increases $16\times$. |
 | **Wien's Law** | $\lambda_{\max} \cdot T = b$ | Peak radiant wavelength is inversely proportional to absolute temperature. | Red stars are cooler; blue stars are hotter. |
 | **Kirchhoff's Law** | $e_\lambda / a_\lambda = E_{\text{black}}$ | Good absorbers are good emitters; poor absorbers are poor emitters. | Black painted solar collectors; dark spots on Sun. |
@@ -194,7 +194,7 @@
 ### Forms of Energy & Momentum Link
 - **Kinetic Energy ($KE$):** Energy possessed by a body by virtue of its motion: $KE = \frac{1}{2}mv^2$.
   - Expressed in terms of linear momentum ($p = mv$):
-    $$KE = \frac{p^2}{2m} \implies p = \sqrt{2m \cdot KE}$$
+    $$KE = \frac{p^2}{2m} ⇒ p = \sqrt{2m \cdot KE}$$
   - **Must-Score Calculation Facts:**
     - If momentum is doubled ($p' = 2p$), kinetic energy becomes **4 times** ($KE' = 4 KE$, a $300\%$ increase).
     - If momentum increases by $50\%$, $KE$ increases by $(1.5)^2 - 1 = 2.25 - 1 = 125\%$.
@@ -258,7 +258,7 @@ $$\frac{C}{5} = \frac{F - 32}{9} = \frac{K - 273.15}{5}$$
 
 - **Critical Must-Score Checkpoints:**
   - **$-40^\circ$ Point:** Celsius and Fahrenheit scales read the exact same numerical value:
-    $$\frac{C}{5} = \frac{C - 32}{9} \implies 9C = 5C - 160 \implies 4C = -160 \implies C = -40^\circ$$
+    $$\frac{C}{5} = \frac{C - 32}{9} ⇒ 9C = 5C - 160 ⇒ 4C = -160 ⇒ C = -40^\circ$$
     Hence, **$-40^\circ\text{C} = -40^\circ\text{F}$**.
   - **$574.25^\circ$ Point:** Fahrenheit and Kelvin scales read the same value: **$574.25^\circ\text{F} = 574.25\text{ K}$**.
   - **Normal Human Body Temperature:**
@@ -271,7 +271,7 @@ $$\frac{C}{5} = \frac{F - 32}{9} = \frac{K - 273.15}{5}$$
 
 ### Specific Heat Capacity ($c$)
 - The amount of heat required to raise the temperature of unit mass ($1\text{ kg}$ or $1\text{ g}$) of a substance by $1^\circ\text{C}$ ($1\text{ K}$):
-  $$Q = mc\Delta T \implies c = \frac{Q}{m\Delta T}$$
+  $$Q = mc\Delta T ⇒ c = \frac{Q}{m\Delta T}$$
 - **Molar Heat Capacity ($C_m$):** Heat required per mole: $C_m = \frac{Q}{n\Delta T}$.
   - For gases: $C_p - C_v = R$ (**Mayer's Relation**).
   - Specific heat ratio: $\gamma = C_p / C_v$ (Monatomic $\gamma = 1.67$, Diatomic $\gamma = 1.40$, Triatomic $\gamma = 1.33$).
@@ -288,7 +288,7 @@ $$\frac{C}{5} = \frac{F - 32}{9} = \frac{K - 273.15}{5}$$
 
 ### Latent Heat ($L$)
 - Heat absorbed or released during a phase change occurring at **constant temperature and constant pressure**:
-  $$Q = mL \implies L = \frac{Q}{m}$$
+  $$Q = mL ⇒ L = \frac{Q}{m}$$
 - **Latent Heat of Fusion ($L_f$):** Solid $\leftrightarrow$ Liquid transition. For ice:
   $$L_f = 80\text{ cal/g} = 3.34 \times 10^5\text{ J/kg} = 334\text{ kJ/kg}$$
 - **Latent Heat of Vaporization ($L_v$):** Liquid $\leftrightarrow$ Gas transition. For water:
@@ -301,7 +301,7 @@ $$\frac{C}{5} = \frac{F - 32}{9} = \frac{K - 273.15}{5}$$
 
 ### Coefficients of Thermal Expansion
 1. **Linear Expansion ($\alpha$):**
-   $$\Delta L = L_0 \alpha \Delta T \implies \alpha = \frac{\Delta L}{L_0 \Delta T} \quad (\text{Unit: } \text{K}^{-1} \text{ or } ^\circ\text{C}^{-1})$$
+   $$\Delta L = L_0 \alpha \Delta T ⇒ \alpha = \frac{\Delta L}{L_0 \Delta T} \quad (\text{Unit: } \text{K}^{-1} \text{ or } ^\circ\text{C}^{-1})$$
 2. **Superficial / Areal Expansion ($\beta$):**
    $$\Delta A = A_0 \beta \Delta T \quad (\beta \approx 2\alpha)$$
 3. **Volumetric / Cubical Expansion ($\gamma$):**
@@ -314,9 +314,9 @@ $$\frac{C}{5} = \frac{F - 32}{9} = \frac{K - 273.15}{5}$$
 - **Bimetallic Strips:** Made of brass ($\alpha = 19 \times 10^{-6}\text{ K}^{-1}$) and iron/invar ($\alpha = 12 \times 10^{-6}\text{ K}^{-1}$). Heating causes the strip to curve with brass on the outside, breaking electric circuits in iron thermostats.
 - **Fitting Iron Rims on Wooden Cart Wheels:** The iron rim is made slightly smaller in diameter than the wooden wheel. It is heated until it expands, slipped onto the wheel, and rapidly quenched with cold water. On contracting, it grips the wheel firmly.
 - **Pendulum Clock Errors:**
-  $$T = 2\pi \sqrt{\frac{L}{g}} \implies \frac{\Delta T}{T} = \frac{1}{2} \frac{\Delta L}{L} = \frac{1}{2}\alpha \Delta \theta$$
-  - Summer (temperature increases): $L$ increases $\implies T$ increases $\implies$ clock loses time (runs slow).
-  - Winter (temperature decreases): $L$ decreases $\implies T$ decreases $\implies$ clock gains time (runs fast).
+  $$T = 2\pi \sqrt{\frac{L}{g}} ⇒ \frac{\Delta T}{T} = \frac{1}{2} \frac{\Delta L}{L} = \frac{1}{2}\alpha \Delta \theta$$
+  - Summer (temperature increases): $L$ increases $⇒ T$ increases $⇒$ clock loses time (runs slow).
+  - Winter (temperature decreases): $L$ decreases $⇒ T$ decreases $⇒$ clock gains time (runs fast).
   - Modern fix: Using **Invar** (alloy of $36\%$ Nickel and $64\%$ Steel) with near-zero thermal expansion ($\alpha \approx 1.2 \times 10^{-6}\text{ K}^{-1}$).
 
 ### Anomalous Expansion of Water
@@ -415,7 +415,7 @@ $$\frac{C}{5} = \frac{F - 32}{9} = \frac{K - 273.15}{5}$$
 - **Zeroth Law:** Introduces **Temperature** as the property that governs thermal equilibrium.
 - **First Law ($\Delta Q = \Delta U + W$):** Energy conservation. Internal energy ($U$) is a state function depending only on initial and final states, whereas heat ($Q$) and work ($W$) are path functions.
 - **Four Classical Thermodynamic Processes:**
-  1. **Isothermal ($\Delta T = 0$):** Temperature remains constant. Internal energy $\Delta U = 0 \implies Q = W$. Governed by Boyle's law ($PV = \text{const}$). Work done: $W = nRT \ln(V_2/V_1)$. Must occur **infinitely slowly in containers with perfectly conducting walls**.
+  1. **Isothermal ($\Delta T = 0$):** Temperature remains constant. Internal energy $\Delta U = 0 ⇒ Q = W$. Governed by Boyle's law ($PV = \text{const}$). Work done: $W = nRT \ln(V_2/V_1)$. Must occur **infinitely slowly in containers with perfectly conducting walls**.
   2. **Adiabatic ($Q = 0$):** Zero heat exchange with surroundings. Work is done entirely at the expense of internal energy: $W = -\Delta U$. Governed by $PV^\gamma = \text{constant}$ (where $\gamma = C_p/C_v$). Occurs **very rapidly in thermally insulated containers**.
      - *Practical Examples:* Sudden bursting of an automobile tire leads to rapid expansion against atmospheric pressure, causing noticeable chilling/cooling; sudden compression of air in a bicycle pump heats the barrel.
   3. **Isobaric ($\Delta P = 0$):** Pressure remains constant. Work done $W = P(V_2 - V_1) = nR\Delta T$. Heat added: $Q = nC_p\Delta T$.
@@ -1081,7 +1081,7 @@ Which of the following is a correct relationship between Fahrenheit ($^\circ\tex
 (d) $^\circ\text{F} = ^\circ\text{C} - 273.15$  
 <details><summary>Show answer</summary>
 
-**Logic:** From $\frac{C}{5} = \frac{F - 32}{9} \implies F = \frac{9}{5}C + 32$.
+**Logic:** From $\frac{C}{5} = \frac{F - 32}{9} ⇒ F = \frac{9}{5}C + 32$.
 
 **Ans: C.** $^\circ\text{F} = \frac{9}{5} ^\circ\text{C} + 32$
 </details>
@@ -1813,4 +1813,3 @@ Select the correct answer:
 | **Dew Formation on Cloudy Nights** | Thinking clouds promote dew by providing moisture. | Meteorological conditions for dew/frost. | Dew forms only on **clear nights** with rapid radiative cooling; clouds block cooling. |
 
 ---
-

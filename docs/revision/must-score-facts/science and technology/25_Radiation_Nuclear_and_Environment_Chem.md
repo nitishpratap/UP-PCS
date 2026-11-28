@@ -14,7 +14,7 @@ hide:
 |---|---|---|
 | **2025–2026** | **Global Carbon & Methane Pledges** | Enhanced monitoring of non-$CO_2$ greenhouse gases under COP agreements. Methane ($CH_4$) possesses a **Global Warming Potential (GWP) $\approx 28–36\text{ times}$ greater than $CO_2$** over a 100-year timescale, primarily emanating from flooded paddy cultivation, livestock rumination, and coalbed degassing. |
 | **2025** | **UPPCS Prelims 2025** | Direct question on **Stratospheric Ozone Layer & CFCs**: Both statements confirmed correct—the ozone layer shields the biosphere from lethal solar UV-B rays, and chlorofluorocarbons (CFCs) trigger catalytic ozone destruction via free chlorine radicals ($Cl^\bullet$). |
-| **2024** | **UPPCS Prelims 2024** | Assertion-Reason on **Acid Rain Chemistry**: Rainwater acidity is driven by atmospheric $SO_2$ and $NO_x$ dissolving to form sulphuric ($H_2SO_4$) and nitric ($HNO_3$) acids, with pH dropping below $5.6$. Causes severe "stone cancer" on white marble monuments ($CaCO_3 \to CaSO_4$). |
+| **2024** | **UPPCS Prelims 2024** | Assertion-Reason on **Acid Rain Chemistry**: Rainwater acidity is driven by atmospheric $SO_2$ and $NO_x$ dissolving to form sulphuric ($H_2SO_4$) and nitric ($HNO_3$) acids, with pH dropping below $5.6$. Causes severe "stone cancer" on white marble monuments ($CaCO_3 → CaSO_4$). |
 | **2022** | **UPPCS Prelims 2022** | Greenhouse Gas Identification: **Argon ($Ar$)** is strictly **NOT** a greenhouse gas. Diatomic/monatomic symmetric gases ($N_2, O_2, Ar$) lack dipole moments during vibrational excitation and cannot absorb infrared radiation. |
 | **2021** | **UPPCS Prelims 2021** | Nuclear vs Atomic Distinction:**Radioactivity is strictly a nuclear property** (originating in the unstable nucleus), completely unaffected by chemical bonds, temperature, or pressure. Confirmed the **Hydrogen Bomb operates on Nuclear Fusion**, using a fission device only as a detonating trigger. |
 
@@ -30,7 +30,7 @@ hide:
 
 5. **Alpha ($\alpha$) Particles**: Helium nuclei carrying a double positive charge (**$^4_2He^{2+}$**). Possess the highest mass ($4\text{ u}$), **highest ionizing power ($\approx 10,000\times \gamma$)**, but the **lowest penetrating power**; completely stopped by a single sheet of paper or the dead outer keratin layer of human skin.
 
-6. **Beta ($\beta^-$) Particles**: Fast-moving electrons (**$^0_{-1}e$**) originating from the nucleus when a neutron decays into a proton, electron, and antineutrino ($n \to p + e^- + \bar{\nu}$). Moderate ionizing power and moderate penetrating power; stopped by a few millimeters of aluminium foil.
+6. **Beta ($\beta^-$) Particles**: Fast-moving electrons (**$^0_{-1}e$**) originating from the nucleus when a neutron decays into a proton, electron, and antineutrino ($n → p + e^- + \bar{\nu}$). Moderate ionizing power and moderate penetrating power; stopped by a few millimeters of aluminium foil.
 
 7. **Gamma ($\gamma$) Rays**: High-energy, short-wavelength electromagnetic photons emitted by excited nuclei transitioning to the ground state. Carry zero charge and zero rest mass; travel at the speed of light ($3 \times 10^8\text{ m/s}$). Possess the **lowest ionizing power**, but the **highest penetrating power** among nuclear emissions; require thick lead blocks or dense reinforced concrete barriers for shielding.
 
@@ -45,25 +45,25 @@ hide:
 
 9. **Radioactive Decay Kinetics & Half-Life ($t_{1/2}$)**:
    - Radioactive decay strictly follows **first-order reaction kinetics**:
-     $$-\frac{dN}{dt} = \lambda N \implies N(t) = N_0 e^{-\lambda t}$$
+     $$-\frac{dN}{dt} = \lambda N ⇒ N(t) = N_0 e^{-\lambda t}$$
    - The Half-Life ($t_{1/2}$) is the time required for half the radioactive nuclei in a sample to disintegrate:
      $$t_{1/2} = \frac{\ln 2}{\lambda} = \frac{0.693}{\lambda}$$
    - After $n$ half-lives, the remaining radioactive fraction is: $N = N_0 \left(\frac{1}{2}\right)^n$.
 
 10. **Radiometric Dating Techniques**:
     - **Radiocarbon Dating ($^{14}C$)**: Devised by Willard Libby (1949, Nobel Prize 1960). Based on the decay of cosmogenic $^{14}C$ ($t_{1/2} = 5,730\text{ years}$) into $^{14}N$. Used for dating once-living biological archaeological artifacts (wood, bone, charcoal, fossils) up to $\approx 50,000\text{ years}$ old.
-    - **Uranium-Lead Dating ($^{238}U \to {}^{206}Pb$)**: Half-life $\approx 4.5\text{ billion years}$; used to calculate the geological age of the Earth ($\approx 4.54\text{ billion years}$), ancient continental cratons, and lunar meteorites.
-    - **Potassium-Argon Dating ($^{40}K \to {}^{40}Ar$)**: Half-life $\approx 1.25\text{ billion years}$; used to date ancient volcanic igneous rocks and early hominid fossil strata.
+    - **Uranium-Lead Dating ($^{238}U → {}^{206}Pb$)**: Half-life $\approx 4.5\text{ billion years}$; used to calculate the geological age of the Earth ($\approx 4.54\text{ billion years}$), ancient continental cratons, and lunar meteorites.
+    - **Potassium-Argon Dating ($^{40}K → {}^{40}Ar$)**: Half-life $\approx 1.25\text{ billion years}$; used to date ancient volcanic igneous rocks and early hominid fossil strata.
 
 11. **Nuclear Fission**:
     - Discovered in 1938 by German chemists **Otto Hahn and Fritz Strassmann**; theoretical mechanism explained by Lise Meitner and Otto Frisch.
     - The splitting of a heavy, fissile atomic nucleus (such as **Uranium-235** or **Plutonium-239**) upon absorbing a slow-moving **thermal neutron ($0.025\text{ eV}$)** into two medium-sized daughter nuclei, releasing $2\text{ to }3$ fast neutrons and an enormous quantity of energy ($\approx 200\text{ MeV}$ per fission event):
-      $$^{235}_{92}U + {}^1_0n \to {}^{236}_{92}U^* \to {}^{141}_{56}Ba + {}^{92}_{36}Kr + 3{}^1_0n + 200\text{ MeV}$$
+      $$^{235}_{92}U + {}^1_0n → {}^{236}_{92}U^* → {}^{141}_{56}Ba + {}^{92}_{36}Kr + 3{}^1_0n + 200\text{ MeV}$$
     - The liberated energy arises from the conversion of missing mass into energy according to Einstein's mass-energy equivalence equation ($E = \Delta m \cdot c^2$).
 
 12. **Atomic Bomb (Fission Weapon)**:
     - Operates on an **uncontrolled, supercritical nuclear chain reaction**.
-    - If the mass of fissile material exceeds the **Critical Mass** ($k > 1$), neutron multiplication is exponential ($1 \to 3 \to 9 \to 27 \dots$), causing a catastrophic thermonuclear explosion within microseconds.
+    - If the mass of fissile material exceeds the **Critical Mass** ($k > 1$), neutron multiplication is exponential ($1 → 3 → 9 → 27 \dots$), causing a catastrophic thermonuclear explosion within microseconds.
     - World's first nuclear detonations: "Little Boy" (Uranium-235, Hiroshima, August 6, 1945) and "Fat Man" (Plutonium-239, Nagasaki, August 9, 1945).
 
 13. **Nuclear Power Reactor (Controlled Fission)**:
@@ -121,11 +121,11 @@ hide:
     - Sulphuric acid formation accounts for **$\approx 65–70\%$ of total acidity**:
       $$2SO_2 + O_2 + 2H_2O \xrightarrow{\text{catalytic dust}} 2H_2SO_4$$
     - Nitric acid formation accounts for **$\approx 30–35\%$ of total acidity**:
-      $$4NO_2 + O_2 + 2H_2O \to 4HNO_3$$
+      $$4NO_2 + O_2 + 2H_2O → 4HNO_3$$
 
 25. **Marble Cancer (Stone Leprosy)**:
     - Sulphuric acid in acid rain attacks calcium carbonate ($CaCO_3$) in historical white marble monuments (notably the **Taj Mahal in Agra**, threatened by emissions from the nearby Mathura Oil Refinery and Firozabad glass foundries):
-      $$CaCO_3\text{ (white marble)} + H_2SO_4 \to CaSO_4 \cdot 2H_2O\text{ (Gypsum)} + CO_2 \uparrow$$
+      $$CaCO_3\text{ (white marble)} + H_2SO_4 → CaSO_4 \cdot 2H_2O\text{ (Gypsum)} + CO_2 \uparrow$$
     - The formation of soluble, crumbly gypsum causes the marble surface to blister, turn yellowish, flake away, and suffer irreversible pitting corrosion.
 
 26. **Ecological Damage of Acid Rain**:
@@ -142,7 +142,7 @@ hide:
     - Chemically, it is an **Oxidizing Smog** formed by complex solar ultraviolet photolytic reactions between **Nitrogen Oxides ($NO_x$)** and **Volatile Organic Compounds (Hydrocarbons)**.
     - **Key Ingredients & Byproducts**:
       - **Ozone ($O_3$)**: Formed at ground level via photolysis of $NO_2$:
-        $$NO_2 \xrightarrow{h\nu} NO + O^\bullet, \quad O^\bullet + O_2 \to O_3$$
+        $$NO_2 \xrightarrow{h\nu} NO + O^\bullet, \quad O^\bullet + O_2 → O_3$$
       - **PAN (Peroxyacetyl Nitrate, $CH_3COOONO_2$)**: Potent eye and lung irritant, causing severe tearing (lachrymation) and plant leaf bronzing.
       - **Acrolein ($CH_2=CH-CHO$) and Formaldehyde ($HCHO$)**.
 
@@ -150,7 +150,7 @@ hide:
     - Concentrated in the lower stratosphere between **$15\text{ and }35\text{ kilometers}$** altitude ("Ozono-sphere").
     - Formed and maintained naturally via the dynamic **Chapman Cycle**:
       $$O_2 \xrightarrow{\text{solar UV-C } (<240\text{ nm})} O + O$$
-      $$O + O_2 + M \to O_3 + M$$
+      $$O + O_2 + M → O_3 + M$$
       $$O_3 \xrightarrow{\text{UV-B } (240–310\text{ nm})} O_2 + O$$
     - Shields terrestrial life by absorbing $>99\%$ of solar UV-C and biological harmful UV-B radiation ($280–315\text{ nm}$), which causes human skin melanoma, cataract blindness, and immune suppression.
 
@@ -164,8 +164,8 @@ hide:
     - CFCs (Freons, such as $CF_2Cl_2$ / CFC-12) are non-flammable, non-toxic refrigerants and aerosol propellants that do not break down in the troposphere.
     - Upon diffusing into the stratosphere, high-energy UV radiation photolytically cleaves $C-Cl$ bonds, releasing reactive **free chlorine radicals ($Cl^\bullet$)**:
       $$CF_2Cl_2 \xrightarrow{h\nu} CF_2Cl^\bullet + Cl^\bullet$$
-      $$Cl^\bullet + O_3 \to ClO^\bullet + O_2$$
-      $$ClO^\bullet + O \to Cl^\bullet + O_2$$
+      $$Cl^\bullet + O_3 → ClO^\bullet + O_2$$
+      $$ClO^\bullet + O → Cl^\bullet + O_2$$
     - *Catalytic Cycle*: The chlorine radical is continually regenerated; **a single chlorine atom can catalytically destroy over $100,000\text{ ozone molecules}$** before being removed by reservoir species ($HCl, ClONO_2$).
 
 32. **The Antarctic Ozone Hole**:
@@ -259,7 +259,7 @@ hide:
 | Landmark Year | Scientist / Treaty | Nuclear Chemistry & Environmental Milestone |
 |---|---|---|
 | **1896** | Henri Becquerel | Discovered spontaneous radioactive emissions from uranium crystals wrapped in black paper. |
-| **1919** | Ernest Rutherford | First artificial nuclear transmutation: $^{14}_7N + {}^4_2He \to {}^{17}_8O + {}^1_1p$. |
+| **1919** | Ernest Rutherford | First artificial nuclear transmutation: $^{14}_7N + {}^4_2He → {}^{17}_8O + {}^1_1p$. |
 | **1949** | Willard Libby | Developed **Radiocarbon Dating ($^{14}C$)**; revolutionized archaeology and anthropology. |
 | **1974** | Molina & Rowland | Proved **Chlorofluorocarbons (CFCs)** destroy stratospheric ozone catalytic chain reactions (Nobel 1995). |
 | **1987** | Montreal Protocol | Landmark international environmental treaty phasing out **Ozone Depleting Substances (ODS)**. |
@@ -269,12 +269,12 @@ hide:
 
 ### 1. Radiometric Geochronology Techniques Comparison
 
-| Radiometric Dating Method | Radioactive Parent $\to$ Stable Daughter | Half-Life ($t_{1/2}$) | Measurable Age Range | Landmark Real-World Application |
+| Radiometric Dating Method | Radioactive Parent $→$ Stable Daughter | Half-Life ($t_{1/2}$) | Measurable Age Range | Landmark Real-World Application |
 |---|---|---|---|---|
-| **Radiocarbon Dating ($^{14}C$)**| **$^{14}_6C \to {}^{14}_7N + {}^0_{-1}e$** | **$5,730\text{ years}$** | **Up to $\approx 50,000\text{ years}$** | Dating once-living **biological artifacts (wood, bone, charcoal, peat, textiles)** |
-| **Uranium-Lead Dating** | **$^{238}_{92}U \to {}^{206}_{82}Pb$** | **$4.47\text{ billion years}$** | **$1\text{ million to }>4.5\text{ billion years}$**| Calculating the **geological age of Earth ($\approx 4.54\text{ billion yrs}$)**, ancient rocks, meteorites |
-| **Potassium-Argon Dating** | **$^{40}_{19}K \to {}^{40}_{18}Ar$** | **$1.25\text{ billion years}$** | **$100,000\text{ to }>1\text{ billion years}$**| Dating ancient volcanic igneous rocks and fossil hominid strata (Olduvai Gorge) |
-| **Rubidium-Strontium Dating**| **$^{87}_{37}Rb \to {}^{87}_{38}Sr$** | **$49.7\text{ billion years}$**| **$>100\text{ million years}$** | Dating ancient lunar rock samples brought by Apollo missions |
+| **Radiocarbon Dating ($^{14}C$)**| **$^{14}_6C → {}^{14}_7N + {}^0_{-1}e$** | **$5,730\text{ years}$** | **Up to $\approx 50,000\text{ years}$** | Dating once-living **biological artifacts (wood, bone, charcoal, peat, textiles)** |
+| **Uranium-Lead Dating** | **$^{238}_{92}U → {}^{206}_{82}Pb$** | **$4.47\text{ billion years}$** | **$1\text{ million to }>4.5\text{ billion years}$**| Calculating the **geological age of Earth ($\approx 4.54\text{ billion yrs}$)**, ancient rocks, meteorites |
+| **Potassium-Argon Dating** | **$^{40}_{19}K → {}^{40}_{18}Ar$** | **$1.25\text{ billion years}$** | **$100,000\text{ to }>1\text{ billion years}$**| Dating ancient volcanic igneous rocks and fossil hominid strata (Olduvai Gorge) |
+| **Rubidium-Strontium Dating**| **$^{87}_{37}Rb → {}^{87}_{38}Sr$** | **$49.7\text{ billion years}$**| **$>100\text{ million years}$** | Dating ancient lunar rock samples brought by Apollo missions |
 
 ---
 
@@ -309,16 +309,16 @@ hide:
 | Reaction Step | Chemical Reaction Equation | Atmospheric Significance |
 |---|---|---|
 | **CFC Photolysis by Solar UV**| $CF_2Cl_2 \xrightarrow{h\nu (\lambda < 220\text{ nm})} \dot{C}F_2Cl + \mathbf{Cl^\bullet}$| Ultraviolet rays in stratosphere break $C-Cl$ bond, releasing atomic chlorine radical |
-| **Ozone Destruction Cycle** | $\mathbf{Cl^\bullet + O_3 \to ClO^\bullet + O_2}$ | Active chlorine radical destroys ozone molecule, producing chlorine monoxide |
-| **Catalyst Regeneration** | $\mathbf{ClO^\bullet + O \to Cl^\bullet + O_2}$ | Chlorine monoxide reacts with free atomic oxygen, **regenerating the $Cl^\bullet$ radical**! |
+| **Ozone Destruction Cycle** | $\mathbf{Cl^\bullet + O_3 → ClO^\bullet + O_2}$ | Active chlorine radical destroys ozone molecule, producing chlorine monoxide |
+| **Catalyst Regeneration** | $\mathbf{ClO^\bullet + O → Cl^\bullet + O_2}$ | Chlorine monoxide reacts with free atomic oxygen, **regenerating the $Cl^\bullet$ radical**! |
 | **Net Overall Reaction** | $O_3 + O \xrightarrow{Cl^\bullet} 2O_2$ | **A single Chlorine radical destroys $>100,000\text{ Ozone molecules}$** before terminating |
 | **Ozone Measurement Unit** | **Dobson Unit (DU)** | $1\text{ DU} = 0.01\text{ mm}$ pure ozone layer thickness at STP ($0^\circ\text{C}, 1\text{ atm}$); Hole $<220\text{ DU}$ |
 
 ## 🧠 Memory Anchors & Mnemonics
 
 ### 1. Smog Nature Tagger:
-- **Photo**chemical $\to$ **P**eroxyacetyl nitrate (PAN) $\to$ **O**xidizing $\to$ **Summer**.
-- **C**lassical $\to$ **C**old $\to$ **R**educing ($SO_2$) $\to$ **Winter**.
+- **Photo**chemical $→$ **P**eroxyacetyl nitrate (PAN) $→$ **O**xidizing $→$ **Summer**.
+- **C**lassical $→$ **C**old $→$ **R**educing ($SO_2$) $→$ **Winter**.
 
 ### 2. Geochronology Dating Rules:
 - **Carbon-14**: Organic / Fossil / Bones (Dead biological things, max $50,000\text{ yrs}$).

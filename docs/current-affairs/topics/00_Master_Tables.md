@@ -170,7 +170,7 @@ Use this page for **fast revision**. Detail stays in the topic sheets. Numbers u
 | Budget | UP Budget ~**₹9.13 lakh crore** |
 | Defence plant | **Sher** AK-203 at **Korwa, Amethi** |
 | Expressways (Aug) | Ganga Expressway $\rightarrow$ **Haridwar**; **Jhansi Link** Expressway |
-| Soft industry | YEIDA electronics / Jewar manufacturing push |
+| Electronics & Light Industry | YEIDA electronics / Jewar manufacturing push |
 | UP Nutrition | **Sambhav 6.0** (Theme: *"गर्भावस्था से बाल्यावस्था तक पोषण सुरक्षा"*, July–Sept 2026, all 75 districts) |
 | UP Health (Oct) | **RJ Sankara Eye Hospital** at Harhua, Varanasi (inaugurated 20 Oct by PM Modi) |
 | UP Sports (Oct) | **Dr. Sampoornanand Sports Complex at Sigra, Varanasi** (Phases 2 & 3 Khelo India) |

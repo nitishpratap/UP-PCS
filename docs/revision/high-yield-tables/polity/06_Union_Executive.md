@@ -1,702 +1,197 @@
----
-hide:
-  - toc
----
-
 # Topic 6 — Union Executive — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">⚖️ Polity & Constitution &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 6 — Union Executive</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
+## Table 1: Union Executive Institutional Architecture Matrix
 
-## 📊 Master High-Yield Comparison Tables
-
-## Current Affairs (Union Executive)
-
-| Year | Fact | Why it matters |
-|------|------|----------------|
-| 2022 | **Droupadi Murmu** elected **15th President** (took office 25 July 2022) | First **tribal** (दिकू) and **second woman** President; youngest to hold the office |
-| 2022 | Jagdeep Dhankhar sworn as **16th** Vice-President | Electoral college = **all** MPs (elected + nominated); States out |
-| 2025 | **C. P. Radhakrishnan** sworn as Vice-President | Continuity of Art. 64 / Art. 67 traps |
+| Constitutional Office | Constitutional Locus | Appointing Authority | Oath Administered By | Tenure & Removal Mechanism | Primary Constitutional Function & Core Limits |
+|:---|:---|:---|:---|:---|:---|
+| **President of India (राष्ट्रपति)** | Part V, Articles 52–62 | Elected by Electoral College (Art. 54) via PR-STV | Chief Justice of India / Senior-most SC Judge (Art. 60) | **5 Years**; Impeachment for **'violation of the Constitution'** (Art. 61) by 2/3rd total membership | **Head of State**; nominal / de jure executive; Supreme Commander of Armed Forces (Art. 53); acts on CoM advice (Art. 74) |
+| **Vice-President of India (उपराष्ट्रपति)** | Part V, Articles 63–71 | Elected by Parliament Electoral College (Art. 66) via PR-STV | President of India or person appointed by him (Art. 69) | **5 Years**; Effective Majority of Rajya Sabha agreed by Simple Majority of Lok Sabha (Art. 67) | **Ex-officio Chairman of Rajya Sabha** (Art. 64); acts as President during casual vacancy (max 6 months, Art. 65); zero veto or clemency |
+| **Prime Minister of India (प्रधानमंत्री)** | Part V, Articles 74, 75, 78 | Appointed by President (Art. 75(1)) | President of India (Third Schedule) | Holds office during pleasure of President; requires majority support in Lok Sabha | **Head of Government**; real / de facto executive; head of Council of Ministers; principal channel of communication to President (Art. 78) |
+| **Council of Ministers (मंत्रिपरिषद)** | Part V, Articles 74, 75, 77, 88 | Appointed by President on binding advice of PM (Art. 75(1)) | President of India (Third Schedule) | Collective responsibility to **Lok Sabha only** (Art. 75(3)); individual pleasure of President (Art. 75(2)) | Aids and advises President in exercise of executive functions (Art. 74(1)); advice non-justiciable in court (Art. 74(2)); max 15% of LS |
+| **Attorney General for India (महान्यायवादी)** | Part V, Articles 76, 88 | Appointed by President (SC Judge qualified) under Art. 76 | Not specified in Constitution | **No fixed tenure**; holds office during **pleasure of the President**; no constitutional removal process | **Highest law officer** of GoI; right of audience in all courts; can speak in both Houses & committees; **NO right to vote** (Art. 88) |
+| **Comptroller and Auditor General (CAG / कैग)** | Part V, Articles 148–151 | Appointed by President by warrant under hand and seal (Art. 148) | President of India (Third Schedule) | **6 Years or 65 Years of age**; removed only like an **SC Judge** (special majority address) | Guardian of public purse; audits Consolidated/Contingency Funds of Union & States; reports to President/Governor (Art. 151) |
 
 ---
 
+## Table 2: Institutional Comparison — President vs Vice-President vs Governor
 
-### Comparative Matrix: Correct ↔ Hindi
-
-| A | B | Correct | Hindi |
-|---|----|------|-------|
-| President election voters | VP election voters | Only **elected** MPs + MLAs (no nominated / Councils) vs **all** MPs including nominated (no States) | राष्ट्रपति / उपराष्ट्रपति मतदाता |
-| Nominated MPs in election | Nominated MPs in impeachment | **No** vote in Presidential election vs **yes** vote in impeachment | नामित सांसद |
-| MLAs in Presidential election | MLAs in impeachment | **Yes** in election vs **no** in impeachment | विधायक |
-| Absolute / suspensive / pocket veto | Qualified veto | India’s three types vs **USA-only** qualified veto | वीटो |
-| Money Bill return | Ordinary Bill return | President **cannot** return Money Bill vs may return ordinary Bill | धन विधेयक |
-| Art. 72 pardon | Art. 161 pardon | President: death + court-martial vs Governor: **neither** | क्षमा |
-| VP as RS Chairman | VP as RS member | Ex-officio Chairman vs **not** a member | सभापति |
-| CoM responsibility | “Both Houses” claim | Collective responsibility to **Lok Sabha only** | सामूहिक उत्तरदायित्व |
-| PMO head | Cabinet Secretariat head | **Principal Secretary** vs **Cabinet Secretary** | पीएमओ / सचिवालय |
-| AG tenure | SC judge removal | AG during **pleasure** vs judge removal by special process | महान्यायवादी |
-| Ordinance power | Constitution amendment | Art. 123 **cannot** amend the Constitution | अध्यादेश |
-| Warrant of Precedence | Constitutional succession | Ceremonial ranks only vs Arts. 56–65 succession | वरीयता / उत्तराधिकार |
-| Rank 6 (CJI = Speaker) | Rank 7 (Cabinet Ministers) | Speaker **not** below Cabinet | रैंक 6 / 7 |
-| SC judges (9) | CEC/CAG/UPSC (9A) | Do not swap the bands | 9 / 9A |
+| Constitutional Feature | President of India (Art. 52–62) | Vice-President of India (Art. 63–71) | Governor of a State (Art. 153–161) |
+|:---|:---|:---|:---|
+| **Constitutional Locus** | Part V (Union), Articles 52–62 | Part V (Union), Articles 63–71 | Part VI (States), Articles 153–161 |
+| **Electoral Body / Method** | Elected MPs + Elected MLAs (States + Delhi/Puducherry) via PR-STV | All MPs (Elected + Nominated of both Houses); No MLAs | Nominated/Appointed by President under warrant (No election) |
+| **Minimum Age Qualification** | **35 Years** (Citizen, qualified for Lok Sabha) | **35 Years** (Citizen, qualified for Rajya Sabha) | **35 Years** (Citizen of India) |
+| **Removal Mechanism** | Quasi-judicial impeachment under **Article 61** by 2/3rd total membership | Resolution by Rajya Sabha effective majority agreed by Lok Sabha (Art. 67) | No constitutional process; removed at **pleasure of the President** (Art. 156(1)) |
+| **Role in Legislature** | Integral part of Parliament under **Article 79**; signs bills | **Ex-officio Chairman** of Rajya Sabha (Art. 64); not an MP | Integral part of State Legislature under **Article 168**; signs bills |
+| **Clemency / Pardoning Scope** | Pardons death sentences & Court-Martial penalties (**Article 72**) | Possesses **zero clemency / pardoning powers** | Cannot pardon death sentence or Court-Martial (**Article 161**) |
+| **Ordinance-Making Power** | Promulgates ordinances under **Article 123** when Parliament in recess | Possesses **zero ordinance-making powers** | Promulgates ordinances under **Article 213** when Assembly in recess |
 
 ---
 
-### Frame
+## Table 3: Presidential Election vs Vice-Presidential Election Matrix
 
-| Item | Lock |
-|------|------|
-| Part / Arts. | **Part V, 52–78** |
-| Nominal / real | President / PM + CoM |
-| Executive power | Art. **53**; aid & advice Art. **74** |
-
----
-
-### President election / office
-
-| Item | Lock |
-|------|------|
-| Electoral College | Elected MPs + elected MLAs of States/UTs with Assemblies |
-| Do **not** vote | Nominated MPs; Legislative Council members |
-| Method | PR-STV; secret ballot |
-| Age | **35**; qualified for Lok Sabha |
-| Term | **5 years**; re-election unlimited |
-| Impeachment | Art. **61** |
-| Pardon | Art. **72** (death + court-martial stay with President) |
-| Ordinance | Art. **123** |
+| Dimension | Presidential Election (Articles 54 & 55) | Vice-Presidential Election (Article 66) | High-Yield Exam Trap / Distinction |
+|:---|:---|:---|:---|
+| **Electoral College Composition** | (1) Elected MPs of Lok Sabha & Rajya Sabha; (2) Elected MLAs of all States; (3) Elected MLAs of Delhi & Puducherry (70th CAA 1992) | **All MPs of both Houses of Parliament** (both Elected and Nominated members) | Nominated MPs vote for VP but **NOT** for President; MLAs vote for President but **NOT** for VP |
+| **Excluded from Voting** | Nominated MPs (12 RS), Nominated MLAs, **ALL Legislative Council members (MLCs)** | Members of State Legislative Assemblies and State Legislative Councils (Zero state role) | MLCs do not vote in either election; Nominated MPs vote in VP election |
+| **Voting System & Ballot** | Proportional Representation by Single Transferable Vote (**PR-STV**); **Secret Ballot** | Proportional Representation by Single Transferable Vote (**PR-STV**); **Secret Ballot** | Both use secret ballot and PR-STV; Rajya Sabha election uses open ballot |
+| **Value of Votes** | Weighted based on population (1971 Census): UP MLA vote value = **208** (highest), Sikkim = **7** (lowest); MP vote value = **700** | **Equal vote value** (1 MP = 1 vote; no population weighting) | Vote weighting ensures federal parity between Union and States in Presidential poll |
+| **Qualification House** | Must be qualified for election to the **Lok Sabha** (Art. 58) | Must be qualified for election to the **Rajya Sabha** (Art. 66(3)) | President = Lok Sabha qualification; Vice-President = Rajya Sabha qualification |
+| **Nomination Prerequisites** | At least **50 proposers and 50 seconders** from Electoral College | At least **20 proposers and 20 seconders** from Electoral College | For both: Security deposit of **₹15,000 in RBI**; forfeited if < 1/6th valid votes |
+| **Dispute Settlement** | Inquired into and decided **exclusively by the Supreme Court of India** (Art. 71) | Inquired into and decided **exclusively by the Supreme Court of India** (Art. 71) | Cannot be challenged on grounds of vacancies in electoral college (Art. 71(4)) |
 
 ---
 
-### VP / PM tags
+## Table 4: Presidential Veto Powers — India vs USA
 
-| Item | Lock |
-|------|------|
-| VP election | Parliament only (Art. **66**) — no State MLAs |
-| VP role | Ex-officio RS Chair |
-| PM | Appointed by President; real executive; collective responsibility to LS |
-| AG | Art. **76**; may speak both Houses; no vote |
-
----
-
-
-### Comparative Matrix: Included ↔ Excluded
-
-| Included | Excluded |
-|----------|----------|
-| Elected MPs (both Houses) | **Nominated** members of Parliament |
-| Elected MLAs of States | Members of **Legislative Councils** (Vidhan Parishad (विधान परिषद)) |
-| Elected MLAs of Delhi & Puducherry | **Nominated** MLAs; other UT assemblies |
+| Veto Classification | Doctrinal Mechanism & Definition | Applicability under Indian Constitution (Article 111) | Comparison with United States President |
+|:---|:---|:---|:---|
+| **Absolute Veto (निरपेक्ष वीटो)** | Withholding of assent to a bill passed by the legislature, thereby ending the life of the bill | **Available in India:** Exercised regarding Private Members' Bills, or Government Bills when the Cabinet resigns | Available in USA; exercised routinely by the US President |
+| **Suspensive Veto (निलंबनकारी वीटो)** | Returning a bill to the legislature for reconsideration; overridden by the legislature repassing the bill | **Available in India:** Overridden by **simple majority** of both Houses; **CANNOT be used for Money Bills** | In USA, can only be overridden by an enhanced **two-thirds (2/3) majority** |
+| **Pocket Veto (पॉकेट / जेबी वीटो)** | Keeping a bill pending on the executive desk indefinitely without giving or withholding assent | **Available in India:** No constitutional time limit prescribed (*"Indian President's pocket is bigger"*) | In USA, President has strictly **10 days** (excluding Sundays) to act or bill becomes law |
+| **Qualified Veto (विशेष वीटो)** | A veto that can be overridden by the legislature only with an extraordinary higher majority (e.g. 2/3rd) | **NOT available in India:** Constitution of India does not recognize Qualified Veto | Standard American veto mechanism requiring two-thirds legislative override |
+| **Veto on Constitutional Amendments** | Assent to Constitutional Amendment Bills passed under Article 368 | **NO VETO:** Under the **24th Amendment Act, 1971**, President **MUST** give assent to CAB | US President has no formal role in approving Constitutional Amendments |
 
 ---
 
-## President — Qualifications, Oath, Term (Art. 56–62)
+## Table 5: Constitutional Clemency Comparison — Article 72 vs Article 161
 
-| Item | Fact |
-|------|------|
-| **Qualifications (Art. 58)** | Citizen of India; completed **35 years**; qualified for election as a member of the **Lok Sabha**; must **not** hold any office of profit |
-| **Conditions (Art. 59)** | Not a member of either House / State legislature (if elected, seat vacated); no other office of profit; official residence rent-free; emoluments not reduced during term |
-| **Oath (Art. 60)** | Administered by the **Chief Justice of India** (in his absence, the senior-most SC judge) |
-| **Term (Art. 56)** | **5 years**; can resign (addressed to the **Vice-President**); **re-election** allowed any number of times (Art. 57) |
-| **Vacancy (Art. 62)** | Election to fill a vacancy by expiry within the term; a vacancy by death/resignation/removal must be filled **within 6 months**; VP acts until then |
-| **If VP also vacant** | **Chief Justice of India** acts as President (*President (Discharge of Functions) Act, 1969*); if CJI’s office is vacant, the **senior-most SC judge** available |
-| **Emoluments** | Paid from the **Consolidated Fund of India** (भारत की संचित निधि) (current teaching figure: **₹5 lakh** per month) |
-
----
-
-
-### Comparative Matrix: Impeachment Feature ↔ Fact
-
-| Impeachment feature | Fact |
-|---------------------|------|
-| Nature | **Quasi-judicial** procedure |
-| Who participates | **Nominated** members of Parliament **can** take part (they didn't in his election) |
-| Who does **not** | **Elected members of State Legislative Assemblies** (they voted in the election but **not** in impeachment) |
-| Ground | Violation of the Constitution **only** |
+| Parameter of Clemency | President of India under Article 72 | Governor of a State under Article 161 | Crucial UPPSC Distinction & Rule |
+|:---|:---|:---|:---|
+| **Territorial Scope** | Entire territory of India | Within the territory of the respective State | President has nationwide executive jurisdiction |
+| **Executive Laws Covered** | Offences against any law relating to a matter under **Union Executive power** | Offences against any law relating to a matter under **State Executive power** | Concurrent list matters subject to respective statutory competence |
+| **Court-Martial Sentences (सैन्य अदालत)** | Possesses absolute power to pardon, suspend, remit, or commute Court-Martial punishments | **Zero power** to pardon, suspend, remit, or commute Court-Martial sentences | Court-Martial clemency is the **exclusive monopoly of the President** |
+| **Death Sentence Pardoning (मृत्युदंड)** | Can **fully pardon (पूर्ण क्षमा)**, remit, suspend, or commute a sentence of death | **CANNOT grant complete pardon** to a death sentence; can only suspend, remit, or commute | Governor **cannot pardon death sentence** even for State law offences |
+| **Five Forms of Clemency** | (1) Pardon; (2) Commutation; (3) Remission; (4) Respite; (5) Reprieve | (1) Commutation; (2) Remission; (3) Respite; (4) Reprieve; Pardon (non-death) | Both exercise clemency on the advice of their respective Council of Ministers |
+| **Judicial Review Boundary** | Exercised on advice of Council of Ministers; subject to limited review (*Kehar Singh*, *Epuru Sudhakar*) | Exercised on advice of State Council of Ministers; subject to limited judicial review | Neither President nor Governor acts in personal subjective discretion |
 
 ---
 
-## President — Powers
+## Table 6: Ordinance-Making Power Comparison — Article 123 vs Article 213
 
-| Category | Key powers |
-|----------|------------|
-| **Executive** | All Union executive action is in his name; appoints PM, other ministers, AG, CAG, CJI & judges, Governors, Election Commissioners, UPSC/FC chairs, etc. |
-| **Legislative** | Summons/prorogues Parliament, dissolves Lok Sabha; **special address** (Art. 87); nominates 12 RS members (literature, science, art, social service) & (earlier) Anglo-Indians; assents to Bills (Art. 111) — **veto**; **ordinance** (Art. 123) |
-| **Financial** | Money Bill needs prior recommendation; causes Budget to be laid; Contingency Fund (आकस्मिकता निधि) at his disposal; constitutes the **Finance Commission** (वित्त आयोग) |
-| **Judicial** | Appoints judges; seeks **advisory opinion** (Art. 143); **pardoning power** (Art. 72) |
-| **Diplomatic** | Treaties/agreements negotiated in his name; appoints & receives diplomats |
-| **Military** | **Supreme Commander** of the Defence Forces; appoints chiefs (actual power regulated by law) |
-| **Emergency** | National (352), President's Rule (राष्ट्रपति शासन) (356), Financial (360) |
-
----
-
-## President — Veto Powers (Art. 111)
-
-| Veto | Meaning | In India? |
-|------|---------|-----------|
-| **Absolute** | Withholds assent entirely; the Bill dies | Yes (e.g. private members' bills; bills of an ousted cabinet) |
-| **Suspensive** | Returns the Bill for reconsideration; if **repassed** (with or without changes) he **must** assent | Yes — but **not** for a **Money Bill** |
-| **Pocket** | Neither assents, returns, nor rejects — keeps it pending indefinitely (**no time limit** in Art. 111) | Yes (famously used by Zail Singh on the 1986 Postal Bill) |
-| **Qualified** | Override needs a higher majority | **No** — this exists in the **USA**, not India |
+| Statutory Dimension | President of India under Article 123 | Governor of a State under Article 213 | Constitutional Lock & Limitation |
+|:---|:---|:---|:---|
+| **Session Condition Precedent** | Promulgated only when **both Houses or either House** of Parliament is not in session | Promulgated only when the State Legislative Assembly (or either House if bicameral) is not in session | Cannot be promulgated if both Houses are actively in session |
+| **Legislative Competence** | Co-extensive with legislative competence of Parliament (Union & Concurrent Lists) | Co-extensive with legislative competence of State Legislature (State & Concurrent Lists) | An ordinance cannot enact what the legislature itself cannot enact |
+| **Prior Sanction Requirement** | Does not require prior instruction from any higher authority | Requires **prior Presidential instruction** for certain bills (e.g. requiring President's reservation) | Limits state executive autonomy on national subjects |
+| **Parliamentary / Legislative Review** | Must be laid before both Houses upon reassembly; ceases at **6 weeks from reassembly** | Must be laid before State Legislature upon reassembly; ceases at **6 weeks from reassembly** | If Houses reassemble on different dates, 6 weeks counted from later date |
+| **Maximum Potential Life** | **6 Months and 6 Weeks** (maximum 6 months between sessions under Art. 85 + 6 weeks) | **6 Months and 6 Weeks** (maximum 6 months between sessions under Art. 174 + 6 weeks) | Absolute ceiling on life of an ordinance without legislative enactment |
+| **Constitutional Amendment Bar** | **CANNOT amend the Constitution of India**; ordinary legislative scope only | **CANNOT amend the Constitution** or override Fundamental Rights | Ordinance power is strictly legislative, not constituent amending power |
+| **Re-promulgation Ruling** | *D.C. Wadhwa (1987)* & *Krishna Kumar Singh (2017)*: Re-promulgation without placing before legislature is a **fraud on the Constitution** | Same rule applies to Governor's ordinances; must be tabled before state assembly | Ordinances cannot be used to bypass parliamentary debate |
 
 ---
 
-## President — Pardoning Power (Art. 72) vs Governor (Art. 161)
+## Table 7: Complete Articles Reference — Union Executive & Related Offices (Arts. 52–78 & 148–151)
 
-| Power | President (Art. 72) | Governor (Art. 161) |
-|-------|---------------------|----------------------|
-| Pardon, reprieve, respite, remission, commutation | **Yes** | Yes |
-| **Death sentence** | **Can** pardon | **Cannot** pardon (only commute/suspend/remit) |
-| **Court-martial** (military) punishment | **Can** pardon | **Cannot** |
-| Punishment under a **Union law** | Yes | No |
-
----
-
-### Ordinance vs Bill — compare card
-
-| Point | Ordinance (Art. 123) | Ordinary Bill | Money Bill | Constitution Amendment Bill |
-|-------|----------------------|---------------|------------|-----------------------------|
-| When | Houses **not** in session; immediate need | Houses in session | LS only introduction; RS limited | Special majority path |
-| Force | Same as an Act until it lapses | Becomes Act after assent | Becomes Act after assent | Amends Constitution after assent |
-| Assent / return | Laid before Houses; **no** Art. 111 return story | President may assent, withhold, return, or pocket | Assent or withhold — **cannot return** | President **must** assent (24th Amendment) |
-| Life | **Six weeks** from reassembly (or earlier disapproval) | Permanent until repealed / struck down | Same as ordinary Act | Permanent until later amendment |
-| Joint sitting (संयुक्त बैठक) | Not the ordinance path | Possible for ordinary Bills | **No** joint sitting | **No** joint sitting |
-| Amend Constitution? | **No** | **No** (ordinary path) | **No** | **Yes** — that is its purpose |
-
----
-
-### Vice-Presidents of India (must-score list)
-
-| # | Name | Term |
-|---|------|------|
-| 1 | Dr. S. Radhakrishnan | 1952–1962 |
-| 2 | Dr. Zakir Hussain | 1962–1967 |
-| 3 | V.V. Giri | 1967–1969 |
-| 4 | G.S. Pathak | 1969–1974 |
-| 5 | B.D. Jatti | 1974–1979 |
-| 6 | M. Hidayatullah | 1979–1984 |
-| 7 | R. Venkataraman | 1984–1987 |
-| 8 | Dr. Shankar Dayal Sharma | 1987–1992 |
-| 9 | K.R. Narayanan | 1992–1997 |
-| 10 | Krishna Kant | 1997–2002 |
-| 11 | Bhairon Singh Shekhawat | 2002–2007 |
-| 12 | Mohammad Hamid Ansari | 2007–2017 |
-| 13 | M. Venkaiah Naidu | 2017–2022 |
-| 14 | Jagdeep Dhankhar | 2022–2025 |
-| 15 | **C.P. Radhakrishnan** | **2025– incumbent** |
+| Article | Key Subject & Constitutional Provision | Key UPPSC / RO-ARO Fact & Anchor |
+|:---|:---|:---|
+| **Article 52** | There shall be a President of India | Constitutional Head of the Republic and Head of State |
+| **Article 53** | Executive power of Union vested in President | Exercised directly or through subordinate officers; Supreme Commander of Armed Forces |
+| **Article 54** | Electoral College for Presidential Election | Elected MPs (both Houses) + Elected MLAs (States, Delhi, Puducherry); no nominated/MLCs |
+| **Article 55** | Manner of election of President | Proportional representation by single transferable vote (PR-STV); secret ballot; parity |
+| **Article 56** | Term of office of President | 5 years from date of entering office; resigns by writing to Vice-President |
+| **Article 57** | Eligibility for re-election | Re-election allowed for any number of terms (Dr. Rajendra Prasad elected twice) |
+| **Article 58** | Qualifications for election as President | Citizen of India; completed **35 years of age**; qualified for election to Lok Sabha |
+| **Article 59** | Conditions of President's office | No office of profit; seat vacated if MP/MLA; emoluments not diminished during term |
+| **Article 60** | Oath or affirmation by President | Administered by Chief Justice of India (or seniormost SC judge); preserve, protect, defend |
+| **Article 61** | Procedure for impeachment of President | Ground: **'Violation of the Constitution'**; initiated in either House; 14-day notice signed by 1/4th members; passed by **2/3rd majority of TOTAL membership** |
+| **Article 62** | Time of holding election to fill vacancy | Casual vacancy (death/resignation) filled **within 6 months**; incoming President serves full 5 years |
+| **Article 63** | There shall be a Vice-President of India | Modeled on the American Vice-President |
+| **Article 64** | VP to be ex-officio Chairman of Council of States | Cannot hold office of profit; draws salary as RS Chairman, not as Vice-President |
+| **Article 65** | VP to act as President during casual vacancies | Maximum period of 6 months; draws President's salary and emoluments during this time |
+| **Article 66** | Election of Vice-President | Electoral college: All MPs (both Houses, elected + nominated); 35 yrs age; qualified for Rajya Sabha |
+| **Article 67** | Term and removal of Vice-President | 5 years; removed by Rajya Sabha resolution passed by **Effective Majority** and agreed by Lok Sabha |
+| **Article 69** | Oath of Vice-President | Administered by President or person appointed by him |
+| **Article 71** | Matters relating to election of President or VP | Inquired into and decided **solely by the Supreme Court**; vacancy cannot invalidate election |
+| **Article 72** | Pardoning powers of President | Power to pardon, commute, remit, respite, reprieve: death sentences and court-martial |
+| **Article 73** | Extent of executive power of the Union | Co-extensive with legislative power of Parliament (Union and Concurrent lists) |
+| **Article 74** | Council of Ministers to aid and advise President | Binding on President (42nd/44th CAA); President can return once for reconsideration; advice non-justiciable |
+| **Article 75** | Appointment, tenure, and responsibility of Ministers | PM appointed by President; ministers on PM advice; collective responsibility to **Lok Sabha** (75(3)); individual pleasure (75(2)); 15% ceiling (91st CAA) |
+| **Article 76** | Attorney General for India | Appointed by President; SC judge qualified; pleasure tenure; remuneration fixed by President |
+| **Article 77** | Conduct of business of Government of India | All executive action expressed to be taken in the name of the President |
+| **Article 78** | Duties of Prime Minister | Communicate CoM decisions to President; furnish administrative info; submit for CoM review |
+| **Article 123** | Ordinance-making power of President | Promulgated when Parliament in recess; ceases 6 weeks from reassembly; cannot amend Constitution |
+| **Article 148** | Comptroller and Auditor General of India | Appointed by President; 6 yrs or 65 yrs age; removed like SC judge; ineligibility for future office |
+| **Article 149** | Duties and powers of the CAG | Audits accounts of Union, States, and public authorities; governed by CAG Act 1971 |
+| **Article 150** | Form of accounts of Union and States | Prescribed by President on advice of CAG |
+| **Article 151** | Audit reports of the CAG | Union reports submitted to President (laid before Parliament); State reports to Governor |
 
 ---
 
-## Cabinet, Kitchen Cabinet, Committees & Secretariat
+## Table 8: Chronology & Landmark Facts of Presidents of India (1950–2026)
 
-| Body | Role |
-|------|------|
-| **Cabinet** | Inner body of **Cabinet-rank** ministers plus the PM; the real policy-deciding core. The word “Cabinet” was inserted into **Art. 352** by the **44th Amendment** — it did **not** appear in the original text |
-| **Kitchen / Inner Cabinet** | Informal group of the PM’s most trusted colleagues — **extra-constitutional** |
-| **Cabinet Committees** | **Extra-constitutional**, set up by the PM as per need — Security (CCS (सुरक्षा कैबिनेट समिति)), Economic Affairs (CCEA), Appointments, Political Affairs, Parliamentary Affairs. If the **PM is a member**, he is **necessarily** the Chairman of that committee |
-| **Cabinet Secretariat** | Under the **direct charge of the PM** (not the Vice-President); headed by the **Cabinet Secretary** — senior-most civil servant and **ex-officio Chairman of the Civil Services Board**; prepares Cabinet agendas and assists Cabinet Committees |
-| **PMO (Prime Minister's Office)** | A **staff agency**; headed by the **Principal Secretary** (not the Cabinet Secretary); renamed “PMO” in **1977** |
-| **Ministries count** | **18** ministries on **15 August 1947**; the present figure changes with Allocation of Business (dump teaching figure ≈ **53**) |
-
----
-
-## Attorney General of India (Art. 76)
-
-| Item | Fact |
-|------|------|
-| Status | **First law officer** of the Government of India; **highest law officer**; chief legal adviser to the **Government of India** (not personally to the President alone) |
-| Appointment | By the **President**; must be qualified to be a **Judge of the Supreme Court** (Art. 76(1)) |
-| Term / Removal | **No fixed tenure**; holds office **during the pleasure of the President**; Constitution states **no** impeachment-style removal process |
-| Remuneration | Determined by the **President** (Art. 76(4)) — **not** by Parliament |
-| Rights (Art. 76 / 88 / 105) | Right of audience in **all courts**; may **speak/participate** in both Houses and committees but has **no right to vote**; enjoys members’ privileges |
-| Restrictions | Not a full-time government servant — **may take private practice**, but **not against the Government of India**; need **not** resign when the appointing ministry falls (no constitutional automatic-resignation rule) |
-| Assisted by | **Solicitor General** & **Additional Solicitors General** — **statutory**, not in the Constitution |
+| # | President | Tenure | Landmark UPPSC Exam Facts & Highlights |
+|:---|:---|:---|:---|
+| **1** | **Dr. Rajendra Prasad** | 1950–1962 | **First President of India**; only President to serve **two full terms**; longest-serving President (~12 years); Bharat Ratna (1962) |
+| **2** | **Dr. Sarvepalli Radhakrishnan** | 1962–1967 | First Vice-President to become President; philosopher-statesman; Birthday (5 Sept) celebrated as **National Teachers' Day**; Bharat Ratna (1954) |
+| **3** | **Dr. Zakir Husain** | 1967–1969 | **First Muslim President**; **first President to die in office**; shortest tenure among full Presidents (~2 years); Bharat Ratna (1963) |
+| — | *V.V. Giri* (Acting) | May 1969–July 1969 | First Acting President of India; resigned to contest Presidential election |
+| — | *Justice M. Hidayatullah* (Acting) | July 1969–Aug 1969 | **Only Chief Justice of India to act as President** (under President Discharge of Functions Act, 1969) |
+| **4** | **V.V. Giri** | 1969–1974 | Won election as an independent candidate; **only election where second-preference votes were counted**; Bharat Ratna (1975) |
+| **5** | **Fakhruddin Ali Ahmed** | 1974–1977 | **Second President to die in office**; promulgated National Emergency on 25 June 1975 |
+| — | *B.D. Jatti* (Acting) | Feb 1977–July 1977 | Vice-President who served as Acting President following Fakhruddin Ali Ahmed's demise |
+| **6** | **Neelam Sanjiva Reddy** | 1977–1982 | **Only President elected unopposed**; youngest President till Droupadi Murmu; earlier Lok Sabha Speaker |
+| **7** | **Giani Zail Singh** | 1982–1987 | First Sikh President; famously exercised **Pocket Veto** on Indian Post Office (Amendment) Bill, 1986 |
+| **8** | **R. Venkataraman** | 1987–1992 | Administered oath to four Prime Ministers (Rajiv Gandhi, V.P. Singh, Chandra Shekhar, P.V. Narasimha Rao) |
+| **9** | **Dr. Shankar Dayal Sharma** | 1992–1997 | Appointed four Prime Ministers (P.V. Narasimha Rao, Atal Bihari Vajpayee, H.D. Deve Gowda, I.K. Gujral) |
+| **10** | **K.R. Narayanan** | 1997–2002 | **First Dalit President**; first President to vote in Lok Sabha elections; returned cabinet advice on Art. 356 |
+| **11** | **Dr. A.P.J. Abdul Kalam** | 2002–2007 | "Missile Man of India"; "People's President"; first scientist President; Bharat Ratna (1997) before presidency |
+| **12** | **Pratibha Devisingh Patil** | 2007–2012 | **First woman President of India**; former Governor of Rajasthan |
+| **13** | **Pranab Mukherjee** | 2012–2017 | Veteran parliamentarian and Finance Minister; awarded Bharat Ratna (2019) |
+| **14** | **Ram Nath Kovind** | 2017–2022 | Second Dalit President; from Uttar Pradesh (Kanpur Dehat); former Governor of Bihar |
+| **15** | **Droupadi Murmu** | **2022–Incumbent** | **First tribal President** (Santhal tribe, Odisha); **second woman President**; youngest President to take office (sworn 25 July 2022) |
 
 ---
 
-## Comptroller and Auditor General (नियंत्रक-महालेखापरीक्षक) of India (Art. 148–151)
+## Table 9: Chronology & Landmark Facts of Vice-Presidents of India (1952–2026)
 
-| Item | Fact |
-|------|------|
-| Office | Independent constitutional office under **Art. 148**; Ambedkar (अम्बेडकर) called the CAG probably the **most important officer** under the Constitution |
-| Appointment / removal | Appointed by the **President**; removed **only like a Supreme Court judge** (special-majority address of both Houses — **not** pleasure tenure) |
-| Tenure | **6 years** or until age **65**, whichever is earlier (CAG Act, 1971); salary equals an **SC judge** (Second Schedule / Act) |
-| After demitting | **Not eligible** for further office under the Union or any State (Art. 148(4)) |
-| Role | Guardian of the **public purse**; audits Union and State accounts; “friend, philosopher and guide” of the **Public Accounts Committee** |
-| Reports (Art. 151) | Union reports → **President** → laid before Parliament; State reports → **Governor** → State legislature |
-| Three audit reports | Appropriation accounts; finance accounts; public undertakings |
-| Expenses of office | Charged on the **Consolidated Fund of India** (Art. 148(6)) — **not** voted annually like ordinary demand |
-| Accounts vs audit | **1976** amendment of the CAG Act separated **accounts** from **audit** at the Centre; CAG’s Centre task is mainly **audit** |
-
----
-
-## President vs US President (quick contrast)
-
-| Point | India | USA |
-|-------|-------|-----|
-| Nature | **Nominal** head; real power with CoM | **Real** executive head |
-| Election | Indirect (Electoral College, PR-STV) | Indirect (Electoral College, but different) |
-| Term | 5 years, unlimited re-election | 4 years, max 2 terms (22nd Amendment) |
-| Veto | Absolute, suspensive, pocket | Qualified veto (Congress (कांग्रेस) override 2/3) |
-| System | Parliamentary | Presidential |
+| # | Vice-President | Tenure | High-Yield Exam Milestone & Note |
+|:---|:---|:---|:---|
+| **1** | **Dr. S. Radhakrishnan** | 1952–1962 | First Vice-President; served **two full consecutive terms**; elected unopposed twice |
+| **2** | **Dr. Zakir Husain** | 1962–1967 | First Muslim Vice-President; later became 3rd President |
+| **3** | **V.V. Giri** | 1967–1969 | Resigned as VP in 1969 to contest Presidential election; later elected 4th President |
+| **4** | **G.S. Pathak** | 1969–1974 | First Vice-President who did not go on to become President |
+| **5** | **B.D. Jatti** | 1974–1979 | Served as Acting President in 1977 after death of Fakhruddin Ali Ahmed |
+| **6** | **M. Hidayatullah** | 1979–1984 | Only individual to have served as CJI, Acting President (1969), and Vice-President |
+| **7** | **R. Venkataraman** | 1984–1987 | Elevated to President of India in 1987 |
+| **8** | **Dr. Shankar Dayal Sharma** | 1987–1992 | Elevated to President of India in 1992 |
+| **9** | **K.R. Narayanan** | 1992–1997 | First Dalit Vice-President; elevated to President of India in 1997 |
+| **10** | **Krishna Kant** | 1997–2002 | **Only Vice-President to die in office** (died 27 July 2002) |
+| **11** | **Bhairon Singh Shekhawat** | 2002–2007 | Former Chief Minister of Rajasthan; lost 2007 presidential election to Pratibha Patil |
+| **12** | **Mohammad Hamid Ansari** | 2007–2017 | Second Vice-President to serve **two full terms** (after Dr. S. Radhakrishnan) |
+| **13** | **M. Venkaiah Naidu** | 2017–2022 | Former Union Minister for Urban Development and Parliamentary Affairs |
+| **14** | **Jagdeep Dhankhar** | 2022–2025 | Former Governor of West Bengal; 16th Vice-President |
+| **15** | **C.P. Radhakrishnan** | **2025–Incumbent** | Current incumbent Vice-President of India and ex-officio Chairman of Rajya Sabha |
 
 ---
 
-### High-yield ranks (Articles 1–11)
+## Table 10: Official Warrant of Precedence (Cardinal Ceremonial Hierarchy Ranks 1 to 11)
 
-| Rank | Dignitaries (key facts) |
-|------|---------------------------|
-| **1** | **President** |
-| **2** | **Vice-President** |
-| **3** | **Prime Minister** |
-| **4** | **Governors** — **within their respective States** only |
-| **5** | **Former Presidents** (by date of leaving office) |
-| **5A** | **Deputy Prime Minister** (when office exists) |
-| **6** | **Chief Justice of India** and **Speaker of Lok Sabha** — **equal rank** |
-| **7** | **Union Cabinet Ministers**; **Chief Ministers** (within their States); **Former Prime Ministers**; **Leaders of Opposition** in RS and LS |
-| **7A** | Holders of **Bharat Ratna** (भारत रत्न) decoration |
-| **8** | Ambassadors / High Commissioners; **Governors outside their States**; **Chief Ministers outside their States** |
-| **9** | **Judges of the Supreme Court** |
-| **9A** | **Chairman, UPSC**; **Chief Election Commissioner**; **Comptroller and Auditor General** (नियंत्रक-महालेखापरीक्षक) |
-| **10** | **Deputy Chairman, Rajya Sabha**; **Deputy Speaker, Lok Sabha**; **Ministers of State** (Union); **Deputy Chief Ministers** (within State); NITI (नीति) Aayog (नीति आयोग) members (as listed) |
-| **11** | **Lieutenant Governors** (within UT); **Cabinet Secretary**; **Attorney General of India**; Principal Scientific Adviser |
-
----
-
-### Confused pairs (precedence traps)
-
-| Pair | Correct | Trap |
-|------|------------|------|
-| Precedence vs succession | **Ceremonial table only** | Treat rank 2 VP as automatic President-in-waiting for all purposes |
-| CJI vs Speaker | **Same rank — 6** | Call Speaker rank 7 or below Cabinet Ministers |
-| Former President vs CJI | **Former President = 5** (above 6) | Place ex-President below Speaker |
-| Governor vs PM | **PM = 3** always at Centre | Governor always outranks PM |
-| Governor “rank 4” | Only **within own State** | Same rank at an all-India Delhi function |
-| AG vs Cabinet Minister | **Cabinet Minister = 7**; **AG = 11** | AG outranks every Minister |
-| CEC / CAG vs SC judge | **SC judge = 9**; **CEC/CAG/UPSC = 9A** | Swap 9 and 9A |
-| Bharat Ratna | **7A** — after rank 7 block | Place with rank 1–3 |
+| Rank | Constitutional Dignitaries Included | High-Yield Traps & Parity Locks |
+|:---|:---|:---|
+| **Rank 1** | **President of India** | First Citizen of India; highest dignitary in the Republic |
+| **Rank 2** | **Vice-President of India** | Second Citizen; ex-officio Chairman of Rajya Sabha |
+| **Rank 3** | **Prime Minister of India** | Head of Government; real executive |
+| **Rank 4** | **Governors of States** (within their respective States) | *Trap:* Governors hold Rank 4 strictly **within their own States**; Rank 8 outside |
+| **Rank 5** | **Former Presidents of India** | Placed above Chief Justice and Speaker |
+| **Rank 5A** | **Deputy Prime Minister** (when appointed) | Created by political convention; non-constitutional post |
+| **Rank 6** | **Chief Justice of India (CJI)** and **Speaker of Lok Sabha** | *Crucial Parity Lock:* **CJI and Lok Sabha Speaker hold EQUAL rank (Rank 6)** |
+| **Rank 7** | **Union Cabinet Ministers**, **Chief Ministers of States** (within their States), Deputy Chairman of Planning Commission/NITI Aayog, **Former Prime Ministers**, **Leaders of Opposition** in Rajya Sabha and Lok Sabha | *Trap:* Cabinet Ministers and Leaders of Opposition share Rank 7 |
+| **Rank 7A** | Holders of the **Bharat Ratna** decoration | Dedicated rank band immediately after Cabinet Ministers |
+| **Rank 8** | Ambassadors Extraordinary & Plenipotentiary; **Governors of States (outside their States)**; **Chief Ministers of States (outside their States)** | Outside their territorial jurisdiction, Governors drop from Rank 4 to Rank 8 |
+| **Rank 9** | **Judges of the Supreme Court of India** | *Trap:* SC Judges are Rank 9; do not confuse with Rank 9A |
+| **Rank 9A** | **Chief Election Commissioner (CEC)**, **Comptroller & Auditor General (CAG)**, **Chairman, UPSC** | *Crucial UPPSC Parity Lock:* **CEC = CAG = UPSC Chairman = Rank 9A** |
+| **Rank 10** | **Deputy Chairman, Rajya Sabha**; **Deputy Speaker, Lok Sabha**; Deputy Chief Ministers (within States); Ministers of State of the Union | Presiding deputy officers sit at Rank 10 |
+| **Rank 11** | **Attorney General for India**, **Cabinet Secretary**, Lieutenant Governors (within UTs) | *Crucial UPPSC Parity Lock:* **Attorney General = Cabinet Secretary = Rank 11** |
 
 ---
 
-## Common Traps
-
-| Trap | Correct |
-|------|------|
-| "All members" vote for President | Only **elected** members; **nominated** & **Councils** excluded |
-| Nominated MPs never vote | They **do** vote in **impeachment** and in the **VP** election |
-| State MLAs in impeachment | **No** — MLAs vote only in the **election**, not impeachment |
-| President can return a Money Bill | **No** — only assent or withhold |
-| Qualified veto in India | **No** — that is the **US** system |
-| Governor can pardon a death sentence | **No** — only the **President** (Art. 72) |
-| VP is a member of the Rajya Sabha | **No** — ex-officio **Chairman**, not a member |
-| CoM responsible to both Houses | **Lok Sabha only** (Art. 75(3)) |
-| PMO headed by Cabinet Secretary | **Principal Secretary**; Cabinet **Secretariat** is headed by the Cabinet Secretary |
-| AG removed like an SC judge | **No** — holds office **during pleasure** |
-| Ordinance can amend the Constitution | **No** (Art. 123) |
-| Precedence = constitutional power | **No** — ceremonial **Warrant of Precedence** only |
-| Speaker below Cabinet Minister | **No** — Speaker = **rank 6** with **CJI**; Cabinet Minister = **7** |
-| AG outranks Cabinet Minister | **No** — AG = **rank 11** |
-| CEC/CAG same as SC judge | **No** — SC judges **9**; CEC/CAG/UPSC **9A** |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| A | Article 61 |
-| B | Article 72 |
-| C | Article 123 |
-| D | Article 74 |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| 1 | Ordinance-making power of President |
-| 2 | Impeachment of President |
-| 3 | Aid and advice of Council of Ministers |
-| 4 | Pardoning power of President |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| A | President electoral college |
-| B | Vice-President electoral college |
-| C | Presidential qualification age |
-| D | Vacancy fill outer limit |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| 1 | Both Houses including nominated members; no State legislatures |
-| 2 | 35 years |
-| 3 | Elected MPs + elected MLAs (incl. Delhi/Puducherry) |
-| 4 | Six months |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| A | Rank 1 |
-| B | Rank 6 |
-| C | Rank 7 |
-| D | Rank 11 |
-
----
-
-
-### Comparative Matrix: Code ↔ Item
-
-| Code | Item |
-|------|------|
-| 1 | CJI = Speaker |
-| 2 | President |
-| 3 | Attorney General |
-| 4 | Cabinet Ministers / CMs in State / former PMs / LoPs |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Part V covers the Union: Executive (Articles 52–78 — President, Vice-President, Prime Minister, Council of Ministers, Attorney General) plus Parliament, and the CAG under Articles 148–151.
-- **Exam Anchor:** Article 53 vests executive power of the Union in the President, exercised in practice on the aid and advice of the Council of Ministers under Article 74.
-- **Exam Anchor:** Nominated members of Parliament and members of State Legislative Councils do not vote in the Presidential election. They do vote in the Vice-President’s election.
-- **Exam Anchor:** Article 72 (President) covers Union offences, court-martial sentences, and death sentences. Article 161 (Governor) does not cover death sentence or court-martial.
-- **Exam Anchor:** Article 123 ordinances: Houses not in session (पंगु सत्र); must be laid and lapse if not approved within six weeks of reassembly. An ordinance cannot amend the Constitution.
-- **Exam Anchor:** Article 74 aid and advice is binding on the President (42nd (42वां) / 44th (44वां संशोधन) line). Article 78 is the Prime Minister’s duty to communicate information to the President.
-- **Exam Anchor:** CEC / CAG (भारत के नियंत्रक-महालेखापरीक्षक) / UPSC (संघ लोक सेवा आयोग) Chair sit at 9A; Supreme Court judges sit at 9 — do not swap those bands.
-- **Exam Anchor:** Doctrine of Pleasure (Article 310) is the general rule for civil servants, but it is restricted by Article 311 and by the hard removal routes for judges, CAG, CEC and similar offices.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-Who is the author of the book "The Accidental Prime Minister"?
-A. Rajdeep Sardesai
-B. Karan Thapar
-C. Kuldeep Nayar (नयार)
-D. Sanjaya Baru
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D — Sanjaya Baru** (former media adviser to PM Manmohan Singh).
-
-</details>
-
-**Q2.**
-
-Who amongst the following is the head of Indian Republic?
-
-A. President of India
-B. Prime Minister of India
-C. Cabinet
-D. Political head along with the Council of Ministers
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 52 creates the office of President, who is the constitutional head of the Republic.
-
-**Ans: A.** The President of India is the head of the Indian Republic.
-
-</details>
-
-**Q3.**
-
-According to the Constitution of India, who among the following is the Head of the State?
-
-A. Prime Minister
-B. President
-C. Home Minister
-D. Vice-President
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Distinguish the constitutional Head of the State from the head of government.
-
-**Ans: B.** The President is the constitutional Head of the State.
-
-</details>
-
-**Q4.**
-
-Consider the following statements—
-
-Assertion (A): President of India is different from the British King.
-
-Reason (R): Office of Indian President is similar to that of America.
-
-Code:
-
-A. Both (A) and (R) are true, and (R) is the correct explanation of (A).
-B. Both (A) and (R) are true but (R) is not the correct explanation of (A).
-C. (A) is true but (R) is false.
-D. (A) is false but (R) is true.
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** The Indian President is elected, unlike the hereditary British monarch. The Indian office is not similar to the powerful presidential office in the United States.
-
-**Ans: C.** Assertion (A) is true, but Reason (R) is false.
-
-</details>
-
-**Q5.**
-
-Given below are two statements:
-
-Assertion (A): The Union Executive is headed by the President of India.
-
-Reason (R): There is no limitation on the power of the President.
-
-In the context of the above which of the following is correct?
-
-A. Both (A) and (R) are true, and (R) is the correct explanation of (A).
-B. Both (A) and (R) are true, but (R) is not the correct explanation of (A).
-C. (A) is true, but (R) is false.
-D. (A) is false, but (R) is true.
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** Article 53 vests Union executive power in the President, but that power is limited by the Constitution and ordinarily exercised on ministerial advice.
-
-**Ans: C.** Assertion (A) is true, but Reason (R) is false.
-
-</details>
-
-**Q6.**
-
-President of India exercises his powers
-
-A. either directly or through officers subordinate to him
-B. through Ministers
-C. through Prime Minister
-D. through Cabinet
-E. None of the above/More than one of the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 53(1) states the constitutional form in which Union executive power is exercised.
-
-**Ans: A.** The President exercises Union executive power either directly or through officers subordinate to him in accordance with the Constitution.
-
-</details>
-
-**Q7.**
-
-Who is the Executive Head of State in India?
-
-A. President
-B. Prime Minister
-C. Leader of the Opposition
-D. Chief Secretary, Government of India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 53 vests the executive power of the Union in the President.
-
-**Ans: A.** The President is the Executive Head of State in India.
-
-</details>
-
-**Q8.**
-
-According to the Constitution of India, the 'Executive Power of the Union' shall be vested in the—
-
-1. President
-2. Prime Minister
-
-Select the correct answer from the code given below the lists:
-
-Code—
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 53 names the President, not the Prime Minister, as the repository of Union executive power.
-
-**Ans: A.** Only statement 1 is correct because the executive power of the Union is vested in the President.
-
-</details>
-
-**Q9.**
-
-Which one of the following Articles of the Constitution vests the executive power of the Union in the President?
-
-A. Article 51
-B. Article 52
-C. Article 53
-D. Article 54
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 52 establishes the office, while Article 53 vests Union executive power in it.
-
-**Ans: C.** Article 53 vests the executive power of the Union in the President.
-
-</details>
-
-**Q10.**
-
-All the executive power in Indian Constitution are vested in —
-
-A. Prime Minister
-B. Council of Ministers
-C. President
-D. Parliament
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The question tests the formal constitutional vesting under Article 53 rather than the practical exercise through ministers.
-
-**Ans: C.** The executive power of the Union is vested in the President.
-
-</details>
-
-**Q11.**
-
-Who of the following has been vested with the executive powers of the central government under the constitution of India?
-
-A. President of India
-B. Prime Minister of India
-C. Central Cabinet
-D. All the above
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 53 formally vests central executive power in one constitutional office.
-
-**Ans: A.** The Constitution vests the executive powers of the central government in the President of India.
-
-</details>
-
-**Q12.**
-
-Given below are two statements, in which one is labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): The constitution vests the Executive Power of the Union in the President of India.
-
-Reason (R): The President of India is the constitutional Head of the State.
-
-Select the correct answer using the code given below:
-
-Code:
-
-A. (A) is true, but (R) is false.
-B. Both (A) and (R) are true, but (R) is not correct explanation of (A).
-C. Both (A) and (R) are true, and (R) is correct explanation of (A).
-D. (A) is false, but (R) is true.
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** Article 53 vests Union executive power in the President, and this vesting follows the President's position as the constitutional Head of the State.
-
-**Ans: C.** Both Assertion (A) and Reason (R) are true, and Reason (R) correctly explains Assertion (A).
-
-</details>
-
-**Q13.**
-
-Given below are two statements:
-
-Assertion (A): The executive power of the Union is vested in the President of India.
-
-Reason (R): The executive power is concerned with carrying on the business of the Government.
-
-In the context of the above, which one of the following is correct?
-
-Code:
-
-A. Both (A) and (R) are true, and (R) is the correct explanation of (A).
-B. Both (A) and (R) are true, and (R) is not the correct explanation of (A).
-C. (A) is true, but (R) is false.
-D. (A) is false, but (R) is true.
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** Article 53 makes Assertion (A) true. Reason (R) describes executive power generally but does not explain why the Constitution vests it in the President.
-
-**Ans: B.** Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).
-
-</details>
-
-**Q14.**
-
-Given below are two statements:
-
-Assertion (A): The Supreme Command of the Defence Forces is vested in the President.
-
-Reason (R): The President's powers as Commander-in-Chief are independent of Legislative Control.
-
-In the context of the above, select the correct answer using the code given below:
-
-Code:
-
-A. Both (A) and (R) are true, and (R) is the correct explanation of (A).
-B. Both (A) and (R) are true, but (R) is not a correct explanation of (A).
-C. (A) is true, but (R) is false.
-D. (A) is false, but (R) is true.
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** Article 53(2) vests supreme command in the President, but its exercise is regulated by law and is therefore not independent of legislative control.
-
-**Ans: C.** Assertion (A) is true, but Reason (R) is false.
-
-</details>
-
-**Q15.**
-
-"He represents the nation but does not lead the nation"—this dictum applies to whom of the following?
-
-A. Speaker of the Lok Sabha
-B. President
-C. Prime Minister
-D. Chief Justice of India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The President is the ceremonial Head of the State, whereas the Prime Minister leads the government and nation politically.
-
-**Ans: B.** The dictum applies to the President, who represents the nation but does not lead it politically.
-
-</details>
+## Table 11: Council of Ministers vs Cabinet — Structural & Operational Matrix
+
+| Dimension | Council of Ministers (मंत्रिपरिषद) | Cabinet (मंत्रिमंडल) | High-Yield UPPSC Distinction |
+|:---|:---|:---|:---|
+| **Constitutional Locus** | Established under **Articles 74 and 75** in the original Constitution | Not in original text; inserted into **Article 352** by **44th Amendment Act, 1978** | Original Constitution recognized only Council of Ministers, not Cabinet |
+| **Institutional Size** | Wider body: **60 to 70 Ministers**; capped at **15% of Lok Sabha** (Art. 75(1A)) | Smaller core body: **15 to 20 Ministers** (Cabinet-rank Ministers only) | 91st Amendment Act, 2003 placed the 15% statutory ceiling on CoM |
+| **Tiers / Categories Included** | Consists of all three tiers: (1) Cabinet Ministers; (2) Ministers of State; (3) Deputy Ministers | Consists **strictly of Cabinet Ministers**; MoS attend only on special invitation | PM heads both bodies |
+| **Policy Formulation** | Does not meet as a whole to deliberate; collective in constitutional principle | Meets regularly (weekly) to decide government policy, defense, and foreign affairs | Real decision-making nucleus of the executive |
+| **Supervisory Function** | Implements decisions made by the Cabinet; supervised by the Cabinet | Directs, supervises, and coordinates the execution of policies by the Council | Cabinet is the supreme policy-formulating body |
+| **Constitutional Responsibility** | Collectively responsible to the **Lok Sabha** under Article 75(3) | Enforces collective responsibility across the entire Council of Ministers | Defeat on a No-Confidence Motion requires the entire Council to resign |

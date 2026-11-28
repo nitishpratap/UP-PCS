@@ -15,7 +15,7 @@ hide:
 
 | Year/Ref | Key Fact | Exam Relevance |
 |---|---|---|
-| **2024** | **India expands Ramsar Network to 85 Wetlands** — Added 5 new sites on World Wetlands Day 2024 (Magadi Kere, Ankasamudra, Aghanashini in Karnataka; Karaivetti, Longwood Shola in TN) | Wetland conservation & state-wise distribution |
+| **2026** | **India expands Ramsar Network to 103 Wetlands** — Surha Tal (Jai Prakash Narayan Bird Sanctuary, Ballia, UP) designated as India's landmark 100th Ramsar Site on 5 June 2026; subsequent additions (Glaw Lake, Sukhna Wetland, and Sauj Jheel in UP) brought national tally to 103 | Wetland conservation & state-wise distribution |
 | **2023** | **Status of Tigers in India 2022 Release** — Tiger population reached **3,682** (75% of global wild tigers); Madhya Pradesh leads with 785 tigers, followed by Karnataka (563) | Wildlife demography & Project Tiger 50 years |
 | **2023** | **COP 28 UAE Consensus (Dubai)** — Historic agreement on operationalizing the **Loss & Damage Fund** and calling for "transitioning away from fossil fuels" | Apex climate diplomacy & UNFCCC milestone |
 | **2022** | **Kunming-Montreal Global Biodiversity Framework (CBD COP 15)** — Adopted **30×30 target** (protect 30% of land and oceans by 2030) | Global biodiversity governance baseline |
@@ -28,34 +28,36 @@ hide:
 
 2. **Jhilmil Jheel Conservation Reserve** (Haridwar, **2005**) is the state’s swamp-deer / barasingha wetland — **not** the Ramsar first (that is Asan).
 
-3. **Uttar Pradesh (12 Ramsar Sites)**: Second-highest Ramsar wetland network in India (after Tamil Nadu's 16):
-    - **Bakhira Wildlife Sanctuary** (Sant Kabir Nagar, freshwater lake)
-    - **Haiderpur Wetland** (Muzaffarnagar–Bijnor border, Hastinapur WLS)
-    - **Nawabganj Bird Sanctuary** (*Chandra Shekhar Azad*, Unnao)
-    - **Parvati Arga Bird Sanctuary** (Gonda, oxbow lake wetland)
-    - **Saman Bird Sanctuary** (Mainpuri, seasonal wetland)
-    - **Samaspur Bird Sanctuary** (Rae Bareli, perennial lake system)
-    - **Sandi Bird Sanctuary** (Hardoi, Dahar Jheel)
-    - **Sarsai Nawar Jheel** (Etawah, prime breeding habitat for Sarus Crane)
-    - **Sur Sarovar (Keetham Lake)** (Agra, man-made reservoir)
-    - **Upper Ganga River** (Brijghat to Narora stretch, 85 km)
-    - **Patna Bird Sanctuary** (Etah, protected wetland basin)
-    - **Shekha Jheel** (Aligarh, important waterfowl lake).
+3. **Uttar Pradesh (14 Ramsar Sites)**: Second-highest Ramsar wetland network in India (after Tamil Nadu's 16):
+    - **Upper Ganga River** (Brijghat to Narora stretch, 85 km; First Ramsar Site in UP, 2005)
+    - **Nawabganj Bird Sanctuary** (*Shaheed Chandra Shekhar Azad Bird Sanctuary*, Unnao, 2019)
+    - **Parvati Arga Bird Sanctuary** (Gonda, oxbow lake wetland system, 2019)
+    - **Saman Bird Sanctuary** (Mainpuri, seasonal freshwater wetland, 2019)
+    - **Samaspur Bird Sanctuary** (Rae Bareli, perennial interconnected lake system, 2019)
+    - **Sandi Bird Sanctuary** (Hardoi, Dahar Jheel, 2019)
+    - **Sarsai Nawar Jheel** (Etawah, prime breeding capital for Sarus Crane, 2019)
+    - **Sur Sarovar (Keetham Lake)** (Agra, man-made reservoir with Bear Rescue Centre, 2020)
+    - **Haiderpur Wetland** (Muzaffarnagar–Bijnor border, Hastinapur WLS on Madhya Ganga Canal, 2021)
+    - **Bakhira Wildlife Sanctuary** (Sant Kabir Nagar, largest natural freshwater lake in Eastern UP, 2022)
+    - **Patna Bird Sanctuary** (Etah, dense natural water lily wetland basin, 2025)
+    - **Shekha Jheel Bird Sanctuary** (Aligarh, perennial waterfowl refuge adjacent to Upper Ganga Canal, 2026)
+    - **Surha Tal (Jai Prakash Narayan Bird Sanctuary)** (Ballia, India's landmark 100th Ramsar Site, 5 June 2026)
+    - **Sauj Jheel** (Mainpuri, vital Central Asian Flyway avian transit wetland, 2026).
 
 4. **National Air Quality Index (AQI) — Eight Monitored Pollutants**: Launched under Swachh Bharat Abhiyan (2014) with 'One Number-One Colour-One Description':
-    - **Particulate Matter 10 ({10}$)**
-    - **Particulate Matter 2.5 ({2.5}$)**
-    - **Nitrogen Dioxide ($)**
-    - **Sulphur Dioxide ($)**
-    - **Carbon Monoxide ($)**
-    - **Ozone ($)**
-    - **Ammonia ($)**
-    - **Lead ($)**
-    - *(Critical Distinction: Carbon Dioxide ($) is NOT an AQI pollutant)*.
+    - **Particulate Matter 10 (PM₁₀)**
+    - **Particulate Matter 2.5 (PM₂.₅)**
+    - **Nitrogen Dioxide (NO₂)**
+    - **Sulphur Dioxide (SO₂)**
+    - **Carbon Monoxide (CO)**
+    - **Ozone (O₃)**
+    - **Ammonia (NH₃)**
+    - **Lead (Pb)**
+    - *(Critical Distinction: Carbon Dioxide (CO₂) is NOT an AQI pollutant)*.
 
 5. **Pyramid of Energy**:
     - **Universal Upright Nature**: **ALWAYS UPRIGHT, WITHOUT EXCEPTION!**
-    - **Thermodynamic Law**: Follows Lindeman's 10% Law; energy progressively decreases at each successive trophic level through metabolic heat dissipation (\%$ loss, \%$ transfer).
+    - **Thermodynamic Law**: Follows Lindeman's 10% Law; energy progressively decreases at each successive trophic level through metabolic heat dissipation (90% loss, 10% transfer).
 
 6. **Pyramid of Biomass**:
     - **Terrestrial Ecosystems (Grassland, Forest)**: **UPRIGHT** (Producer standing crop biomass significantly exceeds herbivore and carnivore biomass).
@@ -178,27 +180,57 @@ hide:
 
 63. Emissions Gap Report (उत्सर्जन अंतराल रिपोर्ट) = **UNEP** (संयुक्त राष्ट्र पर्यावरण कार्यक्रम) remains a cross-subject economy–environment fact.
 
-64. Format formula after 2025: prepare heavily for multi-statement and Match/NOT-matched, with a smaller share of pure direct MCQs.
+64. **Ecotone and Edge Effect:**
+    - **Ecotone:** Transition junction between two or more diverse ecosystems (mangroves, estuaries, marshlands).
+    - **Edge Effect:** Increased species diversity and population density at the ecotone boundary; species primarily occurring here are called **edge species**.
 
-65. Volume formula for the next attempt: budget about **15–20 tagged** plus a few cross-subject environment hits.
+65. **Keystone, Foundation, and Indicator Species:**
+    - **Keystone Species:** Species exerting disproportionate regulatory control over ecosystem structure relative to its biomass (e.g., Fig tree in tropical forest, Sea otter in kelp beds, Tiger/Lion as apex predator). Removal leads to ecosystem collapse.
+    - **Foundation Species:** Dominant primary producer that physically creates and structures the habitat (e.g., Coral polyps, Red mangroves).
+    - **Indicator Species:** Organisms indicating environmental quality or pollution (e.g., **Lichens** indicate SO₂ air pollution; **Tubifex worms** indicate severe organic water pollution; **Amphibians/Frogs** indicate wetland toxicity).
 
-66. **Early period (2018–20):** average **12 questions** per paper.
+66. **Ecological Succession:**
+    - Orderly directional community change: **Pioneer Community → Seral Stages → Climax Community** (stable equilibrium).
+    - **Primary Succession:** Initiates on bare virgin rock, cooled lava, or sand dunes lacking soil (slow; takes centuries).
+    - **Secondary Succession:** Occurs where previous community was destroyed by fire, flood, or deforestation, but soil remains intact (develops much faster).
+    - **Hydrosere:** Succession starting in open water bodies progressing to climax forest. **Xerosere:** Succession starting in arid/dry areas.
 
-67. **Recent period (2023–25):** average **17.7 questions** per paper, **+47% increase**.
+67. **Biogeochemical Cycles Classification:**
+    - **Gaseous Cycles:** Reservoir pool is atmosphere or ocean: **Nitrogen, Carbon, Water Cycles** (rapid turnover, global mixing).
+    - **Sedimentary Cycles:** Reservoir pool is Earth's crust (lithosphere / rocks): **Phosphorus, Sulphur Cycles** (slow turnover, no major gaseous atmospheric phase).
 
-68. ** planning rule:** budget **15–20 environment marks** in every attempt. Treating env as a 8-question afterthought is outdated.
+68. **Nitrogen Cycle Key Stages & Microorganisms:**
+    - **Nitrogen Fixation (N₂ → NH₃/NH₄⁺):** Free-living aerobes (*Azotobacter*), free-living anaerobes (*Clostridium*), symbiotic in legumes (*Rhizobium*), cyanobacteria (*Anabaena*, *Nostoc*).
+    - **Nitrification (Two-Step Aerobic Oxidation):**
+      - Step 1: $NH_4^+ → NO_2^-$ by *Nitrosomonas* and *Nitrococcus*.
+      - Step 2: $NO_2^- → NO_3^-$ by *Nitrobacter*.
+    - **Denitrification (NO₃⁻ → N₂ Gas):** Anaerobic reduction by *Pseudomonas denitrificans* and *Thiobacillus denitrificans*.
 
-69. **2-statement correct?** — Scheme years, treaty purposes, pollution facts
+69. **Water Pollution Metrics — BOD, COD, and DO:**
+    - **Dissolved Oxygen (DO):** Minimum 4 to 6 mg/L required for healthy aquatic fish life; drops as water warms or organic pollutants increase.
+    - **Biological Oxygen Demand (BOD):** Oxygen consumed by aerobic microorganisms decomposing organic matter in water over 5 days at 20°C. Elevated BOD indicates organic pollution and depleted DO. Drinking water BOD must be <1 mg/L.
+    - **Chemical Oxygen Demand (COD):** Measures total oxygen needed to chemically oxidize all organic matter (both biodegradable and non-biodegradable); COD is **always greater than BOD**.
 
-70. **A/R** — SDGs, overgrazing→desertification, ecological concepts
+70. **Eutrophication Dynamics:**
+    - Nutrient enrichment (excess **Nitrates and Phosphates** from fertilizer runoff and sewage) → rapid acceleration of algal growth (**Algal Bloom**) → sunlight blockage → algal death → aerobic decomposition by bacteria → acute oxygen depletion (hypoxia / dead zones) → mass fish mortality and lake ageing.
 
-71. **Match List-I / II** — SDG ↔ goal; org ↔ report; erosion ↔ landform
+71. **Coral Reef Ecology and Bleaching:**
+    - Mutualism: Coral polyps (CaCO₃ skeletons) live with endosymbiotic algae (**Zooxanthellae**), which supply up to 90% of coral nutrients via photosynthesis.
+    - **Bleaching Triggers:** Sea surface temperature anomalies (+1 to 2°C above summer maximum), ocean acidification, UV radiation, and siltation cause corals to expel zooxanthellae, revealing white skeletons.
+    - **Coral Formations:** Fringing Reefs (Andaman & Nicobar), Barrier Reefs (Great Barrier Reef), Atolls (circular coral ring enclosing lagoon — **Lakshadweep Islands**).
 
-72. **NOT in UP / NOT in India** — Ramsar, sanctuaries, biosphere reserves
+72. **Mangrove Adaptations & Indian Forest Inventory:**
+    - Halophytic woody plants in intertidal zones.
+    - **Adaptations:** **Pneumatophores** (aerial breathing roots with lenticels for gas exchange in waterlogged mud), **Stilt/Prop roots** (anchorage against waves), **Vivipary** (seed germination while still attached to mother tree).
+    - **Indian Distribution (ISFR):** Total mangrove cover ~4,992 sq km (~0.15% of national area); **West Bengal** leads (~42.4%, Sundarbans), followed by **Gujarat** (~23.6%) and **Andaman & Nicobar** (~12.3%).
 
-73. **NOT correctly matched** — Treaty ↔ wrong purpose; wrong HQ; wrong year
+73. **Mission LiFE (Lifestyle for Environment):**
+    - Introduced at COP-26 in Glasgow (2021); officially launched at Kevadia, Gujarat in **June 2022** by Prime Minister Narendra Modi and UN Secretary-General António Guterres.
+    - Promotes demand-side behavioural climate action ("Pro-Planet People - P3") and circular economy principles.
 
-74. **Direct MCQ** — Movement identification; report publisher; single fact
+74. **Kunming-Montreal Global Biodiversity Framework (CBD COP-15, 2022):**
+    - Succeeded 2010 Aichi Targets; established **4 goals for 2050** and **23 action targets for 2030**.
+    - **Target 3 (The "30×30" Target):** Ensure at least **30% of global land, inland waters, and oceans** are effectively conserved by 2030. Target 19 mobilizes at least $200 billion annually for biodiversity.
 
 ## 📊 Quick Reference Grid
 

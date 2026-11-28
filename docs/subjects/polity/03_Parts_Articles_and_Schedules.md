@@ -4023,4 +4023,3 @@ D. None
 26. Art. **76** = Attorney-General of India; Art. **165** = Advocate-General of a State
 27. Art. **21** expansions ≠ Art. **21A** RTE ages 6–14
 28. Art. **51A** has **11** clauses (a–k); (k) is the 86th addition only
-

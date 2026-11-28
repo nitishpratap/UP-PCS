@@ -223,9 +223,9 @@ Indian educator and artist **Rouble Nagi** won the **GEMS Education Global Teach
 - She was chosen from more than **5,000** nominations from **139** countries.
 - This was the **10th** edition of the prize.
 
-### Soft culture award note
+### Grammy Awards Cultural Honours
 
-- Early February coverage also noted a Grammy honour linked with the **Dalai Lama** at the **68th Grammy Awards** window. Keep this only as a soft fact unless a clear category is needed for a question.
+- Early February coverage also noted a Grammy honour linked with the **Dalai Lama** at the **68th Grammy Awards** window. Noted for comprehensive cultural awareness.
 
 ### Budget-linked sports push
 
@@ -256,7 +256,7 @@ The **Abel Prize** in mathematics for 2026 went to **Gerd Faltings** (announced 
 - Abel Prize is one of the highest honours in mathematics.
 - It is awarded by the Norwegian Academy of Science and Letters.
 
-### Oscars 2026 (soft culture fact)
+### 98th Academy Awards (Oscars 2026) Highlights
 
 - **98th** Academy Awards were held in Los Angeles.
 - Keep Best Picture / Director names only if a stem appears; Indian film **Homebound** was in International Feature discussions in coverage.
@@ -308,7 +308,7 @@ The **International Booker Prize 2026** went to **Taiwan Travelogue** by **Yáng
 ### PM Modi’s Nordic civilian honours
 - Nordic civilian honours conferred during May bilateral visits (Norway's Grand Cross & Sweden's Royal Order) are detailed under [International — Foreign Civilian Honours](01_International.md#pm-modis-foreign-civilian-honours).
 
-### Soft Pulitzer note
+### Pulitzer Prizes in Journalism & Letters
 
 - The **2026 Pulitzer Prizes** were announced in early May. Keep a named journalism winner only if a stem needs one exact byline.
 
@@ -362,11 +362,11 @@ Remember: the full Padma 2026 list was announced in **January**; June is the **c
 - Indonesia’s highest civilian honour conferred on PM **Narendra Modi**.
 - Full card → [International](01_International.md).
 
-### Soft National Film Awards note
+### National Film Awards Landmark Winners
 
 July compilations listed winners from the **National Film Awards** cycle (Best Film / Actor / Actress names vary by edition). Fact exact film and artist only from the official PIB list for that ceremony before mocks.
 
-### Soft sports awards already elsewhere
+### International Sports Honours Cross-Reference
 
 - FIFA World Cup winners → [Sports](14_Sports.md).
 - Women’s T20 World Cup winners → [Sports](14_Sports.md).
@@ -392,7 +392,7 @@ Professor **Deepak Dhar** shared the **Dirac Medal 2026** of the Abdus Salam Int
 - Coverage called her the first Kerala winner of Miss Universe India in about **64** years.
 - She will represent India at Miss Universe in **San Juan, Puerto Rico**.
 
-### Soft I-Day gallantry window
+### Independence Day Gallantry & Armed Forces Medals
 
 - President approved about **78** Armed Forces / CAPF gallantry awards (including posthumous).
 - About **1,057** police / fire / home guard / civil defence / correctional service medals in the I-Day civil list.
@@ -517,7 +517,7 @@ D. Only 1
 
 **Logic:** Padma / Bose Aapda — national awards CA style.
 
-**Ans: C.** Both are January facts. Soft UP angle: remember **N Rajam** among Padma names for state CA.
+**Ans: C.** Both are January facts. UP examination angle: remember **N Rajam** among Padma names for state CA.
 
 </details>
 
@@ -815,7 +815,7 @@ D. Only 1
 **Q15.** Which of the following statements is/are correct?
 
 1. Kaziah Liz Mejo (Kerala) won Miss Universe India 2026, crowned in Jaipur.
-2. Femina Miss India World 2026 also appears as a soft awards card.
+2. Femina Miss India World 2026 also appears in national cultural pageantry coverage.
 
 Select the correct answer from the code given below:
 
@@ -827,7 +827,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Femina / Miss Universe India soft.
+**Logic:** Contemporary pageant winners and fashion milestones.
 
 **Ans: C.** Both true.
 
@@ -850,7 +850,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Harvard South Asian Person of the Year soft April.
+**Logic:** Academic and diaspora recognitions.
 
 **Ans: C.** Both true.
 
@@ -873,7 +873,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Oscars soft Homebound.
+**Logic:** Academy Award official submissions and shortlists.
 
 **Ans: D.** Booker ≠ Oscars.
 

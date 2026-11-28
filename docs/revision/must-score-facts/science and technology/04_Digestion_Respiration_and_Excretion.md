@@ -87,7 +87,7 @@ hide:
 
 33. **Regulation of Respiration**: Primary respiratory rhythm centre is located in the **Medulla Oblongata** of the brain stem; **Pneumotaxic centre** is in the **Pons Varolii**; central chemoreceptors are exquisitely sensitive to arterial **excess of $\mathbf{CO_2}$ and Hydrogen ions ($\mathbf{H^+}$)**, **not to low oxygen**.
 
-34. Aerobic cellular respiration yields **36 or 38 molecules of ATP** per oxidized glucose molecule: Glycolysis in cytoplasm (net 2 ATP + 2 NADH) $\rightarrow$ Link reaction in mitochondrial matrix (2 NADH) $\rightarrow$ Krebs Cycle in mitochondrial matrix (2 ATP + 6 NADH + 2 FADH2) $\rightarrow$ Electron Transport System (ETS) on inner mitochondrial cristae.
+34. Aerobic cellular respiration yields **36 or 38 molecules of ATP** per oxidized glucose molecule: Glycolysis in cytoplasm (net 2 ATP + 2 NADH) $→$ Link reaction in mitochondrial matrix (2 NADH) $→$ Krebs Cycle in mitochondrial matrix (2 ATP + 6 NADH + 2 FADH2) $→$ Electron Transport System (ETS) on inner mitochondrial cristae.
 
 35. Anaerobic glycolysis in over-exerted skeletal muscles produces **Lactic Acid**; accumulation causes acute muscle fatigue and cramp; lactic acid is transported via bloodstream to the liver and resynthesised into glucose via the **Cori Cycle**.
 
@@ -108,7 +108,7 @@ hide:
 
 42. **Hormonal Regulation of Excretion**:
     - **Antidiuretic Hormone (ADH / Vasopressin)**: Secreted by posterior pituitary; acts on DCT and collecting ducts to insert aquaporins, promoting water reabsorption; deficiency causes **Diabetes Insipidus** (profuse dilute urine).
-    - **Renin-Angiotensin-Aldosterone System (RAAS)**: Juxtaglomerular apparatus (JGA) releases **Renin** in response to low blood pressure; renin converts angiotensinogen $\rightarrow$ angiotensin-I $\rightarrow$ angiotensin-II (powerful vasoconstrictor); stimulates adrenal cortex to release **Aldosterone**, increasing $Na^+$ and water reabsorption.
+    - **Renin-Angiotensin-Aldosterone System (RAAS)**: Juxtaglomerular apparatus (JGA) releases **Renin** in response to low blood pressure; renin converts angiotensinogen $→$ angiotensin-I $→$ angiotensin-II (powerful vasoconstrictor); stimulates adrenal cortex to release **Aldosterone**, increasing $Na^+$ and water reabsorption.
     - **Atrial Natriuretic Factor (ANF)**: Secreted by heart atria in response to high blood pressure; promotes sodium excretion (natriuresis) and vasodilation, antagonising RAAS.
 
 43. Normal human urine is slightly acidic (**pH $\mathbf{\sim 6.0}$**); pale yellow colour is due to the pigment **Urochrome** (derived from the metabolic breakdown of haemoglobin).

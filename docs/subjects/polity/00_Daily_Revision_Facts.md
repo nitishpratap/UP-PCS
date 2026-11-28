@@ -992,4 +992,3 @@ D. 1 year
 **Ans: C** — An ordinance ceases to operate 6 weeks from the reassembly of Parliament. Since the maximum gap between two sessions of Parliament is 6 months, the maximum lifespan of an ordinance is 6 months and 6 weeks.
 
 </details>
-

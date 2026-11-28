@@ -1178,4 +1178,3 @@ D. 2, 4, 1, 3
 15. **Poona Pact before Communal Award** → Award first, then Pact, both **1932**.
 
 ---
-

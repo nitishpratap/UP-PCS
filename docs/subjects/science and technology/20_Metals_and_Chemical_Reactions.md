@@ -29,7 +29,7 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 <details class="st-chapter-toggle st-toggle-facts" markdown="1">
 <summary><strong>🎯 Consolidated — 50 Must-Score Facts</strong> <span class="st-toggle-hint">(Click to Expand)</span></summary>
 
-1. **Metals** are electropositive elements that readily donate valence electrons to form positive cations ($M \to M^{n+} + n e^-$).
+1. **Metals** are electropositive elements that readily donate valence electrons to form positive cations ($M → M^{n+} + n e^-$).
 2. **Gold ($Au$)** is the most **malleable** and most **ductile** metal known: a single gram of gold can be drawn into a microscopic wire over $2\text{ kilometers}$ long or beaten into gold leaf only $0.00001\text{ mm}$ thick.
 3. **Silver ($Ag$)** has the **highest electrical and thermal conductivity** of all metals, followed in sequence by Copper ($Cu$), Gold ($Au$), and Aluminium ($Al$).
 4. **Lead ($Pb$)** and **Mercury ($Hg$)** are the **poorest conductors of heat** among common commercial metals.
@@ -49,7 +49,7 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 18. **Graphene** is a single two-dimensional planar sheet of carbon atoms packed in a honeycomb crystal lattice; it is nearly transparent, conducts electricity with zero effective mass electrons, and is $>100$ times stronger than structural steel.
 19. Most metal oxides are **basic** (e.g., $Na_2O, CaO, MgO$), forming hydroxides with water. Most non-metal oxides are **acidic** (e.g., $SO_2, SO_3, CO_2, P_4O_{10}$), forming oxyacids with water.
 20. **Amphoteric Oxides** react with both acids and strong bases to yield salt and water. The two classic examples are **Aluminium oxide ($Al_2O_3$)** and **Zinc oxide ($ZnO$)**:
-    $$ZnO + 2HCl \to ZnCl_2 + H_2O, \quad ZnO + 2NaOH \to Na_2ZnO_2\text{ (Sodium zincate)} + H_2O$$
+    $$ZnO + 2HCl → ZnCl_2 + H_2O, \quad ZnO + 2NaOH → Na_2ZnO_2\text{ (Sodium zincate)} + H_2O$$
 21. **Neutral Oxides** exhibit neither acidic nor basic properties: Nitrous oxide ($N_2O$, laughing gas), Nitric oxide ($NO$), Carbon monoxide ($CO$), and Water ($H_2O$).
 22. **The Reactivity Series of Metals** in descending order:
     $$K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Pt > Au$$
@@ -57,7 +57,7 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 24. **Calcium ($Ca$)** reacts moderately with cold water; the bubbles of liberated $H_2$ gas stick to the metal surface, causing the calcium lumps to **float to the top of the water**.
 25. **Magnesium ($Mg$)** does not react with cold water; it reacts slowly with hot water and vigorously with steam to form magnesium oxide ($MgO$) and $H_2$.
 26. **Aluminium ($Al$), Zinc ($Zn$), and Iron ($Fe$)** react neither with cold nor hot water, but react exclusively with **superheated steam**:
-    $$3Fe + 4H_2O\text{ (steam)} \to Fe_3O_4\text{ (Magnetic iron oxide)} + 4H_2 \uparrow$$
+    $$3Fe + 4H_2O\text{ (steam)} → Fe_3O_4\text{ (Magnetic iron oxide)} + 4H_2 \uparrow$$
 27. **Lead, Copper, Silver, Platinum, and Gold** do not react with water, hot water, or steam at any temperature.
 28. Metals situated **above hydrogen** in the reactivity series displace hydrogen gas ($H_2 \uparrow$) from dilute mineral acids ($HCl, H_2SO_4$). Metals situated **below hydrogen** ($Cu, Ag, Au, Pt$) cannot displace $H_2$ from dilute acids.
 29. **Nitric Acid ($HNO_3$)** is a powerful oxidizing agent. When metals react with $HNO_3$, hydrogen gas is generally NOT evolved; instead, $HNO_3$ oxidizes $H_2$ to $H_2O$ and gets reduced to nitrogen oxides ($NO_2, NO, N_2O$).
@@ -67,12 +67,12 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 33. **Iron Ores**: Haematite ($Fe_2O_3$, red ore, $>65\% Fe$), Magnetite ($Fe_3O_4$, black ore, magnetic, up to $72\% Fe$), Limonite ($2Fe_2O_3 \cdot 3H_2O$), Siderite ($FeCO_3$).
 34. **Iron Pyrites ($FeS_2$)** displays a brassy golden metallic luster and is popularly termed **"Fool's Gold"**; it is an ore of sulphur, not iron extraction.
 35. In the metallurgical blast furnace, iron extraction yields **Pig Iron** ($\sim 4\% C$, highly brittle), which is remelted into **Cast Iron** ($\sim 3\% C$). **Wrought Iron** ($0.1–0.25\% C$) is the **purest commercial form of iron**, possessing high malleability and fibrous toughness.
-36. **Cinnabar ($HgS$)** is the primary ore of Mercury; heating cinnabar in air roasts it directly into volatile mercury vapor, which condenses into liquid mercury ($HgS + O_2 \to Hg + SO_2$).
+36. **Cinnabar ($HgS$)** is the primary ore of Mercury; heating cinnabar in air roasts it directly into volatile mercury vapor, which condenses into liquid mercury ($HgS + O_2 → Hg + SO_2$).
 37. **Galena ($PbS$)** is the primary ore of Lead; **Pitchblende ($U_3O_8$)** is the primary ore of Uranium (from which Marie Curie discovered Radium and Polonium).
 38. **Monazite sand**, abundant in the placer beach sands of Kerala, is the primary global resource for **Thorium ($Th$)** and rare earth elements (cerium, lanthanum).
 39. **Froth Flotation Process** (invented by Mrs. Carrie Everson) is used selectively to concentrate **sulphide ores** (e.g., $ZnS, PbS, CuFeS_2$) using pine oil as a frothing collector and xanthates to make ore particles hydrophobic.
-40. **Calcination vs. Roasting**: Calcination heats carbonate/hydrated ores in the **absence or limited supply of air** below melting point ($CaCO_3 \xrightarrow{\Delta} CaO + CO_2$). Roasting heats sulphide ores in a **regular, excess supply of air** ($2ZnS + 3O_2 \to 2ZnO + 2SO_2$).
-41. **Thermite Process (Goldschmidt Reaction)**: Highly exothermic reduction of metal oxides using aluminium powder ($Fe_2O_3 + 2Al \to Al_2O_3 + 2Fe\text{ (molten)} + \text{immense heat}$). The generated molten iron reaches $>2500^\circ\text{C}$ and is used on-site for welding broken railway tracks and heavy machinery cracks.
+40. **Calcination vs. Roasting**: Calcination heats carbonate/hydrated ores in the **absence or limited supply of air** below melting point ($CaCO_3 \xrightarrow{\Delta} CaO + CO_2$). Roasting heats sulphide ores in a **regular, excess supply of air** ($2ZnS + 3O_2 → 2ZnO + 2SO_2$).
+41. **Thermite Process (Goldschmidt Reaction)**: Highly exothermic reduction of metal oxides using aluminium powder ($Fe_2O_3 + 2Al → Al_2O_3 + 2Fe\text{ (molten)} + \text{immense heat}$). The generated molten iron reaches $>2500^\circ\text{C}$ and is used on-site for welding broken railway tracks and heavy machinery cracks.
 42. **Brass** is an alloy of **Copper ($60–70\%$) and Zinc ($30–40\%$)**; it is corrosion-resistant, acoustic, and used for musical instruments, cartridge casings, and decorative hardware.
 43. **Bronze** is an alloy of **Copper ($88–90\%$) and Tin ($10–12\%$)**; it is harder than brass and used for statues, medals, ship propellers, and coins.
 44. **German Silver** consists of **Copper ($50–60\%$), Zinc ($20–30\%$), and Nickel ($10–20\%$)**; it contains **ZERO percent silver** and is named solely for its silvery appearance.
@@ -116,7 +116,7 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 | **Copper ($Cu$)** | **Copper Pyrites** ($CuFeS_2$), **Malachite** ($CuCO_3 \cdot Cu(OH)_2$), **Cuprite** ($Cu_2O$) | Sulphide / Basic Carbonate | Froth flotation concentration, reverberatory smelting, Bessemerization, and electrolytic refining. |
 | **Lead ($Pb$)** | **Galena** ($PbS$), **Cerussite** ($PbCO_3$), **Anglesite** ($PbSO_4$) | Sulphide / Carbonate | Froth flotation, roasting into $PbO$, followed by carbon reduction or self-reduction. |
 | **Zinc ($Zn$)** | **Zinc Blende / Sphalerite** ($ZnS$), **Calamine** ($ZnCO_3$), **Zincite** ($ZnO$) | Sulphide / Carbonate / Oxide | Roasting to $ZnO$, followed by reduction with crushed coke in vertical retorts at $1200^\circ\text{C}$. |
-| **Mercury ($Hg$)** | **Cinnabar** ($HgS$) | Sulphide | Direct roasting in air ($HgS + O_2 \to Hg \uparrow + SO_2$); mercury vapors condense directly to liquid. |
+| **Mercury ($Hg$)** | **Cinnabar** ($HgS$) | Sulphide | Direct roasting in air ($HgS + O_2 → Hg \uparrow + SO_2$); mercury vapors condense directly to liquid. |
 | **Uranium ($U$)** | **Pitchblende** ($U_3O_8$), **Carnotite** ($K_2(UO_2)_2(VO_4)_2 \cdot 3H_2O$) | Complex Oxide / Vanadate | Leaching with sulphuric acid, solvent extraction, precipitation as "yellowcake" ($U_3O_8$). |
 | **Thorium ($Th$)** | **Monazite sand** (phosphate of thorium, cerium, lanthanum) | Phosphate placer mineral | Acid digestion followed by fractional precipitation; abundant in Kerala coastal sands. |
 | **Silver ($Ag$)** | **Argentite / Silver Glance** ($Ag_2S$), **Horn Silver** ($AgCl$) | Sulphide / Halide | MacArthur-Forrest cyanide leaching process: complexation with $NaCN$ followed by zinc displacement. |
@@ -138,7 +138,7 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 | **Zinc ($Zn$)** | Zinc Blende (Black Jack)<br>Smithsonite (Calamine)<br>Zincite (Red Zinc)<br>Franklinite | $ZnS$<br>$ZnCO_3$<br>$ZnO$<br>$(Fe, Mn, Zn)(Fe, Mn)_2O_4$ | Used for sacrificial galvanization of iron pipes; cannot store edible oils in galvanized pots due to toxic zinc salt formation and rancidity. |
 | **Manganese ($Mn$)** | Pyrolusite<br>Manganite<br>Hausmannite | $MnO_2$<br>$MnO(OH)$<br>$Mn_3O_4$ | Depolarizer in Leclanché dry cells; essential in ferro-manganese alloy steels for wear resistance. |
 | **Mercury ($Hg$)** | Cinnabar | $HgS$ | Only metal liquid at room temperature ($25^\circ\text{C}$); high surface tension; high thermal expansion uniformity; amalgam formation. |
-| **Silver ($Ag$)** | Native Silver<br>Argentite (Silver Glance)<br>Cerargyrite (Horn Silver) | $Ag$<br>$Ag_2S$<br>$AgCl$ | Best electrical and thermal conductor of all metals; black tarnishing in air caused by traces of hydrogen sulfide ($2Ag + H_2S \to Ag_2S + H_2$). |
+| **Silver ($Ag$)** | Native Silver<br>Argentite (Silver Glance)<br>Cerargyrite (Horn Silver) | $Ag$<br>$Ag_2S$<br>$AgCl$ | Best electrical and thermal conductor of all metals; black tarnishing in air caused by traces of hydrogen sulfide ($2Ag + H_2S → Ag_2S + H_2$). |
 | **Tin ($Sn$)** | Cassiterite (Tinstone) | $SnO_2$ | Used to plate food cans because tin is less reactive than zinc and resists organic food acids; constituent of Bronze ($Cu+Sn$) and Solder ($Pb+Sn$). |
 | **Titanium ($Ti$)** | Ilmenite<br>Rutile | $FeTiO_3$<br>$TiO_2$ | Strategic beach placer sand mineral along Kerala, Tamil Nadu, and Odisha coastlines; high strength-to-weight ratio. |
 | **Thorium ($Th$)** | Monazite | Phosphate of rare earths & Thorium ($ThO_2$) | Heavy beach placer sand mineral found in Kerala, Tamil Nadu, and Odisha; cornerstone of India's three-stage nuclear power program. |
@@ -165,13 +165,13 @@ Metals & Non-Metals Physical & Chemical Tags | Allotropes of Carbon (Graphite, D
 
 | Reaction Category | Defining Equation / Archetype | Mechanistic Description | Everyday / Must-Score Example |
 |---|---|---|---|
-| **Combination (Synthesis)** | $A + B \to AB$ | Two or more reactants combine to form a single product. Exothermic. | Slaking of quicklime: $CaO + H_2O \to Ca(OH)_2 + \text{heat}$. Burning of coal: $C + O_2 \to CO_2$. |
+| **Combination (Synthesis)** | $A + B → AB$ | Two or more reactants combine to form a single product. Exothermic. | Slaking of quicklime: $CaO + H_2O → Ca(OH)_2 + \text{heat}$. Burning of coal: $C + O_2 → CO_2$. |
 | **Decomposition (Thermal)** | $AB \xrightarrow{\Delta} A + B$ | A single compound breaks into multiple simpler substances via heat. | Heating limestone: $CaCO_3 \xrightarrow{\Delta} CaO + CO_2 \uparrow$. Decomposition of $FeSO_4 \cdot 7H_2O$. |
 | **Decomposition (Photolytic)** | $2AB \xrightarrow{h\nu} 2A + B_2$ | Chemical breakdown driven by absorption of light photons. | Silver chloride in photography: $2AgCl\text{ (white)} \xrightarrow{h\nu} 2Ag\text{ (grey)} + Cl_2 \uparrow$. |
-| **Single Displacement** | $A + BC \to AC + B$ | A more reactive metal displaces a less reactive metal from its salt solution. | Iron nail in blue vitriol: $Fe + CuSO_4\text{ (blue)} \to FeSO_4\text{ (green)} + Cu\text{ (brown deposit)}$. |
-| **Double Displacement (Precipitation)** | $AB + CD \to AD\downarrow + CB$ | Mutual exchange of ions between two aqueous solutions forming a precipitate. | Barium sulphate test: $Na_2SO_4\text{(aq)} + BaCl_2\text{(aq)} \to BaSO_4\downarrow\text{ (white ppt)} + 2NaCl\text{(aq)}$. |
-| **Neutralization** | $\text{Acid} + \text{Base} \to \text{Salt} + H_2O$ | $H^+$ from acid combines with $OH^-$ from base; exothermic ($\Delta H = -57.1\text{ kJ/mol}$). | Hydrochloric acid with sodium hydroxide: $HCl + NaOH \to NaCl + H_2O$. |
-| **Redox Reaction** | $\text{Oxidation} + \text{Reduction}$ | Simultaneous transfer of electrons; one species oxidized, other reduced. | Thermite welding: $Fe_2O_3 + 2Al \to Al_2O_3 + 2Fe$ ($Al$ is oxidized; $Fe^{3+}$ is reduced). |
+| **Single Displacement** | $A + BC → AC + B$ | A more reactive metal displaces a less reactive metal from its salt solution. | Iron nail in blue vitriol: $Fe + CuSO_4\text{ (blue)} → FeSO_4\text{ (green)} + Cu\text{ (brown deposit)}$. |
+| **Double Displacement (Precipitation)** | $AB + CD → AD\downarrow + CB$ | Mutual exchange of ions between two aqueous solutions forming a precipitate. | Barium sulphate test: $Na_2SO_4\text{(aq)} + BaCl_2\text{(aq)} → BaSO_4\downarrow\text{ (white ppt)} + 2NaCl\text{(aq)}$. |
+| **Neutralization** | $\text{Acid} + \text{Base} → \text{Salt} + H_2O$ | $H^+$ from acid combines with $OH^-$ from base; exothermic ($\Delta H = -57.1\text{ kJ/mol}$). | Hydrochloric acid with sodium hydroxide: $HCl + NaOH → NaCl + H_2O$. |
+| **Redox Reaction** | $\text{Oxidation} + \text{Reduction}$ | Simultaneous transfer of electrons; one species oxidized, other reduced. | Thermite welding: $Fe_2O_3 + 2Al → Al_2O_3 + 2Fe$ ($Al$ is oxidized; $Fe^{3+}$ is reduced). |
 
 </details>
 
@@ -243,31 +243,31 @@ Displaces H₂ from cold water                         Displaces H₂ from steam
 
 #### 1. Reaction with Water
 - **Cold Water**: Only the most electropositive alkali and alkaline earth metals ($K, Na, Ca$) react with cold water:
-  $$2Na + 2H_2O \to 2NaOH + H_2 \uparrow + \text{heat}$$
+  $$2Na + 2H_2O → 2NaOH + H_2 \uparrow + \text{heat}$$
   Sodium and Potassium float, melt into silvery spheres, and skitter across the surface; the liberated $H_2$ gas catches fire with explosive popping. Calcium reacts less violently, and the clinging $H_2$ bubbles cause the metal to float.
 - **Hot Water**: Magnesium reacts with hot water to form $Mg(OH)_2$ and $H_2$.
 - **Steam**: Aluminium, Zinc, and Iron do not react with cold or hot liquid water, but react with steam at red heat:
-  $$2Al + 3H_2O\text{ (steam)} \to Al_2O_3 + 3H_2 \uparrow$$
+  $$2Al + 3H_2O\text{ (steam)} → Al_2O_3 + 3H_2 \uparrow$$
   $$3Fe + 4H_2O\text{ (steam)} \rightleftharpoons Fe_3O_4 + 4H_2 \uparrow$$
 - **Unreactive**: $Pb, Cu, Hg, Ag, Au$ do not react with water or steam at any temperature.
 
 #### 2. Reaction with Acids
 - Metals situated above Hydrogen in the reactivity series displace hydrogen gas from dilute hydrochloric and sulphuric acids:
-  $$Zn + 2HCl \to ZnCl_2 + H_2 \uparrow$$
-  $$Fe + H_2SO_4 \to FeSO_4 + H_2 \uparrow$$
+  $$Zn + 2HCl → ZnCl_2 + H_2 \uparrow$$
+  $$Fe + H_2SO_4 → FeSO_4 + H_2 \uparrow$$
 - **Exception for Nitric Acid ($HNO_3$)**: Concentrated and moderately dilute $HNO_3$ is an aggressive oxidizing agent. It oxidizes evolved hydrogen immediately into water, reducing its own nitrogen species:
-  $$3Cu + 8HNO_3\text{ (dilute)} \to 3Cu(NO_3)_2 + 2NO\text{ (Nitric oxide)} + 4H_2O$$
-  $$Cu + 4HNO_3\text{ (conc.)} \to Cu(NO_3)_2 + 2NO_2\text{ (Nitrogen dioxide)} + 2H_2O$$
+  $$3Cu + 8HNO_3\text{ (dilute)} → 3Cu(NO_3)_2 + 2NO\text{ (Nitric oxide)} + 4H_2O$$
+  $$Cu + 4HNO_3\text{ (conc.)} → Cu(NO_3)_2 + 2NO_2\text{ (Nitrogen dioxide)} + 2H_2O$$
   Only **Magnesium ($Mg$)** and **Manganese ($Mn$)** react with very dilute ($1\%$) cold $HNO_3$ to evolve pure $H_2$ gas:
-  $$Mg + 2HNO_3\text{ (1\% dilute)} \to Mg(NO_3)_2 + H_2 \uparrow$$
+  $$Mg + 2HNO_3\text{ (1\% dilute)} → Mg(NO_3)_2 + H_2 \uparrow$$
 
 #### 3. Aqua Regia Chemistry
 - Aqua Regia is a mixture of **$3\text{ parts concentrated } HCl$ and $1\text{ part concentrated } HNO_3$** by volume ($3:1$ ratio).
 - **Mechanism of Dissolution**:
-  $$HNO_3 + 3HCl \to NOCl\text{ (Nitrosyl chloride)} + Cl_2\text{ (free nascent chlorine)} + 2H_2O$$
+  $$HNO_3 + 3HCl → NOCl\text{ (Nitrosyl chloride)} + Cl_2\text{ (free nascent chlorine)} + 2H_2O$$
   The highly reactive nascent chlorine attacks noble metals that resist all individual acids, forming soluble coordinate complexes:
-  $$Au + 3[Cl] + HCl \to H[AuCl_4]\text{ (Chloroauric acid)}$$
-  $$Pt + 4[Cl] + 2HCl \to H_2[PtCl_6]\text{ (Chloroplatinic acid)}$$
+  $$Au + 3[Cl] + HCl → H[AuCl_4]\text{ (Chloroauric acid)}$$
+  $$Pt + 4[Cl] + 2HCl → H_2[PtCl_6]\text{ (Chloroplatinic acid)}$$
 
 ---
 
@@ -281,8 +281,8 @@ Displaces H₂ from cold water                         Displaces H₂ from steam
    - *Froth Flotation*: Used selectively for **sulphide ores** ($ZnS, PbS, CuFeS_2$). Pulverized ore is mixed with water, pine oil (collector), and sodium ethyl xanthate. Air is vigorously bubbled through; oil-coated sulphide particles adhere to the rising froth, while hydrophilic gangue sinks to the tank bottom.
    - *Chemical Leaching*: Selective dissolution of metal in a chemical reagent (e.g., Bayer's process for bauxite using hot concentrated $NaOH$).
 3. **Conversion to Oxide (Calcination vs. Roasting)**:
-   - *Calcination*: Heating carbonate or hydrated ores below melting point in the **absence/deficiency of air** to expel moisture and $CO_2$ ($CaCO_3 \to CaO + CO_2$).
-   - *Roasting*: Heating sulphide ores below melting point in **excess air** to oxidize sulphides into oxides and volatile $SO_2$ gas ($2PbS + 3O_2 \to 2PbO + 2SO_2$).
+   - *Calcination*: Heating carbonate or hydrated ores below melting point in the **absence/deficiency of air** to expel moisture and $CO_2$ ($CaCO_3 → CaO + CO_2$).
+   - *Roasting*: Heating sulphide ores below melting point in **excess air** to oxidize sulphides into oxides and volatile $SO_2$ gas ($2PbS + 3O_2 → 2PbO + 2SO_2$).
 4. **Reduction of Metal Oxide to Free Metal**:
    - *Smelting with Carbon (Coke)*: Used for moderate-reactivity metals ($Fe, Zn, Pb, Sn$).
    - *Thermite Reduction (Aluminothermy)*: Reduction of refractory oxides ($Cr_2O_3, Mn_3O_4, Fe_2O_3$) using aluminium powder. Highly exothermic ($>2500^\circ\text{C}$); used for in-situ railway track welding.
@@ -301,21 +301,21 @@ Displaces H₂ from cold water                         Displaces H₂ from steam
 #### 1. Electrochemical Theory of Rusting
 Rusting of iron is not a simple chemical combination, but an **electrochemical cell (galvanic corrosion)** set up on the microscopic metal surface:
 - **Anodic Region**: Iron metal oxidizes, releasing electrons:
-  $$\text{Anode: } Fe\text{ (s)} \to Fe^{2+}\text{ (aq)} + 2e^- \quad (E^\circ = -0.44\text{ V})$$
+  $$\text{Anode: } Fe\text{ (s)} → Fe^{2+}\text{ (aq)} + 2e^- \quad (E^\circ = -0.44\text{ V})$$
 - **Cathodic Region**: Electrons migrate through the metal to a separate region with dissolved oxygen and moisture:
-  $$\text{Cathode: } O_2\text{ (g)} + 4H^+\text{ (aq)} + 4e^- \to 2H_2O\text{ (l)} \quad (E^\circ = +1.23\text{ V})$$
+  $$\text{Cathode: } O_2\text{ (g)} + 4H^+\text{ (aq)} + 4e^- → 2H_2O\text{ (l)} \quad (E^\circ = +1.23\text{ V})$$
 - **Overall Cell Reaction**:
-  $$2Fe + O_2 + 4H^+ \to 2Fe^{2+} + 2H_2O$$
+  $$2Fe + O_2 + 4H^+ → 2Fe^{2+} + 2H_2O$$
   Ferrous ions are further oxidized by atmospheric oxygen to ferric state and precipitate as hydrated ferric oxide:
-  $$4Fe^{2+} + O_2 + 4H_2O + 2xH_2O \to 2Fe_2O_3 \cdot xH_2O\text{ (Rust)} + 8H^+$$
+  $$4Fe^{2+} + O_2 + 4H_2O + 2xH_2O → 2Fe_2O_3 \cdot xH_2O\text{ (Rust)} + 8H^+$$
 - **Weight Consequence**: Because atmospheric oxygen and water molecules are chemically bonded into the crystal structure of the iron object, the **total weight of the iron article increases upon rusting**.
 
 #### 2. Corrosion in Other Metals
 - **Copper Patina**: When exposed to moist air containing $CO_2$ and $SO_2$ over long periods, copper develops a protective green surface layer consisting of **basic copper carbonate**:
-  $$2Cu + O_2 + CO_2 + H_2O \to CuCO_3 \cdot Cu(OH)_2\text{ (Green Patina)}$$
+  $$2Cu + O_2 + CO_2 + H_2O → CuCO_3 \cdot Cu(OH)_2\text{ (Green Patina)}$$
   (Seen on the Statue of Liberty and historic temple domes).
 - **Silver Tarnishing**: Silver is inert to oxygen, but reacts with trace hydrogen sulphide ($H_2S$) in polluted air to form a black surface tarnish of **silver sulphide**:
-  $$2Ag + H_2S \to Ag_2S\text{ (Black tarnish)} + H_2$$
+  $$2Ag + H_2S → Ag_2S\text{ (Black tarnish)} + H_2$$
 
 #### 3. Prevention Strategies
 - **Galvanization**: Dipping iron articles into a bath of molten Zinc ($\approx 450^\circ\text{C}$). Zinc oxidizes preferentially to form a tough film of zinc hydroxycarbonate. Crucially, because Zinc is more electropositive than Iron ($E^\circ_{Zn^{2+}/Zn} = -0.76\text{ V}$ vs $E^\circ_{Fe^{2+}/Fe} = -0.44\text{ V}$), zinc acts as a **sacrificial anode**. Even if the zinc coating is scratched, zinc continues to oxidize and supply electrons to the iron, preventing the iron from rusting.
@@ -2722,7 +2722,7 @@ The thermite reaction used to weld railway tracks uses which element as a reduci
 <details>
 <summary>Show answer</summary>
 
-**Logic:** The reaction is: $Fe2O3 + 2Al \to Al2O3 + 2Fe\text{ (molten)} + \text{heat}$.
+**Logic:** The reaction is: $Fe2O3 + 2Al → Al2O3 + 2Fe\text{ (molten)} + \text{heat}$.
 
 **Ans: B.** Aluminium powder
 </details>
@@ -2938,7 +2938,7 @@ The black tarnish that forms on silver articles exposed to air is chemically:
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Silver reacts with trace airborne hydrogen sulphide ($H2S$) to form a black surface layer of silver sulphide: $$2Ag + H2S \to Ag2S\text{ (black)} + H2$$
+**Logic:** Silver reacts with trace airborne hydrogen sulphide ($H2S$) to form a black surface layer of silver sulphide: $$2Ag + H2S → Ag2S\text{ (black)} + H2$$
 
 **Ans: C.** Silver sulphide ($Ag2S$)
 </details>
@@ -3105,4 +3105,3 @@ In a redox reaction, the substance that undergoes oxidation:
 | **Fool's Gold Extraction** | Assuming Fool's Gold ($FeS_2$) is an ore mined for metallic iron. | Iron pyrites is mined for **sulphur / sulphuric acid production**, not iron extraction, because sulphur impurities make iron brittle. |
 
 ---
-

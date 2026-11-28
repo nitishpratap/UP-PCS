@@ -105,8 +105,8 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
 | Demographic Theory | Propounder / Key Scholars | Publication & Year | Central Hypothesis & Core Doctrine | Primary Mechanisms & Solutions |
 | :--- | :--- | :--- | :--- | :--- |
 | **Malthusian Theory of Population** | **Thomas Robert Malthus** (English Economist & Clergyman) | *An Essay on the Principle of Population* (**1798**) | • Population increases in **Geometric Progression** ($1, 2, 4, 8, 16, 32...$), doubling every 25 years.<br>• Food production increases in **Arithmetic Progression** ($1, 2, 3, 4, 5, 6...$) due to diminishing returns to land.<br>• Population growth inevitably outstrips food supply, causing widespread starvation (**Malthusian Trap**). | Two checks to restore balance:<br>1. **Preventive Checks** (Man-made): Moral restraint, celibacy, delayed marriage.<br>2. **Positive Checks** (Nature's cruel intervention): Famines, pestilence, epidemics, wars. |
-| **Demographic Transition Theory (DTT)** | **Warren S. Thompson** (1929), **Frank W. Notestein** (1945), **C. P. Blacker** (1947) | *Plenty of People* (Notestein, 1945) | Population growth passes through sequential stages driven by economic development and industrialization:<br>• Stage 1: High Birth & Death Rates $\implies$ Low Growth.<br>• Stage 2: High Birth & Falling Death Rates $\implies$ Population Explosion.<br>• Stage 3: Falling Birth & Low Death Rates $\implies$ Slowing Growth.<br>• Stage 4: Low Birth & Low Death Rates $\implies$ Stationary Population. | Transition occurs naturally as agrarian traditional societies industrialise, urbanise, educate women, and adopt modern healthcare. |
-| **Optimum Population Theory** | **Edwin Cannan** (1924); refined by **Alexander Carr-Saunders**, **Hugh Dalton**, **Lionel Robbins** | *Wealth* (Edwin Cannan, 1924) | **Optimum Population** is that specific size of population which, given natural resources, capital stock, and state of technology, yields the **Maximum Per Capita Output / Maximum Real Income per Head**. | **Dalton's Maladjustment Formula**:<br>$$M = rac{A - O}{O}$$<br>• $M > 0$: Overpopulation.<br>• $M < 0$: Underpopulation.<br>• $M = 0$: Perfect Optimum. |
+| **Demographic Transition Theory (DTT)** | **Warren S. Thompson** (1929), **Frank W. Notestein** (1945), **C. P. Blacker** (1947) | *Plenty of People* (Notestein, 1945) | Population growth passes through sequential stages driven by economic development and industrialization:<br>• Stage 1: High Birth & Death Rates $⇒$ Low Growth.<br>• Stage 2: High Birth & Falling Death Rates $⇒$ Population Explosion.<br>• Stage 3: Falling Birth & Low Death Rates $⇒$ Slowing Growth.<br>• Stage 4: Low Birth & Low Death Rates $⇒$ Stationary Population. | Transition occurs naturally as agrarian traditional societies industrialise, urbanise, educate women, and adopt modern healthcare. |
+| **Optimum Population Theory** | **Edwin Cannan** (1924); refined by **Alexander Carr-Saunders**, **Hugh Dalton**, **Lionel Robbins** | *Wealth* (Edwin Cannan, 1924) | **Optimum Population** is that specific size of population which, given natural resources, capital stock, and state of technology, yields the **Maximum Per Capita Output / Maximum Real Income per Head**. | **Dalton's Maladjustment Formula**:<br>$$M = rac{A - O}{O}$$<br>• $M > 0$: Overpopulation.<br>• $M < 0$: Underpopulation.<br>• $M = 0$: Perfect Optimum. |
 | **Marxian Theory of Population** | **Karl Marx** (German Philosopher & Economist) | *Das Kapital* (**1867**) | Rejected Malthus completely. Held that **there is no universal, eternal law of population**. Overpopulation and poverty are inherent structural evils created by the **capitalist mode of production** and unequal distribution of wealth. | Capitalists accumulate machinery, displacing workers to create an **"Industrial Reserve Army of Labour"** to depress wages. Solution: Socialist restructuring and equitable distribution. |
 | **Boserupian Agricultural Intensification Hypothesis** | **Ester Boserup** (Danish Economist) | *The Conditions of Agricultural Growth* (**1965**) | **Population pressure acts as a stimulus** to technological innovation and agricultural intensification ("Necessity is the mother of invention"), reversing Malthusian fatalism. | Population growth forces shift from fallowing/shifting cultivation to multi-cropping, irrigation, fertilizers, and modern mechanization. |
 
@@ -135,14 +135,16 @@ UP district extremes also → [UP Special Topic 6](../up%20special/06_Society_Po
    $$	ext{Natural Growth Rate} = 	ext{Crude Birth Rate (CBR)} - 	ext{Crude Death Rate (CDR)}$$
    *(Note: Does not account for international migration. Overall Population Growth = Natural Growth + Net Migration).*
 2. **Decadal Growth Rate**:
-   $$	ext{Decadal Growth Rate (\%)} = \left(rac{P_t - P_0}{P_0}
+   $$	ext{Decadal Growth Rate (\%)} = \left(
+rac{P_t - P_0}{P_0}
 ight) 	imes 100$$
    Where $P_t = 	ext{Population at current census}$ and $P_0 = 	ext{Population at preceding census 10 years ago}$.
 3. **Annual Exponential Growth Rate ($r$)**:
    Calculated using the compound continuous growth formula $P_t = P_0 \cdot e^{rt}$.
    - India's annual exponential growth rate dropped from **1.97%** (1991–2001) to **1.64%** (2001–2011).
 4. **Population Doubling Time (Rule of 70)**:
-   $$	ext{Doubling Time (Years)} pprox rac{70}{	ext{Annual Growth Rate (\%)}}$$
+   $$	ext{Doubling Time (Years)} pprox 
+rac{70}{	ext{Annual Growth Rate (\%)}}$$
    *(Example: If growth rate is 1.64%, doubling time is $70 / 1.64 pprox 42.7	ext{ years}$).*
 
 ```
@@ -922,4 +924,3 @@ D. Primitive stationary
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

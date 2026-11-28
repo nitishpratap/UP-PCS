@@ -1,380 +1,54 @@
----
-hide:
-  - toc
----
+# Topic 2 — Public Finance, Budget & Taxation — High-Yield Tables
 
-# Economy Topic 2 — Public Finance, Budget, Taxation and Fiscal Policy — High-Yield Tables
+## Table 1: Types of Deficits in Union Budget & FRBM Act Metrics
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">📈 Economy &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Economy Topic 2 — Public Finance, Budget, Taxation and Fiscal Policy</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
+| Deficit Concept | Mathematical Formula | Economic Interpretation & Policy Implication | FRBM Act 2003 Target / Norm |
+|---|---|---|---|
+| **Fiscal Deficit (FD)** | Total Expenditure - Total Receipts excluding borrowings = *Borrowings and other liabilities* | Total borrowing requirement of the government from all sources; indicator of debt burden | 3.0% of GDP target (N.K. Singh Committee recommended 2.5% by 2023) |
+| **Revenue Deficit (RD)** | Revenue Expenditure - Revenue Receipts | Excess of government's current consumption expenditure over regular revenue earnings; indicates dissaving | Target was 0% (elimination); implies borrowing to finance consumption |
+| **Effective Revenue Deficit (ERD)** | Revenue Deficit - Grants for Creation of Capital Assets | Isolates consumption dissaving from productive capital-building grants transferred to states | Introduced in Union Budget 2011–12 (amended FRBM Act 2012) |
+| **Primary Deficit (PD)** | Fiscal Deficit - Net Interest Payments | Real current fiscal stance of the government excluding the historical interest debt legacy | Measures current year's fiscal operations without past debt servicing |
+| **Monetized Deficit** | Borrowing financed directly through RBI (printing money / credit expansion) | Direct monetisation of government debt; high inflationary potential; phased out since 1997 WMA system | Phased out by WMA (Ways and Means Advances) introduced in April 1997 |
 
-## 📊 Master High-Yield Comparison Tables
+## Table 2: Direct Taxes vs Indirect Taxes in India
 
-## Current Affairs
+| Tax Category / Name | Constitutional Head / Entry | Levying & Collecting Authority | Direct / Indirect Classification | Significant UPPSC Feature & Reforms |
+|---|---|---|---|---|
+| **Corporation Tax** | Entry 85, Union List (List I) | Central Government | Direct Tax | Tax on net income of companies; historically largest direct tax contributor to Centre |
+| **Income Tax** | Entry 82, Union List | Central Government | Direct Tax | Progressive slab tax on non-agricultural personal income; Article 270 shared with states |
+| **Securities Transaction Tax (STT)** | Central Government | Central Government | Direct Tax | Levied on purchase/sale of equities, derivatives, and equity mutual funds on recognized exchanges (2004) |
+| **Customs Duty** | Entry 83, Union List | Central Government | Indirect Tax | Duty on imports and exports; kept outside GST purview |
+| **Goods and Services Tax (GST)** | Article 246A (Concurrent power) | Centre (CGST/IGST) & States (SGST/UTGST) | Comprehensive Indirect Tax | Subsumed 17 central and state taxes; 101st Constitutional Amendment Act 2016; operational July 1, 2017 |
+| **Stamp Duty & Registration** | Entry 63, State List (List II) | State Governments | Direct/Indirect Fee | Major source of state own tax revenue; levied on property registrations and legal deeds |
 
-| Year | Fact | Why it matters |
-|------|------|----------------|
-| **2025 (UPPCS)** | Match 11th–14th FC chairmen: **Khusro → Rangarajan → Kelkar → Y.V. Reddy**. | Rangarajan/Reddy swap is the trap. |
-| **2025 (CA)** | GST Council / Union path toward a simplified rate structure (merit / standard / demerit lanes) after multi-slab years. | Destination GST + Council process still the constitutional spine. |
-| **2024** | GST introduced by the **101st** Amendment (not 73rd / 86th / 91st). | Repeated Amendment stem. |
-| **2024** | CFI **266** · FC **280** · Financial Emergency **360** · CAG **148**. | Article-match table. |
-| **2023** | FC = Chair + **four** members; report goes to the **President**, not NITI. | Both “six members” and “NITI report” fail. |
-| **15th FC period** | Vertical devolution tagged **41%** for States (14th had raised share to **42%**). | Do not swap 42 / 41. |
-| **Budget process** | Annual Financial Statement is laid by the **Finance Minister on behalf of the President** (Art. 112) — not the Prime Minister. | IAS 2024 trap. |
-| **Gender Budget** | First introduced in Union Budget **2005–06**. | Year stem. |
-| **FRBM statements** | **Macro-Economic Framework Statement** is mandated by the **FRBM Act, 2003** (not Art. 112/110 alone). | IAS 2020. |
+## Table 3: Goods and Services Tax (GST) Architecture & GST Council
 
----
-
-
-### High-Yield Data: Distinguishing Fact
-
-| A | B | Distinguishing fact |
+| Structural Dimension | Constitutional Provision / Statutory Rule | Operational Detail & Mechanism |
 |---|---|---|
-| **Revenue deficit** | **Fiscal deficit** | Current gap vs total borrowing need |
-| **Fiscal deficit** | **Primary deficit** | Includes interest vs strips interest |
-| **Art. 266 CFI / Public Account** | **Art. 267 Contingency Fund** | Main pools vs imprest for unforeseen spend |
-| **FC report → President** | **FC report → NITI** | Constitutional path vs wrong trap |
-| **Chair + 4** | **Chair + 6** | Five persons total vs inflated count |
-| **Qualifications by Parliament** | **Qualifications by President** | 1951 Act vs appointment power |
-| **14th FC 42%** | **15th FC 41%** | Peak devolution vs post-J&K adjusted share |
-| **GST 101st** | **73rd / 86th / 91st / 102nd+** | GST vehicle vs other amendments |
-| **GST Council Chair = FM** | **Chair = PM / President** | 279A design |
-| **Direct Tax Code** | **GST / VAT** | Income-tax reform lane vs indirect tax |
-| **Tobin tax** | **Income / property tax** | Forex transactions vs domestic bases |
-| **Progressive** | **Degressive (India key)** | Pure rising slabs vs PCS “degressive” label for India |
-| **Charged expenditure** | **Voted expenditure** | Charged on CFI vs needs grant vote |
-| **CGST + SGST** | **IGST** | Intra-State vs inter-State / import |
-| **AFS laid by FM for President** | **Laid for / by Prime Minister** | Art. 112 + Art. 113(3) demand recommendation |
-| **Macro-Economic Framework Statement** | **Annual Financial Statement** | FRBM Act mandate vs Art. 112 Budget document |
-| **Fiscal policy (MoF)** | **Monetary policy (RBI)** | Tax / spend / debt vs CRR / repo / bank rate |
-| **Policy Cut (₹1)** | **Token Cut (₹100)** | Disapproval of policy vs token protest |
-| **Vote on Account** | **Full Budget / Vote of Credit** | Interim appropriation vs full-year grant |
-| **Customs (outside GST)** | **VAT / Service tax (subsumed)** | Border levy stays; cascading domestic levies went |
-| **Gender Budget 2005–06** | **TEC India / Saptarishi themes** | First gender statement year vs later Budget slogans |
-| **ZBB origin USA** | **ZBB first India dept (DST 1980s)** | Country of origin vs Indian adoption |
-| **Marketism without exit** | **Socialism with limited entry** | Chakravyuha Survey key vs the starting regime |
-
----
-
-## Must-score drill — funds, deficits, FC, GST
-
-| Item | Tag |
-|---|---|
-| CFI / Public Account | Art. 266 |
-| Contingency Fund | Art. 267 |
-| Budget (Union) | Art. 112 |
-| FC | Art. 280; Chair + 4; report to President |
-| FC qualifications | Parliament / 1951 Act |
-| First FC Chair | K.C. Neogy |
-| 14th / 15th share | 42% / 41% |
-| GST Amendment | 101st; 1 July 2017 |
-| GST Council | Art. 279A; Union FM chairs |
-| Fiscal deficit | TE − (RR + NDCR) |
-| Primary deficit | FD − interest |
-| FRBM | 2003 |
-| DTC related to | Income Tax |
-| Tobin tax | Forex transactions |
-| AFS laid by | FM on behalf of President |
-| Demand for grant | President’s recommendation |
-| Macro Framework Statement | FRBM Act |
-| Gender Budget start | 2005–06 |
-| Fiscal vs monetary | MoF vs RBI |
-| Policy / Token Cut | ₹1 / ₹100 |
-| Interest payments | Largest revenue-exp item (usual) |
-| Railway + Plan/Non-Plan reform | Budget 2017–18 |
-| GST proposed by | Kelkar FRBM Task Force |
-| Outside GST | Customs; alcohol; electricity; petroleum (until notified) |
-| Saksham | CBIC indirect-tax network |
-| AIDC products (2021–22) | 29 |
-| Chakravyuha | Marketism without exit |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Public finance studies how government raises revenue, spends, borrows and manages debt for public purposes.
-- **Exam Anchor:** Revenue receipts are regular, non-debt receipts — tax and non-tax — that do not create a liability or reduce assets.
-- **Exam Anchor:** Capital receipts include borrowings, disinvestment proceeds and recoveries of loans — they create a liability or reduce assets.
-- **Exam Anchor:** Revenue expenditure maintains services and does not create lasting assets (salaries, interest, subsidies, maintenance).
-- **Exam Anchor:** Capital expenditure creates assets or reduces liabilities (infrastructure, equity infusion, loan repayments as capital).
-- **Exam Anchor:** Tax revenue includes income tax, corporation tax, GST, customs and residual Union excise where applicable.
-- **Exam Anchor:** Non-tax revenue includes interest receipts, dividends / profits of PSUs, fees, fines and user charges.
-- **Exam Anchor:** Vote on Account authorises interim spending when the full budget cannot be passed before the new year; an Interim Budget is a fuller pre-election presentation without a full-year policy reset in teaching.
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-
-Assertion (A): Fiscal deficit of Indian Government as a percentage of GDP was higher in 2017–18 as compared to Budget estimates.
-
-Reason (R): Growth in indirect tax collection was relatively lower during 2017–18 on account of introduction of GST.
-
-Select the correct answer using the codes given below:
-
-A. Both (A) and (R) are true and (R) is the correct explanation of (A)
-B. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-C. (A) is true, but (R) is false
-D. (A) is false, but (R) is true
-
-<details>
-<summary>Show answer</summary>
-
-**A/R logic:** Decide from the stem options; keyed answer is Both (A) and (R) are true and (R) is the correct explanation of (A).
-
-**Ans: A.** Both (A) and (R) are true and (R) is the correct explanation of (A)
-</details>
-
-**Q2.**
-
-Consider the following statements:
-
-1. GST Council is chaired by the Union Finance Minister and the Minister of State-in-charge of Revenue or Finance at the centre is a member.
-2. The GST Council will decide the tax rate, exempted goods and the threshold under the new taxation regime.
-3. State Governments will have the option to levy VAT, if they so decide.
-
-Of these —
-
-A. Only 1 is correct
-B. Only 2 is correct
-C. Only 2 and 3 are correct
-D. Only 1 and 2 are correct
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** After GST, States do **not** keep a general VAT option on subsumed goods — statement 3 fails.
-
-**Ans: D.** 1 and 2 match Article 279A design.
-
-</details>
-
-**Q3.**
-
-Which of the following statement/s is/are correct?
-
-1. ITC means the credit of Input Tax on the supplies of goods and services or both received by a registered person.
-2. Eligibility of ITC which may be as under — taxable supply, non-taxable supply, zero-rated supply.
-
-Select the correct answer using the code given below:
-
-A. Both 1 and 2
-B. Only 2
-C. Neither 1 nor 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Statement 2 wrongly includes **non-taxable** supply — ITC covers taxable and zero-rated, not non-taxable / exempt / nil-rated.
-
-**Ans: D.** Statement 1 is the definition.
-
-</details>
-
-**Q4.**
-
-Long-term fiscal policy was announced by which finance minister of India?
-
-A. V.P. Singh
-B. P. Chidambaram
-C. Dr. Manmohan Singh
-D. Yashwant Sinha
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches V.P.
-
-**Ans: A.** V.P.
-</details>
-
-**Q5.**
-
-Which one of the following did not take place in the Union Budget for 2017–18?
-
-A. Elimination of the classification of expenditure into ‘Plan’ and ‘Non-Plan’
-B. Increase in the number of centrally sponsored schemes
-C. Bringing Railway finances into the mainstream budgeting
-D. Advancing the date of Union Budget almost by a month
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** CSS count increase was **not** one of those reforms.
-
-**Ans: B.** Three reforms: early Budget date, Railway merger, Plan/Non-Plan removal.
-
-</details>
-
-**Q6.**
-
-As per the Economic Survey 2015-16, which one of thefollowing has been constructed as the Chakravyuha Challenge of the Indian economy?
-
-A. Movement of Indian economy from socialism to
-B. Movement of Indian economy from socialism with
-C. Movement of Indian economy from socialism with
-D. Movement of Indian economy from mixed economy
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The purpose of the new AIDC is to raise funds to finance spending on developing agriculture infrastructure.
-
-**Ans: C.** (b) 20 (d) 29 Union Budget 2021-22 proposed a new levy- Agriculture Infrastructure and Development Cess (AIDC).
-
-</details>
-
-**Q7.**
-
-Which statement is true for Finance Sector (FiscalManagement) in the Union Budget, 2023?
-
-A. Fiscal Deficit of 3.5% of GSDP allowed for States
-C. Fiscal Deficit 2025-26, the target is to be below 5 s
-D. Twenty years interest free lo
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Budget estimates 2023-24 for total expenditure was about Rs.
-
-**Ans: A.** According to Union Budget 2023-24, Fiscal Deficit of 3.5% of GSDP was allowed for States of which 0.5% was tied to Power sector reforms.
-
-</details>
-
-**Q8.**
-
-Which of the following Constitution Amendment Actsmade necessary provisions for the implementation ofGST (Goods and Services Tax) regime?
-
-A. 101st Amendment Act
-B. 102nd Amendment Act
-C. 103rd Amendment Act
-D. 104th Amendment Act
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Fiscal Policy & Revenue — 101st Amendment Act
-
-**Ans: A.** 101st Amendment Act
-</details>
-
-**Q9.**
-
-In which of the following countries, zero-basedbudgeting was first adopted?
-
-A. U.S.A
-C. India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Developed byPeter Pyhrr in the 1970s, ze
-
-**Ans: A.** (b) France (d) Germany Zero-based budgeting (ZBB) is a method of budgeting inwhich all expenses must be justified for each new periodZero-base budget technique involves a critical review of everyscheme before a budget…
-
-</details>
-
-**Q10.**
-
-Which of the following (Union Budget Departments 202324-Allocation amount approx.Rs.) iscorrectly matched
-
-A. Pradhan Mantri Jan Arogya Rs. 5,000 CroreYojana
-C. Ministry of Health
-D. Dept. of Health Research
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key matches Ministry of Health.
-
-**Ans: C.** Ministry of Health
-</details>
-
-**Q11.**
-
-In the Union Budget for 2011-12, which one of the following sectors has been allocated largest outlay?
-
-A. Rural Development
-C. Energy
-D. Tr
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Details of allocated outlays for the given sectors in recent years as per the Union Budget 2026-27 are as follows: As per the Budget Estimates 2010-11 option (b) was the correct answer.
-
-**Ans: A.** Rural Development
-</details>
-
-**Q12.**
-
-Which one of the following is not true about the total outlay in the Union Budget 2023-24?
-
-A. Interest payment
-B. State share of taxes and duties
-C. Subsidies
-D. Defence
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** (Pre) 199Ans.
-
-**Ans: D.** U.P.P.C.S.
-
-</details>
-
-**Q13.**
-
-In the Union Budgets in India, which one of the following is the largest in amount?
-
-A. Plan expenditure
-C. Revenue expenditure
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Fiscal Policy & Revenue — Revenue expenditure
-
-**Ans: C.** Revenue expenditure
-</details>
-
-**Q14.**
-
-Which among the following is the most important itemof revenue expenditure of the Union Government?
-
-A. Major subsidies
-B. Budget 2018-19
-C. Salaries and Allowances
-D. Interest Payment
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Standard key from Ghatnachakra Fiscal Policy & Revenue — Interest Payment
-
-**Ans: D.** Interest Payment
-</details>
-
-**Q15.**
-
-Which one of the following is the most important item of expenditure of the Union Government on revenue account?
-
-A. Defence services
-C. Subsidies
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** (b) Interest payments (d) Social Services See the explanation of above question
-
-</details>
+| **Constitutional Amendment** | 101st Constitutional Amendment Act, 2016 (122nd Amendment Bill) | Enacted August 2016, effective across India from **July 1, 2017**; Assam was first state to ratify |
+| **Dual Model Structure** | CGST (Central GST) + SGST (State GST) on intra-state supply | IGST (Integrated GST under Art 269A) levied by Centre on inter-state supply and imports; shared with states |
+| **Constitutional GST Council** | **Article 279A** (inserted by 101st CAA) | Chaired by Union Finance Minister; members include Union MoS Finance and State Finance Ministers |
+| **Voting Power in Council** | Central Government: **1/3rd (33.33%)**; All States combined: **2/3rd (66.67%)** | Every decision requires a **75% (3/4th)** weighted majority of members present and voting |
+| **Exempt / Outside Goods** | Alcoholic liquor for human consumption (permanently out) | Five petroleum products (crude, petrol, diesel, ATF, natural gas) temporarily deferred; Electricity, Real estate |
+| **Standard GST Rate Slabs** | 4-tier rate structure: **5%, 12%, 18%, 28%** | 0% for essential food items; 0.25% on rough diamonds; 3% on gold; Compensation cess on demerit/luxury goods |
+
+## Table 4: Chronology & Landmark Recommendations of Finance Commissions
+
+| Finance Commission | Operational Period | Chairman | Vertical Devolution to States (%) | Defining Criteria & Landmark Formula Changes |
+|---|---|---|---|---|
+| **1st Finance Commission** | 1952–57 | K.C. Neogy | 55% of Income Tax | First FC constituted under Article 280; laid down grant-in-aid principles |
+| **10th Finance Commission** | 1995–2000 | K.C. Pant | 29% of gross central taxes | Alternative Devolution Scheme (80th CAA 2000 shared all central taxes, not just IT and Union Excise) |
+| **11th Finance Commission** | 2000–05 | Prof. A.M. Khusro | 29.5% | First to allocate funds directly for Panchayats and Urban Local Bodies under Art 280(3)(bb)/(c) |
+| **12th Finance Commission** | 2005–10 | Dr. C. Rangarajan | 30.5% | Recommended Debt Consolidation and Relief Facility linked to states enacting FRBM legislation |
+| **13th Finance Commission** | 2010–15 | Dr. Vijay Kelkar | 32.0% | Recommended roadmap for GST implementation, forest cover weightage (7.5%), disaster management reforms |
+| **14th Finance Commission** | 2015–20 | Dr. Y.V. Reddy | **42.0%** | Unprecedented 10 percentage-point jump in vertical share (from 32% to 42%); reduced tied grants |
+| **15th Finance Commission** | 2020–26 | N.K. Singh | **41.0%** | Adjusted by 1% (42% to 41%) for newly created UTs of J&K and Ladakh; used 2011 Census population (15% weight) |
+| **16th Finance Commission** | 2026–31 | Dr. Arvind Panagariya | Mandate under study | Constituted Dec 31, 2023; Ritvik Ranjanam Pandey Secretary; to submit report by Oct 31, 2025 |
+
+## Table 5: Constitutional Funds of the Union Government of India
+
+| Constitutional Fund | Article | Custodian / Control | Source of Inflow & Nature of Outflow | Parliamentary Approval Requirement |
+|---|---|---|---|---|
+| **Consolidated Fund of India** | **Article 266(1)** | Parliament of India | All revenues received, loans raised, and loan recoveries by the Union | No money can be withdrawn except under an **Appropriation Act** passed by Parliament (Art 114) |
+| **Public Account of India** | **Article 266(2)** | Executive (Government of India) | Provident funds, small savings collections, judicial deposits, departmental advances | Operated by executive action; does NOT require Parliamentary appropriation |
+| **Contingency Fund of India** | **Article 267(1)** | President of India (held on behalf by Secretary, DEA) | Corpus created by law (raised from ₹500 cr to ₹30,000 cr in Finance Act 2021) | Advances sanctioned by President to meet unforeseen expenditures; recouped post-facto by Parliament |\n

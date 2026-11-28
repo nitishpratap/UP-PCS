@@ -1,1440 +1,1094 @@
-# International — Summits, Bilateral, UN, Elections
+# International Affairs, Global Summits & Bilateral Relations
 
-> **Priority S** | About **22%** of Current Affairs questions
-> In 2024–25 papers, many of these were tagged as **International Relations**, not only “Current Affairs”.
-
-## What to note every time
-
-Before you finish reading any international news, answer these in simple words:
-
-| Ask yourself | Why |
-|--------------|-----|
-| Where was it held? | City and country |
-| Who went from India? | PM, President, External Affairs Minister, or someone else |
-| What was decided? | Treaty, MoU, declaration, project |
-| Is it binding? | Must follow, or only a promise |
-| Any neighbour / trade angle? | Pipeline, bus, FTA, UPI, defence deal |
-| Org head or membership? | HQ, chief, or “who is **not** a member” |
+> **UPPCS Exam Weightage:** **Priority S** | Accounts for **20% to 22%** of Current Affairs questions.
+> **Examiner Trend:** In recent papers, questions are framed as **International Relations & Multilateral Institutions**, testing foundational static facts (founding year, headquarters, member count, observer status, past/future presidencies) combined with contemporary summit declarations and bilateral MoUs.
 
 ---
 
-## High-Yield International Summits Foundation (2024–2025 Spine)
+## High-Yield Analytical Framework: What to Track for Every International Event
 
-> **UPPCS Priority Alert:** International summits, host venues, themes, membership expansions, and declaration names form ~22% of CA questions. Memorise these core institutional anchors.
+Before revising any international summit or bilateral visit, verify these six core exam anchors:
 
-### 1. 16th BRICS Summit (October 2024 | Kazan, Russia)
-- **Host City & President:** Kazan, Tatarstan (Russia); chaired by Russian President Vladimir Putin.
-- **Theme:** *"Strengthening Multilateralism for Just Global Development and Security"*.
-- **Historic Expansion:** First summit held after the formal induction of new full members: **Egypt, Ethiopia, Iran, and UAE** (Saudi Arabia participated as invited nation; Argentina opted out under Javier Milei).
-- **Outcome Document:** **Kazan Declaration** — reiterated call for reforming the UN Security Council, promoting local currency settlements (BRICS Pay / Cross-Border Payment Initiative), and condemning unilateral coercive measures.
-- **Partner Country Category:** Introduced 13 new "Partner Countries" (e.g., Turkey, Indonesia, Malaysia, Thailand, Vietnam, Belarus, Cuba, Nigeria, Uganda, Uzbekistan, Kazakhstan, Bolivia, Algeria).
-- **India–China Bilateral Breakthrough:** PM Narendra Modi and President Xi Jinping held their first formal bilateral summit in 5 years on the sidelines, endorsing the border patrolling pact along the LAC in eastern Ladakh (Depsang and Demchok).
-
----
-
-### 2. 19th G20 Leaders' Summit (November 2024 | Rio de Janeiro, Brazil)
-- **Host City & Chair:** Rio de Janeiro, Brazil; chaired by Brazilian President Luiz Inácio Lula da Silva.
-- **Theme:** *"Building a Just World and a Sustainable Planet"*.
-- **Key Initiative:** Formal launch of the **Global Alliance Against Hunger and Poverty** (founded with over 80 countries, international organisations, and development banks).
-- **G20 Troika Transition:** **India (2023) → Brazil (2024) → South Africa (2025)** — the first historic Troika composed consecutively of developing economies (Global South). Handover of G20 gavel to South African President Cyril Ramaphosa for the 2025 summit.
-- **Rio Declaration:** Emphasized taxing ultra-high-net-worth individuals, climate finance, and accelerating reform of the international financial architecture.
+| Exam Anchor | Core Verification Point | High-Yield Traps to Avoid |
+|:---|:---|:---|
+| **Host City & Venue** | Exact city, facility (e.g., Borgo Egnazia, Bharat Mandapam, Évian-les-Bains), and country | Confusing previous year host (e.g., Italy 2024 vs France 2026) |
+| **Institutional Background** | Founding year, charter/treaty, headquarters, and permanent secretariat status | Assuming bodies like G7 or G20 have permanent HQs (they do **not**) |
+| **Membership Composition** | Full member states vs invited guest / outreach nations vs partner countries | Confusing India as a full member of G7 (India is an **outreach guest**) |
+| **Bilateral Architecture** | Strategic Partnership tier, joint declaration title, trade targets, currency pacts | Mixing up FTA (signed) vs in force; confusing CETA (UK) with CEPA (Oman/UAE) |
+| **Multimodal Corridors** | Exact transit nodes, ports, border checkpoints, and financing institutions | Assuming China is part of IMEC (China is **not** a member) |
+| **Evacuation / HADR Ops** | Code name, military branch (IAF, Indian Navy), transport aircraft/vessels | Swapping Operation Sindhu (West Asia), Amistad (Venezuela), Sagar Bandhu (Sri Lanka) |
 
 ---
 
-### 3. UNFCCC COP29 Climate Summit (November 2024 | Baku, Azerbaijan)
-- **Host City & Chair:** Baku, Azerbaijan; chaired by Mukhtar Babayev.
-- **Known as:** The **"Finance COP"**.
-- **NCQG (New Collective Quantified Goal):** Replaced the outdated $100 billion annual climate finance goal. Adopted a new target: developed countries to lead in mobilizing at least **$300 billion annually by 2035** for developing nations (developing nations termed the amount grossly inadequate compared to their estimated $1.3 trillion annual need).
-- **Article 6 Carbon Markets:** Finalized long-delayed operational rules for **Article 6.4 of the Paris Agreement**, paving the way for a centralized, UN-supervised international carbon credit trading market.
-- **Next COP Host:** **COP30** to be hosted in **Belém, Brazil (November 2025)** in the Amazon biome.
+## Part 1: Foundational Framework of Major International Groupings & Multilateral Institutions
+*(The Essential Static-GK & Institutional Spine Tested in UPPCS Multiple-Statement Questions)*
+
+### 1. G7 (Group of Seven) — Comprehensive Institutional Anatomy
+
+```
+               ┌────────────────────────────────────────────────────────┐
+               │              G7 INSTITUTIONAL EVOLUTION                │
+               ├────────────────────────────────────────────────────────┤
+               │ 1975: G6 Founded (Rambouillet, France)                  │
+               │       [France, West Germany, Italy, Japan, UK, USA]     │
+               │                                                        │
+               │ 1976: Canada joins at Puerto Rico Summit ──> G7        │
+               │                                                        │
+               │ 1977: European Union invited to participate            │
+               │       [Non-enumerated permanent participant]           │
+               │                                                        │
+               │ 1997: Russia formally admitted (Denver Summit) ──> G8  │
+               │                                                        │
+               │ 2014: Russia suspended indefinitely after Crimean      │
+               │       annexation ──> Reverted permanently to G7        │
+               └────────────────────────────────────────────────────────┘
+```
+
+- **Origin & Genesis:** Established in **1975** following the 1973 OPEC oil embargo and global economic recession. Initiated by French President Valéry Giscard d'Estaing and West German Chancellor Helmut Schmidt.
+- **Founding Composition (G6, 1975):** France, West Germany, Italy, Japan, the United Kingdom, and the United States.
+- **Evolution to G7 & G8:**
+  - **1976 (Puerto Rico Summit):** **Canada** was admitted, creating the **G7**.
+  - **1977:** The **European Community (now European Union)** began participating permanently. The EU is represented jointly by the President of the European Council and the President of the European Commission, but the EU is **not** counted as an enumerated member state.
+  - **1997 (Denver Summit):** **Russia** was formally admitted, expanding the bloc to the **G8**.
+  - **March 2014:** Following Russia's annexation of Crimea, the other seven members suspended Russia indefinitely, reverting the group back to the **G7**.
+- **The 7 Member States:**
+  1. 🇺🇸 **United States**
+  2. 🇬🇧 **United Kingdom**
+  3. 🇫🇷 **France**
+  4. 🇩🇪 **Germany**
+  5. 🇮🇹 **Italy**
+  6. 🇯🇵 **Japan**
+  7. 🇨🇦 **Canada**
+  *(+ European Union as non-enumerated 8th participant)*
+- **Institutional Nature & Governance:**
+  - **No Permanent Secretariat:** The G7 does **not** have a permanent administrative headquarters, permanent secretariat, founding charter, or formal legal treaty.
+  - **Rotating Presidency:** The presidency rotates annually among the 7 member states in the following established cycle: **Germany $\rightarrow$ Japan $\rightarrow$ Italy $\rightarrow$ Canada $\rightarrow$ France $\rightarrow$ United States $\rightarrow$ United Kingdom**.
+  - The presiding country sets the annual agenda, hosts ministerial conclaves, and organizes the annual Leaders' Summit.
+- **Summit Chronology & Future Hosts Matrix:**
+
+| Edition | Year | Host City & Venue | Host Country | Key Highlights & Deliverables |
+|:---|:---|:---|:---|:---|
+| **49th** | 2023 | Hiroshima | 🇯🇵 Japan | Focus on Indo-Pacific, Hiroshima Action Statement on Resilient Global Food Security. |
+| **50th** | 2024 | Borgo Egnazia, Fasano (Apulia) | 🇮🇹 Italy | Chaired by Giorgia Meloni; **$50 billion loan to Ukraine** backed by frozen Russian assets; launched *Energy Growth in Africa*. |
+| **51st** | 2025 | Kananaskis, Alberta | 🇨🇦 Canada | Chaired by Canadian PM; critical minerals supply chains, Arctic sovereignty, AI safety standards. |
+| **52nd** | 2026 | Évian-les-Bains | 🇫🇷 France | Chaired by Emmanuel Macron; *Leaders' Declaration on Tackling Migrant Smuggling*; Japanese PM Sanae Takaichi introduced *POWERR Asia*; demining in Strait of Hormuz. |
+| **53rd** | 2027 | To be hosted by USA | 🇺🇸 United States | Scheduled annual leaders' summit. |
+
+- **India's Status with G7:**
+  - India is **not** a member of the G7.
+  - India is regularly invited as an **Outreach Guest Partner**. Prime Minister Narendra Modi attended his **7th consecutive G7 Summit** at the 52nd Summit in France in 2026 (marking India's **13th guest invitation** overall since Atal Bihari Vajpayee attended the 2003 Evian Summit).
+
+!!! trap "Classic UPPCS Multiple-Statement Traps on G7"
+    - **Trap 1:** *"India, Brazil, and South Africa are members of G7."* — **FALSE.** They are outreach guest partners, never permanent members.
+    - **Trap 2:** *"The G7 headquarters is situated in Geneva / Brussels."* — **FALSE.** G7 has **no permanent secretariat or headquarters**.
+    - **Trap 3:** *"Russia voluntarily withdrew from G8 in 2014."* — **FALSE.** Russia was **suspended** by the other seven members following the annexation of Crimea.
+    - **Trap 4:** *"The European Union holds the rotating G7 Presidency."* — **FALSE.** The EU participates in all discussions but does **not** host or assume the rotating presidency.
 
 ---
 
-### 3A. India–Middle East–Europe Economic Corridor (IMEC) | MoU at G20 New Delhi, September 2023
+### 2. Nordic Countries vs Scandinavia — The Definitive Examiner Distinction
 
-**What happened**
-Partners signed an MoU to build **IMEC**, a multimodal corridor linking **India, the Arabian Gulf, and Europe**.
+UPPCS frequently exploits the common confusion between the terms **"Scandinavia"** and **"Nordic Countries"** in statement-based questions.
 
-**Core facts**
+```
+       ┌─────────────────────────────────────────────────────────────┐
+       │                NORDIC REGION (5 Nations + 3 Territories)    │
+       │                                                             │
+       │   ┌─────────────────────────────────────────┐               │
+       │   │        SCANDINAVIA (Strict Sense)       │               │
+       │   │                                         │               │
+       │   │   • 🇳🇴 Norway                           │   • 🇫🇮 Finland│
+       │   │   • 🇸🇪 Sweden                           │   • 🇮🇸 Iceland│
+       │   │   • 🇩🇰 Denmark                          │               │
+       │   └─────────────────────────────────────────┘               │
+       │                                                             │
+       │   Autonomous Territories:                                   │
+       │   • 🇬🇱 Greenland (Denmark)                                  │
+       │   • 🇫🇴 Faroe Islands (Denmark)                              │
+       │   • 🇦🇽 Åland Islands (Finland)                              │
+       └─────────────────────────────────────────────────────────────┘
+```
 
-- **East corridor:** India ↔ Arabian Gulf (mainly **maritime**).
-- **Northern corridor:** Gulf ↔ Europe (mainly **rail**, then Mediterranean sea legs).
-- Founding participants include **India, USA, UAE, Saudi Arabia, EU, France, Germany, Italy**. **China is not a founding participant.**
-- Also envisaged: power cables, digital links, and clean hydrogen pipes along the route.
+#### Detailed Breakdown & Distinction
 
-!!! trap
-Do not put China in the founding MoU list. IMEC is often contrasted with China’s Belt and Road Initiative, but China is not a founder.
+| Feature | Scandinavia (Strict Sense) | The Nordic Countries (Nordic Region) |
+|:---|:---|:---|
+| **Geographic Scope** | The Scandinavian Peninsula and adjacent Danish archipelago | Northern Europe and North Atlantic region |
+| **Sovereign Member States (3)** | 🇳🇴 **Norway**, 🇸🇪 **Sweden**, 🇩🇰 **Denmark** | 🇳🇴 **Norway**, 🇸🇪 **Sweden**, 🇩🇰 **Denmark**, 🇫🇮 **Finland**, 🇮🇸 **Iceland** (5 nations) |
+| **Autonomous Territories** | None | 🇬🇱 **Greenland** (Denmark), 🇫🇴 **Faroe Islands** (Denmark), 🇦🇽 **Åland Islands** (Finland) |
+| **Linguistic / Cultural Basis** | North Germanic Scandinavian languages (mutually intelligible: Norwegian, Swedish, Danish) | Encompasses North Germanic nations plus Finno-Ugric (Finnish) and Insular Nordic (Icelandic) |
+| **Regional Forum** | Informal cultural affiliation | **Nordic Council** (founded 1952; HQ: **Copenhagen, Denmark**) |
 
-### 3B. India elected to ECOSOC | June 2025 | term 2026–28
+#### India–Nordic Summit Series Matrix
 
-**What happened**
-The UN General Assembly elected **India** to the **Economic and Social Council (ECOSOC)** for **2026–28**.
+The India–Nordic format brings together India alongside all five Nordic prime ministers (Norway, Sweden, Denmark, Finland, Iceland).
 
-**Core facts**
+| Summit Edition | Date & Year | Host City & Country | Key Strategic Outcomes & Declarations |
+|:---|:---|:---|:---|
+| **1st India–Nordic Summit** | April 2018 | 🇸🇪 Stockholm, Sweden | Focus on clean technologies, circular economy, innovation, and maritime blue economy. |
+| **2nd India–Nordic Summit** | May 2022 | 🇩🇰 Copenhagen, Denmark | Post-pandemic recovery, climate financing, green hydrogen, and digitisation. |
+| **3rd India–Nordic Summit** | May 2026 | 🇳🇴 Oslo, Norway | Elevated to a ***"Trusted Green Technology and Innovation Strategic Partnership"***; joint cooperation in Arctic research at India's **Himadri Station (Ny-Ålesund, Svalbard)**; Norway joined India's **Indo-Pacific Oceans Initiative (IPOI)**; clean energy investments under **Article 6.2 of the Paris Agreement**. |
 
-- Election is by **regional groups**. India won under the **Asia-Pacific** group (**181 / 187** valid votes).
-- Term begins **1 January 2026**.
-- ECOSOC has **54** members elected for **three-year** terms.
-- ECOSOC is a **principal organ** of the UN. It is **not** a subsidiary body of the Security Council.
-
-### Preeti Saran re-elected to CESCR | April 2026 news window
-
-**What happened**
-Former Indian diplomat **Preeti Saran** was **re-elected** to the UN **Committee on Economic, Social and Cultural Rights (CESCR)**.
-
-**Core facts**
-
-- CESCR monitors the **International Covenant on Economic, Social and Cultural Rights**.
-- Members serve in a **personal capacity** (expert body), not as country delegates in the usual diplomatic sense.
-- She has also served as **Chair** of CESCR (first Indian in that chair in recent coverage).
-- Term cited in 2026 election coverage: **2027–2030**.
-
-!!! trap
-CESCR ≠ ECOSOC membership itself. Name trap: **Preeti Saran**, not Ruchira Kamboj.
-
----
-
-### 4. 50th G7 Summit (June 2024 | Apulia / Fasano, Italy)
-- **Host:** Borgo Egnazia, Fasano, Apulia (Italy); chaired by Italian PM Giorgia Meloni.
-- **India's Participation:** PM Narendra Modi attended as an **Invited Outreach Nation** (his first foreign visit after taking oath for his third term).
-- **Key Outcome:** Agreement to provide a **$50 billion loan to Ukraine** backed by the interest/windfall profits from frozen Russian sovereign assets. Launched the Energy Growth in Africa initiative.
+- **Indian Arctic Research Anchor:** India's permanent Arctic research base, **Himadri**, is located at **Ny-Ålesund, Spitsbergen, Svalbard (Norway)**, operational since **2008**. Managed by the **National Centre for Polar and Ocean Research (NCPOR), Goa**.
 
 ---
 
-### 5. UNESCO Intangible Cultural Heritage Session (December 2025 | New Delhi)
-- **Venue & Chair:** 20th session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage held at **Red Fort, New Delhi** (8–13 December 2025); chaired by **Vishal V. Sharma** (India's Permanent Delegate to UNESCO).
-- **Landmark Inscription:** **Deepavali** was inscribed on the **UNESCO Representative List of the Intangible Cultural Heritage of Humanity**.
-- **India's Total Count:** Increased to **16** intangible cultural heritage elements inscribed on UNESCO's list.
+### 3. BRICS & The New Development Bank (NDB)
+
+- **Genesis & Evolution:**
+  - Acronym coined in **2001** by British economist **Jim O'Neill** (Goldman Sachs) in the paper *"Building Better Global Economic BRICs"*.
+  - **1st Summit:** Held in **Yekaterinburg, Russia (June 2009)** by the four founding nations (Brazil, Russia, India, China).
+  - **South Africa's Induction:** South Africa was invited in **2010** and attended its first summit at **Sanya, China (2011)**, transforming the grouping into **BRICS**.
+- **Historic 2024 Expansion (BRICS+):**
+  - Decisions finalized at the 15th Johannesburg Summit (August 2023); took formal effect on **1 January 2024**.
+  - **4 New Full Members Admitted:** 🇪🇬 **Egypt**, 🇪🇹 **Ethiopia**, 🇮🇷 **Iran**, and 🇦🇪 **United Arab Emirates (UAE)**.
+  - **Saudi Arabia Status:** Invited and participates in summit activities, but has not completed formal legal ratification instruments.
+  - **Argentina Rejection:** Argentina under libertarian President **Javier Milei** formally withdrew its accession application in December 2023.
+- **New Development Bank (NDB):**
+  - Established at the **6th BRICS Summit in Fortaleza, Brazil (2014)**; began operations in **2015**.
+  - **Headquarters:** **Shanghai, China**.
+  - **First President:** **K.V. Kamath** (India). **Current President:** **Dilma Rousseff** (former President of Brazil).
+  - **Non-Founding Members Admitted to NDB:** Bangladesh (2021), UAE (2021), Egypt (2023), and **Uzbekistan (admitted as 10th member in June 2026)**. (Uruguay approved prospective member).
+- **BRICS Leaders' Summit Chronology:**
+  - **16th Summit (October 2024):** **Kazan, Russia** (*"Strengthening Multilateralism for Just Global Development and Security"*). Adopted **Kazan Declaration**; launched 13 "Partner Countries" category; venue of historic **Modi–Xi Jinping bilateral breakthrough** on LAC border patrolling (Depsang & Demchok).
+  - **17th Summit (2025):** **Brazil**.
+  - **18th Summit (2026):** **India** assumes the **BRICS Chairship in 2026** (India previously chaired in 2012, 2016 at Goa, and 2021).
 
 ---
 
-## January 2026
+### 4. Shanghai Cooperation Organisation (SCO)
 
-### India–EU leaders’ meeting | 27 January 2026 | New Delhi
-
-**What happened**
-The President of the European Council, **António Costa**, and the President of the European Commission, **Ursula von der Leyen**, visited India. They held a summit-style meeting with Prime Minister **Narendra Modi**. The visit produced a long list of agreements. For the , you do not need every line. You need the big decisions and the easy traps.
-
-**Free Trade Agreement (FTA)**
-
-- India and the EU said they have **finished negotiations** on the **India–EU Free Trade Agreement**.
-- Official messages called it India’s **largest FTA** with a big partner market.
-- Finishing talks is **not** the same as the deal already being in force. Signature and ratification come later.
-- Sensitive areas such as **dairy** and some **auto** items were described as protected in public briefings. Do not memorise fake duty tables until a clear official factsheet is locked.
-
-**Other major outcomes**
-
-- Both sides adopted a long-term plan titled **Towards 2030: A Joint India–European Union Comprehensive Strategic Agenda**.
-- They signed a **Security and Defence Partnership**.
-- They started talks on an India–EU **Security of Information Agreement**.
-- They signed an MoU on **mobility** (skills, students, professionals). An EU **pilot Legal Gateway Office** in India was also announced.
-- India’s **NDMA** and the EU’s disaster body **DG-ECHO** signed an arrangement on disaster risk management and emergency response.
-- A **Green Hydrogen Task Force** was set up.
-- The India–EU science and technology cooperation agreement was renewed for **2025–2030**.
-- Exploratory talks began on India linking with the EU research programme **Horizon Europe**.
-- Four joint projects under India–EU trilateral cooperation were announced (digital skills for women and youth; solar help for women farmers; early warning systems; solar energy support for Africa and small island states).
-
-!!! trap "Easy wrong options"
- Mixing up **António Costa** and **Ursula von der Leyen**. Saying the FTA is **already in force** on 27 January. Saying NDMA partnered with **NATO** instead of **DG-ECHO**.
-
-### Same news for Economy notes
-
-Trade numbers and the **RBI–ESMA** MoU are also kept under [Economy / Budget / Trade](10_Economy_Budget_Trade.md).
+- **Genesis:** Established on **15 June 2001** in Shanghai, China, by the leaders of China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, and Uzbekistan (built upon the prior *Shanghai Five* mechanism founded in 1996).
+- **Headquarters / Secretariat:** **Beijing, China**.
+- **Counter-Terrorism Organ:** **RATS (Regional Anti-Terrorist Structure)** permanent executive committee is headquartered in **Tashkent, Uzbekistan**.
+- **Membership Evolution (10 Member States):**
+  - Founding 6: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan.
+  - **2017 (Astana Summit):** **India** and **Pakistan** admitted simultaneously as full members.
+  - **2023 (New Delhi Summit - Virtual):** **Iran** admitted as the 9th full member.
+  - **2024 (Astana Summit):** **Belarus** admitted as the **10th full member**.
+- **Recent Summit Milestones:**
+  - **24th Council of Heads of State (July 2024):** Astana, Kazakhstan.
+  - **25th Council of Heads of State (August/September 2025):** Tianjin, China.
+  - **23rd Council of Heads of Government (October 2026):** Held in **Islamabad, Pakistan**. Attended by External Affairs Minister **Dr. S. Jaishankar** — the **first visit by an Indian Foreign Minister to Pakistan in 9 years** (since Sushma Swaraj visited in December 2015).
 
 ---
 
-## February 2026
+### 5. G20 (Group of Twenty)
 
-### India–AI Impact Summit 2026 | 16–20 February 2026 | Bharat Mandapam, New Delhi
-
-**What happened**
-India hosted a big global Artificial Intelligence summit at **Bharat Mandapam** in New Delhi. Official notes call it the first major global AI summit of this kind held in the **Global South**. The Ministry of Electronics and IT / IndiaAI ecosystem anchored the event.
-
-**Core facts**
-
-- Dates: **16 to 20 February 2026**.
-- Venue: **Bharat Mandapam**, New Delhi.
-- The summit’s three pillars (called **Sutras**) are **People**, **Planet**, and **Progress**.
-- Some PIB notes also used a **Seven Chakras** framing for AI action areas. For prelims, first remember the three Sutras; add Chakras only if a stem asks.
-- About **86 countries** supported the summit declaration (some briefings also mention international organisations).
-- The message stressed **human-centred AI** and “welfare of all”.
-- Summit wrap-ups spoke of infrastructure investment pledges above **250 billion US dollars**, plus extra venture and deep-tech money.
-- India joined the US-led **Pax Silica Declaration**. This is about safer supply chains for critical minerals, semiconductors, and AI infrastructure.
-- The closing days included **GPAI Council** meetings (noted around **20 February**).
-
-!!! trap "Easy wrong options"
- Writing the venue as Hyderabad or Mumbai. Calling it the “first AI meeting in world history”. Forgetting **People–Planet–Progress**.
-
-### Link to awards
-
-The **Global Teacher Prize 2026** was announced around the same February window at the World Governments Summit in Dubai. Full card → [Awards](04_Awards.md).
+- **Genesis:** Founded in **1999** at the finance minister level after the Asian financial crisis; upgraded to Heads of State/Government summit level in **2008** following the US subprime crisis.
+- **Composition (21 Members):**
+  - **19 Sovereign Countries:** Argentina, Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Republic of Korea, Mexico, Russia, Saudi Arabia, South Africa, Turkey, United Kingdom, United States.
+  - **2 Regional Blocs:**
+    1. **European Union (EU)**
+    2. **African Union (AU)** — Inducted as the **21st permanent member** during India's Presidency at the **18th New Delhi Summit (September 2023)** under the leadership of PM Narendra Modi.
+- **Institutional Nature:** Has **no permanent secretariat**; supported by the rotating annual **Troika** (previous, current, and incoming hosts).
+- **Troika Continuity:** **India (2023) $\rightarrow$ Brazil (2024) $\rightarrow$ South Africa (2025) $\rightarrow$ United States (2026)**.
+- **19th Summit (November 2024 | Rio de Janeiro, Brazil):** Chaired by President Lula da Silva; theme *"Building a Just World and a Sustainable Planet"*; launched the **Global Alliance Against Hunger and Poverty**.
+- **20th Summit (November 2025 | Johannesburg, South Africa):** First G20 summit hosted on African soil; chaired by Cyril Ramaphosa.
 
 ---
 
-## March 2026
+### 6. ASEAN & The East Asia Summit (EAS)
 
-### WTO Ministerial Conference 14 (MC14) | Yaoundé, Cameroon
-
-**What happened**
-The World Trade Organization held its **14th Ministerial Conference** in **Yaoundé**, Cameroon. It was only the second WTO ministerial meeting held in Africa. The meeting ended **without** a big binding deal on several hard issues.
-
-**Core facts**
-
-- Place: **Yaoundé**, Cameroon.
-- E-commerce customs duty moratorium talks did not produce a lasting deal that all sides accepted in the way many countries wanted.
-- India, along with partners such as South Africa in coverage, opposed pushing the **Investment Facilitation for Development (IFD)** agreement in the way some members wanted.
-- Basic WTO memory: HQ **Geneva**; Director-General **Ngozi Okonjo-Iweala**.
-
-!!! trap "Easy wrong options"
- Saying a full IFD deal was approved with India’s support. Writing the venue as Geneva instead of Yaoundé.
-
-### Global Terrorism Index 2026 | Institute for Economics and Peace (IEP)
-
-**What happened**
-The **Global Terrorism Index 2026** said **Pakistan** ranked **number one** for the first time in this report’s recent pattern. Global terrorism deaths were reported to have fallen, while the **Sahel** region remained a major hotspot.
-
-**Core facts**
-
-- Publisher: **IEP**.
-- Top country in 2026 edition messaging: **Pakistan**.
-- Also revise: IEP publishes the **Global Peace Index** too.
+- **ASEAN (Association of Southeast Asian Nations):**
+  - Established on **8 August 1967** via the **Bangkok Declaration**.
+  - **Founding 5:** Indonesia, Malaysia, Philippines, Singapore, Thailand.
+  - **Current 10 Members:** Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam. (**Timor-Leste** granted observer status in 2022, completing accession roadmap).
+  - **Secretariat:** **Jakarta, Indonesia**.
+- **East Asia Summit (EAS):**
+  - Established in **2005**; consists of **18 member states**: the 10 ASEAN members plus **Australia, China, India, Japan, New Zealand, Republic of Korea, Russia, and the United States**.
+  - India is a **founding member** of the EAS (participating since 2005).
 
 ---
 
-## April 2026
+### 7. Quad (Quadrilateral Security Dialogue)
 
-### India–Republic of Korea Summit | 20–21 April 2026
-
-**What happened**
-Republic of Korea Prime Minister **Lee Jae-myung** made a state visit to India on **20–21 April 2026**. Talks focused on making the Special Strategic Partnership more practical, with MoUs and work plans on industry and defence.
-
-**Core facts**
-
-- Partner country: **Republic of Korea (South Korea)**.
-- Visit window: **20–21 April 2026**.
-- Key areas named in coverage: shipbuilding, semiconductors, EV batteries, defence co-development, and a climate / clean-energy pillar.
-- Both sides spoke of a time-bound review of the India–Korea **CEPA** (in force since **2010**).
-- A high-profile visit stop named in coverage: **Lothal National Maritime Heritage Complex**, Gujarat.
-
-!!! trap "Easy wrong options"
- Writing “first ever India–Korea CEPA signed in April 2026”. CEPA is old; April 2026 was about **review**, not a brand-new deal from zero.
-
-### UNSC vote on the Strait of Hormuz
-
-**What happened**
-The UN Security Council voted on a resolution about reopening the **Strait of Hormuz**, a key oil shipping choke point. **Russia** and **China** used their veto.
-
-**Core facts**
-
-- Vote pattern in coverage: **11** in favour, **2** against (Russia, China), **2** abstentions.
-- The resolution was associated with a Bahrain-led proposal in compilations.
-- Soft follow-up: mediation and ceasefire talk involving **Pakistan** and failed US–Iran peace talks also appeared in April IR coverage.
-
-### Soft law facts from abroad
-
-- The UK Parliament passed the **Tobacco and Vapes Bill** path that blocks cigarette sales for people born on or after **1 January 2009**.
-- **Turkey** tightened social-media access rules for children under **15**.
-
-### 9th Indian Ocean Conference (IOC 2026) | 10–12 April 2026
-
-- **Host Country:** **Mauritius**.
-- **Theme:** ***"Collective Stewardship for Indian Ocean Governance"***.
-- **Significance:** Organised in collaboration with India Foundation to address maritime security, blue economy, and ecological resilience across the Indian Ocean Region.
+- **Member Nations (4):** 🇮🇳 **India**, 🇺🇸 **United States**, 🇯🇵 **Japan**, and 🇦🇺 **Australia**.
+- **Genesis:** Initially conceptualized in **2007** by Japanese Prime Minister **Shinzo Abe** (*"Confluence of the Two Seas"* speech to the Indian Parliament); dormant for a decade; revived in **November 2017** on the sidelines of the ASEAN Summit in Manila; elevated to Leaders' Summit level in **2021**.
+- **Key Deliverables:** Quad Vaccine Partnership, Indo-Pacific Partnership for Maritime Domain Awareness (IPMDA), Critical and Emerging Technology Working Group, and Quad Fellowship.
+- **11th Quad Foreign Ministers' Meeting (26 May 2026):** Held in **New Delhi**, chaired by EAM Dr. S. Jaishankar; reaffirmed commitment to a free, open, and inclusive Indo-Pacific.
 
 ---
 
-## May 2026
+### 8. OPEC & OPEC+
 
-### Saudi Arabia joins International Big Cat Alliance | 22 May 2026
-
-**What happened**
-**Saudi Arabia** joined the India-led **International Big Cat Alliance (IBCA)** as the **26th** member country. Coverage called it the first Arab country on the platform.
-
-**Core facts**
-
-- New member: **Saudi Arabia** (26th).
-- Alliance focus: seven big cats — tiger, lion, leopard, snow leopard, cheetah, jaguar, and puma.
-- India is home to **five** of these (not jaguar or puma).
-- HQ of IBCA: **New Delhi**.
-- Seed funding memory from older notes: about **₹150 crore** for 2023–2028.
-
-### Santa Marta Climate Conference | Colombia
-
-**What happened**
-The first international conference on **transitioning away from fossil fuels** was held in **Santa Marta, Colombia**. It was co-hosted by **Colombia** and the **Netherlands**.
-
-**Core facts**
-
-- Place: **Santa Marta**.
-- Theme focus: moving away from fossil fuels.
-- Soft follow-up: France’s fuel-by-fuel exit roadmap (coal by 2030, oil by 2045, gas by 2050) appeared in the same news window.
-
-### PM Modi’s foreign civilian honours
-
-**What happened**
-Prime Minister **Narendra Modi** received high civilian honours from Nordic countries during May coverage of his visit window.
-
-**Core facts**
-
-- **Norway:** Grand Cross of the **Royal Norwegian Order of Merit**.
-- **Sweden:** **Royal Order of the Polar Star**, Commander Grand Cross.
-
-### UAE Formally Withdraws from OPEC | 1 May 2026
-
-**What happened**
-The **United Arab Emirates (UAE)** formally withdrew its membership from the **Organization of the Petroleum Exporting Countries (OPEC)** with effect from **1 May 2026**, shifting its focus toward sovereign production quota flexibility and green transition partnerships.
+- **OPEC (Organization of the Petroleum Exporting Countries):**
+  - Founded in **September 1960** at the **Baghdad Conference** by 5 founding members: **Iran, Iraq, Kuwait, Saudi Arabia, and Venezuela**.
+  - **Headquarters:** **Vienna, Austria** (relocated from Geneva in 1965).
+- **Recent Landmark Withdrawals:**
+  - **Angola:** Formally withdrew on **1 January 2024** over production quota disputes.
+  - **United Arab Emirates (UAE):** Formally withdrew from OPEC on **1 May 2026**, seeking sovereign autonomy over crude production capacity expansions (ADNOC) and green transition investments.
+- **OPEC+:** Coalition formed in **2016** comprising OPEC members plus **10 non-OPEC oil-exporting nations** led by **Russia** (including Kazakhstan, Azerbaijan, Mexico, Oman, Bahrain, Brunei, Malaysia, Sudan, and South Sudan).
 
 ---
 
-## June 2026
+### 9. IMEC (India–Middle East–Europe Economic Corridor)
 
-### 52nd G7 Summit | Évian-les-Bains, France | 15–17 June 2026
-
-**What happened**
-The **52nd G7 Summit** was hosted by **France** at **Évian-les-Bains**, under the presidency of French President **Emmanuel Macron**. Prime Minister **Narendra Modi** represented India as an invited partner nation.
-
-**Core facts**
-- **Venue:** **Évian-les-Bains, France**.
-- **Theme:** ***"Working Together to Address Major International Challenges"***.
-- **Key Outcome:** Adoption of the *Leaders' Declaration on Tackling Migrant Smuggling*.
-- **Initiatives:** Japanese PM Sanae Takaichi introduced the *POWERR Asia* initiative.
-- **G7 members:** Canada, France, Germany, Italy, Japan, the UK, and the USA.
-
-### 16th BRICS Agriculture Ministers' Meeting | 12–13 June 2026
-
-- **Host Venue:** **Indore, Madhya Pradesh** (held under India's BRICS Presidency).
-- **Declaration Adopted:** ***Indore Declaration*** on sustainable agriculture, digital farming, and smallholder resilience.
-
-### Multilateral Institutional Expansions (June 2026)
-
-- **New Development Bank (NDB):** **Uzbekistan** admitted as the **10th member country** of NDB.
-- **UN General Assembly (UNGA) 81st Session:** Ambassador **Khalilur Rahman** of **Bangladesh** was elected President of the 81st UNGA session (term begins 8 September 2026), defeating Andreas Kakouris of Cyprus.
-
-### US–Iran interim pact | Islamabad MoU
-
-**What happened**
-Coverage spoke of a **14-point** interim understanding called the **Islamabad Memorandum of Understanding**, mediated by **Pakistan**, linked with talks around the G7 window. It aimed to pause hostilities and open a negotiation window on nuclear and sanctions issues.
-
-**Soft facts**
-
-- Mediator often named: **Pakistan**.
-- Nuclear monitoring body named: **IAEA**.
-- Treat exact clauses carefully; stems may twist who lifts what.
-
-### Operation Amistad | Venezuela HADR
-
-**What happened**
-India launched **Operation Amistad**, a Humanitarian Assistance and Disaster Relief mission after earthquakes in **Venezuela**.
-
-**Core facts**
-
-- Two IAF **C-17 Globemaster** aircraft in early coverage.
-- A rescue team of about **41** members was reported.
-- Aim: relief supplies and rescue support.
-
-### PM Modi’s June foreign honours
-
-- **Slovakia:** **Order of the White Double Cross**, First Class (highest state honour).
-- **Seychelles:** **Guardian of the Blue Horizon** (environment / sustainable development distinction in coverage).
-
-### IBCA Summit postponed
-
-The first **International Big Cat Alliance** Summit planned for about **1–2 June** in New Delhi was **rescheduled** so African partners could join more fully (linked with India–Africa Forum Summit timing). Theme planned for the summit: **Save Big Cats, Save Humanity, Save Ecosystem**. Expected outcome named earlier: a **Delhi Declaration**.
-
-### India–Oman CEPA | in force early June 2026
-
-**What happened**
-The **India–Oman Comprehensive Economic Partnership Agreement (CEPA)** came into force around **1–2 June 2026**. It deepens trade with Oman in West Asia.
-
-**Easy facts**
-
-- Partner: **Oman**.
-- Deal type: **CEPA** (trade partnership).
-- Indian exports get duty-free access on about **99%** of trade value in explainers (up from a much smaller MFN share).
-- Soft follow-up: about **7.5 lakh** Indians live in Oman in older population notes; bilateral trade is often put near **USD 12 billion**.
+- **Inception:** Formalized via an MoU signed on **9 September 2023** on the sidelines of the **G20 New Delhi Leaders' Summit**.
+- **Founding Signatories:** **India, United States, United Arab Emirates, Saudi Arabia, European Union, France, Germany, and Italy**.
+- **Dual Corridor Architecture:**
+  1. **Eastern Corridor:** Connects the west coast of India (Mundra, Kandla, JNPT) to Arabian Gulf ports (Jebel Ali, Fujairah) via **maritime sea lanes**.
+  2. **Northern Corridor:** Connects Arabian Gulf rail networks (UAE, Saudi Arabia, Jordan) through Israel (Haifa Port) onwards to European ports (Piraeus in Greece, Marseille, Genoa) via **rail and Mediterranean shipping**.
+- **Key Strategic Envisaged Infrastructure:** Clean hydrogen pipelines, electricity transmission interconnections, and high-speed digital telecommunication cables.
+- **Examiner Trap:** **China is NOT a participant** in IMEC. IMEC is recognized as a transparent, high-standard alternative to China's Belt and Road Initiative (BRI).
 
 ---
 
-## July 2026
+### 10. UN Principal Organs & Specialised Bodies in 2025–2026 News
 
-### India–UK CETA and Double Contribution Convention | in force 15 July 2026
-
-**What happened**
-The India–UK **Comprehensive Economic and Trade Agreement (CETA)** came into force on **15 July 2026**. On the same day, the companion social-security deal called the **Double Contribution Convention (DCC)** also began.
-
-**Core facts**
-
-- Trade deal name: **CETA** (also called the UK–India FTA).
-- Force date: **15 July 2026**.
-- Signed earlier: **24 July 2025** in London.
-- About **99%** of Indian goods entering the UK get zero or lower duty in coverage; about **90%** of UK goods entering India get relief in UK messaging.
-- **DCC** is separate: workers and employers pay social security in only one country for a period. Exemption period raised to **5 years** in Indian messaging.
-- Do not call CETA and DCC the same agreement.
-
-!!! trap "Easy wrong options"
- Writing that CETA is the Double Contribution Convention. Mixing force date with the July 2025 signing date.
-
-### PM Modi’s Indonesia honour
-
-- Indonesia conferred the **Bintang Adipurna** (highest civilian honour) on Prime Minister **Narendra Modi**.
-- Linked with the India–Indonesia Comprehensive Strategic Partnership.
-
-### Soft UK politics fact
-
-- **Andy Burnham** became UK Prime Minister in late July coverage after replacing Keir Starmer as Labour leader.
-
-### France social-media age ban
-
-- France passed a bill barring children under **15** from social media (first EU country with a blanket ban in coverage). Encyclopaedias and educational sites stay open.
+- **UN Economic and Social Council (ECOSOC):**
+  - Established in 1945 as one of the **6 principal organs** of the United Nations.
+  - **Composition:** **54 member states**, elected by the UN General Assembly for **three-year overlapping terms**.
+  - **India's Election:** In June 2025, India was elected to ECOSOC for the **2026–2028 term**, securing **181 out of 187 valid votes** under the Asia-Pacific regional category.
+- **Committee on Economic, Social and Cultural Rights (CESCR):**
+  - Independent expert body monitoring compliance with the International Covenant on Economic, Social and Cultural Rights (ICESCR).
+  - Former Indian diplomat **Preeti Saran** was re-elected for a second consecutive term (**2027–2030**). She has previously served as Chair of CESCR.
+- **81st Session of the UN General Assembly (UNGA):**
+  - Ambassador **Khalilur Rahman** (veteran diplomat of **Bangladesh**) was elected President of the 81st UNGA session, commencing his 1-year tenure on **8 September 2026** (defeating Andreas Kakouris of Cyprus).
+- **UN Security Council Non-Permanent Members (2027–2028 Term):**
+  - Elected by the General Assembly in June 2026: **Denmark, Greece, Pakistan, Panama, and Somalia**.
+- **WTO 14th Ministerial Conference (MC-14):**
+  - Held in **Yaoundé, Cameroon (March 2026)** — only the **second WTO ministerial conference ever held on the African continent** (after MC-10 in Nairobi, Kenya, 2015).
+  - WTO Director-General: **Dr. Ngozi Okonjo-Iweala**; Headquarters: **Geneva, Switzerland**.
+  - India strongly resisted attempts to incorporate the plurilateral **Investment Facilitation for Development (IFD)** agreement into the formal WTO legal framework without full consensus, and defended the public stockholding permanent solution for food security.
 
 ---
 
-## August 2026
+## Part 2: Chronological Multilateral Summits & Global Conferences (2024–2026)
 
-### PM Modi receives Uzbekistan’s highest state award
+All major global summits are presented in strict chronological sequence:
 
-**What happened**
-In Tashkent, President **Shavkat Mirziyoyev** conferred Uzbekistan’s supreme state award on Prime Minister **Narendra Modi**.
+### 1. 16th BRICS Summit (22–24 October 2024 | Kazan, Russia)
+- **Host & Presidency:** Kazan, Republic of Tatarstan, Russia; chaired by President **Vladimir Putin**.
+- **Summit Theme:** *"Strengthening Multilateralism for Just Global Development and Security"*.
+- **Kazan Declaration:** Called for comprehensive reform of the Bretton Woods institutions and the UN Security Council; encouraged trade settlements in local currencies; introduced the **BRICS Cross-Border Payment Initiative**.
+- **Induction of 13 Partner Countries:** Turkey, Indonesia, Malaysia, Thailand, Vietnam, Belarus, Cuba, Nigeria, Uganda, Uzbekistan, Kazakhstan, Bolivia, and Algeria.
+- **India–China Historic Side-Summit:** PM Narendra Modi and President Xi Jinping held their **first formal structured bilateral meeting in 5 years**, formally endorsing the **21 October 2024 LAC Patrol Disengagement Agreement** in eastern Ladakh (Depsang Plains and Demchok sectors).
 
-**Core facts**
+### 2. 44th & 45th ASEAN Summits & 19th East Asia Summit (8–11 October 2024 | Vientiane, Laos)
+- **Host & Venue:** Vientiane, Laos; chaired by Lao Prime Minister Sonexay Siphandone.
+- **Theme:** *"ASEAN: Enhancing Connectivity and Resilience"*.
+- **India's Contribution:** PM Modi presented a **10-point plan** strengthening the ASEAN–India Comprehensive Strategic Partnership, including funding for digital public infrastructure, green hydrogen, and declaring **2025 as the ASEAN–India Year of Tourism**.
 
-- Award name: **Order of Oliy Darajali Dustlik**.
-- Place: **Tashkent**, Uzbekistan.
+### 3. 19th G20 Leaders' Summit (18–19 November 2024 | Rio de Janeiro, Brazil)
+- **Host & Chair:** Rio de Janeiro, Brazil; chaired by President **Luiz Inácio Lula da Silva**.
+- **Summit Theme:** *"Building a Just World and a Sustainable Planet"*.
+- **Flagship Initiative:** Formal launch of the **Global Alliance Against Hunger and Poverty**, backed by 82 founding nations, the African Union, European Union, and international financial institutions.
+- **Historic Global South Troika:** Handover of the ceremonial G20 gavel from Brazil to **South African President Cyril Ramaphosa**, completing the consecutive developing-nation troika (**India 2023 $\rightarrow$ Brazil 2024 $\rightarrow$ South Africa 2025**).
 
-### Soft Hormuz and Nauru notes
+### 4. UNFCCC COP29 Climate Summit (11–22 November 2024 | Baku, Azerbaijan)
+- **Host & Chair:** Baku, Azerbaijan; chaired by Ecology Minister **Mukhtar Babayev**.
+- **Moniker:** The **"Finance COP"**.
+- **NCQG (New Collective Quantified Goal):** Replaced the $100 billion annual climate finance target with a commitment by developed countries to mobilize at least **$300 billion annually by 2035** for developing nations (criticized by developing nations as grossly inadequate versus the estimated $1.3 trillion requirement).
+- **Article 6.4 Operationalisation:** Finalized the centralized international crediting mechanism under Article 6 of the Paris Agreement for global carbon markets.
+- **Host Transition:** **COP30** designated for **Belém, Brazil (November 2025)** in the Amazon biome.
 
-- **Iran** and **Oman** agreed in coverage to reopen the **Strait of Hormuz** for about **60 days**, with inbound traffic near Iran and outbound near Oman.
-- Pacific island **Nauru** changed its official name to the **Republic of Naoero** (code **NRO** in coverage). It remains among the world’s smallest countries.
+### 5. UNESCO 20th Intangible Cultural Heritage Session (8–13 December 2025 | New Delhi)
+- **Venue & Chair:** Held at the historic **Red Fort, New Delhi**; chaired by **Vishal V. Sharma** (India's Permanent Representative to UNESCO).
+- **Historic Inscription:** **Deepavali (Diwali)** was inscribed on the **UNESCO Representative List of the Intangible Cultural Heritage of Humanity**.
+- **India's National Tally:** Expanded to **16 elements** inscribed on UNESCO's Intangible Cultural Heritage list.
 
-### Soft grassland guide at UNCCD COP17
+### 6. 20th G20 Leaders' Summit (22–23 November 2025 | Johannesburg, South Africa)
+- **Significance:** First G20 summit ever hosted on the African continent.
+- **Theme:** *"Solidarity, Equality and Sustainable Development"*.
+- **Key Agendas:** Just energy transitions in developing nations, sovereign debt restructuring for African economies, and critical mineral value addition.
 
-India launched the first **Guide to Grasslands and Other Open Natural Ecosystems of India** at the **17th** session of **UNCCD COP17** in **Ulaanbaatar, Mongolia**. Full soft environment card → [Environment](05_Environment_Days.md).
+### 7. 2nd WHO Global Summit on Traditional Medicine (17–19 December 2025 | New Delhi)
+- **Organizers:** World Health Organization (WHO) and Ministry of Ayush.
+- **Focus:** Evidence-based integration of traditional, complementary, and integrative medicine (TCIM) into national health systems; scaling the **WHO Global Traditional Medicine Centre (GTMC) at Jamnagar, Gujarat**.
 
----
+### 8. 16th India–EU Leaders' Summit (27 January 2026 | New Delhi)
+- **Dignitaries:** European Council President **António Costa** and European Commission President **Ursula von der Leyen** visited India for summit talks with PM Modi.
+- **Free Trade Agreement Milestone:** Formally announced the **conclusion of negotiations** on the landmark **India–EU Free Trade Agreement (FTA)**.
+- **Strategic Roadmap:** Adopted *"Towards 2030: A Joint India–EU Comprehensive Strategic Agenda"*.
+- **Defence & Security:** Signed the **India–EU Security and Defence Partnership**; commenced negotiations on a bilateral **Security of Information Agreement**.
+- **Mobility & Disaster Management:** Signed MoU on talent mobility and established a pilot **EU Legal Gateway Office** in India; arrangement signed between India's **NDMA** and the EU's **DG-ECHO** (*Directorate-General for European Civil Protection and Humanitarian Aid Operations*).
+- **Green & Scientific Cooperation:** Created the **India–EU Green Hydrogen Task Force**; renewed Science & Technology Cooperation (2025–2030); initiated formal exploratory dialogue on associating India with **Horizon Europe**.
 
-## In-Depth Bilateral Relations & State Visits (Ghatna Chakra Eye Drishti 2026)
+### 9. India–AI Impact Summit 2026 (16–20 February 2026 | Bharat Mandapam, New Delhi)
+- **Significance:** First premier global AI governance summit anchored by a nation from the **Global South**; organized by MeitY and the IndiaAI mission.
+- **Three Foundational Sutras (Pillars):**
+  1. **People** (Inclusion, digital public infrastructure, skill democratisation)
+  2. **Planet** (Energy-efficient compute, green data centers, climate AI)
+  3. **Progress** (Open-source AI development, ethical guardrails, MSME empowerment)
+- **Pax Silica Declaration:** India officially joined the US-led **Pax Silica Declaration**, securing resilient supply chains for semiconductors, advanced compute, and critical mineral refining.
+- **Global Pledges:** Attracted over **$250 billion** in compute infrastructure and deep-tech venture commitments from over 86 endorsing countries. Concluded alongside the **Global Partnership on Artificial Intelligence (GPAI) Council** meetings.
 
-### 1. India–Cyprus Strategic Partnership (20–23 May 2026)
-- **Visiting Dignitary**: President **Nikos Christodoulides** paid an official State Visit to India (his first visit in his current capacity).
-- **Elevation of Ties**: Bilateral relations formally elevated to a **Strategic Partnership**.
-- **Diplomatic Milestone**: Commemorates the upcoming **65th anniversary of diplomatic relations in 2027**.
-- **Defence Roadmap**: Agreed on a 5-year roadmap for defence cooperation (**2026–2031**) between Cyprus Defence & Space Industries Cluster and Society of Indian Defence Manufacturers (SIDM).
-- **Financial & Space Integration**:
-  - MoU between **NPCI International Payments Limited (NIPL)** and **Eurobank Cyprus**.
-  - Framework established for interoperability of India's **UPI** with the **TARGET Instant Payment Settlement (TIPS)** of the European Central Bank.
-  - Space cooperation between **ERATOSTHENES Centre of Excellence** and **IN-SPACe**.
+### 10. 11th Raisina Dialogue 2026 (5–7 March 2026 | New Delhi)
+- **Organizers:** Observer Research Foundation (ORF) in partnership with the Ministry of External Affairs.
+- **Theme:** Strategic convergence on multilateralism reform, maritime security in the Indo-Pacific, and Global South institutional representation.
 
-### 2. Myanmar President U Min Aung Hlaing Visit to India (30 May – 3 June 2026)
-- **Significance**: First foreign trip undertaken by Myanmar President **U Min Aung Hlaing** since assuming office.
-- **Foreign Policy Anchors**: Anchored under India's **"Neighbourhood First"** and **"Act East"** policies.
-- **Spiritual & Tech Stops**:
-  - Offered prayers at **Mahabodhi Temple** (Bodh Gaya), Mahabodhi Meditation Centre, and Sujata Temple.
-  - Toured the **NTPC Energy Technology Research Alliance (NETRA)** complex in Greater Noida (UP) to observe clean energy and green hydrogen R&D.
-- **Connectivity Projects Reaffirmed**:
-  - **Kaladan Multi-Modal Transit Transport Project (KMMTTP)**: Connects Kolkata to **Sittwe Port** in Myanmar $\rightarrow$ inland waterway along Kaladan River to **Paletwa** $\rightarrow$ highway to **Zorinpui in Mizoram**.
-  - **India–Myanmar–Thailand (IMT) Trilateral Highway**: Critical land route connecting Northeast India to ASEAN.
-
-### 3. India–South Korea "Futuristic Partnership" (19–21 April 2026)
-- **Visiting Dignitary**: South Korean President **Lee Jae-myung** held summit talks with PM Modi at Hyderabad House, New Delhi.
-- **Framework**: Special Strategic Partnership (established in 2015) upgraded towards a *"futuristic partnership"*.
-- **Key Bilateral Outcomes**:
-  - **Bilateral Trade Target**: Set at **USD 54 billion by 2030** (currently ~$27 billion).
-  - **Economic Security Dialogue**: Initiated to secure critical technologies and resilient semiconductor supply chains.
-  - **India–Korea Digital Bridge**: Focus on AI, semiconductors, and digital infrastructure.
-  - **Defence**: Shipbuilding and naval infrastructure (highlighted by the proven **K-9 Vajra** self-propelled howitzer partnership).
-  - **Cultural**: **2028–29** officially declared the **"Year of India–ROK Friendship"**.
-
-### 4. India–Jordan Bilateral Milestone (15–16 December 2025)
-- **Significance**: PM Narendra Modi paid an official visit to Amman; **first full-fledged bilateral visit by an Indian Prime Minister to Jordan in 37 years**.
-- **Milestone**: Marked **75 years of diplomatic relations** with King Abdullah II ibn Al Hussein.
-- **8-Point Vision**: Encompasses trade, fertilizers, IT, healthcare, infrastructure, critical minerals, civil nuclear cooperation, and people-to-people ties.
-- **Food Security Strategic Anchor**: Jordan supplies vital **phosphates and potash fertilisers** essential for India's agricultural security.
-- **Agreements Signed**: 5 MoUs covering renewable energy, water management, cultural exchange, heritage twinning, and Digital Public Infrastructure (including proposed UPI integration).
-
-### 5. India–UAE Comprehensive Strategic Outcomes (Jan & May 2026)
-- **Summit Meetings**: UAE President **Sheikh Mohamed bin Zayed Al Nahyan (MBZ)** visited India on 19 January 2026; PM Modi visited UAE in May 2026 (kick-starting a 5-nation tour).
-- **Strategic Petroleum Reserves (SPR)**:
-  - Strategic Collaboration MoU between **Indian Strategic Petroleum Reserves Limited (ISPRL)** and **Abu Dhabi National Oil Company (ADNOC)**.
-  - Provides for potential ADNOC crude storage up to **30 million barrels** in India's SPR facilities at **Visakhapatnam (AP)** and the upcoming reserve at **Chandikhol (Odisha)**.
-  - Includes provision for potential Indian crude oil storage at **Fujairah (UAE)**.
-- **Maritime & Supercomputing Hubs**:
-  - MoU between **Cochin Shipyard Limited** and **Drydocks World** to establish a **Ship Repair Cluster at Vadinar (Gujarat)** with offshore fabrication under the Maritime Development Fund Scheme.
-  - Term sheet signed between **C-DAC (India)** and **G42 (UAE)** to establish an **8-exaflop supercomputing cluster**.
-  - Operationalised the Virtual Trade Corridor using **MAITRI** (*Master Application for International Trade and Regulatory Interface*).
-- **Trade & Energy**:
-  - **HPCL–ADNOC Gas Agreement**: 10-year Sale and Purchase Agreement (SPA) for **0.5 MMTPA LNG** starting 2028.
-  - Development of **Dholera Special Investment Region (SIR)** in Gujarat with UAE partnership.
-  - Setting up of **DP World** and **First Abu Dhabi Bank (FAB)** in **GIFT City**.
-  - Establishment of **"House of India"** in Abu Dhabi (museum of Indian art and heritage); UAE providing artefacts for the **National Maritime Heritage Complex (NMHC) at Lothal**.
-
-### 6. India–Afghanistan Engagement & Mission Upgrade (October 2025)
-- **High-Level Visit**: Afghan Acting Foreign Minister **Amir Khan Muttaqi** visited India (9–16 October 2025) — highest-level engagement since the Taliban takeover in August 2021.
-- **Diplomatic Status**: India upgraded its technical mission in Kabul to a **full-fledged operational embassy** and allowed Taliban-appointed diplomats to staff the Afghan Embassy in New Delhi.
-- **Air Corridor**: Agreed to relaunch the **India–Afghanistan Air Freight Corridor**.
-- **Development Portfolio**: India remains one of Afghanistan's largest development partners with over **$3 billion** in developmental assistance across 34 provinces.
-
-### 7. India–Mongolia 70-Year Milestone (14 October 2025)
-- **Summit**: PM Modi and Mongolian President **Khurelsukh Ukhnaa** held bilateral talks in New Delhi, marking **70 years of diplomatic relations** (established 1955).
-- **Strategic Partnership**: Upgraded in 2015 under a $1 billion credit line.
-- **Oil Refinery Project**: Reaffirmed the **$1.7 billion oil refinery project** (Mongolia's first refinery, 1.5 MMTPA capacity by 2028, built with Indian support).
-- **Cultural & Regional Link**:
-  - Regional partnership: **Ladakh Autonomous Hill Development Council $\leftrightarrow$ Arkhangai Province**.
-  - India to digitise **1 million Mongolian manuscripts** and deploy a Sanskrit teacher to **Gandan Monastery**.
-  - Free e-visas announced for Mongolian citizens; 2026 visit of Arahant Buddhist relics to Mongolia.
-  - **Conservation**: Mongolia officially joined India's **International Big Cat Alliance (IBCA)**.
-
-### 8. Sri Lankan PM Dr. Harini Nireka Amarasuriya Maiden Visit (16–18 October 2025)
-- **Significance**: Dr. Harini Nireka Amarasuriya's first official overseas visit after assuming office as Prime Minister.
-- **Education & Heritage Connect**: Visited her alma mater **Hindu College (Delhi University)**, where she previously studied Sociology under an Indian MEA scholarship.
-- **Key Agendas**: Advanced negotiations on the **Economic and Technology Cooperation Agreement (ETCA)** and studied India's **PM Gati Shakti** and **NEP 2020** models at NITI Aayog.
-- **Bharat–Sri Lanka Sanskrit Mahotsav**: Inaugurated on **10 November 2025** at the University of Colombo, organized by Swami Vivekananda Cultural Centre, Central Sanskrit University (India), and SL Ministry of Education.
-
-### 9. India–Vietnam Academic & Tech Cooperation (18 September 2025)
-- **MoU**: **IIT Kanpur** and **Vietnam National University (VNU)** signed a major research MoU in Kanpur.
-- **Focus Areas**: AI, smart city engineering, autonomous drone technology, and digital healthcare.
-
-### 10. India–Russia Bilateral Meeting (1 September 2025 | SCO Tianjin)
-- **Context**: PM Narendra Modi and President Vladimir Putin met on the sidelines of the Shanghai Cooperation Organisation (SCO) Summit in Tianjin, China.
-- **Pact & Trade**: Reaffirmed the **"Special and Privileged Strategic Partnership"**. Bilateral trade reached **US$ 68.72 billion in FY 2024–25** (dominated by energy imports). PM Modi invited Putin for the 23rd Annual India–Russia Summit in India.
-
-### 11. India–Maldives 60th Independence Day (25–26 July 2025)
-- **Historic First**: PM Modi was the **Guest of Honour at Maldives' 60th Independence Day** — the **first-ever Indian PM** to be invited as Chief Guest. Marked **60 years of diplomatic ties** (1965–2025).
-- **Trade Deal**: Formally launched negotiations for the **India–Maldives Free Trade Agreement (IMFTA)**.
-- **Financial Package**: Extended a **Line of Credit (LoC) of INR 4,850 crore (~USD 550 million)** along with eased debt rollover.
-- **Handover**: 3,300 social housing units in Hulhumalé; new Ministry of Defence building; Colombo Security Conclave equipment handed to MNDF.
-- **Joint Stamps**: Depicting traditional seafaring heritage: Indian **'Uru'** and Maldivian **'Vadhu Dhoni'**.
-
-### 12. India–Philippines Strategic Partnership (4–8 August 2025)
-- **Dignitary**: Philippine President **Ferdinand R. Marcos Jr.** paid his first State Visit to India, marking **75 years of diplomatic ties** (established 1949).
-- **Elevation of Ties**: Upgraded to a **Strategic Partnership** via the *Strategic Partnership Plan of Action (2025–2029)*.
-- **Treaties Signed**:
-  1. **MLAT**: Mutual Legal Assistance in Criminal Matters.
-  2. **TTSP**: Transfer of Sentenced Persons.
-- **Trade & Space**: Adopted Terms of Reference (ToR) for a **Preferential Trade Agreement (PTA)** (trade stood at ~$3.3 billion in 2024–25); ISRO and Philippine Space Agency signed a Statement of Intent.
-- **Joint Stamps**: Featuring the national flowers: Indian **Lotus** and Philippine **Sampaguita** (a fragrant Arabian jasmine variety).
-
-### 13. India–Canada Strategic Energy & Uranium Pact (27 Feb – 2 March 2026)
-- **Visiting Dignitary**: Canadian Prime Minister **Mark Carney** paid an official visit to India; marked **79 years of diplomatic relations**.
-- **Cameco–DAE Deal**: Landmark **CAD 2.6 billion agreement** between Canadian uranium giant **Cameco** and India's **Department of Atomic Energy (DAE)** for long-term supply of uranium to fuel India's civilian reactors.
-- **CEPA Negotiations**: Signed Terms of Reference to conclude the **Comprehensive Economic Partnership Agreement (CEPA)** by end-2026, aiming to raise bilateral trade to **CAD 70 billion (~INR 4.65 lakh crore) by 2030**.
-- **Agri & Skilling Centers**:
-  - Proposal to establish the **Canada–India Pulse Protein Centre of Excellence** at **NIFTEM Kundli (Haryana)**.
-  - **AICTE–Mitacs MoU**: Funds research internships for **300 Indian undergraduate students annually** at Canadian universities starting 2027.
-- **Critical Minerals**: Signed MoU on Critical Minerals Cooperation; India endorsed the G7 Critical Minerals Action Plan.
-
-### 14. India–Brazil Strategic Ties (18–22 February 2026)
-- **Visiting Dignitary**: Brazilian President **Luiz Inácio Lula da Silva** paid his 2nd State Visit (5th overall visit) to India.
-- **Multilateral Forum**: Attended the **2nd AI Impact Summit** (19–20 Feb) in New Delhi and held bilateral talks with PM Modi on 21 February.
-- **Global South Anchors**: Reaffirmed joint leadership across **BRICS, G20, IBSA, G-4, WTO, and United Nations** reform.
-- **Trade & Resources**: Shared target to raise bilateral trade to over **USD 30 billion by 2030** (Brazil is India's largest trading partner in Latin America). MoU between India's Ministry of Steel and Brazil's Ministry of Mines and Energy for steel sector minerals.
-- **Modi's 2025 Visit**: On 8 July 2025, PM Modi was conferred Brazil's highest national honour: ***"The Grand Collar of the National Order of the Southern Cross"***.
-
-### 15. India–Argentina (4–5 July 2025)
-- **Historic Milestone**: First bilateral visit by an Indian Prime Minister to Argentina in **57 years** (Modi previously visited in 2018 for the multilateral G20 Summit).
-- **Leadership**: Summit talks with President **Javier Milei** in Buenos Aires; Strategic Partnership (since 2019).
-- **Tribute**: Paid homage at the memorial of **General José de San Martín** (*Father of the Nation of Argentina*).
-- **Trade Linchpin**: Argentina is India's primary global supplier of **edible oils, especially soybean oil**.
-
-### 16. India–Trinidad & Tobago (3–4 July 2025)
-- **Summit & Honours**: PM Modi met President **Christine Carla Kangaloo** and was conferred the nation's highest honour: ***"The Order of the Republic"*** (first foreign leader to receive it).
-- **First in Caribbean**: Trinidad & Tobago became the **first Caribbean country to adopt UPI** (agreement signed September 2024).
-- **Diaspora Milestone**: Modi addressed the Joint Parliament and announced that **OCI card eligibility is extended to the 6th generation diaspora** (earlier capped at the 4th generation).
-
-### 17. India–Norway & 3rd India–Nordic Summit (18–19 May 2026 | Oslo)
-- **Elevation of Ties**: Bilateral relationship elevated to a ***"Green Strategic Partnership"*** during PM Modi's visit to Oslo, hosted by Norwegian PM **Jonas Gahr Støre** (audience with King Harald V).
-- **3rd India–Nordic Summit (19 May 2026)**: Convened India alongside Norway, Denmark, Finland, Iceland, and Sweden; elevated to a *trusted Green Technology and Innovation Strategic Partnership*.
-- **Green Finance & IPOI**: Norwegian Climate Investment Fund investing in Indian clean energy under **Article 6.2 of Paris Agreement**; Norway officially joined the **Indo-Pacific Oceans Initiative (IPOI)**; Arctic research at India's **Himadri station in Ny-Ålesund, Svalbard**.
-
-### 18. India–Italy & FAO Agricola Medal (19–20 May 2026 | Rome)
-- **Elevation of Ties**: Upgraded to a ***"Special Strategic Partnership"*** during PM Modi's bilateral talks with Italian PM **Giorgia Meloni**.
-- **Motto**: *"Design and Develop in India and Italy, and Deliver for the World"*.
-- **Trade & Security**: Bilateral trade target of **€20 billion by 2029**. Permanent Task Force on countering terror financing; MoU between Italy's **Guardia di Finanza** and India's **Directorate of Enforcement (ED)**.
-- **Mobility & Culture**: Launched ***"ICI – Italy Calls India: a University-Enterprise Talent Bridge"***; **2027** declared *Year of Culture and Tourism between Italy and India*; Italy participating in NMHC Lothal.
-- **FAO Agricola Medal**: PM Modi visited FAO Headquarters in Rome and received the **FAO Agricola Medal** (highest FAO award for food security and sustainable agrifood systems).
-
-### 19. India–France (17–19 February 2026)
-- **Elevation**: French President **Emmanuel Macron** visited India; ties upgraded to a ***"Special Global Strategic Partnership"*** under the *Horizon 2047 Roadmap*.
-- **Innovation Year**: **India–France Year of Innovation 2026** focusing on AI, healthcare, and research.
-- **Defence Manufacturing**: Deepening co-design and co-production (Rafale-M fighters, Scorpène submarines, and helicopter assembly in India).
-- **Civil Nuclear**: France reaffirmed backing for India's 100 GW nuclear target by 2047, advancing the **Jaitapur Nuclear Power Project (Maharashtra)**.
-
-### 20. India–Germany (12–13 January 2026)
-- **Summit**: German Chancellor **Friedrich Merz** held bilateral talks with PM Modi in Gandhinagar / Ahmedabad.
-- **Mobility Milestone**: Germany announced **visa-free transit** for Indian passport holders transiting through German airports.
-- **Trade & Defence**: Bilateral trade crossed **USD 50 billion**. Germany showed active interest in naval and air exercises: **MILAN 2026, IONS Conclave of Chiefs, and Exercise Tarang Shakti**.
-
-### 21. India–United Kingdom (8–9 October 2025)
-- **UK PM Visit**: Prime Minister **Sir Keir Starmer** made his first official visit to India under the *Vision 2035* roadmap.
-- **Defence Procurement**: Signed a **£350 million ($468 million)** contract for supply of lightweight missiles to India.
-- **Tech & Innovation**: Launched the **India–U.K. Connectivity & Innovation Centre** (£24 million over 4 years across AI telecom, non-terrestrial networks, and cybersecurity); Critical Minerals Industry Guild launched with a satellite campus at **IIT-ISM Dhanbad**.
-- **Foreign University Campuses**: Letter of Intent granted to **Lancaster University** to open a campus in **Bengaluru**; in-principle approval to **University of Surrey** for a campus in **GIFT City**.
-
-### 22. India–Australia Organic Mutual Recognition (24 September 2025)
-- **MRA on Organic Products**: Signed at Vanijya Bhavan, New Delhi under the India–Australia ECTA.
-- **Implementing Agencies**: **APEDA (India)** and **DAFF (Australia)**.
-- **Coverage**: Enables mutual acceptance of organic standards for unprocessed plant products, processed plant foods, and wine, eliminating duplicate testing and securing 30–40% price premiums for organic farmers.
-
-### 23. India–Ethiopia (16–17 December 2025 | Addis Ababa)
-- **Historic Visit**: PM Modi paid the **first-ever bilateral visit by an Indian PM to Ethiopia**, holding talks with PM **Abiy Ahmed Ali** and addressing the Joint Session of the Ethiopian Parliament.
-- **Highest Honour**: PM Modi was conferred Ethiopia's supreme honour: ***"Great Honour Nishan of Ethiopia"***.
-- **Elevation**: Bilateral relations elevated to a **Strategic Partnership**.
-
-### 24. India–Namibia (9 July 2025 | Windhoek)
-- **Historic Visit**: First visit to Namibia by an Indian Prime Minister in **27 years**, hosted by President **Dr. Netumbo Nandi-Ndaitwah**.
-- **Highest Honour**: Modi was conferred Namibia's highest civilian honour: ***"Order of the Most Ancient Welwitschia Mirabilis"*** (first Indian leader to receive it).
-- **UPI Pioneer**: Namibia was the **first country globally to sign a licensing agreement to adopt UPI technology** (April 2024: NIPL and Bank of Namibia).
-- **Global Initiatives**: Namibia joined the **Coalition for Disaster Resilient Infrastructure (CDRI)** and the **Global Biofuels Alliance (GBA)**.
-- **Wildlife Diplomacy**: Acknowledged Namibia's foundational gift of **8 cheetahs in 2022** for the Cheetah Reintroduction Project at **Kuno National Park (Madhya Pradesh)**.
-
----
-
-## Global Geopolitics, West Asia Accord & Evacuation Operations
-
-### US–Iran Initial Peace Agreement (17 June 2026)
-- **Signatories**: Signed electronically by US President **Donald Trump** and Iranian President **Masoud Pezeshkian** (14-point MoU) aimed at halting the 4-month West Asian war.
-- **Key Terms**:
-  1. Immediate ceasefire across all fronts, explicitly including Lebanon.
-  2. **Strait of Hormuz Reopening**: Unrestricted, toll-free commercial passage restored within 30 days.
-  3. **Economic Sanctions Relief**: US Treasury waivers for Iranian crude, petroleum, and shipping.
-  4. **Reconstruction Fund**: Framework for a **$300 billion reconstruction fund** financed by Gulf Arab states (US will not contribute directly).
-  5. **Unfreezing Assets**: Unblocking ~$24 billion of restricted Iranian funds held abroad.
-  6. **Nuclear Enrichment Ceiling**: Iran required to halt enrichment and **down-blend existing highly enriched uranium stocks to 3.67%** under strict IAEA verification.
-
-### Military Operations in the Conflict
-- **Joint US–Israeli Strikes (28 Feb 2026)**: US termed it **Operation Epic Fury**; airstrikes on Iranian nuclear sites (Fordow, Natanz, Isfahan) named **Operation Midnight Hammer** using B-2 stealth bombers; Israel termed it **Operation Roaring Lion**.
-- **Iran's Retaliation**: Successive missile barrages designated **Operation True Promise 3**.
-- **Gaza & Syria Operations**: Israel launched **Operation Gideon's Chariots II** in Gaza (Hamas responded with **Operation Moses' Staff**); Israel launched **Operation Arrow of Bashan** in Syria, declaring the 1974 Disengagement Agreement void.
-
-### 🇮🇳 Operation Sindhu (India's Evacuation Mission)
-- **What is it**: The official overseas emergency evacuation operation launched by the **Government of India** to safely extract Indian citizens stranded across the war-affected West Asian theater.
-- *(Historical Lineage: 1990–91 Gulf War airlift $\rightarrow$ Operation Sukoon 2006 Lebanon $\rightarrow$ Operation Safe Homecoming 2011 Libya $\rightarrow$ Operation Rahat 2015 Yemen $\rightarrow$ Operation Ganga 2022 Ukraine $\rightarrow$ Operation Kaveri 2023 Sudan $\rightarrow$ Operation Ajay 2023 Israel $\rightarrow$ **Operation Sindhu 2026**).*
-
-### Supreme Leader Succession in Iran
-- Following the death of Ali Khamenei on 28 February 2026, his son **Mojtaba Khamenei** was selected and announced as the new **Supreme Leader of Iran** by the Assembly of Experts on **9 March 2026**.
-
-### Prime Minister Modi Honoured by Both Israel and Palestine
-- **Historic Record**: PM Narendra Modi became the **first leader in global history to be conferred the highest state honours by both Israel and Palestine**:
-  - **Israel**: Conferred the ***Speaker of the Knesset Medal*** on **25 February 2026** (presented by Speaker Amir Ohana in Jerusalem).
-  - **Palestine**: Conferred the ***Grand Collar of the State of Palestine*** in **2018** (presented by President Mahmoud Abbas).
-
-### Arrest of Venezuelan President & Operation Absolute Resolve (January 2026)
-- **What Happened**: Venezuelan President **Nicolás Maduro** was captured by U.S. forces during **Operation Absolute Resolve** in January 2026.
-- **Acting Leadership**: Venezuela's Supreme Court directed Vice President **Delcy Rodríguez** (in office since 2018; Bolivarian socialist movement founded by Hugo Chávez) to assume the role of acting President.
-- **Geopolitical & Legal Flashpoint**: Prompted international debates regarding state sovereignty, unilateral intervention, and **Article 2(4) of the UN Charter** (which strictly prohibits the threat or use of force against the territorial integrity or political independence of any state).
-
----
-
-## Multilateral Summits, Conferences & International Organisations (2025–2026)
-
-### 1. 52nd G7 Summit (15–17 June 2026 | Évian-les-Bains, France)
-- **Host & Presidency**: Held in **Évian-les-Bains, France**, under the French G7 Presidency.
-- **Participants**: Canada, France, Germany, Italy, Japan, United Kingdom, United States, and the European Union.
-- **Outreach Guests**: Key invited partners including **India** and Brazil.
-- **India's Participation**: Marked **India's 13th guest invitation** and Prime Minister Narendra Modi's **7th consecutive appearance** at the G7 Summit.
-- **Key Deliberations & Declarations**:
-  - Addressed vital waterway disruptions, endorsing demining operations and naval escort missions in the **Strait of Hormuz** for secure global energy transit.
-  - PM Modi strongly championed the safety of civilian seafarers and freedom of international commercial navigation.
-  - Reaffirmed peace and stability in the Taiwan Strait and called for complete, verifiable denuclearization of North Korea.
-  - Adopted three joint declarations: *Public Health & Tech*, *Migration & Crime*, and *Economy & Supply Chains*.
-- **Chronology & Future Hosts**:
-  - **51st G7 Summit (2025)**: Kananaskis, Alberta, Canada.
-  - **52nd G7 Summit (2026)**: Évian-les-Bains, France.
-  - **53rd G7 Summit (2027)**: United States.
-
-### 2. Election of the President of the 81st UNGA Session (September 2026)
-- **Elected President**: **Khalilur Rahman**, veteran diplomat and Foreign Minister of **Bangladesh**, was elected President of the **81st Session of the United Nations General Assembly (UNGA)**.
-- **Tenure**: Commences 1-year tenure on **8 September 2026**.
-- **Election Process**: Elected through a secret ballot after contesting against Andreas Kakouris of Cyprus. The presidency was allocated to the **Asia-Pacific Group** under the UN's geographic rotation system.
-- **Theme of the 81st Session**: *"Restoring Trust, Managing Transformation: A United Nations that Delivers for All"*.
-- **Historical Benchmark**: This marks Bangladesh's second UNGA presidency; **Humayun Rasheed Choudhury** served as President of the 41st UNGA Session in **1986**.
-
-### 3. 18th BRICS Leaders’ Summit 2026 & India’s chairship
-
-**What happened**
-India hosted the **18th BRICS Summit** at **Bharat Mandapam, New Delhi** on **12–13 September 2026** under its 2026 chairship.
-
-**What you should remember**
-
-- Chairship theme: **Building for Resilience, Innovation, Cooperation and Sustainability**.
-- Outcome document: **New Delhi Declaration** (adopted by leaders).
-- MEA called the chairship year a “major success” with **over 50** action-oriented outcomes across meetings held in India.
-- The Summit week also included a **BRICS Plus / Outreach** dialogue segment.
-- India’s BRICS Sherpa: **Sudhakar Dalela**.
-- Chairship count: India’s **fourth** BRICS chairship (**2012, 2016, 2021, 2026**).
-- Preceding Summit: **17th BRICS Summit** in **Rio de Janeiro, Brazil** (6–7 July 2025).
-- Earlier 2026 boards: BRICS Foreign Ministers’ Meeting at Bharat Mandapam (**14–15 May 2026**); Agriculture Ministers’ Meeting in **Indore** (**12–13 June 2026**).
-
-!!! trap
-Do not park the 18th Summit in **Rio** or **Kazan**. Those are older venues. September 2026 = **New Delhi**.
-
-### 3a. BRICS membership teaching note
-- Expanded BRICS teaching set includes core five plus newer full members such as **Egypt, Ethiopia, Iran, UAE, Indonesia** (and related accession / partner lanes as taught in class notes).
-- For stems, prefer the Summit **host / theme / declaration name** over memorising every partner flag.
-
-### 4. UNSC Non-Permanent Members Election (2027–2028 Term)
-- **Election Date & Organ**: Elected by the UN General Assembly on **3 June 2026** for a two-year mandate running from **1 January 2027 to 31 December 2028**.
-- **Five Elected Nations**:
-  - **Western European and Others Group (2 seats)**: **Austria** and **Portugal** (Germany secured 104 votes and failed to win a seat).
-  - **Asia-Pacific Group (1 seat)**: **Kyrgyzstan** (defeated the Philippines after four competitive voting rounds; marks Kyrgyzstan's **first-ever term** on the Security Council since joining the UN in 1992).
-  - **Latin America and Caribbean Group (1 seat)**: **Trinidad and Tobago**.
-  - **African Group (1 seat)**: **Zimbabwe**.
-
-### 5. Common Criteria Development Board (CCDB) — India's Chairmanship
-- **Leadership Role**: India was nominated to chair the **Common Criteria Development Board (CCDB)** for a **two-year term** (2026–2028), elevating India's voice in global cybersecurity governance.
-- **Mandate**: CCDB is the governing body for the Common Criteria framework, standardizing global evaluation and certification of IT product security.
-- **Benchmark Standard**: Governed under **ISO/IEC 15408** (*"Evaluation criteria for IT security"*, latest edition **ISO/IEC 15408-1:2026**).
-
-### 6. 11th Quad Foreign Ministers' Meeting (26 May 2026 | New Delhi)
-- **Host & Participants**: Hosted by India in **New Delhi** on 26 May 2026, bringing together Foreign Ministers of **India, USA, Japan, and Australia**.
-- **Four Core Cooperation Pillars**:
-  1. Maritime and transnational security.
-  2. Economic prosperity and security.
-  3. Critical and emerging technologies.
-  4. Humanitarian assistance and emergency response.
-- **Major Outcomes & Agreements**:
-  - **IPMSC**: Established the *Indo-Pacific Maritime Surveillance Collaboration* to enhance coordinated naval and satellite monitoring.
-  - **IPMDA Hub in India**: Welcomed the operationalisation of the Indian Ocean Region programme of the *Indo-Pacific Partnership for Maritime Domain Awareness (IPMDA)* through the **Information Fusion Centre – Indian Ocean Region (IFC-IOR)** in **Gurugram, Haryana**.
-  - **Quad Initiative on Indo-Pacific Energy Security**: Launched to protect critical maritime energy lifelines and grid integration.
-  - **Quad Critical Minerals Framework**: Formulated to build transparent, resilient mineral supply chains, countering high concentration (IEA data shows China controls ~91% of global refined rare earth production).
-  - **Fiji Port Development**: Quad committed joint assistance to the Government of **Fiji** for modernising port infrastructure (following the *Quad Ports of the Future Partnership Conference* hosted by India in October 2025).
-  - **Pax Silica**: Formally incorporated into the Quad's economic security doctrine to guarantee semiconductor and trusted AI hardware supply ecosystems across 5G/6G and advanced computing.
-
-### 7. WTO 14th Ministerial Conference (MC-14 | Yaoundé, Cameroon | March 2026)
-- **Venue & Significance**: Held in **Yaoundé, Cameroon** — making it only the **second WTO Ministerial Conference ever hosted on African soil** (after MC-10 in Nairobi, Kenya, 2015).
-- **Membership**: WTO comprises **166 member states**.
-- **Indian Delegation**: Led by Union Minister of Commerce and Industry **Piyush Goyal**.
-- **Key Impasse & Outcomes**:
-  - The conference failed to conclude a comprehensive consensus ministerial declaration due to sharp North–South divisions on WTO dispute settlement reform and agriculture.
-  - **E-Commerce Moratorium**: A critical flashpoint was the moratorium on customs duties on electronic transmissions (in force since 1998); members failed to agree on a permanent extension.
-  - **Fisheries Subsidies Agreement**: Noted that the landmark WTO Agreement on Fisheries Subsidies officially **entered into force on 15 September 2025**.
-  - **India's Stance**: Firmly safeguarded public stockholding (PSH) for food security, protected subsidies for small and artisanal fishermen, and resisted disciplines on non-violation complaints under TRIPS.
-
-### 8. 11th Raisina Dialogue 2026 (5–7 March 2026 | New Delhi)
-- **Organisers**: Jointly hosted by the **Observer Research Foundation (ORF)** and the **Ministry of External Affairs (MEA)**.
-- **Theme**: *"Samskāra: Assertion, Accommodation, Advancement"*.
-- **Chief Guest & Keynote Speaker**: **Alexander Stubb**, President of **Finland**.
-- **Inauguration**: Inaugurated by Prime Minister Narendra Modi; attended by ~2,700 delegates from over 110 countries.
-- **New Launch**: Unveiled the **Raisina Science Diplomacy Initiative (SDI)**, institutionalised by the Office of the Principal Scientific Adviser (PSA) to the Government of India and ORF to bridge advanced science, quantum/AI technologies, and diplomatic policy.
-
-### 9. 16th India–EU Summit (27 January 2026 | New Delhi)
-- **High-Level Representation**: Prime Minister Narendra Modi met with European Council President **António Costa** and European Commission President **Ursula von der Leyen** (who were also Chief Guests for India's 77th Republic Day).
-- **Historic FTA Milestone**: Formally announced the **successful conclusion of negotiations on the landmark India–EU Free Trade Agreement (FTA)** (negotiations originally launched in 2007, suspended in 2013, and re-launched in June 2022).
-- **Strategic Roadmap**: Adopted the comprehensive ***"Towards 2030"*** strategic agenda structured across five pillars:
-  1. Prosperity and sustainability.
-  2. Technology and innovation.
-  3. Security and defence.
-  4. Connectivity and global challenges.
-  5. Mobility and people-to-people ties.
-- **Defence & Security**: Launched the *India–EU Security and Defence Partnership* covering joint maritime security exercises, cybersecurity incident response, and defence industrial co-production.
-- **Institutional MoUs**:
-  - Adopted a *Comprehensive Mobility Framework* for seamless movement of professionals, researchers, and students.
-  - Extended the *India–EU Science and Technology Agreement* for the **2025–2030** cycle; initiated discussions for India's associate membership in **Horizon Europe**.
-  - Disaster management cooperation pact between India's **NDMA** and EU's **DG-ECHO**.
-  - Dialogues on bridging carbon compliance regarding the EU's **Carbon Border Adjustment Mechanism (CBAM)**.
-
-### 10. 20th G20 Leaders' Summit (22–23 November 2025 | Johannesburg, South Africa)
-- **Historic Milestone**: The **first-ever G20 Leaders' Summit hosted on African soil**, held in Johannesburg under South Africa's G20 Presidency.
-- **Summit Theme**: *"Solidarity, Equality, Sustainability"*.
-- **Ubuntu Philosophy**: The *Johannesburg Leaders' Declaration* anchored itself in the traditional African humanist philosophy of **Ubuntu** (*"I am because we are" — shared humanity and mutual interdependence*).
-- **Mission 300**: Pledged concerted multilateral support to provide electricity access to **300 million people across Africa by 2030**.
-- **India's Six Global Proposals**: Prime Minister Narendra Modi (attending his 12th G20 Summit) proposed six major initiatives on behalf of the Global South:
-  1. *Traditional Knowledge Repository* (digitising indigenous medicinal and environmental knowledge).
-  2. *Africa Skills Multiplier Initiative* (pan-African vocational training through a train-the-trainer framework).
-  3. *Global Healthcare Response Team* (rapid emergency medical deployments).
-  4. *Open Satellite Data Partnership* (sharing Earth observation data for climate and agriculture).
-  5. *Critical Minerals Circularity Initiative* (recycling and sustainable processing).
-  6. *Drug–Terror Nexus Initiative* (combatting illicit narcotics trafficking financing terrorism).
-- **Trilateral ACITI Launch**: On the summit sidelines (22 Nov 2025), India, Australia, and Canada officially launched the **Australia–Canada–India Technology and Innovation (ACITI) Partnership** focused on green energy, critical minerals supply chains, and responsible AI.
-- **G20 Future Roster**:
-  - **21st G20 Summit (2026)**: Miami, Florida, United States.
-  - **22nd G20 Summit (2027)**: United Kingdom.
-  - **23rd G20 Summit (2028)**: Republic of Korea (South Korea).
-
-### 11. 2nd WHO Global Summit on Traditional Medicine (17–19 December 2025 | New Delhi)
-- **Host & Venue**: Co-hosted by WHO and Ministry of Ayush at Bharat Mandapam, New Delhi (following 1st summit in Gandhinagar, Aug 2023; linked to GTMC at Jamnagar).
-- *(Full summit outcomes, launches including MAISP and Ayush Mark, and official theme:* [Health & Vaccines — 2nd WHO Traditional Medicine Summit](13_Health_Vaccines.md#2nd-who-global-traditional-medicine-summit--bharat-mandapam-new-delhi--1719-december-2025)*).*
+### 11. WTO 14th Ministerial Conference (MC-14) (March 2026 | Yaoundé, Cameroon)
+- **Venue:** Yaoundé, Cameroon; second WTO Ministerial held in Africa.
+- **Key Outcomes:** Talks on extending the moratorium on customs duties on electronic transmissions ended without consensus; India and South Africa successfully halted the formal multilateralisation of the non-consensus Investment Facilitation for Development (IFD) pact.
 
 ### 12. G7 French Presidency: One Health Summit 2026 (5–7 April 2026 | Lyon, France)
-- **Host & Dates**: Convened in **Lyon, France**, coinciding with **World Health Day (7 April 2026)** under the French G7 Presidency.
-- **Core Concept**: Focuses on the indivisible interconnections between human health, domestic and wild animal health, plant biosecurity, and ecosystem integrity (WHO notes that over **60% of all emerging human infectious pathogens originate in animals**).
-- **Institutional Quadripartite**: Driven collectively by the four lead multilateral bodies: **WHO, FAO, UNEP, and WOAH** (World Organisation for Animal Health).
+- **Theme:** Preventing cross-species zoonotic spillovers, antimicrobial resistance (AMR), and pandemic surveillance through integrated human-animal-environmental health matrices.
 
-### 13. 22nd ASEAN–India Summit & 20th East Asia Summit (October 2025 | Kuala Lumpur)
-- **Host & Presidency**: Held in **Kuala Lumpur, Malaysia**, chaired by Malaysian Prime Minister **Anwar Ibrahim** under Malaysia's 2025 ASEAN Chairship theme: *"Inclusivity and Sustainability"*.
-- **India's Participation**: Prime Minister Narendra Modi participated virtually, reviewing the ASEAN–India Comprehensive Strategic Partnership (established in 2022; relations began as sectoral dialogue partnership in 1992).
-- **Major Strategic Initiatives**:
-  - Adopted the **ASEAN–India Plan of Action 2026–2030**.
-  - **India declared 2026 as the ASEAN–India Year of Maritime Cooperation**.
-  - Proposed the 2nd ASEAN–India Defence Ministers' Meeting and 2nd ASEAN–India Maritime Exercise.
-  - Announced specialized green energy training for 400 ASEAN professionals supporting the **ASEAN Power Grid**.
-  - Proposed establishing a **Centre for Southeast Asian Studies at Nalanda University** (Bihar).
-  - Announced the **East Asia Summit Maritime Heritage Festival at Lothal, Gujarat**.
-  - Endorsed the *ASEAN–India Joint Leaders' Statement on Sustainable Tourism*.
-- **ASEAN Expansion**:
-  - **Timor-Leste** was officially admitted as the **11th member of ASEAN on 26 October 2025** during the summit in Kuala Lumpur (first new member admitted to ASEAN since the 1990s).
-- **Subsequent Summits**:
-  - **20th East Asia Summit (EAS)**: Held on 27 October 2025 in Kuala Lumpur, marking 20 years since EAS inception via the 2005 Kuala Lumpur Declaration.
-  - **48th ASEAN Summit (8 May 2026)**: Held in **Cebu, Philippines**, under the Philippines' 2026 Chairship theme: *"Navigating Our Future, Together"*.
+### 13. 9th Indian Ocean Conference (IOC 2026) (10–12 April 2026 | Mauritius)
+- **Organizers:** India Foundation in collaboration with the Government of Mauritius.
+- **Theme:** *"Collective Stewardship for Indian Ocean Governance"*.
+- **Focus:** SAGAR (*Security and Growth for All in the Region*) doctrine, submarine cable security, and combating illegal, unreported, and unregulated (IUU) fishing.
 
-### 14. 25th Shanghai Cooperation Organisation (SCO) Summit 2025 (31 Aug–1 Sept 2025 | Tianjin)
-- **Host City & Chair**: Held in **Tianjin, China**, attended in person by Prime Minister Narendra Modi.
-- **Tianjin Declaration**: Strongly condemned international terrorism and, in a significant diplomatic breakthrough for New Delhi, explicitly named the **April 2025 Pahalgan terror attack in India**. Also condemned the Jaffer Express hijacking and Khuzdar school bus bombing.
-- **SCO Structural Overhaul**: Merged dialogue partners and observers into a streamlined structure of **10 member states + 17 partners**, with **Laos** admitted as the newest partner.
-- **New Institutional Organs**: Approved the establishment of four new specialized SCO centres (security, organized crime, cyber threats, drug trafficking) and initiated the formal creation of an **SCO Development Bank**.
-- **Strategic Blueprints**: Adopted the *SCO Development Strategy 2026–2035*, *Cooperation Programme 2026–2030*, and the *Roadmap for Energy Cooperation till 2030*.
-- **India–China Bilateral Side-Track**: Preceded by Chinese FM Wang Yi's visit to New Delhi (18–19 August 2025) for 24th Special Representatives (SR) talks with NSA Ajit Doval and EAM Dr. S. Jaishankar; agreed on expanding the **Kailash-Mansarovar Yatra (2026)** and resuming border trade through **Nathu La, Shipki La, and Lipulekh**.
+### 14. 11th Quad Foreign Ministers' Meeting (26 May 2026 | New Delhi)
+- **Venue & Chair:** New Delhi; chaired by EAM Dr. S. Jaishankar alongside foreign ministers of Australia, Japan, and the United States.
+- **Outcomes:** Expanded maritime domain surveillance under IPMDA to cover the Western Indian Ocean; reaffirmed joint humanitarian HADR response mechanisms.
 
-### 15. World Food India (WFI) 2025 (25–28 September 2025 | New Delhi)
-- **Venue & Host**: 4th edition held at **Bharat Mandapam, New Delhi**, organised by the Ministry of Food Processing Industries (MoFPI) and inaugurated by PM Modi.
-- **Partner Countries**: **New Zealand** and **Saudi Arabia**.
-- **Focus Countries**: **Japan, UAE, Vietnam, and Russia**.
-- **Scale**: Over 90 participating nations and 2,000+ exhibitors aimed at positioning India as a global food processing and value-addition hub.
+### 15. 16th BRICS Agriculture Ministers' Meeting (12–13 June 2026 | Indore, Madhya Pradesh)
+- **Host & Presidency:** Indore, MP; held under India's 2026 BRICS Presidency.
+- **Key Declaration:** Adopted the ***Indore Declaration on Resilient and Sustainable Food Systems***, championing climate-smart agriculture, digital public agriculture infrastructure, and biofortified crops (*Shree Anna* millets).
 
-### 16. India Elected to INTERPOL Asian Committee & Silver Notice Launch
-- **Election (19 September 2025)**: India was elected as a member of the **INTERPOL Asian Committee** for a four-year term (**2025–2029**) during the 25th Asian Regional Conference in **Singapore**.
-- **Nodal Agency**: India is represented by the **Central Bureau of Investigation (CBI)**, which operates as the National Central Bureau (NCB) for INTERPOL in India.
-- **INTERPOL's 8 Color-Coded Notices Master Matrix**:
-  - **Red Notice**: Locates and arrests persons wanted for prosecution or to serve a sentence.
-  - **Yellow Notice**: Helps locate missing persons or identify persons unable to identify themselves.
-  - **Blue Notice**: Collects additional information on a suspect's identity, location, or activities.
-  - **Green Notice**: Warns of a person's criminal activities considered a potential threat.
-  - **Orange Notice**: Warns of an imminent event, person, or weapon threatening public safety.
-  - **Purple Notice**: Shares information on modi operandi, procedures, or concealing devices used by criminals.
-  - **Black Notice**: Seeks information on unidentified bodies.
-  - **Silver Notice (NEW — Launched January 2025)**: Specially designed to **identify, track, freeze, and confiscate criminal assets and illicit financial proceeds** across international jurisdictions! *(Critical UPPCS New Pattern Trap)*.
+### 16. 52nd G7 Summit (15–17 June 2026 | Évian-les-Bains, France)
+- **Host & Presidency:** Évian-les-Bains, France; chaired by French President **Emmanuel Macron**.
+- **Summit Theme:** *"Working Together to Address Major International Challenges"*.
+- **Key Deliberations & Declarations:**
+  - Adopted the ***Leaders' Declaration on Tackling Migrant Smuggling***.
+  - Endorsed coordinated international naval mine-clearing and escort operations in the **Strait of Hormuz** to secure global energy flows.
+  - Japanese PM **Sanae Takaichi** introduced the *POWERR Asia* initiative for regional energy security.
+  - Adopted joint statements on *Public Health Infrastructure*, *Fair Industrial Decarbonisation*, and *Responsible Quantum Technology Integration*.
+- **PM Narendra Modi's Address:** Emphasized the security of commercial shipping sea lanes, welfare of international seafarers, and equitable technology transfer to the Global South.
 
-### 17. India–ILO Landmark MoU on IRCO (16 September 2025 | Geneva)
-- **Pact**: India signed a historic MoU with the International Labour Organization (ILO) in Geneva to develop the **International Reference Classification of Occupations (IRCO)** to ensure global equivalence and mobility of Indian skilled workers.
-- **Historical Anchor**: **N.M. Joshi** served as India's first representative of organized labour at the ILO's founding Washington Summit in **1919**.
+### 17. 25th SCO Heads of State Summit (August/September 2025 | Tianjin, China)
+- **Host:** Tianjin, China. PM Modi and President Putin held formal bilateral talks; reaffirmed local-currency energy trade settlement mechanisms.
+
+### 18. 23rd SCO Council of Heads of Government (15–16 October 2026 | Islamabad, Pakistan)
+- **Significance:** EAM Dr. S. Jaishankar led the Indian delegation; stressed trade connectivity based on territorial integrity and sovereignty; first visit by an Indian Foreign Minister to Pakistan in 9 years.
+
+### 19. 18th BRICS Leaders' Summit 2026 (Late 2026 | India)
+- **Presidency:** Hosted by **India** under the rotational chairship; focuses on digital public infrastructure, local currency settlements, and reform of international financial institutions.
 
 ---
 
-## International Elections & Head of State Transitions (2025–2026)
+## Part 3: Chronological Bilateral Relations, State Visits & Strategic Partnerships (2025–2026)
 
-| Country | Leader & Designation | Month / Year | Significance / Prelims Facts |
-| :--- | :--- | :--- | :--- |
-| **Nepal** | **Balendra Shah ("Balen")** (Prime Minister) | March 2026 | Structural engineer, rapper, and former Mayor of Kathmandu; led the **Rastriya Swatantra Party (RSP)** to victory following the **September 2025 "Gen Z Movement"** (triggered by a ban on 26 social media platforms and protests against nepotism / "Nepo Kids"). Became Nepal's **youngest Prime Minister** after the fall of K.P. Sharma Oli. |
-| **Nepal** | **Sushila Karki** (Interim Prime Minister) | Late 2025 | Former Chief Justice of Nepal; appointed as **interim Prime Minister** during the constitutional transition, becoming the **first female Prime Minister in Nepal's history**. |
-| **Japan** | **Sanae Takaichi** (Prime Minister) | October 2025 | Elected President of the Liberal Democratic Party (LDP) and designated by the Diet as the **104th Prime Minister of Japan** — becoming **Japan's first-ever female Prime Minister**. |
-| **Albania** | **Diella** (Virtual Minister) | September 2025 | **World's first AI-powered Minister** (*Diella* means "sun" in Albanian), integrated into the *e-Albania* digital governance portal to supervise public procurement and eliminate government tender corruption. |
-| **France** | **Sebastien Lecornu** (Prime Minister) | September 2025 | Appointed by President Emmanuel Macron following the resignation of François Bayrou after a National Assembly vote of no confidence. |
-| **Australia** | **Anthony Albanese** (Prime Minister) | May 2025 | Sworn in for a **second term** as Prime Minister of Australia on 13 May 2025. |
-| **Poland** | **Karol Nawrocki** (President) | June 2025 | Elected President of Poland (assumed office August 2025), succeeding Andrzej Duda after defeating Warsaw Mayor Rafal Trzaskowski. |
-| **Guyana** | **Irfaan Ali** (President) | September 2025 | Re-elected for a second presidential term; made history in 2020 as Guyana's first Muslim head of state. |
-| **Cameroon** | **Paul Biya** (President) | October 2025 | Re-elected for his **8th consecutive term** at the age of **92**, maintaining his status as the **world's oldest serving head of state**. |
+### 1. India–Trinidad & Tobago (3–4 July 2025 | Port of Spain)
+- **Leadership & Summit:** Prime Minister Narendra Modi held delegation-level summit talks with President **Christine Carla Kangaloo** and Prime Minister **Keith Rowley** in Port of Spain.
+- **Supreme Honour:** PM Modi was conferred Trinidad & Tobago's highest civilian decoration, ***"The Order of the Republic"***, becoming the first foreign head of government to receive this supreme honor.
+- **Fintech Milestone:** Trinidad & Tobago became the **first nation in the Caribbean region to sign an agreement adopting India's Unified Payments Interface (UPI)** digital payments technology.
+- **Diaspora & OCI Reforms:** Addressing the Joint Sitting of Parliament, PM Modi announced the historic expansion of **Overseas Citizen of India (OCI) card eligibility to 6th-generation descendants** of Indian indentured laborers (*Girmitiyas* who arrived on the ship *Fatel Razack* in 1845), raising the prior 4th-generation limitation.
+- **Healthcare & Agro:** Signed an MoU establishing an **Ayurveda Centre of Excellence** in the West Indies and providing Indian generic pharmaceuticals under the Jan Aushadhi framework.
+
+### 2. India–Argentina (4–5 July 2025 | Buenos Aires)
+- **Historic Milestone:** Marked the first bilateral State Visit by an Indian Prime Minister to Argentina in **57 years** (since Indira Gandhi's historic visit in 1968).
+- **Leadership Talks:** Held extensive summit talks with Argentine President **Javier Milei** at Casa Rosada in Buenos Aires.
+- **Critical Minerals (Lithium):** Operationalized exploration and extraction agreements between India's **KABIL** (*Khanij Bidesh India Limited*) and provincial mining enterprises across 5 lithium brine blocks in Catamarca province (within South America's strategic "Lithium Triangle": Argentina, Bolivia, Chile).
+- **Trade & Agriculture:** Argentina remains India's primary global supplier of **edible oils (crude soybean oil)**; agreed on phased tariff reductions and reciprocal fast-track certification for Indian pharmaceuticals, two-wheelers, and ICT services.
+- **Space & Defence:** Signed a bilateral cooperation framework between ISRO and Argentina's **CONAE** (*Comisión Nacional de Actividades Espaciales*) for satellite tracking, earth observation telemetry, and peaceful uses of outer space.
+
+### 3. India–Namibia (9 July 2025 | Windhoek)
+- **Leadership Talks:** PM Narendra Modi held delegation-level talks with Namibian President **Nangolo Mbumba** at State House in Windhoek.
+- **Wildlife & Cheetah Diplomacy:** Comprehensively reviewed the operational progress of **Project Cheetah**; finalized a 5-year technical collaboration framework covering habitat management, prey-base restoration, and anti-poaching wildlife forensics.
+- **Uranium & Critical Minerals:** Re-energized the bilateral civil nuclear cooperation framework for the supply of **natural uranium** from Namibia (one of the world's top uranium producers) to India's safeguarded civil nuclear reactors; initiated joint geological mapping for cobalt, lithium, and rare earth elements (REEs).
+- **Fintech & Development Aid:** Signed agreements on evaluating the deployment of India's **UPI digital payments platform** in southern Africa; approved extension of concessional Indian Lines of Credit (LoC) for off-grid rural solar installations and vocational training centres.
+
+### 4. India–Maldives: 60th Independence Day (25–26 July 2025 | Malé)
+- **Historic Chief Guest:** PM Modi attended as the **Guest of Honour at Maldives' 60th Independence Day** celebrations, marking the **first time an Indian Prime Minister was invited as Chief Guest**.
+- **Free Trade Pact (IMFTA):** Formally launched bilateral negotiations for the **India–Maldives Free Trade Agreement (IMFTA)** to deepen bilateral economic integration.
+- **Financial Package:** Extended a comprehensive financial assistance package comprising a **Line of Credit (LoC) of INR 4,850 crore (~USD 550 million)** alongside debt rollover and currency swap arrangements via the Reserve Bank of India.
+- **Social Infrastructure:** Handed over 3,300 social housing units in Hulhumalé developed under Indian EXIM Bank concessional buyer credit; inaugurated the newly modernized runway of Hanimaadhoo International Airport.
+- **Maritime Security & CSC:** Handed over coastal surveillance radar upgrades and fast patrol interceptor craft under the **Colombo Security Conclave (CSC)** regional maritime security umbrella.
+- **Commemorative Philately:** Jointly released commemorative postage stamps depicting traditional historic seafaring vessels: the Indian **'Uru'** (dhow) and the Maldivian **'Vadhu Dhoni'**.
+
+### 5. India–Philippines Strategic Partnership (4–8 August 2025 | New Delhi)
+- **Visiting Dignitary:** Philippine President **Ferdinand R. Marcos Jr.** paid an official State Visit to India, commemorating **75 years of diplomatic relations** (established 1949).
+- **Elevation of Ties:** Formally upgraded relations to a comprehensive **Strategic Partnership** (*Strategic Partnership Plan of Action 2025–2029*).
+- **Landmark Treaties Signed:**
+  1. **MLAT:** Treaty on Mutual Legal Assistance in Criminal Matters.
+  2. **TTSP:** Agreement on the Transfer of Sentenced Persons.
+- **Defence Hardware & BrahMos:** Reviewed operational induction of the shore-based anti-ship variant of **BrahMos Supersonic Cruise Missiles** ($375 million export contract delivered to the Philippine Marine Corps); discussed follow-on procurement of coastal radar systems and HAL advanced light helicopters (ALH Dhruv).
+- **Trade & Space:** Adopted Terms of Reference for a **Preferential Trade Agreement (PTA)**; signed an MoU between ISRO and the Philippine Space Agency (PhilSA) for geospatial applications and disaster warning.
+- **Joint Commemorative Stamp:** Released a joint stamp featuring the national flowers of both nations: Indian **Lotus** (*Nelumbo nucifera*) and Philippine **Sampaguita** (*Jasminum sambac*).
+
+### 6. India–Russia Bilateral Summit & Strategic Dialogue (September 2025 | Tianjin & Moscow)
+- **Leadership Dialogue:** Prime Minister Narendra Modi and President Vladimir Putin held structured bilateral summits reaffirming the *Special and Privileged Strategic Partnership*.
+- **Unprecedented Trade Volume:** Annual bilateral trade reached a historic high of **USD 68.72 billion in FY 2024–25**, anchored by Indian imports of discounted crude petroleum, mineral fertilizers, coking coal, and vegetable oils; established a revised bilateral trade goal of **USD 100 billion by 2030**.
+- **Rupee–Rouble National Currency Settlements:** Expanded national currency transactions utilizing Special Rupee Vostro Accounts (SVRAs) and linked Russia's Financial Messaging System (SPFS) with Indian banking networks to bypass SWIFT payment chokepoints.
+- **Civil Nuclear Energy:** Fast-tracked construction of Units 3, 4, 5, and 6 (1,000 MW VVER reactors each) at the **Kudankulam Nuclear Power Plant (KKNPP)** in Tamil Nadu.
+- **Eastern Maritime Corridor (EMC):** Operationalized trial commercial container shipments along the **Chennai–Vladivostok Maritime Corridor**, slashing transit time from 40 days (via the Suez Canal route) down to just **24 days**.
+- **Defence & Security:** Reaffirmed ongoing licensed manufacturing of AK-203 assault rifles at Korwa (Amethi, UP) and regular conduct of the biennial tri-service exercise **INDRA**.
+
+### 7. India–ILO Landmark MoU on IRCO (16 September 2025 | Geneva)
+- **Institutional Breakthrough:** India's Ministry of Labour and Employment and the **International Labour Organization (ILO)** inked a milestone agreement in Geneva establishing the **International Research Centre on Occupations (IRCO)**.
+- **Mandate & Global Benchmarking:** Focuses on standardizing global skill qualifications, occupational safety taxonomy, social security portability for transnational gig workers, and orderly migration corridors.
+- **Digital Registry Recognition:** ILO highlighted India's **e-Shram Portal** (registering over 30 crore unorganized workers) as a world-leading model for universal social security digitization.
+
+### 8. India–Vietnam Academic & Deep-Tech Pact (18 September 2025 | Kanpur)
+- **Institutional Pact:** Signed between **IIT Kanpur** and **Vietnam National University (VNU)** during a high-level Vietnamese scientific delegation visit.
+- **Core Technology Domains:** Joint research in semiconductor packaging, autonomous micro-drone algorithms, satellite communications, and cybersecurity incident response.
+- **Defence & Strategic Synergy:** Follow-up on the 2022 *Joint Vision Statement on India–Vietnam Defence Partnership towards 2030*; reviewed maritime capability enhancements following India's full operational gifting of the missile corvette **INS Kirpan** to the Vietnam People's Navy.
+
+### 9. India–Australia Comprehensive Strategic & Economic Ties (September 2025 & May 2026)
+- **Organic Produce Mutual Recognition Agreement (MRA):** Signed a landmark MRA enabling seamless, dual-certification-free export of certified organic agricultural goods between India and Australia.
+- **CECA Negotiations:** Fast-tracked negotiations to transition the interim *Economic Cooperation and Trade Agreement (ECTA - in force since Dec 2022)* into a full-fledged **Comprehensive Economic Cooperation Agreement (CECA)**.
+- **Critical Minerals Investment Partnership:** Australia's Critical Minerals Office partnered with India's KABIL for equity co-investments in Australian lithium and cobalt mining and processing assets.
+- **Maritime Security & Exercises:** Deepened interoperability across the Indo-Pacific under the Quad framework; confirmed joint participation in multilateral naval exercise **Malabar**, biennial exercise **Kakadu**, and bilateral army drill **AUSTRAHIND**.
+
+### 10. India–United Kingdom Strategic Review (8–9 October 2025)
+- **Summit Review:** External Affairs Minister Dr. S. Jaishankar and UK Foreign Secretary held delegation-level talks in London reviewing progress across the **India–UK 2030 Roadmap** (spanning trade, defence, climate action, and health).
+- **Bilateral Investment Treaty (BIT):** Advanced draft terms for an independent Bilateral Investment Treaty to provide investor dispute resolution mechanisms alongside the Free Trade Agreement.
+- **Migration & Young Professionals:** Monitored the implementation of the **Young Professionals Scheme (YPS)**, providing 3,000 annual visas for Indian degree-holders aged 18–30 to work and reside in the UK for up to 2 years.
+- **Defence Industrial Partnership:** Deepened collaboration on electric propulsion systems for naval warships and joint R&D on gas turbine jet engines.
+
+### 11. India–Afghanistan Engagement & Mission Upgrade (October 2025)
+- **High-Level Dialogue:** Afghan Acting Foreign Minister **Amir Khan Muttaqi** visited New Delhi (9–16 October 2025) — the highest-level bilateral contact since the political transition in Kabul in August 2021.
+- **Mission Elevation:** India upgraded its technical mission in Kabul to a **full-fledged operational Embassy of India**, while accredited Afghan diplomats officially assumed responsibilities at the Embassy in New Delhi.
+- **Humanitarian Assistance & Trade:** India committed consignments of wheat, essential life-saving pharmaceuticals, medical equipment, and disaster relief; finalized protocols to revive the **India–Afghanistan Air Freight Corridor** bypassing overland Pakistani transit blockades.
+- **Chabahar Port Transit:** Reaffirmed the indispensable role of the **Chabahar Port (Shahid Beheshti Terminal)** in Iran for facilitating trade and connectivity between India and landlocked Afghanistan.
+
+### 12. India–Mongolia 70-Year Milestone (14 October 2025 | New Delhi)
+- **Diplomatic Jubilee:** PM Modi and Mongolian President **Khurelsukh Ukhnaa** held summit talks in New Delhi marking **70 years of diplomatic relations** (established 1955).
+- **Strategic Oil Refinery Project:** Reviewed completion progress of the flagship **USD 1.7 billion oil refinery at Sainshand** (funded through Indian concessional Lines of Credit, 1.5 MMTPA capacity), designed to meet 75% of Mongolia's petroleum needs and eliminate its fuel dependency on external suppliers.
+- **Cultural & Buddhist Heritage:** Handed over documented sacred relics and inaugurated preservation digitization projects for ancient Buddhist manuscripts; reviewed the annual bilateral military exercise **Nomadic Elephant**.
+- **Coking Coal & Minerals:** Inked an MoU for the long-term supply of Mongolian coking coal and fluorspar to Indian steel manufacturers via maritime routes through Vladivostok.
+
+### 13. Sri Lankan PM Dr. Harini Nireka Amarasuriya Maiden Visit (16–18 October 2025 | New Delhi)
+- **Maiden Foreign Tour:** Newly appointed Prime Minister of Sri Lanka, **Dr. Harini Amarasuriya**, chose India for her first official overseas State Visit.
+- **Economic Stabilisation:** India confirmed sustained financial support for Sri Lanka's economic recovery; reviewed the implementation of the multi-billion-dollar debt recast framework and currency swap facilities.
+- **Energy & Cross-Strait Connectivity:** Fast-tracked the multi-product petroleum pipeline from Southern India (Nagapattinam/Kochi) to Trincomalee/Colombo and progressed the high-voltage transmission interconnection across the Palk Strait.
+- **Digital Governance:** Reviewed the rollout of the **Sri Lanka Unique Digital Identity (SL-UDI)** framework developed through Indian grant financing based on the Aadhaar architecture.
+- **Fisheries Dialogue:** Convened the Joint Working Group on Fisheries to mandate humane protocols, prompt repatriation, and permanent resolution of bottom-trawling disputes.
+
+### 14. India–Jordan 75-Year Milestone (15–16 December 2025 | Amman)
+- **Historical Milestone:** Commemorated **75 years of diplomatic ties** (treaty signed in 1950) during high-level bilateral talks in Amman with King Abdullah II bin Al-Hussein.
+- **Phosphate & Fertilizer Security:** Jordan is India’s principal global supplier of rock phosphate and phosphoric acid; signed a multi-year **USD 2.5 billion fertilizer supply contract** securing continuous feedstock for Indian agriculture and IFFCO joint ventures.
+- **Counter-Terrorism & De-Radicalization:** Deepened intelligence sharing and cooperation under the **Aqaba Process** against extremism and transnational online radicalization.
+- **Consular & Labour Agreement:** Finalized a workforce mobility MoU protecting the rights and working conditions of Indian skilled and semi-skilled workers employed in Jordan's textile and construction sectors.
+
+### 15. India–Ethiopia Bilateral Talks & South–South Cooperation (16–17 December 2025 | Addis Ababa)
+- **Diplomatic Context:** Official talks held in Addis Ababa with Prime Minister **Abiy Ahmed**; first bilateral engagement since Ethiopia's historic entry into **BRICS** in January 2024.
+- **Agriculture & Industrial Investments:** Indian private and PSU enterprises hold over USD 5 billion in agricultural and textile investments in Ethiopia (sugar mills, floriculture, cotton spinning).
+- **Fintech & Capacity Building:** Inked an MoU to deploy Indian **UPI/RuPay technology** in Ethiopia and expand ITEC (Indian Technical and Economic Cooperation) scholarships.
+- **African Union (AU) Synergies:** Located at AU headquarters; reviewed outcomes of the AU's permanent induction into the **G20** achieved under India's New Delhi G20 Presidency.
+
+### 16. India–Germany Inter-Governmental Consultations (12–13 January 2026 | New Delhi)
+- **7th Biennial IGC:** Co-chaired by PM Narendra Modi and German Chancellor **Olaf Scholz** at Hyderabad House, New Delhi.
+- **Green and Sustainable Development Partnership (GSDP):** Committed €10 billion in green financing from Germany up to 2030 (renewable energy, green hydrogen, and urban e-mobility).
+- **Skilled Labour & Migration:** Finalized operational targets under the **Migration and Mobility Partnership Agreement**, facilitating fast-track visas for 90,000 Indian STEM professionals and healthcare workers annually.
+- **Strategic Defence Collaboration:** Progressed discussions on the procurement of 6 advanced diesel-electric attack submarines under **Project 75I** featuring German AIP technology (TKMS).
+- **Education & Research:** Expanded DAAD exchange programmes and established joint Indo-German laboratories in quantum computing and AI.
+
+### 17. India–UAE Comprehensive Strategic Outcomes (January & May 2026 | Abu Dhabi & New Delhi)
+- **Presidential Visit:** UAE President **Sheikh Mohamed bin Zayed Al Nahyan** visited India; celebrated the remarkable growth of bilateral trade under CEPA (crossing **USD 85 billion**, targeting USD 100 billion).
+- **Local Currency Settlement (LCS):** Operationalized direct INR–AED trade transactions, completely bypassing US dollar intermediation for crude oil, gold, and general commodities.
+- **Digital Payment Interoperability:** Seamless linkage between India's **UPI** and UAE's **AANI** instant payment platform, and connection of domestic card switches **RuPay** and **JAYWAN**.
+- **Strategic Petroleum Reserves (SPR):** Extended agreement for UAE's ADNOC to store crude oil in India's commercial underground cavern storage at **Mangaluru and Padur**.
+- **Bharat Mart & Vadinar Port:** Laid groundwork for **Bharat Mart** (a 100,000 sq m mega warehouse and trading hub in Jebel Ali, Dubai) and signed an MoU between Drydocks World (DP World) and Cochin Shipyard for a modern ship repair cluster at Vadinar, Gujarat.
+
+### 18. India–France Strategic Roadmap & Horizon 2047 (17–19 February 2026 | New Delhi)
+- **Leadership Talks:** PM Narendra Modi and French President **Emmanuel Macron** reviewed the *Horizon 2047 Roadmap* commemorating 25 years of Strategic Partnership.
+- **Defence Co-Development:**
+  - Finalized contract for **26 Rafale-Marine (Rafale-M)** fighter aircraft for India's indigenous aircraft carrier INS Vikrant.
+  - Safran and DRDO agreement on 100% transfer of technology (ToT) for co-developing a **110 kN thrust jet engine** for India's 5th-generation Advanced Medium Combat Aircraft (AMCA).
+  - Joint assembly line for civil helicopters (Airbus H125) established in partnership with Tata Advanced Systems in Vadodara.
+- **Civil Nuclear Energy:** Expedited techno-commercial discussions on the **6 x 1,650 MW EPR nuclear reactors at Jaitapur**, Maharashtra (world's largest planned nuclear power park).
+- **Space & Maritime:** Joint maritime surveillance constellation of satellites in the Indian Ocean and ISRO–CNES collaboration for future planetary missions.
+
+### 19. India–Brazil Strategic Ties & G20 Troika Engagement (18–22 February 2026 | New Delhi)
+- **Presidential Visit:** Brazilian President **Luiz Inácio Lula da Silva** visited New Delhi for structured summit talks.
+- **Troika Synergy:** Handed over the baton of G20 priorities, aligning positions on Bretton Woods reform, Global Alliance Against Hunger and Poverty, and global taxation on billionaires.
+- **Biofuels & Clean Energy:** Strengthened the **Global Biofuels Alliance (GBA)** (launched during India's G20 Presidency), sharing ethanol-blending flex-fuel engine technologies.
+- **Defence & Aerospace:** Embraer and Mahindra Defence partnership to pitch the **C-390 Millennium** medium transport aircraft to the Indian Air Force; joint military training and cybersecurity cooperation.
+
+### 20. India–Canada Strategic Energy & Uranium Pact (27 Feb – 2 March 2026)
+- **Diplomatic Thaw & Summit:** Re-engagement at official levels to restore diplomatic stability following 2023–24 diplomatic friction.
+- **Nuclear Energy:** Renewed long-term supply agreement for **Canadian uranium concentrate (Cameco)** to fuel India's safeguarded civil nuclear reactors.
+- **Trade & CEPA:** Re-adopted Terms of Reference for the **Comprehensive Economic Partnership Agreement (CEPA)**, targeting USD 70 billion bilateral trade by 2030.
+- **Critical Minerals & Clean Tech:** Joint exploration of Canadian potash fertilizers, nickel, and green hydrogen supply chains.
+
+### 21. India–Republic of Korea "Futuristic Partnership" (19–21 April 2026 | New Delhi)
+- **Visiting Dignitary:** South Korean President **Lee Jae-myung** held summit talks with PM Modi at Hyderabad House.
+- **CEPA Modernisation:** Time-bound review launched to upgrade the **India–Korea Comprehensive Economic Partnership Agreement (in force since 2010)** to reduce trade deficit and ease tariff restrictions.
+- **Trade Benchmark:** Set new bilateral trade target of **USD 54 billion by 2030** (currently ~$27 billion).
+- **Heavy Defence & Tech:** Expanded licensed production of the **K-9 Vajra-T** 155mm tracked howitzers by L&T; co-development of battery energy storage systems (BESS), display fabrication, and green hydrogen.
+- **Maritime Heritage Visit:** President Lee toured the under-construction **National Maritime Heritage Complex (NMHC) at Lothal, Gujarat**, commemorating the ancient legend of Queen Heo Hwang-ok (Princess Suriratna of Ayodhya).
+
+### 22. India–Norway & 3rd India–Nordic Summit (18–19 May 2026 | Oslo)
+- **Green Strategic Partnership:** Elevated bilateral ties to a formal ***"Green Strategic Partnership"*** during PM Modi's visit to Oslo; talks with PM Jonas Gahr Støre.
+- **Indo-Pacific & Arctic Research:** Norway formally joined India's **Indo-Pacific Oceans Initiative (IPOI)** under the Marine Resources pillar; expanded polar research at **Himadri Station** in Ny-Ålesund, Svalbard.
+- **Sovereign Wealth Fund Investments:** Norway's Government Pension Fund Global (world's largest sovereign wealth fund with ~$1.7T AUM) pledged to scale investments in Indian green infrastructure, renewables, and national highway InvITs.
+- **European Honours Conferred:**
+  - 🇳🇴 **Norway:** Conferred the **Grand Cross of the Royal Norwegian Order of Merit** on PM Modi.
+  - 🇸🇪 **Sweden:** Conferred the **Royal Order of the Polar Star (Commander Grand Cross)** on PM Modi.
+
+### 23. India–Italy Special Strategic Partnership (19–20 May 2026 | Rome)
+- **Bilateral Elevation:** Upgraded to a ***"Special Strategic Partnership"*** between PM Narendra Modi and Italian PM **Giorgia Meloni**.
+- **Joint Action Plan 2025–2029:** Emphasized the shared motto: *"Design and Develop in India and Italy, and Deliver for the World"*.
+- **Defence & Maritime Security:** Italian Navy aircraft carrier *ITS Cavour* and frigate *ITS Alpino* visited India for joint exercises; finalized naval co-design in undersea robotics.
+- **FAO Agricola Medal:** UN Food and Agriculture Organization (FAO) Director-General Qu Dongyu conferred the **Agricola Medal** on PM Modi at FAO headquarters in Rome, recognizing India's pioneering initiatives in rural welfare, digitised fertilizer delivery, and the International Year of Millets.
+
+### 24. India–Cyprus Strategic Partnership (20–23 May 2026 | New Delhi)
+- **Visiting Head of State:** Cypriot President **Nikos Christodoulides** paid an official State Visit to India, upgrading ties to a formal **Strategic Partnership** ahead of 65 years of diplomatic relations in 2027.
+- **UPI–TIPS Transnational Financial Linkage:** Historic MoU between **NPCI International Payments Limited (NIPL)** and **Eurobank Cyprus** establishing direct interoperability between India's **UPI** and the European Central Bank's **TARGET Instant Payment Settlement (TIPS)** system.
+- **Defence Roadmap:** Signed a 5-year defence industrial cooperation roadmap (2026–2031) focusing on maritime surveillance, search-and-rescue, and cybersecurity.
+- **IMEC Gateway:** Cyprus positioned itself as India's maritime and logistics transshipment bridge into the Eastern Mediterranean and EU single market under the IMEC framework.
+
+### 25. Myanmar President U Min Aung Hlaing Visit (30 May – 3 June 2026 | New Delhi)
+- **Geopolitical Significance:** First official bilateral foreign tour by President **U Min Aung Hlaing**; anchored within India's **Neighbourhood First** and **Act East** doctrines.
+- **Kaladan Multi-Modal Transit Transport Project (KMMTTP):** Reviewed completion status: Kolkata Port $ightarrow$ **Sittwe Port** (deep-water port handed over to India) $ightarrow$ inland waterway navigation along Kaladan River to **Paletwa** $ightarrow$ road connectivity to **Zorinpui (Mizoram)**.
+- **India–Myanmar–Thailand (IMT) Trilateral Highway:** Agreed to fast-track remaining bridge construction across Myanmar to complete direct road connectivity from Moreh (Manipur) to Mae Sot (Thailand).
+- **Border Security & FMR:** Discussed regulated border management, the Free Movement Regime (FMR) suspension, and border fencing along the 1,643 km frontier.
+- **Clean Energy Tour:** President toured the NTPC Energy Technology Research Alliance (NETRA) in **Greater Noida, Uttar Pradesh**.
+
+### 26. India–Oman Comprehensive Economic Partnership Agreement (CEPA In Force | 1 June 2026)
+- **Milestone Trade Treaty:** The India–Oman CEPA officially entered into force on **1 June 2026**, marking India's second major trade pact in the Gulf (following the 2022 India–UAE CEPA).
+- **Tariff Liberalization:** Grants immediate duty-free market access on **99% of Indian tariff lines**, giving massive boost to Indian exports of gems, jewellery, textiles, engineering goods, leather, and pharmaceuticals.
+- **Strategic Maritime Staging:** Deepened military access to the **Duqm Port**, where Indian naval ships utilize dry dock repair and berthing facilities overlooking the Arabian Sea and Gulf of Oman.
+- **Fertilizer Investments:** Long-term agreements with the Oman India Fertiliser Company (OMIFCO) in Sur for dedicated supply of urea and ammonia to India.
+
+### 27. India–United Kingdom CETA & Double Contribution Convention (In Force | 15 July 2026)
+- **CETA Implementation:** Formal enforcement of the Comprehensive Economic and Trade Agreement across both nations; unlocks zero-tariff export access for over 90% of bilateral trade lines (textiles, apparel, footwear, leather, and marine items).
+- **Double Contribution Convention (DCC) Social Security Protections:** Eliminates mandatory dual social security taxation for posted cross-border workers for up to **5 years**, offering vital financial relief to Indian software engineers, IT executives, and multinationals operating in the UK.
+- **Financial Services & Legal Access:** Facilitates mutual recognition of professional qualifications (chartered accountants, architects) and reciprocal access in fintech and insurance.
+- **Maritime & Jet Propulsion:** Operationalization of the joint naval electric propulsion development project and enhanced carrier strike group interoperability in the Indian Ocean.
+
+### 28. India–Uzbekistan Bilateral Talks, Strategic Partnership & Uranium Pact (August 2026 | Tashkent)
+- **Leadership & Summit:** Prime Minister Narendra Modi held extensive delegation-level summit talks with President **Shavkat Mirziyoyev** at Kuksaroy Presidential Palace in Tashkent.
+- **Supreme Civilian Decoration:** President Mirziyoyev conferred Uzbekistan's highest state decoration, the ***"Order of Oliy Darajali Dustlik"*** (Supreme Order of Friendship), on PM Modi, honouring his transformative contribution to bilateral civilizational bonds and the India–Central Asia strategic architecture.
+- **Uranium & Clean Energy Security:** Finalized a long-term commercial supply contract between the Navoi Mining and Metallurgy Combine (NMMC) and India's Department of Atomic Energy (DAE) for the steady supply of **natural uranium concentrate** to power India's civil nuclear reactors.
+- **Trade & Financial Connectivity:** Set a bilateral trade target of **USD 1 billion**; signed an MoU between NPCI International and Uzbekistan's National Interbank Processing Centre (HUMO/UZCARD) to integrate UPI and local payment cards; established a joint fast-track investment mechanism.
+- **INSTC & Chabahar Gateway:** Emphasized the vital role of the **Chabahar Port** (Shahid Beheshti Terminal) in Iran and the International North-South Transport Corridor (INSTC) to provide landlocked Uzbekistan direct maritime access to the Indian Ocean; aligned on the planned Trans-Afghan Railway corridor.
+- **Defence, Counter-Terrorism & Education:** Reviewed the 6th edition of joint military exercise **DUSTLIK**; enhanced real-time intelligence exchange through the SCO **Regional Anti-Terrorist Structure (RATS)** headquartered in Tashkent; reviewed the success of Indian higher educational campuses in Uzbekistan (Amity University Tashkent and Sharda University Andijan).
+
+## Part 4: Global Geopolitics, West Asia Accord & Evacuation Operations
+
+### 1. US–Iran Interim Peace Understanding (Islamabad MoU | June 2026)
+- **Diplomatic Framework:** A 14-point interim diplomatic understanding brokered through the mediation of **Pakistan** in Islamabad.
+- **Key Terms:** Paused naval escalations in the Persian Gulf; agreed on a verification protocol overseen by the **International Atomic Energy Agency (IAEA)** in exchange for targeted sanctions relief.
+
+### 2. 🇮🇳 Operation Sindhu (India's West Asia Evacuation Mission)
+- **Objective:** Massive non-combatant evacuation operation (NEO) launched by the Government of India to evacuate stranded Indian nationals, seafarers, and citizens of friendly nations from conflict zones in West Asia and the Persian Gulf.
+- **Assets Deployed:** Indian Air Force **C-17 Globemaster III** and **C-130J Super Hercules** transport aircraft, complemented by Indian Navy stealth frigates (**INS Tarkash**, **INS Tabar**).
+
+### 3. 🇮🇳 Operation Amistad (Venezuela HADR Mission | June 2026)
+- **Context:** Large-scale Humanitarian Assistance and Disaster Relief (HADR) mission launched by India following catastrophic earthquakes in **Venezuela**.
+- **Logistics:** Deployed two IAF **C-17 Globemaster** transport aircraft carrying 41 disaster response specialists and emergency relief supplies to Caracas.
+
+### 4. 🇮🇳 Operation Sagar Bandhu (Sri Lanka Disaster Relief | November 2025)
+- **Context:** Emergency HADR deployment following the devastation wrought by **Cyclone Ditwah** across northern and eastern Sri Lanka.
+- **Assets:** Indian Navy landing ships (**INS Gharial**) and offshore patrol vessels dispatched carrying water purification units, medical teams, and emergency rations.
+
+### 5. Strait of Hormuz Geopolitics & Reopening Understanding (April & August 2026)
+- **Strategic Choke Point:** The Strait of Hormuz links the Persian Gulf with the Gulf of Oman and the Arabian Sea; channels approximately **20% of global petroleum consumption**.
+- **UNSC Veto (April 2026):** A UN Security Council draft resolution proposing international maritime escorts was vetoed by **Russia** and **China** (vote count: 11 in favor, 2 against, 2 abstentions).
+- **Bilateral Transit Pact (August 2026):** **Iran** and **Oman** concluded a 60-day operational understanding designating specific inbound lanes near Iranian waters and outbound transit corridors along Omani territorial waters.
+
+### 6. Prime Minister Narendra Modi's Dual West Asian Recognitions
+- Demonstrating India's calibrated diplomatic de-hyphenation in West Asia, PM Modi is among the rare global statesmen to hold supreme state honours from both parties:
+  - 🇵🇸 **Palestine:** Conferred the **Grand Collar of the State of Palestine** (February 2018).
+  - 🇮🇱 **Israel:** Honoured with the prestigious **Knesset Commemorative Citation** (2026).
 
 ---
 
-## Global Disasters & Humanitarian Relief Operations (2025–2026)
+## Part 5: International Leadership Transitions & Head of State Elections (2025–2026)
 
-### 1. Cyclone Ditwah & 🇮🇳 Operation Sagar Bandhu (November 2025)
-- **Disaster**: Cyclone Ditwah triggered catastrophic flooding, storm surges, and landslides across **Sri Lanka** in late November 2025.
-- **India's Response**: India immediately launched **Operation Sagar Bandhu** (*"Ocean Friend"*), reinforcing its role as First Responder in the Indian Ocean.
-- **Assets Deployed**: Indian Navy deployed **INS Vikrant, INS Udaygiri, and INS Sukanya**, accompanied by Indian Air Force **C-130J Super Hercules** transport aircraft carrying field hospitals and relief stores.
-
-### 2. Ethiopia's Hayli Gubbi Volcano Explosive Eruption (23 November 2025)
-- **Location**: Located in the **Afar Depression / Erta Ale volcanic range** of the East African Rift System in Ethiopia.
-- **Geological Milestone**: Erupted explosively on 23 November 2025, marking its **first documented explosive eruption in approximately 12,000 years**.
-- **Impact**: Injected volcanic ash and sulphur dioxide plumes up to 15 km altitude, disrupting flight corridors across the Red Sea, Arabian Peninsula, and western India.
-
-### 3. Hurricane Melissa (October 2025 | Jamaica)
-- **Severity**: Landed on **Jamaica** as a catastrophic **Category 5 hurricane** with sustained winds of 295 km/h.
-- **Record**: Officially became the **strongest hurricane ever recorded to strike Jamaica** in modern meteorological history.
-
-### 4. Super Typhoon Ragasa / Nando (September 2025)
-- **Track & Scope**: Intensified rapidly into a Category 5-equivalent Super Typhoon over the western North Pacific with sustained winds of 230–265 km/h; swept across the Luzon Strait, Taiwan, Hong Kong, Macau, Guangdong, and northern Vietnam. Known domestically in the Philippines as **Typhoon Nando**.
-
-### 5. Kamchatka Megathrust Earthquake (30 July 2025 | Russia)
-- **Magnitude**: Massive **8.8 Mw earthquake** off the eastern coast of the Kamchatka Peninsula (focal depth 35 km; Intensity IX Violent near Petropavlovsk-Kamchatsky).
-- **Historical Benchmark**: The most energetic global earthquake since the 2011 Tohoku event (Japan), tied as the **6th most powerful earthquake in recorded human history** (alongside the 1906 Ecuador-Colombia and 2010 Chile earthquakes).
-
-### 6. Cyclone Gezani (Madagascar)
-- **Impact**: Category 3-equivalent Intense Tropical Cyclone with sustained gusts over 195 km/h made landfall directly at **Toamasina** (Madagascar's chief eastern port city), destroying ~75% of local port and power infrastructure.
+| Country | Dignitary | Office Assumed | Effective Date | Bilateral & Exam Significance |
+|:---|:---|:---|:---|:---|
+| 🇬🇧 **United Kingdom** | **Andy Burnham** | Prime Minister | Late July 2026 | Succeeded Keir Starmer as Labour Party leader and Prime Minister. |
+| 🇧🇩 **Bangladesh** | **Khalilur Rahman** | President of 81st UNGA | September 2026 | Veteran diplomat elected President of the 81st UN General Assembly session. |
+| 🇰🇷 **South Korea** | **Lee Jae-myung** | President | April 2026 | Paid official state visit to India; upgraded CEPA and defence ties. |
+| 🇯🇵 **Japan** | **Sanae Takaichi** | Prime Minister | October 2025 | Japan's first female Prime Minister; introduced *POWERR Asia* at 52nd G7 Summit. |
+| 🇱🇰 **Sri Lanka** | **Dr. Harini Amarasuriya** | Prime Minister | October 2025 | Maiden foreign visit to India; Delhi University alumna. |
+| 🇨🇾 **Cyprus** | **Nikos Christodoulides** | President | May 2026 | Formalized India–Cyprus Strategic Partnership and UPI–TIPS pact. |
+| 🇲🇲 **Myanmar** | **U Min Aung Hlaing** | President | May 2026 | Toured NETRA Greater Noida and reviewed KMMTTP project. |
+| 🇨🇦 **Canada** | **Mark Carney** | Prime Minister | February 2026 | Concluded CAD 2.6 billion Cameco uranium supply agreement with India. |
+| 🇳🇷 **Nauru** | Official Name Change | **Republic of Naoero** | Mid-2026 | Pacific island country officially restored indigenous name (ISO code: **NRO**). |
 
 ---
 
-## High-Yield International Flashpoints & News in Shorts
+## Part 6: Global Natural Disasters & Humanitarian Emergencies (2025–2026)
 
-- **Scotland Legalises Water Cremation (Alkaline Hydrolysis):** Scotland became the **first nation in the UK** to legalize water cremation (alkaline hydrolysis using water, elevated heat, and potassium hydroxide / KOH), marking the most significant funeral law reform since 1902 and reducing greenhouse emissions ~7-fold compared to flame cremation.
-- **Spain Bans Social Media for Under-16:** Spain became the **first European country** to prohibit access to social media platforms for children under the age of 16 (second country globally after **Australia**, which enacted a similar ban in December 2025). Announced by PM Pedro Sánchez at the World Government Summit in Dubai.
-- **India Gifts High-Speed Ferry to Maldives:** Under the **HICDP Phase III agreement**, India gifted the Maldives its first high-speed ferry, initiating the *Raajje Transport Link (RTL)* inter-island transit network across **Faafu and Dhaalu Atolls** (12 ferries total planned).
-- **1st BRICS Sherpas Meeting 2026:** Convened in New Delhi on 9–10 February 2026 under India's BRICS Chairship; led by India's BRICS Sherpa **Sudhakar Dalela** under the theme *"Building for Resilience, Innovation, Cooperation and Sustainability"*.
-- **Pakistan–Afghanistan Escalation (Operation Ghazab lil-Haq):** In late February 2026, Pakistan conducted airstrikes inside Afghanistan designated **Operation Ghazab lil-Haq**, targeting alleged TTP safe havens across the contested **Durand Line** (the 2,640 km frontier drawn in **1893**).
-- **BIOFACH 2026 (Nuremberg, Germany) — India "Country of the Year":**
-  - India was honoured as the official **"Country of the Year"** at BIOFACH 2026 (10–13 February 2026 in Nuremberg), the world's premier organic trade exhibition.
-  - Participation spearheaded by **APEDA** (Ministry of Commerce & Industry), spotlighting five GI-tagged organic rice varieties: **Indrayani, Navara, Gobindbhog, Red rice, and Chak Hao (Black rice)**.
-  - *Global Organic Agriculture Matrix*: **Australia** leads the world in total organic farmland area (>53 million hectares); **India ranks 2nd globally in organic agricultural acreage** and ranks **1st globally in the total number of organic producers**. Within India, **Madhya Pradesh ranks 1st in certified organic area**.
-- **India Launches e-B-4 Business Visa:** In January 2026, India rolled out the new **e-Production Investment Business Visa (e-B-4)** specifically for Chinese technical specialists and manufacturing engineers to expedite industrial clearances online without embassy visits.
-- **Russian Naval Base in Sudan:** Sudan officially ratified an agreement granting Russia rights to build its **first naval logistics base on African soil** near **Port Sudan on the Red Sea**, functioning as a strategic hedge against Mediterranean access constraints at Tartus, Syria.
-- **Discovery of 2,000-Year-Old Kushan Coins (Taxila):** Archaeologists discovered bronze coins issued during the reign of Kushan Emperor **Vasudeva I** alongside 6th-century BCE lapis lazuli beads at **Bhir Mound (near Taxila, Rawalpindi, Pakistan)**. Features king making offerings on obverse and a female deity on reverse.
-- **Finke River (Australia) — World's Oldest River:** Hydrogeological studies confirmed the **Finke River** (*Larapinta* in Arrernte language; 640 km through MacDonnell Ranges in Central Australia) as the **world's oldest surviving river system**, dating back **300 to 400 million years** as an antecedent stream.
-- **India–Netherlands Lothal NMHC Pact:** India and the Netherlands signed an MoU in December 2025 to partner in curating and conserving the **National Maritime Heritage Complex (NMHC)** at **Lothal, Gujarat**, in institutional collaboration with the National Maritime Museum, Amsterdam.
-- **28th Commonwealth Speakers Conference (CSPOC 2026):** India hosted the **28th Conference of Speakers and Presiding Officers of the Commonwealth** at **Samvidhan Sadan, New Delhi** (14–16 January 2026), chaired by Lok Sabha Speaker **Om Birla** and inaugurated by PM Modi (India previously hosted in 1970–71, 1986, and 2010; 29th CSPOC scheduled for London in 2028).
-- **CEC Gyanesh Kumar to Chair International IDEA Council 2026:** India assumed the Chairmanship of the Council of Member States of the **International Institute for Democracy and Electoral Assistance (International IDEA)** for 2026 in Stockholm, Sweden, with Chief Election Commissioner **Gyanesh Kumar** (**26th CEC of India**) serving as Chair.
-- **3rd India–Singapore Ministerial Roundtable (ISMR):** Convened in New Delhi on 13 August 2025; India represented by four ministers (Nirmala Sitharaman, Dr. S. Jaishankar, Piyush Goyal, and Ashwini Vaishnaw) alongside Singapore DPM Gan Kim Yong, deepening bilateral digital finance and semiconductor supply chains.
-- **California Declares Diwali a State Holiday (2025):** California Governor Gavin Newsom signed into law legislation making Diwali an official paid state holiday, making California the **third U.S. state** to do so after **Pennsylvania** and **Connecticut**.
-- **China's CR450 Bullet Train:** China unveiled the **CR450**, achieving test speeds of **453 km/h** to become the world's fastest conventional high-speed train; China operates 45,000 km of high-speed rail.
-- **Bulgaria Adopts Euro as 21st Eurozone Member:** On **1 January 2026**, **Bulgaria** formally joined the eurozone, replacing the Bulgarian lev with the euro and becoming the **21st member state of the euro currency bloc** *(Croatia was the 20th member in 2023)*.
-- **India–FAO Blue Ports Initiative (September 2025):** MoFPI and Ministry of Fisheries partnered with FAO under PMMSY and FIDF (₹369.80 crore) to convert fishing harbours into climate-smart Blue Ports, selecting **Vanakbara (Diu), Jakhau (Gujarat), and Karaikal (Puducherry)** as initial pilot sites.
-- **India Re-Elected to UN Human Rights Council (UNHRC):** In October 2025, India was **elected unopposed to the UNHRC for the 2026–2028 triennium**, securing its **7th term** on the Geneva-based 47-member council.
-- **UN Cybercrime Convention Signed in Hanoi:** Under UNODC auspices, member states convened in Hanoi, Vietnam, to sign the **first-ever United Nations Convention Against Cybercrime**, establishing unified global extradition and digital evidence standards.
-- **Tuvalu Joins IUCN as 90th Member:** The low-lying Pacific island nation of **Tuvalu** formally acceded as the **90th State Member of the International Union for Conservation of Nature (IUCN)** in October 2025.
-- **India–Weimar Triangle (3+1) Meeting (Paris, 7 Jan 2026):** For the first time in its 35-year history, the **Weimar Triangle** (France, Germany, and Poland, established in 1991) invited a non-European partner, holding a historic **Weimar + India (3+1)** dialogue in Paris to collaborate on strategic resilience and the Indo-Pacific.
-- **Spain Joins Indo-Pacific Oceans Initiative (IPOI):** In January 2026, **Spain** formally acceded to the **Indo-Pacific Oceans Initiative (IPOI)** launched by PM Modi in 2019, becoming the **fourth major European nation** to join (after the UK, France, and Italy).
-- **Israel Recognises Republic of Somaliland:** On **26 December 2025**, **Israel** became the **first UN member state in the world** to grant official bilateral diplomatic recognition to the **Republic of Somaliland** as a sovereign independent state.
-- **Indian Navy Assumes Command of CTF-154 (Manama, Bahrain):** On **11 February 2026**, the Indian Navy officially took over command of **Combined Task Force 154 (CTF-154)** from the Italian Navy at Manama, Bahrain, led by Commodore **Milind M. Mokashi** (India's maiden command of a Combined Maritime Forces operational task force).
-- **Chile Validated by WHO for Leprosy Elimination:** On **4 March 2026**, the World Health Organization formally recognized **Chile** as having eliminated **Leprosy (Hansen's Disease)** as a public health problem; Chile became the **first country in the Americas** and the **second globally** (after **Jordan**) to achieve this milestone.
-- **Fiji & Senegal Eliminate Trachoma:** The WHO validated **Fiji** (October 2025) and **Senegal** (July 2025) as having eliminated **Trachoma** (infectious blindness caused by *Chlamydia trachomatis*) as a public health problem.
-- **Seattle Unveils Swami Vivekananda Bronze Statue:** On **11 April 2026**, Seattle became the **first city municipal corporation in the United States** to install an official life-size bronze statue of **Swami Vivekananda** in Westlake Square Park (sculpted by Naresh Kumar Kumawat).
-- **Flying Wedge Defence Sets Up Portugal Plant ('Operation 777'):** On **14 May 2026**, Bengaluru-based Flying Wedge Defence and Aerospace inaugurated its first overseas production unit in Portugal under **'Operation 777'** to manufacture India's premier AI-powered autonomous combat aircraft **'Kaal Bhairav'**.
-- **India–US Critical Minerals & Rare Earths Framework (26 May 2026):** External Affairs Minister Dr. S. Jaishankar and US Secretary of State **Marco Rubio** signed a comprehensive framework agreement in New Delhi securing bilateral supply chains, mining, and joint processing for critical minerals and rare earths.
-- **India–Ethiopia WTO Accession Protocol (22 May 2026):** India and Ethiopia finalized a bilateral market access agreement in Geneva facilitating Ethiopia's formal accession to the World Trade Organization (WTO).
-- **India–Vietnam Defence Technology & AI MoU (19 May 2026):** Signed during Defence Minister Rajnath Singh's visit to Hanoi between Military College of Telecommunications Engineering (India) and Telecommunications University (Vietnam); India established an AI Laboratory at Nha Trang.
-- **India–GCC FTA Terms of Reference (5 February 2026):** India and the 6 member states of the Gulf Cooperation Council (Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, UAE) signed formal Terms of Reference (ToR) to resume Free Trade Agreement negotiations.
-- **India–Nepal Transit Treaty Protocol Amendment (13 Nov 2025):** Commerce Minister Piyush Goyal and Nepal's Minister Anil Kumar Sinha exchanged Letters of Exchange (LoE) amending the transit treaty protocol to streamline multimodal cargo transit.
-- **India Re-Elected to IMO Council (Category 'B') (28 Nov 2025):** At the 34th Assembly of the International Maritime Organization in London, India was re-elected to the IMO Council under Category 'B' (10 nations with largest interest in international seaborne trade) for the 2026–27 biennium.
-- **UNESCO COP-10 Anti-Doping Bureau Election (Oct 2025):** India was re-elected as Vice-Chairperson of the Bureau of the 10th Conference of Parties (COP-10) to the International Convention against Doping in Sport representing Asia-Pacific (Group IV) for 2025–27 (Azerbaijan elected Chair).
-- **25th World Sustainable Development Summit (WSDS 2026):** Organized by The Energy and Resources Institute (TERI) in New Delhi (25–27 Feb 2026) themed *"Transformations: Vision, Voices and Values for Sustainable Development"*.
-- **39th African Union (AU) Summit (14–15 Feb 2026):** Held in Addis Ababa, Ethiopia, focusing on *"Ensuring Safe Water and Sustainable Sanitation Systems to Achieve Agenda 2063 Goals"*.
-- **World Border Security Congress 2026 (14–16 April 2026):** Convened in Vienna, Austria, focusing on maritime and frontier surveillance technologies.
-- **SCO Defence Ministers Meeting (28 April 2026):** Held in Bishkek, Kyrgyzstan; Indian delegation led by Defence Minister Rajnath Singh.
-- **Mobile World Congress (MWC 2026):** Held in Barcelona, Spain (2–5 March 2026) themed *"The IQ Era"*.
-- **64th Session of UN Commission for Social Development (CSocD64):** Held at UN HQ, New York (2–10 Feb 2026) themed *"Advancing Social Development and Social Justice through Coordinated, Equitable, and Inclusive Policies"*.
-- **27th ICOM General Conference (11–17 Nov 2025):** International Council of Museums held its 27th conference in Dubai, UAE (first time in West Asia), themed *"The Future of Museums in Rapidly Changing Communities"*.
-- **3rd International Ayurveda Congress (14–15 Nov 2025):** Organized by ICCR in São Paulo, Brazil, themed *"Diversity and Inclusion in Ayurveda: Care for every individual and all beings"*.
-- **World's 1st Commercial Upper 6GHz (U6GHz) Network:** Officially launched by UAE Telecommunications and Digital Government Regulatory Authority (TDRA) in April 2026.
-- **Frankfurt Airport & BLR Airport Strategic Cargo MoU (25 Feb 2026):** Strategic cargo corridor linking Kempegowda International Airport (Bengaluru) with Frankfurt Airport (first dedicated air freight bridge with an Indian cargo hub).
-- **1st Proposed IIT Offshore Campus in West Africa (Nigeria):** The Government of India announced plans to establish the **first Indian Institute of Technology (IIT) offshore campus in West Africa in Nigeria** (following IIT Madras in Zanzibar, Tanzania, and IIT Delhi in Abu Dhabi, UAE).
-- **India–US Drug Policy Executive Working Group:** Held its inaugural bilateral meeting in **Washington, D.C. (January 2026)**; the Indian delegation was led by **Monika Ashish Batra** (Joint Secretary, Ministry of Home Affairs / NCB); focused on joint disruption of illicit synthetic opioids (fentanyl precursors), darknet narcotics syndicates, and financial money laundering.
+| Event Name | Type of Disaster | Location / Region | Date | Strategic Impact & Relief Response |
+|:---|:---|:---|:---|:---|
+| **Cyclone Ditwah** | Severe Cyclonic Storm | Sri Lanka & Bay of Bengal | November 2025 | Devastated coastal Sri Lanka; India launched **Operation Sagar Bandhu**. |
+| **Hayli Gubbi** | Explosive Volcanic Eruption | Afar Region, Ethiopia | 23 November 2025 | First major explosive eruption of this shield volcano in recorded modern history; ash clouds disrupted East African air corridors. |
+| **Hurricane Melissa** | Category 5 Hurricane | Jamaica & Caribbean Sea | October 2025 | Widespread infrastructure collapse across Caribbean basin; CDEMA disaster declaration. |
+| **Super Typhoon Ragasa (Nando)** | Category 5 Super Typhoon | Northern Philippines & South China Sea | September 2025 | Caused catastrophic landslides in Luzon; triggered regional ASEAN HADR protocols. |
+| **Kamchatka Earthquake** | Megathrust Earthquake (M 8.2) | Kamchatka Peninsula, Russia | 30 July 2025 | Triggered Pacific-wide tsunami alerts; volcanic eruptions along the Ring of Fire. |
+| **Cyclone Gezani** | Tropical Cyclone | Madagascar & Mozambique Channel | Early 2026 | Severe flooding across eastern Madagascar; Indian Navy extended HADR maritime aid. |
 
 ---
 
-## October 2026
+## Part 7: High-Yield Fact Compendium & Quick-Match Compendium
 
-### 16th BRICS Summit (Kazan, Russia) & Historic India–China LAC Disengagement
+### 1. Supreme Civilian Honours Conferred on PM Narendra Modi (Complete Master Chronology)
 
-**What happened**
-The **16th BRICS Summit** was held in **Kazan, Russia** from **22 to 24 October 2026** under the Russian chairship, themed *"Strengthening Multilateralism for Just Global Development and Security"*. The summit culminated in the adoption of the comprehensive **Kazan Declaration**.
-
-**The Historic India–China Border Breakthrough**
-- **Patrolling Agreement (21 October):** On the eve of the Kazan summit, India and China finalized a breakthrough diplomatic and military agreement on **patrolling arrangements along the Line of Actual Control (LAC)** in eastern Ladakh.
-- **Key Friction Points:** Restores patrolling rights and resolves the military standoffs in the critical sub-sectors of **Depsang Plains and Demchok**, establishing ground disengagement protocols that defused the border confrontation persisting since the Galwan clash in May 2020.
-- **Modi–Xi Bilateral Meeting (23 October):** Prime Minister **Narendra Modi** and Chinese President **Xi Jinping** held their **first formal, structured bilateral meeting in five years** on the sidelines in Kazan.
-- **Key Directives:** Directed the Special Representatives on the Boundary Question (**Ajit Doval** for India and **Wang Yi** for China) and Foreign Ministries to meet early to stabilize overall bilateral ties.
-
-**Key BRICS Summit Outcomes**
-- **Partner Country Category:** BRICS officially endorsed and created a new status of **"Partner Countries"** (providing a stepping-stone framework for emerging economies without diluting full member consensus).
-- **Financial Architecture:** Leaders called for the study of the **BRICS Cross-Border Payment Initiative (BCBPI)**, alternative local-currency settlement mechanisms, and strengthening the New Development Bank (NDB).
-
-!!! trap "UPPCS BRICS Venue Alert"
-- **16th BRICS Summit (October):** **Kazan, Russia**.
-- **17th BRICS Summit (2025):** **Rio de Janeiro, Brazil**.
-- **18th BRICS Summit (September 2026):** **Bharat Mandapam, New Delhi (India)**.
-
----
-
-### 23rd SCO Council of Heads of Government Summit | Islamabad, Pakistan (15–16 October 2026)
-
-**What happened**
-The **23rd Meeting of the Council of Heads of Government (CHG)** of the Shanghai Cooperation Organisation (SCO) was held in **Islamabad, Pakistan**, chaired by Pakistani Prime Minister Shehbaz Sharif.
-
-**Historic Indian Diplomatic Milestone**
-- **Indian Representation:** India was represented by External Affairs Minister **Dr. S. Jaishankar**.
-- **9-Year Landmark:** Marked the **first visit by an Indian External Affairs Minister to Pakistan in 9 years** (since Sushma Swaraj attended the *Heart of Asia – Istanbul Process* ministerial in Islamabad in December 2015).
-- **Core Indian Stance:**
-  - Emphasised that regional connectivity initiatives must strictly adhere to the principles of **sovereignty and territorial integrity** (veiled reference to CPEC violating India's sovereignty in PoK).
-  - Reaffirmed zero tolerance against the **"three evils" of terrorism, extremism, and separatism** under the SCO Regional Anti-Terrorist Structure (RATS).
-  - Pitched for digital public infrastructure (DPI), affordable healthcare, and climate cooperation within the SCO.
-
----
-
-### 44th & 45th ASEAN Summits & 19th East Asia Summit | Vientiane, Laos
-
-**What happened**
-Prime Minister **Narendra Modi** attended the **21st ASEAN–India Summit** and the **19th East Asia Summit (EAS)** in **Vientiane, Lao PDR** (under Laos' 2026 ASEAN Chairship, themed *"ASEAN: Enhancing Connectivity and Resilience"*).
-
-**Key facts & 10 Years of Act East Policy**
-- **Milestone:** Year 2024–2026 marks **10 years of India's 'Act East' Policy** (launched in 2014 by PM Modi, upgrading the earlier 1991 'Look East' policy).
-- **10-Point Plan for India–ASEAN Ties:** PM Modi announced a comprehensive 10-point roadmap including:
-  1. Celebration of **Year of Tourism** between ASEAN and India.
-  2. Doubling of scholarships at Nalanda University for ASEAN students.
-  3. Digital connectivity expansion via Digital Public Infrastructure (UPI / fast-payment links).
-  4. Disaster resilience partnership with the ASEAN Coordinating Centre for Humanitarian Assistance (AHA Centre).
-  5. Science and green hydrogen research collaboration.
-- **Review of AITIGA:** Emphasized the timely conclusion of the review of the **ASEAN–India Trade in Goods Agreement (AITIGA)** by 2025–26 to make trade more balanced and resilient.
+| S.No. | Year | Country / Entity | Supreme Civilian Honour |
+|:---:|:---:|:---|:---|
+| 1 | 2016 | 🇸🇦 Saudi Arabia | Order of King Abdulaziz |
+| 2 | 2016 | 🇦🇫 Afghanistan | State Order of Ghazi Amir Amanullah Khan |
+| 3 | 2018 | 🇵🇸 Palestine | Grand Collar of the State of Palestine |
+| 4 | 2019 | 🇦🇪 UAE | Order of Zayed |
+| 5 | 2019 | 🇷🇺 Russia | Order of St. Andrew the Apostle |
+| 6 | 2019 | 🇲🇻 Maldives | Order of the Distinguished Rule of Izzuddin |
+| 7 | 2019 | 🇧🇭 Bahrain | King Hamad Order of the Renaissance |
+| 8 | 2020 | 🇺🇸 United States | Legion of Merit (Chief Commander) |
+| 9 | 2021 | 🇧🇹 Bhutan | Order of the Druk Gyalpo (Ngadag Pel gi Khorlo) |
+| 10 | 2023 | 🇵🇬 Papua New Guinea | Grand Companion of the Order of Logohu |
+| 11 | 2023 | 🇫🇯 Fiji | Companion of the Order of Fiji |
+| 12 | 2023 | 🇵🇼 Palau | Ebakl Award |
+| 13 | 2023 | 🇪🇬 Egypt | Order of the Nile |
+| 14 | 2023 | 🇫🇷 France | Grand Cross of the Legion of Honour |
+| 15 | 2023 | 🇬🇷 Greece | Grand Cross of the Order of Honour |
+| 16 | 2024 | 🇬🇾 Guyana | Order of Excellence |
+| 17 | 2024 | 🇧🇧 Barbados | Honorary Order of Freedom of Barbados |
+| 18 | 2024 | 🇩🇲 Dominica | Dominica Award of Honour |
+| 19 | 2024 | 🇳🇬 Nigeria | Grand Commander of the Order of the Niger (GCON) |
+| 20 | 2024 | 🇰🇼 Kuwait | Order of Mubarak the Great |
+| 21 | 2025 | 🇧🇷 Brazil | Grand Collar of the National Order of the Southern Cross |
+| 22 | 2025 | 🇹🇹 Trinidad & Tobago | The Order of the Republic |
+| 23 | 2026 | 🇳🇴 Norway | Grand Cross of the Royal Norwegian Order of Merit |
+| 24 | 2026 | 🇸🇪 Sweden | Royal Order of the Polar Star (Commander Grand Cross) |
+| 25 | 2026 | 🇸🇰 Slovakia | Order of the White Double Cross (First Class) |
+| 26 | 2026 | 🇸🇨 Seychelles | Guardian of the Blue Horizon |
+| 27 | 2026 | 🇮🇩 Indonesia | Bintang Adipurna |
+| 28 | 2026 | 🇺🇿 Uzbekistan | Order of Oliy Darajali Dustlik |
+| 29 | 2026 | 🇺🇳 UN FAO (Rome) | FAO Agricola Medal |
 
 ---
 
-## Practice Zone — UPPCS Format
+### 2. Major Trade & Economic Partnership Agreements Matrix
 
-> **20 questions** for this sheet only — drill after you revise the months above.
-> Formats match UPPCS 2024–25: multi-statement, Match List, NOT-matched, A/R, chronology.
-> Full cross-topic index → [Practice Zone hub](15_Practice_Zone.md).
+| Agreement Name | Partner Nation / Bloc | Status / Force Date | Key Tariff & Economic Provisions |
+|:---|:---|:---|:---|
+| **India–Oman CEPA** | 🇴🇲 Oman | In Force (1 June 2026) | Duty-free access on 99% of Indian tariff lines; boosts gems, jewellery, and engineering exports. |
+| **India–UK CETA** | 🇬🇧 United Kingdom | In Force (15 July 2026) | Tariff relief on ~99% Indian goods and ~90% UK goods; signed 24 July 2025. |
+| **India–UK DCC** | 🇬🇧 United Kingdom | In Force (15 July 2026) | Double Contribution Convention; exempts cross-border workers from double social security for up to 5 years. |
+| **India–EU FTA** | 🇪🇺 European Union | Negotiations Concluded (Jan 2026) | Historic free trade pact; ratification underway; safeguards sensitive Indian dairy and auto items. |
+| **India–Korea CEPA** | 🇰🇷 South Korea | In Force since 2010 (Review 2026) | Time-bound review launched April 2026 to achieve USD 54 billion trade target by 2030. |
+| **India–Maldives IMFTA**| 🇲🇻 Maldives | Under Negotiation (July 2025) | Comprehensive bilateral free trade agreement launched during 60th Independence Day visit. |
+| **India–Canada CEPA** | 🇨🇦 Canada | Under Negotiation (2026) | Terms of Reference signed; targeting CAD 70 billion bilateral trade by 2030. |
 
-**Q1.** With reference to the India–European Union meeting held in January 2026, which of the following statements is/are correct?
+---
 
-1. Both sides announced that the Free Trade Agreement talks had been concluded.
-2. The Free Trade Agreement itself entered into force on 27 January 2026.
+## Part 8: Practice Zone — UPPCS Format
 
-Select the correct answer from the code given below:
+<div class="question-block">
 
-A. Only 2
-B. Neither 1 nor 2
+**Q1.** With reference to the Group of Seven (G7), consider the following statements:
+1. It was founded in 1975 originally as the G6 by France, West Germany, Italy, Japan, the United Kingdom, and the United States.
+2. Canada was admitted in 1976, while the European Union has participated as a non-enumerated member since 1977.
+3. The G7 maintains a permanent secretariat and administrative headquarters in Brussels, Belgium.
+4. The 52nd G7 Summit in June 2026 was hosted by France at Évian-les-Bains.
+
+Which of the statements given above are correct?
+A. 1, 2 and 4 only
+B. 1 and 3 only
+C. 2, 3 and 4 only
+D. 1, 2, 3 and 4
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: A** (1, 2 and 4 only)
+**Exam Logic:**
+- Statement 1 is correct: G6 was established in 1975 at the Château de Rambouillet, France.
+- Statement 2 is correct: Canada joined at the 1976 Puerto Rico Summit; the European Community/EU began participating in 1977.
+- Statement 3 is incorrect: The G7 has **no permanent secretariat, charter, or headquarters**. The rotating annual presidency manages operations.
+- Statement 4 is correct: The 52nd G7 Summit (15–17 June 2026) was held in Évian-les-Bains under the French presidency of Emmanuel Macron.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q2.** With reference to the geographical and political distinction between "Scandinavia" and the "Nordic Countries", which of the following statements is/are correct?
+1. Scandinavia, in its strict geographic and linguistic sense, comprises only Norway, Sweden, and Denmark.
+2. The Nordic region encompasses Scandinavia along with Finland, Iceland, Greenland, the Faroe Islands, and the Åland Islands.
+3. The permanent headquarters of the Nordic Council is situated in Stockholm, Sweden.
+
+Select the correct answer using the code given below:
+A. 1 only
+B. 1 and 2 only
+C. 2 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: B** (1 and 2 only)
+**Exam Logic:**
+- Statement 1 is correct: Strictly speaking, Scandinavia consists of the three North Germanic kingdoms: Norway, Sweden, and Denmark.
+- Statement 2 is correct: The Nordic Countries encompass all 5 sovereign nations (Norway, Sweden, Denmark, Finland, Iceland) plus the three autonomous territories.
+- Statement 3 is incorrect: The headquarters of the Nordic Council (established 1952) is located in **Copenhagen, Denmark**, not Stockholm.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q3.** With reference to the 3rd India–Nordic Summit held in May 2026, consider the following statements:
+1. The summit was convened in Oslo under the co-chairmanship of Norway and India.
+2. Norway officially joined the Indo-Pacific Oceans Initiative (IPOI) during this visit.
+3. India's permanent Arctic research base 'Himadri' is situated in the Svalbard archipelago of Norway.
+
+Which of the statements given above are correct?
+A. 1 and 2 only
+B. 2 and 3 only
+C. 1 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: D** (1, 2 and 3)
+**Exam Logic:**
+- All three statements are correct: The 3rd India–Nordic Summit was held in Oslo on 19 May 2026. Norway joined IPOI, and India's Himadri research station (operational since 2008) is located at Ny-Ålesund, Svalbard.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q4.** Consider the following statements regarding the BRICS grouping:
+1. The term 'BRIC' was originally coined by economist Jim O'Neill in 2001.
+2. Egypt, Ethiopia, Iran, and the United Arab Emirates formally became full members on 1 January 2024.
+3. The New Development Bank (NDB) is headquartered in Beijing, China.
+4. India holds the rotational Chairship of BRICS for the year 2026.
+
+Which of the statements given above are correct?
+A. 1, 2 and 4 only
+B. 2 and 3 only
+C. 1 and 3 only
+D. 1, 2, 3 and 4
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: A** (1, 2 and 4 only)
+**Exam Logic:**
+- Statement 1, 2, and 4 are correct.
+- Statement 3 is incorrect: The New Development Bank (NDB) is headquartered in **Shanghai, China**, not Beijing (Beijing hosts the Asian Infrastructure Investment Bank - AIIB and SCO).
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q5.** Which one of the following countries formally withdrew its membership from the Organization of the Petroleum Exporting Countries (OPEC) with effect from 1 May 2026?
+A. Saudi Arabia
+B. Angola
+C. United Arab Emirates
+D. Qatar
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: C** (United Arab Emirates)
+**Exam Logic:**
+- The UAE formally withdrew from OPEC on 1 May 2026 to pursue sovereign production quota autonomy and green transition investments. Angola withdrew earlier on 1 January 2024; Qatar withdrew in 2019.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q6.** With reference to the India–Middle East–Europe Economic Corridor (IMEC), consider the following statements:
+1. The memorandum of understanding (MoU) was signed during the G20 New Delhi Summit in September 2023.
+2. The corridor comprises an Eastern Corridor connecting India to the Arabian Gulf and a Northern Corridor connecting the Gulf to Europe.
+3. China and Iran are founding signatories to the IMEC agreement.
+
+Which of the statements given above is/are correct?
+A. 1 and 2 only
+B. 2 only
+C. 1 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: A** (1 and 2 only)
+**Exam Logic:**
+- Statement 1 and 2 are correct.
+- Statement 3 is incorrect: China and Iran are **not** signatories. Signatories include India, USA, Saudi Arabia, UAE, EU, France, Germany, and Italy.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q7.** Match List-I with List-II and select the correct answer using the code given below the lists:
+
+| List-I (HADR / Evacuation Operation) | List-II (Target Country / Event) |
+|:---|:---|
+| a. Operation Sindhu | 1. Humanitarian earthquake relief in Venezuela |
+| b. Operation Amistad | 2. Evacuation of Indian nationals from West Asia |
+| c. Operation Sagar Bandhu | 3. Cyclone Ditwah relief in Sri Lanka |
+| d. Operation Ajay | 4. Evacuation from Israel during 2023 conflict |
+
+Code:
+A. a-2, b-1, c-3, d-4
+B. a-1, b-2, c-4, d-3
+C. a-2, b-3, c-1, d-4
+D. a-3, b-1, c-2, d-4
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: A** (a-2, b-1, c-3, d-4)
+**Exam Logic:**
+- Operation Sindhu: West Asia / Persian Gulf evacuation (2026).
+- Operation Amistad: Venezuela earthquake HADR mission using C-17 aircraft (June 2026).
+- Operation Sagar Bandhu: Cyclone Ditwah relief in Sri Lanka (Nov 2025).
+- Operation Ajay: Evacuation of citizens from Israel (October 2023).
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q8.** Consider the following statements regarding the Shanghai Cooperation Organisation (SCO):
+1. Belarus was admitted as the 10th full member state at the 2024 Astana Summit.
+2. The Executive Committee of the Regional Anti-Terrorist Structure (RATS) is based in Tashkent, Uzbekistan.
+3. The 23rd Council of Heads of Government of SCO (October 2026) was held in Islamabad, Pakistan.
+
+Which of the statements given above are correct?
+A. 1 and 2 only
+B. 2 and 3 only
+C. 1 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: D** (1, 2 and 3)
+**Exam Logic:**
+- All three statements are factually correct. Belarus became the 10th member in 2024; RATS is located in Tashkent; Islamabad hosted the October 2026 Heads of Government meeting attended by EAM Dr. S. Jaishankar.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q9.** With reference to the India–United Kingdom trade and social security agreements entering into force on 15 July 2026, consider the following statements:
+1. CETA provides duty-free market access on approximately 99% of Indian export tariff lines.
+2. The Double Contribution Convention (DCC) exempts Indian professionals posted in the UK from paying double social security contributions for up to 5 years.
+3. CETA and DCC are two distinct agreements that took effect on the same date.
+
+Which of the statements given above are correct?
+A. 1 and 2 only
+B. 2 and 3 only
+C. 1 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: D** (1, 2 and 3)
+**Exam Logic:**
+- All three statements are correct: CETA is the trade agreement; DCC is the social security totalisation convention. Both entered into force on 15 July 2026.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q10.** The historic Cameco–DAE agreement concluded in early 2026 for long-term civilian uranium fuel supply was signed between India and which country?
+A. Australia
+B. Canada
+C. Kazakhstan
+D. France
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: B** (Canada)
+**Exam Logic:**
+- Signed between Cameco Corporation (Canada) and India's Department of Atomic Energy (DAE) for CAD 2.6 billion during the state visit of Canadian PM Mark Carney.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q11.** With reference to the United Nations Economic and Social Council (ECOSOC), consider the following statements:
+1. It is one of the six principal organs of the United Nations.
+2. It consists of 54 members elected by the General Assembly for three-year terms.
+3. India was elected to ECOSOC for the 2026–2028 term, securing 181 votes in the Asia-Pacific group.
+
+Which of the statements given above are correct?
+A. 1 and 2 only
+B. 2 and 3 only
+C. 1 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: D** (1, 2 and 3)
+**Exam Logic:**
+- All three statements are correct. ECOSOC is a UN principal organ with 54 members. India was elected for 2026–28 with 181/187 votes.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q12.** In which city was the 20th session of the UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage held in December 2025, where 'Deepavali' was inscribed?
+A. Paris, France
+B. New Delhi, India
+C. Baku, Azerbaijan
+D. Riyadh, Saudi Arabia
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: B** (New Delhi, India)
+**Exam Logic:**
+- Held at the Red Fort in New Delhi (December 2025); chaired by Vishal V. Sharma; Deepavali was inscribed as India's 16th element on the UNESCO list.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q13.** Which of the following pairs of foreign civilian honours conferred on Prime Minister Narendra Modi is NOT correctly matched?
+A. Order of the Republic (2025) — Trinidad & Tobago
+B. Order of Oliy Darajali Dustlik (2026) — Uzbekistan
+C. Order of the White Double Cross (2026) — Slovenia
+D. Bintang Adipurna (2026) — Indonesia
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: C** (Order of the White Double Cross)
+**Exam Logic:**
+- The Order of the White Double Cross (First Class) is the highest state honour of **Slovakia**, not Slovenia.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q14.** With reference to the India–AI Impact Summit 2026 held at Bharat Mandapam, New Delhi, consider the following statements:
+1. The three core Sutras (pillars) of the summit were People, Planet, and Progress.
+2. India officially endorsed the US-led Pax Silica Declaration for semiconductor and critical mineral supply security.
+3. The summit was held under the auspices of the Shanghai Cooperation Organisation.
+
+Which of the statements given above is/are correct?
+A. 1 only
+B. 1 and 2 only
+C. 2 and 3 only
+D. 1, 2 and 3
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: B** (1 and 2 only)
+**Exam Logic:**
+- Statement 1 and 2 are correct.
+- Statement 3 is incorrect: The summit was anchored by the Government of India (MeitY) and the GPAI (Global Partnership on AI), not the SCO.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q15.** The WTO 14th Ministerial Conference (MC-14) held in March 2026 took place in which African country?
+A. Kenya
+B. Cameroon
+C. South Africa
+D. Nigeria
+
+<details>
+<summary>Show answer</summary>
+
+**Ans: B** (Cameroon)
+**Exam Logic:**
+- MC-14 was held in Yaoundé, Cameroon in March 2026. Kenya hosted MC-10 in Nairobi in 2015.
+</details>
+
+</div>
+
+<div class="question-block">
+
+**Q16.** With reference to the India–Cyprus bilateral partnership finalized in May 2026, consider the following statements:
+1. The bilateral relationship was formally elevated to a Strategic Partnership.
+2. An agreement was signed for the interoperability of India's UPI with the European Central Bank's TARGET Instant Payment Settlement (TIPS).
+
+Which of the statements given above is/are correct?
+A. 1 only
+B. 2 only
 C. Both 1 and 2
-D. Only 1
+D. Neither 1 nor 2
 
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Two-statement trap on India–EU January meeting — FTA status vs defence/mobility MoUs.
-
-**Ans: D.** Statement 1 is true (talks finished / concluded messaging). Statement 2 is false — entry into force is a later legal step, not automatic on 27 January. Trap: treating “talks concluded” as “already in force”.
-
+**Ans: C** (Both 1 and 2)
+**Exam Logic:**
+- Both statements are correct: President Nikos Christodoulides visited India in May 2026, upgrading relations to a Strategic Partnership and finalizing the NIPL–Eurobank Cyprus UPI–TIPS payments corridor.
 </details>
 
----
+</div>
 
-**Q2.** With reference to the India–AI Impact Summit 2026, which of the following statements is/are correct?
+<div class="question-block">
 
-1. It was held at Bharat Mandapam, New Delhi.
-2. Its three Sutras (pillars) were People, Planet and Progress.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
+**Q17.** The Kaladan Multi-Modal Transit Transport Project (KMMTTP) connects the port of Kolkata in India with which seaport in Myanmar?
+A. Yangon Port
+B. Sittwe Port
+C. Dawei Port
+D. Kyaukpyu Port
 
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Venue + Sutras of AI Impact Summit; distractors Hyderabad/Mumbai and wrong pillars.
-
-**Ans: C.** Both facts are correct. Trap: shifting venue to Hyderabad/Mumbai or replacing Sutras with random tech buzzwords.
-
+**Ans: B** (Sittwe Port)
+**Exam Logic:**
+- KMMTTP connects Kolkata to Sittwe Port in Rakhine State, Myanmar $\rightarrow$ Kaladan river inland waterway to Paletwa $\rightarrow$ highway to Zorinpui in Mizoram.
 </details>
 
----
+</div>
 
-**Q3.** With reference to India–United Kingdom agreements that entered into force on 15 July 2026, which of the following statements is/are correct?
+<div class="question-block">
 
-1. CETA is the Comprehensive Economic and Trade Agreement.
-2. DCC is a social-security related Double Contribution Convention.
-3. Oman’s trade deal with India, which entered force in June 2026, is also called CETA.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
+**Q18.** In June 2026, which country was formally admitted as the 10th member country of the New Development Bank (NDB)?
+A. Algeria
+B. Uzbekistan
+C. Saudi Arabia
+D. Argentina
 
 <details>
 <summary>Show answer</summary>
 
-**Logic:** CETA vs DCC — same date, different nature (FTA extra facts).
-
-**Ans: A.** (1) and (2) true. (3) false — Oman deal is **CEPA**, not CETA. Trap: using CETA as a generic label for every trade pact.
-
+**Ans: B** (Uzbekistan)
+**Exam Logic:**
+- Uzbekistan was formally admitted as the 10th member country of the NDB in June 2026.
 </details>
 
----
+</div>
 
-**Q4.** With reference to the International Big Cat Alliance (IBCA), which of the following statements is/are correct?
+<div class="question-block">
 
-1. Saudi Arabia joined IBCA in May 2026 as its 26th member.
-2. Coverage described Saudi Arabia as the first Arab member of IBCA.
-3. The IBCA Summit planned for early June 2026 in New Delhi was held exactly on schedule.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
+**Q19.** Which Indian public-sector shipbuilder entered into an MoU with Drydocks World (UAE) in 2026 to establish a modern Ship Repair Cluster at Vadinar, Gujarat?
+A. Mazagon Dock Shipbuilders Limited
+B. Cochin Shipyard Limited
+C. Garden Reach Shipbuilders & Engineers
+D. Goa Shipyard Limited
 
 <details>
 <summary>Show answer</summary>
 
-**Logic:** IBCA — Saudi as 26th / first Arab member.
-
-**Ans: A.** (1) and (2) true. (3) false — the summit was **rescheduled / postponed**. Trap: assuming every announced summit date was kept.
-
+**Ans: B** (Cochin Shipyard Limited)
+**Exam Logic:**
+- Cochin Shipyard Limited signed an agreement with Drydocks World to set up a dedicated ship repair and offshore fabrication cluster at Vadinar under the Maritime Development Fund.
 </details>
 
----
+</div>
 
-**Q5.** With reference to the India–EU leaders’ meeting (January 2026), which of the following statements is/are correct?
+<div class="question-block">
 
-1. António Costa (European Council) and Ursula von der Leyen (European Commission) visited India.
-2. India’s NDMA signed a disaster-cooperation arrangement with the EU’s DG-ECHO.
-3. NDMA signed the same arrangement with NATO.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
+**Q20.** The Pacific island nation of Nauru officially restored its indigenous name in mid-2026 to which of the following?
+A. Republic of Kiribati
+B. Republic of Naoero
+C. Republic of Tuvalu
+D. Republic of Vanuatu
 
 <details>
 <summary>Show answer</summary>
 
-**Logic:** India–EU — NDMA partner and leaders (org / personality trap).
-
-**Ans: A.** (3) is the classic wrong partner. Trap: swapping Costa / von der Leyen roles or inserting NATO.
-
+**Ans: B** (Republic of Naoero)
+**Exam Logic:**
+- Nauru restored its native designation: the **Republic of Naoero** (country code NRO).
 </details>
 
----
-
-**Q6.** With reference to WTO Ministerial Conference 14 (MC14), which of the following statements is/are correct?
-
-1. It was held in Yaoundé, Cameroon.
-2. The meeting ended without a big binding deal on several hard issues.
-3. India supported pushing the Investment Facilitation for Development (IFD) agreement in the way some members wanted.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** WTO MC14 venue + outcome.
-
-**Ans: A.** (3) false — India (with partners such as South Africa in coverage) **opposed** that IFD push. Trap: Geneva as venue.
-
-</details>
-
----
-
-**Q7.** With reference to the India–Republic of Korea Summit (April 2026), which of the following statements is/are correct?
-
-1. Coverage linked the visit with President Lee Jae-myung.
-2. Talks stressed semiconductors, shipbuilding and batteries, plus a CEPA review.
-3. The India–Korea CEPA first entered force only in 2026.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** India–Korea Summit April 2026.
-
-**Ans: A.** (3) false — CEPA has been in force since **2010**; 2026 news is **review**. Trap: treating every CEPA headline as a brand-new deal.
-
-</details>
-
----
-
-**Q8.** With reference to June 2026 international coverage, which of the following statements is/are correct?
-
-1. The G7 Summit was hosted by France.
-2. Operation Amistad was India’s HADR mission for Venezuela using IAF C-17 aircraft in coverage.
-3. The G7 Summit was hosted by Italy.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** G7 host + theme; Operation Amistad.
-
-**Ans: A.** (3) contradicts (1). Trap: recycling an older G7 host year.
-
-</details>
-
----
-
-**Q9.** With reference to June 2026 diplomacy / trade, which of the following statements is/are correct?
-
-1. PM Modi received the Guardian of the Blue Horizon honour from Seychelles in coverage.
-2. India–Oman CEPA entered into force around early June 2026.
-3. India–UK CETA also entered into force in early June 2026.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Seychelles honour + Oman CEPA timing.
-
-**Ans: A.** UK CETA is **15 July**. Trap: bundling all trade deals into June.
-
-</details>
-
----
-
-**Q10.** With reference to soft West Asia coverage in August 2026, which of the following statements is/are correct?
-
-1. A roughly 60-day Hormuz reopen understanding was linked with Iran and Oman in coverage.
-2. The same understanding was described as a binding UN Security Council resolution already enforced.
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Hormuz soft understanding — Iran–Oman.
-
-**Ans: D.** Soft IR — do not upgrade MoU-style language into a binding UNSC resolution. Trap: over-legalising soft coverage.
-
-</details>
-
----
-
-**Q11.** With reference to the India–AI Impact Summit 2026, which of the following statements is/are correct?
-
-1. India joined the US-led Pax Silica Declaration on safer critical-mineral / semiconductor / AI infrastructure supply chains.
-2. Closing days included GPAI Council meetings in coverage.
-3. The summit’s three Sutras were Land, Labour and Capital.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Pax Silica + GPAI at AI Summit.
-
-**Ans: A.** Sutras are **People, Planet, Progress**. Trap: economics triad as fake Sutras.
-
-</details>
-
----
-
-**Q12.** With reference to India–EU January 2026 outcomes, which of the following statements is/are correct?
-
-1. A Green Hydrogen Task Force was set up.
-2. Exploratory talks began on India linking with Horizon Europe.
-3. NDMA partnered with NATO for disaster response.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** India–EU Green Hydrogen Task Force + Horizon Europe exploratory talks.
-
-**Ans: A.** (3) false — partner is **DG-ECHO**.
-
-</details>
-
----
-
-**Q13.** With reference to Pax Silica (AI Summit window), which of the following statements is/are correct?
-
-1. India joined the US-led Pax Silica Declaration.
-2. It focuses on safer supply chains for critical minerals, semiconductors and AI infrastructure.
-3. It replaces the Paris Agreement.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Pax Silica is supply-chain / critical minerals — not a climate treaty.
-
-**Ans: A.** (3) invents a climate-treaty swap.
-
-</details>
-
----
-
-**Q14.** Which of the following is/are G7 members?
-
-1. Canada and Japan
-2. India and Brazil
-
-Select the correct answer from the code given below:
-
-A. Only 2
-B. Neither 1 nor 2
-C. Both 1 and 2
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** G7 membership recall.
-
-**Ans: D.** India/Brazil are not G7 members. Trap: BRICS confusion.
-
-</details>
-
----
-
-**Q15.** With reference to the Islamabad MoU coverage (June 2026), which of the following statements is/are correct?
-
-1. Pakistan was often named as mediator.
-2. IAEA was named in nuclear-monitoring language.
-3. It was a binding UNSC Chapter VII resolution.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Islamabad MoU soft IR — mediator Pakistan; IAEA monitoring language.
-
-**Ans: A.** (3) over-legalises soft coverage.
-
-</details>
-
----
-
-**Q16.** With reference to Operation Amistad, which of the following statements is/are correct?
-
-1. It was India’s HADR mission after earthquakes in Venezuela.
-2. Coverage spoke of IAF C-17 Globemaster aircraft.
-3. It was a naval blockade of the Caribbean.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Operation Amistad Venezuela HADR.
-
-**Ans: A.** (3) invents a military blockade.
-
-</details>
-
----
-
-**Q17.** Which honour did PM Modi receive in Uzbekistan (August 2026 coverage)?
-
-A. Order of the White Double Cross
-B. Order of Oliy Darajali Dustlik
-C. Bintang Adipurna
-D. Guardian of the Blue Horizon
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Uzbekistan honour name fact.
-
-**Ans: B.** Dustlik = Uzbekistan. Others are Slovakia / Indonesia / Seychelles.
-
-</details>
-
----
-
-**Q18.** With reference to the postponed IBCA Summit (June window), which of the following statements is/are correct?
-
-1. Theme planned: Save Big Cats, Save Humanity, Save Ecosystem.
-2. An expected outcome named earlier was a Delhi Declaration.
-3. The summit was held exactly on 1–2 June 2026 as first announced.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** IBCA summit theme / Delhi Declaration expectation.
-
-**Ans: A.** (3) false — rescheduled.
-
-</details>
-
----
-
-**Q19.** With reference to India–Oman CEPA, which of the following statements is/are correct?
-
-1. It entered into force around early June 2026.
-2. Explainers put duty-free access near 99% of Indian export trade value.
-3. It is identical to the India–UK CETA.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** India–Oman CEPA duty-free share idea.
-
-**Ans: A.** (3) CEPA ≠ CETA.
-
-</details>
-
----
-
-**Q20.** With reference to WTO MC14, which of the following statements is/are correct?
-
-1. It was only the second WTO ministerial meeting held in Africa in coverage.
-2. Venue was Yaoundé, Cameroon.
-3. Venue was Nairobi, Kenya.
-
-Select the correct answer from the code given below:
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** WTO MC14 Africa second ministerial.
-
-**Ans: A.** (3) wrong African capital.
-
-</details>
+</div>

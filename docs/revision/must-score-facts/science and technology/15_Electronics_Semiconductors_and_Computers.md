@@ -56,7 +56,7 @@ hide:
 29. A **Network Switch** connects devices within a LAN and directs data packets specifically to the destination port; a **Router** directs data packets between distinct interconnected computer networks at the Network Layer.
 30. A **Repeater** operates at the Physical Layer to regenerate and amplify electrical or optical signals to overcome cable attenuation without loss of signal strength.
 31. The Internet operates fundamentally on **packet switching** (not circuit switching), breaking messages into discrete packets routed independently using TCP/IP.
-32. In the **OSI 7-Layer Model**, the layers from 1 to 7 are: **1. Physical $\to$ 2. Data Link $\to$ 3. Network $\to$ 4. Transport $\to$ 5. Session $\to$ 6. Presentation $\to$ 7. Application**. The Data Link Layer sits precisely between Physical and Network layers.
+32. In the **OSI 7-Layer Model**, the layers from 1 to 7 are: **1. Physical $→$ 2. Data Link $→$ 3. Network $→$ 4. Transport $→$ 5. Session $→$ 6. Presentation $→$ 7. Application**. The Data Link Layer sits precisely between Physical and Network layers.
 33. **Search Engines:** Google, Bing (Microsoft, 2009), Baidu (China), DuckDuckGo (privacy-focused, no personal profiling), Kurrently (social media real-time search engine). **Orkut was a social networking site, NOT a search engine.**
 34. A **Web Crawler (Spider / Spiderbot):** An automated bot that systematically traverses hyperlinks across the World Wide Web for indexing and search engine optimization.
 35. **VIRUS** stands for **Vital Information Resources Under Siege**; an intentionally destructive computer program that infects executable files and replicates itself across systems.

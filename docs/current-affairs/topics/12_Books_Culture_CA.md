@@ -42,10 +42,10 @@ Culture-linked Padma names such as Dharmendra, Mammootty, Alka Yagnik, and N Raj
 - **3 new All India Institutes of Ayurveda** were proposed.
 - The **WHO Global Traditional Medicine Centre** at **Jamnagar** is to be upgraded.
 
-**Soft culture notes**
+**Key Cultural Highlights:**
 
 - India participation messaging for the **61st Venice Biennale** appeared in February coverage.
-- Magh Mela 2026 in UP may appear as a soft culture or management question.
+- Magh Mela 2026 in UP may appear as a high-yield state cultural governance question.
 
 ---
 
@@ -70,7 +70,7 @@ Theme distractors (poetry / story / folklore) lose to **Festival of Letters**.
 - **William Dalrymple** won the Mark Lynton History Prize for **The Golden Road: How Ancient India Transformed the World**.
 - Full easy card → [Awards](04_Awards.md).
 
-### Soft film fact
+### International Film Submissions & Cinema Honours
 
 - Oscar season coverage mentioned Indian film **Homebound** in the International Feature conversation.
 
@@ -83,9 +83,9 @@ Theme distractors (poetry / story / folklore) lose to **Festival of Letters**.
 **What happened**
 Coverage highlighted **Tides of Time: Bharat’s History through Murals in Parliament**, linked with author **Sudha Murty** and an unveiling connected with Vice President **C. P. Radhakrishnan**.
 
-### Soft culture follow-ups
+### Cultural Investiture Ceremonies
 
-- Keep Padma 2026 conferment ceremony timing (usually March/April at Rashtrapati Bhavan) as a soft ceremony fact; the **announcement** was in January.
+- Keep Padma 2026 conferment ceremony timing (usually March/April at Rashtrapati Bhavan) as an administrative ceremony timeline; the **announcement** was in January.
 - Femina Miss India World 2026 winner card → [Awards](04_Awards.md).
 
 ---
@@ -98,9 +98,9 @@ Coverage highlighted **Tides of Time: Bharat’s History through Murals in Parli
 - Author: **Yáng Shuāng-zǐ**; translator: **Lin King**.
 - Full award card → [Awards](04_Awards.md).
 
-### Soft Indian book note
+### Political & Policy Memoirs
 
-- Coverage named **Apnapan: Narendra Modi Sang Mere Anubhav** by **Shivraj Singh Chouhan** (Agriculture Minister). Keep only as a soft personality–book hybrid.
+- Coverage named **Apnapan: Narendra Modi Sang Mere Anubhav** by **Shivraj Singh Chouhan** (Agriculture Minister). Noted as a prominent political memoir.
 
 ---
 
@@ -116,11 +116,11 @@ Coverage highlighted the memoir **The Second Orbit: Belief of a Man… Dreams of
 - He is remembered as the first Indian citizen to go to the **International Space Station** (Axiom-4 mission).
 - The book covers his path from IAF fighter pilot to astronaut.
 
-### Soft culture book
+### Regional Folk Culture & Musicology Publications
 
 - **Sanskritir Ratna Bhandar: Bhaowaiyar Itibritto** (English idea: Bhawaiya cultural history) by Dr Jayanta Kumar Roy and Sangita Roy — folk music of North Bengal / Assam.
 
-### Soft film festival
+### Mumbai International Film Festival (MIFF)
 
 - **19th Mumbai International Film Festival (MIFF)** for non-feature films. Details → [National](06_National_Events_Infrastructure.md).
 
@@ -128,11 +128,11 @@ Coverage highlighted the memoir **The Second Orbit: Belief of a Man… Dreams of
 
 ## July 2026
 
-### Soft National Film Awards culture fact
+### National Film Awards Cultural Dimension
 
 July award compilations recycled Best Film / Actor / Actress names from the National Film Awards cycle. Confirm the official PIB list before locking any one film as “Best Feature”.
 
-### Soft sports–culture crossover
+### Cultural Mascots of Global Sporting Events
 
 Commonwealth Games cultural branding (Glasgow unicorn mascot **Finnie**) sits under [Sports](14_Sports.md).
 
@@ -152,7 +152,7 @@ Independence Day 2026 marked **150 years** of the national song **Vande Mataram*
 - Equal honour with the National Anthem was affirmed in **1950**.
 - First official Red Fort I-Day band performance of the song in 2026.
 
-### Soft beauty / pageant culture
+### National & International Pageants
 
 Miss Universe India 2026 winner card → [Awards](04_Awards.md).
 
@@ -322,7 +322,7 @@ D. Only 1
 
 **Logic:** Tides of Time / Sudha Murty Parliament murals book.
 
-**Ans: C.** Soft book–ceremony fact. Trap: assigning a wrong Cabinet author.
+**Ans: C.** Official book launch and ceremony timeline. Trap: assigning a wrong Cabinet author.
 
 </details>
 
@@ -425,7 +425,7 @@ D. 1, 2 and 3
 
 **Q8.** Which of the following statements is/are correct?
 
-1. Apnapan: Narendra Modi Sang Mere Anubhav by Shivraj Singh Chouhan is a soft book note.
+1. Apnapan: Narendra Modi Sang Mere Anubhav by Shivraj Singh Chouhan is a prominent autobiographical publication.
 2. It won the International Booker Prize.
 
 Select the correct answer from the code given below:
@@ -438,9 +438,9 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Apnapan soft Chouhan book.
+**Logic:** Union Minister publications and memoirs.
 
-**Ans: D.** Soft only.
+**Ans: D.** Literary and cultural milestones.
 
 </details>
 
@@ -448,7 +448,7 @@ D. Only 1
 
 **Q9.** Which of the following statements is/are correct?
 
-1. Sanskritir Ratna Bhandar… Bhawaiya cultural history appears as soft culture book.
+1. Sanskritir Ratna Bhandar… Bhawaiya cultural history documents regional folk music traditions.
 2. It is linked with North Bengal / Assam folk music.
 
 Select the correct answer from the code given below:
@@ -461,7 +461,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Bhawaiya cultural history soft.
+**Logic:** Folk music and regional ethnomusicology.
 
 **Ans: C.** Both true.
 
@@ -472,7 +472,7 @@ D. Only 1
 **Q10.** Which of the following statements is/are correct?
 
 1. India participation messaging for 61st Venice Biennale appeared in February coverage.
-2. Magh Mela 2026 in UP may appear as soft culture/management CA.
+2. Magh Mela 2026 in UP forms an essential part of UP state cultural events.
 
 Select the correct answer from the code given below:
 
@@ -484,7 +484,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Venice Biennale soft Feb.
+**Logic:** International cultural and artistic pavilions.
 
 **Ans: C.** Both true.
 
@@ -589,7 +589,7 @@ D. Only 1
 **Q15.** Which of the following statements is/are correct?
 
 1. Homebound mentioned in Oscar International Feature conversation.
-2. MIFF 19th Mumbai International Film Festival for non-feature films soft note.
+2. MIFF 19th Mumbai International Film Festival for non-feature films and documentaries.
 
 Select the correct answer from the code given below:
 
@@ -601,7 +601,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Homebound Oscar soft.
+**Logic:** Indian cinematic submissions to global festivals.
 
 **Ans: C.** Both true.
 

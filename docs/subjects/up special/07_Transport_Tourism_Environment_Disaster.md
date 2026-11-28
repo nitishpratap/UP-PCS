@@ -128,6 +128,7 @@ Uttar Pradesh possesses one of the largest concentrations of **Ramsar Wetlands o
 | **11. Shekha Jheel** | **Aligarh District** | Designated Wetland / Ramsar Track | **25 ha** | • Fresh-water perennial lake adjacent to Upper Ganga Canal; sanctuary for winter migratory ducks. |
 | **12. Patna Bird Sanctuary** | **Etah District** (Jalesar) | Designated Wetland / Wildlife Sanctuary | **109 ha** | • Notified sanctuary famous for dense water lily (*Kamal*) growth and massive congregation of wintering migratory birds. |
 | **13. Surha Tal (Jai Prakash Narayan Bird Sanctuary)** | **Ballia District** | **5 June 2026** (World Environment Day) | **3,432 ha** | • Meandering floodplain oxbow lake near the Ganga-Saryu confluence; **India's 100th Ramsar Site**. |
+| **14. Sauj Jheel** | **Mainpuri District** | **2026** | **200 ha** | • Vital freshwater avian wetland along the Central Asian Flyway; brings UP's official Ramsar tally to 14 (second-highest in India after Tamil Nadu's 16). |
 
 ---
 
@@ -829,4 +830,3 @@ D. Marsh Crocodile
 | Mixing Absolute vs % ranks | Match the stem metric first |
 
 ---
-

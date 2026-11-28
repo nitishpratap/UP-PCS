@@ -1336,4 +1336,3 @@ D. Investment plans in other countries
 | Blue carbon = petroleum carbon | **Ocean/coastal** ecosystems |
 
 ---
-

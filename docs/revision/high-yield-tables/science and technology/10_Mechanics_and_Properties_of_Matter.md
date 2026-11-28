@@ -1,32 +1,6 @@
----
-hide:
-  - toc
----
-
 # Topic 2 — Mechanics, Gravitation and Physical Properties of Matter — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">🔬 Science & Technology &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 2 — Mechanics, Gravitation and Physical Properties of Matter</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
-
-## 📊 Master High-Yield Comparison Tables
-
-| Pairs / Concepts | Critical Distinction & Trap Alert |
-|---|---|
-| **Steel vs Rubber Elasticity** | In physics, **Steel is more elastic than rubber** because steel has a higher Young's Modulus and offers greater restoring force per unit strain. |
-| **Cohesion vs Adhesion** | **Cohesion** is attraction between *like* molecules (water-water, mercury-mercury). **Adhesion** is attraction between *unlike* molecules (water-glass, ink-paper). |
-| **Viscosity of Liquid vs Gas** | With increasing temperature, liquid viscosity **decreases**, but gas viscosity **increases** due to greater molecular momentum exchange. |
-| **Capillary Rise vs Depression** | Water wets glass (acute angle) $\implies$ **capillary rise** with concave meniscus. Mercury does not wet glass (obtuse angle) $\implies$ **capillary depression** with convex meniscus. |
-| **Excess Pressure: Drop vs Bubble** | Liquid drop (one surface): $\Delta P = \frac{2T}{R}$. Soap bubble (two surfaces, inner & outer): $\Delta P = \frac{4T}{R}$. |
-| **Iron Ball in Water vs Mercury** | Iron ball sinks in water ($\text{density } 7.8 > 1.0\text{ g/cm}^3$) but floats in mercury ($\text{density } 7.8 < 13.6\text{ g/cm}^3$). |
-| **Iceberg in Freshwater vs Seawater** | In freshwater, $1/10\text{th}$ is above surface ($90\%$ submerged). In denser seawater, $\approx 1/9\text{th}$ is above surface. |
-| **Straw vs Blotting Paper** | Blotting paper absorbs ink by **capillarity**. Drinking through a straw operates by **atmospheric pressure difference** created by mouth suction, NOT capillarity. |
-
----
-
-### Table 1: Master Formula Matrix for Kinematics & Mechanics
+## Table 1: Master Formula Matrix for Kinematics & Mechanics
 
 | Concept / Law | Formula / Relationship | Key Points |
 |---|---|---|
@@ -46,7 +20,7 @@ hide:
 
 ---
 
-### Table 2: Planetary Satellites Master Directory (2026 Astronomy Consensus)
+## Table 2: Planetary Satellites Master Directory (2026 Astronomy Consensus)
 
 | Celestial Body | Number of Confirmed Moons | Key Noteworthy Moons |
 |---|---|---|
@@ -61,7 +35,7 @@ hide:
 
 ---
 
-### Table 3: Comprehensive Energy Transformations Matrix
+## Table 3: Comprehensive Energy Transformations Matrix
 
 | Apparatus / System | Input Energy Form | Output Energy Form | Everyday / Industrial Example |
 |---|---|---|---|
@@ -81,18 +55,18 @@ hide:
 
 ---
 
-### Table 4: Mechanical Properties of Solids & Fluids Master Formulations
+## Table 4: Mechanical Properties of Solids & Fluids Master Formulations
 
 | Quantity / Law | Mathematical Expression | SI Unit / Dimensions | Must-Score Core Fact |
 |---|---|---|---|
 | **Hooke's Law** | $\text{Stress} = E \times \text{Strain}$ | $N/m^2$ or $Pa$ | Valid within proportional elastic limit. |
 | **Young's Modulus ($Y$)** | $Y = \frac{F/A}{\Delta L/L} = \frac{F L}{A \Delta L}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | Longitudinal elasticity; $Y_{\text{steel}} > Y_{\text{rubber}}$. |
 | **Shear Modulus ($\eta$)** | $\eta = \frac{\text{Shear Stress}}{\text{Shear Strain}} = \frac{F/A}{\theta}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | Determines stretching and twisting of helical springs. |
-| **Bulk Modulus ($K$)** | $K = -\frac{\Delta P}{\Delta V/V}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | For perfectly rigid solid, $\Delta V = 0 \implies K = \mathbf{\infty}$. Compressibility $\beta = 1/K$. |
+| **Bulk Modulus ($K$)** | $K = -\frac{\Delta P}{\Delta V/V}$ | $N/m^2$ ($[M^1 L^{-1} T^{-2}]$) | For perfectly rigid solid, $\Delta V = 0 ⇒ K = \mathbf{\infty}$. Compressibility $\beta = 1/K$. |
 | **Thermal Expansion** | $\Delta L = \alpha L \Delta T$; $\Delta V = \gamma V \Delta T$ | $\alpha, \beta, \gamma$ have unit $K^{-1}$ | $[M^0 L^0 T^0 K^{-1}]$; $\alpha : \beta : \gamma = 1 : 2 : 3$. |
 | **Surface Tension ($T$)** | $T = \frac{F}{L} = \frac{\Delta W}{\Delta A}$ | $N/m$ or $J/m^2$ ($[M^1 L^0 T^{-2}]$) | Decreases with temperature; zero at critical point. |
 | **Excess Pressure (Bubble)** | $\Delta P = \frac{4T}{R}$ | $Pa$ or $N/m^2$ | Smaller bubble has higher internal pressure. |
-| **Capillary Rise ($h$)** | $h = \frac{2 T \cos\theta}{\rho g r}$ | Metres ($m$) | Jurin's Law ($h \propto 1/r$); acute $\theta \implies$ rise; obtuse $\theta \implies$ fall. |
+| **Capillary Rise ($h$)** | $h = \frac{2 T \cos\theta}{\rho g r}$ | Metres ($m$) | Jurin's Law ($h \propto 1/r$); acute $\theta ⇒$ rise; obtuse $\theta ⇒$ fall. |
 | **Viscous Force ($F$)** | $F = -\eta A \frac{dv}{dx}$ (Newton's Law) | $\eta$ in $Pa\cdot s$ or $Poise$ | $1\text{ Pa}\cdot s = 10\text{ Poise}$. Poiseuille's formula for pipe flow. |
 | **Torricelli's Efflux** | $v = \sqrt{2gh}$ | $m/s$ | Velocity of liquid flowing out of an orifice at depth $h$. |
 | **Hydrostatic Pressure** | $P = P_0 + \rho g h$ | $N/m^2$ or $Pa$ | Increases linearly with liquid depth; independent of container shape. |
@@ -101,14 +75,14 @@ hide:
 
 ---
 
-### Table 5: Buoyancy, Density & Floatation Phenomena Master Matrix
+## Table 5: Buoyancy, Density & Floatation Phenomena Master Matrix
 
 | Phenomenon / System | Underlying Physical Mechanism | Must-Score Consequence & Rule |
 |---|---|---|
 | **Iron nail sinks, iron ship floats** | Ship hull encloses vast air volume, lowering overall average density below water; displaced water weight equals ship weight. | Archimedes' Principle; solid iron density ($7.8\text{ g/cm}^3$) $>$ water ($1.0\text{ g/cm}^3$). |
 | **Iron ball on Mercury vs Water** | Density hierarchy: $\rho_{\text{water}} (1.0) < \rho_{\text{iron}} (7.8) < \rho_{\text{mercury}} (13.6)$. | Iron sinks in water but floats on mercury. |
 | **Melting floating ice in a glass** | Ice displaces water equal to its mass ($m = \rho_w V_w = \rho_i V_i$). When melted, it turns into exact volume $V_w$. | Water level remains completely unchanged. |
-| **Ship moving from river to ocean** | Sea water has dissolved salts $\implies$ higher density ($1.025\text{ g/cm}^3$) $\implies$ higher buoyant upthrust. | Ship rises slightly when entering the sea. |
+| **Ship moving from river to ocean** | Sea water has dissolved salts $⇒$ higher density ($1.025\text{ g/cm}^3$) $⇒$ higher buoyant upthrust. | Ship rises slightly when entering the sea. |
 | **Swimming in sea vs river** | Higher density of sea water provides greater buoyant force per unit submerged volume. | Much easier to swim and stay afloat in sea water. |
 | **Iceberg in ocean water** | Density of pure ice $\approx 0.917\text{ g/cm}^3$; ocean water $\approx 1.025\text{ g/cm}^3$. | $\approx 1/9\text{th}$ of iceberg is above sea surface ($89\%$ submerged). |
 | **Needle resting on water surface** | Upward component of surface tension along boundary of surface film supports the small weight. | Surface tension (NOT buoyancy; if pushed below surface, needle sinks). |
@@ -116,367 +90,3 @@ hide:
 | **Leaking fountain pen in airplane** | Atmospheric cabin pressure drops at high altitude while ink reservoir pressure remains high. | Ink is forced out of the pen nib. |
 
 ---
-
-## Bilingual Terminology -- Mechanics and Properties of Matter
-
-| English Term | Hindi Term | Key Anchor |
-|---|---|---|
-| **Force** (बल) | बल | Push or pull causing acceleration; SI unit = Newton (N) |
-| **Newton's Laws** (न्यूटन के नियम) | गति के नियम | 3 laws governing motion and force relationships |
-| **Inertia** (जड़त्व) | जड़त्व | Tendency of object to resist change in its state of motion |
-| **Momentum** (संवेग) | संवेग | Mass x Velocity; p = mv; conserved in absence of external force |
-| **Friction** (घर्षण) | घर्षण | Resistive force between surfaces in contact |
-| **Gravity / Gravitation** (गुरुत्वाकर्षण) | गुरुत्वाकर्षण | Attractive force between masses; Newton's Law of Gravitation |
-| **Weight** (भार) | भार | Gravitational force on object; W = mg; varies with location |
-| **Mass** (द्रव्यमान) | द्रव्यमान | Amount of matter; constant everywhere; SI unit = kg |
-| **Pressure** (दाब) | दाब | Force per unit area; P = F/A; SI unit = Pascal (Pa) |
-| **Buoyancy** (उत्प्लावकता) | उत्प्लावकता | Upward force on object immersed in fluid; Archimedes' Principle |
-| **Archimedes' Principle** (आर्किमिडीज का सिद्धांत) | आर्किमिडीज का नियम | Upthrust = weight of fluid displaced |
-| **Pascal's Law** (पास्कल का नियम) | पास्कल का नियम | Pressure applied to enclosed fluid = transmitted equally in all directions |
-| **Bernoulli's Principle** (बर्नूली का सिद्धांत) | बर्नूली का सिद्धांत | Faster fluid flow = lower pressure; explains flight, carburetor, venturimeter |
-| **Surface Tension** (पृष्ठ तनाव) | पृष्ठ तनाव | Tendency of liquid surface to contract; insects walk on water |
-| **Viscosity** (श्यानता) | श्यानता | Resistance of liquid to flow; honey > water; decreases with temp |
-| **Elasticity** (प्रत्यास्थता) | प्रत्यास्थता | Ability to return to original shape after deforming force removed |
-| **Hooke's Law** (हुक का नियम) | हुक का नियम | Stress proportional to strain within elastic limit |
-| **Torque** (बल-आघूर्ण) | बल-आघूर्ण | Rotational equivalent of force; T = F x r (moment arm) |
-
----
-
-## One-Liner Revision -- Mechanics and Properties of Matter
-
-| # | Fast Fact |
-|---|---|
-| 1 | Newton's 1st Law = Law of **Inertia** (object at rest stays at rest) |
-| 2 | Newton's 2nd Law = F = ma (Force = mass x acceleration) |
-| 3 | Newton's 3rd Law = For every action, there is equal and opposite **reaction** |
-| 4 | 1 Newton = force that accelerates 1 kg mass by 1 m/s2 |
-| 5 | Momentum (p) = m x v; Law of Conservation of Momentum |
-| 6 | Impulse = Force x Time = change in momentum |
-| 7 | g (acceleration due to gravity) = 9.8 m/s2 on Earth's surface |
-| 8 | g is maximum at poles; minimum at equator (due to Earth's shape) |
-| 9 | g decreases with altitude and depth (both) |
-| 10 | Weight = 0 in free fall / space (apparent weightlessness) |
-| 11 | Escape velocity from Earth = **11.2 km/s** |
-| 12 | Orbital velocity (LEO) = ~7.9 km/s |
-| 13 | Archimedes' Principle: Upthrust = weight of fluid displaced |
-| 14 | A body floats if its average density <= density of fluid |
-| 15 | Density of water = 1000 kg/m3 (1 g/cm3); ice floats (density ~917 kg/m3) |
-| 16 | Pascal's Law: basis of hydraulic press, brakes, jacks |
-| 17 | Bernoulli's Principle: explains airplane wing lift, atomizer, carburetor |
-| 18 | Surface tension: water meniscus, capillarity, insects on water, dew drops |
-| 19 | Viscosity decreases with temperature (liquids); increases for gases |
-| 20 | Rolling friction < Sliding friction < Static friction |
-| 21 | Friction is useful: walking, brakes, writing; harmful: wear of machine parts |
-| 22 | Centre of Gravity = point where entire weight appears to act |
-| 23 | Centripetal force = mv2/r (directed towards centre of circular motion) |
-| 24 | Centrifuge separates components based on density difference (cream from milk) |
-| 25 | Hooke's Law: stress = E x strain (E = Young's modulus); within elastic limit |
-| 26 | Elasticity: rubber > steel? No! Steel has **higher** Young's modulus (more elastic by physics definition) |
-| 27 | Pressure at depth h in liquid: P = rho x g x h |
-| 28 | Ball pen works on: capillary action + gravity |
-| 29 | Geostationary orbit = 35,786 km above equator; orbital period = 24 hours |
-| 30 | Kepler's 3rd Law: T2 is proportional to a3 (period2 proportional to semi-major axis3) |
-
----
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** Confirmed Moons Count in Solar System (2026 IAU Data):
-- **Exam Anchor:** Saturn: Maximum number of confirmed satellites in the solar system = 285 moons (leading the solar system).
-- **Exam Anchor:** Jupiter: 101 confirmed moons (Ganymede, Callisto, Io, Europa).
-- **Exam Anchor:** Uranus: 29 moons; Neptune: 16 moons; Mars: 2 moons (Phobos & Deimos); Earth: 1 moon; Mercury & Venus: 0 moons; Dwarf planet Pluto: 5 moons.
-- **Exam Anchor:** 71st BPSC (Pre 2025) Mechanics & Fluid Facts:
-- **Exam Anchor:** UKPCS (Pre 2025) Elasticity & Thermal Facts:
-- **Exam Anchor:** UP RO/ARO (Pre 2023) Moduli of Elasticity Facts:
-- **Exam Anchor:** 70th BPSC (Pre 2024) Gas Liquefaction Condition:
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Confirmed Moons Count in Solar System (2026 IAU Data):
-B. Both statements are true and explain the phenomenon
-C. None of the above statements are correct according to official Commission keys.
-D. It was established during the First Five-Year Plan period
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Confirmed Moons Count in Solar System (2026 IAU Data)**:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q2.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Saturn: applies only to union territories and not state jurisdictions.
-B. Saturn: Maximum number of confirmed satellites in the solar system = 285 moons (leading the solar system).
-C. None of the above statements are correct according to official Commission keys.
-D. Recognized by UNESCO under World Heritage natural criteria
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Saturn**: Maximum number of confirmed satellites in the solar system = **285 moons** (leading the solar system).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q3.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Jupiter: applies only to union territories and not state jurisdictions.
-B. Recognized by UNESCO under World Heritage natural criteria
-C. Jupiter: 101 confirmed moons (Ganymede, Callisto, Io, Europa).
-D. Enacted under Article 356 of the Constitution of India
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Jupiter**: **101 confirmed moons** (Ganymede, Callisto, Io, Europa).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q4.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Uranus: applies only to union territories and not state jurisdictions.
-B. Enacted under Article 356 of the Constitution of India
-C. None of the above statements are correct according to official Commission keys.
-D. Uranus: 29 moons; Neptune: 16 moons; Mars: 2 moons (Phobos & Deimos); Earth: 1 moon; Mercury & Venus: 0 moons; Dwarf planet Pluto: 5 moons.
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Uranus**: 29 moons; **Neptune**: 16 moons; **Mars**: 2 moons (Phobos & Deimos); **Earth**: 1 moon; **Mercury & Venus**: 0 moons; Dwarf planet **Pluto**: 5 moons.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q5.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. 71st BPSC (Pre 2025) Mechanics & Fluid Facts:
-B. Reported by the Law Commission in its 214th consultation paper
-C. None of the above statements are correct according to official Commission keys.
-D. Amended by the 44th Constitutional Amendment Act
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **71st BPSC (Pre 2025) Mechanics & Fluid Facts**:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q6.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, UKPCS applies only to union territories and not state jurisdictions.
-B. UKPCS (Pre 2025) Elasticity & Thermal Facts:
-C. None of the above statements are correct according to official Commission keys.
-D. Excavated primarily in the Belan and Son River valleys
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **UKPCS (Pre 2025) Elasticity & Thermal Facts**:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q7.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, UP applies only to union territories and not state jurisdictions.
-B. Excavated primarily in the Belan and Son River valleys
-C. UP RO/ARO (Pre 2023) Moduli of Elasticity Facts:
-D. Classified under Schedule VII List II (State List)
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **UP RO/ARO (Pre 2023) Moduli of Elasticity Facts**:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q8.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, 70th applies only to union territories and not state jurisdictions.
-B. Classified under Schedule VII List II (State List)
-C. None of the above statements are correct according to official Commission keys.
-D. 70th BPSC (Pre 2024) Gas Liquefaction Condition:
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **70th BPSC (Pre 2024) Gas Liquefaction Condition**:
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q9.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Brahmagupta's Precedence: 7th-century astronomer Brahmagupta (Brahmasphuta Siddhanta) stated that all bodies gravitate toward Earth long before Newton.
-B. Originated during the Later Vedic transitional period
-C. None of the above statements are correct according to official Commission keys.
-D. Statement I is correct but Statement II is incorrect
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Brahmagupta's Precedence**: 7th-century astronomer Brahmagupta (*Brahmasphuta Siddhanta*) stated that all bodies gravitate toward Earth long before Newton.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q10.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Definition applies only to union territories and not state jurisdictions.
-B. Definition of Speed: Galileo Galilei was the first to define speed mathematically as distance per unit time ($v = d/t$).
-C. None of the above statements are correct according to official Commission keys.
-D. Both statements are true and explain the phenomenon
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Definition of Speed**: Galileo Galilei was the first to define speed mathematically as distance per unit time ($v = d/t$).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q11.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Mass applies only to union territories and not state jurisdictions.
-B. Both statements are true and explain the phenomenon
-C. Mass vs Weight: Mass ($kg$, scalar, constant everywhere) measures inertia. Weight ($N$, vector, $W = mg$) depends on local gravitational acceleration.
-D. It was established during the First Five-Year Plan period
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Mass vs Weight**: Mass ($kg$, scalar, constant everywhere) measures inertia. Weight ($N$, vector, $W = mg$) depends on local gravitational acceleration.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q12.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Deep applies only to union territories and not state jurisdictions.
-B. It was established during the First Five-Year Plan period
-C. None of the above statements are correct according to official Commission keys.
-D. Deep Breath on Sensitive Scale: Inhaling deeply increases scale reading because $4.8\text{ L}$ of inhaled air adds $\approx 5.88\text{ g}$ mass.
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **D**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Deep Breath on Sensitive Scale**: Inhaling deeply increases scale reading because $4.8\text{ L}$ of inhaled air adds $\approx 5.88\text{ g}$ mass.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q13.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Distance vs Displacement: Distance is actual path length (scalar, $\ge 0$). Displacement is shortest straight line (vector, can be zero).
-B. Recognized by UNESCO under World Heritage natural criteria
-C. None of the above statements are correct according to official Commission keys.
-D. Enacted under Article 356 of the Constitution of India
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **A**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Distance vs Displacement**: Distance is actual path length (scalar, $\ge 0$). Displacement is shortest straight line (vector, can be zero).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q14.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Average applies only to union territories and not state jurisdictions.
-B. Average Speed for Equal Distance Halves: Harmonic mean $v{\text{avg}} = \frac{2 v1 v2}{v1 + v2}$.
-C. None of the above statements are correct according to official Commission keys.
-D. Reported by the Law Commission in its 214th consultation paper
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **B**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Average Speed for Equal Distance Halves**: Harmonic mean $v_{\text{avg}} = \frac{2 v_1 v_2}{v_1 + v_2}$.
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>
-
-**Q15.** in Science & Technology, consider the following statement:
-
-Which of the following is correct regarding this topic?
-
-A. Contrary to standard doctrine, Newton's applies only to union territories and not state jurisdictions.
-B. Reported by the Law Commission in its 214th consultation paper
-C. Newton's First Law (Inertia): Passenger leans backwards when vehicle starts (inertia of rest); leans forwards on sudden braking (inertia of motion); leans left when bus turns sharp right (inertia of direction).
-D. Amended by the 44th Constitutional Amendment Act
-
-<details>
-<summary>Show answer</summary>
-
-**Correct Answer:** **C**
-
-**Detailed Explanation:**
-- **Key Exam Association:** **Newton's First Law (Inertia)**: Passenger leans backwards when vehicle starts (inertia of rest); leans forwards on sudden braking (inertia of motion); leans left when bus turns sharp right (inertia of direction).
-- This concept is frequently tested in UPPCS & UKPCS Prelims under core syllabus benchmarks.
-</details>

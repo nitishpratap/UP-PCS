@@ -123,7 +123,7 @@ The Union Budget spoke about making India stronger in sports goods manufacturing
 - Do not confuse the new Budget mission language with an old Khelo India Youth Games edition.
 - Keep sports goods manufacturing as an industry-plus-sports fact.
 
-### Soft UP sports note
+### Uttar Pradesh Motorsports & Sports Infrastructure
 
 Some February compilations spoke about a possible return of big bike racing events to **Buddh International Circuit**. Add a hard date only when the calendar is confirmed.
 
@@ -214,7 +214,7 @@ The **first** Khelo India Tribal Games concluded. Host state in coverage: **Chha
 - Mascot: **Morveer**.
 - Top medal tally in coverage: **Karnataka**.
 
-### Soft sports notes
+### Domestic League Highlights & Records
 
 - IPL 2026 season created several record headlines in compilations (fastest milestones / big chase). Add a named record only when a stem needs one exact player fact.
 - Para archery: **Payal Nag** was covered as the first quadruple amputee to win a World Para Archery Series Final championship event in Bangkok.
@@ -246,7 +246,7 @@ The **first** Khelo India Tribal Games concluded. Host state in coverage: **Chha
 - **Virat Kohli** scored an unbeaten **75** and hit the winning six; Player of the Match in coverage.
 - RCB became only the **third** team to win back-to-back IPL titles after **Chennai Super Kings** and **Mumbai Indians**.
 
-### Soft IPL season records
+### Premier League Milestones & Youth Records
 
 - Young Rajasthan Royals batter **Vaibhav Sooryavanshi** broke the single-season sixes record in coverage (**65** sixes).
 - Keep other record names only if a stem asks for them.
@@ -381,7 +381,7 @@ The **23rd** Commonwealth Games ended in **Glasgow, Scotland**. **Australia** to
 - Boxing haul: **10** medals including **7** golds (most by any nation in boxing at one Games in coverage).
 - Armed forces athletes contributed strongly; Army alone won **16** medals (8 gold) in Defence Ministry felicitations.
 
-### Soft individual feats
+### Commonwealth Games Weightlifting Feats
 
 - **Mirabai Chanu** — third successive Commonwealth Games weightlifting gold (second Indian with three successive golds in coverage).
 - **Gulveer Singh** — first Indian track athlete with two individual medals at one Commonwealth Games in coverage.
@@ -436,7 +436,7 @@ The **Asian Games 2026** were staged in the **Aichi–Nagoya** region of **Japan
 - **Kabaddi double gold:** both Indian **men’s** and **women’s** teams beat **Iran** in the finals (scores in coverage: men **40–34**, women **37–34**).
 - Other early golds in coverage: **women’s cricket**; **10m air pistol mixed team** (**Kamaljeet** and **Suruchi Singh**).
 - Historic athletics: **Sawan Barwal** won **silver** in the men’s marathon with a national record about **2:11:37** — first Indian man in decades to medal in this event at the Asian Games.
-- Soft athletics: **Tajinderpal Singh Toor** took shot-put **silver**; **Prachi Choudhary** took **400 m bronze**.
+- Athletics: **Tajinderpal Singh Toor** took shot-put **silver**; **Prachi Choudhary** took **400 m bronze**.
 - Mid-Games tally in late-September coverage sat near **30** medals (**4** gold / **12** silver / **14** bronze) — revise the **final** tally after the Games close; do not treat a mid-Games number as final forever.
 
 !!! trap
@@ -940,7 +940,7 @@ D. 1, 2 and 3
 <details>
 <summary>Show answer</summary>
 
-**Logic:** T20 final scoreboard soft.
+**Logic:** Tournament match records and individual scores.
 
 **Ans: A.** Ahmedabad.
 
@@ -987,7 +987,7 @@ D. Only 1
 <details>
 <summary>Show answer</summary>
 
-**Logic:** Ellyse Perry multi-trophy soft.
+**Logic:** Multidisciplinary sports achievements.
 
 **Ans: C.** Both true.
 

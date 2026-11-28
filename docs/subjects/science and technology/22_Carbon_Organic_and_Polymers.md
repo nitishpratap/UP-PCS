@@ -21,7 +21,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 | **2025–2026** | **Biodegradable Plastics & Biopolymers** | Mandatory phase-out of single-use petroleum-based plastics in India under Plastic Waste Management Rules. Accelerated adoption of **PLA (Polylactic Acid)** derived from fermented corn starch and **PHBV (Poly-$\beta$-hydroxybutyrate-co-$\beta$-hydroxyvalerate)**, which degrade into natural bio-assimilable $CO_2$ and $H_2O$ via bacterial action within 180 days. |
 | **2024** | **UPPCS Prelims 2024** | Direct question on **Rayon Origin**: Keyed that Rayon is a **regenerated cellulose fibre** obtained by chemically treating natural wood pulp or cotton linters. The option "modified starch" is an established distractor. |
 | **2022** | **UPPCS Prelims 2022** | Polymer Class Matching: Identified **Neoprene** strictly as a synthetic **elastomer** (synthetic rubber), not a thermoplastic. Confirmed **Fibroin** is the natural structural protein of silk, not a synthetic polymer. |
-| **2020** | **UPPCS Prelims 2020** | Tested the **Chronological Discovery Order of Carbon & Synthetic Materials**: **Kevlar (1965)** $\to$ **Fullerenes ($C_{60}$, 1985)** $\to$ **Carbon Nanotubes (1991)** $\to$ **Graphene (2004)** $\to$ **Black Gold (2019)**. |
+| **2020** | **UPPCS Prelims 2020** | Tested the **Chronological Discovery Order of Carbon & Synthetic Materials**: **Kevlar (1965)** $→$ **Fullerenes ($C_{60}$, 1985)** $→$ **Carbon Nanotubes (1991)** $→$ **Graphene (2004)** $→$ **Black Gold (2019)**. |
 | **2019** | **UPPCS Prelims 2019** | Highlighted **Kevlar** as a high-strength aromatic polyamide (aramid fibre) utilized in bulletproof vests and lightweight armor due to its high tensile strength-to-weight ratio ($5\times$ steel). |
 
 ---
@@ -41,7 +41,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 7. **Ethylene / Ethene ($C_2H_4$)**: The only gaseous **plant hormone** that naturally promotes fruit ripening and leaf abscission; also serves as the chemical monomer for manufacturing polyethylene/polythene.
 8. **Alkynes** ($C_n H_{2n-2}$): Unsaturated hydrocarbons containing at least one carbon-carbon triple bond ($C \equiv C$).
 9. **Acetylene / Ethyne ($C_2H_2$)**: Burns in pure oxygen to produce an intensely hot **Oxy-acetylene flame ($\approx 3200^\circ\text{C}$)** used for industrial cutting and welding of steel.
-10. **Artificial Fruit Ripening**: Industrial ripening often uses **Calcium Carbide ($CaC_2$)**, which reacts with atmospheric moisture to release acetylene gas ($CaC_2 + 2H_2O \to Ca(OH)_2 + C_2H_2 \uparrow$). *Must-Score*: Commercial calcium carbide typically contains toxic trace impurities of arsenic hydride (arsine, $AsH_3$) and phosphorus hydride (phosphine, $PH_3$), leading FSSAI to ban its use in food trade.
+10. **Artificial Fruit Ripening**: Industrial ripening often uses **Calcium Carbide ($CaC_2$)**, which reacts with atmospheric moisture to release acetylene gas ($CaC_2 + 2H_2O → Ca(OH)_2 + C_2H_2 \uparrow$). *Must-Score*: Commercial calcium carbide typically contains toxic trace impurities of arsenic hydride (arsine, $AsH_3$) and phosphorus hydride (phosphine, $PH_3$), leading FSSAI to ban its use in food trade.
 11. **Benzene ($C_6H_6$)**: The archetypal aromatic hydrocarbon. Proposed by August Kekulé in 1865 as a planar hexagonal ring of 6 $sp^2$ carbon atoms with alternating double bonds. Thermodynamically stabilized by resonance with a delocalized cloud of $6\pi$ electrons complying with **Hückel's Rule ($4n+2$ $\pi$-electrons, where $n=1$)**.
 12. **Allotropes of Carbon**: Pure elemental carbon exists as crystalline allotropes (**Diamond, Graphite, Fullerenes, Carbon Nanotubes, Graphene**) and amorphous forms (Coal, Charcoal, Lampblack/Carbon Black, Coke).
 13. **Diamond**: Each carbon is $sp^3$ hybridized and bonded tetrahedrally to 4 other carbons in a rigid 3D framework ($C-C$ bond length $1.54\text{ \AA}$). It is the hardest known natural substance (Mohs 10), an electrical insulator, but an exceptional thermal conductor.
@@ -52,7 +52,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 18. **Graphene**: Isolated in 2004 by Andre Geim and Konstantin Novoselov at Manchester University using adhesive tape exfoliation of graphite (Nobel Prize in Physics, 2010). A single atom-thick, two-dimensional honeycomb sheet of $sp^2$ carbon; nearly transparent ($97.7\%$ light transmission), ballistic electron conductor, and over $100\text{ times}$ stronger than structural steel.
 19. **Black Gold**: Synthesized in 2019 by scientists at the Tata Institute of Fundamental Research (TIFR, Mumbai) by rearranging the inter-nanoparticle spacing of gold nanoparticles; absorbs visible and near-infrared solar light, acting as a solar water desalination absorber and $CO_2$ conversion catalyst.
 20. **Chronology of Landmark Advanced Materials**:
-    $$\text{Kevlar (1965)} \to \text{Fullerenes (1985)} \to \text{Carbon Nanotubes (1991)} \to \text{Graphene (2004)} \to \text{Black Gold (2019)}$$
+    $$\text{Kevlar (1965)} → \text{Fullerenes (1985)} → \text{Carbon Nanotubes (1991)} → \text{Graphene (2004)} → \text{Black Gold (2019)}$$
 21. **Polymer**: A high-molecular-weight macromolecule formed by the repetitive chemical linkage of small, reactive monomer molecules ($M_w \approx 10^3\text{ to }10^7\text{ u}$).
 22. **Addition (Chain-Growth) Polymers**: Formed by the repeated addition of unsaturated monomer units (containing $C=C$ or $C \equiv C$) without the elimination of any small byproduct molecules (e.g., Polyethylene, Polypropylene, PVC, Polystyrene, Teflon).
 23. **Condensation (Step-Growth) Polymers**: Formed by repeated condensation reactions between bi-functional or poly-functional monomers, accompanied by the **elimination of small byproduct molecules** such as water ($H_2O$), alcohol ($CH_3OH$), or ammonia ($NH_3$) (e.g., Nylon-6,6, Terylene/Dacron, Bakelite, Melamine).
@@ -66,7 +66,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
     - **High-Density Polyethylene (HDPE)**: Polymerized under low pressure ($6–7\text{ atm}$) and moderate temperature ($60–70^\circ\text{C}$) in the presence of a **Ziegler-Natta Catalyst** (triethylaluminium and titanium tetrachloride, $Al(C_2H_5)_3 + TiCl_4$). Consists of linear chains that pack tightly into crystalline structures, providing high density, rigidity, and chemical resistance; used for heavy buckets, dustbins, pipes, and milk crates.
 26. **Polyvinyl Chloride (PVC)**: Formed by the addition polymerization of **Vinyl Chloride ($CH_2=CHCl$)**. An electrical insulator used for drainage pipes, electrical wire coatings, raincoats, and vinyl flooring.
 27. **Teflon (PTFE, Polytetrafluoroethylene)**: Formed by the addition polymerization of **Tetrafluoroethylene ($CF_2=CF_2$)** under high pressure with persulphate catalyst:
-    $$n(CF_2=CF_2) \to [-CF_2-CF_2-]_n$$
+    $$n(CF_2=CF_2) → [-CF_2-CF_2-]_n$$
     Possesses high thermal stability (operating range up to $260^\circ\text{C}$), chemical inertness against boiling aqua regia and strong alkalis, and an exceptionally low coefficient of friction; used as a **non-stick coating on kitchen cookware**, low-friction machinery bearings, and chemical valve gaskets.
 28. **Bakelite (Phenol-Formaldehyde Resin)**: The first fully synthetic commercial plastic, invented in 1907 by Belgian-American chemist **Leo Baekeland**:
     - A **thermosetting cross-linked polymer** formed by the condensation of **Phenol ($C_6H_5OH$)** with **Formaldehyde ($HCHO$)** in the presence of an acid or base catalyst.
@@ -81,7 +81,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 32. **Nylon-6,6**:
     - The first fully synthetic commercial textile fibre, synthesized in 1935 by **Wallace Carothers** at DuPont.
     - A **condensation polyamide** formed by the reaction of **Adipic Acid** ($6\text{ carbons}$, $HOOC-(CH_2)_4-COOH$) with **Hexamethylenediamine** ($6\text{ carbons}$, $H_2N-(CH_2)_6-NH_2$) at $280^\circ\text{C}$ under pressure:
-      $$n HOOC(CH_2)_4COOH + n H_2N(CH_2)_6NH_2 \to [-CO(CH_2)_4CONH(CH_2)_6NH-]_n + 2n H_2O$$
+      $$n HOOC(CH_2)_4COOH + n H_2N(CH_2)_6NH_2 → [-CO(CH_2)_4CONH(CH_2)_6NH-]_n + 2n H_2O$$
     - Joined by peptide-like **amide linkages ($-CO-NH-$)**. High tensile strength, elasticity, and abrasion resistance; used for toothbrush bristles, tyre cords, ropes, climbing gear, and parachutes.
 33. **Nylon-6 (Perlon)**: Formed by the ring-opening polymerization of the cyclic monomer **Caprolactam** (a 7-membered ring containing 6 carbon atoms) when heated with water at $260^\circ\text{C}$.
 34. **Terylene / Dacron (Polyester)**:
@@ -98,7 +98,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 39. **Natural Rubber**:
     - A natural addition polymer extracted from the milky latex of the rubber tree (*Hevea brasiliensis*).
     - Chemically, it is strictly **cis-1,4-polyisoprene**:
-      $$n(CH_2=C(CH_3)-CH=CH_2) \to [-CH_2-C(CH_3)=CH-CH_2-]_n$$
+      $$n(CH_2=C(CH_3)-CH=CH_2) → [-CH_2-C(CH_3)=CH-CH_2-]_n$$
     - Monomer: **Isoprene (2-methyl-1,3-butadiene)**.
     - Because of its all-*cis* stereochemical configuration, polymer chains cannot pack closely and remain coiled, conferring high elasticity. In contrast, the all-*trans* isomer is **Gutta-percha**, which is non-elastic, hard, and crystalline.
 40. **Vulcanization of Rubber**:
@@ -110,7 +110,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 41. **Neoprene (Polychloroprene)**:
     - The first synthetic commercial elastomer (invented at DuPont, 1930).
     - Monomer: **Chloroprene (2-chloro-1,3-butadiene)**:
-      $$n(CH_2=C(Cl)-CH=CH_2) \to [-CH_2-C(Cl)=CH-CH_2-]_n$$
+      $$n(CH_2=C(Cl)-CH=CH_2) → [-CH_2-C(Cl)=CH-CH_2-]_n$$
     - Highly resistant to petroleum oils, greases, gasoline, and atmospheric ozone oxidation; widely used for manufacturing fuel delivery hoses, automotive engine gaskets, conveyor belts, and diving wetsuits.
 42. **Buna-S (SBR, Styrene-Butadiene Rubber)**:
     - A synthetic copolymer formed by the addition polymerization of **75% 1,3-Butadiene and 25% Styrene** in the presence of sodium catalyst ("Bu" = Butadiene, "Na" = Natrium/Sodium catalyst, "S" = Styrene).
@@ -138,7 +138,7 @@ Unique Bonding of Carbon (Catenation, Tetravalency, Hybridization) | Saturated &
 | **Thermoplastic vs. Thermosetting Plastic** | **Thermoplastic**: Linear/branched polymer; **softens on heating and hardens on cooling reversibly** (Polyethylene, PVC, Teflon). Can be remelted and recycled. | **Thermosetting**: 3D cross-linked network; **hardens permanently on initial heating** via chemical cross-links (Bakelite, Melamine). Cannot be remelted; decomposes on overheating. | **Recyclability & Heat Response**: Thermoplastics melt cleanly upon heating and are recyclable; Thermosets do not melt and char without reshaping. |
 | **Elastomer vs. Fibre** | **Elastomer**: Has the **weakest intermolecular forces** (van der Waals); coiled chains with sparse cross-links; stretches and retracts (Rubber, Neoprene). | **Fibre**: Has the **strongest intermolecular forces** (H-bonding, dipole-dipole); linear crystalline chains; high tensile strength, minimal stretch (Nylon, Terylene). | **Intermolecular Force Magnitude**: Elastomers have minimal intermolecular attraction, allowing stretch; Fibres have maximal intermolecular attraction, resisting elongation. |
 | **Rayon vs. Nylon** | **Rayon**: **Semi-synthetic regenerated cellulose fibre** derived chemically from natural wood pulp/cotton. | **Nylon**: **Fully synthetic polyamide fibre** synthesized from petroleum-derived petrochemical monomers (adipic acid + diamine). | **Raw Material Origin**: Rayon requires plant cellulose as its starting backbone; Nylon is synthesized entirely from petrochemical monomers. |
-| **Natural Rubber vs. Neoprene** | **Natural Rubber**: Polymer of hydrocarbon **Isoprene (2-methyl-1,3-butadiene)**; degrades in oil and gasoline. | **Neoprene**: Synthetic polymer of chlorinated monomer **Chloroprene (2-chloro-1,3-butadiene)**; highly resistant to oil and gasoline. | **Chlorine Atom Presence**: Neoprene has a chlorine substituent replacing the methyl group ($CH_3 \to Cl$), which confers superior solvent resistance. |
+| **Natural Rubber vs. Neoprene** | **Natural Rubber**: Polymer of hydrocarbon **Isoprene (2-methyl-1,3-butadiene)**; degrades in oil and gasoline. | **Neoprene**: Synthetic polymer of chlorinated monomer **Chloroprene (2-chloro-1,3-butadiene)**; highly resistant to oil and gasoline. | **Chlorine Atom Presence**: Neoprene has a chlorine substituent replacing the methyl group ($CH_3 → Cl$), which confers superior solvent resistance. |
 | **LDPE vs. HDPE** | **LDPE (Low Density)**: Highly branched chains; prepared at high pressure ($1000–2000\text{ atm}$); flexible, low melting point (squeeze bottles). | **HDPE (High Density)**: Strictly linear chains; prepared at low pressure with **Ziegler-Natta catalyst**; rigid, high melting point (buckets, pipes). | **Chain Branching & Catalyst**: LDPE is branched (free radical, ultra-high pressure); HDPE is linear (Ziegler-Natta catalyst, low pressure). |
 | **Bakelite vs. Melamine** | **Bakelite**: Condensation resin of **Phenol + Formaldehyde**; dark brown/amber color; used for electrical switches and cookware handles. | **Melamine**: Condensation resin of **Melamine (triazine) + Formaldehyde**; light-colored/white; used for unbreakable dinner plates and decorative laminates. | **Monomer Backbone**: Bakelite is phenolic; Melamine uses a nitrogen-rich heterocyclic triazine ring. |
 | **Graphene vs. Fullerene** | **Graphene**: Single **flat 2D planar sheet** of $sp^2$ carbon packed in an open honeycomb lattice. | **Fullerene ($C_{60}$)**: **Hollow 3D spherical closed cage** composed of 20 hexagons and 12 pentagons. | **Dimensionality & Shape**: Graphene is an infinite 2D open planar sheet; Fullerene is a discrete 3D closed molecular soccer ball. |
@@ -277,7 +277,7 @@ Carbon Allotropes (Pure Carbon) ──┼── Fullerenes (C₆₀): 0D cage, 2
 ### 5.3 Polymer Science: Reaction Mechanisms & Mechanical Classes
 
 #### 1. Polymerization Regimes
-- **Addition Polymerization**: Monomers containing multiple bonds join without the loss of any small molecules. The empirical formula of the resulting polymer is identical to that of the starting monomer (e.g., $n CH_2=CH_2 \to [-CH_2-CH_2-]_n$).
+- **Addition Polymerization**: Monomers containing multiple bonds join without the loss of any small molecules. The empirical formula of the resulting polymer is identical to that of the starting monomer (e.g., $n CH_2=CH_2 → [-CH_2-CH_2-]_n$).
 - **Condensation Polymerization**: Intermolecular reactions between bi-functional or poly-functional monomers accompanied by the elimination of small byproduct molecules ($H_2O, HCl, NH_3$). The elemental composition of the polymer differs from that of the monomers (e.g., Nylon-6,6, Terylene, Bakelite).
 
 #### 2. Master Mechanical Classification
@@ -302,13 +302,13 @@ elastic stretch.         reversibly meltable.     strength, minimal stretch non-
 
 #### 2. Teflon (Polytetrafluoroethylene, PTFE)
 - Polymerized from tetrafluoroethylene ($CF_2=CF_2$) using ammonium persulphate catalyst at elevated pressures:
-  $$n(CF_2=CF_2) \to [-CF_2-CF_2-]_n$$
+  $$n(CF_2=CF_2) → [-CF_2-CF_2-]_n$$
 - The high $C-F$ bond dissociation energy ($485\text{ kJ/mol}$) and dense protective fluorine sheath render Teflon chemically inert against boiling aqua regia, strong mineral acids, and oxidizing agents up to $260^\circ\text{C}$.
 - Exhibits the third-lowest coefficient of friction of any known solid material, making it the standard **non-stick coating on domestic kitchenware** and self-lubricating bearings.
 
 #### 3. Kevlar (Para-Aramid)
 - Synthesized by low-temperature polycondensation of **1,4-phenylenediamine** and **terephthaloyl chloride** in an anhydrous amide solvent:
-  $$n H_2N-C_6H_4-NH_2 + n ClCO-C_6H_4-COCl \to [-HN-C_6H_4-NH-CO-C_6H_4-CO-]_n + 2n HCl$$
+  $$n H_2N-C_6H_4-NH_2 + n ClCO-C_6H_4-COCl → [-HN-C_6H_4-NH-CO-C_6H_4-CO-]_n + 2n HCl$$
 - The polymer chains form a rigid, rod-like conformation that self-assembles into liquid crystalline solutions. Upon spinning, the chains align parallel to the fiber axis, locked by dense intermolecular hydrogen bonds between amide groups and $\pi-\pi$ stacking between aromatic rings.
 - Provides exceptional tensile strength-to-weight ratio ($\approx 5\times$ structural steel), high cut resistance, and dimensional stability up to $450^\circ\text{C}$; standard material for **bulletproof vests, military helmets, and aerospace composites**.
 
@@ -334,7 +334,7 @@ elastic stretch.         reversibly meltable.     strength, minimal stretch non-
 
 #### 2. Synthetic Rubbers
 - **Neoprene**: Prepared by addition polymerization of **Chloroprene (2-chloro-1,3-butadiene)**:
-  $$n CH_2=C(Cl)-CH=CH_2 \to [-CH_2-C(Cl)=CH-CH_2-]_n$$
+  $$n CH_2=C(Cl)-CH=CH_2 → [-CH_2-C(Cl)=CH-CH_2-]_n$$
   The chlorine substituent provides polarity and chemical stability, making neoprene highly resistant to degradation by mineral oils, gasoline, and ozone.
 - **Buna-S (SBR)**: Copolymer of 1,3-butadiene and styrene; standard material for automobile tread tyres.
 - **Buna-N (NBR)**: Copolymer of 1,3-butadiene and acrylonitrile; used for fuel hoses and oil seals.
@@ -2741,7 +2741,7 @@ Which of the following polymers is an example of an addition polymer?
 <details>
 <summary>Show answer</summary>
 
-**Logic:** PVC is formed by the direct addition polymerization of vinyl chloride ($n CH2=CHCl \to [-CH2-CHCl-]n$).
+**Logic:** PVC is formed by the direct addition polymerization of vinyl chloride ($n CH2=CHCl → [-CH2-CHCl-]n$).
 
 **Ans: B.** Polyvinyl chloride (PVC)
 </details>
@@ -2862,7 +2862,7 @@ Why does graphite act as a dry lubricant in high-temperature machinery?
 |---|---|---|
 | **Rayon Origin** | Thinking Rayon is a modified starch or fully synthetic polymer. | Rayon is **regenerated cellulose** (derived from natural wood pulp treated with $NaOH$ and $CS_2$). |
 | **Neoprene Category** | Classifying Neoprene as a thermoplastic. | Neoprene is an **elastomer** (synthetic rubber), not a thermoplastic. |
-| **Advanced Materials Chronology** | Mixing up the discovery timeline of Kevlar, Fullerenes, and Graphene. | **Kevlar (1965)** $\to$ **Fullerenes (1985)** $\to$ **CNTs (1991)** $\to$ **Graphene (2004)** $\to$ **Black Gold (2019)**. |
+| **Advanced Materials Chronology** | Mixing up the discovery timeline of Kevlar, Fullerenes, and Graphene. | **Kevlar (1965)** $→$ **Fullerenes (1985)** $→$ **CNTs (1991)** $→$ **Graphene (2004)** $→$ **Black Gold (2019)**. |
 | **Teflon Monomer** | Forgetting the chemical formula of Teflon monomer. | Teflon is polymerized from **tetrafluoroethylene ($CF_2=CF_2$)**, not vinyl fluoride or chloroprene. |
 | **Bakelite Application** | Thinking Bakelite melts easily or is recyclable. | Bakelite is a **thermosetting plastic**; it does not melt upon reheating and is non-recyclable. |
 | **Natural Rubber Monomer** | Answering chloroprene for natural rubber. | Natural rubber is **Isoprene** (2-methyl-1,3-butadiene). **Chloroprene** is the monomer of synthetic Neoprene. |
@@ -2872,4 +2872,3 @@ Why does graphite act as a dry lubricant in high-temperature machinery?
 | **Acetylene Welding Temperature** | Underestimating the oxy-acetylene flame temperature. | Oxy-acetylene burns at **$\approx 3200^\circ\text{C}$**, capable of melting and welding steel structures. |
 
 ---
-

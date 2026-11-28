@@ -1,474 +1,64 @@
----
-hide:
-  - toc
----
-
 # Topic 16 — Constitutional Amendments — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">⚖️ Polity & Constitution &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 16 — Constitutional Amendments</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
+## Table 1: Threefold Classification of Constitutional Amendments
 
-## 📊 Master High-Yield Comparison Tables
-
-| A | B | Correct | Hindi |
-|--------|--------|-----------------|-------|
-| **Simple majority** | **Special (368)** | Ordinary legislative majority; **outside** 368 | Total membership + 2/3 P&V |
-| **368 only** | **368 + States** | Unitary-looking amendments | Federal provisions; **half** State legislatures |
-| **13** | **368** | Laws inconsistent with FR void | Power to **amend** the Constitution |
-| **Golaknath** | **Kesavananda** | FR cannot be amended | FR can, **basic structure** cannot |
-| **42nd** | **44th** | Mini-Constitution (Emergency era) | Janata unwind: property, 20/21, 352 |
-| **9th Schedule** | **9th Amendment** | 1st Amd — shield for laws | 1960 — Berubari / boundary (not 350B) |
-| **73rd** | **74th** | Panchayats · 11th Sch · 24 Apr 1993 | Municipalities · 12th Sch · 1 Jun 1993 |
-| **86th** | **103rd** | RTE as FR (21A), 2002 | EWS 10%, 2019 |
-| **102nd** | **105th** | NCBC + Central SEBC list | State power to identify OBC **restored** |
-| **52nd** | **91st** | 10th Schedule inserted | 1/3 split killed; CoM 15% |
-| **104th** | **106th** | Anglo-Indian nomination **ends** | Women 33% — **not yet** in force |
+| Amendment Type | Procedure & Majority Required | Constitutional Locus | Subjects Covered (High-Yield UPPSC Examples) |
+|:---|:---|:---:|:---|
+| **Type 1: Simple Majority of Parliament** | Majority of members present and voting in each House (like ordinary legislation); **NOT deemed an amendment under Art. 368** | **Outside Article 368** (Art. 4(2), 169(3), 239A) | • Formation of new States, alteration of areas, boundaries or names (Arts. 2, 3, 4) <br>• Abolition or creation of Legislative Councils in States (Art. 169) <br>• Second Schedule (salaries/allowances of President, Governors, Judges) <br>• Quorum in Parliament & salaries of MPs <br>• Use of official language in Parliament <br>• Citizenship acquisition and termination (Art. 11) <br>• Elections to Parliament and State Legislatures <br>• Fifth and Sixth Schedules (Tribal & Scheduled Areas administration) |
+| **Type 2: Special Majority of Parliament** | Majority of **total membership of each House** AND majority of **not less than 2/3 of members present and voting** | **Under Article 368** | • **Fundamental Rights** (Part III) <br>• **Directive Principles of State Policy (DPSPs)** (Part IV) <br>• All provisions not covered under Type 1 and Type 3 |
+| **Type 3: Special Majority of Parliament + State Ratification** | Special majority in each House of Parliament PLUS ratification by **resolutions passed by simple majority of $\ge 50\%$ of State Legislatures** | **Under Article 368 proviso** | • Election of the President and its manner (Arts. 54 & 55) <br>• Extent of executive power of Union and States (Arts. 73 & 162) <br>• Supreme Court and High Courts (Part V Chap IV, Part VI Chap V) <br>• Distribution of legislative powers between Union and States (Part XI Chap I) <br>• Any of the Lists in the **Seventh Schedule** <br>• Representation of States in Parliament (Fourth Schedule) <br>• The provisions of **Article 368 itself** |
 
 ---
 
-### Amendment lanes (Art. 368 / outside)
+## Table 2: Article 368 Procedure Locks & Constitutional Rules
 
-| Lane | Lock |
-|------|------|
-| Simple majority (not “under 368”) | Arts. 2–4; Art. 169 Councils, etc. |
-| Special majority (368) | Most amendments |
-| Special + half States | Federal provisions (election of President, Lists, SC/HC, etc.) |
-
----
-
-### Landmark Amendments
-
-| Amd | Lock |
-|-----|------|
-| 1st (1951) | 15(4); 19(2); 31A/31B + 9th Schedule |
-| 7th (1956) | States reorganisation; 350A/350B |
-| 24th (1971) | Parliament can amend Part III; President shall assent |
-| 42nd (1976) | Mini-Constitution; Socialist/Secular; Duties |
-| 44th (1978) | Property out of FR; Emergency safeguards |
-| 61st | Voting age 18 |
-| 73rd / 74th | Panchayats / Municipalities |
-| 86th | 21A + Duty 51A(k) |
-| 101st | GST |
-| 103rd | EWS |
-| 104th | Anglo-Indian LS nomination ended |
+| Procedural Dimension | Constitutional Reality under Article 368 | High-Yield UPPSC Distinction & Trap |
+|:---|:---|:---|
+| **Initiation of Bill** | Can be introduced in **EITHER House of Parliament** (Lok Sabha or Rajya Sabha) | **State Legislatures CANNOT initiate any Constitutional Amendment Bill** |
+| **Prior Presidential Recommendation** | **NOT REQUIRED**: Prior recommendation of President is not needed for introduction | Contrast with Money Bills (Art. 117) and State reorganization bills (Art. 3), which require prior sanction |
+| **Sponsorship** | Can be introduced by a **Minister OR a Private Member** | Private member constitutional amendment bills are fully valid in procedure |
+| **Separate House Passage** | Bill must be passed in each House **SEPARATELY** by the required special majority | **NO PROVISION FOR JOINT SITTING (Art. 108)** to resolve deadlock on a Constitutional Amendment Bill |
+| **State Legislature Ratification Limit** | No time limit is prescribed by the Constitution within which States must ratify or reject | States must pass by simple majority; States cannot withdraw ratification once given |
+| **Presidential Assent Obligation** | President **MUST GIVE ASSENT** to the Bill; President can neither withhold assent nor return the bill | Made mandatory by the **24th Constitutional Amendment Act, 1971** (Art. 368(2)) |
 
 ---
 
-## Three classes of amendment
+## Table 3: Master Chronological Matrix of Landmark Constitutional Amendments
 
-| Type | Procedure | Typical use |
-|------|-----------|-------------|
-| **Simple majority** | Ordinary Bill; **outside** 368 | New State, 169 Council, 5th/6th Sch, salaries, quorum (गणपूर्ति) |
-| **Special majority** | 368(2): majority of **total membership** (सदन की कुल सदस्य संख्या का) + **2/3 present & voting** | Most amendments (FRs, DPSPs, 368-without-proviso) |
-| **Special + States** | Same special majority **plus** legislatures of **not less than half** the States | Federal list (President, 73/162, SC/HC, 7th Sch, 368 itself, State RS seats, **279A**) |
-
----
-
-
-### Comparative Matrix: 73Rd ↔ 74Th
-
-| | **73rd** | **74th** |
-|--|----------|----------|
-| In force | **24 Apr 1993** (National Panchayati Raj (पंचायती राज) Day) | **1 Jun 1993** |
-| Part | **IX** — Arts. **243–243O** | **IXA** — Arts. **243P–243ZG** |
-| Schedule | **11th** — **29** items | **12th** — **18** items |
-| Body | Panchayats (village / intermediate / district) | Municipalities (Nagar Panchayat (नगर पंचायत) / Council / Corporation) |
-| Compulsory skeleton | Gram Sabha (ग्राम सभा) · 3-tier (skip middle if pop. **≤ 20 lakh**) · direct elections · age **21** · **5-year** term · SC/ST + women **≥ 1/3** · **SFC** · **SEC** | Same SEC/SFC logic · **DPC (243ZD)** · **MPC (243ZE)** for big urban (नगरीय) agglomerations |
-| Does **not** apply | **243M**: Nagaland, Meghalaya (मेघालय), Mizoram; Manipur hill councils; DGHC area; Schedule V unless PESA extends | Some hill/scheduled areas as the Part provides |
-| What it did **not** do | Nyaya (न्याय) Panchayats · force all 29 subjects · fix 50% women as the constitutional floor | Make every town a Municipal Corporation |
-
----
-
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** 2025 — 42nd Preamble (प्रस्तावना) = Socialist + Secular (direct).
-- **Exam Anchor:** 2024 — Kesavananda (केशवानंद भारती 1973) chronology; 42nd = 1976; GST (वस्तु एवं सेवा कर) = 101st; local bodies = 73rd+74th.
-- **Exam Anchor:** 2021 — Golaknath (गोलकनाथ 1967) → 24th → Kesavananda → 42nd (order trap); Rajendra N. Shah — 97th Part IXB (सहकारिता) dead for State co-ops.
-- **Exam Anchor:** 2019 — 43A workers (42nd DPSP (राज्य के नीति निदेशक तत्व)).
-- **Exam Anchor:** 2022 — RTE = 86th not 103rd; Delhi NCT = 69th; Janhit Abhiyan upholds EWS (103rd valid).
-- **Exam Anchor:** 2023 — 106th women 33% — not yet in force; waits delimitation.
-- **Exam Anchor:** No joint sitting (108 does not apply). If one House rejects, the Bill dies.
-- **Exam Anchor:** Supreme Court / High Courts
+| Amendment & Year | Key Provisions & Enactments | High-Yield UPPSC Focus & PYQ Link |
+|:---:|:---|:---|
+| **1st CAA, 1951** | • Inserted **Ninth Schedule** and **Article 31B** to protect agrarian reform laws <br>• Added reasonable restrictions to Art. 19(1)(a) (public order, friendly relations, incitement) | First amendment enacted by the Provisional Constituent Assembly |
+| **7th CAA, 1956** | • Implemented States Reorganisation based on Fazl Ali Commission (14 States, 6 UTs) <br>• Abolished distinction of Part A, B, C, D states; Common HC for two or more States (Art. 231) <br>• Inserted **Art. 350A** (mother tongue at primary stage) & **Art. 350B** (Linguistic Minority Officer) | Landmark administrative overhaul of Indian federal boundaries |
+| **24th CAA, 1971** | • Affirmed Parliament's power to amend any part of Constitution including Part III <br>• Made **Presidential assent mandatory** for Constitutional Amendment Bills | Enacted to nullify the Supreme Court's ruling in *Golaknath case (1967)* |
+| **42nd CAA, 1976** <br>*(The "Mini-Constitution")* | • Added three words to Preamble: **"Socialist", "Secular", and "Integrity"** <br>• Added **Part IVA (Article 51A)** — 10 Fundamental Duties on Swaran Singh Committee advice <br>• Added **Part XIVA** (Administrative Tribunals, Arts. 323A & 323B) <br>• Transferred 5 subjects from State List to Concurrent List (Education, Forests, Weights/Measures, Protection of Wild Animals/Birds, Administration of Justice) <br>• Froze delimitation of Lok Sabha/Assembly seats till 2001 based on 1971 census | Enacted during Internal Emergency under Indira Gandhi regime |
+| **44th CAA, 1978** | • Deleted **Right to Property** from Part III (Art. 31/19(1)(f)) and made it a legal right (**Art. 300A**) <br>• Substituted 'armed rebellion' for 'internal disturbance' in Art. 352 <br>• Barred suspension of **Articles 20 and 21** even during National Emergency <br>• Restored 5-year tenure for Lok Sabha and State Legislative Assemblies | Enacted by the Janata Government to undo Emergency excesses |
+| **52nd CAA, 1985** | • Added **Tenth Schedule** (Anti-Defection Law) to disqualify defecting legislators <br>• Governs disqualification on grounds of defection from political parties | Known as the Anti-Defection Act; amended by 91st CAA 2003 |
+| **61st CAA, 1988** | • Reduced the voting age for Lok Sabha and Assembly elections from **21 years to 18 years** (amended Art. 326) | Came into force on March 28, 1989; tested in multiple UPPSC prelims |
+| **73rd & 74th CAA, 1992** | • 73rd CAA: Constitutional status to Panchayati Raj; added **Part IX & Eleventh Schedule** (29 items) <br>• 74th CAA: Constitutional status to Municipalities; added **Part IXA & Twelfth Schedule** (18 items) | Passed under P.V. Narasimha Rao Government; enforced April 24, 1993 |
+| **86th CAA, 2002** | • Inserted **Article 21A** making elementary education (age 6–14) a Fundamental Right <br>• Substituted **Article 45** (early childhood care till age 6) <br>• Added **11th Fundamental Duty** under **Article 51A(k)** for parents/guardians | Paved the way for the Right to Education (RTE) Act, 2009 |
+| **89th CAA, 2003** | • Bifurcated National Commission for SCs and STs into two separate constitutional bodies: <br>1. **NCSC (Article 338)** <br>2. **NCST (Article 338A)** | Replaced the composite commission formed under 65th CAA 1990 |
+| **91st CAA, 2003** | • Limited size of Council of Ministers to **15% of total Lok Sabha / Assembly strength** (Min. 12 in States) <br>• Deleted defection exception of $1/3$ split under Tenth Schedule | Strengthened Anti-Defection; capped size of Ministry |
+| **97th CAA, 2011** | • Constitutional status to Co-operative Societies: Art. 19(1)(c), Art. 43B, and **Part IXB** <br>*(Note: Supreme Court struck down Part IXB for States in 2021 for lack of 50% State ratification)* | Co-operatives made fundamental right under Art. 19(1)(c) |
+| **99th CAA, 2014** | • Created National Judicial Appointments Commission (NJAC) to replace Collegium | **Struck down as UNCONSTITUTIONAL** by SC in 2015 (*4th Judges Case*) |
+| **100th CAA, 2015** | • Operationalised Land Boundary Agreement (LBA) 1974 between India and Bangladesh | Exchanged 111 Indian enclaves to Bangladesh and received 51 enclaves |
+| **101st CAA, 2016** | • Introduced **Goods and Services Tax (GST)**; inserted Arts. 246A, 269A, 279A (GST Council) | Effective July 1, 2017; major cooperative federal tax reform |
+| **102nd CAA, 2018** | • Conferred constitutional status on **National Commission for Backward Classes (NCBC)**; inserted **Art. 338B** & **Art. 342A** | Shifted NCBC from statutory (1993 Act) to full constitutional body |
+| **103rd CAA, 2019** | • Provided **10% reservation for Economically Weaker Sections (EWS)** in education & jobs <br>• Inserted **Article 15(6)** and **Article 16(6)** | Upheld by 3:2 majority in *Janhit Abhiyan v. Union of India (2022)* |
+| **104th CAA, 2020** | • Extended SC & ST reservation in Lok Sabha and Assemblies for 10 years (till 2030, Art. 334) <br>• **Ceased / abolished reservation of seats for Anglo-Indians** in Lok Sabha & Assemblies | Ended nomination of 2 Anglo-Indians in LS & 1 in Vidhan Sabhas |
+| **105th CAA, 2021** | • Clarified that States and UTs possess power to prepare their own list of SEBCs (amended Art. 342A) | Restored State identification power post-*Maratha reservation ruling* |
+| **106th CAA, 2023** <br>*(Nari Shakti Vandan)* | • Reserved **1/3rd (33%) seats for women** in Lok Sabha, State Assemblies, and Delhi Assembly <br>• Inserted **Articles 330A, 332A, and 239AA(2)(b)**; sunset clause of 15 years | Operates after delimitation based on subsequent first census |
 
 ---
 
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.**
-As per Article 368 of the Constitution of India,
-the Parliament may amend any provision of the
-Constitution by way of :
-1. Addition 2. Variation
-3. Repeal
-Select the correct answer using the code given below :
-
-A. 1 and 2 only
-B. 2 and 3 only
-C. 1 and 3 only
-D. 1, 2 and 3
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 368(1) expressly uses all three verbs: addition, variation and repeal.
-
-**Ans: D. Article 368 of the Constitution of India is related to the
-power of Parliament to amend the Constitution and procedure
-therefor.**
-
-</details>
-
-**Q2.**
-Which one of the following Bills must be passed by
-each House of the Indian Parliament separately by the
-special majority?
-
-A. Ordinary Bill
-B. Money Bill
-C. Finance Bill
-D. Constitution Amendment Bill
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** A Constitution Amendment Bill must clear each House separately by the prescribed special majority; ordinary, Money and Finance Bills do not use this route.
-
-**Ans: D. The power and procedure of Parliament to amend the
-Constitution are laid down in Article 368 of the Constitution.**
-
-</details>
-
-**Q3.**
-The Indian Constitution can be amended under the
-provisions of
-
-A. Article 368
-B. Article 360
-C. Article 356
-D. Article 352
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 368 contains Parliament’s constituent power and the formal amendment procedure.
-
-**Ans: A. Article 368 contains Parliament’s constituent power and the formal amendment procedure.**
-
-</details>
-
-**Q4.**
-Which Article of the Constitution of India lays down
-the procedure for the amendment of the Constitution?
-
-A. 348
-B. 358
-C. 368
-D. 378
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 368, not the emergency Articles 352, 356 or 360, lays down the amendment procedure.
-
-**Ans: C. Article 368, not the emergency Articles 352, 356 or 360, lays down the amendment procedure.**
-
-</details>
-
-**Q5.**
-Amendments to the Constitution may be initiated-
-
-A. Only in Lok Sabha
-B. Only in Rajya Sabha
-C. Only in State legislative assemblies
-D. Either House of the Parliament
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The Bill may originate in either House; neither State legislatures nor the President can initiate it.
-
-**Ans: D. In India, the amendment to the Constitution can be initiated
-in either House of the Parliament.**
-
-</details>
-
-**Q6.**
-A bill for the amendment in Indian Constitution can
-be presented -
-
-A. Only in Lok Sabha
-B. Only in Rajya Sabha
-C. Either in Lok Sabha or Rajya Sabha
-D. In the Supreme Court of India
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Lok Sabha and Rajya Sabha are equally competent to receive an amendment Bill.
-
-**Ans: C. Lok Sabha and Rajya Sabha are equally competent to receive an amendment Bill.**
-
-</details>
-
-**Q7.**
-An amendment to the Constitution of India can be
-initiated by the:
-1. Lok Sabha 2. Rajya Sabha
-3. State Legislatures 4. President
-Select the correct answer using the codes given
-below:
-
-A. 1 alone
-B. 1, 2 and 3
-C. 2, 3 and 4
-D. 1 and 2
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Only Lok Sabha and Rajya Sabha can initiate the process; State legislatures and the President cannot.
-
-**Ans: D. Only Lok Sabha and Rajya Sabha can initiate the process; State legislatures and the President cannot.**
-
-</details>
-
-**Q8.**
-Under the provisions of the Article 368(2) of the
-Constitution of India, If a bill comes to Rajasthan
-Legislative Assembly after passing by parliament of
-India for resolution to rectify, then
-(A) Resolution can be passed by Assembly.
-(B) Resolution can be rejected by Assembly.
-(C) No Amendment shall be proposed to such a resolation
-Select the correct answer using code given below :
-Code -
-
-A. (A) only
-B. (B) and (C)
-C. (A) and (C)
-D. (A), (B) and (C)
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** A State legislature may ratify or reject a federal amendment resolution, but it cannot amend that resolution.
-
-**Ans: D. The Assembly may pass or reject the resolution, and no amendment may be proposed to it.**
-
-</details>
-
-**Q9.**
-According to the Indian Constitution, the Constitutional
-amendment of the following topics requires consent of
-at least half of State legislatures1. Federal provision of the Constitution
-2. Rights of the Supreme Court
-3. The process of Constitutional Amendment
-4. Formation of new States or transformation in the
-borders and names of the states
-Code :
-
-A. 1, 2, 3
-B. 1, 2, 4
-C. 1, 3, 4
-D. 2, 3, 4
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Federal provisions, Supreme Court powers and Article 368 itself need half-State ratification; formation or boundary change of States uses the simple-majority route.
-
-**Ans: A. The Indian Constitution is flexible and adaptable.**
-
-</details>
-
-**Q10.**
-Which of the following are the matters on which a
-constitutional amendment is possible only with the
-ratification of the legislatures of not less than one-half
-of the states?
-1. Election of the President
-2. Representation of the States in Parliament
-3. Any of the Lists in the 7th Schedule
-4. Abolition of the Legislature Council of a State
-Code:
-
-A. 1, 2 and 3
-B. 1, 2 and 4
-C. 1, 3 and 4
-D. 2, 3 and 4
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Presidential election, State representation and Seventh Schedule Lists need ratification; abolition of a Legislative Council is outside Article 368.
-
-**Ans: A. Presidential election, State representation and Seventh Schedule Lists need ratification; abolition of a Legislative Council is outside Article 368.**
-
-</details>
-
-**Q11.**
-An amendment of the Constitution shall require to be
-ratified by the legislatures of not less than one-half of
-the states :
-
-A. If such amendment seeks to make changes in Article
-53.
-B. If such amendment seeks to make changes in Article
-239A.
-C. If such amendment seeks to make changes in Article
-243A.
-D. If such amendment seeks to make changes in Article
-279A.
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Article 279A is expressly in the proviso to Article 368(2), unlike Articles 53, 239A and 243A.
-
-**Ans: D. According to the proviso of Article 368(2) of the Constitution,
-some provisions of the Constitution are as such that their
-amendment requires a special majority of each House of
-Parliament along with the ratification by the Legislatures
-of not less than one-half of the States.**
-
-</details>
-
-**Q12.**
-Consider the following subjects under the Constitution
-of India :
-I. List I-Union List, in the Seventh Schedule
-II. Extent of the executive power of a State
-III. Conditions of the Governor's office
-For a constitutional amendment with respect to
-which of the above, ratification by the Legislatures
-of not less than one-half of the States is required
-before presenting the bill to the President of India for
-assent?
-
-A. I and II only
-B. II and III only
-C. I and III only
-D. I, II and III
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** A Seventh Schedule List and State executive power under Article 162 are ratification matters; conditions of the Governor’s office are not.
-
-**Ans: A. The power and procedure to amend the Constitution are
-given in Article 368.**
-
-</details>
-
-**Q13.**
-Consider the following statements
-1. An amendment to the Constitution of India can be
-initiated by introduction of a Bill in the Lok Sabha
-only.
-2. If such an amendment seeks to make changes
-in the federal character of the Constitution, the
-amendment also requires to be ratified by the
-legislatures of all the States of India.
-Which of the statements given above is/are correct?
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** An amendment Bill may begin in either House, and federal changes need not less than half—not all—State legislatures.
-
-**Ans: D. An amendment Bill may begin in either House, and federal changes need not less than half—not all—State legislatures.**
-
-</details>
-
-**Q14.**
-Which is unmatched in the context of Constitutional
-Amendment Procedure?
-i. Extension of executive powers of Centre and State.
-ii. Supreme and High Court.
-iii. Election of President.
-iv. Qualification of President.
-v. Condition of the Office of the President.
-vi. Tenure of President.
-vii. Distribution of Legislative Power in Centre and
-State.
-viii. States representation in Parliament.
-
-A. i ii iii
-B. ii iii iv
-C. iii iv v
-D. iv v vi
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** Qualifications, conditions of office and tenure of the President are not among the proviso’s State-ratification subjects.
-
-**Ans: D. Qualifications, conditions of office and tenure of the President are unmatched.**
-
-</details>
-
-**Q15.**
-Which of the following Constitution Amendments
-was the first Constitution Amendment, which was
-ratified by the State Legislatures according to the
-requirements of the provision of the Article 368(2) of
-the Constitution?
-
-A. First Constitutional Amendment, 1951
-B. Second Constitutional Amendment, 1952
-C. Third Constitutional Amendment, 1954
-D. Fourth Constitutional Amendment, 1954
-
-<details>
-<summary>Show answer</summary>
-
-**Logic:** The Third Amendment altered Concurrent List Entry 33 and was the first amendment ratified by State legislatures.
-
-**Ans: C. Third Constitutional Amendment, 1954 was the first
-constitutional amendment, which was ratified by the State
-Legislatures according to the requirements of the provision
-of Article 368(2) of the Constitution.**
-
-</details>
-
-**Q16.**
-Match List-I with List-II and select the correct answer using the code given below the lists:
-
-**Amendment ↔ Tag**
-
-| List-I (Amendment) | List-II (Tag) |
-|---|---|
-| A. 1st (1951) | 1. Socialist/Secular/Integrity; Duties; Mini-Constitution |
-| B. 42nd (1976) | 2. 15(4); 19(2); 31A/31B + 9th Schedule |
-| C. 44th (1978) | 3. Property to 300A; unsuspendable 20/21; Emergency rewrite |
-
-*Row order is not the answer code.*
-
-A. 2 1 3
-
-B. 1 2 3 4
-
-C. 2 3 1 4
-
-D. 2 1 4 3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Code **2 1 3**.
-
-**Logic:** A → 2 (1st (1951) ↔ 15(4); 19(2); 31A/31B + 9th Schedule) B → 1 (42nd (1976) ↔ Socialist/Secular/Integrity; Duties; Mini-Constitution) C → 3 (44th (1978) ↔ Property to 300A; unsuspendable 20/21; Emergency rewrite). Trap: treating table row order as the answer code.
-
-</details>
-
+## Table 4: Judicial Evolution of the Basic Structure Doctrine
+
+| Landmark Case & Year | Bench / Chief Justice | Core Principle / Constitutional Ratio | Impact on Amending Power |
+|:---|:---|:---|:---|
+| **Shankari Prasad v. UOI (1951)** | 5-Judge Bench (Kania CJ) | Parliament can amend any part of the Constitution including Part III; 'Law' in Art. 13(2) includes only ordinary laws, not constitutional amendments under Art. 368 | Upheld validity of 1st CAA, 1951; unlimited amending power |
+| **Sajjan Singh v. State of Rajasthan (1965)** | 5-Judge Bench (Gajendragadkar CJ) | Reaffirmed Shankari Prasad; Parliament possesses plenary constituent power to amend Fundamental Rights | Upheld validity of 17th CAA, 1964 |
+| **Golaknath v. State of Punjab (1967)** | 11-Judge Bench (Subba Rao CJ, 6:5 majority) | Fundamental Rights are given a **transcendental and immutable position**; Constitutional amendment under Art. 368 is a 'law' under Art. 13(2); Parliament CANNOT abridge FRs | Reversed earlier decisions; led to Parliament enacting the 24th CAA, 1971 |
+| **Kesavananda Bharati v. State of Kerala (1973)** | **13-Judge Bench** (Sikri CJ, 7:6 majority) | Overruled Golaknath; upheld 24th CAA; held that Parliament has wide amending power under Art. 368 **BUT CANNOT ALTER THE BASIC STRUCTURE OF THE CONSTITUTION** | **Birth of Basic Structure Doctrine**; largest bench in SC history |
+| **Indira Nehru Gandhi v. Raj Narain (1975)** | 5-Judge Bench (Ray CJ) | Struck down Clause (4) of Article 329A (inserted by 39th CAA) which placed election of PM beyond judicial scrutiny | First application of Basic Structure to invalidate a constitutional amendment |
+| **Minerva Mills v. Union of India (1980)** | 5-Judge Bench (Chandrachud CJ) | Struck down Clauses (4) & (5) of Article 368 (inserted by 42nd CAA) seeking unlimited amending power; harmony between Part III and Part IV is basic structure | A limited amending power is itself a basic feature of the Constitution |
+| **Waman Rao v. Union of India (1981)** | 5-Judge Bench (Chandrachud CJ) | Basic Structure doctrine operates prospectively from **April 24, 1973** (date of Kesavananda Bharati verdict) | Acts included in Ninth Schedule after April 24, 1973 are open to judicial review |
+| **I.R. Coelho v. State of Tamil Nadu (2007)** | 9-Judge Bench (Sabharwal CJ) | Reaffirmed Waman Rao; any law inserted in Ninth Schedule post-April 24, 1973 violating FRs forming basic structure will be struck down | Removed complete immunity of Ninth Schedule from judicial review |

@@ -1,422 +1,53 @@
----
-hide:
-  - toc
----
-
 # Topic 24 — Important Supreme Court Judgments — High-Yield Tables
 
-<div class="rev-hero-banner rev-tables-hero" markdown="0">
-  <div class="rev-hero-badge">📊 HIGH-YIELD TABLES & MATRICES</div>
-  <div class="rev-hero-meta">⚖️ Polity & Constitution &bull; Target: 80% Mastery Gate Required</div>
-  <p class="rev-hero-lead">Dense comparative tables, structural classifications, chronologies, and match-the-following matrices for <strong>Topic 24 — Important Supreme Court Judgments</strong>. Score at least <strong>80%</strong> in the live test below to officially certify this chapter as read.</p>
-</div>
+## Table 1: Landmark Constitution Bench Judgments on Fundamental Rights
 
-## 📊 Master High-Yield Comparison Tables
-
-| Year | What happened | What you mark |
-|------|-----------------|---------------|
-| **2018** | *Navtej* on homosexuality | **s.377 IPC**, not Art. 377 (UPPCS Q79) |
-| **2018** | *Joseph Shine* | s.497 adultery **struck** as a crime |
-| **2017** | *Puttaswamy* 9-judge | Privacy = FR; *Jabalpur* majority **wrong** |
-| **2016** | *Nabam Rebia* | Governor cannot rig (ऋग्वेद) the Assembly calendar |
-| **2015** | NJAC / *Shreya Singhal* | **99th struck 4:1** · **s.66A void** |
-| **2013** | *Lily Thomas* · POSH Act | Instant DQ on conviction · *Vishaka* guidelines get a statute |
-| **2006** | *Rameshwar Prasad* | Bihar dissolution (विघटन) on horse-trading fear **struck** |
-| **2024** | Chronology of the four (चातुर्याम) amendment cases | **1951 → 1965 → 1967 → 1973** |
-| **2022 / 2020** | Who propounded Basic Structure? | ***Kesavananda* 1973**, not Golaknath |
-| **2021** | Golaknath / 24th / Kesavananda / 42nd (42वां) | **1967 → 1971 → 1973 → 1976** |
-| **2017** | *Puttaswamy* on *Jabalpur* | Majority was **wrongly decided** |
-| **2007** | *Coelho* 9-judge | 9th Schedule (9वीं अनुसूची) post-**24 Apr 1973** still faces BS |
-| **1980** | *Minerva* | 368(4)(5) **dead** |
-| **24 Apr 1973** | *Kesavananda* | The date *and* the doctrine |
+| Landmark Case & Year | Bench Size & Core Subject | Fundamental Ratio Decided | Constitutional Articles Interpreted |
+|:---|:---:|:---|:---:|
+| ***A.K. Gopalan v. State of Madras (1950)*** | 6 Judges (Preventive Detention) | Interpreted 'procedure established by law' literally; held Art. 19 and Art. 21 are **mutually exclusive**; rejected 'due process' | Art. 19, Art. 21, Art. 22 |
+| ***Champakam Dorairajan (1951)*** | 7 Judges (Reservation in Education) | Struck down communal G.O. of Madras; held DPSPs cannot override Fundamental Rights; led to **1st CAA, 1951 (Art. 15(4))** | Art. 15, Art. 29(2), Art. 46 |
+| ***Golaknath v. State of Punjab (1967)*** | 11 Judges (6:5) (Amending Power) | Parliament has no power to abridge Fundamental Rights; amendment under Art. 368 is a 'law' under Art. 13(2) | Art. 13(2), Art. 368 |
+| ***Kesavananda Bharati (1973)*** | **13 Judges (7:6)** (Basic Structure) | Overruled Golaknath; Parliament can amend any part of Constitution including Part III, but **CANNOT alter the Basic Structure** | Art. 368, Part III, Preamble |
+| ***Maneka Gandhi v. UOI (1978)*** | 7 Judges (Passport Impoundment) | Overruled Gopalan; established **Golden Triangle of Arts. 14, 19 & 21**; 'procedure established by law' must be **just, fair and reasonable** (substantive due process) | Art. 14, Art. 19, Art. 21 |
+| ***Minerva Mills v. UOI (1980)*** | 5 Judges (Basic Structure) | Struck down Clauses (4) & (5) of Art. 368; held limited amending power and **harmony between FRs and DPSPs** is basic structure | Art. 368, Art. 31C, Part III & IV |
+| ***Indra Sawhney v. UOI (1992)*** | 9 Judges (Mandal Case) | Upheld 27% OBC reservation; introduced **Creamy Layer exclusion**; imposed **50% ceiling on total reservations**; barred quota in promotions | Art. 16(4), Art. 340 |
+| ***K.S. Puttaswamy v. UOI (2017)*** | **9 Judges (Unanimous)** (Privacy) | Declared **Right to Privacy as an intrinsic Fundamental Right** protected under Article 21 and Part III; overruled *Kharak Singh* & *M.P. Sharma* | Art. 21, Part III |
+| ***Navtej Singh Johar (2018)*** | 5 Judges (Decriminalising Sec 377) | Decriminalised consensual homosexual sex between adults; read down Section 377 IPC violating Arts. 14, 15, 19, 21 | Art. 14, 15, 19, 21 |
 
 ---
 
-### Amendment / Basic Structure chain
+## Table 2: Landmark Judgments on Federalism, Centre-State Relations & Emergency
 
-| Case / step | Lock |
-|-------------|------|
-| *Shankari Prasad* (1951) | 368 can amend FR |
-| *Golaknath* (1967) | FR cannot be amended (6:5) |
-| 24th (1971) | 13(4) — 368 amendment not “law” under 13 |
-| *Kesavananda* (1973) | Can amend FR but **not Basic Structure** (7:6) |
-| *Indira Gandhi* (1975) | Struck 39th election-shield clauses; Rule of Law in BS |
-| *Minerva Mills* (1980) | Restored limits after 42nd excesses |
-
----
-
-### Rights / Emergency / privacy
-
-| Case | Lock |
-|------|------|
-| *A.K. Gopalan* (1950) | Art. 21 = any procedure in valid law |
-| *Maneka Gandhi* (1978) | Fair, just, reasonable procedure |
-| *ADM Jabalpur* (1976) | Habeas fails if 21 suspended (later overruled line) |
-| *Puttaswamy* (2017) | Privacy = FR under 21 |
-| *Bommai* (1994) | Floor test for majority; federalism |
+| Landmark Case & Year | Constitutional Locus | Core Legal Principle Established | High-Yield UPPSC Anchor |
+|:---|:---|:---|:---|
+| ***State of West Bengal v. UOI (1963)*** | Coal Bearing Areas Act acquisition | Indian Constitution is **not truly federal in character**; federalism in India is diluted by strong unitary features | First major case defining nature of Indian federalism |
+| ***S.R. Bommai v. UOI (1994)*** | **Article 356** (President's Rule) | Proclamation under Art. 356 is subject to **judicial review**; secularism is basic structure; floor test is mandatory; court can restore dissolved assembly | 9-Judge Bench; drastically reduced arbitrary imposition of President's Rule |
+| ***Rameshwar Prasad v. UOI (2006)*** | Dissolution of Bihar Assembly | Governor's recommendation for dissolution based on subjective suspicion of horse-trading without floor test declared **mala fide and unconstitutional** | Reinforced floor test requirement |
+| ***GNCTD v. UOI (2018)*** | **Article 239AA** (Status of Delhi) | Lieutenant Governor of Delhi is bound by the aid and advice of the Council of Ministers in all matters except **Police, Public Order, and Land** | Constitution Bench reaffirmed representative democracy |
+| ***In re Cauvery Water Tribunal (1991)*** | Inter-State River Disputes (Art. 262) | An Ordinance passed by a State seeking to nullify an interim order of an Inter-State River Water Tribunal is unconstitutional | Upheld supremacy of Inter-State Tribunals |
 
 ---
 
-## Common Traps
+## Table 3: Landmark Judgments on Judicial Independence & Governance
 
-| Trap | Correct |
-|------|------|
-| Basic Structure = *Golaknath* | ***Kesavananda* 1973** |
-| 24th Amd after Kesavananda | **1971**, before |
-| *Golaknath* voided the 1st Amd | **Prospective** — pre-1967 Amds stood |
-| *Shankari / Sajjan* = BS | They **upheld** 368 over FR. Mudholkar = **hint** |
-| *Kesavananda* froze Part III | It **allowed** FR amendment, forbade **identity** destruction |
-| Preamble was always “part” | *Berubari* said **not**; *Kesavananda* said **is** |
-| 9th Schedule = 9th Amd | Schedule = **1st Amd**; 9th Amd = **Berubari 1960** |
-| 9th Schedule is still FR-proof | Post-**24 Apr 1973** inserts face BS (*Coelho*) |
-| *Maneka* changed Art. 21’s words | Still **procedure established by law** |
-| *Gopalan* is the live Art. 21 test | ***Maneka* 1978** |
-| *Jabalpur* majority = Khanna | Khanna **dissented**. 44th saved **20 & 21** |
-| *Indira Gandhi* invented BS | **Applied** it to **39th / 329A** |
-| *Minerva* invented BS | Struck **368(4)(5)** and 31C-to-all-DPSP |
-| 31C covers all DPSPs | Only **39(b)(c)** after *Minerva* |
-| *Coelho* emptied the 9th Schedule | Cut-off + BS test, not a wipe |
-| Cession = ordinary law | ***Berubari***: needs **Amd** |
-| Bench: Kesavananda = 11 | **13**. Golaknath = **11**. Coelho = **9**. Maneka = **7** |
-| Collegium = First Judges | **Second Judges 1993**. First = **executive primacy** |
-| Third Judges = CJI+2 for SC | SC = CJI+**4**. HC = CJI+**2** |
-| NJAC still working / in force | **Struck 16 Oct 2015**. Collegium revived |
-| NJAC = CJI + Law Minister | **Six** seats; **any two** veto |
-| Collegium is in Art. 124 | **Judge-made**. NJAC **was** in 124A–C and still fell |
-| *Bommai* = 356 can never be used | Justiciable; majority on the **floor**; secularism can **justify** 356 |
-| Speaker’s defection order is final | ***Kihoto***: reviewable. Para 7 ouster **dead** |
-| *Lily Thomas* = 10th Schedule | **RPA s.8(4)** cushion struck |
-| Creamy layer in *Sawhney* = SC/ST | **OBC only** in that case |
-| *Sawhney* allows promotion quota | It **barred** promotion; **77th** put SC/ST promotion back |
-| *Navtej* = Article 377 | **s.377 IPC**. Art. 377 = transitory **CAG** clause |
-| *Puttaswamy* killed Aadhaar | **2017** = privacy is an FR. **2018** = Aadhaar mostly **upheld** |
-| *Shreya Singhal* killed the IT Act | Only **s.66A** |
-| *Vishaka* = POSH Act | **1997** guidelines; Act is **2013** |
-| *Mehta* = English strict liability | **Absolute** liability — no *Rylands* exceptions |
-| *Joseph Shine* = 377 | **s.497** adultery |
+| Landmark Case & Year | Core Issue Interpreted | Constitutional Principle Established | Evolution of Judicial Appointments |
+|:---|:---|:---|:---|
+| ***First Judges Case (SP Gupta, 1981)*** | Judicial Appointments (Arts. 124/217) | 'Consultation' does NOT mean 'concurrence'; Executive has primacy in judicial appointments | Executive dominance in appointments |
+| ***Second Judges Case (1993)*** | SC Advocates-on-Record Association | **Overruled S.P. Gupta**; 'consultation' means 'concurrence'; **Collegium system born** (CJI + 2 senior-most judges) | Primacy shifted to Judiciary |
+| ***Third Judges Case (1998)*** | Presidential Reference (Art. 143) | Expanded SC Collegium to **CJI + 4 senior-most SC Judges**; High Court collegium is CJ + 2 senior judges | Formalised present Collegium mechanism |
+| ***Fourth Judges Case (NJAC, 2015)*** | 99th CAA & NJAC Act, 2014 | **Struck down 99th CAA and NJAC Act as UNCONSTITUTIONAL**; held judicial primacy is part of basic structure | Revived Collegium system |
+| ***L. Chandra Kumar v. UOI (1997)*** | Administrative Tribunals (Art. 323A/B) | Exclusion of judicial review by HC under Art. 226 is unconstitutional; tribunals are subject to HC writ jurisdiction | Powers of judicial review under Art. 226/32 are basic structure |
+| ***Vineet Narain v. UOI (1997)*** | Autonomy of CBI and CVC | Struck down 'Single Directive' requiring prior sanction for probing senior officers; directed statutory status for CVC | Led to CVC Act, 2003 |
 
 ---
 
-
-## 🔍 Key Table Observations & Memory Anchors
-
-- **Exam Anchor:** 1950 Gopalan → 1951 Shankari / 1st Amd → 1960 Berubari / 9th Amd → 1965 Sajjan → 1967 Golaknath → 1971 24th Amd → 24 Apr 1973 Kesavananda (13-j 7:6)
-- **Exam Anchor:** 1975 Indira Gandhi / 39th → 1976 Jabalpur / 42nd → 1978 Maneka / 44th → 1980 Minerva → 1981 Waman Rao + First Judges → 1986 Mehta Oleum
-- **Exam Anchor:** 1992 Sawhney + Kihoto → 1993 Second Judges (CJI+2) → 1994 Bommai → 1997 Vishaka → 1998 Third Judges (CJI+4 / HC CJI+2)
-- **Exam Anchor:** 2006 Rameshwar Prasad → 2007 Coelho → 2013 Lily Thomas → 2015 Shreya + NJAC 4:1 → 2016 Nabam Rebia → 2017 Puttaswamy → 2018 Navtej + Joseph Shine
-- **Exam Anchor:** Bench: 6-judge. H.J. Kania CJ. Fazl Ali dissent
-- **Exam Anchor:** Fazl Ali: 19 and 21 should be read together; procedure must be reasonable
-- **Exam Anchor:** Severability: s.14 of the PD Act (barred the court from seeing the grounds of detention) was struck; the rest of the Act stood
-- **Exam Anchor:** Later: the silo / “any procedure” reading (रीडिंग) is replaced by Maneka 1978. The need for a valid law remains
-
----
-
-## 🎯 Revision Practice MCQs (Table Matching Drill)
-
-> **Mastery Rule:** Analyze the comparative tables above, attempt these high-yield questions, and score &ge;80% to conquer this chapter.
-
-**Q1.** correctly matched?
-
-A. Second Judges — SC Collegium CJI+2
-B. Third Judges — SC Collegium CJI+4; HC CJI+2
-C. Collegium — written into the original constitutional text of 1950
-D. NJAC — was written into Arts. 124A–C and then struck
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Collegium is judge-made precedent, not original 1950 text.
-
-**Logic:** NJAC was text and fell; Collegium is precedent.
-
-</details>
-
-**Q2.** With reference to POSH and Vishaka, which of the following is/are correct?
-
-1. Vishaka (1997) laid workplace guidelines under Articles 14/15/19/21.
-2. POSH Act 2013 later took over as statute.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Both 1 and 2 are correct.
-
-**Logic:** Guidelines were a stop-gap until statute.
-
-</details>
-
-**Q3.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Kihoto Hollohan upheld the Tenth Schedule but struck paragraph 7’s total court ouster.
-
-Reason (R): Therefore the Speaker’s defection order is immune from judicial review.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** (A) is true; (R) is false.
-
-**A/R logic:** Speaker’s order is judicially reviewable after paragraph 7 fell.
-
-</details>
-
-**Q4.** With reference to Joseph Shine, which of the following is/are correct?
-
-1. Section 497 IPC adultery as a crime was struck.
-2. Adultery can still matter as a civil matrimonial ground.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Both 1 and 2 are correct.
-
-**Logic:** Crime struck ≠ civil ground erased.
-
-</details>
-
-**Q5.** Arrange rights/Emergency line chronologically: I. Gopalan II. Jabalpur III. Maneka IV. Puttaswamy
-
-Select the correct answer:
-
-A. I–II–III–IV
-B. I–III–II–IV
-C. II–I–III–IV
-D. I–II–IV–III
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** 1950 → 1976 → 1978 → 2017.
-
-**Logic:** Emergency rights line teaching order.
-
-</details>
-
-**Q6.** With reference to Sikri’s early Basic Structure list, which of the following is/are typically included?
-
-1. Constitutional supremacy; republican and democratic form
-2. Secular character; separation of powers; federal character
-3. Unlimited amending power under Article 368(5) as upheld forever
-
-A. Only 1 and 2
-B. Only 1, 2 and 3
-C. Only 2 and 3
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** 1 and 2 only are correct.
-
-**Logic:** Minerva later struck unlimited-368 attempts; statement 3 is false.
-
-</details>
-
-**Q7.** Match List-I with List-II and select the correct answer using the code given below the lists:
-
-| List-I | List-II |
-|--------|--------|
-| A. Waman Rao (1981) | 1. Cut-off date 24 Apr 1973 for 9th Schedule review |
-| B. I.R. Coelho (2007) | 2. 9-judge: post-cut-off 9th Schedule still faces BS |
-| C. Bommai (1994) | 3. Secularism as BS for Art. 356 misuse |
-| D. NJAC (2015) | 4. Judicial independence as BS |
-
-> Note: Row order is **not** the answer.
-
-Select the correct answer using the code given below:
-
-A. A-1, B-2, C-3, D-4
-B. A-2, B-1, C-4, D-3
-C. A-1, B-3, C-2, D-4
-D. A-1, B-2, C-4, D-3
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** A-1, B-2, C-3, D-4.
-
-**Logic:** Later Basic Structure additions cluster.
-
-</details>
-
-**Q8.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Indra Sawhney barred reservation in promotion.
-
-Reason (R): The 77th Amendment inserted Article 16(4A) to restore SC/ST promotion reservation.
-
-Select the correct answer from the code given below:
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** Both true and R correctly explains the constitutional response to A.
-
-**A/R logic:** 16(4A) is the post-Sawhney restoration path for SC/ST promotion.
-
-</details>
-
-**Q9.** correctly matched?
-
-A. Kesavananda date — 24 April 1973
-B. Kesavananda strength — 13-judge; 7:6
-C. Golaknath strength — 11-judge; 6:5
-D. NJAC strength — struck unanimously 9:0 in 2015
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: D.** NJAC was struck 4:1, not 9:0.
-
-**Logic:** Bench-strength traps are common.
-
-</details>
-
-**Q10.** With reference to Shreya Singhal, which of the following is/are correct?
-
-1. IT Act section 66A was struck as vague and as chilling Article 19(1)(a).
-2. The case converted section 66A into a Fundamental Right under Article 21.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** Only 1 is correct.
-
-**Logic:** Holding is void for vagueness/chilling effect — not “66A becomes FR”.
-
-</details>
-
-**Q11.** With reference to floor test teaching after Bommai, which of the following is/are correct?
-
-1. Raj Bhavan letters and media claims replace a House vote.
-
-Select the correct answer from the code given below:
-2. Majority is tested on the House floor.
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** Only 2 is correct.
-
-**Logic:** Floor test is the majority fact.
-
-</details>
-
-**Q12.** Arrange: I. Second Judges II. Bommai III. Vishaka IV. Third Judges
-
-Select the correct chronological answer:
-
-A. I–II–III–IV
-B. II–I–III–IV
-C. I–III–II–IV
-D. I–II–IV–III
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** 1993 → 1994 → 1997 → 1998.
-
-**Logic:** Collegium → Bommai → Vishaka → Third Judges.
-
-</details>
-
-**Q13.** Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).
-
-Assertion (A): Pre-cut-off and post-cut-off timing does not matter in Ninth Schedule questions.
-
-Select the correct answer from the code given below:
-
-Reason (R): Coelho (2007) is a nine-judge affirmation that post-cut-off Ninth Schedule laws still face Basic Structure review.
-
-A. Both (A) and (R) are true, but (R) is not the correct explanation of (A)
-B. (A) is false, but (R) is true
-C. (A) is true, but (R) is false
-D. Both (A) and (R) are true and (R) is the correct explanation of (A)
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: B.** A false, R true.
-
-**A/R logic:** Swapped stem so false claim is Assertion; true claim is Reason. Cut-off timing (24 Apr 1973) matters in Waman Rao / Coelho teaching.
-
-</details>
-
-**Q14.** With reference to Puttaswamy, which of the following is/are correct?
-
-1. Nine judges held privacy is a Fundamental Right under Article 21.
-2. The bench treated the Jabalpur majority as wrongly decided.
-
-Select the correct answer from the code given below:
-
-A. Only 1
-B. Only 2
-C. Both 1 and 2
-D. Neither 1 nor 2
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: C.** Both 1 and 2 are correct.
-
-**Logic:** Privacy + Jabalpur correction are twin holdings in teaching.
-
-</details>
-
-**Q15.** Which of the following statements about Kesavananda vs Golaknath is/are correct?
-
-1. Golaknath froze Part III amending power.
-2. Kesavananda restored amending power with a Basic Structure ceiling.
-3. Marking Golaknath as “Basic Structure invented” is correct.
-
-A. Only 1 and 2
-B. Only 3
-C. 1 and 3
-D. Only 1
-
-<details>
-<summary>Show answer</summary>
-
-**Ans: A.** 1 and 2 only are correct.
-
-**Logic:** Statement 3 is the classic false claim.
-
-</details>
+## Table 4: Landmark Judgments on Democracy, Elections & Social Justice
+
+| Landmark Case & Year | Core Statutory / Constitutional Issue | Key Ratio / Directive Issued | High-Yield UPPSC Anchor |
+|:---|:---|:---|:---|
+| ***Lily Thomas v. UOI (2013)*** | **Section 8(4) of RPA, 1951** | Struck down Section 8(4); convicted legislators face **IMMEDIATE disqualification** without 3-month appeal window | Ended protection for convicted MPs/MLAs |
+| ***PUCL v. UOI (2013)*** | **NOTA Option** on EVMs | Directed ECI to provide **None of the Above (NOTA)** option under Article 19(1)(a) right to secrecy | Strengthened voter expression |
+| ***Shayara Bano v. UOI (2017)*** | **Triple Talaq (Talaq-e-Biddat)** | 3:2 majority declared instant Triple Talaq unconstitutional as **arbitrary and violative of Article 14** | Paved way for Muslim Women (Protection of Rights on Marriage) Act 2019 |
+| ***Joseph Shine v. UOI (2018)*** | **Section 497 IPC (Adultery)** | Struck down Section 497 IPC as unconstitutional; treated women as chattel; violative of Arts. 14, 15 & 21 | Adultery remains a ground for divorce, not a crime |
+| ***Janhit Abhiyan v. UOI (2022)*** | **103rd CAA (10% EWS Reservation)** | 3:2 majority upheld 103rd Amendment; held economic criteria alone can form basis of reservation without violating basic structure | Validated Arts. 15(6) and 16(6) |
+| ***ADR v. Union of India (2024)*** | **Electoral Bonds Scheme** | Unanimously struck down Electoral Bonds Scheme as violative of voters' right to information under **Article 19(1)(a)** | Mandated disclosure of all bond purchases and redemptions |

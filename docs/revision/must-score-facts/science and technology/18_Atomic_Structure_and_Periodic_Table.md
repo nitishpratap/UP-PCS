@@ -22,11 +22,11 @@ hide:
 1. **Subatomic Mass & Charge Hierarchy:**
    - **Electron:** Discovered by **J.J. Thomson (1897)** via cathode ray discharge tubes. Charge $= -1.602 \\times 10^{-19}\\text{ C}$; Mass $= 9.109 \\times 10^{-31}\\text{ kg} = 0.000548\\text{ u}$ (approx. **$1/1836\\text{th}$ of proton mass**). Charge-to-mass ratio ($e/m$) $= 1.7588 \\times 10^{11}\\text{ C/kg}$.
    - **Proton:** Observed as canal rays/anode rays by Eugen Goldstein (1886) and identified as the hydrogen nucleus by **Ernest Rutherford (1919)**. Charge $= +1.602 \\times 10^{-19}\\text{ C}$; Mass $= 1.6726 \\times 10^{-27}\\text{ kg} = 1.00727\\text{ u}$.
-   - **Neutron:** Discovered by **James Chadwick in 1932** by bombarding beryllium foils with alpha particles ($^9_4Be + ^4_2He \\to ^{12}_6C + ^1_0n$). Charge $= 0$ (neutral); Mass $= 1.6749 \\times 10^{-27}\\text{ kg} = 1.00866\\text{ u}$. **The neutron is the heaviest subatomic particle in an ordinary atom.**
+   - **Neutron:** Discovered by **James Chadwick in 1932** by bombarding beryllium foils with alpha particles ($^9_4Be + ^4_2He \→ ^{12}_6C + ^1_0n$). Charge $= 0$ (neutral); Mass $= 1.6749 \\times 10^{-27}\\text{ kg} = 1.00866\\text{ u}$. **The neutron is the heaviest subatomic particle in an ordinary atom.**
 
 2. **Rutherford's Gold Foil $\\alpha$-Scattering Experiment (1911):** Bombarded a thin gold foil ($100\\text{ nm}$ thick) with fast $\\alpha$-particles:
-   - Most $\\alpha$-particles passed straight through undeflected $\\implies$ **most of the atomic volume is empty space**.
-   - A few deflected at large angles, and roughly 1 in 20,000 bounced back ($180^\\circ$) $\\implies$ all positive charge and nearly all atomic mass is concentrated in a tiny central core called the **Nucleus**.
+   - Most $\\alpha$-particles passed straight through undeflected $\⇒$ **most of the atomic volume is empty space**.
+   - A few deflected at large angles, and roughly 1 in 20,000 bounced back ($180^\\circ$) $\⇒$ all positive charge and nearly all atomic mass is concentrated in a tiny central core called the **Nucleus**.
    - Nuclear diameter is $\\approx 10^{-15}\\text{ m}$ ($1\\text{ Fermi}$), whereas atomic diameter is $\\approx 10^{-10}\\text{ m}$ ($1\\text{ \\AA}$). The atom is $100,000\\text{ times larger}$ than its nucleus.
 
 3. **Bohr's Quantum Postulates (1913):**
@@ -37,7 +37,7 @@ hide:
 
 4. **Four Quantum Numbers:**
    - **Principal Quantum Number ($n = 1, 2, 3, \\dots$ / K, L, M, N):** Dictates main energy level, electron shell, and average distance from nucleus. Max electrons in shell $= 2n^2$.
-   - **Azimuthal / Orbital Angular Momentum ($l = 0\\text{ to } n-1$):** Dictates orbital shape ($l=0 \\to s$ spherical; $l=1 \\to p$ dumbbell; $l=2 \\to d$ double-dumbbell; $l=3 \\to f$ complex).
+   - **Azimuthal / Orbital Angular Momentum ($l = 0\\text{ to } n-1$):** Dictates orbital shape ($l=0 \→ s$ spherical; $l=1 \→ p$ dumbbell; $l=2 \→ d$ double-dumbbell; $l=3 \→ f$ complex).
    - **Magnetic Quantum Number ($m_l = -l\\text{ to } +l$):** Dictates spatial orientation of orbitals in 3D space. Number of orbitals in a subshell $= 2l + 1$.
    - **Spin Quantum Number ($m_s = +1/2\\text{ or } -1/2$):** Dictates intrinsic electron spin orientation (clockwise or counter-clockwise).
 
@@ -62,7 +62,7 @@ hide:
       $$N^{3-} (1.71\\text{ \\AA}) > O^{2-} (1.40\\text{ \\AA}) > F^- (1.33\\text{ \\AA}) > Na^+ (1.02\\text{ \\AA}) > Mg^{2+} (0.72\\text{ \\AA}) > Al^{3+} (0.53\\text{ \\AA})$$
 
 11. **Dobereiner's Law of Triads (1829):** Arranged elements in groups of three with similar chemical properties. The atomic weight of the middle element is approximately the arithmetic mean of the other two:
-    - Triad 1: Lithium ($7$), Sodium ($23$), Potassium ($39$) $\\to (7+39)/2 = 23$.
+    - Triad 1: Lithium ($7$), Sodium ($23$), Potassium ($39$) $\→ (7+39)/2 = 23$.
     - Triad 2: Calcium ($40$), Strontium ($88$), Barium ($137$).
     - Triad 3: Chlorine ($35.5$), Bromine ($80$), Iodine ($127$).
 
@@ -103,7 +103,7 @@ hide:
     - **Lanthanides (4f series):** 14 elements from Cerium ($Z=58$) to Lutetium ($Z=71$), following Lanthanum ($Z=57$).
     - **Actinides (5f series):** 14 elements from Thorium ($Z=90$) to Lawrencium ($Z=103$), following Actinium ($Z=89$). **All actinides are radioactive.**
 
-20. **Lanthanide Contraction:** The steady, progressive decrease in atomic and ionic radii of Lanthanide elements ($La^{3+} \\to Lu^{3+}$) with increasing atomic number.
+20. **Lanthanide Contraction:** The steady, progressive decrease in atomic and ionic radii of Lanthanide elements ($La^{3+} \→ Lu^{3+}$) with increasing atomic number.
     - *Cause:* Extremely poor shielding effect of diffused inner $4f$ electrons against increasing nuclear charge ($Z_{\\text{eff}}$), pulling the outer $6s$ shell inward.
     - *Consequence:* Elements of the 2nd and 3rd transition series have virtually identical atomic radii: **Zirconium ($Zr, 1.60\\text{ \\AA}$) and Hafnium ($Hf, 1.59\\text{ \\AA}$)**, and **Niobium ($Nb$) and Tantalum ($Ta$)**, making their chemical separation difficult.
 
@@ -136,7 +136,7 @@ hide:
     - **Most Electronegative Element:** **Fluorine ($EN = 4.0$)**, followed by **Oxygen ($3.5$)**, **Nitrogen ($3.0$)**, and **Chlorine ($3.0$)**.
     - Least Electronegative / Most Electropositive: **Cesium / Francium ($0.7$)**.
 
-26. **Valency Across a Period:** Valency with respect to hydrogen increases from **$1\\text{ to } 4$ and then decreases back to $0$** ($NaH=1, MgH_2=2, AlH_3=3, SiH_4=4, PH_3=3, H_2S=2, HCl=1, Ar=0$). Valency with respect to oxygen increases from $1\\text{ to } 7$ ($Na_2O \\to Cl_2O_7$). Valency remains constant down a group.
+26. **Valency Across a Period:** Valency with respect to hydrogen increases from **$1\\text{ to } 4$ and then decreases back to $0$** ($NaH=1, MgH_2=2, AlH_3=3, SiH_4=4, PH_3=3, H_2S=2, HCl=1, Ar=0$). Valency with respect to oxygen increases from $1\\text{ to } 7$ ($Na_2O \→ Cl_2O_7$). Valency remains constant down a group.
 
 27. **Metallic vs Non-Metallic Character:**
     - Metallic character (electropositivity, ability to lose electrons) **decreases across a period** and **increases down a group**.
@@ -194,7 +194,7 @@ hide:
 
 43. **Poor Conductors Among Metals:** **Lead ($Pb$)** and **Mercury ($Hg$)** are the poorest conductors of heat and electricity among metals.
 
-44. **Alkali Metals Stored in Liquid:** Sodium ($Na$) and Potassium ($K$) react violently with atmospheric moisture and oxygen ($2Na + 2H_2O \\to 2NaOH + H_2 \\uparrow$ with explosive heat), catching fire. They are preserved by immersing in **kerosene oil**.
+44. **Alkali Metals Stored in Liquid:** Sodium ($Na$) and Potassium ($K$) react violently with atmospheric moisture and oxygen ($2Na + 2H_2O \→ 2NaOH + H_2 \\uparrow$ with explosive heat), catching fire. They are preserved by immersing in **kerosene oil**.
 
 45. **White Phosphorus Storage:** White phosphorus ($P_4$) has a very low ignition temperature ($30^\\circ\\text{C}$) and undergoes spontaneous combustion in air, emitting dense white smoke. It is **stored submerged under water** (in which it is insoluble).
 
@@ -244,8 +244,7 @@ hide:
 | **Proton ($p^+$)** | **E. Goldstein / Rutherford**| 1886/1919| **$+1.602 	imes 10^{-19}	ext{ C}$** | **$+1$** | **$1.6726 	imes 10^{-27}	ext{ kg}$** | **$1.00727	ext{ u}$** |
 | **Neutron ($n^0$)** | **James Chadwick** | 1932 | **Zero (Neutral)** | **$0$** | **$1.6749 	imes 10^{-27}	ext{ kg}$** | **$1.00866	ext{ u}$** (**Heaviest subatomic particle!**) |
 | **Positron ($e^+$)** | Carl D. Anderson | 1932 | $+1.602 	imes 10^{-19}	ext{ C}$ | $+1$ | $9.109 	imes 10^{-31}	ext{ kg}$ | Antiparticle of electron; used in PET scans |
-| **Neutrino ($
-u$)** | Wolfgang Pauli / Reines | 1930/1956| Zero | $0$ | Nearly zero ($<1	ext{ eV}$) | Electrically neutral fundamental lepton |
+| **Neutrino ($ u$)** | Wolfgang Pauli / Reines | 1930/1956| Zero | $0$ | Nearly zero ($<1	ext{ eV}$) | Electrically neutral fundamental lepton |
 
 ---
 
