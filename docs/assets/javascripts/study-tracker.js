@@ -377,6 +377,15 @@
 
     document.body.appendChild(overlay);
 
+    if (force && isPublicOrgPage()) {
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay) {
+          document.body.classList.remove('st-vault-locked');
+          overlay.remove();
+        }
+      });
+    }
+
     const loginForm = document.getElementById('st-login-form');
     const errBox = document.getElementById('st-auth-error');
     const succBox = document.getElementById('st-auth-success');
@@ -10115,37 +10124,6 @@
     // Clear Completed Tasks
     document.getElementById('st-btn-clear-completed-tasks')?.addEventListener('click', async () => {
       const local = getLocalDailyPlanner(activePlannerDate);
-      const toDelete = (local.daily_tasks || []).filter(t => t.completed);
-      for (const t of toDelete) {
-        await apiDeletePlannerTask(activePlannerDate, t.id);
-      }
-      renderPrepDashboard();
-    });
-
-    // Rollover Pending Tasks to Tomorrow
-    document.getElementById('st-btn-rollover-tasks-tomorrow')?.addEventListener('click', async () => {
-      const d = new Date(activePlannerDate);
-      d.setDate(d.getDate() + 1);
-      const y = d.getFullYear();
-      const m = String(d.getMonth() + 1).padStart(2, '0');
-      const day = String(d.getDate()).padStart(2, '0');
-      const tomorrowStr = `${y}-${m}-${day}`;
-
-      const local = getLocalDailyPlanner(activePlannerDate);
-      const incomplete = (local.daily_tasks || []).filter(t => !t.completed);
-      for (const task of incomplete) {
-        await apiAddPlannerTask(tomorrowStr, task.text, task.priority, task.time_est);
-        await apiDeletePlannerTask(activePlannerDate, task.id);
-      }
-      alert(`📅 Rolled over ${incomplete.length} pending task(s) to tomorrow (${tomorrowStr})!`);
-      renderPrepDashboard();
-    });
-
-    // Map Weak Topic Form
-    document.getElementById('st-form-map-weak')?.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const sub = document.getElementById('st-map-subject').value;
-      const topic = document.getElementById('st-map-topic').value.trim();
       const notes = document.getElementById('st-map-notes').value.trim();
       if (!sub || !topic) return;
 

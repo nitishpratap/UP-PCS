@@ -31,7 +31,7 @@ hide:
       <li><strong>Location:</strong> Noida, Uttar Pradesh, India</li>
       <li><strong>Founder:</strong> Nitish Pratap</li>
       <li><strong>Official Email:</strong> <a href="mailto:admin@pcsaaroh.in">admin@pcsaaroh.in</a></li>
-      <li><strong>Portal:</strong> <a href="https://nitishpratap.github.io/UP-PCS/">nitishpratap.github.io/UP-PCS</a></li>
+      <li><strong>Portal:</strong> <a href="https://pcsaaroh.in/">pcsaaroh.in</a></li>
     </ul>
   </div>
 </section>
@@ -100,11 +100,11 @@ hide:
       <header class="pa-card-header">
         <span class="pa-role-badge pa-role-badge--intern">Verified Intern · 2026</span>
         <h3>Priyanka Yadav</h3>
-        <p class="pa-card-subtitle">Web Developer Intern · 1 July 2026 – 15 August 2026 (1.5 Months)</p>
+        <p class="pa-card-subtitle">Web Developer with AI Intern · 1 July 2026 – 15 August 2026 (1.5 Months)</p>
       </header>
       <p>
         Contributed to frontend web development, responsive page layouts, navigation usability, and continuous static site
-        deployment on <code>nitishpratap.github.io/UP-PCS</code> under Credential ID <code>PCSA-2026-WD-PY815</code>.
+        deployment on <code>pcsaaroh.in</code> under Credential ID <code>PCSA-2026-WD-PY815</code>.
       </p>
       <footer>
         <button type="button" class="pa-inline-action" data-pa-cert-trigger="PCSA-2026-WD-PY815">
