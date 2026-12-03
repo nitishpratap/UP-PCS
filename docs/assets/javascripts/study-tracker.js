@@ -309,7 +309,26 @@
     return res;
   }
 
-  function showAuthVaultModal() {
+  function resolvePcsAarohPageUrl() {
+    if (typeof window === 'undefined') return '/pcs-aaroh/';
+    const pathname = window.location.pathname || '';
+    if (pathname.includes('/UP-PCS/')) return '/UP-PCS/pcs-aaroh/';
+    return '/pcs-aaroh/';
+  }
+
+  function isPublicOrgPage() {
+    if (typeof window === 'undefined') return false;
+    const p = (window.location.pathname || '').toLowerCase();
+    return p.includes('/pcs-aaroh') || Boolean(document.querySelector('.pa-page'));
+  }
+
+  function showAuthVaultModal(options = {}) {
+    const force = Boolean(options && options.force);
+    if (!force && isPublicOrgPage()) {
+      document.body.classList.remove('st-vault-locked');
+      document.getElementById('st-auth-vault-overlay')?.remove();
+      return;
+    }
     if (document.getElementById('st-auth-vault-overlay')) return;
 
     document.body.classList.add('st-vault-locked');
@@ -317,11 +336,12 @@
     const overlay = document.createElement('div');
     overlay.className = 'st-auth-overlay';
     overlay.id = 'st-auth-vault-overlay';
+    const pcsAarohUrl = resolvePcsAarohPageUrl();
 
     overlay.innerHTML = `
       <div class="st-auth-card">
         <div class="st-auth-icon-wrap">🏛️</div>
-        <h3 class="st-auth-title">UP-PCS Study Vault</h3>
+        <h3 class="st-auth-title">PCS AAROH · Study Vault</h3>
         <p class="st-auth-sub">Sign in to access your notes, CBT practice tests, and spaced revisions.</p>
 
         <div class="st-auth-error" id="st-auth-error"></div>
@@ -346,8 +366,11 @@
           </button>
         </form>
 
-        <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.06); font-size: 0.78rem; color: #64748b;">
-          Candidate accounts are provisioned by the Administrator.
+        <div style="margin-top: 1.15rem; padding-top: 0.9rem; border-top: 1px solid rgba(0,0,0,0.08); font-size: 0.78rem; color: #64748b; display: grid; gap: 0.5rem;">
+          <a href="${pcsAarohUrl}" style="display: inline-block; padding: 0.48rem 0.75rem; border-radius: 0.5rem; background: rgba(39, 60, 117, 0.08); color: #1e2f5c; font-weight: 700; text-decoration: none; text-align: center;">
+            About PCS AAROH &amp; Verify Certificates →
+          </a>
+          <span>Candidate accounts are provisioned by PCS AAROH (Noida) · admin@pcsaaroh.in</span>
         </div>
       </div>
     `;
@@ -485,7 +508,7 @@
       loginBtn.title = 'Authenticate to access study vault';
       loginBtn.addEventListener('click', (e) => {
         e.preventDefault();
-        showAuthVaultModal();
+        showAuthVaultModal({ force: true });
       });
       if (insertRef) {
         headerInner.insertBefore(loginBtn, insertRef);
@@ -10185,6 +10208,11 @@
     // Immediately synchronize admin nav visibility based on cached state
     syncAdminNavVisibility(token ? cachedUser : null);
 
+    if (isPublicOrgPage()) {
+      document.body.classList.remove('st-vault-locked');
+      document.getElementById('st-auth-vault-overlay')?.remove();
+    }
+
     // Zero-flicker immediate render if cached credentials exist
     if (token && cachedUser) {
       document.body.classList.remove('st-vault-locked');
@@ -10193,7 +10221,9 @@
     } else if (!token) {
       injectHeaderUserNav(null);
       renderDedicatedAdminPage(null);
-      showAuthVaultModal();
+      if (!isPublicOrgPage()) {
+        showAuthVaultModal();
+      }
       return;
     }
 

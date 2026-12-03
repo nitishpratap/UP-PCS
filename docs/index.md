@@ -6,6 +6,17 @@ hide:
 
 # UPPCS + UKPCS Study Library
 
+<div class="pa-home-banner">
+  <div class="pa-home-banner__brand">
+    <img class="pa-home-banner__logo" src="assets/images/pcs-aaroh-logo-tight.png" alt="PCS AAROH Logo" width="44" height="57">
+    <div class="pa-home-banner__text">
+      <strong>An Official Initiative by PCS AAROH (PCS आरोह) — Noida</strong>
+      <span>“आपकी तैयारी, आपकी उड़ान।” · Founder: Nitish Pratap · <a href="mailto:admin@pcsaaroh.in">admin@pcsaaroh.in</a></span>
+    </div>
+  </div>
+  <a class="md-button md-button--primary" href="pcs-aaroh/">PCS AAROH &amp; Verify Credentials</a>
+</div>
+
 <div class="landing-hero" markdown>
 
 ## Know what to revise first.

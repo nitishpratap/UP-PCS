@@ -1,6 +1,6 @@
 site_name: UPPCS + UKPCS Study Library
-site_description: Readable notes for UPPCS and UKPCS — shared national GS, with Uttarakhand-only folders for state syllabus.
-site_author: UPPCS + UKPCS Study Library
+site_description: Readable notes for UPPCS and UKPCS — published by PCS AAROH (Noida, India), shared national GS with Uttarakhand-only folders for state syllabus.
+site_author: PCS AAROH (Nitish Pratap)
 site_url: https://nitishpratap.github.io/UP-PCS/
 
 theme:
@@ -70,6 +70,7 @@ extra_javascript:
   - assets/javascripts/reading-mode.js
   - assets/javascripts/chapter-tracker.js
   - assets/javascripts/study-tracker.js
+  - assets/javascripts/pcs-aaroh-verify.js
 
 markdown_extensions:
   - admonition
